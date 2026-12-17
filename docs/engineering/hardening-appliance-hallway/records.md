@@ -299,3 +299,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Independent GREEN-joint Inspectioning
 
 [Receiving Return](earline-green-joints/receiving.md) · [Independent witness and remaining joints](earline-green-joints/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-green-joints/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-green-joints/return.json).
+
+## Earline · Independent Storybooking and Phoenix affordmentings
+
+[Receiving Return](earline-storybooking-phoenix/receiving.md) · [Independent Return](earline-storybooking-phoenix/README.md) · [86-entry crosswalk](earline-storybooking-phoenix/crosswalk.md) · [Inventory](earline-storybooking-phoenix/inventory.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/return.json).

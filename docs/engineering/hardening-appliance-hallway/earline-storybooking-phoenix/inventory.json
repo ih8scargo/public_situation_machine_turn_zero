@@ -1,0 +1,2124 @@
+{
+  "executable": "09631407dfe3e0db846d43b404955eb1bb8ee70f",
+  "advancingExecutable": "7983de14a470a215cebf6231653cbc896609f39d",
+  "inheritedInventory": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/earline-toy-box-sweep/inventory.json",
+  "rows": [
+    {
+      "id": "landing",
+      "office": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L42",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-landing",
+      "historicOffice": "Inherited circular locality and mounted SIX frame.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "approach",
+      "gestureAndConsequence": "Regard the seated circle and its route to HERE. The finite mounted rim is still separate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L757",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3679"
+      ],
+      "refusalAndReturn": "Verify native selection, pan/zoom and exact Parent Return after a stale selected source.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "here",
+      "office": "THIS HERE APPROACHING LANDINGING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L43",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-here",
+      "historicOffice": "Mounted predecessor of the trial Framing.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "cross",
+      "gestureAndConsequence": "Elect the reliable HERE Square in the ordinary crossing. Retain the signed point and inverse on Return.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L505",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L710"
+      ],
+      "refusalAndReturn": "Swap the ordered corner or A/B source. Require wrong-source refusal and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "next",
+      "office": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L44",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-next",
+      "historicOffice": "Successor Framing with signed +UP and +OUT inheritance.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "toy",
+      "gestureAndConsequence": "Elect the prepared near receiver, then the separate Crossing. Mounted NEXT/Seat support remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex#L190",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1236",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs"
+      ],
+      "refusalAndReturn": "Refuse Crossing before the near Square, stale source and outside hit; Return to parent and same focus.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "ground",
+      "office": "Groundward Standing",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L45",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-ground",
+      "historicOffice": "Support and terrestrial correspondence. World Ground Y=0; ZERO (3,0,−2), F (3,0,−3).",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "origin",
+      "gestureAndConsequence": "Read the signed Groundward origin independently of World ZERO. Recover the existing Standing and File.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L591",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/same_material_source.ex"
+      ],
+      "refusalAndReturn": "Try wrong Holding, File or revision and verify the stored origin and receipt stay exact.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "seat",
+      "office": "THIS ONE TRAVERSALING SEAT",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L46",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-seat",
+      "historicOffice": "Groundward axle-to-Seat ONE, support patch and quarter-depth reference.",
+      "previousStanding": "wired-bounded",
+      "disposition": "unwired/partial",
+      "currentLocality": "seat",
+      "gestureAndConsequence": "Regard Seat, Pan and underside. The visible support model leaves actual load and seated contacts open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex#L102",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L263",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1691"
+      ],
+      "refusalAndReturn": "Change only the support reference and require a held result. Reverse the exact entrance pose.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cushion",
+      "office": "Seat Cushion",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L47",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cushion",
+      "historicOffice": "Seat interface, source-side apparatus. Seat-center sightline first hits Y=1.10 in retained optical scope.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "seat",
+      "gestureAndConsequence": "Read the prepared contact and Pan obstruction. The independent Cushion support and finite sealing remain open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex#L102",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L263",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1691"
+      ],
+      "refusalAndReturn": "Change only the support reference and require a held result. Reverse the exact entrance pose.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "bag",
+      "office": "Wind Bag",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L48",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-bag",
+      "historicOffice": "Gather available Stringing-Mentings. trial box (2.21,.56,−3.26)…(2.49,.90,−2.90), inlet (2.36,.76,−3.23), outlet (2.36,.82,−2.94).",
+      "previousStanding": "registered-unwired",
+      "disposition": "not yet evidenced",
+      "currentLocality": "limits",
+      "gestureAndConsequence": "Inspect the registered local volume. An ordinary inlet-to-outlet Stringing act remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1553"
+      ],
+      "refusalAndReturn": "Verify source identity and exact refusal in the current ordinary route before promoting the affordmenting.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "inkwell",
+      "office": "Inkwell",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L49",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-inkwell",
+      "historicOffice": "Source/readiness and Needle return locality. historic cb:inkwell box (2,1.15,−1.55)…(2.25,1.40,−1.30). Collar +X. Actual Cushion mount open.",
+      "previousStanding": "detached",
+      "disposition": "unwired/partial",
+      "currentLocality": "prepared",
+      "gestureAndConsequence": "Read the signed Needle source and mark preparation. The Inkwell-to-fitted Needle passage is still open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "needle",
+      "office": "THIS ONE QUILLING STITCHING NEEDLE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L50",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-needle",
+      "historicOffice": "Human's furnishing office. Inkwell and fitted needle transfer remain YELLOW.",
+      "previousStanding": "registered-unwired",
+      "disposition": "unwired/partial",
+      "currentLocality": "prepared",
+      "gestureAndConsequence": "Elect the authenticated authored ordinal and Cage face. Cancel or reload exactly. The signed finite issue remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cage",
+      "office": "CUBICAL Letter Cage",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L51",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cage",
+      "historicOffice": "Signed lower-monitor Projectioning, ordered carrier and receiving mouth.",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "prepared",
+      "gestureAndConsequence": "At NINTH, elect the ordered prepared Cage face from the current File. Leave through the Cage Return.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "unvan",
+      "office": "UN-VANISHING Point",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L52",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-unvan",
+      "historicOffice": "Engagement locality at TWO. trial bounds (2.5,1.45,−2.5)…(3.5,2.45,−1.5); +Z gauge.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Regard the named issuing boundary. Verify finite departure before using it as a material transition.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "yt_end",
+      "office": "Vanishing Point",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L53",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-yt_end",
+      "historicOffice": "Terminal YT line address for COB. Layering ZERO trial (7.5,4,−2) +X, actual YT terminal unappointed.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wall",
+      "gestureAndConsequence": "Read the signed endpoint and prepared Wall comparison. A Road endpoint does not supply the material exit.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3770"
+      ],
+      "refusalAndReturn": "Compare an inside center with a shifted edge miss and recover the exact pre-view source.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cup",
+      "office": "Rear Sounding Cup",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L54",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cup",
+      "historicOffice": "Retained four-sided purchase and bounded Cup displacement.",
+      "previousStanding": "registered-unwired",
+      "disposition": "not yet evidenced",
+      "currentLocality": "sound",
+      "gestureAndConsequence": "Regard the Sounding source. A working native Cup-to-audible coupling remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L205",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1776",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs#L78"
+      ],
+      "refusalAndReturn": "Exercise elected audio, visible status and mute/Return. Verify duplicate or stale callback has no consequence.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "sail",
+      "office": "Sail Cloth",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L55",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-sail",
+      "historicOffice": "Retained four-point readback and separate Cup deformation.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "seam",
+      "gestureAndConsequence": "Read the exposed prepared surface and its plane. Acquired plane support and loading are separate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/reciprocal_optics.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L331"
+      ],
+      "refusalAndReturn": "Fail swapped finite side/axis and stale revision. Preserve Eye, Light and both signed SEAM references.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "pedal",
+      "office": "RE-STEPPING Pedal",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L56",
+        "repositoryDate": "2026-11-28"
+      },
+      "currentAuthority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/db6335bdcfb81127133f8e066e0f85c6057f359b/docs/engineering/hardening-appliance-hallway/addenda/earline-pretend-pedal-retirement-projectioning-cross-2026-12-17.md",
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-pedal",
+      "historicOffice": "Inheritable foot support and deliberate election. Physical hinge remains YELLOW.",
+      "previousStanding": "partial",
+      "disposition": "intentionally retired",
+      "currentLocality": "pedal",
+      "gestureAndConsequence": "The separate PRETEND Pedal is withdrawn. Elect the appointed Projectioning Cross for its surviving office.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1183",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/db6335bdcfb81127133f8e066e0f85c6057f359b/docs/engineering/hardening-appliance-hallway/addenda/earline-pretend-pedal-retirement-projectioning-cross-2026-12-17.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs"
+      ],
+      "refusalAndReturn": "The old request must refuse. Verify the active camera before pointer input and preserve exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "rest",
+      "office": "THIS ONE FOOT-RESTINGING THING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L57",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-rest",
+      "historicOffice": "Opposed interchangeable supported foot office.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Regard the retained foot support reference. Actual loaded rest and clearance remain unqualified.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "button",
+      "office": "Protected RE-STEP button inscription",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L58",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-button",
+      "historicOffice": "Addressed command after eligibility. protected event/eligibility. No XYZ equivalence.",
+      "previousStanding": "registered-unwired",
+      "disposition": "unwired/partial",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Read current Footing refusal before the consequential RE-STEP. Retain the separately appointed button boundary.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "contraption",
+      "office": "THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L59",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-contraption",
+      "historicOffice": "Directed trial takes up the inherited signed Framing.",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Keep the historical contraption as evidence. An authorized operative resurrection is unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "ball",
+      "office": "Bug-Eyed Regarding Ball",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L60",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-ball",
+      "historicOffice": "Regard from the Crossing office. Mounted optical transfer remains YELLOW.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "aperture",
+      "gestureAndConsequence": "Elect, orbit or pan in the ordinary Bug-Eyed aperture, then restore the entering view.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3679",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1276",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1462"
+      ],
+      "refusalAndReturn": "Compare pan/zoom and Return with native state and receiver unchanged. Exercise keyboard, touch and pointer.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "unicycle",
+      "office": "Little Spooling Unicycle",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L61",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-unicycle",
+      "historicOffice": "Differentiated spool and RE-STOMP affordment. historical apparatus only, no native World mount.",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Keep the detached comparison available. An ordinary spooling act remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "bug",
+      "office": "Little ROUNDING Footings Lanterning Bug",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L62",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-bug",
+      "historicOffice": "Discloses appointed Footing passage. ONE default, reappoint TWO/THREE. No installed XYZ.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Elect the Footing comparison and read the named lights. Loaded stance and its Lanterning consequence remain held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cob",
+      "office": "THIS STEWARDLY CO-CAPTAIN COB",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L63",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cob",
+      "historicOffice": "FT/TF offices and preview receiving control.",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "docent",
+      "gestureAndConsequence": "Use the existing COB to select a signed Thing and Return from Docenting. The rest of the bodily support is separate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L157",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L273"
+      ],
+      "refusalAndReturn": "Demand visible contextual label/exact focus Return for the elected source rather than a new control tree.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "snail",
+      "office": "Snail House",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L64",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-snail",
+      "historicOffice": "Native coil and measured open trial mounted to three successive Framings.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "gauge",
+      "gestureAndConsequence": "Read the Snail/Coil comparison through the current section. Traction and mounted linkage remain held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cross",
+      "office": "Projection Cross",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L65",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cross",
+      "historicOffice": "Tuple Position 2, distinguishing across. R01 local; Flat center (3,2.4,−1), +X,+Y,+Z is functional screen comparison.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "cross",
+      "gestureAndConsequence": "Elect the distinct Projectioning Cross source and carry the inherited RE-STEP reference without advancing.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L505",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L710"
+      ],
+      "refusalAndReturn": "Swap the ordered corner or A/B source. Require wrong-source refusal and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "crossing",
+      "office": "Projectioning Crossing",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L66",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-crossing",
+      "historicOffice": "Tuple Position 3, En-Voluming. rear (3,.47,−3.06), normal −Z, distinct from Table THREE.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "cross",
+      "gestureAndConsequence": "Elect the four ordered approaches and reciprocal facing. Exact Return preserves the source.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L505",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L710"
+      ],
+      "refusalAndReturn": "Swap the ordered corner or A/B source. Require wrong-source refusal and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "glass",
+      "office": "Glass CUBICALS",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L67",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-glass",
+      "historicOffice": "Inspect the inherited Glass witness alongside the signed course.",
+      "previousStanding": "wired-bounded",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read the two finite Glass sources and signed sides. Contextual circuit labels still live in the Shell controls.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "seam",
+      "office": "SEAM",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L68",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-seam",
+      "historicOffice": "Ordered boundary and paired interface. S-HERE (3,1.63,−2.62) +Z; S-THERE (6,3.32,−2) axes +Z,+Y.",
+      "previousStanding": "wired-bounded",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read the named SEAM and both chart frames. A stock-bearing joint requires its own witness.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "flat",
+      "office": "Flat Presentationing",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L69",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-flat",
+      "historicOffice": "Readable independent source pane. Z=−1 center (3,2.4,−1), U+X,V+Y.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "prepared",
+      "gestureAndConsequence": "Read NINTH localities and ordered authored/civic comparison at signed Flat, then Return.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "up",
+      "office": "45° UP-relationing screen",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L70",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-up",
+      "historicOffice": "Adjoining resection toward Gallery. edge center (3,3.3,−1), U+X,V=(0,1,1)/√2,N=(0,−1,1)/√2.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "gauge",
+      "gestureAndConsequence": "Elect UP OVER from the Gauge controls and use the owned Return. Sensor and actual pressure remain held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "floor",
+      "office": "Gallery Floor",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L71",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-floor",
+      "historicOffice": "Retained Floor, Cage and Pan route comparators.",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "gallery",
+      "gestureAndConsequence": "Open Gallery, recover the surveyed Floor at the elected Door and Return to the prior view.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex#L64",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L791",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1362"
+      ],
+      "refusalAndReturn": "Elect an actual Door and compare wrong address, unconfirmed LOCK and exact return to the Gallery.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "longhouse",
+      "office": "LONGHOUSE Gallery",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L72",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-longhouse",
+      "historicOffice": "Retained receiver at its native height and signed operative level.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wall",
+      "gestureAndConsequence": "Read the prepared Longhouse Wall THROUGHBY and shifted miss. Actual issuing passage remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3770"
+      ],
+      "refusalAndReturn": "Compare an inside center with a shifted edge miss and recover the exact pre-view source.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "string",
+      "office": "String · Head and Tail",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L73",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-string",
+      "historicOffice": "Human-authored material standing through operationings. native ordered 25-letter source and independent material surveys.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "string",
+      "gestureAndConsequence": "Fashion and resume one current File-bound authorized draft with exact context and separate material confirmation.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L52",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1082",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L100"
+      ],
+      "refusalAndReturn": "Compare stale draft digest or File and exact editor/caret return. Mere Regard must create no TURN.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "open",
+      "office": "Held-open aperture",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L74",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-open",
+      "historicOffice": "Exclusive operative boundary distinguished from Near LOCK. square axle stock .12, mounted working clearance open.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "toy",
+      "gestureAndConsequence": "Take the prepared near Square and Crossing. A native opening-extent change still needs a reciprocal readout.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex#L190",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1236",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs"
+      ],
+      "refusalAndReturn": "Refuse Crossing before the near Square, stale source and outside hit; Return to parent and same focus.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "wedging",
+      "office": "Groundward WEDGINGS",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L75",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-wedging",
+      "historicOffice": "Selected whole support and boundary. A/B World stock. Independently R25.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read the staged 135-degree Seat office. Installed curved closure and signed finite interface remain held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "pitton",
+      "office": "PITTONING furnishings",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L76",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-pitton",
+      "historicOffice": "Supported purchase and later distinct String offices. native unit ZERO→Footing; Cup and two trial material points separate.",
+      "previousStanding": "wired-bounded",
+      "disposition": "unwired/partial",
+      "currentLocality": "origin",
+      "gestureAndConsequence": "Read the signed pivot and Groundward origin as distinct from material PINNING. Mounted purchase remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L591",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/same_material_source.ex"
+      ],
+      "refusalAndReturn": "Try wrong Holding, File or revision and verify the stored origin and receipt stay exact.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "ceiling",
+      "office": "Ceiling and prospective next entrance",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L77",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-ceiling",
+      "historicOffice": "Bounded upper-facing target and differentiated receiving office. Y=6 (3,6,−3); +45 comparison end (3,7.581139,−1.418861).",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "string",
+      "gestureAndConsequence": "Read the authorized ceiling prospect from the same authored draft. Separate local staged geometry and a transfer.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L52",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1082",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L100"
+      ],
+      "refusalAndReturn": "Compare stale draft digest or File and exact editor/caret return. Mere Regard must create no TURN.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "xt",
+      "office": "XT TO XT TUNNELING Regarding",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L78",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-xt",
+      "historicOffice": "Local ONE measure in retained extent. ZERO→Footing along −Z, one extent.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read the ordered tunnel leg and inverse. Expose it at the ordinary selected native Thing.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "yt",
+      "office": "Additional YT TOWARD YT",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L79",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-yt",
+      "historicOffice": "Prospective directed issue. JanusiteInheritance endpoint cursor, existing array empty.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read the separately signed return and nozzle legs. Ordinary context placement and finite stock remain open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "footings",
+      "office": "Little ROUNDING Footings",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L80",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-footings",
+      "historicOffice": "Eighth-TURN address and retained Framing mount.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Compare FROM WITHIN and ALONGSIDE WITH under exact Return. Qualify both support poses in one signed model.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "roundabout",
+      "office": "Fixed ROUNDABOUT Coiling",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L81",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-roundabout",
+      "historicOffice": "Continuously available Regarding structure. World center (3,0,−3); 145 native samples.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "gallery",
+      "gestureAndConsequence": "Elect the signed Roundabout, read ordered locations and Return to the entering view.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex#L64",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L791",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1362"
+      ],
+      "refusalAndReturn": "Elect an actual Door and compare wrong address, unconfirmed LOCK and exact return to the Gallery.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "roundline",
+      "office": "Emerging Continuity Line",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L82",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-roundline",
+      "historicOffice": "Successively furnished material relation. trial one-extent chords, tick 7 .071714 overrun.",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "card",
+      "gestureAndConsequence": "Across ten existing Segmentationings, read the one stored source identity and both chart inverses.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex#L109",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L686",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L96"
+      ],
+      "refusalAndReturn": "Read both signed charts at the same ordinal and test stale TURN, owner and receiver. Check native inverse.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "toy",
+      "office": "Toy Box of Affordmentings",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L83",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-toy",
+      "historicOffice": "Established opening and current accessible catalog.",
+      "previousStanding": "wired-bounded",
+      "disposition": "transformed",
+      "currentLocality": "toy",
+      "gestureAndConsequence": "Open Rail THREE Toy Box, take prepared purchases using the shared Aperture, and return to parent focus.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex#L190",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1236",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs"
+      ],
+      "refusalAndReturn": "Refuse Crossing before the near Square, stale source and outside hit; Return to parent and same focus.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "doll",
+      "office": "THIS ONE CO-SITUATIONING DOLL",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L84",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-doll",
+      "historicOffice": "Stitches through the Human's fashioning and Needle office. COB handles POOFING and securing.",
+      "previousStanding": "archive-reference",
+      "disposition": "unwired/partial",
+      "currentLocality": "prepared",
+      "gestureAndConsequence": "Read the distinct Toe/Stitching office in the signed material account. Ordinary completed stitch remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "stick",
+      "office": "THIS ONE PRETENDINGING STICK FOR POINTING THINGS OUT",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L85",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-stick",
+      "historicOffice": "Pointing labor through Square. native zeroeth trial includes finite segment and stages.",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "docent",
+      "gestureAndConsequence": "The historical pointing stick remains evidence. Recover a gesture only with a current adopted intent.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L157",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L273"
+      ],
+      "refusalAndReturn": "Demand visible contextual label/exact focus Return for the elected source rather than a new control tree.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "reg-square",
+      "office": "Square FOR Regarding",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L86",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-reg-square",
+      "historicOffice": "Carried HERE HERE, swept WEDGING and retained aperture.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "cross",
+      "gestureAndConsequence": "Elect and read a signed FOUR corner face, preserve its orientation, then restore the view.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L505",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L710"
+      ],
+      "refusalAndReturn": "Swap the ordered corner or A/B source. Require wrong-source refusal and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "pointing",
+      "office": "THIS ONE POINTINGABLE THING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L87",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-pointing",
+      "historicOffice": "Accomplished constitutional co-labor. zeroeth-cubical-v1 accomplishment chain.",
+      "previousStanding": "registered-unwired",
+      "disposition": "unwired/partial",
+      "currentLocality": "docent",
+      "gestureAndConsequence": "Regard COB's selected Thing and the signed Pointing-able source. Connect the appointed gesture to its local visible sign.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L157",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L273"
+      ],
+      "refusalAndReturn": "Demand visible contextual label/exact focus Return for the elected source rather than a new control tree.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "spindle",
+      "office": "Spindle and Track Rail Line",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L88",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-spindle",
+      "historicOffice": "Finite measured feed / holding substrate. zeroeth preview to six increments. Distinct from physical Pedal.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "card",
+      "gestureAndConsequence": "Follow the registered rail and ordinary Line. Rotating load and spindle transfer need their particular witness.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex#L109",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L686",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L96"
+      ],
+      "refusalAndReturn": "Read both signed charts at the same ordinal and test stale TURN, owner and receiver. Check native inverse.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "fountain",
+      "office": "Fountainhead / XT",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L89",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-fountain",
+      "historicOffice": "Material address along original track. zeroeth-cubical curved course.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wire",
+      "gestureAndConsequence": "Read upper XT TOWARD YT and the prepared nozzle at its signed locality. A common loaded cut remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "slate",
+      "office": "Slate",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L90",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-slate",
+      "historicOffice": "Material Projectioning through lower monitor. The keyboard is an input affordment.",
+      "previousStanding": "detached",
+      "disposition": "transformed",
+      "currentLocality": "string",
+      "gestureAndConsequence": "Use the one signed ordinary writer and round-trip the authored File. The prepared Slate hold is a different phase.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L52",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1082",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L100"
+      ],
+      "refusalAndReturn": "Compare stale draft digest or File and exact editor/caret return. Mere Regard must create no TURN.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "feather",
+      "office": "Feather Quilling pen",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L91",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-feather",
+      "historicOffice": "Situated Human Quilling affordment. no metric placement. Earlier failed and later situated use.",
+      "previousStanding": "detached",
+      "disposition": "not yet evidenced",
+      "currentLocality": "string",
+      "gestureAndConsequence": "Keep historical Feather Quilling separate from the one ordinary editor. An ordinary Feather gesture remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L52",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1082",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L100"
+      ],
+      "refusalAndReturn": "Compare stale draft digest or File and exact editor/caret return. Mere Regard must create no TURN.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "telephone",
+      "office": "COB’s old Telephone Box",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L92",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-telephone",
+      "historicOffice": "Inquiry and reply relation. no single installed housing. Rear/side route trials.",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "harbor",
+      "gestureAndConsequence": "Preserve the Telephone Box as source history while the ordinary Harbor provides a separately authenticated exchange.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex#L81",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1318",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L309"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "mouth",
+      "office": "Mouth Cup and Mouthpiece",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L93",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-mouth",
+      "historicOffice": "Terrestrial issuance branch. old Mouth YZ angle −12.34°, X offset .43. No capture.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "horn",
+      "gestureAndConsequence": "Elect the source-bound Horn/Column comparison. Prepared extent leaves Mouthpiece transfer and release held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L550",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex#L126",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L454"
+      ],
+      "refusalAndReturn": "Verify the exact signed election, consent and scope. Require quiet refusal/Return and no hidden material step.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "ear",
+      "office": "Ear Cup and inquiry-side PITTONING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L94",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-ear",
+      "historicOffice": "Receipt/inquiry-side witness. trial EAR-PITTON (3.56,1.69,−3.17) to EAR-CUP (3.36,1.64,−3.03).",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "sound",
+      "gestureAndConsequence": "The historical Ear Cup and coupling remain source evidence. Ordinary localization and coupling are unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L205",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1776",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs#L78"
+      ],
+      "refusalAndReturn": "Exercise elected audio, visible status and mute/Return. Verify duplicate or stale callback has no consequence.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "wheel",
+      "office": "Steering Wheel and RE-SOUND inscription",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L95",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-wheel",
+      "historicOffice": "Human Steering and separately appointed RE-SOUNDING. earlier hub (3,1.50,−2.48), housing proposal.",
+      "previousStanding": "registered-unwired",
+      "disposition": "unwired/partial",
+      "currentLocality": "horn",
+      "gestureAndConsequence": "Use the existing signed steering and Horn Regards; RE-SOUNDING release retains its gate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L550",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex#L126",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L454"
+      ],
+      "refusalAndReturn": "Verify the exact signed election, consent and scope. Require quiet refusal/Return and no hidden material step.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "membrane",
+      "office": "Correspondencing membrane exchange",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L96",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-membrane",
+      "historicOffice": "Differentiates availability, confirmation and transmission. prior placement proposals no installed unified manifest.",
+      "previousStanding": "registered-unwired",
+      "disposition": "unwired/partial",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Read the distinct Groundward and Slate material offices. A native through-membrane transfer is still held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "table",
+      "office": "RE-Surfacing Table",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L97",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-table",
+      "historicOffice": "Finite supported Ribbon, native bore and ONE-UP COB.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "room",
+      "gestureAndConsequence": "At elected ROOMING read the signed ordinary working Table, preserve the draft and restore the exact Regard.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L901",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1057"
+      ],
+      "refusalAndReturn": "Compare with wrong saved TWO/revision and preserve owner, prior TURN, File, selection and focus on Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "foot-time",
+      "office": "Piece of Time",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L98",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-foot-time",
+      "historicOffice": "Human hold, reclaim and relinquish. addressed state boundary, no XYZ.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "gauge",
+      "gestureAndConsequence": "Read the ordinary effective fixed step and its directed address; Gauge station arrival is a separate relation.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "pin",
+      "office": "PINNING / tail of the Tail",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L99",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-pin",
+      "historicOffice": "Machine securing operation. earlier first opens FROM UNDER. Later Tail witness distinct.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "origin",
+      "gestureAndConsequence": "Recover the signed ZEROTH origin and retained Tail source when furnished. Full two Holding ZERO realization remains open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L591",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/same_material_source.ex"
+      ],
+      "refusalAndReturn": "Try wrong Holding, File or revision and verify the stored origin and receipt stay exact.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "zip",
+      "office": "COB RE-ZIPPERING / PENDING UN-BUTTONING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L100",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-zip",
+      "historicOffice": "Verified terminal securing and conditional readiness. passage and source order, no unique installed endpoint.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Read the retained Tail or pending closure; UN-BUTTONING and completed material receipt remain separate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "tablecob",
+      "office": "COB on Snail House / alongside Sight",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L101",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-tablecob",
+      "historicOffice": "Located native independent operating view. native reciprocal clear centerline in tested scope.",
+      "previousStanding": "wired-bounded",
+      "disposition": "transformed",
+      "currentLocality": "seat",
+      "gestureAndConsequence": "Read the bodily COB and independent Eye at the signed Table comparison. Preserve their distinct source.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex#L102",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L263",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1691"
+      ],
+      "refusalAndReturn": "Change only the support reference and require a held result. Reverse the exact entrance pose.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "tc",
+      "office": "Terrestrial Computer / Real Pretend Terrestrial Computer",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L102",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-tc",
+      "historicOffice": "Human’s own apparatus versus prospective OVER ACROSS receiver. native Real-Pretend reservation. No equality to physical TC.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "filing",
+      "gestureAndConsequence": "Read the owner-scoped Groundward Folder and File through the existing authorized path.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/grounding.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1549"
+      ],
+      "refusalAndReturn": "Test stale metadata and foreign owner. Restore the same prior File, Pocket and draft.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "seatfix",
+      "office": "Little Square Chair / Traversaling Craft",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L103",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-seatfix",
+      "historicOffice": "Support of prospective TC and Human/Craft relation. historical furniture relations, World registration incomplete.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "seat",
+      "gestureAndConsequence": "Regard the seated support and chair comparison, preserving the prior viewpoint. Installed clearance remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex#L102",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L263",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1691"
+      ],
+      "refusalAndReturn": "Change only the support reference and require a held result. Reverse the exact entrance pose.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "ring",
+      "office": "PULL ring and Puffer bellows",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L104",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-ring",
+      "historicOffice": "Through the NINTH arrival activity. Preserve PULL, PUFFING and POOFING as distinct.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "toy",
+      "gestureAndConsequence": "Recover the first Pull/PUFFING meaning on its own signed initiation. Keep the historical bellows pose as comparison.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex#L190",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1236",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs"
+      ],
+      "refusalAndReturn": "Refuse Crossing before the near Square, stale source and outside hit; Return to parent and same focus.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "smallneedle",
+      "office": "THIS ONE LITTLE POCKET POOFING NEEDLE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L105",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-smallneedle",
+      "historicOffice": "Human operates THROUGH the COB. Keep the Doll's work distinct.",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "room",
+      "gestureAndConsequence": "Use the prepared native Pocketing POOF gesture/keyboard alternative at its signed sequence and return.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L901",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1057"
+      ],
+      "refusalAndReturn": "Compare with wrong saved TWO/revision and preserve owner, prior TURN, File, selection and focus on Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "shoe",
+      "office": "Three Traversaling Shoes / Rocking Horse rails",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L106",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-shoe",
+      "historicOffice": "COB’s situated purchase and support. no installed World coordinates.",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "foot",
+      "gestureAndConsequence": "Historical references survive. A separately appointed ordinary shoe/rail transfer remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "gate",
+      "office": "Gallery Door / T-H-E lock / Clasp",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L107",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-gate",
+      "historicOffice": "Secures a named passage with distinct local and cross-Ship roles. Door 1 center (4.34,.62,−3); Clasp distinct.",
+      "previousStanding": "wired-bounded",
+      "disposition": "transformed",
+      "currentLocality": "gallery",
+      "gestureAndConsequence": "Elect an actual Gallery Door and the guarded LOCK. Prepared viewing and confirmation have distinct effects.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex#L64",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L791",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1362"
+      ],
+      "refusalAndReturn": "Elect an actual Door and compare wrong address, unconfirmed LOCK and exact return to the Gallery.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "lever",
+      "office": "Leveraging / pivot trial",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L108",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-lever",
+      "historicOffice": "Geometry control whose appointments remain separate. center ray at old ZERO first contacts leverage Y=.056569.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "seat",
+      "gestureAndConsequence": "Read the bounded pivot trial and exact return. It supplies no mounted leverage.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex#L102",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L263",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1691"
+      ],
+      "refusalAndReturn": "Change only the support reference and require a held result. Reverse the exact entrance pose.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "doorfloor",
+      "office": "Door 1 radial Floor",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L109",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-doorfloor",
+      "historicOffice": "Native Groundward sector and support comparison. Y=−.32 radius 1.32…1.50.",
+      "previousStanding": "wired-bounded",
+      "disposition": "carried forward",
+      "currentLocality": "gallery",
+      "gestureAndConsequence": "Read the selected Door and its Floor with signed ancestry. Close to the exact prior Gallery view.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex#L64",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L791",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1362"
+      ],
+      "refusalAndReturn": "Elect an actual Door and compare wrong address, unconfirmed LOCK and exact return to the Gallery.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "floor7",
+      "office": "Floor of SEVEN",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L110",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-floor7",
+      "historicOffice": "Candidate membrane and material-availability section. prior plane Y=−.10. Other sectional addresses separately retained.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "harbor",
+      "gestureAndConsequence": "Read the prepared SEVENTH in its signed reception frame. Actual completed carrying remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex#L81",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1318",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L309"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "helmet",
+      "office": "Donut Helmet Thing / LOOKING-THROUGHING THROUGHING Glass",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L111",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-helmet",
+      "historicOffice": "Embodied Looking and charted front/back presentation. different frames from physical monitor/cage, installed measure open.",
+      "previousStanding": "archive-reference",
+      "disposition": "unwired/partial",
+      "currentLocality": "harbor",
+      "gestureAndConsequence": "Open the guarded reciprocal helmet preview and Return. Fitted optical aperture remains independent.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex#L81",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1318",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L309"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "gauge",
+      "office": "Oscillationing Airiness Gauge",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L112",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-gauge",
+      "historicOffice": "FOUR comparison, modulation/interpolationing. R35 role, geometry alone does not grant authority.",
+      "previousStanding": "wired-bounded",
+      "disposition": "unwired/partial",
+      "currentLocality": "gauge",
+      "gestureAndConsequence": "Use the guarded ordinary Gauge and read the signed forward/reverse tick. Station admission still needs the common map.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "wall",
+      "office": "RE-STEPPING Wall",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L113",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-wall",
+      "historicOffice": "Prior supported FOUR–FIVE push-off and PITON office. R62. Native and trial wall positions distinct.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wall",
+      "gestureAndConsequence": "Read center THROUGHBY and shifted finite refusal, and keep FIFTH TOWARD purchase separate.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3770"
+      ],
+      "refusalAndReturn": "Compare an inside center with a shifted edge miss and recover the exact pre-view source.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "janusite",
+      "office": "JANUSITE ribbonating substrationing infrastructioning",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L114",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-janusite",
+      "historicOffice": "Addressed substrate and material-provenance support. original Snail t and source transform are retained.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Read signed thickness/stock references and separate .01 offices. Actual sheet passage needs its own exact pose.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "surfacing",
+      "office": "THIS ONE SURFACING STAND STANDING TOWARD STAGING WITHIN THIS ONE SITUATIONING FROM HERE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L115",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-surfacing",
+      "historicOffice": "Ordinary authored staging and companion Consoling. physical coordinates nil in earlier registration.",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "wall",
+      "gestureAndConsequence": "Elect the prepared FIFTH purchase and signed return. Terminal contact and Toe are still held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/assets/js/at-rest-aperture.js#L3770"
+      ],
+      "refusalAndReturn": "Compare an inside center with a shifted edge miss and recover the exact pre-view source.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cabinettool",
+      "office": "Toy Box cabinet and retained tool availabilities",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/machine-atlas/second/inscriptionings.md",
+        "fragment": "L116",
+        "repositoryDate": "2026-11-28"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cabinettool",
+      "historicOffice": "Furnishes already-available tools and three differentiated source registers. cb:doll-source near (5.3,2.65,−1.15). Distinct mesh source.",
+      "previousStanding": "archive-reference",
+      "disposition": "transformed",
+      "currentLocality": "filing",
+      "gestureAndConsequence": "Continue through the existing Cabinet's authored Filing and repeat selection. Individual tools need their own adoption.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/grounding.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1549"
+      ],
+      "refusalAndReturn": "Test stale metadata and foreign owner. Restore the same prior File, Pocket and draft.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "voice",
+      "office": "THIS ONE VOICING BOXING THING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-voice",
+      "historicOffice": "Mouth, Neck, rear Cup and the Slate. Marks may issue through typed, voiced or Stage Apron input..",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "sound",
+      "gestureAndConsequence": "Use elected SOUNDING with a visible alternative. Independent Horn and actual RE-SOUNDING remain gated.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L205",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1776",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs#L78"
+      ],
+      "refusalAndReturn": "Exercise elected audio, visible status and mute/Return. Verify duplicate or stale callback has no consequence.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "tube",
+      "office": "Pocketing · the Tube",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-tube",
+      "historicOffice": "The same finite authored passaging volume through Crossing, Cage, Valve, RAIL and Table..",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "room",
+      "gestureAndConsequence": "Read Pocket/address through saved TWO and the approved aim. Finite passage remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L901",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1057"
+      ],
+      "refusalAndReturn": "Compare with wrong saved TWO/revision and preserve owner, prior TURN, File, selection and focus on Return.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "closure",
+      "office": "Closure and the interim Tail",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-closure",
+      "historicOffice": "XT TOWARD YT furnishes the reliable center line FROM which YT issues..",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "string",
+      "gestureAndConsequence": "Retain the interim Tail, draft provenance and exact cancellation. Completed material closure awaits the support/receipt.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L52",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1082",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L100"
+      ],
+      "refusalAndReturn": "Compare stale draft digest or File and exact editor/caret return. Mere Regard must create no TURN.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "line",
+      "office": "Appointed Stringing Line",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-line",
+      "historicOffice": "Issues FROM the inauguration bend in the Ray FOR Regarding, preserving Head and Tail..",
+      "previousStanding": "partial",
+      "disposition": "transformed",
+      "currentLocality": "card",
+      "gestureAndConsequence": "Regard the signed native Line through the current /02 and recover the same Line from A and B.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex#L109",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L686",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L96"
+      ],
+      "refusalAndReturn": "Read both signed charts at the same ordinal and test stale TURN, owner and receiver. Check native inverse.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "valve",
+      "office": "Groundward Selectioning Valve",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-valve",
+      "historicOffice": "Refusal, Human withholding and deliberate finite preview between Seat and Mixing Chamber..",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Read distinct HERE valve and bounded apertures. Acquired transfer across the valve remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "hook",
+      "office": "Hook and RE-SOUNDING",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-hook",
+      "historicOffice": "Retain the historical reserve, alongside hold and authorized release office..",
+      "previousStanding": "partial",
+      "disposition": "not yet evidenced",
+      "currentLocality": "sound",
+      "gestureAndConsequence": "Keep the named Hook/RE-SOUNDING record. Direct ordinary elected release remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L205",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1776",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs#L78"
+      ],
+      "refusalAndReturn": "Exercise elected audio, visible status and mute/Return. Verify duplicate or stale callback has no consequence.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "peri",
+      "office": "Plump Croissant Glass Pair",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-peri",
+      "historicOffice": "Read the invariant reference arc and particular COB excursion THROUGH the Square..",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "seam",
+      "gestureAndConsequence": "Keep the Croissant Glass comparison distinct from the qualified ordinary Glass. Live native operation is unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/reciprocal_optics.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L331"
+      ],
+      "refusalAndReturn": "Fail swapped finite side/axis and stale revision. Preserve Eye, Light and both signed SEAM references.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "hamster",
+      "office": "Hamster Wheel",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "giraffe/toykitassemblementing/mysterytoykit",
+        "fragment": "L157",
+        "repositoryDate": "2026-10-16"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-hamster",
+      "historicOffice": "Wheel Regarding goes UP. The independently fashioned helix turns through signed UP and OUT..",
+      "previousStanding": "partial",
+      "disposition": "unwired/partial",
+      "currentLocality": "gauge",
+      "gestureAndConsequence": "Read the detached Wheel/Arc and current ordinary effective tick as distinct. Mount and lawful station are open.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "airplane",
+      "office": "Little RE-ZIPPERING Airplane",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "giraffe/toykitassemblementing/mysterytoykit",
+        "fragment": "L157",
+        "repositoryDate": "2026-10-16"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-airplane",
+      "historicOffice": "Historical provision for the situated COB and qualified securing at the terminal..",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "heldStock",
+      "gestureAndConsequence": "Preserve the RE-ZIPPERING archive. An ordinary elected mechanical action remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L177",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25"
+      ],
+      "refusalAndReturn": "Compare ordered entry and exit against the whole finite stock, signed edge clearance and exact unchanged refusal.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "alcove",
+      "office": "THIS ONE SOME SUCH QUIET ALCOVE",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-alcove",
+      "historicOffice": "Inaugural FROM WITHIN and optional regarding of the COB at EIGHT, ZERO..",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "harbor",
+      "gestureAndConsequence": "Preserve the quiet Alcove intent and private Return. A separately appointed current locality remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex#L81",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1318",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L309"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    },
+    {
+      "id": "cartridge",
+      "office": "Situationing Cartridge",
+      "originalAuthority": {
+        "revision": "0c7ea82f9ac4413a1d29761fd0a0c8f8b7bd8935",
+        "file": "docs/architecture/inspectioning/one-working-machine/renewal.md",
+        "fragment": null,
+        "repositoryDate": "2026-11-30"
+      },
+      "historicLocality": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md#toy-cartridge",
+      "historicOffice": "SEVENTH furnishes particular DEFORMATIONING with invariant Looking THROUGHING THROUGHING Glass retained..",
+      "previousStanding": "archive-reference",
+      "disposition": "not yet evidenced",
+      "currentLocality": "filing",
+      "gestureAndConsequence": "Preserve historical Cartridge sources and the separate grant boundary. Mapping to an ordinary object remains unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/grounding.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1549"
+      ],
+      "refusalAndReturn": "Test stale metadata and foreign owner. Restore the same prior File, Pocket and draft.",
+      "evidenceScope": "Source reconciliation; independent executed controls are named in the Return."
+    }
+  ],
+  "additionalOffices": [
+    {
+      "id": "two-holding-zeroes",
+      "office": "Empty B-owned receiver and two Holding ZEROs",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Read the already-owned receiver in the absence of an A offer. Keep nil, zero occupancy and two signed ZERO offices distinct.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex#L81",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L1318",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L309"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "effective-oag-tick",
+      "office": "Ordinary effective OAG tick",
+      "disposition": "carried forward",
+      "gestureAndConsequence": "Read one authorized same-Holding fixed tick in either direction. A mapped arrival remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L332",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L929",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Challenge scrub/reset, zero travel, wrong phase/receiver and duplicate tick. Verify signed first hit only with the common finite map.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "aperture-account",
+      "office": "Reciprocal bounds OUT-Reading-Menting",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Read exact before/after bounds in A and B at the actual near Aperture. No ordinary geometry adjustment is currently evidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex#L65",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L612",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_shell.html.heex#L302"
+      ],
+      "refusalAndReturn": "Test wrong chart/source/revision, directed order and inverse. Compare local opening, signed distances and exact Return.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "card-undersides",
+      "office": "Twenty reciprocal facings and contextual undersides",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Keep existing ten-through-TEN Line and A/B returns. Add elected underside text only after Human composition.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/continuity_production.ex#L109",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L686",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L96"
+      ],
+      "refusalAndReturn": "Read both signed charts at the same ordinal and test stale TURN, owner and receiver. Check native inverse.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "score",
+      "office": "Signed pulse, frame score and percussion",
+      "disposition": "carried forward",
+      "gestureAndConsequence": "Use current elected SOUNDING and visible scope. The intended signed CR-109 fixture completed score save, replay and exact Return in the three layouts.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L205",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1776",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr117.mjs#L78"
+      ],
+      "refusalAndReturn": "Exercise elected audio, visible status and mute/Return. Verify duplicate or stale callback has no consequence.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "groundward-puffing",
+      "office": "Groundward PUFFING",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Retain the authored occurrence and prepared Monitor/Seat read. Signed finite extent remains held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L2184",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/test/browser/cr143.mjs#L389"
+      ],
+      "refusalAndReturn": "Elect the second equal glyph, mutate only its identity or face order, then verify exact return and reload.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "roller-feet",
+      "office": "Four Roller Feet",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Keep four distinct contact identities. Installed contact and loaded axle coupling remain unevidenced.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex#L25",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/footing_passage.ex#L74",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6cbb40f05660ed6104ca44142c3466ccdb0caf2f/docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/README.md"
+      ],
+      "refusalAndReturn": "Swap ordered stock or support and require refusal unless the identical signed pose retains both finite contacts.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "clipper",
+      "office": "Clipper source recovery",
+      "disposition": "not yet evidenced",
+      "gestureAndConsequence": "Recover an exact adopted source before naming any current tool as the Clipper.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L34",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1553"
+      ],
+      "refusalAndReturn": "Verify source identity and exact refusal in the current ordinary route before promoting the affordmenting.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "horn",
+      "office": "Horn consent and elected local Regard",
+      "disposition": "unwired/partial",
+      "gestureAndConsequence": "Read signed Horn geometry and consent in their own phases. Actual release and physical sound remain separately held.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex#L550",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex#L126",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/09631407dfe3e0db846d43b404955eb1bb8ee70f/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L454"
+      ],
+      "refusalAndReturn": "Verify the exact signed election, consent and scope. Require quiet refusal/Return and no hidden material step.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e94c60e6aa1248e2862cded66143d55a81608ad/docs/correspondencing/earline-storybooking-phoenix-affordmentings-reconciliation-2026-12-17.md",
+      "evidenceScope": "Supplemental or later-appointed office; source status unless separately witnessed in the Return."
+    },
+    {
+      "id": "owner-local-here",
+      "office": "Owner-local HERE and reciprocal finite opening",
+      "disposition": "carried forward",
+      "gestureAndConsequence": "Elect NINTH through each owner's saved TWO and native File. Read both Table rims with nil prospective value and zero occupancy. The receiving pair along HERE-to-TWO and actual Tail PINNING still require qualification.",
+      "currentSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7983de14a470a215cebf6231653cbc896609f39d/lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+      "ordinaryAccess": [
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7983de14a470a215cebf6231653cbc896609f39d/test/browser/gobbs_here_engaging.mjs",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/04406a0f52e1cf173f6f54aca9fb9ef6224040fa/docs/engineering/hardening-appliance-hallway/gobbs-here-engaging/README.md"
+      ],
+      "refusalAndReturn": "Use separate owner profiles, remove A for empty B, and refuse stale/foreign receipt or unauthorized stock.",
+      "authority": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c73805e4b47376aa1e4c942690bae4162fc42a4f/docs/correspondencing/gobbs-here-engaging-reciprocal-opening-constructioning-2026-12-17.md",
+      "evidenceScope": "Separate advancing executable. See the independent Return for executed and attributed scopes."
+    }
+  ]
+}
