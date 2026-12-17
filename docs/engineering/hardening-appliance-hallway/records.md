@@ -354,4 +354,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · FIRST XT through SECOND XT, File and Lanterning
 
-[Receiving Return](earline-first-second-xt/receiving.md) · [Interim Return](earline-first-second-xt/interim.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-first-second-xt/entry.json)
+[Receiving Return](earline-first-second-xt/receiving.md) · [Interim Return](earline-first-second-xt/interim.md) · [Independent Return](earline-first-second-xt/README.md) · [Verification](earline-first-second-xt/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-first-second-xt/entry.json)

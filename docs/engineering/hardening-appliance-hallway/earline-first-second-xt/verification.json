@@ -1,0 +1,799 @@
+{
+  "authority": {
+    "commit": "565f60b4a6798b83f80e850b72b20d90002ee7be",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-first-second-xt-file-projectioning-framing-lanterning-2026-12-17.md",
+    "sha256": "050575ae1df861084acbda8f9e17148fc5bd63eff1ebad6cd5ea573c0903448c"
+  },
+  "peerExecutable": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+  "invariants": {
+    "preflightDependencies": 139,
+    "inheritedLocalThroughEighteenth": "passed",
+    "scope": "Independent documentary round"
+  },
+  "nativeComputationalLineage": [
+    {
+      "turn": 1,
+      "opening": 1,
+      "predecessor": 0,
+      "prospect_following_tip": null,
+      "release": null,
+      "mounting": null,
+      "a": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "receiver_occasion": 7,
+        "receiver_corners": [
+          [
+            5.8944009200959036,
+            -0.3700000000000001,
+            1.004509843714831
+          ],
+          [
+            5.1023217121751125,
+            -0.3700000000000001,
+            -2.9162822354930897
+          ],
+          [
+            5.1023217121751125,
+            3.63,
+            -2.9162822354930897
+          ],
+          [
+            5.8944009200959036,
+            3.63,
+            1.004509843714831
+          ]
+        ],
+        "receiver_inverse": 0.0,
+        "fold": null
+      },
+      "b": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "zero_to_one": [
+          [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "receiver_occasion": 7,
+        "receiver_corners": [
+          [
+            8.894400920095904,
+            6.024509843714831,
+            0.77
+          ],
+          [
+            8.102321712175112,
+            2.10371776450691,
+            0.77
+          ],
+          [
+            8.102321712175112,
+            2.10371776450691,
+            -3.23
+          ],
+          [
+            8.894400920095904,
+            6.024509843714831,
+            -3.23
+          ]
+        ],
+        "receiver_inverse": 8.881784197001252e-16,
+        "fold": null
+      }
+    },
+    {
+      "turn": 2,
+      "opening": 1,
+      "predecessor": 1,
+      "prospect_following_tip": null,
+      "release": null,
+      "mounting": null,
+      "a": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "receiver_occasion": 9,
+        "receiver_corners": [
+          [
+            5.8944009200959036,
+            -0.3700000000000001,
+            1.004509843714831
+          ],
+          [
+            5.1023217121751125,
+            -0.3700000000000001,
+            -2.9162822354930897
+          ],
+          [
+            5.1023217121751125,
+            3.63,
+            -2.9162822354930897
+          ],
+          [
+            5.8944009200959036,
+            3.63,
+            1.004509843714831
+          ]
+        ],
+        "receiver_inverse": 0.0,
+        "fold": null
+      },
+      "b": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "zero_to_one": [
+          [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "receiver_occasion": 9,
+        "receiver_corners": [
+          [
+            8.894400920095904,
+            6.024509843714831,
+            0.77
+          ],
+          [
+            8.102321712175112,
+            2.10371776450691,
+            0.77
+          ],
+          [
+            8.102321712175112,
+            2.10371776450691,
+            -3.23
+          ],
+          [
+            8.894400920095904,
+            6.024509843714831,
+            -3.23
+          ]
+        ],
+        "receiver_inverse": 8.881784197001252e-16,
+        "fold": null
+      }
+    },
+    {
+      "turn": 2,
+      "opening": 2,
+      "predecessor": 1,
+      "prospect_following_tip": null,
+      "release": null,
+      "mounting": null,
+      "a": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "receiver_occasion": 9,
+        "receiver_corners": [
+          [
+            4.198419543505542,
+            -0.3700000000000001,
+            0.5640320215724752
+          ],
+          [
+            6.798303088765474,
+            -0.3700000000000001,
+            -2.475804413350734
+          ],
+          [
+            6.798303088765474,
+            3.63,
+            -2.475804413350734
+          ],
+          [
+            4.198419543505542,
+            3.63,
+            0.5640320215724752
+          ]
+        ],
+        "receiver_inverse": 0.0,
+        "fold": null
+      },
+      "b": {
+        "seat_occasion": 1,
+        "confirmation": 4,
+        "first_pocket": "rooming:pretend/01/pocketing/02",
+        "first_address": [
+          0.0,
+          0.0
+        ],
+        "first_xt": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "zero_to_one": [
+          [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "receiver_occasion": 9,
+        "receiver_corners": [
+          [
+            7.198419543505542,
+            5.584032021572475,
+            0.77
+          ],
+          [
+            9.798303088765474,
+            2.5441955866492654,
+            0.77
+          ],
+          [
+            9.798303088765474,
+            2.5441955866492654,
+            -3.23
+          ],
+          [
+            7.198419543505542,
+            5.584032021572475,
+            -3.23
+          ]
+        ],
+        "receiver_inverse": 2.220446049250313e-16,
+        "fold": null
+      }
+    }
+  ],
+  "finiteFootingControls": [
+    {
+      "neighbour": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "rooming:pretend/01/pocketing/02",
+        "translation_clear": false,
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/02",
+        "incoming_pocket": null,
+        "contact_interval": [
+          -0.15173362761035483,
+          0.04
+        ]
+      },
+      "relation": "within",
+      "receipt": null,
+      "selection": "first",
+      "bore_margins": [
+        0.06540667128785102,
+        0.015406671287851129
+      ],
+      "distinct_material_addresses": true,
+      "standing_inverse": 4.965068306494546e-16,
+      "incoming_inverse": 4.965068306494546e-16,
+      "premature_entry_refused": true
+    },
+    {
+      "neighbour": {
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "parent": "rooming:pretend/01/pocketing/02",
+        "translation_clear": false,
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/02",
+        "incoming_pocket": null,
+        "contact_interval": [
+          -0.15306870008210352,
+          0.04
+        ]
+      },
+      "relation": "within",
+      "receipt": null,
+      "selection": "second",
+      "bore_margins": [
+        0.06834310678575548,
+        0.008582058108821664
+      ],
+      "distinct_material_addresses": true,
+      "standing_inverse": 4.965068306494546e-16,
+      "incoming_inverse": 4.965068306494546e-16,
+      "premature_entry_refused": true
+    },
+    {
+      "neighbour": {
+        "offset": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "parent": null,
+        "translation_clear": true,
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/02",
+        "incoming_pocket": "rooming:pretend/01/pocketing/01",
+        "contact_interval": null
+      },
+      "relation": "alongside",
+      "receipt": null,
+      "selection": "first",
+      "bore_margins": [
+        0.06540667128785102,
+        0.015406671287851129
+      ],
+      "distinct_material_addresses": true,
+      "standing_inverse": 4.440892098500626e-16,
+      "incoming_inverse": 4.965068306494546e-16,
+      "premature_entry_refused": true
+    },
+    {
+      "neighbour": {
+        "offset": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "parent": null,
+        "translation_clear": true,
+        "installed_clear": null,
+        "standing_pocket": "rooming:pretend/01/pocketing/02",
+        "incoming_pocket": "rooming:pretend/01/pocketing/01",
+        "contact_interval": null
+      },
+      "relation": "alongside",
+      "receipt": null,
+      "selection": "second",
+      "bore_margins": [
+        0.06834310678575548,
+        0.008582058108821664
+      ],
+      "distinct_material_addresses": true,
+      "standing_inverse": 4.440892098500626e-16,
+      "incoming_inverse": 4.965068306494546e-16,
+      "premature_entry_refused": true
+    }
+  ],
+  "focusedMix": {
+    "seed": 878843,
+    "tests": 48,
+    "failures": 0,
+    "suites": [
+      "gobbs_first_xt",
+      "gobbs_retained_fifth",
+      "cr143_framing",
+      "authored_origin",
+      "rooming_fashion",
+      "authored_mark_addresses",
+      "at_rest_restep",
+      "resounding_readiness",
+      "reciprocal_registration",
+      "clasped_passage",
+      "head_tail_registration",
+      "projectioning_law",
+      "sensory_regarding",
+      "steering_account",
+      "observationing_harbor"
+    ]
+  },
+  "signedReadbackMix": {
+    "seed": 348302,
+    "tests": 10,
+    "failures": 0,
+    "scope": "Instrumented current FIRST XT and Whole Framing fixtures plus separately scoped Ribbon Section/Outing Projection tests"
+  },
+  "connected": {
+    "harborForeignReferenceRefused": true,
+    "harbor": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "screenA": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014534
+          ],
+          [
+            3.764896344844586,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.764896344844586,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014534
+          ]
+        ],
+        "screenB": [
+          [
+            7.556975552765377,
+            4.930252724989854,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            -3.23
+          ],
+          [
+            7.556975552765377,
+            4.930252724989854,
+            -3.23
+          ]
+        ],
+        "secondContact": null,
+        "heldLanterning": null,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "screenA": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014534
+          ],
+          [
+            3.764896344844586,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.764896344844586,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014534
+          ]
+        ],
+        "screenB": [
+          [
+            7.556975552765377,
+            4.930252724989854,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            -3.23
+          ],
+          [
+            7.556975552765377,
+            4.930252724989854,
+            -3.23
+          ]
+        ],
+        "secondContact": null,
+        "heldLanterning": null,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "screenA": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014534
+          ],
+          [
+            3.764896344844586,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.764896344844586,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014534
+          ]
+        ],
+        "screenB": [
+          [
+            7.556975552765377,
+            4.930252724989854,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            0.77
+          ],
+          [
+            6.764896344844586,
+            1.0094606457819335,
+            -3.23
+          ],
+          [
+            7.556975552765377,
+            4.930252724989854,
+            -3.23
+          ]
+        ],
+        "secondContact": null,
+        "heldLanterning": null,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2
+      }
+    ],
+    "harborDriver": "Initial local authentication timed out. Retry waited explicitly for the connected Groundward profile before Return.",
+    "pending": [
+      {
+        "input": "pointer",
+        "exactReload": true,
+        "exactReturn": true,
+        "pending": null
+      },
+      {
+        "input": "touch",
+        "exactReload": true,
+        "exactReturn": true,
+        "pending": null
+      },
+      {
+        "input": "keyboard",
+        "exactReload": true,
+        "pending": {
+          "turn": 0,
+          "mountedPin": null,
+          "elected": false
+        }
+      }
+    ]
+  },
+  "heldWiring": [
+    "Same-occurrence FIRST/SECOND XT fitted fold and physical support",
+    "Named FT/TF office and ordered signed axle-relative assembly binding for the exact File/TERM/TURN",
+    "Signed functional HALF/WEDGE interface and mounted Cage Stitch",
+    "Authorized release to Lanterning OUT-Reading-Menting linked to the signed File and Screen result"
+  ]
+}
