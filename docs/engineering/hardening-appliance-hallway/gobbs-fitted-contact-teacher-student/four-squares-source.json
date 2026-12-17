@@ -519,5 +519,728 @@
     "groundward": 0.0,
     "here_wedge_comparison": 0.0,
     "prospective_there": 0.0
+  },
+  "teacherStudentReplay": {
+    "executable": "51abed89797d29b45a6ab24a4a46f7d850db3222",
+    "sourceDriver": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84e015890d4187ec0aa6d8e3bffb51c844ae91a6/docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/README.md",
+    "roles": {
+      "teacher": {
+        "frame": "77f47e5021acaa37c586de912e548dde9d729b8a1861dd0b89f1539d6ec99d38",
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "authoredRevision": "b78f1b3bcdba95c9e6a8f86f6973cfece3db2ace9b2a22833243bff6d4561a14",
+        "authoredMark": {
+          "address": 1,
+          "cumulativeCount": 1,
+          "identity": "76de9a6be0cce3ebb2d898491fb8c5c9501f6da76f2a07aac02a3fb48a3838f2",
+          "mark": "O"
+        },
+        "turn": 0,
+        "nativeSourcePlanes": {
+          "real_here": {
+            "basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "corners": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -5.0
+              ],
+              [
+                1.0,
+                2.4,
+                -5.0
+              ]
+            ]
+          },
+          "seam_projection": {
+            "basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              3.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            "corners": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                -1.6,
+                -1.0
+              ],
+              [
+                1.0,
+                -1.6,
+                -1.0
+              ]
+            ]
+          },
+          "prospective_there": {
+            "basis": [
+              [
+                0.6332377902572627,
+                0.0,
+                -0.773957299203321
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.773957299203321,
+                0.0,
+                0.6332377902572627
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                4.231885735620983,
+                -0.3700000000000001,
+                0.5920284025175127
+              ],
+              [
+                6.764836896650033,
+                -0.3700000000000001,
+                -2.5038007942957714
+              ],
+              [
+                6.764836896650033,
+                3.63,
+                -2.5038007942957714
+              ],
+              [
+                4.231885735620983,
+                3.63,
+                0.5920284025175127
+              ]
+            ]
+          }
+        },
+        "ownSavedTWO": {
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "basis": [
+            [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ]
+          ],
+          "corners": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ],
+          "inverse_residual": 0.0
+        },
+        "pointerPerimeter": [
+          [
+            5.717356518251885,
+            0,
+            0.9430402395075528
+          ],
+          [
+            2.534941632722929,
+            0,
+            2.003845201350538
+          ],
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            5.717356518251885,
+            0,
+            0.9430402395075528
+          ]
+        ],
+        "pointerSamples": [
+          {
+            "input": [
+              0,
+              0
+            ],
+            "extent": 0.5,
+            "cob": [
+              2.534941632722929,
+              1.025,
+              2.003845201350538
+            ],
+            "tip": [
+              2.397606169307532,
+              1.025,
+              2.484614346043163
+            ]
+          },
+          {
+            "input": [
+              600,
+              0
+            ],
+            "extent": 0.5,
+            "cob": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "tip": [
+              5.899728125480729,
+              1.025,
+              1.4085943146446611
+            ]
+          },
+          {
+            "input": [
+              300,
+              300
+            ],
+            "extent": 0.5,
+            "cob": [
+              4.4189854362904715,
+              1.025,
+              1.3758306001613572
+            ],
+            "tip": [
+              4.577099319298891,
+              1.025,
+              1.8501722491866142
+            ]
+          },
+          {
+            "input": [
+              600,
+              600
+            ],
+            "extent": 0.5,
+            "cob": [
+              3.0,
+              1.025,
+              -3.0
+            ],
+            "tip": [
+              3.370307921010038,
+              1.025,
+              -3.3359643487592447
+            ]
+          },
+          {
+            "input": [
+              0,
+              600
+            ],
+            "extent": 0.5,
+            "cob": [
+              3.0,
+              1.025,
+              -3.0
+            ],
+            "tip": [
+              2.739160332288659,
+              1.025,
+              -3.4265708238361325
+            ]
+          }
+        ],
+        "outOfRangePointerRefused": true,
+        "prospectiveTailPin": {
+          "source": "room-ribbon:1",
+          "edge": [
+            [
+              2.94,
+              2.4,
+              -1.0
+            ],
+            [
+              3.06,
+              2.4,
+              -1.0
+            ]
+          ],
+          "groundward": {
+            "text": "THE PUBLIC SITUATION MACHINE’S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER’S POINTER TO THIS FILE.",
+            "source": "Grounding.ordinary_resources/6",
+            "material_pinning": "held"
+          },
+          "point": [
+            3,
+            2.4,
+            -1
+          ],
+          "actual_pinning": null
+        },
+        "loadedNeedle": null,
+        "exactOrdinaryReturn": true
+      },
+      "student": {
+        "frame": "d0dfe7929630cb2da278ee3ea3364234ea378f3d9386dca7803e2d63e6e9fd02",
+        "file": {
+          "id": "garden-log",
+          "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+          "source": "priv/grounding/garden-log.json"
+        },
+        "authoredRevision": "e08b600d384feca1e2540a67b9c9351ca6c950b446f6aba071c2562a766ae9c7",
+        "authoredMark": {
+          "address": 1,
+          "cumulativeCount": 1,
+          "identity": "a1c5cd7cce8a0310f167c4506673a767e7db0aa59cf609c58f2b6395da022bc4",
+          "mark": "I"
+        },
+        "turn": 0,
+        "nativeSourcePlanes": {
+          "real_here": {
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "corners": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                0.019999999999999574,
+                -2.0
+              ],
+              [
+                4.0,
+                0.019999999999999574,
+                -2.0
+              ]
+            ]
+          },
+          "seam_projection": {
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              6.0,
+              4.02,
+              0.0
+            ],
+            "corners": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                2.0
+              ],
+              [
+                4.0,
+                4.02,
+                2.0
+              ]
+            ]
+          },
+          "prospective_there": {
+            "basis": [
+              [
+                0.6332377902572626,
+                -0.773957299203321,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.773957299203321,
+                0.6332377902572626,
+                0.0
+              ]
+            ],
+            "extent": 4,
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "corners": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ]
+          }
+        },
+        "ownSavedTWO": {
+          "origin": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "basis": [
+            [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.773957299203321,
+              0.6332377902572626,
+              0.0
+            ]
+          ],
+          "corners": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ],
+          "inverse_residual": 0.0
+        },
+        "pointerPerimeter": [
+          [
+            8.717356518251885,
+            5.963040239507553,
+            0.3999999999999999
+          ],
+          [
+            5.534941632722929,
+            7.023845201350538,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            8.717356518251885,
+            5.963040239507553,
+            0.3999999999999999
+          ]
+        ],
+        "pointerSamples": [
+          {
+            "input": [
+              0,
+              0
+            ],
+            "extent": 0.5,
+            "cob": [
+              5.534941632722929,
+              7.023845201350538,
+              -0.625
+            ],
+            "tip": [
+              5.397606169307532,
+              7.504614346043162,
+              -0.625
+            ]
+          },
+          {
+            "input": [
+              600,
+              0
+            ],
+            "extent": 0.5,
+            "cob": [
+              8.717356518251885,
+              5.963040239507553,
+              -0.625
+            ],
+            "tip": [
+              8.899728125480728,
+              6.428594314644661,
+              -0.625
+            ]
+          },
+          {
+            "input": [
+              300,
+              300
+            ],
+            "extent": 0.5,
+            "cob": [
+              7.4189854362904715,
+              6.395830600161357,
+              -0.625
+            ],
+            "tip": [
+              7.577099319298891,
+              6.870172249186614,
+              -0.625
+            ]
+          },
+          {
+            "input": [
+              600,
+              600
+            ],
+            "extent": 0.5,
+            "cob": [
+              6.0,
+              2.0199999999999996,
+              -0.625
+            ],
+            "tip": [
+              6.370307921010038,
+              1.6840356512407548,
+              -0.625
+            ]
+          },
+          {
+            "input": [
+              0,
+              600
+            ],
+            "extent": 0.5,
+            "cob": [
+              6.0,
+              2.0199999999999996,
+              -0.625
+            ],
+            "tip": [
+              5.739160332288659,
+              1.593429176163867,
+              -0.625
+            ]
+          }
+        ],
+        "outOfRangePointerRefused": true,
+        "prospectiveTailPin": {
+          "source": "room-ribbon:1",
+          "edge": [
+            [
+              5.9399999999999995,
+              4.02,
+              -2.0
+            ],
+            [
+              6.0600000000000005,
+              4.02,
+              -2.0
+            ]
+          ],
+          "groundward": {
+            "text": "THE PUBLIC SITUATION MACHINE’S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER’S POINTER TO THIS FILE.",
+            "source": "Grounding.ordinary_resources/6",
+            "material_pinning": "held"
+          },
+          "point": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "actual_pinning": null
+        },
+        "loadedNeedle": null,
+        "exactOrdinaryReturn": true
+      }
+    },
+    "teacherOfferedMarks": [
+      1,
+      39
+    ],
+    "studentVolunteeredMarks": [
+      1,
+      20
+    ],
+    "teacherOffer": "Order C A B. A precedes B; C follows B.",
+    "studentOffer": "I placed A before B.",
+    "biDirectionalMetadataCheck": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    },
+    "physicalSection": null,
+    "joinedSupport": null,
+    "materialReceipt": null,
+    "studentTraversalThroughPassage": "held at first contact"
   }
 }
