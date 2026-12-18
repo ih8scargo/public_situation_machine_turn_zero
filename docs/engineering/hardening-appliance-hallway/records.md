@@ -459,3 +459,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Final SEAMs of the Machine AT REST · Receiving](earline-cob-roundabout/final-seams-receiving.md)
 
 - [Earline · Final SEAMs of the Machine AT REST · Independent Interim](earline-cob-roundabout/final-seams-independent.md)
+
+- [Earline · Final SEAMs · Independent Return on the appointed Gallery carrier](earline-cob-roundabout/final-seams-gallery-carrier.md)
