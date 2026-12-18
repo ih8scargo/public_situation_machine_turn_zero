@@ -1,0 +1,307 @@
+{
+  "entry": {
+    "commit": "c93863eeda26a49486ed8fbd99bc778f81882272",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/entry.json"
+  },
+  "candidate": "2d8ce57ee3b8335cf125483efcd360a0e0627175",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-archway-source-and-signed-atlas-proof"
+  },
+  "register": {
+    "commit": "2d8ce57ee3b8335cf125483efcd360a0e0627175",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-archways-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-bearinging-archways.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-bearinging-archways.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-registration.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Retain independently reserved Head and Tail and the two signed owner-local Archway receipts. Actual fitted receiving Tail remains contingent on its lawful elected occurrence."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent owner frames with right-handed basis and signed chart inverses are recovered. Directed half-turn and 135-degree comparison retain separate axes and the remaining mounts stand individually held."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The authoritative inventory and emergency storage and face restrictions carry through the differentiated nested framing."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Fixed centered SIX and typed NINTH endpoints retain independent scope. The straight mounted endpoints still require the elected signed tangent through the fixed center."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The centered SIX Return remains separate from the authored material, pulse, score and signed displacement."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Native lawful RE-STEP now derives Needle relinquishment from the current authenticated surface_open occurrence. COB completion and qualified signed Return retain their own evidence."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Card, NAV-STEP, saved event and material TURN retain separate authority and custody. Current peer B acquires a separate own-File TURN 1 while A stays fixed."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The exact Groundward/File trace survives, with actual matched signed PINNING required for retention."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent Stringing, Chaining, directed Road and allowed grant remain under distinct signed source records."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The one-unit Letter CUBICAL and finite material Cage issue are separate. The finite Needle refusal remains a measured adverse."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The current signed Road Point and UP/OUT, inverse and Motor ordinal are wired. The elected station and signed receiver join remain held."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Retained same-TURN Side–Side and signed Folder chain still require the actual registered elected station and receiver."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The COB and Machine Piece keep their appointed geometry, separate from PRETEND drive response."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Preserve selected finite issuing Cage, O1 support adverse and actual FT/TF downstream WIDTH and receiver proof."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Prepared J06 is before selected interval with no common forward Light. Actual seated B eligibility retains required finite registered evidence."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Owner-local Road-to-Gauge arrival remains required. Particular PRETEND effort stays purposeful unelected and does not replace required registration."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing acquisition writer and authenticated relinquishment stay in their original path with single-use and exact Return."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "A and B each retain owned Camera, signed preparations and grant custody. Alternative lawful Door needs a prepared signed receiver and same occurrence; no Door ordinal identity is imposed."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "The actual 26-to-25 ordered physical Bar correspondence and supported finite opened N18/M19 remain required. Keep staged Bar four extent and closed controls."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The carried center-axis comparison and NINTH reference normal require supported elected pose and same-Letter forward occurrence before actual release."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Canonical Archways and native ZEROETH and FOUR are differentiated. The owning charts and signed local ordered references invert. Fitted mount and actual course remain to qualify."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Projected TWO is mediated through the owner’s seated NINTH. The separate physical passage at VII still needs actual finite fit."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Literal NEAR and pooled comparisons remain distinct; paired-forward control stands while elected Eye/Light measurements retain finite adverse."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Structural FIFTH, prepared signed Table and distinct 1.5-u halves recheck. Behind-origin structural incidence carries no fitted purchase."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "23 exact candidate native and 8 JavaScript checks passed. Recomputed signed owner-local plate, 1.5 and 1.728035085 u, Bearing ONE, prepared rearward FIFTH and J06 adverse. Resolved 50 cited producer paths, 12 groups and 61 field appearances to actual scope or policy names. Validated Atlas plate and register.",
+      "evidence": {
+        "commit": "2d8ce57ee3b8335cf125483efcd360a0e0627175",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-bearinging-archways.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Gobbs and Earline current connected ordinary results read at the exact candidate. No separate new connected fitted reciprocal acceptance or mounted AT REST closure was exercised in this Bill round."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable hosted readback and pointer follow the seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Reconciled both historical Archway and source Workshop records and Earline exact candidate adverse and acquisition controls, including its compensated landscape sign-in retry.",
+      "evidence": {
+        "commit": "2d8ce57ee3b8335cf125483efcd360a0e0627175",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-bearinging-archways.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed Entry passed preflight. Matching receipt and range follow the seal.",
+      "evidence": {
+        "commit": "c93863eeda26a49486ed8fbd99bc778f81882272",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
