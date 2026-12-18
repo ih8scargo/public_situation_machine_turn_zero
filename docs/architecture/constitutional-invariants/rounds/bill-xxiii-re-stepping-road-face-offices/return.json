@@ -1,0 +1,297 @@
+{
+  "entry": {
+    "commit": "e6d2e1a5deef105415185d86773ea5a0c024744c",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-re-stepping-road-face-offices/entry.json"
+  },
+  "candidate": "f79a8f3b0aff00d5d33d494dea645b324a4d926d",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-signed-source-registration"
+  },
+  "register": {
+    "commit": "f79a8f3b0aff00d5d33d494dea645b324a4d926d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-re-stepping-road-face-offices/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/camera-monitor-incidence.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "The existing PINNING and matched preceding terminal are preserved. The signed elected Road/OAG retention join remains open."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Both ordered directions retain their existing signed chart and owner-local scope."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The exact recovered EIGHT census and named offices retain their scope. The Human superseded the discretionary all-face expansion."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The inherited SIX containment and centered SIX Return retain their resolved geometry."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The appointed ordered hip/sacral source carries into the intervening FOUR and FIVE."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The exact A computational Collar reference carries. The authorized B finite purchase interface remains due."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The separate Crossing and signed A TURN succession are recovered through the existing source record."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two Standing surfaces retain independent local authority and scope."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The recovered whole computational RE-STEP carries the appointed extent."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "All new actual qualified or consequential RE-STEP remains held. A’s inherited computational witness and B’s prepared witness are separately scoped."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Retain ordered TURNs, phases and separate originating and receiver revisions."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The Grounding source and named EN-Furnishing folder are recovered. Their same-occasion OAG/PINNING re-reference join is open."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Returned Road material retains its distinct function, and authored source and receipt remain on the authorized records."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The emergency Human authority narrows the existing Entry and the adopted source work is documented at its exact revision and digest."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The native CUBICAL census, material Cage and optical Crossing retain distinct offices."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "UP BY and OUT BY are differentiated. Each requires its own elected signed station registration."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "A’s retained computational SEVENTH is recovered. B’s prospective source-bound ordered transfer remains due."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Machine Piece support and phase-specific Needle/Cushion qualifications remain source-bound."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Finite Cage material issuance and elected Projectioning WIDTH retain distinct unresolved registrations."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The existing signed Ray and Light readers are recovered. Their actual chosen crossing and related width remain open."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The exact station arrival and source-bound inverse remain open. The recorded effective Road tick retains its refusal."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The genuine computational whole election retains exact scope and the ordinary and borrowed sibling refusals."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "The prepared B-local forward and reverse pair verifies its arithmetic. The B-owned signed contact and operative reading remain due."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Checked A’s recorded successive terminals, reciprocal corners and whole-election sibling controls, validated B’s prepared forward and reverse arithmetic, and recomputed signed world projections of the existing OAG ticks. Verified two register edits and eight additions.",
+      "evidence": {
+        "commit": "f79a8f3b0aff00d5d33d494dea645b324a4d926d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "This continuation reads source and published witnesses. No fresh executable or browser course ran."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable public artifact, index and issue pointer are read independently after the local receipt and range."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read the exact CR-143 and independent B preparation. These historical witnesses retain separate scope.",
+      "evidence": {
+        "commit": "f79a8f3b0aff00d5d33d494dea645b324a4d926d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed. The Human correction superseded the discretionary atlas expansion in the declared scope. Receipt and range are checked after seal.",
+      "evidence": {
+        "commit": "e6d2e1a5deef105415185d86773ea5a0c024744c",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-re-stepping-road-face-offices/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
