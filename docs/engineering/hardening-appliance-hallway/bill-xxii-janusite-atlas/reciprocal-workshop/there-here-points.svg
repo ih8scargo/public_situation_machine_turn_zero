@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="9282pt" viewBox="0 0 950.4 9282" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="9667pt" viewBox="0 0 950.4 9667" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -3672,5 +3672,36 @@ L 689.370728 969.743158
   <text x="25" y="41" font-size="25" font-weight="700" fill="#17323e">Common forward Light and the receiving face</text>
   <text x="28" y="64" font-size="13" fill="#17323e">Bill Green XXIV · native seal 96100a1a · elected /01 · AT REST YELLOW</text>
   <rect x="25" y="87" width="411" height="324" rx="8" fill="#fff" stroke="#a6b7c0"/><text x="40" y="114" fill="#17323e" font-size="16">Same Light launch · U / inward N</text><polyline points="114.500,356.000 348.500,356.000" fill="none" stroke="#557080" stroke-width="1" stroke-dasharray="4 4"/><polyline points="179.240,356.000 244.760,356.000" fill="none" stroke="#175b76" stroke-width="4" stroke-dasharray=""/><polyline points="332.737,182.657 212.000,284.658 127.553,356.000" fill="none" stroke="#ab3f47" stroke-width="2.4" stroke-dasharray=""/><polyline points="332.737,182.657 261.691,284.658 212.000,356.000" fill="none" stroke="#166045" stroke-width="2.4" stroke-dasharray=""/><circle cx="332.737" cy="182.657" r="4" fill="#17323e"/><circle cx="312.816" cy="199.487" r="4" fill="#876327"/><circle cx="212.000" cy="284.658" r="4" fill="#ab3f47"/><circle cx="261.691" cy="284.658" r="4" fill="#166045"/><circle cx="127.553" cy="356.000" r="4" fill="#ab3f47"/><circle cx="212.000" cy="356.000" r="4" fill="#175b76"/><text x="336" y="185" fill="#17323e" font-size="11">Filed launch</text><text x="73" y="193" fill="#876327" font-size="11">Monitor envelope at t=.165</text><text x="79" y="277" fill="#ab3f47" font-size="11">Aimed shared midpoint</text><text x="273" y="271" fill="#166045" font-size="11">Off-line Door aim</text><text x="66" y="377" fill="#ab3f47" font-size="11">Door miss</text><text x="193" y="377" fill="#175b76" font-size="11">Opening</text><text x="43" y="397" fill="#557080" font-size="10">The aimed cuts are geometric controls. The retained Light misses.</text><rect x="455" y="87" width="470" height="324" rx="8" fill="#fff" stroke="#a6b7c0"/><text x="470" y="114" fill="#17323e" font-size="16">Saved TWO · shared line and finite Door preimage</text><polyline points="548.000,322.000 740.000,322.000 740.000,150.000 548.000,150.000 548.000,322.000" fill="none" stroke="#175b76" stroke-width="2" stroke-dasharray=""/><polyline points="644.000,322.000 644.000,150.000" fill="none" stroke="#ab3f47" stroke-width="2.8" stroke-dasharray=""/><rect x="662.72" y="189.98" width="23.73" height="51.87" fill="#d9eee3" stroke="#166045" stroke-width="2"/><circle cx="644.000" cy="236.000" r="4" fill="#ab3f47"/><circle cx="674.579" cy="215.913" r="4" fill="#166045"/><text x="476" y="176" fill="#ab3f47" font-size="11">Shared four-unit line</text><text x="754" y="190" fill="#166045" font-size="11">Door preimage</text><text x="754" y="215" fill="#166045" font-size="11">U=.389927… .884211</text><text x="754" y="240" fill="#ab3f47" font-size="11">Shared line U=0</text><text x="476" y="371" fill="#557080" font-size="11">Changing height on the shared line leaves the same lateral miss.</text><text x="476" y="393" fill="#17323e" font-size="11">Different addresses give the shared-line and Door positives.</text><rect x="25" y="428" width="900" height="108" rx="8" fill="#fff" stroke="#a6b7c0"/><text x="40" y="455" fill="#17323e" font-size="16">Load-bearing support · filed geometry</text><text x="42" y="480" fill="#557080" font-size="12">Door: .84-u lower edge. Prepared common interface: zero area.</text><text x="42" y="507" fill="#557080" font-size="12">Collar: .0464 u² geometric span. Nearest named stock bound: Monitor, 2.764880 u away.</text>
+ </g>
+ <g id="supported-face-relay" role="img" aria-labelledby="supported-face-relay-title" font-family="DejaVu Sans, sans-serif" fill="#17323e" transform="translate(0,9282)">
+  <title id="supported-face-relay-title">Existing NINTH support and signed /01 return directions</title>
+  <rect width="950.4" height="385" fill="#f0f5f6"/>
+  <text x="26" y="41" font-size="25" font-weight="700">Existing support and the elected /01 relay</text>
+  <text x="27" y="65" font-size="13">Bill Green XXIV · exact native seal 96100a1a · AT REST YELLOW</text>
+  <g font-size="13">
+   <rect x="27" y="84" width="420" height="267" rx="8" fill="white" stroke="#a6b7c0"/>
+   <rect x="465" y="84" width="458" height="267" rx="8" fill="white" stroke="#a6b7c0"/>
+   <text x="43" y="112" font-size="16" font-weight="700">Filed NINTH presentationing support</text>
+   <text x="481" y="112" font-size="16" font-weight="700">Opening and the shared line · inward N</text>
+   <rect x="88" y="149" width="153" height="67" fill="#dbeaf0" stroke="#175b76"/>
+   <rect x="88" y="216" width="317" height="21" fill="#eee4cd" stroke="#82602a"/>
+   <path d="M88 216 H241" stroke="#166144" stroke-width="4"/>
+   <text x="103" y="180">Plate · 1.70 u</text>
+   <text x="253" y="231">Sill</text>
+   <text x="52" y="267">Y=3.54 · contact 1.70 × .02 = .034 u²</text>
+   <text x="52" y="291">Plate lies 3.460172…4.788564 u inboard of /01.</text>
+   <text x="52" y="319">Source office: grounded NINTH presentationing.</text>
+   <path d="M553 139 V237" stroke="#175b76" stroke-width="3"/>
+   <path d="M852 155 H553" stroke="#a84648" stroke-width="3"/>
+   <path d="M563 151 L553 155 L563 159" fill="none" stroke="#a84648" stroke-width="2"/>
+   <path d="M553 215 H676" stroke="#166144" stroke-width="3"/>
+   <path d="M666 211 L676 215 L666 219" fill="none" stroke="#166144" stroke-width="2"/>
+   <circle cx="676" cy="215" r="4" fill="#166144"/>
+   <text x="617" y="145" fill="#a84648">Launch → Door · −3.333524 u</text>
+   <text x="687" y="219" fill="#166144">Shared line · +1.371965</text>
+   <text x="484" y="257">Door N=0</text>
+   <text x="481" y="287">The inward segment clears the six filed stock boxes.</text>
+   <text x="481" y="312">A lawful exterior return or boundary handoff remains open.</text>
+  </g>
  </g>
 </svg>

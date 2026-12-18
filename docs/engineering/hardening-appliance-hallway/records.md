@@ -652,3 +652,7 @@ The Return verifies B’s independent saved frame and exact connected Hailing Re
 ### Bill Green XXIV · Load-bearing receiving face and common forward Light
 
 The signed Atlas records the elected /01 Door preimage in saved TWO, the disjoint shared line and the separately positive aimed comparisons. It also distinguishes the surveyed lower edge, the zero-area common interface and the separated trial collar. Favorable PRETEND Pocketings OVER ACROSS stand. [Return](bill-xxii-janusite-atlas/bill-xxiv-receiving-face-light.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#receiving-face-light) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-receiving-face-light/return.json)
+
+### Bill Green XXIV · Existing supported face and Light relay at the elected /01
+
+The signed Atlas locates the NINTH plate’s modeled sill contact and distinguishes the registered Glass and historical side-fold from the /01 return in the elected Opening chart. [Return](bill-xxii-janusite-atlas/bill-xxiv-supported-face-relay.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#supported-face-relay) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-supported-face-relay/return.json)
