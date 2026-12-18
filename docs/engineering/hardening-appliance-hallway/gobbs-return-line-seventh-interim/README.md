@@ -1,0 +1,5 @@
+# Gobbs · STEADY PLUS STEADY, Return Line and SEVENTH · Interim Receiving Return
+
+Gobbs receives READYING-MENTING FOR ALONGSIDE WITH Situationing and the two OVER ACROSS offices. The independent B AT REST inventory and the differentiated incoming Framing are sealed. The inquiry will start in B’s own HERE, compare the own-Table local read and the reciprocally addressed Regard, and trace the existing Return Line and SEVENTH sources with separate voluntary receipt. The fixed Medium Case and both finite SEAM misses carry. CR-002 carries at `b5aa1f53d850af81bffd0a02d6ff125e55dfde6a`. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e27e9817786f7f5f49190096f1f3cb5ba89947b9/docs/correspondencing/conjoint-steady-plus-steady-two-over-across-return-line-seventh-2026-12-18.md) · [B AT REST inventory](../gobbs-b-at-rest-files-final/README.md) · [Incoming Framing](../gobbs-incoming-framing-final/README.md)
+
+Outside-Floor remains **FOR PRETENDING**. **AT REST YELLOW. Human Furnishing suspended.**

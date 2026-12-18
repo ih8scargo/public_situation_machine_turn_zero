@@ -734,3 +734,7 @@ Gobbs receives the directed investigation of independent receiving Framing and t
 ### Gobbs · Incoming Correspondencing and differentiated Framing · Final Return
 
 The existing recipient-local addressed Frame distinguishes informational offers, with separate same-Holding signed orientation and finite incoming material controls. [Final Return](gobbs-incoming-framing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-incoming-framing-final/return.json)
+
+### Gobbs · STEADY PLUS STEADY, Return Line and SEVENTH · Interim Receiving
+
+The two OVER ACROSS offices and the native Return Line inquiry carry from independent B Standing. [Interim Return](gobbs-return-line-seventh-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-seventh-interim/return.json)
