@@ -1,0 +1,610 @@
+{
+  "entry": {
+    "commit": "2089d8f6d0526c7aa9978d7458cb276ff220485e",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json"
+  },
+  "candidate": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/interim.md",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "2c24e4999658b737512554cf8f659092d4deae6e",
+    "profile": "Earline documentary witness of verified exact Gobbs 33f898dc and Bill\u2019s Plates 09\u201311, with published successor inspection in scope"
+  },
+  "register": {
+    "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The canonical directed A/B office normals and opposing winding were witnessed. The opposite successor summary fields are documented."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Whole PRETEND and ordinary sibling, signed File identity, scoped native reversals and denied acquisition preserve their original evidence."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The Machine Piece is the authorized support. Its exact mounted reception and consumed material are held in these readback fixtures."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Both lawful Footing placements preserve their own scope. The whole native fixture is authenticated in its retained tunnel, and relation-specific mounted transfer is still due."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Independent Inspectioning preserves the existing authority, source, phase and consequence."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read back both published Hallway checkpoints and role issue #37 pointers.",
+      "evidence": {
+        "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact Machine Piece incidence and held loaded support, both lawful prepared Footings and historical distinct TERMs/parent scopes, directed boundary and genuine whole election separate from ordinary sibling, revised HERE HERE and scope refusal.",
+      "evidence": {
+        "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Fresh exact 693-case suite with zero failures and one skip, seven direct companion cases, historical pair and inherited local Invariants through Eighteenth.",
+      "evidence": {
+        "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "HERE HERE three FROM readings, separately elected TOWARD, exact Return, protected File, all twelve Footing comparisons and independent ordinary 39/20 on the exact peer executable.",
+      "evidence": {
+        "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact Bill Atlas, existing lineage and archive geometry retained. Other Office work and measured adverse scope remain separate.",
+      "evidence": {
+        "commit": "c7e3f32a992a0cf8e21559afce9968fe0a23645d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended",
+    "The Machine Piece is appointed support. Loaded, mounted, actual material and consequence require their own lawful evidence.",
+    "No public capture, persistence, integration, deployment, release or Human acceptance"
+  ]
+}
