@@ -1,0 +1,1014 @@
+{
+  "arithmetic": {
+    "source": "d9e483157e0600b0c3f9a4cce482adc8049966e9",
+    "voiceA": [
+      3,
+      1.568,
+      -2.9570000000000003
+    ],
+    "voiceB": [
+      6,
+      2.0629999999999993,
+      -1.1680000000000001
+    ],
+    "seamA": [
+      3,
+      2.4,
+      -1
+    ],
+    "seamB": [
+      6,
+      4.02,
+      -2.0
+    ],
+    "forwardA": [
+      0,
+      0.8319999999999999,
+      1.9570000000000003
+    ],
+    "forwardB": [
+      0,
+      1.9570000000000003,
+      -0.8319999999999999
+    ],
+    "reverseA": [
+      0,
+      -0.8319999999999999,
+      -1.9570000000000003
+    ],
+    "reverseB": [
+      0,
+      -1.9570000000000003,
+      0.8319999999999999
+    ],
+    "upBy": 0.8319999999999999,
+    "nativeOutBy": 1.9721208127292815,
+    "chosenPerpendicular": 0.7954951288348663,
+    "nativeCrossAxisDot": 0.0,
+    "chord": 2.12651663525118,
+    "one": 1.4142135623730951,
+    "two": 2.8284271247461903,
+    "midpoint": 2.121320343559643,
+    "differenceFromOne": 0.712303072878085,
+    "lengthRemainder": 0.005196291691537347,
+    "componentRemainder": 0.08838834764831871,
+    "equalLegResidualA": [
+      0,
+      -0.16800000000000015,
+      0.9570000000000003
+    ],
+    "equalLegResidualNorm": 0.9716341904235362,
+    "sampleCount": 34,
+    "sourceDeveloped": 2.4999999999999996,
+    "interpolation": {
+      "segment": 14,
+      "endpointsA": [
+        [
+          3,
+          1.5084287647460777,
+          -1.5358835255704035
+        ],
+        [
+          3,
+          1.4510691634216148,
+          -1.602545359767819
+        ]
+      ],
+      "fraction": 0.12728187247881467,
+      "developed": 1.0665062920871646,
+      "pointA": [
+        3.0,
+        1.5011279272848617,
+        -1.5443683686499228
+      ],
+      "pointB": [
+        6.0,
+        3.475631631350077,
+        -1.1011279272848618
+      ],
+      "chord": 1.4142135623730951,
+      "chordB": 1.4142135623730954
+    },
+    "quarterCount": 33,
+    "quarterDeveloped": 2.814167404176404,
+    "quarterInterpolation": {
+      "segment": 12,
+      "endpointsA": [
+        [
+          3,
+          1.5084287647460777,
+          -1.5358835255704035
+        ],
+        [
+          3,
+          1.4510691634216148,
+          -1.602545359767819
+        ]
+      ],
+      "fraction": 0.12728187247881467,
+      "developed": 1.0665062920871646,
+      "pointA": [
+        3.0,
+        1.5011279272848617,
+        -1.5443683686499228
+      ],
+      "pointB": [
+        6.0,
+        3.475631631350077,
+        -1.1011279272848618
+      ],
+      "chord": 1.4142135623730951,
+      "chordB": 1.4142135623730954
+    },
+    "straightTransverseSeamMinimum": 2.12651663525118,
+    "reflectedPerpendicular": -0.7954951288348663
+  },
+  "native": {
+    "helical": {
+      "first": {
+        "index": 0,
+        "degrees": 0,
+        "ordinal": 0,
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "point": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "ray": [
+          0.4954273889074922,
+          -0.868649355217803,
+          -1.466759717853386e-16
+        ],
+        "sample": 96
+      },
+      "binding": null,
+      "terminal": {
+        "index": 16,
+        "degrees": 720,
+        "ordinal": 0,
+        "basis": [
+          [
+            1.0,
+            0,
+            -2.4492935982947064e-16
+          ],
+          [
+            -2.435621963539652e-16,
+            0.10551104075352305,
+            -0.9944181315116437
+          ],
+          [
+            2.5842751666701588e-17,
+            0.9944181315116437,
+            0.10551104075352305
+          ]
+        ],
+        "point": [
+          4.5,
+          1,
+          -2.9999999999999996
+        ],
+        "ray": [
+          0.9219821056073614,
+          -0.3872324843550917,
+          2.729615365167134e-16
+        ],
+        "sample": 96
+      },
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "station_step": {
+        "up": [
+          0.0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      }
+    },
+    "refusal": {
+      "duplicate": "The same Letter refuses a duplicate roll.",
+      "held": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+      "wrong_receiver": "The Horn refuses the wrong receiving locality."
+    },
+    "crossing": {
+      "diagonals": {
+        "b": {
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "from": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "direction": [
+                2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "office": "HALF FOR HERE",
+              "toward": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "extent": 2.82842712474619
+            },
+            {
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "direction": [
+                2.0,
+                -1.0260882046863025,
+                -1.7167244963020827
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "toward": [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "extent": 2.82842712474619
+            }
+          ],
+          "unit_diagonal": 1.4142135623730951
+        },
+        "a": {
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "from": [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR HERE",
+              "toward": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "extent": 2.82842712474619
+            },
+            {
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863022,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "toward": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "extent": 2.82842712474619
+            }
+          ],
+          "unit_diagonal": 1.4142135623730951
+        }
+      },
+      "common_square_binding": null,
+      "installed_crossing": null
+    },
+    "arcs": [
+      {
+        "acquired": null,
+        "reference": {
+          "source": "motor-witness.json \u00b7 glass-reference",
+          "inverse_residual": 0.0,
+          "developed": 1.0193782594274308
+        },
+        "binding": null,
+        "fit": "finite_tip_and_fold_unqualified",
+        "chart": "A",
+        "particular": {
+          "source": "motor-witness.json \u00b7 glass-particular",
+          "inverse_residual": 0.0,
+          "developed": 1.0254795281634137
+        },
+        "sample_count": 5,
+        "max_gap": {
+          "reference": [
+            1.7989566077353274,
+            3.6,
+            -2.502511537925383
+          ],
+          "gap": 0.04999999999999982,
+          "traversaling": [
+            1.7989566077353274,
+            3.65,
+            -2.502511537925383
+          ]
+        },
+        "paired_folds": {
+          "here": 0.01,
+          "over_across": 0.01
+        },
+        "terminal_fold": {
+          "from": [
+            2.074484837605337,
+            3.601455808502141,
+            -2.0884089352246478
+          ],
+          "toward": [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ],
+          "extent": 0.01000000000000011
+        }
+      },
+      {
+        "acquired": null,
+        "reference": {
+          "source": "motor-witness.json \u00b7 glass-reference",
+          "inverse_residual": 2.220446049250313e-16,
+          "developed": 1.0193782594274308
+        },
+        "binding": null,
+        "fit": "finite_tip_and_fold_unqualified",
+        "chart": "B",
+        "particular": {
+          "source": "motor-witness.json \u00b7 glass-particular",
+          "inverse_residual": 2.220446049250313e-16,
+          "developed": 1.0254795281634137
+        },
+        "sample_count": 5,
+        "max_gap": {
+          "reference": [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.2
+          ],
+          "gap": 0.04999999999999982,
+          "traversaling": [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.25
+          ]
+        },
+        "paired_folds": {
+          "here": 0.01,
+          "over_across": 0.01
+        },
+        "terminal_fold": {
+          "from": [
+            5.074484837605337,
+            2.931591064775352,
+            -3.201455808502141
+          ],
+          "toward": [
+            5.080761184457488,
+            2.9392388155425113,
+            -3.2
+          ],
+          "extent": 0.01000000000000011
+        }
+      }
+    ],
+    "twist": {
+      "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+      "degrees": 180,
+      "applied": false,
+      "signed_intermediate_handoff": null,
+      "reciprocal": "Read the elected approaching presentation \u00b7 YT TOWARD YT TOWARD HERE",
+      "midpoint_comparisons": null,
+      "own_ship": "Furnish UP OVER the Observationing Harbor \u00b7 XT TO XT Regarding",
+      "receiving_axis": null,
+      "recipient_source": "6167f51d339917d943bf7f4957f1006118cec5b9 \u00b7 SECOND XT Correspondencing",
+      "supported_cup": null
+    },
+    "calibrationing": [
+      {
+        "available": 1.0,
+        "credited": 0,
+        "medium": 0.5,
+        "target": 1.5
+      },
+      {
+        "available": 0.75,
+        "credited": 0.25,
+        "medium": 0.5,
+        "target": 1.5
+      }
+    ],
+    "directed": [
+      {
+        "FROM HERE": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        "FROM THERE": [
+          3,
+          2.4,
+          -1
+        ],
+        "HERE": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        "OVER ACROSS": [
+          0,
+          0.8319999999999999,
+          1.9570000000000003
+        ],
+        "THERE": [
+          3,
+          2.4,
+          -1
+        ],
+        "face": "A",
+        "return": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      {
+        "FROM HERE": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "FROM THERE": [
+          6.0,
+          2.0629999999999993,
+          -1.1680000000000001
+        ],
+        "HERE": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "OVER ACROSS": [
+          0.0,
+          -1.9570000000000003,
+          0.8319999999999999
+        ],
+        "THERE": [
+          6.0,
+          2.0629999999999993,
+          -1.1680000000000001
+        ],
+        "face": "B",
+        "return": [
+          3.0,
+          1.568,
+          -2.9570000000000003
+        ]
+      }
+    ],
+    "issuing_wall": [
+      {
+        "source": "R59 \u00b7 TWO\u2013THREE and FOUR\u2013FIVE \u00b7 NinthPerch.read/0 negative",
+        "office": "Furnishing \u00b7 YT TOWARD YT",
+        "chart": "A",
+        "inverse_residual": 1.7798229048217483e-15,
+        "center": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "inside": true,
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "prepared_through": {
+          "from": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          "wall": {
+            "signed": 1.4999999999999998,
+            "parameter": 0.6666666666666671,
+            "inside": true,
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105412
+            ],
+            "uv": [
+              0.4999999999999999,
+              0.49999999999999994
+            ]
+          }
+        },
+        "wall": "RE-STEP-Wall-FOUR",
+        "fitted_contact": null,
+        "finite_passage": {
+          "entrance": null,
+          "departure": null,
+          "terminal_purchase": null,
+          "through_section": null
+        },
+        "appointment": "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE \u00b7 TWO to FIVE BY WAY OF SEVEN",
+        "boundary": [
+          [
+            6.476769765490615,
+            3.370450118730856,
+            -0.4915381011618758
+          ],
+          [
+            7.264233960046137,
+            2.2454621665520538,
+            -1.3126971903434832
+          ],
+          [
+            7.264233960046137,
+            3.424608249264261,
+            -2.928127323659207
+          ],
+          [
+            6.476769765490615,
+            4.549596201443063,
+            -2.1069682344775993
+          ]
+        ],
+        "prepared_basis": [
+          [
+            0.49216512159720144,
+            -0.7031174701117515,
+            -0.5132244307385047
+          ],
+          [
+            0.0,
+            0.5895730413561036,
+            -0.8077150666578619
+          ],
+          [
+            0.8705018627683756,
+            0.39752918399755843,
+            0.29016728758945864
+          ]
+        ],
+        "prepared_route": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ]
+        ],
+        "shifted": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "inside": false,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "wall_office": "THROUGHBY \u00b7 along through toward Purchasing Surfacing"
+      },
+      {
+        "source": "R59 \u00b7 TWO\u2013THREE and FOUR\u2013FIVE \u00b7 NinthPerch.read/0 negative",
+        "office": "Furnishing \u00b7 YT TOWARD YT",
+        "chart": "B",
+        "inverse_residual": 1.7798229048217483e-15,
+        "center": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "inside": true,
+          "point": [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "prepared_through": {
+          "from": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ],
+          "wall": {
+            "signed": 1.4999999999999998,
+            "parameter": 0.6666666666666671,
+            "inside": true,
+            "point": [
+              9.870501862768375,
+              3.3101672875894583,
+              -2.9975291839975586
+            ],
+            "uv": [
+              0.4999999999999999,
+              0.49999999999999994
+            ]
+          }
+        },
+        "wall": "RE-STEP-Wall-FOUR",
+        "fitted_contact": null,
+        "finite_passage": {
+          "entrance": null,
+          "departure": null,
+          "terminal_purchase": null,
+          "through_section": null
+        },
+        "appointment": "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE \u00b7 TWO to FIVE BY WAY OF SEVEN",
+        "boundary": [
+          [
+            9.476769765490616,
+            4.528461898838124,
+            -2.9704501187308563
+          ],
+          [
+            10.264233960046138,
+            3.7073028096565164,
+            -1.8454621665520539
+          ],
+          [
+            10.264233960046138,
+            2.0918726763407927,
+            -3.024608249264261
+          ],
+          [
+            9.476769765490616,
+            2.9130317655224003,
+            -4.149596201443064
+          ]
+        ],
+        "prepared_basis": [
+          [
+            0.4921651215972016,
+            -0.5132244307385045,
+            0.7031174701117515
+          ],
+          [
+            0.0,
+            -0.8077150666578614,
+            -0.5895730413561036
+          ],
+          [
+            0.8705018627683758,
+            0.2901672875894583,
+            -0.39752918399755854
+          ]
+        ],
+        "prepared_route": [
+          [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ]
+        ],
+        "shifted": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "inside": false,
+          "point": [
+            10.313450472205858,
+            2.8482652999248037,
+            -2.364723460896982
+          ],
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "wall_office": "THROUGHBY \u00b7 along through toward Purchasing Surfacing"
+      }
+    ],
+    "fixed_cob": [
+      3,
+      6.13,
+      1.5
+    ],
+    "gauge": {
+      "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "office": "R35 / A04 \u00b7 FOUR return-inspection",
+      "section": [
+        [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        [
+          3,
+          1.63,
+          -3
+        ]
+      ],
+      "fixed": "THREE \u00b7 invariant Table; SIX \u00b7 Reliable Reference Arc",
+      "stock": {
+        "bounds": [
+          [
+            2.65,
+            1.1,
+            -3.4
+          ],
+          [
+            3.35,
+            1.75,
+            -3.34
+          ]
+        ],
+        "id": "cb:seat-back",
+        "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+      }
+    }
+  },
+  "ordinary": {
+    "build": "c8a056e201c7ee439a0d2ee1e82d32e552e0d827",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "ordinaryResumed": {
+    "build": "c8a056e201c7ee439a0d2ee1e82d32e552e0d827",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "verification": {
+    "focusedExUnit": 47,
+    "gaugeFountainJS": 10
+  }
+}

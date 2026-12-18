@@ -754,3 +754,7 @@ The existing conditional evaluator, owner-local result registration, signed Stat
 ### Gobbs · OUT BY and Traversaling Arc · Interim Receiving Return
 
 The pinned §FIVE qualification examines the signed midway hypothesis, independent arc PINNINGs, FIFTH purchase, B-local 180° election and exact Return. The predecessor, live CR-002 and .534454429, .273857317 and independent .016 u controls carry. Executable `7d4fea3667892860f54c802d18dea7133b83a4c1`. [Interim Receiving Return](gobbs-out-by-traversaling-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-out-by-traversaling-interim/return.json)
+
+### Gobbs · OUT BY and Traversaling Arc · Final Return
+
+The filed SEAM reproduces the independent √2 intersection and both directional remainders. The paired arcs, prepared FOUR Wall center/miss and both ordinary recipient elections return in their own scopes. The signed halfway mount, supported FIFTH, attached arc PINNINGs and B-owned material/Screen half-turn are held. Native executable `7d4fea3667892860f54c802d18dea7133b83a4c1`; 47 focused ExUnit and 10 JS passed, with fresh ordinary first and resumed witnesses and exact evidence. [Final Return](gobbs-out-by-traversaling-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-out-by-traversaling-final/return.json)
