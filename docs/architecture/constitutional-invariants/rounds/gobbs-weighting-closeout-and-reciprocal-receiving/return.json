@@ -1,0 +1,263 @@
+{
+  "entry": {
+    "commit": "95b7ab95faeeaf6e96bf88996778b8638110ff68",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-weighting-closeout-and-reciprocal-receiving/entry.json"
+  },
+  "candidate": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+  "executable": {
+    "commit": "1b1ee4549bb2ab34714c105a6679a25014b564d6",
+    "profile": "read-only-closeout-with-exact-ordinary-replay"
+  },
+  "register": {
+    "commit": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-weighting-closeout-and-reciprocal-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-at-rest/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The verified prepared comparison, owner-local receipts and held physical qualifications are carried at their actual sources."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Fresh full Mix suite and exact application identity verified.",
+      "evidence": {
+        "commit": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh framing and reciprocal Projectioning passed with bounded connected and synthetic scope. Private 39/20 and authenticated Horn carry at the predecessor.",
+      "evidence": {
+        "commit": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read back Bill’s verified Atlas and Earline’s exact predecessor verification and adverse cases.",
+      "evidence": {
+        "commit": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Remote range and issue readback follow publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Inherited Eighteenth passed at the application-identical interim and is carried in the closeout.",
+      "evidence": {
+        "commit": "36b1518cc0b2c081bf88f6d33121a2f7b5e7a47c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/closeout.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
