@@ -1,0 +1,43 @@
+{
+  "office": "Gobbs · Weighting, Ear/Cupping, OAG RE-SOUNDING and Harmonic Resolutioning",
+  "authority": {
+    "commit": "4d3c7d2e2bf1712173484998cba0791a51b70ab6",
+    "path": "docs/correspondencing/conjoint-weighting-ear-cupping-oag-harmonic-resolutioning-three-pack-2026-12-17.md"
+  },
+  "antecedent": "03f4bf89c8d1e2a199c8f34c83aa2a38d8b742c7",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Read the same-owner elected Horn and retain protected PENDING UN-BUTTONING.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Read appointed Weighting and existing prepared placement or Cupping without a fitted load or an inferred Tone.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
