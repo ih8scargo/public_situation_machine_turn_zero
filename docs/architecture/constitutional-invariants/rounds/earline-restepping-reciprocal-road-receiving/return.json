@@ -1,0 +1,259 @@
+{
+  "entry": {
+    "commit": "fc99e8fbfb51ac93de220e7a4598ec1817f92581",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-restepping-reciprocal-road-receiving/entry.json"
+  },
+  "candidate": "10f99a72cfecbc0e985bb78f9af9deee23687c3d",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-restepping-reciprocal-road-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-camera-monitor-incidence/restepping-reciprocal-road.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "9b86c4c8c45f5fa1d12d06c608b47b5f6caa8efa",
+    "profile": "Documentation and prepared source comparison only. Inherited CR-143 runtime 0f86af71fed030a9c781f432d0324ca53201e6c1 and Earline exact prior 992756e3beba9a031df46ed29cac11e5d7ba35c0 retain their own scopes. Reviewed current source 6c2b6a11f74138dbf0ce066cc25b078969bc31a7."
+  },
+  "register": {
+    "commit": "10f99a72cfecbc0e985bb78f9af9deee23687c3d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The existing EIGHT addresses, 3,072 local faces and pair/exterior counts were verified from native indices."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "SIX retains the exact 216 addressed cells and shared Groundward base in EIGHT."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Camera WITH Eye and the static Monitor retain their offices. The elected owner-local same-occurrence incidence remains open."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The ordered FOUR Crossing remains in the elected succession and the inverse controls retain their recorded prepared scope."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The existing SEAM serves signed paired offices. Their address-specific assignments and Stitch remain to be recovered."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The central Needle, Hip–Sacral source, two ZERO–ZEROs and phases are retained. B’s signed PITTONING frame and loaded contacts remain unqualified."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Both documented Footing histories and their distinct addressed preparations carry with nil physical receipt."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Groundward PINNING and the separate EN-Furnishing-Mentings Folder retain their source. The new Side–Side retention consumer awaits the signed station."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The independent native census preserves distinct EIGHT, SIX, crossings and indexed Letter Cages."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The bounded Road, Pan and Gauge comparisons retain their measured scope. Qualified station arrival and fitted claims remain open."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The Human’s ordered THREE–FOUR–FIVE–SEVENTH relation is recovered. B’s selected native carried SEVENTH and actual inverse remain to be furnished."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The invariant centered SIX and weightless COB PRETEND reference retain independent standing."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Ordered finite Cage issuance and elected projected WIDTH each retain their own measurement and guard."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Ordinary and borrowed-event controls in the prior ledger preserve the original Floor. Exact authorized Return and earlier adverse witnesses carry."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back the exact artifact, Hallway index, mandatory hosted range and issue pointer after publishing the seal."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "This is a documentary inspection with independent numerical readback. The qualified B course and Road/Gauge arrival still await an executable candidate."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Enumerated all native EIGHT cells and their faces, identified the SIX relationships, and verified the CR-143 A and reciprocal B chart inverse with ordinary and borrowed controls.",
+      "evidence": {
+        "commit": "10f99a72cfecbc0e985bb78f9af9deee23687c3d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-camera-monitor-incidence/restepping-reciprocal-road.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Verified the exact direct Human-delivered scope, current sources and the 139-dependency Entry.",
+      "evidence": {
+        "commit": "10f99a72cfecbc0e985bb78f9af9deee23687c3d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-camera-monitor-incidence/restepping-reciprocal-road.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved fixed archived source, the Road Scroll inscription, lawful physical and consequential holds, and distinguished chart re-expression from independent owner authority.",
+      "evidence": {
+        "commit": "10f99a72cfecbc0e985bb78f9af9deee23687c3d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-camera-monitor-incidence/restepping-reciprocal-road.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Signed incidence derivation, selected extent, independent B qualification, fitted geometric support, finite issuing and elected WIDTH, actual OAG and material receipt each require their own lawful evidence.",
+    "No public capture, integration, deployment, release, actual consequence or Human acceptance."
+  ]
+}
