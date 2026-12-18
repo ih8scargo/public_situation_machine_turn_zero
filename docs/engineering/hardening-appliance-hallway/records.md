@@ -646,3 +646,7 @@ The first native Reading recovers the signed /01 offset and full SIX framing mea
 ### Gobbs · Monitor center SEAM and helical Regarding
 
 The first native Reading distinguishes working and reliable center references, checks finite forward Helix ray incidence in both charts, and confirms exact ordinary Regarding Return. The incoming RED inscription, elected outgoing registration and material qualification remain due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-monitor-center-helical/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/return.json)
+
+### Gobbs · Elected Gallery Opening and reciprocal RE-SOUNDING
+
+The surveyed face-centered comparison reproduces both prepared Pocketing centers for all eight signed Door frames, with exact inverse to source precision. Every surveyed ROOMING Floor still refuses projected containment. The reciprocal source and native guards carry, and selected receiving support and connected receipt remain due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-gallery-opening/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-gallery-opening-first-reading/return.json)
