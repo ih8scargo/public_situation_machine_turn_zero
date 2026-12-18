@@ -61,15 +61,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
       ceiling: %{
         a: ceiling.a.center,
         b: ceiling.b.center,
-        normal: [0, 1, 0],
-        facing: %{a: ceiling.a.normal, b: ceiling.b.normal},
+        normal: ceiling.a.normal,
         qualification: closure(cards, holding)
       },
       opening: %{
         a: opening.a.center,
         b: opening.b.center,
-        normal: [0, -1, 0],
-        facing: %{a: opening.a.normal, b: opening.b.normal},
+        normal: opening.a.normal,
         next_approaching_ceiling: next_ceiling.a.center,
         eligible_native: course["ship"] == holding && OrdinaryFraming.available?(cards),
         mounted_entry: nil

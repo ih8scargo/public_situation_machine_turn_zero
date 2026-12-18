@@ -196,6 +196,8 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
       assert closing.a.center == opening.a.center
       assert closing.a.normal == [0, -1, 0]
       assert opening.a.normal == [0, 1, 0]
+      assert successor.ceiling.normal == closing.a.normal
+      assert successor.opening.normal == opening.a.normal
       assert norm(sub(closing.b.normal, Enum.map(opening.b.normal, &(-&1)))) < 1.0e-9
       assert closing.a.corners == Enum.reverse(opening.a.corners)
       assert next.a.center == successor.frame.approaching_ceiling
