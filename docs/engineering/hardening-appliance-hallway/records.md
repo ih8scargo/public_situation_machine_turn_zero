@@ -560,3 +560,7 @@ The signed detached trials reproduce the reduced sacral depth gap, finite bounda
 Richard’s hand-delivery resumes the same Gobbs Office from the sealed EIGHTH TURN. Three NINES, two .01 offices, the fixed Gauge, progressive Bar and ordered optics enter the bounded charge. [Receiving Return](gobbs-27-26-25/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-27-26-25-receiving/return.json)
 
 The ordinary NINTH and Harbor witness the three NINES, both bridges, the fixed Gauge and ordered independent optics. Existing Card Motor elections filed Bar stations −3 and −4 on consecutive TURNs. The authenticated Road still gives no OAG arrival or mounted scissors/Camera qualification. [Return](gobbs-27-26-25/README.md) · [Evidence](gobbs-27-26-25/verification.json) · [Hallway record](returns/gobbs-27-26-25.json)
+
+### Gobbs · placed Inscriptionings and concurrent Offices
+
+Richard’s corrected hand-delivery starts from the sealed 27–26–25 executable. The four TO/TOWARD pairs, SIX, the Table source and the Head comparison enter the same Constructioning Office. Bill and Earline can inspect the common executable concurrently. [Receiving Return](gobbs-placed-inscriptions/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-placed-inscriptions-receiving/return.json)
