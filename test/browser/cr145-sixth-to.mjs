@@ -271,6 +271,30 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       assert.equal(reading.head_trial.boundary_controls.midpoint.inside, false)
       assert.equal(reading.table_regarding.where_within, null)
       assert.equal(reading.table_regarding.stand_binding, null)
+      const {triangle, screen, bow_string: bow, own_screen: ownScreen} = reading.bow_string
+      close(triangle.full_edge, .90)
+      close(triangle.half_edge, .45)
+      close(triangle.normalized_dot, 0)
+      close(triangle.diagonal_extent, .45 * Math.SQRT2)
+      assert.notDeepEqual(triangle.edge_midpoint, screen.center)
+      assert.deepEqual(triangle.edge_midpoint, reading.head_trial.midpoint)
+      assert.deepEqual(bow.original_return, [...bow.forward].reverse())
+      assert.deepEqual(bow.center_return[0], bow.forward.at(-1))
+      assert.deepEqual(bow.center_return.at(-1), screen.center)
+      assert.ok(bow.inverse_residual < 1e-9 && bow.original_return_gap > 0)
+      assert.equal(bow.mounted, null)
+      assert.equal(bow.finite_passage, null)
+      if (ownScreen) {
+        assert.deepEqual(ownScreen.bow_comparison.at(-1), ownScreen.center)
+        assert.ok(ownScreen.center_residual < 1e-9)
+      }
+      const tableMotion = reading.table_regarding.road_in_table_basis
+      if (electedTurn === 0) assert.equal(tableMotion, null)
+      else {
+        close(tableMotion.displacement[2], -.77)
+        close(tableMotion.displacement[0], 2.498361316135508)
+        close(tableMotion.displacement[1], -2.044113804110867)
+      }
       assert.equal(reading.lanterning, null)
       assert.equal(reading.linchpin.fitted_cage_endpoint, null)
       assert.equal(reading.linchpin.measured_extent, null)
@@ -292,6 +316,8 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     }
     reciprocal(inscriptionsA.head_trial.wall, inscriptionsB.head_trial.wall)
     reciprocal([inscriptionsA.head_trial.midpoint], [inscriptionsB.head_trial.midpoint])
+    reciprocal(inscriptionsA.bow_string.bow_string.center_return, inscriptionsB.bow_string.bow_string.center_return)
+    reciprocal(inscriptionsA.bow_string.triangle.diagonal, inscriptionsB.bow_string.triangle.diagonal)
 
     if (mode === "pointer" && electedTurn > 0 && process.env.PSM_INSCRIPTION_IMAGES) {
       const canvas = aperture.locator("canvas")
@@ -315,7 +341,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       await orbit("ArrowDown", angle => angle < .12)
       assert.ok(Math.abs(await view()) < .17)
       await labels.first().waitFor()
-      await aperture.screenshot({path: `${process.env.PSM_INSCRIPTION_IMAGES}/regard-elevation.png`})
+      await aperture.screenshot({path: `${process.env.PSM_INSCRIPTION_IMAGES}/triangle-regard.png`})
     }
 
     await act(control("return"))
@@ -352,6 +378,13 @@ try {
         .filter(row => !row.id.endsWith("-pinning"))
         .map(stable)
       assert.deepEqual(fixed(acquired), fixed(atRest))
+    }
+    for (const chart of ["A", "B"]) {
+      const reference = a => {
+        const {triangle, screen, bow_string} = a.inscriptions[chart].bow_string
+        return {triangle, screen, bow_string}
+      }
+      assert.deepEqual(reference(acquired), reference(atRest))
     }
     evidence.layouts.push({layout, acquired, atRest})
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(evidence), {mode: 0o600})

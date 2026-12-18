@@ -143,12 +143,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.SensoryRegarding do
 
     selected = Enum.find(acquired ++ List.wrap(pending), &(&1["id"] == id))
 
-    if rule && selected && current["draftDigest"] == revision &&
+    if rule && rule["status"] in ["satisfied", "unsatisfied"] &&
+         selected && current["draftDigest"] == revision &&
          rule["revision"] == revision && rule["antecedent"] == current["from"] do
       attention = %{
         "bug" => [rule["station"], rule["count"], 1],
         "appointment" =>
-          Map.take(rule, ~w(station source count if branch then status revision antecedent)),
+          Map.take(
+            rule,
+            ~w(station source count if branch then status revision antecedent fileBinding)
+          ),
         "target" => Map.take(selected, ~w(id turn material revision predecessor disposition)),
         "office" => "Attentioning"
       }

@@ -181,6 +181,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
         "branch" => branch,
         "then" => effect,
         "revision" => revision,
+        "fileBinding" => station_file_binding(cards),
         "antecedent" => proposal["from"]
       }
 
@@ -209,9 +210,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     if rule do
       proposal = FurnishingSurface.ordinary_proposal(cards)
 
-      if rule["revision"] == proposal["draftDigest"] && rule["antecedent"] == proposal["from"],
-        do: station_reading(cards, rule),
-        else: Map.merge(rule, %{"result" => nil, "status" => "preceding STAGING"})
+      if rule["revision"] == proposal["draftDigest"] &&
+           rule["fileBinding"] == station_file_binding(cards) &&
+           rule["antecedent"] == proposal["from"] do
+        station_reading(cards, rule)
+      else
+        rule
+        |> Map.drop(~w(presence ground throughby entry materialCourse))
+        |> Map.merge(%{"result" => nil, "status" => "preceding STAGING"})
+      end
+    end
+  end
+
+  defp station_file_binding(cards) do
+    if source = FurnishingSurface.read(cards)["draftSource"] do
+      owner = get_in(cards, ["traversaling_purchase", "ship"])
+      FurnishingSurface.digest(:erlang.term_to_binary({owner, source}, [:deterministic]))
     end
   end
 

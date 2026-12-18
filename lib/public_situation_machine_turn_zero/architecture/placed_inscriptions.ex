@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFitment,
     AtRestGlass,
+    BowStringRegard,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -22,14 +23,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   def read(cards, chart, sixth, turn_regard, crossing) do
     contract = turn_regard.succession
     guide = sixth.return_reference
     wall = sixth.yt_to_xt
     stand = sixth.diagonals.b
-    %{source: wall_source, face: wall_face} = TransverseCircuit.longhouse_wall()
+    %{source: wall_source, face: wall_face} = longhouse = TransverseCircuit.longhouse_wall()
+    bow = BowStringRegard.read(longhouse, chart)
     [lower_left, _, _, upper_left] = wall_face["corners"]
     left_edge = signed([lower_left, upper_left], chart)
     midpoint = average(lower_left, upper_left)
@@ -166,12 +168,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     %{
       chart: chart,
       scope: "Owner-local NINTH Regard",
-      fixed: fixed ++ table_dimensions(chart) ++ holding,
+      fixed: fixed ++ table_dimensions(chart) ++ holding ++ bow_rows(bow, chart),
       particular:
         directed(crossing, sixth.turn, chart) ++
           material(cards, contract, chart) ++
           List.wrap(elected_lantern && elected_lantern.inscription),
       comparisons: comparison,
+      bow_string: bow,
       table_regarding: table_regarding(turn_regard, chart),
       lanterning: elected_lantern,
       head_trial: head_trial(cards, contract, wall_source, wall_face, midpoint, chart),
@@ -196,14 +199,90 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     }
   end
 
-  def with_local(inscriptions, %{holding_zeroes: zeroes}) do
+  def with_local(inscriptions, %{holding_zeroes: zeroes} = local) do
     fixed =
       Enum.reject(inscriptions.fixed, &(&1.id in ["reference-pinning", "traversaling-pinning"]))
 
-    %{inscriptions | fixed: fixed ++ pinning_rows(zeroes, inscriptions.chart)}
+    bow = BowStringRegard.with_local(inscriptions.bow_string, local)
+
+    %{inscriptions | fixed: fixed ++ pinning_rows(zeroes, inscriptions.chart), bow_string: bow}
   end
 
   def with_local(inscriptions, _), do: inscriptions
+
+  defp bow_rows(%{triangle: triangle, bow_string: bow, screen: screen}, chart) do
+    angle = if(abs(triangle.normalized_dot) < 1.0e-9, do: "90°", else: "Held angle")
+    from = hd(triangle.upright)
+    upright = List.last(triangle.upright)
+    base = List.last(triangle.base)
+
+    [
+      row(
+        "wall-edge",
+        "Longhouse edge · .90 u",
+        :dimension,
+        triangle.source,
+        triangle.edge,
+        chart,
+        measure(:chord, triangle.full_edge)
+      ),
+      row(
+        "wall-half-edge",
+        "Longhouse half-edge · .45 u",
+        :dimension,
+        triangle.source,
+        triangle.upright,
+        chart,
+        measure(:chord, triangle.half_edge)
+      ),
+      row(
+        "right-angle",
+        "#{angle} · Wall reference",
+        :reference,
+        triangle.source,
+        [upright, from, base],
+        chart,
+        nil,
+        "Orthogonal legs in the registered Wall frame"
+      ),
+      row(
+        "triangle-diagonal",
+        "√2 · Wall comparison",
+        :comparison,
+        triangle.source,
+        triangle.diagonal,
+        chart,
+        measure(:chord, triangle.diagonal_extent)
+      ),
+      row(
+        "screen-center",
+        "Longhouse Screen center",
+        :reference,
+        screen.source,
+        [screen.center],
+        chart
+      ),
+      row(
+        "bow-sample",
+        "Bow String · retained sample",
+        :comparison,
+        bow.source,
+        bow.original_return,
+        chart
+      ),
+      row(
+        "bow-return",
+        "Bow String · center Return",
+        :reference,
+        bow.source,
+        bow.center_return,
+        chart,
+        nil,
+        "YT TOWARD XT FROM OVER ACROSS THERE TOWARD HERE · support held"
+      )
+      |> Map.put(:arrow, true)
+    ]
+  end
 
   defp pinning_rows(%{head: head, tail: tail}, chart) do
     [
@@ -273,11 +352,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     table = Computatorium.registration().optics
     succession = turn_regard.succession
 
+    origin = point(table.finished_table, chart)
+    basis = Enum.map([[1, 0, 0], [0, 0, -1], [0, 1, 0]], &ClaspedSections.vector(&1, chart))
+
+    local =
+      if succession do
+        [first | _] = succession.road.forward
+        last = List.last(succession.road.forward)
+        project = fn point -> Enum.map(basis, &dot(sub(point, origin), &1)) end
+        from = project.(first)
+        toward = project.(last)
+
+        %{
+          from: from,
+          toward: toward,
+          displacement: sub(toward, from),
+          development: succession.road.developed,
+          road: succession.road.registration
+        }
+      end
+
     %{
       source: table.source,
       fixed_datum: point(table.structural_table, chart),
-      surface_origin: point(table.finished_table, chart),
-      basis: Enum.map([[1, 0, 0], [0, 0, -1], [0, 1, 0]], &ClaspedSections.vector(&1, chart)),
+      surface_origin: origin,
+      basis: basis,
+      road_in_table_basis: local,
       basis_source: "A04 · Fourteenth Gauge Table plan and elevation",
       signed_displacement:
         if(succession, do: Map.take(succession, [:turn, :up_by, :out_by, :oag])),
@@ -289,9 +389,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
 
   defp lanterning(cards, chart, %{turn: index, road: road}) do
     rule = TheatreMotor.stationary_rule(cards)
-    fields = ~w(station source count if branch then status revision antecedent)
+    fields = ~w(station source count if branch then status revision antecedent fileBinding)
 
-    with %{"station" => "projectioning-cross", "antecedent" => ^index} <- rule,
+    with %{"station" => "projectioning-cross", "antecedent" => ^index, "status" => status} <-
+           rule,
+         true <- status in ["satisfied", "unsatisfied"],
          %{"appointment" => appointment, "target" => target} <-
            get_in(cards, ~w(theatre_standing sensory_attention selected)),
          true <-
@@ -324,6 +426,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
         disposition: rule["status"],
         turn: index,
         road: road.registration,
+        file_scoped: is_binary(rule["fileBinding"]),
         signed_needle: signed(stitch["path"], chart),
         pointingable: Map.take(pointingable, ~w(source origin)),
         material_extent: nil,

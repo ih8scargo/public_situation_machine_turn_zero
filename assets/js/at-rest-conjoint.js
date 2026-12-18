@@ -1089,7 +1089,7 @@ export class AtRestConjoint {
     this.inscriptionLabels = []
 
     const priority = row => row.office === "directed" || row.measure?.value === 6 ||
-      ["xt-to-xt", "xt-to-yt"].includes(row.id) ? 0 : 1
+      ["xt-to-xt", "xt-to-yt", "bow-return", "screen-center", "right-angle", "triangle-diagonal"].includes(row.id) ? 0 : 1
     for (const row of [...rows].sort((a, b) => priority(a) - priority(b))) {
       // YT TO YT and YT TO XT have two offices on the very same Reference.
       if (row.id === "yt-to-yt") continue
@@ -1101,7 +1101,7 @@ export class AtRestConjoint {
         this.inscriptionsGeometry.add(stroke(row.native, color, {dashed: row.office === "held" || row.office === "comparison"}))
         const tip = points.at(-1)
         const last = points.slice(0, -1).reverse().find(point => point.distanceToSquared(tip) > 1e-12)
-        if (row.office === "directed" && last) {
+        if ((row.office === "directed" || row.arrow) && last) {
           const axis = tip.clone().sub(last)
           const length = Math.min(axis.length() * .28, .24)
           const direction = axis.normalize()
@@ -1235,6 +1235,8 @@ export class AtRestConjoint {
     const passage = reading.caging_passage
     const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession} = reading.turn_regard
     const regardPlane = reading.placed_inscriptions.table_regarding
+    const tableMotion = regardPlane.road_in_table_basis
+    const ownerScreen = reading.placed_inscriptions.bow_string.own_screen
     const nines = passage.authored?.three_nines
     const bridges = nines?.bridges.map(bridge => bridge.addresses.join(" → ")).join(" and ")
     const fixed = gauge.a04
@@ -1256,6 +1258,8 @@ export class AtRestConjoint {
       ["Two .01 purchases", `${purchases.map(({locality, amount}) => `${amount} ${locality}`).join(" and ")} · ${scissors.required}`],
       [gauge.office, `${fixed.addresses.length} A04 addresses · ${gauge.fixed}`],
       ["Table and Stand Regarding", `View ${reading.chart} · Table surface (${regardPlane.surface_origin.join(", ")}). ${regardPlane.required}`],
+      ...(tableMotion ? [["Signed Table-normal change", `${tableMotion.displacement[2].toFixed(6)} u`]] : []),
+      ...(ownerScreen ? [["Own Screen center", `View ${reading.chart} · (${ownerScreen.center.map(value => value.toFixed(6)).join(", ")}) · Bow String mounting held.`]] : []),
       ...(succession ? [
         ["TURN and Road", `TURN ${succession.turn} · UP BY ${succession.up_by.toFixed(6)} · OUT BY ${succession.out_by.toFixed(6)}. ${succession.oag.required}`],
         ...(nativeDeltas.first_delta == null ? [] : [["Anchored Traversaling change",
