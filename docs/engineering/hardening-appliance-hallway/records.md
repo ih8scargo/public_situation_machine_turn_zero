@@ -546,3 +546,7 @@ Richard hand-delivered the correction and confirmed A ascending and B descending
 ### Gobbs · Straight SIXTH and the registered diagonals
 
 The ordinary read carries A ascending and B descending from the existing identities, the straight Stand source, the transverse FOUR alongside independent ONE, and centered and lower-left Regarding. Shared AT REST Arc conditioning preserves separate records. Mounted fits remain held. [Return](gobbs-sixth-straight/README.md) · [Evidence](gobbs-sixth-straight/verification.json) · [Hallway](returns/gobbs-sixth-straight.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-sixth-straight/return.json)
+
+### Gobbs · ONE Little ROUNDING Footing, Arc PINNINGs and teacher–student Screen Receiving
+
+The individually delivered charge carries the sealed straight SIXTH executable into the Caging, EIGHTH TURN and independent Screen inquiry. [Receiving Return](gobbs-eighth-turn/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-eighth-turn-receiving/return.json)
