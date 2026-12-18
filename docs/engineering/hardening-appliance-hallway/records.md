@@ -514,3 +514,7 @@ The individually delivered PRINT carries the latest independently verified Works
 ### Gobbs · Reciprocal BEARINGING ARCHWAYS native Interim Return
 
 The ordinary reads carry the canonical first and other Archways, one signed near aperture and its independent Eye and Light, projected TWO through NINTH and the two signed 1.5 u Table halves. The separate owner-local synthetic B RE-STEP passed. The alternate opening, mounted Crossing, centered axis and SIX, folded FIFTH, elected station, physical Bar measure and selected FT/TF passage retain their exact qualifications. AT REST YELLOW. [Interim Return](gobbs-reciprocal-archways/README.md) · [Verification](gobbs-reciprocal-archways/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-archways/return.json)
+
+### Gobbs · COB ROUNDABOUT and TWO Arcs Receiving
+
+The individually delivered PRINT carries the exact Reciprocal Archways executable and Bill’s executive-control registration. Historical Tail PRETEND and Sail Cloth, same-occurrence COB Return and PINNING, and both reciprocal Arc offices enter continuing custody. [Receiving Return](gobbs-cob-roundabout/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cob-roundabout-receiving/return.json)
