@@ -1,0 +1,30 @@
+{
+  "office": "Gobbs · Reciprocal AT REST · prepared Cushion and Collar comparison",
+  "authority": {
+    "commit": "84d6a6e0d20d6f2ef15900b204d8218adc4c7470",
+    "path": "docs/correspondencing/conjoint-bill-xxiii-reciprocal-at-rest-workshop-atlas-three-pack-2026-12-17.md"
+  },
+  "antecedent": "718fcb990964e3c94902de94204bb63798c6d8a5",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-33",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/same_material_geometry.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-same-material.js"
+      ],
+      "affordmenting": "Compare the retained signed collar lines to both opposed boundaries of the existing prepared Cushion stock. Preserve distinct owned Standing and held fit.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
