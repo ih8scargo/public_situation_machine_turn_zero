@@ -275,6 +275,27 @@ try {
     assert.match(panel,/Visiting YT TOWARD YT.*Directed bearing unavailable/)
     assert.match(panel,/no microphone, camera or live session/)
     const {issuing,receiving,issuing_in_b}=receipt
+    const bar = receipt.reference_bar
+    assert.match(panel,/TWELVE Reference Bar.*junction and support held/)
+    assert.deepEqual([bar.proposal.here_extent, bar.proposal.over_across_extent, bar.proposal.conjoint_extent], [6,6,12])
+    assert.equal(bar.proposal.junction,null)
+    assert.equal(bar.proposal.mounted,null)
+    assert.ok(Math.abs(bar.reference.chord-6)<1e-9)
+    assert.equal(bar.reference.independent_partial_sources,null)
+    assert.notEqual(bar.here.provenance,bar.over_across.provenance)
+    assert.deepEqual([bar.here.turn,bar.over_across.turn],[issuing.turn,0])
+    assert.deepEqual(bar.here.screen.corners,issuing.screen)
+    assert.deepEqual(bar.over_across.screen.corners,receiving.screen)
+    assert.notDeepEqual(bar.over_across.screen.corners,issuing.screen)
+    assert.ok(bar.center_relation.chord<1e-9)
+    assert.ok(bar.center_relation.inverse_residual<1e-9)
+    assert.equal(bar.center_relation.direction,null)
+    assert.equal(bar.center_relation.bodily_180_degrees,null)
+    assert.ok(Math.abs(bar.here.near.diagonal_over_width-Math.SQRT2)<1e-9)
+    assert.notDeepEqual(bar.here.near.center,bar.here.physical_monitor_stock.center)
+    assert.notDeepEqual(bar.here.gallery.center,bar.here.gallery.left_midpoint)
+    assert.deepEqual(bar.here.rays,issuing.rays)
+    assert.deepEqual(bar.over_across.rays,receiving.rays)
     const incidence = receipt.reference_incidence
     assert.equal(incidence.filed_reference.turn,1)
     assert.match(incidence.filed_reference.source,/J05 toward \/ J06 from and toward/)
@@ -413,7 +434,7 @@ try {
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},referenceIncidence:incidence,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
       standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
-      order:receipt.optical_course, opticalApproach, departure, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
+      order:receipt.optical_course, opticalApproach, departure, referenceBar:bar, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,
       perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,
       incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})

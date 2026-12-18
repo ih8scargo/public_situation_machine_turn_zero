@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     CivicInstrument,
     ClaspedSections,
     Computatorium,
+    ConjointReferenceBar,
     ProjectioningManifold,
     RetainedFifth,
     ReciprocalOptics,
@@ -185,6 +186,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
           own_screen_row(bow, chart),
       comparisons: comparison,
       bow_string: bow,
+      reference_bar: ConjointReferenceBar.proposal(),
+      coiling: ConjointReferenceBar.coiling(chart),
       table_regarding: table_regarding(turn_regard, chart),
       lanterning: elected_lantern,
       head_trial: head_trial(cards, contract, wall_source, wall_face, midpoint, chart),
@@ -272,7 +275,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
         "#{angle} · Wall reference",
         :reference,
         triangle.source,
-        [upright, from, base],
+        [from, upright, base],
         chart,
         nil,
         "Orthogonal legs in the registered Wall frame"
@@ -420,7 +423,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   end
 
   defp lanterning(cards, chart, %{turn: index, road: road}) do
-    rule = TheatreMotor.stationary_rule(cards)
+    rule = TheatreMotor.material_station_rule(cards)
     fields = ~w(station source count if branch then status revision antecedent)
 
     with %{"station" => "projectioning-cross", "antecedent" => ^index, "status" => status} <-

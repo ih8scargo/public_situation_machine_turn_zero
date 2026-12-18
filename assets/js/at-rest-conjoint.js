@@ -1236,6 +1236,7 @@ export class AtRestConjoint {
     const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession} = reading.turn_regard
     const regardPlane = reading.placed_inscriptions.table_regarding
     const tableMotion = regardPlane.road_in_table_basis
+    const {reference_bar: bar, coiling} = reading.placed_inscriptions
     const ownerScreen = reading.placed_inscriptions.bow_string.own_screen
     const nines = passage.authored?.three_nines
     const bridges = nines?.bridges.map(bridge => bridge.addresses.join(" → ")).join(" and ")
@@ -1259,6 +1260,11 @@ export class AtRestConjoint {
       [gauge.office, `${fixed.addresses.length} A04 addresses · ${gauge.fixed}`],
       ["Table and Stand Regarding", `View ${reading.chart} · Table surface (${regardPlane.surface_origin.join(", ")}). ${regardPlane.required}`],
       ...(tableMotion ? [["Signed Table-normal change", `${tableMotion.displacement[2].toFixed(6)} u`]] : []),
+      ...(bar && coiling ? [
+        ["Reference Bar", `${bar.here_extent} HERE + ${bar.over_across_extent} OVER ACROSS · signed junction held`],
+        ["Coiling", `Prepared ${coiling.from.index} → ${coiling.next.index} · UP ${coiling.up_from_here.toFixed(6)} · OUT radial chord ${coiling.radial_chord.toFixed(6)}`],
+        ["Human-appointed maximal comparison", `${coiling.maximum.lanterning_bugs} Lanterning Bugs · ${coiling.maximum.upshift_extents} extents UP · election held`]
+      ] : []),
       ...(ownerScreen ? [["Own Screen center", `View ${reading.chart} · (${ownerScreen.center.map(value => value.toFixed(6)).join(", ")}) · Bow String mounting held.`]] : []),
       ...(succession ? [
         ["TURN and Road", `TURN ${succession.turn} · UP BY ${succession.up_by.toFixed(6)} · OUT BY ${succession.out_by.toFixed(6)}. ${succession.oag.required}`],

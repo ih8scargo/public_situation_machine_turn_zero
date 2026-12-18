@@ -11,12 +11,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
     only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   def read(%{source: wall_source, face: wall}, chart) do
-    [lower, lower_right, _, upper_left] = wall["corners"]
+    [lower, _, _, upper_left] = wall["corners"]
     edge_midpoint = midpoint(lower, upper_left)
-    base_midpoint = midpoint(lower, lower_right)
     upright = sub(edge_midpoint, lower)
-    base = sub(base_midpoint, lower)
     center = wall["center"]
+    base = sub(center, edge_midpoint)
     stock = CardMotor.native_subject(%{"ordinal" => 8})
     [path] = stock["paths"]
     distal = List.last(path)
@@ -29,9 +28,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
         half_edge: norm(upright),
         full_edge: norm(sub(upper_left, lower)),
         upright: signed([lower, edge_midpoint], chart),
-        base: signed([lower, base_midpoint], chart),
-        diagonal: signed([base_midpoint, edge_midpoint], chart),
-        diagonal_extent: norm(sub(edge_midpoint, base_midpoint)),
+        base: signed([edge_midpoint, center], chart),
+        diagonal: signed([lower, center], chart),
+        diagonal_extent: norm(sub(center, lower)),
         normalized_dot: dot(base, upright) / (norm(base) * norm(upright)),
         mounted: nil
       },
@@ -46,6 +45,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
         identity: stock["id"],
         forward: signed(path, chart),
         original_return: signed(Enum.reverse(path), chart),
+        chord: norm(sub(distal, hd(path))),
+        developed:
+          path
+          |> Enum.chunk_every(2, 1, :discard)
+          |> Enum.sum_by(fn [p, q] -> norm(sub(q, p)) end),
         center_return: signed([distal, center], chart),
         original_return_gap: norm(sub(hd(path), center)),
         inverse_residual:

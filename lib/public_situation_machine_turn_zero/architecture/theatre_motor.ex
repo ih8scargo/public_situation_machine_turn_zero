@@ -209,18 +209,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     do: {:error, "Elect ONE, TWO or THREE Lanterning Bugs and a predicate."}
 
   def stationary_rule(cards) do
-    rule = get_in(cards, ["theatre_standing", "ordinary_rule"])
+    case stationed_rule(cards) do
+      {rule, true, file_current} ->
+        cards
+        |> station_reading(rule, file_current)
+        |> Map.delete("fileBinding")
 
-    if rule && rule["fileBinding"] == station_file_binding(cards) do
+      {rule, false, _} ->
+        rule
+        |> Map.drop(~w(fileBinding presence ground throughby entry materialCourse))
+        |> Map.merge(%{"result" => nil, "status" => "preceding STAGING"})
+
+      nil ->
+        nil
+    end
+  end
+
+  def material_station_rule(cards) do
+    case stationed_rule(cards) do
+      {rule, true, true} -> station_reading(cards, rule)
+      _ -> nil
+    end
+  end
+
+  defp stationed_rule(cards) do
+    if rule = get_in(cards, ["theatre_standing", "ordinary_rule"]) do
       proposal = FurnishingSurface.ordinary_proposal(cards)
 
-      if rule["revision"] == proposal["draftDigest"] && rule["antecedent"] == proposal["from"] do
-        station_reading(cards, rule)
-      else
-        rule
-        |> Map.drop(~w(presence ground throughby entry materialCourse))
-        |> Map.merge(%{"result" => nil, "status" => "preceding STAGING"})
-      end
+      current =
+        rule["revision"] == proposal["draftDigest"] &&
+          rule["antecedent"] == proposal["from"]
+
+      {rule, current, rule["fileBinding"] == station_file_binding(cards)}
     end
   end
 
@@ -231,13 +251,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     end
   end
 
-  defp station_reading(cards, rule) do
+  defp station_reading(cards, rule, file_current \\ true) do
     staged = ClaspedPassage.active(cards) || %{"revision" => rule["revision"]}
     seat = SeatEqualization.read(cards)
     stage = SeventhStaging.current(cards)
 
     tail =
-      if get_in(stage, ["from", "from"]) == rule["antecedent"],
+      if file_current && get_in(stage, ["from", "from"]) == rule["antecedent"],
         do: get_in(stage, ["horn", "tail"])
 
     present =
@@ -255,8 +275,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
     {ready, subsequent} = station_branch(rule["branch"], present, ground)
 
     Map.merge(rule, %{
-      "status" => if(ready, do: "satisfied", else: "unsatisfied"),
-      "result" => if(ready, do: rule["then"]),
+      "status" => if(file_current && ready, do: "satisfied", else: "unsatisfied"),
+      "result" => if(file_current && ready, do: rule["then"]),
       "presence" => present,
       "ground" => ground,
       "throughby" => subsequent,

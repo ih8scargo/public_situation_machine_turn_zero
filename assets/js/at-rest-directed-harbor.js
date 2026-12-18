@@ -77,6 +77,8 @@ export function receiptLines(r) {
   const reference = incidenceRead?.filed_reference
   const elevations = incidenceRead?.receiving_cloth?.trials?.[0]
   const eighth = incidenceRead?.eighth_turn
+  const bar = r.reference_bar
+  const point = p => p.map(x => x.toFixed(6)).join(", ")
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
     ...seamLines(side),
     ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
@@ -84,6 +86,11 @@ export function receiptLines(r) {
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
+    ...(bar ? [
+      "TWELVE Reference Bar · SIX HERE + SIX OVER ACROSS · junction and support held",
+      `Local Screen centers · A [${point(bar.here.screen.center)}] · B [${point(bar.over_across.screen.center)}] · directed extent ${bar.center_relation.chord.toFixed(6)}`,
+      ...(bar.here.near ? [`A’s literal NEAR · corner diagonal ${bar.here.near.diagonal_extent.toFixed(6)} extents · center aim ${bar.here.near.eye_to_other_center?.inside ? "within the face" : "finite passage held"}`] : [])
+    ] : []),
     ...(reference?.literal_near && reference?.monitor_stock ? [
       "Filed J06 screen · literal NEAR "+(reference.literal_near.coincident ? "coincident" : "separate plane")+
         " · physical Monitor stock "+(reference.monitor_stock.coincident ? "coincident" : "separate plane")

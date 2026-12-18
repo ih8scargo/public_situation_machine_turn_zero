@@ -273,7 +273,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   def command(state, :ft, "sounding_attention", data) do
-    PublicSituationMachineTurnZero.Architecture.SensoryRegarding.attention(state, data)
+    if TheatreMotor.material_station_rule(state) do
+      PublicSituationMachineTurnZero.Architecture.SensoryRegarding.attention(state, data)
+    else
+      {:error, "Recover the appointed File and TURN before Lanterning Attentioning."}
+    end
   end
 
   def command(state, :ft, "ordinary_text", data),
@@ -283,7 +287,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     do: FurnishingSurface.ordinary_image(state, data)
 
   def command(state, :ft, "ordinary_unbutton", %{"turn" => turn, "digest" => digest} = data) do
-    case TheatreMotor.stationary_rule(state) do
+    case TheatreMotor.material_station_rule(state) do
       %{"result" => "unbutton", "revision" => ^digest, "antecedent" => antecedent}
       when is_binary(turn) ->
         if to_string(antecedent) == turn do

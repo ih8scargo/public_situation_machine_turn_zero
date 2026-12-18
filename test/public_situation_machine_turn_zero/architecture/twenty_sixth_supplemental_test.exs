@@ -4,7 +4,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     FurnishingSurface,
-    SensoryRegarding,
     TheatreMotor
   }
 
@@ -48,7 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
              TheatreMotor.stationary_rule(stale)
   end
 
-  test "a same-text File substitution withdraws the existing Lanterning result and UN-BUTTONING" do
+  test "same-text Files share a Lanterning rule and keep particular authorization independent" do
     {:ok, cards} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})
 
@@ -84,7 +83,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
 
     assert FurnishingSurface.ordinary_proposal(changed)["draftDigest"] == digest
 
-    assert is_nil(TheatreMotor.stationary_rule(changed))
+    assert %{"result" => nil, "presence" => false} = TheatreMotor.stationary_rule(changed)
+    refute TheatreMotor.material_station_rule(changed)
+
+    assert {:ok, prospective, _, _} =
+             TheatreMotor.appoint_station(authored, Map.put(rule, "branch", "through"))
+
+    assert {:ok, substituted} =
+             FurnishingSurface.ordinary_draft(prospective, %{draft | "draft_source" => substitute})
+
+    assert TheatreMotor.stationary_rule(substituted) == TheatreMotor.stationary_rule(prospective)
+    refute TheatreMotor.material_station_rule(substituted)
+
+    foreign =
+      Map.put(appointed, "traversaling_purchase", %{
+        "ship" => "other synthetic owner",
+        "turns" => []
+      })
+
+    assert %{"result" => nil} = TheatreMotor.stationary_rule(foreign)
+    refute TheatreMotor.material_station_rule(foreign)
+
+    assert {:error, _} =
+             CardMotor.command(appointed, :ft, "ordinary_unbutton", %{
+               "turn" => "1",
+               "digest" => digest
+             })
 
     assert {:error, _} =
              CardMotor.command(changed, :ft, "ordinary_unbutton", %{
@@ -93,7 +117,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
              })
 
     assert {:error, _} =
-             SensoryRegarding.attention(changed, %{"target" => "staged", "revision" => digest})
+             CardMotor.command(changed, :ft, "sounding_attention", %{
+               "target" => "staged",
+               "revision" => digest
+             })
 
     retained = %{"selected" => %{"target" => "first"}, "targets" => %{"first" => %{}}}
     changed = put_in(changed, ["theatre_standing", "sensory_attention"], retained)
