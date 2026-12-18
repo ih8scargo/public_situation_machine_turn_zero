@@ -112,6 +112,7 @@ try {
   await folder.getByRole("button",{name:"Forget local folder",exact:true}).click()
   assert.ok(await localFile.isDisabled())
   await folder.getByRole("button",{name:"Parent Folder",exact:true}).click()
+  await folder.getByRole("heading",{name:"My personal Folder",exact:true}).waitFor()
   assert.equal(await folder.locator("#at-rest-groundward-preview").textContent(),"")
   await folder.getByRole("button",{name:"Return",exact:true}).click()
   await folder.waitFor({state:"hidden"})
