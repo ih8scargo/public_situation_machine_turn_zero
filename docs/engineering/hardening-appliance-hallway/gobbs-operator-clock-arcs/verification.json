@@ -1,0 +1,367 @@
+{
+  "baseline": "0fe5f699ef85f92e5d444915848d3e7f4c6d0245",
+  "candidate": "95dcdab68ac27f328f9c04155829bda5b94afbff",
+  "declaredEntry": "112c26f96993b9abb864327ee960f99323e56172",
+  "local": {
+    "precommit": {
+      "elixirTests": 698,
+      "failures": 0,
+      "skipped": 1,
+      "protectedEighteenth": true
+    },
+    "scoreJavaScript": {
+      "tests": 4,
+      "failures": 0,
+      "path": "test/js/cr117_test.mjs"
+    },
+    "format": "passed",
+    "assets": "built",
+    "nativeClockSources": {
+      "native_gauge": {
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ]
+      },
+      "arc_reference": {
+        "version": "snail-radial-arc-v1",
+        "length": 8.150282364316192,
+        "a": {
+          "inverse": 0,
+          "developed": 8.148877000031305,
+          "chord": 2.2671568097509267
+        },
+        "b": {
+          "inverse": 7.195067539997724e-16,
+          "developed": 8.148877000031298,
+          "chord": 2.2671568097509263
+        },
+        "samples": 145,
+        "purchases": 6
+      },
+      "centered_six": {
+        "a": [
+          3,
+          2.4,
+          -3
+        ],
+        "b": [
+          6,
+          2.0199999999999996,
+          -2
+        ],
+        "source": "ClaspedPassage.frame/1 · original HERE",
+        "extent": 6
+      },
+      "machine_datum": {
+        "out": [
+          0,
+          0.7071067811865469,
+          0.707106781186548
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "across": [
+          1,
+          0,
+          0
+        ]
+      },
+      "quilling_rehearsal": {
+        "transition": [
+          "inkwell",
+          "held",
+          "gathering",
+          "gathering",
+          "inkwell",
+          "held"
+        ],
+        "outstanding": [
+          0,
+          0,
+          1200,
+          500,
+          0,
+          0
+        ],
+        "retake_refused_while_gathering": true,
+        "duplicate_return_refused": true
+      }
+    },
+    "inheritedConditioning": [
+      "test/public_situation_machine_turn_zero/architecture/twenty_sixth_supplemental_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/projectioning_law_test.exs"
+    ],
+    "protectedTailAndRooming": [
+      "test/cr130_test.exs",
+      "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs"
+    ],
+    "pairedFaceConfiguration": {
+      "ordinals": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "faces": 20
+    }
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "scope": "Private loopback with authorized synthetic owner-local profiles",
+    "signedTurn": {
+      "check": "test/browser/cr124.mjs",
+      "snapshots": [
+        {
+          "input": "pointer",
+          "width": 1280,
+          "height": 920,
+          "ordinals": [
+            5,
+            7,
+            9
+          ],
+          "exactReturn": true,
+          "actualTurn": 2,
+          "previous": 1,
+          "priorExtent": 24,
+          "currentExtent": 27,
+          "currentRoadLength": 3.592112571238583,
+          "priorTailEqualsPin": true,
+          "bothReadingsAgreeOnAppointment": true,
+          "operatorClock": {
+            "pending": "Signed Needle relinquishment and COB completion with qualified Return",
+            "standing": "held",
+            "occurrence": {
+              "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+              "turn": 2,
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "cob": {
+              "office": "RE-ZIPPERING and qualified Return",
+              "turns": 1
+            },
+            "human": [
+              {
+                "optional": true,
+                "office": "PIVOTING FOR Regarding"
+              },
+              {
+                "optional": true,
+                "office": "STAGING FOR STANDING"
+              }
+            ]
+          },
+          "apertureReceipt": {
+            "relinquish": null,
+            "take_up": null
+          },
+          "cobReceipt": {
+            "standing": "held",
+            "re_zippering": null
+          },
+          "signedInverseMax": 1.1102230246251565e-15,
+          "opposingOrderMinimumMiss": 3.108186013412847,
+          "bearings": 2
+        },
+        {
+          "input": "touch",
+          "width": 390,
+          "height": 844,
+          "ordinals": [
+            5,
+            7,
+            9
+          ],
+          "exactReturn": true,
+          "actualTurn": 2,
+          "previous": 1,
+          "priorExtent": 24,
+          "currentExtent": 27,
+          "currentRoadLength": 3.592112571238583,
+          "priorTailEqualsPin": true,
+          "bothReadingsAgreeOnAppointment": true,
+          "operatorClock": {
+            "pending": "Signed Needle relinquishment and COB completion with qualified Return",
+            "standing": "held",
+            "occurrence": {
+              "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+              "turn": 2,
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "cob": {
+              "office": "RE-ZIPPERING and qualified Return",
+              "turns": 1
+            },
+            "human": [
+              {
+                "optional": true,
+                "office": "PIVOTING FOR Regarding"
+              },
+              {
+                "optional": true,
+                "office": "STAGING FOR STANDING"
+              }
+            ]
+          },
+          "apertureReceipt": {
+            "relinquish": null,
+            "take_up": null
+          },
+          "cobReceipt": {
+            "standing": "held",
+            "re_zippering": null
+          },
+          "signedInverseMax": 1.1102230246251565e-15,
+          "opposingOrderMinimumMiss": 3.108186013412847,
+          "bearings": 2
+        },
+        {
+          "input": "keyboard",
+          "width": 844,
+          "height": 390,
+          "ordinals": [
+            5,
+            7,
+            9
+          ],
+          "exactReturn": true,
+          "actualTurn": 2,
+          "previous": 1,
+          "priorExtent": 24,
+          "currentExtent": 27,
+          "currentRoadLength": 3.592112571238583,
+          "priorTailEqualsPin": true,
+          "bothReadingsAgreeOnAppointment": true,
+          "operatorClock": {
+            "pending": "Signed Needle relinquishment and COB completion with qualified Return",
+            "standing": "held",
+            "occurrence": {
+              "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+              "turn": 2,
+              "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+            },
+            "cob": {
+              "office": "RE-ZIPPERING and qualified Return",
+              "turns": 1
+            },
+            "human": [
+              {
+                "optional": true,
+                "office": "PIVOTING FOR Regarding"
+              },
+              {
+                "optional": true,
+                "office": "STAGING FOR STANDING"
+              }
+            ]
+          },
+          "apertureReceipt": {
+            "relinquish": null,
+            "take_up": null
+          },
+          "cobReceipt": {
+            "standing": "held",
+            "re_zippering": null
+          },
+          "signedInverseMax": 1.1102230246251565e-15,
+          "opposingOrderMinimumMiss": 3.108186013412847,
+          "bearings": 2
+        }
+      ]
+    },
+    "pulse": {
+      "check": "Presentation-only portion of test/browser/cr117.mjs",
+      "results": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "standingUnchanged": true,
+          "advancedWhileRunning": true,
+          "pauseAndStop": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "standingUnchanged": true,
+          "advancedWhileRunning": true,
+          "pauseAndStop": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "standingUnchanged": true,
+          "advancedWhileRunning": true,
+          "pauseAndStop": true,
+          "exactReturn": true
+        }
+      ]
+    },
+    "rooming": {
+      "build": "95dcdab68ac27f328f9c04155829bda5b94afbff",
+      "layout": "1180×920 keyboard",
+      "turns": [
+        0,
+        0,
+        2
+      ],
+      "distinctOwnerReservations": true,
+      "exactReturn": true,
+      "tailHeld": true,
+      "stableArcOffices": true,
+      "fittedCirclesHeld": true,
+      "visibleSection": "Gallery Road, Standing and Correspondencing"
+    }
+  },
+  "remaining": {
+    "needle": "Authenticate take-up and closing relinquishment in the exact owner-local occurrence.",
+    "completion": "Same-appointed signed SEVENTH through the Sounding Bar, actual COB RE-ZIPPERING and one qualified Return of TURN authority. The distinct Human TURNs remain optional.",
+    "arcs": "Register the elected Camera and Bearing to the two distinct appointed signed circle loci through SIX and their inverse. Resolve the signed Return Line at YT TOWARD YT to the Purchasing Point.",
+    "gauge": "Bind that same Holding/File/TERM/TURN, elected corner and Bearing, Road Point and actual signed receiver with inverse at the existing Gauge station. Mount the Ray/Light WIDTH at the separately elected finite office.",
+    "independentConnected": "Due for this exact candidate."
+  },
+  "crossRead": {
+    "liveCR002": {
+      "commit": "2fe9901256217e8b2c7bc05bc1d6ef94f738da04",
+      "blob": "29c586eac5257d6364a9ae109f15454dce3d9774"
+    },
+    "bill": {
+      "commit": "8d6d0024aba3995f7808f166f6c284a41d76c4cd",
+      "scope": "S-E-A-M at TWO, NEAR Aperture and FOUR-through-SIXTEEN"
+    },
+    "earline": {
+      "commit": "f34132e7344aa2f7975a48a0ef8c652c2b16de83",
+      "scope": "S-E-A-M at TWO and SIXTEEN"
+    }
+  }
+}
