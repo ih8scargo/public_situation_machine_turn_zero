@@ -205,6 +205,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
 
   def corner_regard(_, _, _), do: nil
 
+  @doc "Read the signed Crossing circuit, its two half allocations and the native Square register."
+  def crossing_regard(crossing, chart) do
+    course = corner_regard(crossing, "lower-left", chart)
+    center = course.regard.target
+
+    diagonals =
+      for id <- [:a, :b], into: %{} do
+        %{from: from, toward: toward} = Map.fetch!(course.diagonals, id)
+
+        {id,
+         %{
+           chord: norm(sub(toward, from)),
+           unit_diagonal: :math.sqrt(2),
+           halves: [
+             crossing_half("HALF FOR HERE", from, center),
+             crossing_half("HALF FOR OVER ACROSS", center, toward)
+           ]
+         }}
+      end
+
+    native_squares =
+      Enum.map(CardRelationings.source()["squares"], fn square ->
+        basis = square["sourceBoundary"] || square["boundary"]
+
+        %{
+          id: square["id"],
+          office: square["office"],
+          corners: Enum.map(Enum.take(basis, 4), &CardRelationings.point(&1, chart)),
+          source: "lawful-relationings.json#/squares"
+        }
+      end)
+
+    %{
+      chart: chart,
+      source: course.source,
+      center: center,
+      circuit: course.circuit,
+      entrances: course.entrances,
+      legs: course.legs,
+      local_squares: course.local_registrations,
+      native_squares: native_squares,
+      diagonals: diagonals,
+      edge_extent: crossing.registration["extent"],
+      installed_crossing: course.mounted_registration,
+      common_square_binding: nil
+    }
+  end
+
+  defp crossing_half(office, from, toward) do
+    direction = sub(toward, from)
+    %{office: office, from: from, toward: toward, direction: direction, extent: norm(direction)}
+  end
+
   @doc "Signed incidence in the finite chart of an ordered rectangular opening."
   def incidence([a, b, _, d], origin, direction) do
     u = sub(b, a)

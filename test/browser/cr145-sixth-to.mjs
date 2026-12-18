@@ -165,6 +165,37 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     await act(control("B"))
     await panel.and(page.locator('[data-chart="B"]')).waitFor()
     const {sixth: B, conjoint: conjointB, inscriptions: inscriptionsB} = await read()
+    const aCrossing = inscriptionsA.crossing
+    const bCrossing = inscriptionsB.crossing
+    reciprocal(aCrossing.circuit, bCrossing.circuit)
+    assert.deepEqual(aCrossing.legs, legs)
+    assert.deepEqual(aCrossing.entrances.map(row => row.corner), corners)
+    assert.deepEqual(aCrossing.circuit[0], aCrossing.circuit.at(-1))
+    for (const reading of [inscriptionsA, inscriptionsB]) {
+      const {crossing, inaugural_points: points} = reading
+      assert.deepEqual(points.named_points.map(row => row.id), ["sacral-point", "left-hip", "right-hip"])
+      close(Math.hypot(...points.named_points[1].point.map((value, i) => value - points.named_points[2].point[i])), .35)
+      assert.equal(points.enrolled_endpoints, null)
+      assert.deepEqual(crossing.native_squares.map(row => row.id), [
+        "grounded-HERE", "constitutional:HERE", "monitor-FOUR-projected-HERE", "field-side"
+      ])
+      assert.equal(crossing.local_squares.length, 4)
+      assert.equal(crossing.common_square_binding, null)
+      assert.equal(crossing.installed_crossing, null)
+      for (const diagonal of Object.values(crossing.diagonals)) {
+        close(diagonal.unit_diagonal, Math.SQRT2)
+        close(diagonal.chord, crossing.edge_extent * Math.SQRT2)
+        assert.deepEqual(diagonal.halves.map(half => half.office), ["HALF FOR HERE", "HALF FOR OVER ACROSS"])
+        assert.deepEqual(diagonal.halves[0].toward, diagonal.halves[1].from)
+        assert.deepEqual(diagonal.halves[0].toward, crossing.center)
+        diagonal.halves.forEach(half => close(half.extent, diagonal.chord / 2))
+      }
+    }
+    reciprocal(inscriptionsA.inaugural_points.named_points.map(row => row.point),
+      inscriptionsB.inaugural_points.named_points.map(row => row.point))
+    for (const [i, square] of aCrossing.native_squares.entries())
+      reciprocal(square.corners, bCrossing.native_squares[i].corners)
+    await panel.getByText(/Projectioning Crossing.*HALF FOR HERE.*Fashioning requires its own election/).waitFor()
     assert.deepEqual(conjointA.weather_shapes,conjointB.weather_shapes)
     reciprocal(nearA.toward_center.points,inscriptionsB.there_here.near_corner.toward_center.points)
     const glassB = inscriptionsB.there_here.engagingmenting

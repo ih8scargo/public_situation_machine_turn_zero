@@ -188,6 +188,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
           own_screen_row(bow, chart),
       comparisons: comparison ++ there_here_rows(locality, chart),
       there_here: locality,
+      inaugural_points: %{
+        source: "EmbodiedRegarding.read/4 · own Seat and PITTONING",
+        seat: Enum.find(locality.points, &(&1.id == "seat")).point,
+        named_points:
+          Enum.filter(locality.points, &(&1.id in ~w(sacral-point left-hip right-hip))),
+        enrolled_endpoints: nil
+      },
+      crossing: ProjectioningManifold.crossing_regard(crossing, chart),
       bow_string: bow,
       reference_bar: ConjointReferenceBar.proposal(),
       coiling: ConjointReferenceBar.coiling(chart),

@@ -3672,7 +3672,7 @@ class Aperture {
         (row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
           row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"))
       this.element("native-status").textContent =
-        `FROM WITHIN ${room.id} · Gallery ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
+        `FROM WITHIN ${room.id} · ${gallery.regarding.carrier} · Gallery ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
         `${pockets.join(" · ")}. Mounted passage held.`
     } else {
       this.element("native-status").textContent = succession ?? notes[native.phase]

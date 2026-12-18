@@ -160,6 +160,19 @@ try {
       assert.deepEqual(compared.signed_axis, [0, 1, 0])
       assert.equal(compared.degrees + compared.inverse_degrees, 0)
       assert.ok([compared.first_residual, compared.threshold_residual, compared.outline_residual].every(value => value < 1e-9))
+      assert.equal(compared.regarding.carrier, "Human PIVOTING of Regarding")
+      assert.deepEqual(compared.regarding.eye, [3, 1.63, -3])
+      assert.deepEqual(compared.regarding.toward, compared.threshold)
+      assert.deepEqual(compared.regarding.direction, compared.bearing)
+      await page.waitForFunction(({eye, direction}) => {
+        const el = document.querySelector("#at-rest-hook")
+        const {camera} = window.liveSocket.owner(el).getHook(el).appliance
+        return camera.fov > 0 &&
+          camera.position.toArray().every((value, i) => Math.abs(value - eye[i]) < 1e-6) &&
+          camera.getWorldDirection(camera.position.clone()).toArray().every((value, i) =>
+            Math.abs(value - direction[i]) < 1e-6)
+      }, compared.regarding)
+      assert.deepEqual(await read(), galleryStanding)
       assert.equal(compared.mounted, null)
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
       for (const row of compared.pockets) {

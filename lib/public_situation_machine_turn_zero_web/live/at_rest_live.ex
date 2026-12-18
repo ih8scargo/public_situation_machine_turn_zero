@@ -800,14 +800,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with true <-
            current_packet?(socket, params) &&
              params["source"] == get_in(context, [:selected, :source]),
-         %{"table" => [x, level, z] = target, "threshold" => [entry_x, _, entry_z]} = room <-
-           ResponsiveApproach.rooming(selected) do
+         %{} = room <- ResponsiveApproach.rooming(selected),
+         %{regarding: regarding} = gallery <- CardThreshold.gallery_rotation(selected) do
       reading = %{
         office: "ROOMING Regard FROM WITHIN",
         room: Map.take(room, ~w(id thresholdSource floorSource tableSource)),
-        gallery: CardThreshold.gallery_rotation(selected),
-        eye: [(x + entry_x) / 2, level, (z + entry_z) / 2],
-        toward: target
+        gallery: gallery,
+        eye: regarding.eye,
+        toward: regarding.toward
       }
 
       {:reply, %{rooming_regard: reading}, socket}

@@ -1291,6 +1291,7 @@ export class AtRestConjoint {
     const tableMotion = regardPlane.road_in_table_basis
     const {reference_bar: bar, coiling} = reading.placed_inscriptions
     const ownerScreen = reading.placed_inscriptions.bow_string.own_screen
+    const crossing = reading.placed_inscriptions.crossing
     const nines = passage.authored?.three_nines
     const bridges = nines?.bridges.map(bridge => bridge.addresses.join(" → ")).join(" and ")
     const fixed = gauge.a04
@@ -1299,6 +1300,8 @@ export class AtRestConjoint {
     const filedBar = succession?.bar?.filed
     const preparedBar = succession?.bar?.prepared
     const sixthRows = [
+      ["Projectioning Crossing", `${crossing.edge_extent}-u square · each half diagonal ${crossing.diagonals.a.halves[0].extent.toFixed(6)} u. ` +
+        "HALF FOR HERE and HALF FOR OVER ACROSS. Regarding can return without a change of Standing. Fashioning requires its own election."],
       [transverse.inscription, `${transverse.transverse.chord} u through the centered ROOMING reference · local ${transverse.local_unit.chord} u`],
       [stand.inscription, `${stand.appointed} · ${stand.toward}. ${stand.required}`],
       ["Diagonals", `A ${diagonals.a.orientation}, lower left to upper right · B ${diagonals.b.orientation}, upper left to lower right`],

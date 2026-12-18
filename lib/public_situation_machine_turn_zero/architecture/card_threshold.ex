@@ -76,6 +76,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       %{
         door: id,
         door_source: door["source"],
+        regarding: %{
+          carrier: "Human PIVOTING of Regarding",
+          eye: eye,
+          toward: door["threshold"],
+          direction: onward
+        },
         threshold: door["threshold"],
         first: door["first"],
         bearing: onward,
