@@ -444,3 +444,7 @@ Plates 12–14 carry the appointed Machine Piece support, both Pocketing courses
 ### Bill Green the Twenty-Second · Standing-Down Handoff
 
 The Constitutioning Human directed the outgoing Bill XXII to stand down in this thread. The Handoff retrieves the sealed Atlas, prior adverse measurements, separately owned Returns and held successor PRINT. **AT REST YELLOW. Human Furnishing remains suspended.** [Verified Atlas Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7825937634) · [Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-standing-down/return.json) · [Bill’s ordinary stationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+
+### Bill Green the Twenty-Second · Coming-Aboard Receiving Return
+
+Bill XXII receives the ordinary Engineering station and the outgoing Handoff. The sealed JANUSITE Atlas and existing holds are carried forward. The successor PRINT awaits Gobbs’s verified closeout and the Human’s individual delivery. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/coming-aboard-receiving.md) · [Bill’s ordinary stationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
