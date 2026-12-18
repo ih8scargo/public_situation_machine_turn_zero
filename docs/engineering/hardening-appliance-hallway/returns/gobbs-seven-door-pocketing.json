@@ -1,0 +1,51 @@
+{
+  "entry": {
+    "commit": "84dbfc974c5c935c06db0619907075e47b879709",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-seven-door-pocketing.json"
+  },
+  "candidate": "c75357faf925f7434960d63ae78137af86c4fb6d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing ordinary Aperture and fixed COB carry through the read and Return."
+    },
+    {
+      "id": "AC-13",
+      "disposition": "continuing",
+      "account": "Each elected surveyed Door has a signed Opening registration and exact Return. Independent supported actual ROOMING remains held."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Fourteen bounded alternate PRETEND references stay outside the operative receiver list. The native /01 locative confirmation retains its existing own-source gate."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c75357faf925f7434960d63ae78137af86c4fb6d",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-13",
+        "AC-14"
+      ],
+      "encompassing": false,
+      "check": "test/browser/gobbs_canonical_approach.mjs",
+      "evidence": {
+        "commit": "75fc20baa362a295815da1dc537667dfc911b2a7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-seven-door-pocketing-final/README.md"
+      },
+      "account": "The exact candidate passed the connected ordinary pointer, touch and keyboard Gallery, Return and separate receiving refusals at every Door."
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW and Human Furnishing suspended.",
+    "Independent Door-local actual receiver, support, passage and material receipt.",
+    "Standing Appliance switch, release and Human acceptance."
+  ]
+}
