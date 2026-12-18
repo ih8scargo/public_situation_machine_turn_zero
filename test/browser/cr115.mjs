@@ -272,6 +272,13 @@ try {
     assert.ok(distance(receipt.issuing_tail_in_b,receiving.seams.groundward)>1)
     for(const {seams} of [issuing,receiving]) {
       const {eye, light}=seams.readings
+      assert.ok(seams.door.startsWith("ROOMING/"))
+      assert.equal(seams.near_aperture.faces.length,2)
+      assert.equal(seams.archways.incoming.direction,"XT TOWARD YT TOWARD OVER ACROSS THERE")
+      assert.equal(seams.archways.outgoing.direction,"YT TOWARD YT TOWARD HERE")
+      assert.notDeepEqual(eye.origin,light.origin)
+      assert.ok(eye.inverse_residual<1e-9 && light.inverse_residual<1e-9)
+      assert.equal(light.through_near_aperture,false)
       assert.equal(seams.table_degrees,0)
       assert.ok(eye.four.forward && eye.four.t===2)
       assert.ok(light.four.departure && !light.four.forward && !light.two.inside)

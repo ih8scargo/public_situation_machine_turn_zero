@@ -7,10 +7,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRegarding,
     CardRelationings,
+    EmbodiedRegarding,
     FurnishingSurface,
     NinthPerch,
     ProjectioningManifold,
-    ResponsiveApproach
+    ResponsiveApproach,
+    TerminalBearinging
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -25,23 +27,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
     %{degrees: pose.table_tilt, path: path.path, pivot: path.point, door: table["door"]}
   end
 
+  def posed_rays(pose) do
+    body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, nil, "A")
+    Map.new(~w(eye light), &{&1, Map.take(body[&1], ~w(origin direction))})
+  end
+
   def read(%{projection: projection} = side, purchase) do
     faces = Map.new(AtRestRegarding.standings("A"), &{&1.id, &1.corners})
     ninth = NinthPerch.read()
     [front, rear] = ninth.aperture
     planes = %{four: faces["monitor"], two: faces["two"], front: front, rear: rear}
     sign = &CardRelationings.point(&1, side.chart)
+    unmap = &CardRelationings.native_point(&1, side.chart)
 
     readings =
       for {name, ray} <- side.rays, into: %{} do
         origin = ray["origin"]
         direction = ray["direction"]
+        endpoint = add(origin, direction)
 
         hits =
           Map.new(planes, fn {key, corners} -> {key, rectangle(corners, origin, direction)} end)
 
         {name,
          Map.merge(hits, %{
+           origin: sign.(origin),
+           direction: sub(sign.(endpoint), sign.(origin)),
+           inverse_residual:
+             max(
+               norm(sub(unmap.(sign.(origin)), origin)),
+               norm(sub(unmap.(sign.(endpoint)), endpoint))
+             ),
+           through_near_aperture: through_near?(hits),
            table: polygon(projection.path, origin, direction),
            interface: nearest(purchase, origin, direction)
          })}
@@ -53,11 +70,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
       groundward: sign.(ninth.groundward.origin),
       ninth_flat: sign.(ninth.origin),
       table_pivot: sign.(projection.pivot),
+      door: projection[:door],
+      archways: TerminalBearinging.offices(),
+      near_aperture: %{
+        source: ninth.source,
+        faces: Enum.map([front, rear], fn corners -> Enum.map(corners, sign) end)
+      },
+      projected_two: %{
+        source: "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+        seam: Enum.map(ProjectioningManifold.reliable()["seam"], sign)
+      },
       readings: readings
     }
   end
 
   def read(_, _), do: nil
+
+  defp through_near?(%{front: %{forward: true, t: front}, rear: %{forward: true, t: rear}}),
+    do: abs(front - rear) > @epsilon
+
+  defp through_near?(_), do: false
 
   defp rectangle(face, p, d) do
     if hit = ProjectioningManifold.incidence(face, p, d) do

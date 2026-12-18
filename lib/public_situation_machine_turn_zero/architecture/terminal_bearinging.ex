@@ -17,6 +17,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.TerminalBearinging do
   @axes [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
   @epsilon 1.0e-9
 
+  def offices do
+    %{
+      incoming: %{
+        inscription: "THIS ONE BEARINGING ARCHWAY",
+        direction: "XT TOWARD YT TOWARD OVER ACROSS THERE",
+        relation: "HERE OVER ACROSS HERE"
+      },
+      outgoing: %{
+        inscription: "THIS ONE OTHER BEARINGING ARCHWAY",
+        direction: "YT TOWARD YT TOWARD HERE",
+        relation: "OVER ACROSS FROM HERE TOWARD THERE"
+      }
+    }
+  end
+
   def read(cards) do
     with %{"ship" => ship, "turns" => turns} <- TraversalingPurchase.course(cards),
          [prior, current] <- Enum.take(turns, -2),
@@ -30,26 +45,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.TerminalBearinging do
 
   def archway(%{"turn" => turn, "material" => material, "bearing" => bearing} = receipt, transfer)
       when is_integer(turn) and is_binary(material) and is_number(bearing) do
+    %{incoming: incoming, outgoing: outgoing} = offices()
+
     %{
       zeroeth:
         "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing.",
       from: get_in(receipt, ["needles", "from"]),
       incoming:
         if(transfer,
-          do: %{
-            inscription: "THIS ONE BEARINGING ARCHWAY",
-            relation: "HERE OVER ACROSS HERE",
-            receipt: transfer.terminal,
-            address: transfer.terminal_address,
-            frame: transfer.charts["A"].terminal
-          }
+          do:
+            Map.merge(incoming, %{
+              receipt: transfer.terminal,
+              address: transfer.terminal_address,
+              frame: transfer.charts["A"].terminal
+            })
         ),
-      outgoing: %{
-        inscription: "THIS ONE OTHER BEARINGING ARCHWAY",
-        relation: "OVER ACROSS FROM HERE TOWARD THERE",
-        receipt: Map.take(receipt, ~w(turn material revision bearing)),
-        frame: get_in(receipt, ["needles", "toward"])
-      }
+      outgoing:
+        Map.merge(outgoing, %{
+          receipt: Map.take(receipt, ~w(turn material revision bearing)),
+          frame: get_in(receipt, ["needles", "toward"])
+        })
     }
   end
 

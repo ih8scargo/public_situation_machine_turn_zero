@@ -58,14 +58,15 @@ function seamLines(side) {
   }
   const local=name=>{
     const ray=s.readings[name]
-    return name+" · Monitor FOUR "+parameter(ray.four)+" · TWO "+parameter(ray.two)+
-      " · Table "+parameter(ray.table)+" · NINTH rear "+parameter(ray.rear)+
+    return name+" · Monitor FOUR "+parameter(ray.four)+" · TWO Cross "+parameter(ray.two)+
+      " · Table "+parameter(ray.table)+" · near aperture front "+parameter(ray.front)+
+      " / rear "+parameter(ray.rear)+
       (ray.interface ? " · segment distance "+ray.interface.distance.toFixed(9) : "")
   }
   const point=p=>p.map(x=>x.toFixed(6)).join(", ")
   return [(side.acquired_tail ? "Acquired Tail ["+point(side.acquired_tail)+"]" :
     "Own Groundward ["+point(s.groundward)+"]. No acquired Tail.")+
-    " · Table Projectioning "+s.table_degrees+"° · signed ray parameters",
+    " · Table Projectioning "+s.table_degrees+"°"+(s.door ? " · own "+s.door : "")+" · signed ray parameters",
     ...((side.chart==="A" ? ["eye","light"] : ["light","eye"]).map(local))]
 }
 

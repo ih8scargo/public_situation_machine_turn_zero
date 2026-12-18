@@ -524,11 +524,20 @@ export class AtRestConjoint {
     }
     if (ninth) {
       const {eye, aimed_light: light} = ninth.prepared
+      const local = ninth.owner_local
       rows.push(
         ["Camera UP FROM UPON the NINTH", `Signed Perch ${point(ninth.reference)} · mounted owner-local Camera WITH Eye unavailable`],
         ["SEVENTH · Ray FOR Regarding", `TOWARD the material standing OVER ACROSS FROM HERE · prepared Eye ${interval([eye.from, eye.toward])}`],
-        ["SEVENTH · Light FOR Projectioning", `ALONG THROUGH this Ray FOR Regarding FROM OVER ACROSS THERE TOWARD HERE · prepared Light ${interval([light.from, light.toward])} · same-occurrence SEVENTH binding unavailable`]
+        ["SEVENTH · Light FOR Projectioning", `ALONGSIDE WITH Ray FOR Regarding · prepared Light ${interval([light.from, light.toward])} · same-occurrence SEVENTH binding unavailable`]
       )
+      if (local) {
+        const finite = ray => ray.through_near_aperture ? "forward through both faces" : "finite passage refused"
+        for (const {inscription, direction} of Object.values(local.archways)) rows.push([inscription, direction])
+        rows.push(
+          ["Projected S-E-A-M at TWO", `${interval(local.projected_two.seam)} · Regard from NINTH`],
+          ["ONE near aperture", `Eye ${finite(local.readings.eye)} · Light ${finite(local.readings.light)}`]
+        )
+      }
     }
     if (issuing) {
       const origin = issuing.inaugural ? `Inaugural Pocketing ${issuing.inaugural.pocket}` : "Exact inaugural source unavailable"
@@ -565,6 +574,14 @@ export class AtRestConjoint {
       ["Airiness Gauge", `Fixed comparison ${contact(gauge.road_comparison)} · measured arrival held`],
       ["Bounded receiving sequence", sequence.bound_intervals ? interval(sequence.bound_intervals) : sequence.missing]
     ])
+    const table = course.squares.there.table
+    if (table?.here_extent != null) {
+      const extent = value => Number(value.toFixed(6))
+      writeRows(squares, [
+        ["Table HALF FOR HERE", `${extent(table.here_extent)} u · ${interval(table.here)}`],
+        ["Table HALF FOR OVER ACROSS", `${extent(table.over_across_extent)} u · ${interval(table.over_across)}`]
+      ])
+    }
     evidence.textContent = JSON.stringify(course, null, 2)
   }
 

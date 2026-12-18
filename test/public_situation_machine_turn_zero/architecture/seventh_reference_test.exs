@@ -191,6 +191,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReferenceTest do
 
     [prior_turn, current_turn] = current["traversaling_purchase"]["turns"]
 
+    assert %{
+             incoming: %{
+               inscription: "THIS ONE BEARINGING ARCHWAY",
+               direction: "XT TOWARD YT TOWARD OVER ACROSS THERE",
+               relation: "HERE OVER ACROSS HERE",
+               receipt: %{"turn" => 1}
+             },
+             outgoing: %{
+               inscription: "THIS ONE OTHER BEARINGING ARCHWAY",
+               direction: "YT TOWARD YT TOWARD HERE",
+               relation: "OVER ACROSS FROM HERE TOWARD THERE",
+               receipt: %{"turn" => 2}
+             }
+           } =
+             TerminalBearinging.archway(
+               current_turn["reciprocalSuccession"],
+               TerminalBearinging.read(current)
+             )
+
+    assert %{incoming: nil} = TerminalBearinging.archway(prior_turn["reciprocalSuccession"], nil)
+
     forged =
       put_in(current_turn, ["reciprocalSuccession", "needles", "from", "address"], [
         0,

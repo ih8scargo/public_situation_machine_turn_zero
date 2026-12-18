@@ -250,7 +250,14 @@ try {
   assert.match(await coursePanel.textContent(), /Camera UP FROM UPON the NINTH/)
   assert.match(await coursePanel.textContent(), /mounted owner-local Camera WITH Eye unavailable/)
   assert.match(await coursePanel.textContent(), /TOWARD the material standing OVER ACROSS FROM HERE/)
-  assert.match(await coursePanel.textContent(), /ALONG THROUGH this Ray FOR Regarding FROM OVER ACROSS THERE TOWARD HERE/)
+  assert.match(await coursePanel.textContent(), /ALONGSIDE WITH Ray FOR Regarding/)
+  const optics = course.ninth_optics.owner_local
+  assert.equal(optics.near_aperture.faces.length, 2)
+  assert.equal(optics.archways.incoming.direction, "XT TOWARD YT TOWARD OVER ACROSS THERE")
+  assert.equal(optics.archways.outgoing.direction, "YT TOWARD YT TOWARD HERE")
+  assert.notDeepEqual(optics.readings.eye.origin, optics.readings.light.origin)
+  assert.equal(optics.readings.light.through_near_aperture, false)
+  assert.deepEqual(optics.projected_two.seam, course.squares.here.monitor_seam)
   assert.match(await coursePanel.textContent(), /YT TOWARD YT Issuing.*same-occurrence finite joint unavailable/)
 
   assert.equal(course.binding.reference, wall.reference)
@@ -280,6 +287,9 @@ try {
   const table = course.squares.there.table
   assert.deepEqual(table.here[1], table.over_across[0])
   near(table.over_across[1][0] - table.here[0][0], 3)
+  near(table.here_extent, 1.5)
+  near(table.over_across_extent, 1.5)
+  near(table.inverse_residual, 0)
   assert.ok(course.squares.groundward_here.contacts.length > 0)
   assert.equal(course.receipt, null)
   assert.equal(course.new_occupancy, 0)
@@ -299,6 +309,18 @@ try {
   const reciprocalOpening = await local("B")
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
+  const reciprocalOptics = reciprocalCourse.ninth_optics.owner_local
+  assert.equal(reciprocalOptics.door, optics.door)
+  for (const key of ["eye", "light"]) {
+    const ray = optics.readings[key]
+    const reciprocalRay = reciprocalOptics.readings[key]
+    pointNear(reciprocalRay.origin, pointB(ray.origin))
+    assert.equal(reciprocalRay.through_near_aperture, ray.through_near_aperture)
+    near(reciprocalRay.inverse_residual, 0)
+  }
+  pointNear(reciprocalCourse.squares.there.table.center, pointB(table.center))
+  near(reciprocalCourse.squares.there.table.here_extent, 1.5)
+  near(reciprocalCourse.squares.there.table.over_across_extent, 1.5)
   const reciprocalFraming = reciprocalCourse.file_framing
   const bHere = reciprocalCourse.here_here
   assert.equal(reciprocalCourse.pinning.signed_wall.xt_toward_yt.disposition,

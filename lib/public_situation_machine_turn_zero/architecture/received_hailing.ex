@@ -15,7 +15,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     CardThreshold,
     DirectedHarbor,
     DirectedSleeve,
-    EmbodiedRegarding,
     FurnishingSurface,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -184,7 +183,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
            AtRestRegarding.receiver(%{plane: plane}, chart),
          %{} <- StorybookingCourse.overlap(seventh, seventh) do
       pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
-      body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, nil, "A")
       stock = FurnishingSurface.geometry(FurnishingSurface.read(cards)["pivot"])
 
       %{
@@ -201,8 +199,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         seventh: seventh,
         projection: ReciprocalOptics.local(cards, pose),
         squares: [stock.pivot_upper, stock.pivot_lower],
-        rays:
-          Map.new(~w(eye light), fn key -> {key, Map.take(body[key], ~w(origin direction))} end)
+        rays: ReciprocalOptics.posed_rays(pose)
       }
     end
   end

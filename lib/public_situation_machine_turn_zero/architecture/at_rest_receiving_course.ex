@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     HeadTailRegistration,
     NinthPerch,
     ProjectioningManifold,
+    ReciprocalOptics,
     ResponsiveApproach,
     SameNeedleAssembly,
     SeamContacts,
@@ -34,6 +35,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     gauge = AtRestTableGauge.gauge()
     head_tail = HeadTailRegistration.read(proposal, road, nil)
     perch = NinthPerch.read()
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
     positions = receiving_positions(wall, opening.fifth)
     sequence = sequence(cards, proposal, road, head_tail, opening)
 
@@ -63,14 +65,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       eligibility: eligibility(opening, wall, cards),
       positions: positions,
       upper_monitor: upper_monitor(opening.aperture_facing),
-      ninth_optics: ninth_optics(perch, chart),
+      ninth_optics: ninth_optics(perch, cards, pose, chart),
       issuing: issuing(cards, wall, head_tail, chart),
       sequence: sequence,
       pinning: prepared_pinning(opening, wall, sequence.ordered),
       here_here:
         here_here(opening, wall, road, sequence.offset_reference.directed_reference_difference),
       bar: bar_read(bar, cards, road, chart),
-      regard: regard(wall, cards, chart),
+      regard: regard(wall, cards, pose, chart),
       standing: standing_references(cards, chart),
       squares: squares(opening, wall, perch),
       gauge: %{
@@ -198,7 +200,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     }
   end
 
-  defp ninth_optics(perch, chart) do
+  defp ninth_optics(perch, cards, pose, chart) do
     point = &CardRelationings.point(&1, chart)
     rail = NinthPerch.reciprocal_regard()
 
@@ -215,6 +217,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       reference: point.(perch.origin),
       rail: signed([rail.away, rail.toward], chart),
       prepared: readings,
+      owner_local:
+        ReciprocalOptics.read(
+          %{
+            chart: chart,
+            rays: ReciprocalOptics.posed_rays(pose),
+            projection: ReciprocalOptics.local(cards, pose)
+          },
+          nil
+        ),
       mounted_camera: nil,
       same_occurrence_seventh: nil
     }
@@ -366,8 +377,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     }
   end
 
-  defp regard(wall, cards, chart) do
-    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+  defp regard(wall, cards, pose, chart) do
     upper = CardRelationings.continuing()["pivot"]["upper"]
 
     %{
@@ -419,11 +429,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
        when is_list(point) do
     native = CardRelationings.native_point(point, chart)
     half = scale(unit(Computatorium.axes().across), width / 2)
+    [first, last] = ends = [sub(native, half), add(native, half)]
+    [from, toward] = signed(ends, chart)
 
     %{
       source: source,
-      here: signed([sub(native, half), native], chart),
-      over_across: signed([native, add(native, half)], chart)
+      center: point,
+      here: [from, point],
+      over_across: [point, toward],
+      width: width,
+      here_extent: norm(sub(point, from)),
+      over_across_extent: norm(sub(toward, point)),
+      inverse_residual:
+        max(
+          norm(sub(CardRelationings.native_point(from, chart), first)),
+          norm(sub(CardRelationings.native_point(toward, chart), last))
+        )
     }
   end
 
