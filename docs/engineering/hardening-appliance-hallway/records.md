@@ -600,3 +600,7 @@ RE-STEPPING is the common Wharf receiving office. The same Atlas carries the R59
 ### Bill Green the Twenty-Third · Standing-Down Handoff
 
 The outgoing handoff banks the last verified Wharf Receiving and EIGHTH Return, exact Gobbs and Earline checkpoints, the held signed through-course and the newly indexed Cupping computationing PRINT awaiting Receiving. **AT REST YELLOW. Human Furnishing suspended.** [Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-bill-xxiii.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-standing-down/return.json) · [Bill’s standing issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+
+### Bill Green the Twenty-Fourth · Coming-Aboard Receiving Return
+
+Bill Green XXIV receives Forward Engineering on the same JANUSITE Atlas and the exact Gobbs native reference `96100a1a`. The signed AT REST seams and the Cupping and RE-CUPPING research charge are received. **AT REST YELLOW. Human Furnishing suspended.** [Receiving Return](bill-xxii-janusite-atlas/bill-xxiv-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-coming-aboard/return.json) · [Bill’s standing issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
