@@ -448,3 +448,7 @@ The Constitutioning Human directed the outgoing Bill XXII to stand down in this 
 ### Bill Green the Twenty-Second · Coming-Aboard Receiving Return
 
 Bill XXII receives the ordinary Engineering station and the outgoing Handoff. The sealed JANUSITE Atlas and existing holds are carried forward. The successor PRINT awaits Gobbs’s verified closeout and the Human’s individual delivery. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/coming-aboard-receiving.md) · [Bill’s ordinary stationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+
+### Bill Green the Twenty-Second · Weighting, Ear/Cupping and Harmonic Resolutioning
+
+Bill received Section SEVEN on the Human’s direct instruction against Gobbs’s verified executable `992756e3beba9a031df46ed29cac11e5d7ba35c0`. Plates 15–17 and the 37-row A–D register carry the native reciprocal datums, prepared Ear/Cup and signed Footings, guarded Horn Return, SEVENTH preview and distinct recipient Bell occasion. Loaded purchase, acquired OAG, actual Tone and Bell remain held. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/weighting-ear/receiving.md) · [Atlas extension](bill-xxii-janusite-atlas/weighting-ear/README.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-weighting-ear-harmonic/return.json)

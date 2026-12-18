@@ -1,0 +1,2662 @@
+{
+  "executable": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+  "verified_closeout": "9bf98ca70ccea0b5ac491561725a9ee31ac15930",
+  "reference_appointment": {
+    "machine_piece": 3,
+    "cob": 1,
+    "conjoint": 4,
+    "force_direction": null,
+    "point_of_application": null,
+    "axis": null,
+    "signed_moment": null,
+    "weighting_to_frequency": null
+  },
+  "native_probe": {
+    "reference": {
+      "medium": [
+        "MEDIUM CASE",
+        "MEDIUM SHOE",
+        "STEADY PLUS STEADY"
+      ],
+      "reciprocal_points": {
+        "groundward": {
+          "b": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "a": [
+            3,
+            0,
+            -3
+          ],
+          "residual": 0.0
+        },
+        "sacral": {
+          "b": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "a": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "residual": 0.0
+        },
+        "seat": {
+          "b": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "a": [
+            3,
+            1,
+            -3
+          ],
+          "residual": 0.0
+        },
+        "soundCup": {
+          "b": [
+            6.0,
+            1.3299999999999996,
+            -1.4100000000000001
+          ],
+          "a": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "residual": 0.0
+        }
+      },
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "mounted_load": null
+    },
+    "signed_framing": {
+      "acquiredCeiling": {
+        "label": "Acquired Ceiling FROM HERE",
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "corners": [
+            [
+              3.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              9.0,
+              6.02,
+              -5.6
+            ],
+            [
+              3.0,
+              6.02,
+              -5.6
+            ]
+          ]
+        },
+        "a": {
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            3,
+            6,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              6.0,
+              -5.0
+            ],
+            [
+              6.0,
+              6.0,
+              -5.0
+            ],
+            [
+              6.0,
+              6.0,
+              1.0
+            ],
+            [
+              0.0,
+              6.0,
+              1.0
+            ]
+          ]
+        },
+        "key": "acquiredCeiling",
+        "source": "six-frame"
+      },
+      "approachingFloor": {
+        "label": "Approaching Flooring FROM HERE",
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "corners": [
+            [
+              3.0,
+              6.02,
+              -5.6
+            ],
+            [
+              9.0,
+              6.02,
+              -5.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              3.0,
+              0.019999999999999574,
+              -5.6
+            ]
+          ]
+        },
+        "a": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            3,
+            6,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              6.0,
+              -5.0
+            ],
+            [
+              0.0,
+              6.0,
+              -5.0
+            ]
+          ]
+        },
+        "key": "approachingFloor",
+        "source": "six-frame"
+      },
+      "floor": {
+        "label": "Grounding Flooring FROM HERE",
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "corners": [
+            [
+              3.0,
+              6.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              6.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ]
+          ]
+        },
+        "a": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            3,
+            0,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              6.0,
+              0.0,
+              1.0
+            ],
+            [
+              6.0,
+              0.0,
+              -5.0
+            ],
+            [
+              0.0,
+              0.0,
+              -5.0
+            ]
+          ]
+        },
+        "key": "floor",
+        "source": "six-frame"
+      },
+      "nextApproachingCeiling": {
+        "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -11.6
+          ],
+          "corners": [
+            [
+              3.0,
+              0.019999999999999574,
+              -11.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -11.6
+            ],
+            [
+              9.0,
+              6.02,
+              -11.6
+            ],
+            [
+              3.0,
+              6.02,
+              -11.6
+            ]
+          ]
+        },
+        "a": {
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            3,
+            12,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              12.0,
+              -5.0
+            ],
+            [
+              6.0,
+              12.0,
+              -5.0
+            ],
+            [
+              6.0,
+              12.0,
+              1.0
+            ],
+            [
+              0.0,
+              12.0,
+              1.0
+            ]
+          ]
+        },
+        "key": "nextApproachingCeiling",
+        "source": "six-frame"
+      }
+    },
+    "prepared_bar": {
+      "center": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "endpoints": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "middle": {
+        "id": "inscription-letter-13",
+        "index": 13,
+        "interval": [
+          0.48,
+          0.52
+        ],
+        "glyph": "U"
+      },
+      "piton_mount": null,
+      "what_for_mount": null
+    },
+    "cupping": {
+      "scope": "prepared comparison",
+      "fitted_support": null,
+      "supported_cup": null
+    },
+    "harmonic": {
+      "maximum": {
+        "available": 0.273511885,
+        "chord": 3.318600686,
+        "developed": 3.592112571,
+        "eligible": true,
+        "entered": 0.273511885,
+        "ratio": 0.9238576521214485
+      },
+      "zero": {
+        "available": 0.273511885,
+        "chord": 3.318600686,
+        "developed": 3.592112571,
+        "eligible": false,
+        "entered": 0,
+        "ratio": 1.0
+      },
+      "outside": null,
+      "zero_refusal": "No comparison within 80\u2013880 Hz at this Tone. Secure purchase pending.",
+      "midpoint": {
+        "available": 0.273511885,
+        "chord": 3.318600686,
+        "developed": 3.592112571,
+        "eligible": true,
+        "endpoint": 422.5857006470208,
+        "entered": 0.1367559425,
+        "hz": 440,
+        "level": 0.1,
+        "ratio": 0.9604220469250473,
+        "secure": null
+      },
+      "lower_frequency_refusal": "No comparison within 80\u2013880 Hz at this Tone. Secure purchase pending.",
+      "silent_level_endpoint": 422.5857006470208,
+      "operative_tone": null
+    }
+  },
+  "prior_signed_section": {
+    "source": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+    "same_occurrence": {
+      "fromFile": {
+        "file_id": "garden-notes",
+        "file": {
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "turn": 1,
+        "occasion": 11,
+        "term": "2b1f3a7abcd9c1eeddbcaa0aaca5e4ab28da3b5d40296ce5d68415e3897f2915"
+      },
+      "towardFile": {
+        "file_id": "garden-notes",
+        "file": {
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "turn": 2,
+        "occasion": 14,
+        "term": "0eb09a430ff558bbaeac82d4a121d73bd986678cd2cae7a3b27f769b9607a5c0"
+      },
+      "NeedleOccasion": 12,
+      "rooming": "rooming:pretend/01",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0,
+        0
+      ],
+      "phase": {
+        "prepared": null,
+        "office": "retained-tunnel",
+        "carried": 0
+      },
+      "retained_from": 1,
+      "chart": "owner A and corresponding B chart of same source",
+      "owner_label": "Published synthetic authorized owner; B has independent receiver authority.",
+      "Mounted_FT_TF_YT_TOWARD_XT": null,
+      "original_installed_Screen": null
+    },
+    "center_A": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "corners_A": [
+      [
+        5.903845430046717,
+        -0.3700000000000001,
+        1.0025781600197652
+      ],
+      [
+        5.092877202224299,
+        -0.3700000000000001,
+        -2.914350551798024
+      ],
+      [
+        5.092877202224299,
+        3.63,
+        -2.914350551798024
+      ],
+      [
+        5.903845430046717,
+        3.63,
+        1.0025781600197652
+      ]
+    ],
+    "stock_and_line_comparisons": {
+      "nominal_needle_against_same_receiver": {
+        "placed_A": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "placed_B": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "local_UVN": [
+          [
+            1.0833328797796697,
+            -0.42999999999999994,
+            -3.0418977713168096
+          ],
+          [
+            1.0833328797796697,
+            -0.07999999999999985,
+            -3.0418977713168096
+          ]
+        ],
+        "length_u": 0.3500000000000001,
+        "disposition": "parallel",
+        "max_inverse_u": 8.881784197001252e-16,
+        "actual_incidence": null
+      },
+      "reverse_regarding": {
+        "placed_A": [
+          [
+            3,
+            8.4,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -3
+          ]
+        ],
+        "placed_B": [
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        ],
+        "local_UVN": [
+          [
+            2.5081849246378622,
+            6.7700000000000005,
+            -2.0320479556197295
+          ],
+          [
+            2.5081849246378622,
+            0.77,
+            -2.0320479556197295
+          ]
+        ],
+        "length_u": 6.0,
+        "disposition": "parallel",
+        "max_inverse_u": 4.440892098500626e-16,
+        "actual_incidence": null
+      },
+      "xt_toward_yt": {
+        "placed_A": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3,
+            8.4,
+            -3
+          ]
+        ],
+        "placed_B": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ]
+        ],
+        "local_UVN": [
+          [
+            2.5081849246378622,
+            0.77,
+            -2.0320479556197295
+          ],
+          [
+            2.5081849246378622,
+            6.7700000000000005,
+            -2.0320479556197295
+          ]
+        ],
+        "length_u": 6.0,
+        "disposition": "parallel",
+        "max_inverse_u": 4.440892098500626e-16,
+        "actual_incidence": null
+      },
+      "yt_toward_yt": {
+        "placed_A": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ]
+        ],
+        "placed_B": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ]
+        ],
+        "local_UVN": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.0,
+            0.0
+          ]
+        ],
+        "length_u": 6.0,
+        "disposition": "coplanar",
+        "max_inverse_u": 0.0,
+        "actual_incidence": null
+      }
+    },
+    "nearest_geometric_interface": {
+      "address": "EIGHT/face/X/5/1/5",
+      "face_ids": [
+        "EIGHT/4/1/5/face/X/1",
+        "EIGHT/5/1/5/face/X/-1"
+      ],
+      "face_corners_A": [
+        [
+          5.5,
+          1.0,
+          -1.5
+        ],
+        [
+          5.5,
+          2.0,
+          -1.5
+        ],
+        [
+          5.5,
+          2.0,
+          -0.5
+        ],
+        [
+          5.5,
+          1.0,
+          -0.5
+        ]
+      ],
+      "face_normal_A": [
+        1,
+        0,
+        0
+      ],
+      "intersection_A": [
+        [
+          5.5,
+          2.0,
+          -0.947971449468476
+        ],
+        [
+          5.5,
+          1.0,
+          -0.9479714494684761
+        ]
+      ],
+      "intersection_B": [
+        [
+          8.5,
+          4.072028550531524,
+          -1.6
+        ],
+        [
+          8.5,
+          4.072028550531524,
+          -0.6
+        ]
+      ],
+      "length_u": 1.0,
+      "angle_to_retained_receiver_degrees": 11.697353046704071,
+      "earlier_angle_degrees": 11.42118627499929,
+      "receiver_normal_rotation_from_earlier_degrees": 0.2761667717056219,
+      "earlier_intersection_Z_u": -0.9477747107598942,
+      "intersection_z_change_u": -0.00019673870858183395,
+      "receiver_center_signed_X_gap_u": -0.0016386838644919521,
+      "native_face_corner_depth_range": [
+        -0.09082265312262244,
+        0.11191940383298199
+      ],
+      "functional_HALF_WEDGE_oriented_face_and_stitch": null
+    },
+    "Road_at_opening": [
+      {
+        "signed": 0.40029172580530936,
+        "segment": 4,
+        "parameter": 1,
+        "extent": "segment endpoint",
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "needle_cage": {
+      "shaft_length": 0.3500000000000001,
+      "dimensions": [
+        0.29999999999999977,
+        0.3000000000000004
+      ],
+      "supported_contact": null,
+      "intersection": {
+        "signed": 0.2903782792583607,
+        "parameter": 2.809876206219502,
+        "point": [
+          2.3,
+          2.183456672176826,
+          -1.4
+        ],
+        "inside": false,
+        "uv": [
+          0.6686337306432771,
+          10.577994402334808
+        ],
+        "signed_distance_from_tip": 0.6334566721768259,
+        "in_shaft": false,
+        "edge_margin": -2.873398320700446
+      }
+    },
+    "retained_screen_nil": null,
+    "retained_actual_YT_TOWARD_XT_nil": null
+  },
+  "prior_prepared_cupping": {
+    "apertureNormalIncidence": 0.9999999999999999,
+    "approach": [
+      0.9801980198019802,
+      0.0,
+      -0.19801980198019792
+    ],
+    "axis": [
+      -0.0,
+      0.9999999999999999,
+      0.0
+    ],
+    "collar": [
+      2.25,
+      1.275,
+      -1.425
+    ],
+    "collarBasis": [
+      [
+        -0.19801980198019783,
+        0.0,
+        -0.9801980198019801
+      ],
+      [
+        0.0,
+        0.9999999999999994,
+        0.0
+      ],
+      [
+        0.9801980198019801,
+        0.0,
+        -0.19801980198019783
+      ]
+    ],
+    "collarSource": "/piece/fittings/collar/0",
+    "cup": [
+      3,
+      1.81,
+      -3.69
+    ],
+    "cupBasis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "cupSource": "/tongue/cup/center",
+    "inverseResidual": 4.440892098500626e-16,
+    "nativeCollarAxis": [
+      -0.5345224838248479,
+      0.8017837257372732,
+      -0.2672612419124259
+    ],
+    "purchases": [
+      [
+        2.52,
+        1.81,
+        -3.49
+      ],
+      [
+        3.48,
+        1.81,
+        -3.49
+      ],
+      [
+        3.48,
+        2.03,
+        -3.49
+      ],
+      [
+        2.52,
+        2.03,
+        -3.49
+      ]
+    ],
+    "recovered": [
+      [
+        2.52,
+        1.81,
+        -3.49
+      ],
+      [
+        3.4799999999999995,
+        1.81,
+        -3.49
+      ],
+      [
+        3.4799999999999995,
+        2.03,
+        -3.49
+      ],
+      [
+        2.52,
+        2.03,
+        -3.49
+      ]
+    ],
+    "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+    "signedDegrees": 101.42118627499927,
+    "transported": [
+      [
+        2.541089108910891,
+        1.275,
+        -0.9941089108910891
+      ],
+      [
+        2.3509900990099006,
+        1.275,
+        -1.93509900990099
+      ],
+      [
+        2.3509900990099006,
+        1.4949999999999997,
+        -1.93509900990099
+      ],
+      [
+        2.541089108910891,
+        1.4949999999999997,
+        -0.9941089108910891
+      ]
+    ]
+  },
+  "closeout_checks": {
+    "physicalFixture": {
+      "firstMissing": "Loaded signed support face and ordered finite Ribbon ingress and egress through the appointed Machine Piece, Needle, Collar, receiver and Sleeve/FIVE on the same File, TERM and TURN.",
+      "retainedXTParallel": -2.032047956,
+      "earlierXTParallel": -2.044113804,
+      "shaftExtent": 0.35,
+      "shaftShort": 0.633456672,
+      "edgeMargin": -2.873398321,
+      "adjacentComparisonDegrees": 11.697353047,
+      "earlierComparisonDegrees": 11.421186275,
+      "mountedPurchase": null,
+      "actualReceipt": null
+    },
+    "ordinaryPreparedComparisons": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ],
+        "ceiling": [
+          3,
+          6,
+          -2
+        ],
+        "approachingFloor": [
+          3,
+          6,
+          -2
+        ],
+        "piece": {
+          "appointment": "Constitutioning Human Machine Piece",
+          "purchase": null
+        }
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ],
+        "ceiling": [
+          3,
+          6,
+          -2
+        ],
+        "approachingFloor": [
+          3,
+          6,
+          -2
+        ],
+        "piece": {
+          "appointment": "Constitutioning Human Machine Piece",
+          "purchase": null
+        }
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": "rooming:pretend/01/pocketing/02",
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": null
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true,
+            "pocketing": {
+              "parent": null,
+              "standing": "rooming:pretend/01/pocketing/02",
+              "approaching": "rooming:pretend/01/pocketing/01"
+            },
+            "footings": {
+              "footing": 3,
+              "framing": 6,
+              "alternatives": [
+                3,
+                12
+              ]
+            }
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ],
+        "ceiling": [
+          3,
+          6,
+          -2
+        ],
+        "approachingFloor": [
+          3,
+          6,
+          -2
+        ],
+        "piece": {
+          "appointment": "Constitutioning Human Machine Piece",
+          "purchase": null
+        }
+      }
+    ],
+    "syntheticWholeFraming": {
+      "ordinary": {
+        "frame": {
+          "floor": [
+            3,
+            0,
+            -2
+          ],
+          "completed": [],
+          "ceiling": [
+            3,
+            6,
+            -2
+          ],
+          "approaching_floor": [
+            3,
+            6,
+            -2
+          ],
+          "approaching_ceiling": [
+            3,
+            12,
+            -2
+          ]
+        },
+        "offices": [
+          {
+            "label": "Grounding Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  0.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                0,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  6.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            },
+            "key": "floor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Ceiling Closure FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  6.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                6,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -5.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            },
+            "key": "acquiredCeiling",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Approaching Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  6.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                6,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -5.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            },
+            "key": "approachingFloor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  12.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                12,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -11.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -11.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -11.6
+              ]
+            },
+            "key": "nextApproachingCeiling",
+            "source": "ConjointDiorama.framing/2"
+          }
+        ],
+        "recorded_landing": null
+      },
+      "current_turn": 3,
+      "pocket": null,
+      "door": "ROOMING/01",
+      "whole": {
+        "frame": {
+          "floor": [
+            3,
+            6,
+            -2
+          ],
+          "completed": [
+            {
+              "turn": 3,
+              "point": [
+                3,
+                6,
+                -2
+              ]
+            }
+          ],
+          "ceiling": [
+            3,
+            12,
+            -2
+          ],
+          "approaching_floor": [
+            3,
+            12,
+            -2
+          ],
+          "approaching_ceiling": [
+            3,
+            18,
+            -2
+          ]
+        },
+        "offices": [
+          {
+            "label": "Grounding Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  6.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                6,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -5.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            },
+            "key": "floor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Ceiling Closure FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  12.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                12,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -11.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -11.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -11.6
+              ]
+            },
+            "key": "acquiredCeiling",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Approaching Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  12.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  12.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                12,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -11.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -11.6
+              ]
+            },
+            "key": "approachingFloor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  18.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  18.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  18.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  18.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                18,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -17.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -17.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -17.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -17.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -17.6
+              ]
+            },
+            "key": "nextApproachingCeiling",
+            "source": "ConjointDiorama.framing/2"
+          }
+        ],
+        "recorded_landing": {
+          "turn": 3,
+          "point": [
+            3,
+            6,
+            -2
+          ],
+          "physical_receipt": null
+        },
+        "computational_framing": {
+          "actualAcquired": false,
+          "receipt": null,
+          "standing": "acquired"
+        }
+      },
+      "toward_prepared_footing": [
+        {
+          "address": "snail-radial-arc-v1/12",
+          "a": [
+            [
+              [
+                2.9721389586741203,
+                12.0,
+                -2.0776129008363795
+              ],
+              [
+                2.9880595537174806,
+                12.0,
+                -1.918406950402781
+              ],
+              [
+                3.0278610413258797,
+                12.0,
+                -1.9223870991636207
+              ],
+              [
+                3.0119404462825194,
+                12.0,
+                -2.081593049597219
+              ]
+            ],
+            [
+              [
+                2.9931616495231625,
+                12.151733626610355,
+                -2.079715169921283
+              ],
+              [
+                3.009082244566522,
+                12.151733626610355,
+                -1.920509219487685
+              ],
+              [
+                3.0473966390697416,
+                12.140901856413837,
+                -1.924340658938007
+              ],
+              [
+                3.031476044026382,
+                12.140901856413837,
+                -2.0835466093716053
+              ]
+            ]
+          ],
+          "b": [
+            [
+              [
+                5.972138958674121,
+                2.94238709916362,
+                -11.6
+              ],
+              [
+                5.9880595537174806,
+                3.1015930495972186,
+                -11.6
+              ],
+              [
+                6.027861041325879,
+                3.0976129008363786,
+                -11.6
+              ],
+              [
+                6.0119404462825194,
+                2.9384069504027805,
+                -11.6
+              ]
+            ],
+            [
+              [
+                5.993161649523163,
+                2.9402848300787165,
+                -11.751733626610354
+              ],
+              [
+                6.009082244566522,
+                3.0994907805123146,
+                -11.751733626610354
+              ],
+              [
+                6.047396639069742,
+                3.0956593410619924,
+                -11.740901856413837
+              ],
+              [
+                6.031476044026382,
+                2.9364533906283943,
+                -11.740901856413837
+              ]
+            ]
+          ],
+          "source": "coil-candidate-1:segment-0",
+          "receipt": null,
+          "pocket": "rooming:pretend/01/pocketing/02"
+        },
+        {
+          "address": "snail-radial-arc-v1/24",
+          "a": [
+            [
+              [
+                2.9574588591223225,
+                12.0,
+                -2.0706417109987125
+              ],
+              [
+                3.0042931426573802,
+                12.0,
+                -1.9176497181175232
+              ],
+              [
+                3.0425411408776775,
+                12.0,
+                -1.9293582890012877
+              ],
+              [
+                2.9957068573426198,
+                12.0,
+                -2.082350281882477
+              ]
+            ],
+            [
+              [
+                2.983423229745293,
+                12.153068699082104,
+                -2.07858998772003
+              ],
+              [
+                3.030257513280351,
+                12.153068699082104,
+                -1.9255979948388406
+              ],
+              [
+                3.0662606737810143,
+                12.139566783942088,
+                -1.9366193705023091
+              ],
+              [
+                3.0194263902459566,
+                12.139566783942088,
+                -2.0896113633834985
+              ]
+            ]
+          ],
+          "b": [
+            [
+              [
+                5.9574588591223225,
+                2.949358289001287,
+                -11.6
+              ],
+              [
+                6.00429314265738,
+                3.1023502818824764,
+                -11.6
+              ],
+              [
+                6.0425411408776775,
+                3.090641710998712,
+                -11.6
+              ],
+              [
+                5.99570685734262,
+                2.9376497181175227,
+                -11.6
+              ]
+            ],
+            [
+              [
+                5.983423229745293,
+                2.94141001227997,
+                -11.753068699082103
+              ],
+              [
+                6.03025751328035,
+                3.094402005161159,
+                -11.753068699082103
+              ],
+              [
+                6.066260673781015,
+                3.0833806294976904,
+                -11.739566783942088
+              ],
+              [
+                6.019426390245957,
+                2.930388636616501,
+                -11.739566783942088
+              ]
+            ]
+          ],
+          "source": "coil-candidate-2:segment-0",
+          "receipt": null,
+          "pocket": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "registered_pockets": [
+        "rooming:pretend/01/pocketing/01",
+        "rooming:pretend/01/pocketing/02"
+      ],
+      "previously": {
+        "frame": {
+          "floor": [
+            3,
+            0,
+            -2
+          ],
+          "completed": [],
+          "ceiling": [
+            3,
+            6,
+            -2
+          ],
+          "approaching_floor": [
+            3,
+            6,
+            -2
+          ],
+          "approaching_ceiling": [
+            3,
+            12,
+            -2
+          ]
+        },
+        "offices": [
+          {
+            "label": "Grounding Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  0.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                0,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  6.02,
+                  0.3999999999999999
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            },
+            "key": "floor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Ceiling Closure FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  6.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                6,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -5.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            },
+            "key": "acquiredCeiling",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "Approaching Flooring FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  1.0
+                ],
+                [
+                  6.0,
+                  6.0,
+                  -5.0
+                ],
+                [
+                  0.0,
+                  6.0,
+                  -5.0
+                ]
+              ],
+              "center": [
+                3,
+                6,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -5.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -5.6
+                ],
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -5.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            },
+            "key": "approachingFloor",
+            "source": "ConjointDiorama.framing/2"
+          },
+          {
+            "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+            "a": {
+              "normal": [
+                0,
+                -1,
+                0
+              ],
+              "corners": [
+                [
+                  0.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  -5.0
+                ],
+                [
+                  6.0,
+                  12.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  12.0,
+                  1.0
+                ]
+              ],
+              "center": [
+                3,
+                12,
+                -2
+              ]
+            },
+            "b": {
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "corners": [
+                [
+                  3.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  0.019999999999999574,
+                  -11.6
+                ],
+                [
+                  9.0,
+                  6.02,
+                  -11.6
+                ],
+                [
+                  3.0,
+                  6.02,
+                  -11.6
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0199999999999996,
+                -11.6
+              ]
+            },
+            "key": "nextApproachingCeiling",
+            "source": "ConjointDiorama.framing/2"
+          }
+        ],
+        "recorded_landing": null
+      },
+      "signed_source": {
+        "actualAcquired": false,
+        "ceiling": [
+          3,
+          6,
+          -2
+        ],
+        "ceilingOccasion": 11,
+        "entryOccasion": 13,
+        "exitOccasion": 12,
+        "floor": [
+          3,
+          0,
+          -2
+        ],
+        "footingEvidence": [
+          {
+            "id": "restep-frame/1/footing/1",
+            "ordinaryMaterial": "card-pretend/8",
+            "station": 12
+          },
+          {
+            "id": "restep-frame/1/footing/2",
+            "ordinaryMaterial": "card-pretend/10",
+            "station": 24
+          }
+        ],
+        "receipt": null,
+        "standing": "acquired",
+        "tunnel": {
+          "openedAt": 1,
+          "pocket": "rooming:pretend/01/pocketing/02"
+        },
+        "turn": 3
+      },
+      "stage_occasions": [
+        11,
+        12,
+        13,
+        15
+      ],
+      "camera_unchanged": true
+    },
+    "ownerHornReturn": {
+      "executable": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+      "currentFileChecked": true,
+      "pendingTurn": 0,
+      "signedPocketing": "rooming:pretend/01/pocketing/02",
+      "nativeRefusal": "UN-BUTTONING is premature before the particular Pocketing Confirmationing.",
+      "pendingReturn": true,
+      "release": false,
+      "outReading": null,
+      "sameOccurrenceLanterning": 2,
+      "unchanged": true
+    },
+    "privateLesson": {
+      "teacherMarks": 39,
+      "studentMarks": 20,
+      "authorReturns": [
+        true,
+        true
+      ],
+      "recipientReturns": [
+        true,
+        true
+      ],
+      "nativeChecks": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true
+      }
+    }
+  },
+  "qualified_at_this_occurrence": {
+    "loaded_machine_piece": null,
+    "retained_loaded_five": null,
+    "fully_reclasped_lock": null,
+    "operative_tone": null,
+    "acquired_oag": null,
+    "qualified_bell": null,
+    "actual_receipt": null
+  }
+}
