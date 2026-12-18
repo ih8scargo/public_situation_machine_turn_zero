@@ -1,0 +1,39 @@
+{
+  "office": "Gobbs · Reciprocal AT REST · prepared Cushion and Collar comparison",
+  "entry": {
+    "commit": "15d3ed83f192c20f198448357809f56bc9338f48",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-reciprocal-cushion-collar-native.json"
+  },
+  "candidate": "079962b0bbb0dc8fcd2b8b98cfb9dd59dadb75f9",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-33",
+      "disposition": "continuing",
+      "account": "Both owner-local Collar segments refuse the prepared stock. The Central Needle appointment and measured trial HALFs stand. Actual loaded Needle, two same-phase Cushion footprints and the OAG pivot transform remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Eight signed /02 readings preserve both directed segments, crossed control, comparative HALF spans, and exact scoped Return.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "079962b0bbb0dc8fcd2b8b98cfb9dd59dadb75f9",
+      "check": "test/browser/cr089.mjs",
+      "covers": [
+        "AC-33"
+      ],
+      "encompassing": false,
+      "evidence": {
+        "commit": "7065ec7c7670b49b315f4ebf80a48698e0cc5ef5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-at-rest/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
