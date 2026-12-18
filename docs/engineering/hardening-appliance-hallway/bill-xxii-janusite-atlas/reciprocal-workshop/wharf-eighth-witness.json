@@ -1,0 +1,5168 @@
+{
+  "standing": "AT REST YELLOW · Human Furnishing suspended",
+  "authority": "c3c4e06021f6078fbf9db06bc40a6abd8a849f6d",
+  "directed_inscriptions_authority": "d2027dc546eabd6b4481dcfea14579d11a8c5a8d",
+  "exact_executable": "8241be4528d65e106f1d1589a632fc0b7dbd123c",
+  "appointed_common_receiving_office": "RE-STEPPING",
+  "publication_receipt": "Inspectioning witness only; no material receipt",
+  "tuple_ledger": {
+    "native_reference": "priv/tuple/canonical_tuple_positions.md",
+    "orientationing_projection_crossing": 3,
+    "purchase_toward": 4,
+    "out_among_with_excursioning": 5,
+    "standing_in_holding": 6
+  },
+  "native": {
+    "a": {
+      "chart": "A",
+      "turn": 2,
+      "axes": {
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "lateral": [
+          1,
+          0,
+          0
+        ],
+        "seat_out": [
+          0,
+          0,
+          1
+        ]
+      },
+      "starting_body": {
+        "source": "EmbodiedRegarding.read/4 · own Seat and PITTONING",
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "enrolled_endpoints": null,
+        "named_points": [
+          {
+            "id": "sacral-point",
+            "label": "Sacral PITTONING",
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          },
+          {
+            "id": "left-hip",
+            "label": "Left hip",
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ]
+          },
+          {
+            "id": "right-hip",
+            "label": "Right hip",
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          }
+        ]
+      },
+      "placed_four": [
+        {
+          "id": "xt-to-xt-leg",
+          "native": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "points": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "chart": "A",
+          "inscription": "XT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "signed_delta": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "unit_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "up_u": 4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "native": [
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "points": [
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ]
+          ],
+          "chart": "A",
+          "inscription": "XT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "signed_delta": [
+            -0.8237799635429415,
+            0.0,
+            -3.9142542804045295
+          ],
+          "unit_axis": [
+            -0.20594499088573545,
+            0.0,
+            -0.9785635701011328
+          ],
+          "up_u": 0.0,
+          "seat_out_u": -3.9142542804045295,
+          "lateral_u": -0.8237799635429415,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            -0.8237799635429415,
+            0.0,
+            -3.9142542804045295
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "native": [
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "points": [
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ]
+          ],
+          "chart": "A",
+          "inscription": "YT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "signed_delta": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "unit_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "up_u": -4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "native": [
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "points": [
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ]
+          ],
+          "chart": "A",
+          "inscription": "YT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "signed_delta": [
+            0.8237799635429415,
+            0.0,
+            3.9142542804045295
+          ],
+          "unit_axis": [
+            0.20594499088573545,
+            0.0,
+            0.9785635701011328
+          ],
+          "up_u": 0.0,
+          "seat_out_u": 3.9142542804045295,
+          "lateral_u": 0.8237799635429415,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.8237799635429415,
+            0.0,
+            3.9142542804045295
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+        }
+      ],
+      "fixed_TO": [
+        {
+          "id": "xt-to-xt",
+          "source": "ProjectioningManifold.reliable/0 · seam and guide",
+          "points": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ]
+          ],
+          "inscription": "XT TO XT",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "xt-to-yt",
+          "source": "diagonal-B · straight Doll Stand comparison",
+          "points": [
+            [
+              0,
+              6,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "inscription": "XT TO YT",
+          "standing": "Historical straight reference · mounted Stand held",
+          "measure": null
+        },
+        {
+          "id": "yt-to-yt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "YT TO YT",
+          "standing": "Same SIX Reference as YT TO XT · separate office",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "yt-to-xt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "YT TO XT",
+          "standing": "SIX Collar reference · shared Wall mount held",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-survey",
+          "source": {
+            "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+            "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+          },
+          "points": [
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "inscription": "Surveyed Wall",
+          "standing": "Separate 4√2 candidate",
+          "measure": {
+            "unit": "u",
+            "value": 5.65685424949238,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "transverse-one",
+          "source": "xt-to-xt-from-here",
+          "points": [
+            [
+              3,
+              0,
+              -4
+            ],
+            [
+              3,
+              1,
+              -4
+            ]
+          ],
+          "inscription": "Local ONE",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "six-arc",
+          "source": "AnchoredProjectioning.tongue/2 · Return ALONG THROUGH SIX · PRETEND",
+          "points": [
+            [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            [
+              3.0,
+              2.3105400078436094,
+              -1.026376804197243
+            ],
+            [
+              3.0,
+              2.222482022603805,
+              -1.0571114301391256
+            ],
+            [
+              3.0,
+              2.136038183679997,
+              -1.0921298354197193
+            ],
+            [
+              3.0,
+              2.0514167418517393,
+              -1.1313476576334525
+            ],
+            [
+              3.0,
+              1.9688215575843597,
+              -1.1746704176115368
+            ],
+            [
+              3.0,
+              1.913726495558366,
+              -1.2071114213088638
+            ],
+            [
+              3.0,
+              1.8884516099112416,
+              -1.2219937470305597
+            ],
+            [
+              3.0,
+              1.8105005170759052,
+              -1.2732036398449167
+            ],
+            [
+              3.0,
+              1.735156070088701,
+              -1.3281767269373608
+            ],
+            [
+              3.0,
+              1.662599780321814,
+              -1.3867805733260128
+            ],
+            [
+              3.0,
+              1.5930064422324746,
+              -1.4488739972118319
+            ],
+            [
+              3.0,
+              1.5265437122677952,
+              -1.5143074100979348
+            ],
+            [
+              3.0,
+              1.5031045978413773,
+              -1.5397663575707603
+            ],
+            [
+              3.0,
+              1.463371704965709,
+              -1.5829231771613896
+            ],
+            [
+              3.0,
+              1.403642607225021,
+              -1.654555997009309
+            ],
+            [
+              3.0,
+              1.3475003116738389,
+              -1.7290332999043851
+            ],
+            [
+              3.0,
+              1.295080070019631,
+              -1.8061756635005026
+            ],
+            [
+              3.0,
+              1.2465081672160125,
+              -1.8857972450868847
+            ],
+            [
+              3.0,
+              1.201901617231234,
+              -1.967706229299464
+            ],
+            [
+              3.0,
+              1.1996092477540692,
+              -1.9724567631014058
+            ],
+            [
+              3.0,
+              1.1613678811512804,
+              -2.0517052902208923
+            ],
+            [
+              3.0,
+              1.1250046082967051,
+              -2.137592066755961
+            ],
+            [
+              3.0,
+              1.09289940097686,
+              -2.2251596501372037
+            ],
+            [
+              3.0,
+              1.0651296034482645,
+              -2.3141970823862414
+            ],
+            [
+              3.0,
+              1.0417621155855104,
+              -2.404489864530027
+            ],
+            [
+              3.0,
+              1.027730347032394,
+              -2.4722638258820604
+            ],
+            [
+              3.0,
+              1.0228532317136096,
+              -2.4958204733476634
+            ],
+            [
+              3.0,
+              1.0084485049900334,
+              -2.5879688854028924
+            ],
+            [
+              3.0,
+              0.9985826376631619,
+              -2.680713107099825
+            ],
+            [
+              3.0,
+              0.9932793974715348,
+              -2.773829709484958
+            ],
+            [
+              3.0,
+              0.992551560385283,
+              -2.8670943665070956
+            ],
+            [
+              3.0,
+              0.9964008798276973,
+              -2.9602823954384525
+            ],
+            [
+              3.0,
+              1.0000000000000002,
+              -3.0
+            ]
+          ],
+          "inscription": "Reference Arc OF SIX",
+          "standing": "Native Return comparison · mounted fit held",
+          "measure": {
+            "unit": "u",
+            "value": 2.6513702592001986,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "four-gauge",
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "points": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "inscription": "FOUR Gauge return",
+          "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+          "measure": null
+        },
+        {
+          "id": "table-three",
+          "source": "Computatorium.registration/0 · finished Table",
+          "points": [
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "inscription": "THREE · Table datum",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "table-here",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              4.5,
+              3.0,
+              -2.0
+            ],
+            [
+              6,
+              3,
+              -2
+            ]
+          ],
+          "inscription": "Table · HERE 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "table-across",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              6,
+              3,
+              -2
+            ],
+            [
+              7.5,
+              3.0,
+              -2.0
+            ]
+          ],
+          "inscription": "Table · OVER ACROSS 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "reference-pinning",
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE",
+          "points": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "Reference Arc PINNING",
+          "standing": "FIRST Holding ZERO · Reference Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "traversaling-pinning",
+          "source": "room-ribbon:1",
+          "points": [
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "inscription": "Traversaling Arc PINNING",
+          "standing": "SECOND Holding ZERO · Traversaling Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "wall-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "inscription": "Longhouse edge · .90 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.8999999999999998,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-half-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Longhouse half-edge · .45 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.4499999999999999,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "right-angle",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "90° · Wall reference",
+          "standing": "Orthogonal legs in the registered Wall frame",
+          "measure": null
+        },
+        {
+          "id": "triangle-diagonal",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "√2 · Wall comparison",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.6363961030678927,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "screen-center",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Longhouse Screen center",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-sample",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3.1406250000000004,
+              1.63,
+              -1.8962500000000002
+            ],
+            [
+              3.1575,
+              1.63,
+              -1.9425000000000001
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -1.98875
+            ],
+            [
+              3.1799999999999997,
+              1.63,
+              -2.035
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.08125
+            ],
+            [
+              3.1875000000000004,
+              1.63,
+              -2.1275
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.17375
+            ],
+            [
+              3.18,
+              1.63,
+              -2.2199999999999998
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -2.26625
+            ],
+            [
+              3.1575,
+              1.63,
+              -2.3125
+            ],
+            [
+              3.140625,
+              1.63,
+              -2.35875
+            ],
+            [
+              3.12,
+              1.63,
+              -2.405
+            ],
+            [
+              3.095625,
+              1.63,
+              -2.45125
+            ],
+            [
+              3.0675000000000003,
+              1.63,
+              -2.4975
+            ],
+            [
+              3.035625,
+              1.63,
+              -2.5437499999999997
+            ],
+            [
+              3,
+              1.63,
+              -2.59
+            ]
+          ],
+          "inscription": "Bow String · retained sample",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-return",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Bow String · center Return",
+          "standing": "YT TOWARD XT FROM OVER ACROSS THERE TOWARD HERE · support held",
+          "measure": null
+        }
+      ]
+    },
+    "b_native": {
+      "chart": "A",
+      "turn": 2,
+      "axes": {
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "lateral": [
+          1,
+          0,
+          0
+        ],
+        "seat_out": [
+          0,
+          0,
+          1
+        ]
+      },
+      "starting_body": {
+        "source": "EmbodiedRegarding.read/4 · own Seat and PITTONING",
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "enrolled_endpoints": null,
+        "named_points": [
+          {
+            "id": "sacral-point",
+            "label": "Sacral PITTONING",
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          },
+          {
+            "id": "left-hip",
+            "label": "Left hip",
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ]
+          },
+          {
+            "id": "right-hip",
+            "label": "Right hip",
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          }
+        ]
+      },
+      "placed_four": [
+        {
+          "id": "xt-to-xt-leg",
+          "native": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "points": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "chart": "A",
+          "inscription": "XT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "signed_delta": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "unit_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "up_u": 4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "native": [
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "points": [
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ]
+          ],
+          "chart": "A",
+          "inscription": "XT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "signed_delta": [
+            -0.8237799635429415,
+            0.0,
+            -3.9142542804045295
+          ],
+          "unit_axis": [
+            -0.20594499088573545,
+            0.0,
+            -0.9785635701011328
+          ],
+          "up_u": 0.0,
+          "seat_out_u": -3.9142542804045295,
+          "lateral_u": -0.8237799635429415,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            -0.8237799635429415,
+            0.0,
+            -3.9142542804045295
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "native": [
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "points": [
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ]
+          ],
+          "chart": "A",
+          "inscription": "YT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "signed_delta": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "unit_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "up_u": -4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            -4.0,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "native": [
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "points": [
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ]
+          ],
+          "chart": "A",
+          "inscription": "YT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "signed_delta": [
+            0.8237799635429415,
+            0.0,
+            3.9142542804045295
+          ],
+          "unit_axis": [
+            0.20594499088573545,
+            0.0,
+            0.9785635701011328
+          ],
+          "up_u": 0.0,
+          "seat_out_u": 3.9142542804045295,
+          "lateral_u": 0.8237799635429415,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.8237799635429415,
+            0.0,
+            3.9142542804045295
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+        }
+      ],
+      "fixed_TO": [
+        {
+          "id": "xt-to-xt",
+          "source": "ProjectioningManifold.reliable/0 · seam and guide",
+          "points": [
+            [
+              1.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5.0,
+              2.4,
+              -1.0
+            ]
+          ],
+          "inscription": "XT TO XT",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "xt-to-yt",
+          "source": "diagonal-B · straight Doll Stand comparison",
+          "points": [
+            [
+              0,
+              6,
+              0
+            ],
+            [
+              6,
+              0,
+              0
+            ]
+          ],
+          "inscription": "XT TO YT",
+          "standing": "Historical straight reference · mounted Stand held",
+          "measure": null
+        },
+        {
+          "id": "yt-to-yt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "YT TO YT",
+          "standing": "Same SIX Reference as YT TO XT · separate office",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "yt-to-xt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "YT TO XT",
+          "standing": "SIX Collar reference · shared Wall mount held",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-survey",
+          "source": {
+            "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+            "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+          },
+          "points": [
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "inscription": "Surveyed Wall",
+          "standing": "Separate 4√2 candidate",
+          "measure": {
+            "unit": "u",
+            "value": 5.65685424949238,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "transverse-one",
+          "source": "xt-to-xt-from-here",
+          "points": [
+            [
+              3,
+              0,
+              -4
+            ],
+            [
+              3,
+              1,
+              -4
+            ]
+          ],
+          "inscription": "Local ONE",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "six-arc",
+          "source": "AnchoredProjectioning.tongue/2 · Return ALONG THROUGH SIX · PRETEND",
+          "points": [
+            [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            [
+              3.0,
+              2.3105400078436094,
+              -1.026376804197243
+            ],
+            [
+              3.0,
+              2.222482022603805,
+              -1.0571114301391256
+            ],
+            [
+              3.0,
+              2.136038183679997,
+              -1.0921298354197193
+            ],
+            [
+              3.0,
+              2.0514167418517393,
+              -1.1313476576334525
+            ],
+            [
+              3.0,
+              1.9688215575843597,
+              -1.1746704176115368
+            ],
+            [
+              3.0,
+              1.913726495558366,
+              -1.2071114213088638
+            ],
+            [
+              3.0,
+              1.8884516099112416,
+              -1.2219937470305597
+            ],
+            [
+              3.0,
+              1.8105005170759052,
+              -1.2732036398449167
+            ],
+            [
+              3.0,
+              1.735156070088701,
+              -1.3281767269373608
+            ],
+            [
+              3.0,
+              1.662599780321814,
+              -1.3867805733260128
+            ],
+            [
+              3.0,
+              1.5930064422324746,
+              -1.4488739972118319
+            ],
+            [
+              3.0,
+              1.5265437122677952,
+              -1.5143074100979348
+            ],
+            [
+              3.0,
+              1.5031045978413773,
+              -1.5397663575707603
+            ],
+            [
+              3.0,
+              1.463371704965709,
+              -1.5829231771613896
+            ],
+            [
+              3.0,
+              1.403642607225021,
+              -1.654555997009309
+            ],
+            [
+              3.0,
+              1.3475003116738389,
+              -1.7290332999043851
+            ],
+            [
+              3.0,
+              1.295080070019631,
+              -1.8061756635005026
+            ],
+            [
+              3.0,
+              1.2465081672160125,
+              -1.8857972450868847
+            ],
+            [
+              3.0,
+              1.201901617231234,
+              -1.967706229299464
+            ],
+            [
+              3.0,
+              1.1996092477540692,
+              -1.9724567631014058
+            ],
+            [
+              3.0,
+              1.1613678811512804,
+              -2.0517052902208923
+            ],
+            [
+              3.0,
+              1.1250046082967051,
+              -2.137592066755961
+            ],
+            [
+              3.0,
+              1.09289940097686,
+              -2.2251596501372037
+            ],
+            [
+              3.0,
+              1.0651296034482645,
+              -2.3141970823862414
+            ],
+            [
+              3.0,
+              1.0417621155855104,
+              -2.404489864530027
+            ],
+            [
+              3.0,
+              1.027730347032394,
+              -2.4722638258820604
+            ],
+            [
+              3.0,
+              1.0228532317136096,
+              -2.4958204733476634
+            ],
+            [
+              3.0,
+              1.0084485049900334,
+              -2.5879688854028924
+            ],
+            [
+              3.0,
+              0.9985826376631619,
+              -2.680713107099825
+            ],
+            [
+              3.0,
+              0.9932793974715348,
+              -2.773829709484958
+            ],
+            [
+              3.0,
+              0.992551560385283,
+              -2.8670943665070956
+            ],
+            [
+              3.0,
+              0.9964008798276973,
+              -2.9602823954384525
+            ],
+            [
+              3.0,
+              1.0000000000000002,
+              -3.0
+            ]
+          ],
+          "inscription": "Reference Arc OF SIX",
+          "standing": "Native Return comparison · mounted fit held",
+          "measure": {
+            "unit": "u",
+            "value": 2.6513702592001986,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "four-gauge",
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "points": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "inscription": "FOUR Gauge return",
+          "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+          "measure": null
+        },
+        {
+          "id": "table-three",
+          "source": "Computatorium.registration/0 · finished Table",
+          "points": [
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "inscription": "THREE · Table datum",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "table-here",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              4.5,
+              3.0,
+              -2.0
+            ],
+            [
+              6,
+              3,
+              -2
+            ]
+          ],
+          "inscription": "Table · HERE 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "table-across",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              6,
+              3,
+              -2
+            ],
+            [
+              7.5,
+              3.0,
+              -2.0
+            ]
+          ],
+          "inscription": "Table · OVER ACROSS 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "reference-pinning",
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE",
+          "points": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "inscription": "Reference Arc PINNING",
+          "standing": "FIRST Holding ZERO · Reference Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "traversaling-pinning",
+          "source": "room-ribbon:1",
+          "points": [
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "inscription": "Traversaling Arc PINNING",
+          "standing": "SECOND Holding ZERO · Traversaling Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "wall-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "inscription": "Longhouse edge · .90 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.8999999999999998,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-half-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Longhouse half-edge · .45 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.4499999999999999,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "right-angle",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "90° · Wall reference",
+          "standing": "Orthogonal legs in the registered Wall frame",
+          "measure": null
+        },
+        {
+          "id": "triangle-diagonal",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1.0
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "√2 · Wall comparison",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.6363961030678927,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "screen-center",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Longhouse Screen center",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-sample",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3.1406250000000004,
+              1.63,
+              -1.8962500000000002
+            ],
+            [
+              3.1575,
+              1.63,
+              -1.9425000000000001
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -1.98875
+            ],
+            [
+              3.1799999999999997,
+              1.63,
+              -2.035
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.08125
+            ],
+            [
+              3.1875000000000004,
+              1.63,
+              -2.1275
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.17375
+            ],
+            [
+              3.18,
+              1.63,
+              -2.2199999999999998
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -2.26625
+            ],
+            [
+              3.1575,
+              1.63,
+              -2.3125
+            ],
+            [
+              3.140625,
+              1.63,
+              -2.35875
+            ],
+            [
+              3.12,
+              1.63,
+              -2.405
+            ],
+            [
+              3.095625,
+              1.63,
+              -2.45125
+            ],
+            [
+              3.0675000000000003,
+              1.63,
+              -2.4975
+            ],
+            [
+              3.035625,
+              1.63,
+              -2.5437499999999997
+            ],
+            [
+              3,
+              1.63,
+              -2.59
+            ]
+          ],
+          "inscription": "Bow String · retained sample",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-return",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "inscription": "Bow String · center Return",
+          "standing": "YT TOWARD XT FROM OVER ACROSS THERE TOWARD HERE · support held",
+          "measure": null
+        }
+      ]
+    },
+    "b_chart": {
+      "chart": "B",
+      "turn": 2,
+      "axes": {
+        "up": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "lateral": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "seat_out": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "starting_body": {
+        "source": "EmbodiedRegarding.read/4 · own Seat and PITTONING",
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "enrolled_endpoints": null,
+        "named_points": [
+          {
+            "id": "sacral-point",
+            "label": "Sacral PITTONING",
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          },
+          {
+            "id": "left-hip",
+            "label": "Left hip",
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ]
+          },
+          {
+            "id": "right-hip",
+            "label": "Right hip",
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+            "phase": "Registered local point",
+            "point": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ]
+          }
+        ]
+      },
+      "placed_four": [
+        {
+          "id": "xt-to-xt-leg",
+          "native": [
+            [
+              5.910251297906978,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.910251297906978,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          "points": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ]
+          ],
+          "chart": "B",
+          "inscription": "XT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ],
+          "signed_delta": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "unit_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up_u": 4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "native": [
+            [
+              5.910251297906978,
+              3.63,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364038,
+              3.63,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ],
+          "points": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ]
+          ],
+          "chart": "B",
+          "inscription": "XT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          "signed_delta": [
+            -0.8237799635429397,
+            -3.9142542804045295,
+            0.0
+          ],
+          "unit_axis": [
+            -0.205944990885735,
+            -0.9785635701011328,
+            0.0
+          ],
+          "up_u": 0.0,
+          "seat_out_u": -3.9142542804045295,
+          "lateral_u": -0.8237799635429397,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            -0.8237799635429397,
+            -3.9142542804045295,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "native": [
+            [
+              5.086471334364038,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364038,
+              -0.3700000000000001,
+              -2.913013336091394
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          "points": [
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ]
+          ],
+          "chart": "B",
+          "inscription": "YT TOWARD YT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          },
+          "toward": [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          "signed_delta": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "unit_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "up_u": -4.0,
+          "seat_out_u": 0.0,
+          "lateral_u": 0.0,
+          "chord_u": 4.0,
+          "developed_polyline_u": 4.0,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.0,
+            0.0,
+            4.0
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "native": [
+            [
+              5.086471334364038,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906978,
+              -0.3700000000000001,
+              1.0012409443131354
+            ]
+          ],
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          "points": [
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ]
+          ],
+          "chart": "B",
+          "inscription": "YT TOWARD XT",
+          "standing": "Recorded TURN 2",
+          "measure": {
+            "unit": "u",
+            "value": 3.9999999999999987,
+            "kind": "chord"
+          },
+          "toward": [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          "signed_delta": [
+            0.8237799635429397,
+            3.9142542804045295,
+            0.0
+          ],
+          "unit_axis": [
+            0.205944990885735,
+            0.9785635701011328,
+            0.0
+          ],
+          "up_u": 0.0,
+          "seat_out_u": 3.9142542804045295,
+          "lateral_u": 0.8237799635429397,
+          "chord_u": 3.9999999999999987,
+          "developed_polyline_u": 3.9999999999999987,
+          "inverse_error_u": 0.0,
+          "axis": [
+            0.8237799635429397,
+            3.9142542804045295,
+            0.0
+          ],
+          "office": "directed",
+          "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+        }
+      ],
+      "fixed_TO": [
+        {
+          "id": "xt-to-xt",
+          "source": "ProjectioningManifold.reliable/0 · seam and guide",
+          "points": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ]
+          ],
+          "inscription": "XT TO XT",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 4.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "xt-to-yt",
+          "source": "diagonal-B · straight Doll Stand comparison",
+          "points": [
+            [
+              3.0,
+              5.02,
+              -5.6
+            ],
+            [
+              9.0,
+              5.02,
+              0.3999999999999999
+            ]
+          ],
+          "inscription": "XT TO YT",
+          "standing": "Historical straight reference · mounted Stand held",
+          "measure": null
+        },
+        {
+          "id": "yt-to-yt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "inscription": "YT TO YT",
+          "standing": "Same SIX Reference as YT TO XT · separate office",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "yt-to-xt",
+          "source": "CollarRegistration.prospective/3 · ytToXt",
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "inscription": "YT TO XT",
+          "standing": "SIX Collar reference · shared Wall mount held",
+          "measure": {
+            "unit": "u",
+            "value": 6.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-survey",
+          "source": {
+            "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+            "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+          },
+          "points": [
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ]
+          ],
+          "inscription": "Surveyed Wall",
+          "standing": "Separate 4√2 candidate",
+          "measure": {
+            "unit": "u",
+            "value": 5.65685424949238,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "transverse-one",
+          "source": "xt-to-xt-from-here",
+          "points": [
+            [
+              6.0,
+              1.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              1.0199999999999996,
+              -0.6000000000000001
+            ]
+          ],
+          "inscription": "Local ONE",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.0,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "six-arc",
+          "source": "AnchoredProjectioning.tongue/2 · Return ALONG THROUGH SIX · PRETEND",
+          "points": [
+            [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            [
+              6.0,
+              3.9936231958027566,
+              -1.9105400078436094
+            ],
+            [
+              6.0,
+              3.962888569860874,
+              -1.822482022603805
+            ],
+            [
+              6.0,
+              3.9278701645802805,
+              -1.7360381836799972
+            ],
+            [
+              6.0,
+              3.888652342366547,
+              -1.6514167418517394
+            ],
+            [
+              6.0,
+              3.845329582388463,
+              -1.5688215575843598
+            ],
+            [
+              6.0,
+              3.812888578691136,
+              -1.513726495558366
+            ],
+            [
+              6.0,
+              3.79800625296944,
+              -1.4884516099112417
+            ],
+            [
+              6.0,
+              3.746796360155083,
+              -1.4105005170759053
+            ],
+            [
+              6.0,
+              3.6918232730626386,
+              -1.335156070088701
+            ],
+            [
+              6.0,
+              3.633219426673987,
+              -1.262599780321814
+            ],
+            [
+              6.0,
+              3.5711260027881675,
+              -1.1930064422324747
+            ],
+            [
+              6.0,
+              3.505692589902065,
+              -1.1265437122677953
+            ],
+            [
+              6.0,
+              3.4802336424292393,
+              -1.1031045978413774
+            ],
+            [
+              6.0,
+              3.43707682283861,
+              -1.063371704965709
+            ],
+            [
+              6.0,
+              3.3654440029906905,
+              -1.003642607225021
+            ],
+            [
+              6.0,
+              3.2909667000956144,
+              -0.947500311673839
+            ],
+            [
+              6.0,
+              3.213824336499497,
+              -0.8950800700196311
+            ],
+            [
+              6.0,
+              3.134202754913115,
+              -0.8465081672160126
+            ],
+            [
+              6.0,
+              3.0522937707005355,
+              -0.8019016172312341
+            ],
+            [
+              6.0,
+              3.0475432368985937,
+              -0.7996092477540693
+            ],
+            [
+              6.0,
+              2.9682947097791073,
+              -0.7613678811512805
+            ],
+            [
+              6.0,
+              2.8824079332440387,
+              -0.7250046082967052
+            ],
+            [
+              6.0,
+              2.794840349862796,
+              -0.6928994009768601
+            ],
+            [
+              6.0,
+              2.705802917613758,
+              -0.6651296034482646
+            ],
+            [
+              6.0,
+              2.6155101354699726,
+              -0.6417621155855104
+            ],
+            [
+              6.0,
+              2.547736174117939,
+              -0.627730347032394
+            ],
+            [
+              6.0,
+              2.524179526652336,
+              -0.6228532317136097
+            ],
+            [
+              6.0,
+              2.432031114597107,
+              -0.6084485049900334
+            ],
+            [
+              6.0,
+              2.3392868929001747,
+              -0.598582637663162
+            ],
+            [
+              6.0,
+              2.2461702905150416,
+              -0.5932793974715349
+            ],
+            [
+              6.0,
+              2.152905633492904,
+              -0.5925515603852831
+            ],
+            [
+              6.0,
+              2.059717604561547,
+              -0.5964008798276974
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000003
+            ]
+          ],
+          "inscription": "Reference Arc OF SIX",
+          "standing": "Native Return comparison · mounted fit held",
+          "measure": {
+            "unit": "u",
+            "value": 2.651370259200198,
+            "kind": "developed"
+          }
+        },
+        {
+          "id": "four-gauge",
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "points": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "inscription": "FOUR Gauge return",
+          "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+          "measure": null
+        },
+        {
+          "id": "table-three",
+          "source": "Computatorium.registration/0 · finished Table",
+          "points": [
+            [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ]
+          ],
+          "inscription": "THREE · Table datum",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "table-here",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              7.5,
+              3.0199999999999996,
+              -2.6
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ]
+          ],
+          "inscription": "Table · HERE 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "table-across",
+          "source": "SeatedSection.read/1 · table halves on the retained HERE axis",
+          "points": [
+            [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            [
+              10.5,
+              3.0199999999999996,
+              -2.6
+            ]
+          ],
+          "inscription": "Table · OVER ACROSS 1.5 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 1.5,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "reference-pinning",
+          "source": "ProjectioningManifold.reliable/0 · reliable HERE",
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "inscription": "Reference Arc PINNING",
+          "standing": "FIRST Holding ZERO · Reference Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "traversaling-pinning",
+          "source": "room-ribbon:1",
+          "points": [
+            [
+              6.0,
+              4.02,
+              -2.0
+            ]
+          ],
+          "inscription": "Traversaling Arc PINNING",
+          "standing": "SECOND Holding ZERO · Traversaling Arc mount held",
+          "measure": null
+        },
+        {
+          "id": "wall-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "inscription": "Longhouse edge · .90 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.8999999999999998,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "wall-half-edge",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "inscription": "Longhouse half-edge · .45 u",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.4499999999999999,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "right-angle",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            [
+              6.0,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "inscription": "90° · Wall reference",
+          "standing": "Orthogonal legs in the registered Wall frame",
+          "measure": null
+        },
+        {
+          "id": "triangle-diagonal",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.0,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "inscription": "√2 · Wall comparison",
+          "standing": null,
+          "measure": {
+            "unit": "u",
+            "value": 0.6363961030678927,
+            "kind": "chord"
+          }
+        },
+        {
+          "id": "screen-center",
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "points": [
+            [
+              6.0,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "inscription": "Longhouse Screen center",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-sample",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              6.140625,
+              3.1237499999999994,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              3.0774999999999997,
+              -1.23
+            ],
+            [
+              6.170625,
+              3.0312499999999996,
+              -1.23
+            ],
+            [
+              6.18,
+              2.9849999999999994,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.9387499999999998,
+              -1.23
+            ],
+            [
+              6.1875,
+              2.8924999999999996,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.8462499999999995,
+              -1.23
+            ],
+            [
+              6.18,
+              2.8,
+              -1.23
+            ],
+            [
+              6.170625,
+              2.7537499999999997,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              2.7074999999999996,
+              -1.23
+            ],
+            [
+              6.140625,
+              2.6612499999999994,
+              -1.23
+            ],
+            [
+              6.12,
+              2.6149999999999998,
+              -1.23
+            ],
+            [
+              6.095625,
+              2.5687499999999996,
+              -1.23
+            ],
+            [
+              6.067500000000001,
+              2.5224999999999995,
+              -1.23
+            ],
+            [
+              6.035625,
+              2.47625,
+              -1.23
+            ],
+            [
+              6.0,
+              2.4299999999999997,
+              -1.23
+            ]
+          ],
+          "inscription": "Bow String · retained sample",
+          "standing": null,
+          "measure": null
+        },
+        {
+          "id": "bow-return",
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "points": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              6.0,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "inscription": "Bow String · center Return",
+          "standing": "YT TOWARD XT FROM OVER ACROSS THERE TOWARD HERE · support held",
+          "measure": null
+        }
+      ]
+    },
+    "carrier_scope": "Two independently constituted native owner card courses, with B displayed in its own comparison chart",
+    "geometric_reference_charts": {
+      "A": {
+        "axes": {
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "lateral": [
+            1,
+            0,
+            0
+          ],
+          "seat_out": [
+            0,
+            0,
+            1
+          ]
+        },
+        "eighth": {
+          "opening": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "finite_polygon": [
+            [
+              2.8726415094339623,
+              5.9275,
+              1.5
+            ],
+            [
+              6.481132075471697,
+              5.9275,
+              1.5
+            ],
+            [
+              6.481132075471697,
+              7.255000000000001,
+              1.5
+            ],
+            [
+              2.8726415094339623,
+              7.255000000000001,
+              1.5
+            ]
+          ],
+          "ordered_perch_sections": [
+            [
+              [
+                2.94,
+                3.54,
+                -1
+              ],
+              [
+                4.64,
+                3.54,
+                -1
+              ],
+              [
+                4.64,
+                4.28,
+                -1
+              ],
+              [
+                2.94,
+                4.28,
+                -1
+              ]
+            ],
+            [
+              [
+                2.94,
+                3.54,
+                -0.88
+              ],
+              [
+                4.64,
+                3.54,
+                -0.88
+              ],
+              [
+                4.64,
+                4.28,
+                -0.88
+              ],
+              [
+                2.94,
+                4.28,
+                -0.88
+              ]
+            ],
+            [
+              [
+                2.8726415094339623,
+                5.9275,
+                1.5
+              ],
+              [
+                6.481132075471697,
+                5.9275,
+                1.5
+              ],
+              [
+                6.481132075471697,
+                7.255000000000001,
+                1.5
+              ],
+              [
+                2.8726415094339623,
+                7.255000000000001,
+                1.5
+              ]
+            ]
+          ]
+        },
+        "wall": {
+          "outward_index_order": {
+            "from": [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            "points": [
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "toward": [
+              6,
+              3,
+              -2
+            ],
+            "signed_delta": [
+              -1.3057527941525633,
+              -0.5962937759963376,
+              -0.4352509313841879
+            ],
+            "unit_axis": [
+              -0.8705018627683756,
+              -0.39752918399755843,
+              -0.29016728758945864
+            ],
+            "up_u": -0.5962937759963376,
+            "seat_out_u": -0.4352509313841879,
+            "lateral_u": -1.3057527941525633,
+            "chord_u": 1.4999999999999998,
+            "developed_polyline_u": 1.5,
+            "inverse_error_u": 0.0
+          },
+          "toward_purchasing": {
+            "from": [
+              6,
+              3,
+              -2
+            ],
+            "points": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "toward": [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            "signed_delta": [
+              1.3057527941525633,
+              0.5962937759963376,
+              0.4352509313841879
+            ],
+            "unit_axis": [
+              0.8705018627683756,
+              0.39752918399755843,
+              0.29016728758945864
+            ],
+            "up_u": 0.5962937759963376,
+            "seat_out_u": 0.4352509313841879,
+            "lateral_u": 1.3057527941525633,
+            "chord_u": 1.4999999999999998,
+            "developed_polyline_u": 1.5,
+            "inverse_error_u": 0.0
+          },
+          "signed_read": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "center": {
+              "signed": -0.4999999999999996,
+              "parameter": 0.9999999999999999,
+              "point": [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              "inside": true,
+              "uv": [
+                0.4999999999999999,
+                0.5000000000000001
+              ]
+            },
+            "chart": "A",
+            "fitted_contact": null,
+            "wall": "RE-STEP-Wall-FOUR",
+            "prepared_route": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "office": "Furnishing · YT TOWARD YT",
+            "appointment": "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE · TWO to FIVE BY WAY OF SEVEN",
+            "inverse_residual": 1.7798229048217483e-15,
+            "boundary": [
+              [
+                6.476769765490615,
+                3.370450118730856,
+                -0.4915381011618758
+              ],
+              [
+                7.264233960046137,
+                2.2454621665520538,
+                -1.3126971903434832
+              ],
+              [
+                7.264233960046137,
+                3.424608249264261,
+                -2.928127323659207
+              ],
+              [
+                6.476769765490615,
+                4.549596201443063,
+                -2.1069682344775993
+              ]
+            ],
+            "wall_office": "THROUGHBY · along through toward Purchasing Surfacing",
+            "prepared_basis": [
+              [
+                0.49216512159720144,
+                -0.7031174701117515,
+                -0.5132244307385047
+              ],
+              [
+                0.0,
+                0.5895730413561036,
+                -0.8077150666578619
+              ],
+              [
+                0.8705018627683756,
+                0.39752918399755843,
+                0.29016728758945864
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105412
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            },
+            "shifted": {
+              "signed": -0.4999999999999996,
+              "parameter": 0.9999999999999999,
+              "point": [
+                7.313450472205857,
+                2.764723460896982,
+                -2.171734700075196
+              ],
+              "inside": false,
+              "uv": [
+                1.0625000000000002,
+                0.5
+              ]
+            },
+            "finite_passage": {
+              "entrance": null,
+              "departure": null,
+              "through_section": null,
+              "terminal_purchase": null
+            }
+          }
+        },
+        "ninth": {
+          "inherited_down": {
+            "from": [
+              4.5,
+              8.0,
+              0.0
+            ],
+            "points": [
+              [
+                4.5,
+                8.0,
+                0.0
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "toward": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "signed_delta": [
+              0.0,
+              -1.5,
+              1.5
+            ],
+            "unit_axis": [
+              0.0,
+              -0.7071067811865476,
+              0.7071067811865476
+            ],
+            "up_u": -1.5,
+            "seat_out_u": 1.5,
+            "lateral_u": 0.0,
+            "chord_u": 2.1213203435596424,
+            "developed_polyline_u": 2.1213203435596424,
+            "inverse_error_u": 0.0
+          },
+          "native_rail_down": {
+            "from": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "points": [
+              [
+                1.97,
+                3.91,
+                -1.0
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "toward": [
+              3,
+              0,
+              -3
+            ],
+            "signed_delta": [
+              1.03,
+              -3.91,
+              -2.0
+            ],
+            "unit_axis": [
+              0.22833142591622524,
+              -0.8667726944975153,
+              -0.44336199207034027
+            ],
+            "up_u": -3.91,
+            "seat_out_u": -2.0,
+            "lateral_u": 1.03,
+            "chord_u": 4.510986588319677,
+            "developed_polyline_u": 4.510986588319677,
+            "inverse_error_u": 0.0
+          },
+          "finite_flat": [
+            [
+              2.82,
+              3.54,
+              -1
+            ],
+            [
+              1.12,
+              3.54,
+              -1
+            ],
+            [
+              1.12,
+              4.28,
+              -1
+            ],
+            [
+              2.82,
+              4.28,
+              -1
+            ]
+          ],
+          "optical_trials": {
+            "eye": {
+              "course": {
+                "from": [
+                  3.0,
+                  1.63,
+                  -3.0
+                ],
+                "points": [
+                  [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ],
+                  [
+                    4.5,
+                    6.5,
+                    1.5
+                  ]
+                ],
+                "toward": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "signed_delta": [
+                  1.5,
+                  4.87,
+                  4.5
+                ],
+                "unit_axis": [
+                  0.22064335530085485,
+                  0.7163554268767754,
+                  0.6619300659025645
+                ],
+                "up_u": 4.87,
+                "seat_out_u": 4.5,
+                "lateral_u": 1.5,
+                "chord_u": 6.79830125840272,
+                "developed_polyline_u": 6.79830125840272,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": 4.5,
+                  "parameter": 0.4444444444444444,
+                  "point": [
+                    3.6666666666666665,
+                    3.7944444444444443,
+                    -1.0
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.42745098039215684,
+                    0.34384384384384353
+                  ]
+                },
+                {
+                  "signed": 4.5,
+                  "parameter": 0.47111111111111115,
+                  "point": [
+                    3.706666666666667,
+                    3.9243111111111113,
+                    -0.8799999999999999
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.450980392156863,
+                    0.5193393393393394
+                  ]
+                },
+                {
+                  "signed": 4.5,
+                  "parameter": 1.0,
+                  "point": [
+                    4.5,
+                    6.5,
+                    1.5
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "reciprocal_eye": {
+              "course": {
+                "from": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "points": [
+                  [
+                    4.5,
+                    6.5,
+                    1.5
+                  ],
+                  [
+                    3.0,
+                    1.63,
+                    -3.0
+                  ]
+                ],
+                "toward": [
+                  3.0,
+                  1.63,
+                  -3.0
+                ],
+                "signed_delta": [
+                  -1.5,
+                  -4.87,
+                  -4.5
+                ],
+                "unit_axis": [
+                  -0.22064335530085485,
+                  -0.7163554268767754,
+                  -0.6619300659025645
+                ],
+                "up_u": -4.87,
+                "seat_out_u": -4.5,
+                "lateral_u": -1.5,
+                "chord_u": 6.79830125840272,
+                "developed_polyline_u": 6.79830125840272,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": -4.5,
+                  "parameter": 0.5288888888888889,
+                  "point": [
+                    3.706666666666667,
+                    3.9243111111111113,
+                    -0.8799999999999999
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.450980392156863,
+                    0.5193393393393394
+                  ]
+                },
+                {
+                  "signed": -4.5,
+                  "parameter": 0.5555555555555556,
+                  "point": [
+                    3.6666666666666665,
+                    3.7944444444444443,
+                    -1.0
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.42745098039215684,
+                    0.34384384384384353
+                  ]
+                }
+              ]
+            },
+            "aimed_light": {
+              "course": {
+                "from": [
+                  3,
+                  3.63,
+                  -1
+                ],
+                "points": [
+                  [
+                    3,
+                    3.63,
+                    -1
+                  ],
+                  [
+                    4.5,
+                    6.5,
+                    1.5
+                  ]
+                ],
+                "toward": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "signed_delta": [
+                  1.5,
+                  2.87,
+                  2.5
+                ],
+                "unit_axis": [
+                  0.366651738360286,
+                  0.7015269927293472,
+                  0.6110862306004766
+                ],
+                "up_u": 2.87,
+                "seat_out_u": 2.5,
+                "lateral_u": 1.5,
+                "chord_u": 4.091075653174847,
+                "developed_polyline_u": 4.091075653174847,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": 2.5,
+                  "parameter": 0.0,
+                  "point": [
+                    3.0,
+                    3.63,
+                    -1.0
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.03529411764705886,
+                    0.12162162162162139
+                  ]
+                },
+                {
+                  "signed": 2.5,
+                  "parameter": 0.048,
+                  "point": [
+                    3.072,
+                    3.76776,
+                    -0.88
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.07764705882352949,
+                    0.3077837837837836
+                  ]
+                },
+                {
+                  "signed": 2.5,
+                  "parameter": 1.0,
+                  "point": [
+                    4.5,
+                    6.5,
+                    1.5
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "five_control": {
+              "course": {
+                "from": [
+                  7.305752794152563,
+                  3.5962937759963376,
+                  -1.564749068615812
+                ],
+                "points": [
+                  [
+                    7.305752794152563,
+                    3.5962937759963376,
+                    -1.564749068615812
+                  ],
+                  [
+                    4.5,
+                    6.5,
+                    1.5
+                  ]
+                ],
+                "toward": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "signed_delta": [
+                  -2.8057527941525633,
+                  2.9037062240036624,
+                  3.064749068615812
+                ],
+                "unit_axis": [
+                  -0.5534939499951802,
+                  0.5728173311985609,
+                  0.6045864308742724
+                ],
+                "up_u": 2.9037062240036624,
+                "seat_out_u": 3.064749068615812,
+                "lateral_u": -2.8057527941525633,
+                "chord_u": 5.069166147483628,
+                "developed_polyline_u": 5.069166147483628,
+                "inverse_error_u": 0.0
+              },
+              "through": false,
+              "hits": [
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 0.18427253128129015,
+                  "point": [
+                    6.7887296246245175,
+                    4.131367071990729,
+                    -1.0
+                  ],
+                  "inside": false,
+                  "uv": [
+                    2.2639586027203045,
+                    0.7991446918793631
+                  ]
+                },
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 0.22342744977978823,
+                  "point": [
+                    6.678870602642541,
+                    4.245061452535174,
+                    -0.88
+                  ],
+                  "inside": false,
+                  "uv": [
+                    2.1993356486132596,
+                    0.9527857466691543
+                  ]
+                },
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 1.0,
+                  "point": [
+                    4.5,
+                    6.5,
+                    1.5
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "upper_inherited": {
+              "course": {
+                "from": [
+                  4.5,
+                  8.0,
+                  0.0
+                ],
+                "points": [
+                  [
+                    4.5,
+                    8.0,
+                    0.0
+                  ],
+                  [
+                    4.5,
+                    6.5,
+                    1.5
+                  ]
+                ],
+                "toward": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "signed_delta": [
+                  0.0,
+                  -1.5,
+                  1.5
+                ],
+                "unit_axis": [
+                  0.0,
+                  -0.7071067811865476,
+                  0.7071067811865476
+                ],
+                "up_u": -1.5,
+                "seat_out_u": 1.5,
+                "lateral_u": 0.0,
+                "chord_u": 2.1213203435596424,
+                "developed_polyline_u": 2.1213203435596424,
+                "inverse_error_u": 0.0
+              },
+              "through": false,
+              "hits": [
+                {
+                  "signed": 1.5,
+                  "parameter": -0.6666666666666666,
+                  "point": [
+                    4.5,
+                    9.0,
+                    -1.0
+                  ],
+                  "inside": false,
+                  "uv": [
+                    0.9176470588235296,
+                    7.378378378378375
+                  ]
+                },
+                {
+                  "signed": 1.5,
+                  "parameter": -0.5866666666666667,
+                  "point": [
+                    4.5,
+                    8.88,
+                    -0.88
+                  ],
+                  "inside": false,
+                  "uv": [
+                    0.9176470588235296,
+                    7.216216216216216
+                  ]
+                },
+                {
+                  "signed": 1.5,
+                  "parameter": 1.0,
+                  "point": [
+                    4.5,
+                    6.5,
+                    1.5
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            }
+          },
+          "shell_inherited_first_last": [
+            [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            [
+              4.5,
+              1,
+              -2.9999999999999996
+            ]
+          ],
+          "elected_shell_target": null
+        },
+        "re_cupping": {
+          "body": {
+            "eye": {
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "origin": [
+                3.0,
+                1.63,
+                -3.0
+              ]
+            },
+            "light": {
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "origin": [
+                3,
+                3.63,
+                -1
+              ]
+            },
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "seat": [
+              3,
+              1,
+              -3
+            ]
+          },
+          "based_on": "TraversalingPurchase.medium/0 and EmbodiedRegarding.read/4",
+          "behind_seat": {
+            "from": [
+              3,
+              1,
+              -3
+            ],
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1.81,
+                -3.69
+              ]
+            ],
+            "toward": [
+              3,
+              1.81,
+              -3.69
+            ],
+            "signed_delta": [
+              0,
+              0.81,
+              -0.69
+            ],
+            "unit_axis": [
+              0.0,
+              0.7612432304867113,
+              -0.648466455599791
+            ],
+            "up_u": 0.81,
+            "seat_out_u": -0.69,
+            "lateral_u": 0.0,
+            "chord_u": 1.064048871058092,
+            "developed_polyline_u": 1.064048871058092,
+            "inverse_error_u": 0.0
+          },
+          "elected_bearing_to_receiver": null
+        }
+      },
+      "B": {
+        "axes": {
+          "up": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "lateral": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "seat_out": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "eighth": {
+          "opening": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "finite_polygon": [
+            [
+              5.872641509433962,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -6.855
+            ],
+            [
+              5.872641509433962,
+              6.52,
+              -6.855
+            ]
+          ],
+          "ordered_perch_sections": [
+            [
+              [
+                5.9399999999999995,
+                4.02,
+                -3.14
+              ],
+              [
+                7.64,
+                4.02,
+                -3.14
+              ],
+              [
+                7.64,
+                4.02,
+                -3.8800000000000003
+              ],
+              [
+                5.9399999999999995,
+                4.02,
+                -3.8800000000000003
+              ]
+            ],
+            [
+              [
+                5.9399999999999995,
+                4.14,
+                -3.14
+              ],
+              [
+                7.64,
+                4.14,
+                -3.14
+              ],
+              [
+                7.64,
+                4.14,
+                -3.8800000000000003
+              ],
+              [
+                5.9399999999999995,
+                4.14,
+                -3.8800000000000003
+              ]
+            ],
+            [
+              [
+                5.872641509433962,
+                6.52,
+                -5.5275
+              ],
+              [
+                9.481132075471697,
+                6.52,
+                -5.5275
+              ],
+              [
+                9.481132075471697,
+                6.52,
+                -6.855
+              ],
+              [
+                5.872641509433962,
+                6.52,
+                -6.855
+              ]
+            ]
+          ]
+        },
+        "wall": {
+          "outward_index_order": {
+            "from": [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            "points": [
+              [
+                10.305752794152564,
+                3.4552509313841875,
+                -3.1962937759963377
+              ],
+              [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "toward": [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            "signed_delta": [
+              -1.3057527941525642,
+              -0.4352509313841879,
+              0.5962937759963376
+            ],
+            "unit_axis": [
+              -0.8705018627683758,
+              -0.2901672875894585,
+              0.39752918399755827
+            ],
+            "up_u": -0.5962937759963376,
+            "seat_out_u": -0.4352509313841879,
+            "lateral_u": -1.3057527941525642,
+            "chord_u": 1.5000000000000007,
+            "developed_polyline_u": 1.5000000000000007,
+            "inverse_error_u": 0.0
+          },
+          "toward_purchasing": {
+            "from": [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            "points": [
+              [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              [
+                10.305752794152564,
+                3.4552509313841875,
+                -3.1962937759963377
+              ]
+            ],
+            "toward": [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            "signed_delta": [
+              1.3057527941525642,
+              0.4352509313841879,
+              -0.5962937759963376
+            ],
+            "unit_axis": [
+              0.8705018627683758,
+              0.2901672875894585,
+              -0.39752918399755827
+            ],
+            "up_u": 0.5962937759963376,
+            "seat_out_u": 0.4352509313841879,
+            "lateral_u": 1.3057527941525642,
+            "chord_u": 1.5000000000000007,
+            "developed_polyline_u": 1.5000000000000007,
+            "inverse_error_u": 0.0
+          },
+          "signed_read": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "center": {
+              "signed": -0.4999999999999996,
+              "parameter": 0.9999999999999999,
+              "point": [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              "inside": true,
+              "uv": [
+                0.4999999999999999,
+                0.5000000000000001
+              ]
+            },
+            "chart": "B",
+            "fitted_contact": null,
+            "wall": "RE-STEP-Wall-FOUR",
+            "prepared_route": [
+              [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              [
+                10.305752794152564,
+                3.4552509313841875,
+                -3.1962937759963377
+              ]
+            ],
+            "office": "Furnishing · YT TOWARD YT",
+            "appointment": "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE · TWO to FIVE BY WAY OF SEVEN",
+            "inverse_residual": 1.7798229048217483e-15,
+            "boundary": [
+              [
+                9.476769765490616,
+                4.528461898838124,
+                -2.9704501187308563
+              ],
+              [
+                10.264233960046138,
+                3.7073028096565164,
+                -1.8454621665520539
+              ],
+              [
+                10.264233960046138,
+                2.0918726763407927,
+                -3.024608249264261
+              ],
+              [
+                9.476769765490616,
+                2.9130317655224003,
+                -4.149596201443064
+              ]
+            ],
+            "wall_office": "THROUGHBY · along through toward Purchasing Surfacing",
+            "prepared_basis": [
+              [
+                0.4921651215972016,
+                -0.5132244307385045,
+                0.7031174701117515
+              ],
+              [
+                0.0,
+                -0.8077150666578614,
+                -0.5895730413561036
+              ],
+              [
+                0.8705018627683758,
+                0.2901672875894583,
+                -0.39752918399755854
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "toward": [
+                10.305752794152564,
+                3.4552509313841875,
+                -3.1962937759963377
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  9.870501862768375,
+                  3.3101672875894583,
+                  -2.9975291839975586
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            },
+            "shifted": {
+              "signed": -0.4999999999999996,
+              "parameter": 0.9999999999999999,
+              "point": [
+                10.313450472205858,
+                2.8482652999248037,
+                -2.364723460896982
+              ],
+              "inside": false,
+              "uv": [
+                1.0625000000000002,
+                0.5
+              ]
+            },
+            "finite_passage": {
+              "entrance": null,
+              "departure": null,
+              "through_section": null,
+              "terminal_purchase": null
+            }
+          }
+        },
+        "ninth": {
+          "inherited_down": {
+            "from": [
+              7.5,
+              5.02,
+              -7.6
+            ],
+            "points": [
+              [
+                7.5,
+                5.02,
+                -7.6
+              ],
+              [
+                7.5,
+                6.52,
+                -6.1
+              ]
+            ],
+            "toward": [
+              7.5,
+              6.52,
+              -6.1
+            ],
+            "signed_delta": [
+              0.0,
+              1.5,
+              1.5
+            ],
+            "unit_axis": [
+              0.0,
+              0.7071067811865476,
+              0.7071067811865476
+            ],
+            "up_u": -1.5,
+            "seat_out_u": 1.5,
+            "lateral_u": 0.0,
+            "chord_u": 2.1213203435596424,
+            "developed_polyline_u": 2.1213203435596424,
+            "inverse_error_u": 0.0
+          },
+          "native_rail_down": {
+            "from": [
+              4.97,
+              4.02,
+              -3.5100000000000002
+            ],
+            "points": [
+              [
+                4.97,
+                4.02,
+                -3.5100000000000002
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "signed_delta": [
+              1.0300000000000002,
+              -2.0,
+              3.91
+            ],
+            "unit_axis": [
+              0.2283314259162253,
+              -0.44336199207034027,
+              0.8667726944975153
+            ],
+            "up_u": -3.91,
+            "seat_out_u": -2.0,
+            "lateral_u": 1.0300000000000002,
+            "chord_u": 4.510986588319677,
+            "developed_polyline_u": 4.510986588319677,
+            "inverse_error_u": 0.0
+          },
+          "finite_flat": [
+            [
+              5.82,
+              4.02,
+              -3.14
+            ],
+            [
+              4.12,
+              4.02,
+              -3.14
+            ],
+            [
+              4.12,
+              4.02,
+              -3.8800000000000003
+            ],
+            [
+              5.82,
+              4.02,
+              -3.8800000000000003
+            ]
+          ],
+          "optical_trials": {
+            "eye": {
+              "course": {
+                "from": [
+                  6.0,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "points": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ],
+                  [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ]
+                ],
+                "toward": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "signed_delta": [
+                  1.5,
+                  4.5,
+                  -4.869999999999999
+                ],
+                "unit_axis": [
+                  0.22064335530085488,
+                  0.6619300659025646,
+                  -0.7163554268767754
+                ],
+                "up_u": 4.869999999999999,
+                "seat_out_u": 4.5,
+                "lateral_u": 1.5,
+                "chord_u": 6.798301258402719,
+                "developed_polyline_u": 6.798301258402719,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": 4.5,
+                  "parameter": 0.4444444444444444,
+                  "point": [
+                    6.666666666666666,
+                    4.02,
+                    -3.3944444444444444
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.42745098039215684,
+                    0.34384384384384353
+                  ]
+                },
+                {
+                  "signed": 4.5,
+                  "parameter": 0.47111111111111115,
+                  "point": [
+                    6.706666666666667,
+                    4.14,
+                    -3.5243111111111114
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.450980392156863,
+                    0.5193393393393394
+                  ]
+                },
+                {
+                  "signed": 4.5,
+                  "parameter": 1.0,
+                  "point": [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "reciprocal_eye": {
+              "course": {
+                "from": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "points": [
+                  [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                ],
+                "toward": [
+                  6.0,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "signed_delta": [
+                  -1.5,
+                  -4.5,
+                  4.869999999999999
+                ],
+                "unit_axis": [
+                  -0.22064335530085488,
+                  -0.6619300659025646,
+                  0.7163554268767754
+                ],
+                "up_u": -4.869999999999999,
+                "seat_out_u": -4.5,
+                "lateral_u": -1.5,
+                "chord_u": 6.798301258402719,
+                "developed_polyline_u": 6.798301258402719,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": -4.5,
+                  "parameter": 0.5288888888888889,
+                  "point": [
+                    6.706666666666667,
+                    4.14,
+                    -3.5243111111111114
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.450980392156863,
+                    0.5193393393393394
+                  ]
+                },
+                {
+                  "signed": -4.5,
+                  "parameter": 0.5555555555555556,
+                  "point": [
+                    6.666666666666666,
+                    4.02,
+                    -3.3944444444444444
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.42745098039215684,
+                    0.34384384384384353
+                  ]
+                }
+              ]
+            },
+            "aimed_light": {
+              "course": {
+                "from": [
+                  6.0,
+                  4.02,
+                  -3.23
+                ],
+                "points": [
+                  [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ],
+                  [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ]
+                ],
+                "toward": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "signed_delta": [
+                  1.5,
+                  2.5,
+                  -2.8699999999999997
+                ],
+                "unit_axis": [
+                  0.366651738360286,
+                  0.6110862306004766,
+                  -0.701526992729347
+                ],
+                "up_u": 2.8699999999999997,
+                "seat_out_u": 2.5,
+                "lateral_u": 1.5,
+                "chord_u": 4.091075653174847,
+                "developed_polyline_u": 4.091075653174847,
+                "inverse_error_u": 0.0
+              },
+              "through": true,
+              "hits": [
+                {
+                  "signed": 2.5,
+                  "parameter": 0.0,
+                  "point": [
+                    6.0,
+                    4.02,
+                    -3.23
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.03529411764705886,
+                    0.12162162162162139
+                  ]
+                },
+                {
+                  "signed": 2.5,
+                  "parameter": 0.048,
+                  "point": [
+                    6.072,
+                    4.14,
+                    -3.36776
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.07764705882352949,
+                    0.3077837837837836
+                  ]
+                },
+                {
+                  "signed": 2.5,
+                  "parameter": 1.0,
+                  "point": [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "five_control": {
+              "course": {
+                "from": [
+                  10.305752794152564,
+                  3.4552509313841875,
+                  -3.1962937759963377
+                ],
+                "points": [
+                  [
+                    10.305752794152564,
+                    3.4552509313841875,
+                    -3.1962937759963377
+                  ],
+                  [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ]
+                ],
+                "toward": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "signed_delta": [
+                  -2.805752794152564,
+                  3.064749068615812,
+                  -2.903706224003662
+                ],
+                "unit_axis": [
+                  -0.5534939499951802,
+                  0.6045864308742722,
+                  -0.5728173311985607
+                ],
+                "up_u": 2.903706224003662,
+                "seat_out_u": 3.064749068615812,
+                "lateral_u": -2.805752794152564,
+                "chord_u": 5.069166147483629,
+                "developed_polyline_u": 5.069166147483629,
+                "inverse_error_u": 0.0
+              },
+              "through": false,
+              "hits": [
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 0.18427253128129015,
+                  "point": [
+                    9.788729624624517,
+                    4.02,
+                    -3.731367071990729
+                  ],
+                  "inside": false,
+                  "uv": [
+                    2.2639586027203045,
+                    0.7991446918793631
+                  ]
+                },
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 0.22342744977978823,
+                  "point": [
+                    9.67887060264254,
+                    4.14,
+                    -3.8450614525351745
+                  ],
+                  "inside": false,
+                  "uv": [
+                    2.1993356486132596,
+                    0.9527857466691543
+                  ]
+                },
+                {
+                  "signed": 3.064749068615812,
+                  "parameter": 1.0,
+                  "point": [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            },
+            "upper_inherited": {
+              "course": {
+                "from": [
+                  7.5,
+                  5.02,
+                  -7.6
+                ],
+                "points": [
+                  [
+                    7.5,
+                    5.02,
+                    -7.6
+                  ],
+                  [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ]
+                ],
+                "toward": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "signed_delta": [
+                  0.0,
+                  1.5,
+                  1.5
+                ],
+                "unit_axis": [
+                  0.0,
+                  0.7071067811865476,
+                  0.7071067811865476
+                ],
+                "up_u": -1.5,
+                "seat_out_u": 1.5,
+                "lateral_u": 0.0,
+                "chord_u": 2.1213203435596424,
+                "developed_polyline_u": 2.1213203435596424,
+                "inverse_error_u": 0.0
+              },
+              "through": false,
+              "hits": [
+                {
+                  "signed": 1.5,
+                  "parameter": -0.6666666666666666,
+                  "point": [
+                    7.5,
+                    4.02,
+                    -8.6
+                  ],
+                  "inside": false,
+                  "uv": [
+                    0.9176470588235296,
+                    7.378378378378375
+                  ]
+                },
+                {
+                  "signed": 1.5,
+                  "parameter": -0.5866666666666667,
+                  "point": [
+                    7.5,
+                    4.14,
+                    -8.48
+                  ],
+                  "inside": false,
+                  "uv": [
+                    0.9176470588235296,
+                    7.216216216216216
+                  ]
+                },
+                {
+                  "signed": 1.5,
+                  "parameter": 1.0,
+                  "point": [
+                    7.5,
+                    6.52,
+                    -6.1
+                  ],
+                  "inside": true,
+                  "uv": [
+                    0.45098039215686286,
+                    0.43126177024482076
+                  ]
+                }
+              ]
+            }
+          },
+          "shell_inherited_first_last": [
+            [
+              7.5,
+              2.019999999999999,
+              1.4
+            ],
+            [
+              7.5,
+              2.02,
+              -0.6000000000000001
+            ]
+          ],
+          "elected_shell_target": null
+        },
+        "re_cupping": {
+          "body": {
+            "eye": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ]
+            },
+            "light": {
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "origin": [
+                6.0,
+                4.02,
+                -3.23
+              ]
+            },
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "seat": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          },
+          "based_on": "TraversalingPurchase.medium/0 and EmbodiedRegarding.read/4",
+          "behind_seat": {
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.3299999999999996,
+                -1.4100000000000001
+              ]
+            ],
+            "toward": [
+              6.0,
+              1.3299999999999996,
+              -1.4100000000000001
+            ],
+            "signed_delta": [
+              0.0,
+              -0.69,
+              -0.81
+            ],
+            "unit_axis": [
+              0.0,
+              -0.648466455599791,
+              -0.7612432304867113
+            ],
+            "up_u": 0.81,
+            "seat_out_u": -0.69,
+            "lateral_u": 0.0,
+            "chord_u": 1.064048871058092,
+            "developed_polyline_u": 1.064048871058092,
+            "inverse_error_u": 0.0
+          },
+          "elected_bearing_to_receiver": null
+        }
+      }
+    },
+    "cupping_retained_a": [
+      {
+        "turn": 1,
+        "projected_footing": {
+          "index": 1,
+          "receiving": [
+            5.238784560940042,
+            -0.3299999999999992,
+            -2.2096266143957113
+          ],
+          "section": "snail:coil/12"
+        },
+        "bearing": 101.69735304670405,
+        "sail_cloth": "/piece/fittings/sail/0/0–3",
+        "opened_at": 1
+      },
+      {
+        "turn": 2,
+        "projected_footing": {
+          "index": 1,
+          "receiving": [
+            5.234683748266177,
+            -0.3299999999999992,
+            -2.20877057564545
+          ],
+          "section": "snail:coil/12"
+        },
+        "bearing": 101.88482350445223,
+        "sail_cloth": "/piece/fittings/sail/0/0–3",
+        "opened_at": 2
+      }
+    ],
+    "cupping_retained_b": [
+      {
+        "turn": 1,
+        "projected_footing": {
+          "index": 1,
+          "receiving": [
+            5.238784560940042,
+            -0.3299999999999992,
+            -2.2096266143957113
+          ],
+          "section": "snail:coil/12"
+        },
+        "bearing": 101.69735304670405,
+        "sail_cloth": "/piece/fittings/sail/0/0–3",
+        "opened_at": 1
+      },
+      {
+        "turn": 2,
+        "projected_footing": {
+          "index": 1,
+          "receiving": [
+            5.234683748266177,
+            -0.3299999999999992,
+            -2.20877057564545
+          ],
+          "section": "snail:coil/12"
+        },
+        "bearing": 101.88482350445223,
+        "sail_cloth": "/piece/fittings/sail/0/0–3",
+        "opened_at": 2
+      }
+    ],
+    "controls": {
+      "wall_off_face": {
+        "inside": false,
+        "uv": [
+          1.0625000000000002,
+          0.5
+        ]
+      },
+      "perpendicular_face_parallel": true,
+      "independent_physical_join": null
+    }
+  },
+  "ready_before_separate_turns": {
+    "b": {
+      "head_state": "reserved",
+      "tail_state": "reserved",
+      "ordinary_turn": null,
+      "exact_reread": true,
+      "eight_nonacquiring_native_comparisons": true,
+      "occupied_acquired": null
+    },
+    "a": {
+      "head_state": "reserved",
+      "tail_state": "reserved",
+      "ordinary_turn": null,
+      "exact_reread": true,
+      "eight_nonacquiring_native_comparisons": true,
+      "occupied_acquired": null
+    },
+    "disjoint_authorized_scope": true
+  },
+  "independent_controls": {
+    "a_retained_while_b_elected": true,
+    "accepted_foreign_line": false,
+    "a_turns": [
+      1,
+      2
+    ],
+    "b_turns": [
+      1,
+      2
+    ],
+    "prepared_b_after_hailing_material_receipt": null,
+    "b_unchanged_during_hailing": true,
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "noNewSelection": true,
+    "receiverUnchanged": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "formerGrantRefused": true
+  },
+  "separate_eighth_turn_trial": {
+    "source": "scissors-gauge-bar-witness.json#/eighth",
+    "selected_depth_bounds": [
+      2,
+      10
+    ],
+    "J06_and_through_span": {
+      "J06_original": 0.053949487167704646,
+      "J06_sacral_45": 0.026851360096937338,
+      "both_retained_refuse": true,
+      "through_span": false
+    }
+  },
+  "camera_scope": {
+    "source": "there-here-points.json#/camera/rendered_scoped_sources",
+    "inherited_connected_pose": true,
+    "same_occurrence_common_light": null
+  },
+  "existing_receiving_guard_operands": {
+    "authenticated_current_File_TERM_predecessor": null,
+    "appointed_receiver_grant_and_current_occurrence": null,
+    "elected_Pocketing_address_and_own_receiving_plane": null,
+    "signed_existing_Wall_entry_through_exit_terminal_purchase": null,
+    "E3_and_Cylinder_signed_physical_passage_including_inverse": null,
+    "independent_forward_Light_and_finite_stock_support": null,
+    "actual_EIGHTH_Public_Field_departure_endpoint_phase": null,
+    "actual_NINTH_TOWARD_Snail_target": null,
+    "Reference_and_Traversaling_arc_support_and_Tail_receipt": null
+  },
+  "verification": {
+    "elixir": {
+      "passed": 33,
+      "failed": 0
+    },
+    "javascript": {
+      "passed": 14,
+      "failed": 0
+    },
+    "browser": {
+      "foreign_reference_refused": true,
+      "layouts": [
+        {
+          "input": "pointer",
+          "viewport": [
+            1280,
+            920
+          ],
+          "exactFocus": true,
+          "exactStandingAndView": true,
+          "lateReplyDiscarded": true,
+          "observedTurn": 1,
+          "currentTurn": 2
+        },
+        {
+          "input": "touch",
+          "viewport": [
+            390,
+            844
+          ],
+          "exactFocus": true,
+          "exactStandingAndView": true,
+          "lateReplyDiscarded": true,
+          "observedTurn": 1,
+          "currentTurn": 2
+        },
+        {
+          "input": "keyboard",
+          "viewport": [
+            844,
+            390
+          ],
+          "exactFocus": true,
+          "exactStandingAndView": true,
+          "lateReplyDiscarded": true,
+          "observedTurn": 1,
+          "currentTurn": 2
+        }
+      ]
+    }
+  }
+}
