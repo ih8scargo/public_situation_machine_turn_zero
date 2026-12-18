@@ -1,0 +1,364 @@
+{
+  "executable": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+  "gobbsCloseout": "9bf98ca70ccea0b5ac491561725a9ee31ac15930",
+  "billAtlas": "78071359132414fc8033647ce96c969c51ccf2f1",
+  "suite": {
+    "tests": 694,
+    "failures": 0,
+    "skipped": 1,
+    "sha256": "89f67ef6659643eda98ed73726257c7b5aaa2c6a92a9413abfdfa54f41108059"
+  },
+  "focused": {
+    "tests": 10,
+    "failures": 0,
+    "sha256": "3ba07cd221bba42b15a746526bfa5891c6a12fbb565f58aa9ae6706f5e2626b8"
+  },
+  "historicalCourses": {
+    "within": true,
+    "alongside": true,
+    "sha256": "00c0f066280f693243da13ba6ad86767f007662f3ac0143b34a5f181d182565e"
+  },
+  "preparedFootings": [
+    {
+      "input": "pointer",
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": null,
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": null,
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "input": "touch",
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": null,
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": null,
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ]
+    },
+    {
+      "input": "keyboard",
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "interval": null,
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "interval": null,
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ]
+    }
+  ],
+  "protectedFixture": {
+    "foreignFileRefused": true,
+    "formerGrantRefused": true,
+    "oldTokenRefused": true,
+    "receiverUnchanged": true
+  },
+  "hereHere": {
+    "pointer": {
+      "hereHere": {
+        "allThreeFromReadings": true,
+        "independentToward": true,
+        "exactSourceReturn": true,
+        "nativeMediumComparison": true,
+        "unchangedMaterial": true
+      },
+      "protectedFileControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    },
+    "touch": {
+      "hereHere": {
+        "allThreeFromReadings": true,
+        "independentToward": true,
+        "exactSourceReturn": true,
+        "nativeMediumComparison": true,
+        "unchangedMaterial": true
+      },
+      "protectedFileControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    },
+    "keyboard": {
+      "hereHere": {
+        "allThreeFromReadings": true,
+        "independentToward": true,
+        "exactSourceReturn": true,
+        "nativeMediumComparison": true,
+        "unchangedMaterial": true
+      },
+      "protectedFileControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    }
+  },
+  "hornRoundabout": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "horn": {
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "horn": {
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true,
+      "horn": {
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      }
+    }
+  ],
+  "adverseBrowser": [
+    "An overlapping 844×390 ROUNDABOUT run observed a Camera return mismatch. A separate completed run passed all three viewports. The mismatch remains an observed intermittent result.",
+    "Reusing the pointer fixture for touch and keyboard carried forward the prior profile’s edited state. Fresh-profile rerun results are recorded above."
+  ],
+  "freshInheritedEighteenthPostflight": "passed",
+  "separatePrivateTeacherStudent39_20": "Gobbs’s same-candidate result read back. Fresh independent Earline witness pending.",
+  "authenticatedOwnerHornWithTwoLanterningBugs": "Gobbs’s same-candidate connected result read back. Earline ran native pending Return and connected early/approaching refusals. A fresh connected owner-positive dispatch witness is pending."
+}
