@@ -2,6 +2,7 @@ defmodule CR089Test do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
     CardRelationings,
     ClaspedSections,
     SameMaterialSource,
@@ -88,6 +89,19 @@ defmodule CR089Test do
   defp read(cards, chart, i) do
     %{binding: binding} = SameMaterialSource.read(cards)
     SameMaterialCourse.read(cards, chart, binding.token, i)
+  end
+
+  test "the Gauge course admits only the Holding attached to the signed Road" do
+    {seated, _, cards} = acquire()
+    %{binding: binding} = SameMaterialSource.read(cards)
+
+    assert %{source: %{holding: "test", authored_revision: revision, road_revision: road}} =
+             AtRestTableGauge.treadmill_course(cards, "test", "forward")
+
+    assert revision == binding.term
+    assert road == binding.road["registration"]
+    assert is_nil(AtRestTableGauge.treadmill_course(cards, "foreign", "forward"))
+    assert is_nil(AtRestTableGauge.treadmill_course(seated, "test", "forward"))
   end
 
   test "one CUBICAL per ordered File occurrence, including equal marks, apart from the Road" do

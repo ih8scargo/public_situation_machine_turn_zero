@@ -97,6 +97,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
             source: gauge.source
           })
       }
+    else
+      _ -> nil
     end
   end
 
