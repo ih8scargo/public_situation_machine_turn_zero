@@ -140,7 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
       "appointment" => appointment && appointment["reading"],
       "occasion" => appointment && appointment["occasion"],
       "regardedNeedle" => projected_needle(appointment, face),
-      "tailPinning" => project_tail(pinning && pinning["reading"], face)
+      "tailPinning" => project_tail(pinning, face)
     }
   end
 

@@ -4,7 +4,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.ObservationingHarborTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
 
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.CardRelationings
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardRelationings, HarborMouthing}
   alias PublicSituationMachineTurnZero.Grounding.Standing
 
   @moduletag :tmp_dir
@@ -94,6 +94,47 @@ defmodule PublicSituationMachineTurnZero.Grounding.ObservationingHarborTest do
     File.write!(Path.join([root, old["directory"], old["file"]]), "Synthetic integrity failure")
     assert {:error, _} = read(human.token, reference)
     assert Repo.get!(Standing, human.owner) == start
+  end
+
+  test "live Harbor projects the elected Tail event into either chart without changing Standing" do
+    human = CR058HarborFixture.profile()
+    first = CR058HarborFixture.acquire(human.token, 0, "A signed synthetic Tail")
+    CR058HarborFixture.appoint(human.token, first)
+    material = first["piece"]["id"]
+    params = %{"material" => material, "degrees" => "9"}
+
+    %{cards: unpinned} = Grounding.diorama_standing(human.token)
+    assert HarborMouthing.read(unpinned, "A")["tailPinning"] == nil
+
+    assert {:error, _} =
+             Grounding.card_event(human.token, :tf, "reappoint_harbor_tail", params, unpinned)
+
+    assert {:ok, pinned} = CR058HarborFixture.event(human.token, "reappoint_harbor_tail", params)
+
+    assert {:ok, %{observations: [%{"reference" => reference}], currentTurn: 1}} =
+             read(human.token, nil)
+
+    standing = Repo.get!(Standing, human.owner)
+    assert {:ok, %{reading: filed_a}} = read(human.token, reference, "A")
+    assert {:ok, %{reading: filed_b}} = read(human.token, reference, "B")
+    live_a = HarborMouthing.read(pinned, "A")["tailPinning"]
+    live_b = HarborMouthing.read(pinned, "B")["tailPinning"]
+
+    assert live_a == filed_a["tailPinning"]
+    assert live_b == filed_b["tailPinning"]
+    assert %{"degrees" => 9.0, "material" => ^material, "turn" => 1} = live_a
+    event = Enum.find(pinned["events"], &(&1["operation"] == "reappoint_harbor_tail"))
+    assert live_a["occasion"] != nil
+    assert live_a["occasion"] == event["occasion"]
+    assert live_b["occasion"] == event["occasion"]
+
+    assert Enum.map(live_b["regardedTail"], &CardRelationings.native_point(&1, "B"))
+           |> List.flatten()
+           |> Enum.zip(List.flatten(live_a["regardedTail"]))
+           |> Enum.all?(fn {actual, expected} -> abs(actual - expected) < 1.0e-9 end)
+
+    assert Repo.get!(Standing, human.owner) == standing
+    assert HarborMouthing.read(CardMotor.initial(), "B")["tailPinning"] == nil
   end
 
   defp read(token, reference, face \\ "A"),
