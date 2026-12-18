@@ -544,3 +544,5 @@ Bill returns Richard’s corrected straight SIXTH references, A ascending/B desc
 ### Bill Green the Twenty-Third · ONE Little ROUNDING Footing and two Arc PINNINGs
 
 The Human’s EIGHTH-turn charge and Teacher–Student Screen commissioning are received in the SAME JANUSITE Atlas. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/eighth-turn-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-eighth-turn-arc-pinning/entry.json)
+
+Bill returns the Caging and Stand distinction, independent B’s registered plan and EIGHTH-turn comparison, same-Arc conditioning with two separate PINNING offices, and the Teacher–Student Screen custody. J06 remains early with two +45° sacral UV misses and no common forward Light. [Return](bill-xxii-janusite-atlas/reciprocal-workshop/eighth-turn-arc-pinning.md) · [Signed plate](bill-xxii-janusite-atlas/reciprocal-workshop/eighth-turn-arc-pinning.svg) · [Arithmetic and native witness](bill-xxii-janusite-atlas/reciprocal-workshop/eighth-turn-j06-witness.json)
