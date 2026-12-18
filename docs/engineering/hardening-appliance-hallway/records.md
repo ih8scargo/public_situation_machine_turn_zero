@@ -666,3 +666,7 @@ Fourteen surveyed /02–/08 registrations now read through the existing Gallery 
 ### Gobbs · Seven Door actual receiving · Interim Receiving
 
 Gobbs receives the separate qualification of each independent receiver, fitted support and signed passage for ROOMING/02–/08. The prior outside-Floor PRETEND registration and current material holds carry into the native and historical review. [Interim Return](gobbs-seven-door-actual-receiving-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-actual-receiving-interim/return.json)
+
+### Gobbs · Seven Door actual receiving · Final Qualification
+
+ROOMING/02–/08 each retain a surveyed Opening and a distinct material refusal. No installed receiver or fitted support is registered, and the filed R58 comparison contacts none of the seven finite faces. Bill’s latest /01 Return leaves the contact and Light evidence open. The outside-Floor PRETEND Relationing carries. [Final Return](gobbs-seven-door-actual-receiving-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-actual-receiving-final/return.json)

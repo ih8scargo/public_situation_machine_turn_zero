@@ -1,0 +1,1036 @@
+{
+  "executable": "c75357faf925f7434960d63ae78137af86c4fb6d",
+  "source_scope": "Native receiving guards and installed-field readback; historical R58 cells 55–87 against surveyed finite faces without moving the ribbon or Door geometry.",
+  "sources": {
+    "doors": "priv/grounding/eighteenth/responsive-registration.json#/doors",
+    "historic_r58": "docs/architecture/inspectioning/mixing-chamber-witness.json#/r58/section_frames",
+    "predicate": "docs/architecture/inspectioning/one-working-machine/seventeenth-succession.mjs#L168"
+  },
+  "r58_triangles_per_door": 264,
+  "base_locative_and_historical_contact_control": {
+    "door": "ROOMING/01",
+    "prepared_prospect_addresses": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "material_turn": null,
+    "geometry": {
+      "door": "ROOMING/01",
+      "opening_center_a": [
+        6.560203576335276,
+        1.025,
+        -0.08710616481659184
+      ],
+      "opening_center_b": [
+        9.560203576335276,
+        4.932893835183408,
+        -0.6249999999999999
+      ],
+      "basis_a": [
+        [
+          -0.6332377902572627,
+          0,
+          0.7739572992033209
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ]
+      ],
+      "basis_b": [
+        [
+          -0.6332377902572627,
+          0.7739572992033209,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0.773957299203321,
+          0.6332377902572627,
+          0
+        ]
+      ],
+      "threshold_signed_depth": -1.5999999999999992,
+      "jamb_endpoint_residual": 0,
+      "opening_corner_b_inverse_residual": 1.6653345369377348e-16,
+      "historical_r58_signed_depth_interval": [
+        -5.4762676135925155,
+        -1.7872201632650542
+      ],
+      "historical_r58_opening_contacts": [],
+      "detached_closure_inlet_center_in_door_frame": [
+        0.7739572992033208,
+        4.975,
+        -3.9667622097427366
+      ],
+      "detached_closure_inlet_direction_dot_door_normal": 0
+    }
+  },
+  "native_closure_entry_refusal": "Successor entry remains held. The appointed Machine Piece needs the two phase-specific Cushion footprints and the signed finite Needle–Collar contact in this File, TERM and TURN. Projectioning requires its installed Screen and forward Ray/Light WIDTH.",
+  "prepared_wharf_control": {
+    "a": {
+      "departure": null,
+      "entrance": null,
+      "terminal_purchase": null,
+      "through_section": null
+    },
+    "b": {
+      "departure": null,
+      "entrance": null,
+      "terminal_purchase": null,
+      "through_section": null
+    },
+    "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+    "fitted_contact": null,
+    "wall": "RE-STEP-Wall-FOUR"
+  },
+  "doors": [
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/1/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/1"
+      },
+      "door": "ROOMING/02",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/1/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/02/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/02/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/02/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999997,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            -1.1102230246251565e-16,
+            0.605,
+            -3.0999999999999996
+          ],
+          "directed_eye_and_light_to_prepared_footprint": false,
+          "prepared_eight_shell_margin": 3.243416490252569
+        },
+        {
+          "address": "ROOMING/02/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2700000000000002,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            -3.885780586188048e-16,
+            0.605,
+            -1.3719649149801725
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 1.5153814052327412
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/02",
+        "opening_center_a": [
+          4.454647723677454,
+          1.025,
+          1.3639431710323633
+        ],
+        "opening_center_b": [
+          7.454647723677454,
+          6.383943171032363,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            -0.9486832980505137,
+            0,
+            0.31622776601683805
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ]
+        ],
+        "basis_b": [
+          [
+            -0.9486832980505137,
+            0.31622776601683805,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.31622776601683794,
+            0.9486832980505138,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.6,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 2.220446049250313e-16,
+        "historical_r58_signed_depth_interval": [
+          -5.5481458374173815,
+          -1.7322670142560297
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          0.31622776601683733,
+          4.975,
+          -3.651316701949486
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/2/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/2"
+      },
+      "door": "ROOMING/03",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/2/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/03/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/03/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/03/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999998,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            0,
+            0.605,
+            -3.0999999999999988
+          ],
+          "directed_eye_and_light_to_prepared_footprint": false,
+          "prepared_eight_shell_margin": 3.6478150704935004
+        },
+        {
+          "address": "ROOMING/03/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999998,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            5.551115123125783e-16,
+            0.605,
+            -1.3719649149801718
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 1.9197799854736726
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/03",
+        "opening_center_a": [
+          0.7660425165782927,
+          1.025,
+          1.0211234701590728
+        ],
+        "opening_center_b": [
+          3.7660425165782927,
+          6.041123470159072,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            -0.8741572761215377,
+            0,
+            -0.48564293117863205
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ]
+        ],
+        "basis_b": [
+          [
+            -0.8741572761215377,
+            -0.48564293117863205,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -0.48564293117863205,
+            0.8741572761215377,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.599999999999999,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 3.1401849173675503e-16,
+        "historical_r58_signed_depth_interval": [
+          -5.693844497936752,
+          -2.667498112693874
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          -0.48564293117863233,
+          4.975,
+          -3.7258427238784613
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/3/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/3"
+      },
+      "door": "ROOMING/04",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/3/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/04/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/04/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/04/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999994,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            5.551115123125783e-16,
+            0.605,
+            -3.1000000000000005
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 1.0495097567963922
+        },
+        {
+          "address": "ROOMING/04/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999993,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            2.7755575615628914e-16,
+            0.605,
+            -1.3719649149801734
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": -0.6785253282234356
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/04",
+        "opening_center_a": [
+          -1.510671108178233,
+          1.025,
+          -2.0978657783643535
+        ],
+        "opening_center_b": [
+          1.489328891821767,
+          2.922134221635646,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            -0.19611613513818388,
+            0,
+            -0.9805806756909201
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ]
+        ],
+        "basis_b": [
+          [
+            -0.19611613513818388,
+            -0.9805806756909201,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -0.9805806756909202,
+            0.19611613513818404,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.6000000000000003,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 2.220446049250313e-16,
+        "historical_r58_signed_depth_interval": [
+          -5.718263398062932,
+          -3.7508854399002693
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          -0.9805806756909194,
+          4.975,
+          -4.403883864861816
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/4/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/4"
+      },
+      "door": "ROOMING/05",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/4/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/05/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/05/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/05/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999977,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            1.9984014443252818e-15,
+            0.605,
+            -3.0999999999999996
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 2.8011626335213133
+        },
+        {
+          "address": "ROOMING/05/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999997,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            1.1102230246251565e-16,
+            0.605,
+            -1.3719649149801727
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 1.0731275485014855
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/05",
+        "opening_center_a": [
+          0.32630430889215667,
+          1.025,
+          -6.74317396755098
+        ],
+        "opening_center_b": [
+          3.3263043088921567,
+          -1.7231739675509807,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            0.8137334712067354,
+            0,
+            -0.5812381937190958
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ]
+        ],
+        "basis_b": [
+          [
+            0.8137334712067354,
+            -0.5812381937190958,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -0.5812381937190965,
+            -0.813733471206735,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.5999999999999996,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 5.551115123125783e-17,
+        "historical_r58_signed_depth_interval": [
+          -7.554681135420843,
+          -3.6526861974576867
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          -0.5812381937190922,
+          4.975,
+          -5.413733471206735
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/5/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/5"
+      },
+      "door": "ROOMING/06",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/5/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/06/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/06/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/06/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999984,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            2.220446049250313e-15,
+            0.605,
+            -3.0999999999999988
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 2.3078865529319543
+        },
+        {
+          "address": "ROOMING/06/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.269999999999999,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            1.7763568394002505e-15,
+            0.605,
+            -1.3719649149801714
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 0.5798514679121265
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/06",
+        "opening_center_a": [
+          4.812028773464171,
+          1.025,
+          -7.228067138083065
+        ],
+        "opening_center_b": [
+          7.812028773464171,
+          -2.2080671380830657,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            0.9191450300180578,
+            0,
+            0.39391929857916824
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ]
+        ],
+        "basis_b": [
+          [
+            0.9191450300180578,
+            0.39391929857916824,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.39391929857916763,
+            -0.9191450300180578,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.5999999999999992,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 8.881784197001252e-16,
+        "historical_r58_signed_depth_interval": [
+          -6.691427794647479,
+          -3.5444493901283094
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          0.39391929857917085,
+          4.975,
+          -5.5191450300180565
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/6/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/6"
+      },
+      "door": "ROOMING/07",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/6/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/07/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/07/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/07/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.27000000000000035,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            0,
+            0.605,
+            -3.0999999999999983
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 5.01920240520265
+        },
+        {
+          "address": "ROOMING/07/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999998,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            4.440892098500626e-16,
+            0.605,
+            -1.3719649149801718
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 3.291167320182822
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/07",
+        "opening_center_a": [
+          6.880842843567693,
+          1.025,
+          -5.469627264088532
+        ],
+        "opening_center_b": [
+          9.880842843567693,
+          -0.4496272640885328,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            0.5368754921931593,
+            0,
+            0.8436614877321075
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ]
+        ],
+        "basis_b": [
+          [
+            0.5368754921931593,
+            0.8436614877321075,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.8436614877321074,
+            -0.5368754921931592,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.5999999999999988,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 0,
+        "historical_r58_signed_depth_interval": [
+          -5.511320770859039,
+          -3.486209063422295
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          0.8436614877321076,
+          4.975,
+          -5.136875492193157
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    },
+    {
+      "sources": {
+        "table": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": "responsive-registration.json#/doors/7/threshold",
+        "surveyed_floor": "responsive-registration.json#/floor/7"
+      },
+      "door": "ROOMING/08",
+      "installation": {
+        "record": null,
+        "survey_address": "responsive-registration.json#/doors/7/installed"
+      },
+      "native_receiver_count": 0,
+      "receiver_refusals": [
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/08/PRETEND/Pocketing/1"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "ROOMING/08/PRETEND/Pocketing/2"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/01"
+        },
+        {
+          "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "address": "rooming:pretend/01/pocketing/02"
+        }
+      ],
+      "native_initial_refusal": "This surveyed Door has no directed receiver for ordinary inaugural ROOMING.",
+      "no_current_rooming_frame": "Recover the exact signed ROOMING and first locative receipt.",
+      "no_current_material_lock": "Recover the exact authored File and elected same-Pocketing prospect.",
+      "unlocked_sweep_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+      "closure_axis_door_incidence": null,
+      "prepared_controls": [
+        {
+          "address": "ROOMING/08/PRETEND/Pocketing/1",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.26999999999999835,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            2.4424906541753444e-15,
+            0.605,
+            -3.0999999999999996
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 4.022680508593631
+        },
+        {
+          "address": "ROOMING/08/PRETEND/Pocketing/2",
+          "opening_margins": {
+            "bottom": 1.5299999999999998,
+            "lateral": 0.2699999999999998,
+            "top": 0.31999999999999984
+          },
+          "ordinates": [
+            8.743006318923108e-16,
+            0.605,
+            -1.3719649149801725
+          ],
+          "directed_eye_and_light_to_prepared_footprint": true,
+          "prepared_eight_shell_margin": 2.2946454235738027
+        }
+      ],
+      "geometry": {
+        "door": "ROOMING/08",
+        "opening_center_a": [
+          7.581108749751437,
+          1.025,
+          -2.5835355682044145
+        ],
+        "opening_center_b": [
+          10.581108749751436,
+          2.436464431795585,
+          -0.6249999999999999
+        ],
+        "basis_a": [
+          [
+            -0.0905357460425193,
+            0,
+            0.9958932064677037
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ]
+        ],
+        "basis_b": [
+          [
+            -0.0905357460425193,
+            0.9958932064677037,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.9958932064677039,
+            0.09053574604251853,
+            0
+          ]
+        ],
+        "threshold_signed_depth": -1.5999999999999994,
+        "jamb_endpoint_residual": 0,
+        "opening_corner_b_inverse_residual": 8.881784197001252e-16,
+        "historical_r58_signed_depth_interval": [
+          -5.363644407420026,
+          -2.765150911670882
+        ],
+        "historical_r58_opening_contacts": [],
+        "detached_closure_inlet_center_in_door_frame": [
+          0.9958932064677071,
+          4.975,
+          -4.509464253957481
+        ],
+        "detached_closure_inlet_direction_dot_door_normal": 0
+      }
+    }
+  ]
+}
