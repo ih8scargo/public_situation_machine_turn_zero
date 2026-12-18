@@ -1,0 +1,323 @@
+{
+  "entry": {
+    "commit": "f222f003f1a20299f4aee79b3320a7b745db0dbb",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-upstanding-triangle-bow-return/entry.json"
+  },
+  "candidate": "f1ca69734dc6e15b557a10dd24b6b82a21e08cfa",
+  "register": {
+    "commit": "f1ca69734dc6e15b557a10dd24b6b82a21e08cfa",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-upstanding-triangle-and-bow-return"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-upstanding-triangle-bow-return/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-interim.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-witness.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Head/Tail source PINNINGs, existing Card 8 Bow and fixed Return of SIX are independently measured. Their mounted same-owner center Return and actual support remain unregistered."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The four directed legs, four corner offices and inverse preserve the established A ascending and B descending diagonal identities."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent A and B receiver frames preserve exact offered-coordinate forward/inverse; the fixed literal pane and reliable Monitor remain distinct ordered references."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The authoritative inventory and emergency storage and face restrictions carry through the differentiated nested framing."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Recover the fixed centered SIX and signed half-turn basis as reference. Mounted straight endpoints and support have their own finite tests."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Exact Gallery full face, edge midpoint and Cage opening have separate provenance. Existing material Head transform and the legitimate lower-left Regarding survive."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The centered SIX Return remains separate from the authored material, pulse, score and signed displacement."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Signed computational SEVENTH and fixed SIXTH retain their distinct directed offices. Actual centered Head and support through the receiver remain held."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Both detached Cloth edge pivots invert the signed appointed delta. The physical independent B mounted join and actual ordered Bar/SEVENTH support are held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The isolated A synthetic acquisitions remain separate from informational and unelected B. B +45 degree Footing/PITTONING, the required supports, actual COB ONE and qualified Tail Return remain held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Owned A and B Screen sources retain separate corners and phases while the prepared B center numerically matches the A chart expression. The signed invitation and own-File election keep separate guards."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The exact Groundward/File trace survives, with actual matched signed PINNING required for retention."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authored scope, signed invitation, informational acceptance and outward response have their separately guarded actors and writers. Material remains dependent on the receiver's own qualified event."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The one-unit Letter CUBICAL and finite material Cage issue are separate. The finite Needle refusal remains a measured adverse."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Canonical Archways and native ZEROETH and FOUR are differentiated. The owning charts and signed local ordered references invert. Fitted mount and actual course remain to qualify."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Fixed Table and A04 Gauge carry with both independently signed Road bases, no newly elected WHERE WITHIN or actual Road-to-OAG arrival."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The established SIX reference and paired Gallery right-triangle source remain signed. Physical mounted YT boundary/return and exact Screen-center material coupling remain held."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Computational Screen center end and directed returning reference are differentiated from actual material SEVENTH. Separate carried phases and optical guards retained."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Projected TWO is mediated through the owner’s seated NINTH. The separate physical passage at VII still needs actual finite fit."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Literal NEAR and pooled comparisons remain distinct; paired-forward control stands while elected Eye/Light measurements retain finite adverse."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The COB and Machine Piece keep their appointed geometry, separate from PRETEND drive response."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Both finite J06 comparisons are early with fixed ray refusal. Appointed PRETENDING departure carries and does not alter the actual guard or mounted WIDTH."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Structural FIFTH, prepared signed Table and distinct 1.5-u halves recheck. Behind-origin structural incidence carries no fitted purchase."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Exact Gallery Eye miss and separate finite off-center Light, boundary-only diagnostics, and J06 retain their separate source scopes. Actual common forward Light through mounted span remains held."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Same-text changed File identity/revision retained NIL result and UN-BUTTONING refusal on both exact candidates. The positive placed peer Bug has actual extent and OAG binding NIL."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing acquisition writer and authenticated relinquishment stay in their original path with single-use and exact Return."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Traveling Camera, Eye/Light and owner-specific Screen center remain distinctly scoped. Actual mounted center Return through changing material remains held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact 73a13018 Gallery triangle, screen centers, filed A1/A2 geometry and held Bow endpoints; eight focused Elixir and three JS checks, plus eight focused Elixir and the repeated same-text File control on exact a014c9a4.",
+      "evidence": {
+        "commit": "f1ca69734dc6e15b557a10dd24b6b82a21e08cfa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact 73a13018 independent ordinary NINTH three-layout Return with distinct owners and active phases. Current a014c9a4 connected placement evidence is attributed to Gobbs; independent native controls were replayed on that executable.",
+      "evidence": {
+        "commit": "f1ca69734dc6e15b557a10dd24b6b82a21e08cfa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable hosted readback and role issue linking follow the seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recomputed the signed .45 + .45 right triangle and two orthogonal source decompositions, the double chart transport and original/gallery finite ray comparisons. Reproduced same-text changed File and unchanged adverse on both native executables.",
+      "evidence": {
+        "commit": "f1ca69734dc6e15b557a10dd24b6b82a21e08cfa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed pre-round gate passed with 138 dependencies. Range and receipt checks follow sealing.",
+      "evidence": {
+        "commit": "f222f003f1a20299f4aee79b3320a7b745db0dbb",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-upstanding-triangle-bow-return/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
