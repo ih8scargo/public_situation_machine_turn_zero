@@ -498,3 +498,7 @@ The signed acquired-Tail read carries COB ONE and the two optional Human TURN of
 ### Gobbs · FT/TF, independent DEFORMATIONING and signed readiness
 
 The exact historical teacher–student lesson was recovered and replayed. The ordinary Harbor now reads B’s own AT REST preparation, A’s bounded authored provision and the distinct held cross-owner material acquisition. B’s separate synthetic own-File RE-STEP passed. The actual selected receiving span and common forward Light, supported finite passage, installed WIDTH and elected OAG station remain held. [Return](gobbs-ft-tf-independent-readiness/README.md) · [Verification](gobbs-ft-tf-independent-readiness/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-ft-tf-independent-readiness/return.json)
+
+### Gobbs · Workshop-first Recommissioning Receiving
+
+The individually delivered charge carries the exact FT/TF predecessor and corrects Needle relinquishment to the lawful elected RE-STEP. Existing receiver qualification and signed custody carry. [Receiving Return](gobbs-workshop-first/receiving.md) · [Invariants Receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-workshop-first-receiving/return.json)
