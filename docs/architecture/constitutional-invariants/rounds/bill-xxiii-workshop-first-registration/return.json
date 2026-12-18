@@ -1,0 +1,307 @@
+{
+  "entry": {
+    "commit": "d015488f094549f255954e06800a802d2aa400b8",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-workshop-first-registration/entry.json"
+  },
+  "candidate": "1e4ec0dfdbb8ce11346c384b11b395255d508aca",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-workshop-registration-and-conditional-readiness-proof"
+  },
+  "register": {
+    "commit": "1e4ec0dfdbb8ce11346c384b11b395255d508aca",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-workshop-first-registration/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/operator-clock-two-arcs.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-registration.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Native reserved Head and Tail retain separate identity and lineage. Fitted B Tail and owned circle/arc attachments still require their authorized occurrence."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Both signed chart maps and the center-preserving 180-degree PRETEND placement comparison invert independently. No new fitted B origin has been assumed."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The authoritative inventory and emergency storage and face restrictions carry through the differentiated nested framing."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The centered SIX and previous signed advices remain. Actual ordered straight Return endpoints depend on the elected signed tangent."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The centered SIX Return remains separate from the authored material, pulse, score and signed displacement."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Lawful elected RE-STEP itself relinquishes Needle holding through the acquired occurrence. Do not infer actual COB completion before the signed SEVENTH/Return; keep optional Human actions optional."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Card, NAV-STEP, saved event and material TURN retain separate authority and custody. Current peer B acquires a separate own-File TURN 1 while A stays fixed."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The exact Groundward/File trace survives, with actual matched signed PINNING required for retention."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent Stringing, Chaining, directed Road and allowed grant remain under distinct signed source records."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The one-unit Letter CUBICAL and finite material Cage issue are separate. The finite Needle refusal remains a measured adverse."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The actual native tick carries ordered UP/OUT. An elected source-bound Gauge station and inverse remain required; optional effort stays unelected."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The effective coefficients cannot become retained Side–Side and SEVENTH before the exact registered station and PINNING."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The COB and Machine Piece keep their appointed geometry, separate from PRETEND drive response."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Actual O1 supported finite source issue and the distinct signed receiving extent remain required."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Current J06 and NEAR have adverse selected readings despite correct chart inverse. Need matched finite shared forward Light, supported entry and owner-local receiver."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Final effort election is purposeful optional absence. The actual selected signed Gauge station, receiver and both Folder fits remain required for qualified AT REST."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Retains one native material writer, the authenticated relinquishment derivation, voluntary Human choices and exact Return. Visual pulse retains observation only."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Independent B readiness and separate own-File acquisition were reported. Actual cross-owner joint, supported mounted WIDTH and fitted Tail remain held pending their elected evidence."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "The filed N18/M19 and 26/25 measures, prepared adverse and guarded ordinary stance stand. The actual ordered measure and opened finite stock interval still require evidence."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Existing carried axis and midpoint comparisons preserve both directions. The supported ordered intermediate facing, finite same-Letter transfer and actual assent are due."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Signed ZEROETH Guide and HERE source stand. Actual fitted finite issue and mounted elected references still require proper support and positive signed incidence."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Preserved prepared and finite adverse readings. Actual source/receiver projection and signed NINTH presentation do not follow from matching geometry labels."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Prepared and paired forward optical evidence retain their scope. The selected NEAR/J06 election still refuses"
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Replayed existing fixed centers, structural FIFTH and signed reciprocal source transport without attaching an unelected physical or authoring consequence."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recomputed signed reference coordinates and registered structural FIFTH, mapped retained versus unelected references, audited 86 native modules, validated immutable links and 79 register rows, and passed 16 JavaScript and 18 native controls on the exact Gobbs candidate.",
+      "evidence": {
+        "commit": "1e4ec0dfdbb8ce11346c384b11b395255d508aca",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-registration.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Read the exact ordinary connected peer result and independently scoped predecessor evidence. No new connected full AT REST mounting, B material acquisition or registered gauge closure was exercised."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted immutable readback and issue pointer follow this seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read the historic teacher–student Workshop, signed fifth/Bar/Weaving material and latest exact published adverse and predecessor peer scope. Required native fit remains for the future independently verified candidate.",
+      "evidence": {
+        "commit": "1e4ec0dfdbb8ce11346c384b11b395255d508aca",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-registration.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed Entry passed preflight. Return receipt and exact range follow sealing.",
+      "evidence": {
+        "commit": "d015488f094549f255954e06800a802d2aa400b8",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-workshop-first-registration/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
