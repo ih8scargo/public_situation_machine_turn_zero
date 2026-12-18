@@ -464,3 +464,7 @@ Bill XXIII receives the Human-delivered Reciprocal AT REST Workshop Atlas charge
 ### Bill Green the Twenty-Third · Reciprocal Workshop and Storybooking first interim
 
 The ordinary Helmet carries both signed Collar readings and the historical finite Cushion miss. Six atomic register rows record the appointed pivot, the remaining carried support and each separate contact, the retained /02 material section and the independent B Cushion source. **AT REST YELLOW.** [First interim](bill-xxii-janusite-atlas/reciprocal-workshop/first-interim.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-workshop-first-interim/return.json)
+
+### Bill Green the Twenty-Third · Central Needle, TWO ZERO–ZEROs and PIVOTING
+
+Bill receives the Human's supplemental correction within the existing Reciprocal AT REST charge. The Atlas records the center and differentiated ZERO–ZEROs as appointed, calculates the three historical signed HALF spans, and traces the existing OAG tick and whole-framing guard to their exact fitment limits. **AT REST YELLOW.** [Atlas continuation](bill-xxii-janusite-atlas/reciprocal-workshop/central-needle-pivoting.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-central-needle-pivoting/return.json)
