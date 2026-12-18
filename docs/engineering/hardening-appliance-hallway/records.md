@@ -730,3 +730,7 @@ The ordinary File-backed undertaking and the later filing, receipt and material 
 ### Gobbs · Incoming Correspondencing and differentiated Framing · Interim Receiving
 
 Gobbs receives the directed investigation of independent receiving Framing and the proposed reciprocal incoming 180°. The finite misses carry. [Interim Return](gobbs-incoming-framing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-incoming-framing-interim/return.json)
+
+### Gobbs · Incoming Correspondencing and differentiated Framing · Final Return
+
+The existing recipient-local addressed Frame distinguishes informational offers, with separate same-Holding signed orientation and finite incoming material controls. [Final Return](gobbs-incoming-framing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-incoming-framing-final/return.json)
