@@ -556,3 +556,7 @@ Bill returns the exact authored bridges 9→10 and 18→19, independent terminal
 ### Bill Green the Twenty-Third · placed FOUR inscriptions and SIX linchpin
 
 Bill receives the concurrent charge on exact Gobbs 73a13018 and returns the signed TO/TOWARD reference, fixed Table arc and extent placements, plus both reciprocal Gallery Head controls and the localized √2 hold. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-inscriptionings-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-inscriptionings.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-inscriptionings-witness.json)
+
+### Bill Green the Twenty-Third · the Miss FOR PRETENDING, OAG and Lanterning
+
+Bill returns the appointed departure alongside the independent signed Table and Road decompositions, exact finite J06 refusal and native guarded Lanterning comparison. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending-witness.json)

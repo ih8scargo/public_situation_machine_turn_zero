@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1810" role="img" aria-labelledby="title desc">
 <title id="title">27–26–25 signed Inspectioning</title>
-<desc id="desc">Two signed projections, three groups of authored occurrences, 25 historical positions and separate Gauge, Bar and optical TURN histories.</desc>
+<desc id="desc">Two signed projections, three groups of authored occurrences, 25 historical positions and separate Gauge, Bar and optical TURN histories, with an added signed Table section and the original J06 refusal.</desc>
 <style>
 text{font-family:DejaVu Sans,sans-serif;fill:#14253f;font-size:16px}.title{font-size:32px;font-weight:700}.sub{font-size:17px;fill:#455675}.head{font-size:20px;font-weight:700}.small{font-size:14px}.tiny{font-size:12px}.bold{font-weight:700}.muted{fill:#4b5f76}.panel{fill:#fff;stroke:#d7e1ed}.grid{stroke:#e7edf4;stroke-width:1}.axis{stroke:#9aacc1;stroke-width:1}.ref{stroke:#12696b;color:#12696b;stroke-width:3}.tail{stroke:#9c460b;color:#9c460b;stroke-width:4}.four{stroke:#49677d;color:#49677d;stroke-width:1.8}.rail{stroke:#3361a3;color:#3361a3;stroke-width:2.7}.trial{stroke:#a5445c;color:#a5445c;stroke-width:2.5;stroke-dasharray:6 4}.light{stroke:#73549c;color:#73549c;stroke-width:2.5;stroke-dasharray:5 3}.none{fill:none}.fill-ref{fill:#12696b}.fill-tail{fill:#9c460b}.fill-trial{fill:#a5445c}.fill-rail{fill:#3361a3}
 </style>
 <defs><marker id="arrow" viewBox="0 0 9 6" refX="8" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L9 3L0 6z" fill="#12696b"/></marker><marker id="end" viewBox="0 0 9 6" refX="8" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L9 3L0 6z" fill="#49677d"/></marker></defs>
-<rect width="1200" height="1080" fill="#f3f7fb"/>
+<rect width="1200" height="1810" fill="#f3f7fb"/>
 <text x="35" y="53" class="title" text-anchor="start">27–26–25 · Scissors, Gauge and Bar</text>
 <text x="36" y="82" class="sub" text-anchor="start">SAME JANUSITE Atlas · Bill Green XXIII · signed source comparisons and discrete TURN register</text>
 <text x="1165" y="53" class="small bold" text-anchor="end">AT REST YELLOW</text>
@@ -239,7 +239,7 @@ text{font-family:DejaVu Sans,sans-serif;fill:#14253f;font-size:16px}.title{font-
 <line x1="1065.60" y1="698.00" x2="1108.80" y2="698.00" class="four"/>
 <circle cx="1108.80" cy="698.00" r="3" class="fill-rail"/>
 <text x="1108.8000000000002" y="720" class="tiny muted" text-anchor="middle">24</text>
-<text x="969" y="720" class="tiny muted" text-anchor="end">R48 · 24 intervals</text>
+<text x="1007" y="720" class="tiny muted" text-anchor="end">R48 · 24 intervals</text>
 <rect x="34" y="757" width="1132" height="286" rx="8" class="panel"/>
 <text x="56" y="788" class="head" text-anchor="start">Discrete TURN and approach register</text>
 <line x1="56.00" y1="830.00" x2="1144.00" y2="830.00" class="grid"/>
@@ -273,4 +273,70 @@ text{font-family:DejaVu Sans,sans-serif;fill:#14253f;font-size:16px}.title{font-
 <text x="540" y="994" class="small" text-anchor="start">XT TOWARD YT issuing point</text>
 <text x="800" y="994" class="tiny muted" text-anchor="start">bidirectional comparison · traveling Camera binding held</text>
 <text x="36" y="1066" class="small muted" text-anchor="start">.01 HERE · terminal Road Tail    /    .01 OVER ACROSS · terminal Glass excursion    /    Both placements held.</text>
+
+<text x="35" y="1106" class="title" text-anchor="start">Miss FOR PRETENDING · Table, Stand and finite J06</text>
+<text x="36" y="1134" class="sub" text-anchor="start">73a13018 · Table projection, actual signed Road and separate receiving refusal</text>
+<rect x="34" y="1157" width="552" height="325" rx="8" class="panel"/>
+<rect x="614" y="1157" width="552" height="325" rx="8" class="panel"/>
+<rect x="34" y="1504" width="1132" height="267" rx="8" class="panel"/>
+<text x="55" y="1188" class="head" text-anchor="start">Table plan · U and V</text>
+<text x="55" y="1210" class="small muted" text-anchor="start">A plane using source extents u · Road shown projected</text>
+<circle cx="305" cy="1338" r="90" fill="none" stroke="#a4b5c7" stroke-dasharray="3 4"/>
+<path d="M93.00 1338.00L522.00 1338.00" class="none axis"/>
+<path d="M305.00 1234.00L305.00 1440.00" class="none axis"/>
+<text x="499" y="1331" class="tiny muted" text-anchor="start">+U · +X</text>
+<text x="309" y="1242" class="tiny muted" text-anchor="start">+V · −Z</text>
+<polyline class="none ref" points="395.00,1338.00 394.81,1332.11 394.23,1326.25 393.27,1320.44 391.93,1314.71 390.22,1309.07 388.15,1303.56 385.72,1298.19 382.94,1293.00 379.83,1288.00 376.40,1283.21 372.67,1278.66 368.64,1274.36 364.34,1270.33 359.79,1266.60 355.00,1263.17 350.00,1260.06 344.81,1257.28 339.44,1254.85 333.93,1252.78 328.29,1251.07 322.56,1249.73 316.75,1248.77 310.89,1248.19 305.00,1248.00"/>
+<path d="M371.00 1276.00L407.00 1252.00" class="none four"/>
+<text x="414" y="1254" class="small bold" text-anchor="start">Fixed SIX radius 1.5 u</text>
+<text x="414" y="1273" class="tiny muted" text-anchor="start">A04 0–24 · angle 0–90°</text>
+<polyline class="none rail" points="125.00,1278.00 152.54,1308.57 183.73,1338.28 216.19,1364.85 247.38,1386.18 274.90,1400.65"/>
+<circle cx="125.00" cy="1278.00" class="fill-rail" r="4"/>
+<circle cx="274.90" cy="1400.65" class="fill-rail" r="4"/>
+<path d="M125.00 1278.00L85.00 1244.00" class="none rail"/>
+<text x="51" y="1238" class="tiny" text-anchor="start">Collar / Road FROM</text>
+<path d="M274.90 1400.65L354.00 1426.00" class="none rail"/>
+<text x="363" y="1431" class="small" text-anchor="start">Road terminal projection</text>
+<text x="55" y="1464" class="small muted" text-anchor="start">Projected Road samples stay outside the A04 sector.</text>
+<text x="635" y="1188" class="head" text-anchor="start">Table and Stand · signed elevation</text>
+<text x="635" y="1210" class="small muted" text-anchor="start">A X/Y · B expression has UP along −Z</text>
+<path d="M808.20 1315.06L1042.20 1315.06" class="none ref"/>
+<circle cx="925.20" cy="1315.06" class="fill-ref" r="4"/>
+<text x="961" y="1328" class="small bold" text-anchor="start">Table Y = 3.02 u</text>
+<polyline class="none rail" points="691.20,1347.92 727.00,1336.57 767.55,1335.24 809.74,1344.04 850.29,1362.36 886.07,1388.73"/>
+<circle cx="691.20" cy="1347.92" class="fill-rail" r="4"/>
+<circle cx="886.07" cy="1388.73" class="fill-rail" r="4"/>
+<path d="M886.07 1388.73L886.07 1315.06" class="none light"/>
+<text x="922" y="1382" class="small" text-anchor="start">Tail is 1.39 u below Table</text>
+<path d="M691.20 1347.92L691.20 1232.91" class="none trial" marker-end="url(#end)"/>
+<text x="715" y="1236" class="small" text-anchor="start">Collar standing comparison · continues UP</text>
+<text x="715" y="1258" class="tiny muted" text-anchor="start">Actual Doll Stand / Table joint held</text>
+<path d="M691.20 1315.06L757.00 1290.00" class="none four"/>
+<text x="765" y="1294" class="tiny" text-anchor="start">Collar misses disk by 1.662278 u</text>
+<text x="635" y="1447" class="small" text-anchor="start">Table normal change −.77 u · distinct Road UP BY −2.814114 u</text>
+<text x="635" y="1468" class="small muted" text-anchor="start">Road OUT BY +2.890813 u · no signed Road-to-OAG arrival</text>
+<text x="55" y="1537" class="head" text-anchor="start">J06 · finite refusal and the appointed PRETENDING departure</text>
+<text x="55" y="1560" class="small muted" text-anchor="start">B detached +45° sacral trial · same retained face sources, boundaries and rays</text>
+<polyline class="none four" points="164.00,1725.00 324.00,1725.00 324.00,1580.00 164.00,1580.00 164.00,1725.00"/>
+<circle cx="139.05" cy="1687.83" class="fill-trial" r="5"/>
+<text x="120.05325491658039" y="1679.828346855992" class="tiny" text-anchor="start">1</text>
+<circle cx="179.27" cy="1687.83" class="fill-ref" r="5"/>
+<text x="187.27261033248334" y="1679.8283468559923" class="tiny" text-anchor="start">2</text>
+<circle cx="172.25" cy="1617.17" class="fill-ref" r="5"/>
+<text x="180.25434676673575" y="1609.171653144008" class="tiny" text-anchor="start">3</text>
+<circle cx="132.03" cy="1617.17" class="fill-trial" r="5"/>
+<text x="113.03499135083277" y="1609.171653144008" class="tiny" text-anchor="start">4</text>
+<text x="78" y="1748" class="small" text-anchor="start">1 and 4 outside the UV face</text>
+<text x="370" y="1594" class="small bold" text-anchor="start">Registered source-depth interval [2,10]</text>
+<text x="370" y="1620" class="small" text-anchor="start">Nearest early gap · original .053949487 · detached .026851360</text>
+<text x="370" y="1644" class="small" text-anchor="start">All four boundary depths fall before 2. Both retained rays refuse.</text>
+<text x="370" y="1681" class="small bold" text-anchor="start">Human WHAT FOR</text>
+<text x="370" y="1704" class="small" text-anchor="start">The departure is available for PRETENDING.</text>
+<text x="370" y="1728" class="small muted" text-anchor="start">The appointed departure has no fitted OUT BY or crossing value.</text>
+<text x="865" y="1594" class="small bold" text-anchor="start">Existing Lanterning custody</text>
+<text x="865" y="1620" class="tiny" text-anchor="start">Projectioning Cross · exact signed draft and TURN</text>
+<text x="865" y="1644" class="tiny" text-anchor="start">Human station and extent keep separate sources.</text>
+<text x="865" y="1681" class="small bold" text-anchor="start">Joined Bug at this extent held</text>
+<text x="865" y="1705" class="tiny" text-anchor="start">Ray and Light keep their own ordered finite guards.</text>
+<text x="35" y="1795" class="small muted" text-anchor="start">SAME JANUSITE Atlas · separate signed bases, guarded material and original adverse geometry</text>
 </svg>
