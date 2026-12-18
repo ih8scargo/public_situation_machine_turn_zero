@@ -1,0 +1,1028 @@
+{
+  "sources": {
+    "body": {
+      "groundward": [
+        3,
+        0,
+        -3
+      ],
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "soundCup": [
+        3,
+        1.81,
+        -3.69
+      ]
+    },
+    "twist": {
+      "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+      "degrees": 180,
+      "reciprocal": "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+      "applied": false,
+      "supported_cup": null,
+      "signed_intermediate_handoff": null,
+      "midpoint_comparisons": {
+        "A": {
+          "original": [
+            -0.20594499088573556,
+            0.0,
+            -0.9785635701011324
+          ],
+          "inverse_residual": 0.0,
+          "negative_midpoint": [
+            0.9785635701011324,
+            0.0,
+            -0.20594499088573562
+          ],
+          "positive_midpoint": [
+            -0.9785635701011324,
+            0.0,
+            0.2059449908857355
+          ]
+        },
+        "B": {
+          "original": [
+            -0.20594499088573537,
+            -0.9785635701011319,
+            0.0
+          ],
+          "inverse_residual": 0.0,
+          "negative_midpoint": [
+            0.9785635701011319,
+            -0.20594499088573542,
+            0.0
+          ],
+          "positive_midpoint": [
+            -0.9785635701011319,
+            0.2059449908857353,
+            0.0
+          ]
+        }
+      },
+      "own_ship": "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+      "recipient_source": "6167f51d339917d943bf7f4957f1006118cec5b9 · SECOND XT Correspondencing",
+      "receiving_axis": {
+        "b": {
+          "origin": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "a": {
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "harbor": {
+      "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+      "inlet": [
+        3.42,
+        1.55,
+        -2.18
+      ],
+      "survey_from": [
+        3,
+        1.5,
+        -2.48
+      ],
+      "final_direction": [
+        0.8047784749745635,
+        0.12876455599593026,
+        0.5794405019816847
+      ],
+      "inlet_B_chart": [
+        6.42,
+        2.8399999999999994,
+        -1.1500000000000001
+      ]
+    },
+    "cylinder": {
+      "axisA": [
+        0,
+        1,
+        0
+      ],
+      "axisB": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axisEndpointsB": [
+        [
+          7.5,
+          2.5199999999999996,
+          0.3999999999999999
+        ],
+        [
+          7.5,
+          2.5199999999999996,
+          -5.6
+        ]
+      ],
+      "base": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "diameter": 6.0,
+      "height": 6,
+      "inverseResidual": 9.930136612989092e-16,
+      "lowerThreshold": {
+        "height": 0.2919999999999999,
+        "id": "lower-door",
+        "installed": null,
+        "source": {
+          "entry": "lower-door",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "width": 0.16676791987687967
+      },
+      "mountedGroundwardBinding": null,
+      "postCenteredOverrunXZ": [
+        1.5,
+        0.5
+      ],
+      "postOffset": 1.5811388300841898,
+      "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+      "top": [
+        4.5,
+        6,
+        -2.5
+      ]
+    },
+    "cup_B_chart": [
+      6.0,
+      1.3299999999999996,
+      -1.4100000000000001
+    ],
+    "cloth": {
+      "seat_pan_margin": -0.1499999999999999,
+      "native_through": {
+        "addresses": [
+          "/route/ribbon/15",
+          "/route/ribbon/16",
+          "/route/ribbon/17"
+        ],
+        "collarPlane": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "forwardInsideSection": false,
+          "intersection": null,
+          "origin": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "parameter": null,
+          "signedIncidence": 0.0
+        },
+        "valve": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "forwardInsideSection": true,
+          "intersection": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "origin": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "parameter": 0.27,
+          "signedIncidence": 1.0
+        }
+      },
+      "fitted_support": null
+    },
+    "continuity": {
+      "head": {
+        "bearing": 51.174230366952585,
+        "material": "card-pretend/13",
+        "turn": 2
+      },
+      "terminal": {
+        "bearing": 50.98675990920441,
+        "material": "card-pretend/9",
+        "turn": 1
+      }
+    },
+    "unbuilt_public_transform": null,
+    "behind_Cup_A": {
+      "source": "TraversalingPurchase.medium/0",
+      "center": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "delta_from_Seat": [
+        0,
+        0.81,
+        -0.69
+      ],
+      "dot_fixed_Eye_forward_u": -0.69,
+      "ear_receiver_axis": null,
+      "signed_swing_for_actual_occurrence": null
+    },
+    "B_proper_chart": {
+      "eye": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ]
+      },
+      "sacral": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    },
+    "A_Eye_and_Light": {
+      "eye": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "origin": [
+          3,
+          3.63,
+          -1
+        ]
+      },
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "stock_Glass_bounds": [
+      [
+        2.2,
+        1.75,
+        -1.034
+      ],
+      [
+        3.8,
+        3.05,
+        -1.025
+      ]
+    ],
+    "E_and_E3": {
+      "E_front_A": [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ]
+      ],
+      "E3_native": {
+        "centerline": [
+          [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          [
+            0.5799008612539226,
+            0,
+            0.10878740914752233
+          ],
+          [
+            0.6122934917841437,
+            0,
+            0.12179274798194123
+          ],
+          [
+            0.6443947037739797,
+            0,
+            0.13550163340888463
+          ],
+          [
+            0.6761892187851192,
+            0,
+            0.14990754074136012
+          ],
+          [
+            0.7076619043504021,
+            0,
+            0.1650036135476988
+          ],
+          [
+            0.7387977811760543,
+            0,
+            0.18078266691484526
+          ],
+          [
+            0.7695820302710202,
+            0,
+            0.19723719086798772
+          ],
+          [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ]
+        ],
+        "from": {
+          "address": 0.08,
+          "basis": [
+            [
+              0.9359059267573256,
+              0.0,
+              0.3522500479212336
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ],
+            [
+              -0.3522500479212336,
+              0.0,
+              0.9359059267573258
+            ]
+          ],
+          "origin": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ]
+        },
+        "toward": {
+          "address": 0.12,
+          "basis": [
+            [
+              0.8714279253502627,
+              0.0,
+              0.49052356815930565
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.49052356815930565,
+              0.0,
+              0.8714279253502627
+            ]
+          ],
+          "origin": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ]
+        }
+      },
+      "E3_length_u": 0.27924714225106867,
+      "E3_chord_u": 0.2788983767925061,
+      "E3_to_mounted": null
+    },
+    "J06_and_through_span_file": "there-here-points.json#/camera/historical_J06_and_through_span"
+  },
+  "projection": {
+    "messages": "caller mailbox snapshots; no spawned processes per serial operation",
+    "serial": {
+      "baseline": {
+        "reductions": {
+          "max": 4534908,
+          "p50": 3836286,
+          "p95": 4466332
+        },
+        "ns": {
+          "max": 150277289,
+          "p50": 67751172,
+          "p95": 111996124
+        },
+        "before_memory": {
+          "max": 11650720,
+          "p50": 7480656,
+          "p95": 11307472
+        },
+        "after_memory": {
+          "max": 11650720,
+          "p50": 7485408,
+          "p95": 11307472
+        },
+        "queue_before": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "queue_after": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "candidate": {
+        "reductions": {
+          "max": 297,
+          "p50": 297,
+          "p95": 297
+        },
+        "ns": {
+          "max": 128862,
+          "p50": 4936,
+          "p95": 8292
+        },
+        "before_memory": {
+          "max": 11650720,
+          "p50": 7485408,
+          "p95": 10056288
+        },
+        "after_memory": {
+          "max": 11650720,
+          "p50": 7485408,
+          "p95": 10056288
+        },
+        "queue_before": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "queue_after": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        }
+      }
+    },
+    "concurrent": {
+      "baseline": {
+        "reductions": {
+          "max": 4383503,
+          "p50": 3714948,
+          "p95": 4376419
+        },
+        "ns": {
+          "max": 70611553,
+          "p50": 52152764,
+          "p95": 67583160
+        },
+        "before_memory": {
+          "max": 973256,
+          "p50": 973256,
+          "p95": 973256
+        },
+        "after_memory": {
+          "max": 2974416,
+          "p50": 1583720,
+          "p95": 2974416
+        },
+        "queue_before": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "queue_after": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "candidate": {
+        "reductions": {
+          "max": 311,
+          "p50": 310,
+          "p95": 311
+        },
+        "ns": {
+          "max": 48492,
+          "p50": 6773,
+          "p95": 12424
+        },
+        "before_memory": {
+          "max": 973256,
+          "p50": 973256,
+          "p95": 973256
+        },
+        "after_memory": {
+          "max": 973256,
+          "p50": 973256,
+          "p95": 973256
+        },
+        "queue_before": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        },
+        "queue_after": {
+          "max": 0,
+          "p50": 0,
+          "p95": 0
+        }
+      }
+    },
+    "iterations_per_sample": 20,
+    "paired_samples": 120,
+    "concurrent_workers": 4,
+    "concurrent_batches": 16,
+    "exact_paired_return": true,
+    "identical_json_bytes": 413,
+    "summary_term_words": 28
+  },
+  "environment": {
+    "otp": "27",
+    "schedulers": 4,
+    "elixir": "1.18.3"
+  },
+  "fixture": "isolated ordinary cr130 native profiles, acknowledged distinct own ROOMINGs",
+  "native_read": {
+    "statistics": {
+      "reductions": {
+        "max": 744796,
+        "p50": 141744,
+        "p95": 715217
+      },
+      "ns": {
+        "max": 39154442,
+        "p50": 11033342,
+        "p95": 31956924
+      },
+      "before_memory": {
+        "max": 12787816,
+        "p50": 7277664,
+        "p95": 12747136
+      },
+      "after_memory": {
+        "max": 12787992,
+        "p50": 7277840,
+        "p95": 12747312
+      },
+      "queue_before": {
+        "max": 0,
+        "p50": 0,
+        "p95": 0
+      },
+      "queue_after": {
+        "max": 2,
+        "p50": 2,
+        "p95": 2
+      }
+    },
+    "each_owner_samples": 12,
+    "sql_statement_counts": {
+      "2": 24
+    },
+    "lock_counts": {
+      "0": 24
+    },
+    "write_counts": {
+      "0": 24
+    },
+    "exact_reread": true,
+    "a_turn": 2,
+    "b_turn": null
+  },
+  "public_holds": {
+    "independent_B_mount": null,
+    "B_custody_remains_independent": true,
+    "central_Glass_Elevators_correspondence": null,
+    "signed_public_Wharf_origin_plane_boundary": null,
+    "forward_through_supported_light": null,
+    "eligible_published_lexical_curvature": null
+  },
+  "authored_probe": {
+    "signed_ordinary_turns": [
+      {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24,
+        "ordinary_bearing_deg": 50.98675990920441
+      },
+      {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27,
+        "ordinary_bearing_deg": 51.174230366952585
+      }
+    ],
+    "same_Road_path": true,
+    "same_Road_registration": false,
+    "change_bearing_deg": 0.1874704577481765,
+    "fixture_scope": "Synthetic ordinary continuity. Distinct authored source and extent, numerical degree and original Road read; no proof that phrasing caused curvature."
+  },
+  "controls": {
+    "foreignFileRefused": true,
+    "formerGrantRefused": true,
+    "oldTokenRefused": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true,
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ]
+  },
+  "browser_baseline": {
+    "build": "9938fbff55313bccb8d47638981896f4caf96887",
+    "foreignReferenceRefused": true,
+    "source": "Existing appliance_observationing_harbor.mjs, with bounded loopback WebSocket and animation-frame timing",
+    "layouts": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "observedTurn": 1,
+        "currentTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 158.09999999962747,
+            "updateMs": 0.5,
+            "replyBytes": 6703,
+            "nextFrameAfterUpdateMs": 49.20000000111759
+          },
+          {
+            "reading": true,
+            "replyMs": 111,
+            "updateMs": 1,
+            "replyBytes": 6163,
+            "nextFrameAfterUpdateMs": 37.09999999962747
+          },
+          {
+            "reading": true,
+            "replyMs": 114.40000000037253,
+            "updateMs": 0.40000000037252903,
+            "replyBytes": 6202,
+            "nextFrameAfterUpdateMs": 107.89999999850988
+          }
+        ],
+        "transport": {
+          "readReplies": [
+            {
+              "read": false,
+              "sentBytes": 357,
+              "receivedBytes": 6814,
+              "roundTripMs": 153.4226719999997,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6709,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6278,
+              "roundTripMs": 103.49207999999999,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6169,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 100.95935599999939,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 80.33461100000022,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            }
+          ],
+          "diffFrames": [],
+          "decodeErrors": 0
+        }
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "observedTurn": 1,
+        "currentTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 61.09999999962747,
+            "updateMs": 0.5,
+            "replyBytes": 6703,
+            "nextFrameAfterUpdateMs": 19.200000001117587
+          },
+          {
+            "reading": true,
+            "replyMs": 67.69999999925494,
+            "updateMs": 1.5,
+            "replyBytes": 6163,
+            "nextFrameAfterUpdateMs": 24.59999999962747
+          },
+          {
+            "reading": true,
+            "replyMs": 72.29999999888241,
+            "updateMs": 0.5,
+            "replyBytes": 6202,
+            "nextFrameAfterUpdateMs": 58.80000000074506
+          }
+        ],
+        "transport": {
+          "readReplies": [
+            {
+              "read": false,
+              "sentBytes": 357,
+              "receivedBytes": 6814,
+              "roundTripMs": 61.872871999999916,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6709,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6278,
+              "roundTripMs": 64.38844099999915,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6169,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 72.5796819999996,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 63.98223499999949,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            }
+          ],
+          "diffFrames": [],
+          "decodeErrors": 0
+        }
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "observedTurn": 1,
+        "currentTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 67.29999999888241,
+            "updateMs": 0.5,
+            "replyBytes": 6703,
+            "nextFrameAfterUpdateMs": 44.20000000111759
+          },
+          {
+            "reading": true,
+            "replyMs": 67.29999999888241,
+            "updateMs": 1.6000000014901161,
+            "replyBytes": 6163,
+            "nextFrameAfterUpdateMs": 67.29999999888241
+          },
+          {
+            "reading": true,
+            "replyMs": 73.40000000037253,
+            "updateMs": 0.40000000037252903,
+            "replyBytes": 6202,
+            "nextFrameAfterUpdateMs": 96.5
+          }
+        ],
+        "transport": {
+          "readReplies": [
+            {
+              "read": false,
+              "sentBytes": 357,
+              "receivedBytes": 6814,
+              "roundTripMs": 72.66552699999738,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6709,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6278,
+              "roundTripMs": 67.99641999999949,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6169,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 73.54606400000193,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            },
+            {
+              "read": true,
+              "sentBytes": 408,
+              "receivedBytes": 6329,
+              "roundTripMs": 81.21825500000341,
+              "diffKeys": [
+                "r"
+              ],
+              "diffBytes": 6208,
+              "renderDiffBytes": 2
+            }
+          ],
+          "diffFrames": [],
+          "decodeErrors": 0
+        }
+      }
+    ]
+  },
+  "verification": {
+    "focused_elixir_passed": 23,
+    "failed": 0,
+    "browser_modes": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "projection_candidate_scope": "pure branch comparison",
+    "production_candidate_installed": false
+  }
+}
