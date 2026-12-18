@@ -1,0 +1,293 @@
+{
+  "entry": {
+    "commit": "62d974359d4bb6fdc3c5764e95c713dd2287f295",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-pretend-pocketing/entry.json"
+  },
+  "candidate": "7960be29b56524ed2231288f3e1b24d632e0e694",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only Bill review lineage; independent source review of exact Gobbs executable 96100a1a4acccbe261c0ad74bfefb573436f1ffc"
+  },
+  "register": {
+    "commit": "7960be29b56524ed2231288f3e1b24d632e0e694",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-pretend-pocketing/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-gallery-opening.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-recursioning-pocketing.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Both Arc PINNINGs and the originating FROM remain distinct while current SIXTH is carried as the next TURN Reference. Successor consumption still awaits the exact qualified event."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The appointed outside-Floor PRETEND comparison retains the common carrier, fixed Seat and all eight independently addressed Door frames."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The signed NINTH Flat and its independent mounted section comparison remain distinct. The red incoming Screen inscription still needs historical provenance."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The scoped finite Opening projection and separately clipped optical witness carry their own limits. Actual independently authorized finite receiver remains held."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Both prepared /01 centers pass their prospective source-addressed guard, which tests the elected source and finite optical address. Four finite outside and fourteen foreign-Door controls refuse. Seven additional live Door-local pair bindings remain held."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Negative projected margins are favorable for PRETEND under the corrective appointment. The counterfactual outline remains diagnostic. Actual supported reception has a distinct applicable survey and guard."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Historical E₃ and Glass geometry and opposed scopes retain their orientation/refusal. The exact same-source supported Horn and independent receiver remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Preserve ready prospective Regarding, Fashioning and staging with the elected projected address. Keep actual material release separately governed by authentic current supported fit and consent."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "RE-SOUNDING uses the existing Horn for PENDING UN-BUTTONING. Behind-seat Cup, positive Valve and adverse Collar retain separate scopes pending mounted Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Two independent authenticated Standing and owner-local references remain. The native invitation tests verified refusal and unchanged receiving cards."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The offer retains the exact selected section, File, TERM, phase and TURN custody. OAG holds authored-course lineage."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authorized private scope, elected Regarding, receive and revoke retain separate checked pathways. Explicit withdrawal and stale/foreign refusals passed."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact Return is separately checked in the existing fixtures and retains the authorized view and Standing, in addition to signed coordinate inversion."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Local Cylinder, spatial SIX Cylinder, E₃, glass and R59 Wall retain distinct sources. Mounted E₃ to eligible independent receiver and supported departure remain held."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The inherited SIX framing width, common Monitor, and reliable HERE lock are read under separate signed sources. Mounted support and same-occurrence finite passage remain held."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The exact eight-face frame and directed survey pairs retain the appointed favorable PRETEND noncontainment and positive finite Opening comparisons. Actual receiving awaits the appropriate supported receiver and operative native binding."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The native test fixture verifies scoped invitation disclosure, withdrawal and response. The connected finite independently mounted common-Screen read remains held."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Retains the issuing Ray, approaching Ray and separate approaching Light in native source order and the prepared transport inverse. Actual common forward course remains nil."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Finite projected eligibility, private offering and elected Hailing remain independent from mounted receipt and guarded RE-STEP."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recomputed signed center margins for all sixteen prepared points and the preceding/current vertex diagnostic. Verified the inherited Opening basis, transverse footprint clearance and source, exercised native prospects, and rendered both amended Atlas plates.",
+      "evidence": {
+        "commit": "7960be29b56524ed2231288f3e1b24d632e0e694",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Nineteen focused native tests passed on exact 96100a1a, including authenticated exact Return, source and phase custody, withdrawn private invitation, and actual material guard fixtures. No mounted receiving was exercised.",
+      "evidence": {
+        "commit": "7960be29b56524ed2231288f3e1b24d632e0e694",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the published report, Atlas addition, Hallway index and issue #36 pointer after sealing."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read the historical Mixing Chamber and Gallery Floor inlet, Folder File FROM and File File TOWARD, Groundward attachment, WAISTBAND and Hamburger, and versioned Terrestrial Computer names.",
+      "evidence": {
+        "commit": "7960be29b56524ed2231288f3e1b24d632e0e694",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed with 137 closed dependencies. Receipt and range follow sealing.",
+      "evidence": {
+        "commit": "62d974359d4bb6fdc3c5764e95c713dd2287f295",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-pretend-pocketing/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "Preserve historical facts and source privacy, individual election and full elected Standing. Hold inferred ranking, prediction, automatic consequence and acquired receipt.",
+    "Hold installation of the wider-aperture constraint and budget equalization until independent source, finite geometry, and authorized receiver qualify.",
+    "Retain independently authored HEREs, exact FROM lineage, receiver assent and actual receipt. Hold any transfer, ranking or inference of temporal precedence from geometry.",
+    "Keep source authority, Human election and separate evidence for ready Regarding, new ordinary particulars and material acquisition. Leave working wording available FOR Human fashioning.",
+    "Keep the appointed reliable plane and common Monitor plane distinct. Hold physical lock and receiving until signed, supported owner-local fit and exact phase are proved.",
+    "Retain owner-local address and elected current material. Keep common framing separate from aperture, directional fit separate from occupation, and Jacket and Tidings morphology open as appointed.",
+    "Keep the Monitor-center source bound before operative SEVENTH, retain the older working SEAM and inherited source geometry. Hold actual red Screen mounting, signed source-to-selected curved target registration and compressed phase parameters until independently qualified.",
+    "Keep each fixed Seat and original bodily FROM while only the appointed apparatus is considered for working RE-REFERENCE. Preserve finite opening, actual receiving support, both owner-local frames, scoped grants and independent RE-SOUNDING, Hailing and material guards.",
+    "Treat projected noncontainment as favorable FOR PRETENDING. Retain separately qualified actual receiving and the source-index counterfactual only as a diagnostic."
+  ]
+}
