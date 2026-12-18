@@ -644,3 +644,7 @@ The signed Atlas recovers one directed Opening frame for all eight Doors, preser
 ### Bill Green XXIV · PRETEND Pocketings OVER ACROSS the surveyed ROOMING Floor
 
 The Human appoints the signed outside-Floor reading as favorable FOR PRETENDING. The corrected labels retain the Opening clearance, directed offset, separate actual receiving qualification and all earlier numerical comparisons. [Corrective Return](bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#recursioning-pocketing) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-pretend-pocketing/return.json)
+
+### Bill Green XXIV · Independent receiving frame and finite support
+
+The Return verifies B’s independent saved frame and exact connected Hailing Return. The signed Atlas separates the elected Opening from the parallel-axis trial inlet and records both the clear ALONGSIDE and colliding WITHIN controls. Actual load-bearing support and material passage remain held. [Return](bill-xxii-janusite-atlas/bill-xxiv-independent-receiving.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#independent-receiving) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-independent-receiving/return.json)
