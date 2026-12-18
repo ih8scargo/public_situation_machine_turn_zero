@@ -554,3 +554,7 @@ The individually delivered charge carries the sealed straight SIXTH executable i
 ### Gobbs · EIGHTH TURN, Caging and independent Screen Return
 
 The signed detached trials reproduce the reduced sacral depth gap, finite boundary refusals and missing paired forward Light. Both Arc PINNING offices retain separate records. The Caging read preserves its own Rail and authoring source offices beside the straight Stand. Actual mounted and consequential fitments remain held. [Return](gobbs-eighth-turn/README.md) · [Evidence](gobbs-eighth-turn/verification.json) · [Hallway](returns/gobbs-eighth-turn.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-eighth-turn/return.json)
+
+### Gobbs · 27–26–25 and two Arc PINNINGs
+
+Richard’s hand-delivery resumes the same Gobbs Office from the sealed EIGHTH TURN. Three NINES, two .01 offices, the fixed Gauge, progressive Bar and ordered optics enter the bounded charge. [Receiving Return](gobbs-27-26-25/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-27-26-25-receiving/return.json)
