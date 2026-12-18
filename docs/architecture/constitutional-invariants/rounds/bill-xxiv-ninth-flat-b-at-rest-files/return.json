@@ -1,0 +1,326 @@
+{
+  "entry": {
+    "commit": "0178c442cb9e8fa4be4729220fdb401c75821f49",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-ninth-flat-b-at-rest-files/entry.json"
+  },
+  "candidate": "779643cdca30f6ef586ecaabe5ad66013dd51a41",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "Read-only Bill review lineage; native Gobbs executable 7d4fea3667892860f54c802d18dea7133b83a4c1, earlier 96100a1a4acccbe261c0ad74bfefb573436f1ffc evidence kept in its own scope"
+  },
+  "register": {
+    "commit": "779643cdca30f6ef586ecaabe5ad66013dd51a41",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-ninth-flat-b-at-rest-files/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-ninth-flat-b-at-rest-files.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Keep distinct signed own HERE, SEAM purchase and material PINNING. Signed mounted TENTH and B receipt/emission remain unbound."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The same elected /01 Closing comparison retains the original Door source and favorable surveyed outside-ROOMING Floor projections. No body or Floor relocation was applied."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "The separate material and Screen pivots and inverse remain traceable. Join exact B Screen PINNING to the independently elected material and phases before mounting."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Native NINTH Flat and finite near/far apertures retain separate signed bases; mathematical wider rectangle recomputes from their projected overlap."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Signed Eye and aimed Light controls retain independent origins and their existing native parameters."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The ordered projected wide corners are boundaries and direct fixed-Eye HERE corner shots refuse. The mounted wider Harbor remains held."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The reliable HERE boundary shares its native SEAM; WAISTBAND and sacral/hip records carry separately."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Signed four-corner returns and existing sixteen/terminal scope retain fixed COB, ordered winding and exact view Return."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "The independent source-owned visiting Screen anchor and stop lack the same-occurrence bearing and mounted receipt."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Elected /01 prospective geometry and favorable outside-Floor Pocketings stand. The disjoint directed Light and Door conditions belong to the actual receiving inquiry."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Favorable PRETEND noncontainment and finite projected Opening clearance are distinct from the lack of an independently mounted load-bearing face."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "A/B and near/far/wider cross-returns retain ordered incidence and signed inverse."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Prepared optical interior and boundary witnesses preserve the earlier B misses; actual independent mounted receipt and emitting remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "B remains at prepared TURN 0 on connected Hailing and Return. The material stage requires supported qualified receiver, finite passage and its own authorization."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Fresh synthetic owners supply separate saved B and issuing A frames, distinctly proven by the grants and frame provenance. Hailing receipt preserves B’s prior Standing."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The offer retains the exact selected section, File, TERM, phase and TURN custody. OAG holds authored-course lineage."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Scoped preview, independent receiver, authorized Hailing, withdrawal and foreign or stale refusal were exercised in the connected and native fixtures."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Retains the Human’s OAG READ THROUGHBY the existing incoming Consequences Screen, with particular owner-mounted Glass correspondence separately needed."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact view and Standing Return passed on connected pointer, touch and keyboard for both owners. Pointer and touch additionally returned and withdrew the Hailing."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Keep Regarding reference, prepared optical recurrence and finite stock distinct with the fixed COB, −.016 historical adverse and favorable PRETEND witnesses."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Authenticated B frame and Groundward are separate from A custody. Ordinary ready read requires no invented File or prospective receipt."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Carries fourteen prepared native Pocketings from Gobbs exact successor in their verified scope; actual finite receiving and loaded support remain open."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The connected synthetic trial distinguishes private Hailing, exact readback, decline/Return and withdrawn or foreign controls. The operative mounted course remains open."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Live prior A-authored Tail now reads in either chart. Claim no new locked joint, material passage, ordered acquired hip or B mounted Pointer."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing independent receiving and material guard are kept. Hailing and favorable PRETEND readiness supply their own readouts without a load-bearing face or an actual receipt."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "18 focused tests passed on exact repaired 7d4fea3667892860f54c802d18dea7133b83a4c1. The signed Flat, finite cuts, projected wider rectangle and distinct HERE were measured with reciprocal inverses.",
+      "evidence": {
+        "commit": "779643cdca30f6ef586ecaabe5ad66013dd51a41",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-ninth-flat-b-at-rest-files.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The clean authenticated B fixture read its own Groundward Holding and distinct ROOMING, with no selected File, saved ONE/TWO, pending election, received Pathway or current material TURN. The repaired Tail regression passed.",
+      "evidence": {
+        "commit": "779643cdca30f6ef586ecaabe5ad66013dd51a41",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-ninth-flat-b-at-rest-files.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the published report, Atlas addition, Hallway index and issue #36 pointer after sealing."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read the Workshop sources, fixed near/far and wide boundaries, four HERE refusals and native ownership/create/read paths; preserved independent peers' former misses and held joints.",
+      "evidence": {
+        "commit": "779643cdca30f6ef586ecaabe5ad66013dd51a41",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-ninth-flat-b-at-rest-files.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed with 137 closed dependencies. Receipt and range follow sealing.",
+      "evidence": {
+        "commit": "0178c442cb9e8fa4be4729220fdb401c75821f49",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-ninth-flat-b-at-rest-files/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "Preserve historical facts and source privacy, individual election and full elected Standing. Hold inferred ranking, prediction, automatic consequence and acquired receipt.",
+    "Hold installation of the wider-aperture constraint and budget equalization until independent source, finite geometry, and authorized receiver qualify.",
+    "Retain independently authored HEREs, exact FROM lineage, receiver assent and actual receipt. Hold any transfer, ranking or inference of temporal precedence from geometry.",
+    "Keep source authority, Human election and separate evidence for ready Regarding, new ordinary particulars and material acquisition. Leave working wording available FOR Human fashioning.",
+    "Keep the appointed reliable plane and common Monitor plane distinct. Hold physical lock and receiving until signed, supported owner-local fit and exact phase are proved.",
+    "Retain owner-local address and elected current material. Keep common framing separate from aperture, directional fit separate from occupation, and Jacket and Tidings morphology open as appointed.",
+    "Keep the Monitor-center source bound before operative SEVENTH, retain the older working SEAM and inherited source geometry. Hold actual red Screen mounting, signed source-to-selected curved target registration and compressed phase parameters until independently qualified.",
+    "Keep each fixed Seat and original bodily FROM while only the appointed apparatus is considered for working RE-REFERENCE. Preserve finite opening, actual receiving support, both owner-local frames, scoped grants and independent RE-SOUNDING, Hailing and material guards.",
+    "Treat projected noncontainment as favorable FOR PRETENDING. Retain separately qualified actual receiving and the source-index counterfactual only as a diagnostic.",
+    "Distinguish the independently authenticated receiver from a chart reflection and the mounted actual support from a prepared or authorization-only receipt.",
+    "Do not consume rim area, footprint projection or an aimed finite hit as a load-bearing face or common forward Light; require the exact joined independently authorized occurrence.",
+    "Preserve source-registered support in its appointed office, and independently require a bound supported receiving face and an authorized relay or directed common entry for this /01 occurrence.",
+    "Retain local FOUR chart and independent owner scope. Preserve historical outward/return clear projection and signed separate Stock; actual loaded four-point contact and mounted common Glass remain held.",
+    "Preserve stable NINTH and bodily frame, exact independently authorized Screen pivot and material PINNING, and actual supported fit/Light separate from detached combined controls.",
+    "Preserve appointed COB UPSTANDING, distinct constitutional SIXTEEN and measured adverse, and receiver refusal. Hold acquisition, actual common receiving, loaded fit and consequential RE-STEP.",
+    "Preserve B’s own authored election, paired Cupping and Projectioning locality. Hold actual installed Screen/Glass, fitted receiving, shared Light and acquired signed TURN offset independently of AT REST readiness.",
+    "Keep the inherited Forward Light and Pointing appointed and separate from finite null. Hold actual TENTH corner binding, authorized same-occurrence receiving to independent emission and loaded fit.",
+    "Carry the Human’s explicit continuation and favorable PRETEND. Keep signed corner election, mounted support, one-hip succession and B’s authorized emission held until evidence joins the same occurrence.",
+    "Preserve independent B source and perception, the archived null signed TENTH corner, and uncertainty about the mounted seam and emitting act. No new axis, motor or controlling receipt appointed.",
+    "Preserve separate Flat stock, projected wider reference, finite cuts, reliable HERE, and exact hold on signed mounted TENTH, B own received Pointer PINNING and elected Light. No new folder, writer or forced record."
+  ]
+}
