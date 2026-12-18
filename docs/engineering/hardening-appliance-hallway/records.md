@@ -686,3 +686,7 @@ Gobbs receives the distinct material and Screen PIVOTINGs in the visiting NINTH 
 ### Gobbs · Material and Screen PIVOTING at visiting NINTH · Qualification Return
 
 The invariant NINTH baseline, native material-only interference and distinct Screen-only SEAM controls reproduce. The same-occurrence visiting Screen attachment and ordered relationship to the material pivot, loaded support and qualified receipt remain held. [Qualification Return](gobbs-material-screen-ninth-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-material-screen-ninth-final/return.json)
+
+### Gobbs · COB UPSTANDING and INVITATIONING · Interim Receiving
+
+Gobbs receives the common appointment and the companion native Constructioning charge for SIXTEEN, the signed corner circuit and PENDING UN-BUTTONING RE-SOUNDING. The historical interference and independent receiving qualification carry. [Interim Return](gobbs-cob-invitationing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cob-invitationing-interim/return.json)
