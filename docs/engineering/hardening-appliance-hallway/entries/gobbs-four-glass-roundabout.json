@@ -1,0 +1,39 @@
+{
+  "office": "Gobbs · FOUR Glass and ROUNDABOUT PRETENDING",
+  "authority": {
+    "commit": "351f4f6071a29012bc637131d42d111c02d18265",
+    "path": "docs/correspondencing/conjoint-four-glass-cubical-roundabout-pretending-2026-12-18.md"
+  },
+  "antecedent": "36d1e8ee16560fbc0ef2503e1d14134203a7c563",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "affordmenting": "Preserve continuous Regarding and exact Return with the separately addressed historical circuit.",
+      "plan": "carry",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ]
+    },
+    {
+      "id": "AC-13",
+      "affordmenting": "Carry the one historical Gallery Door for outward and return comparison through the existing signed ordinary Roundabout.",
+      "plan": "carry",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ]
+    }
+  ]
+}
