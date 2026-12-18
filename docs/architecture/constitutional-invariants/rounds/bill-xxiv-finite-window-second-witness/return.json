@@ -1,0 +1,300 @@
+{
+  "entry": {
+    "commit": "6ab7ec71307716ca24034e33aca38680db53e2ba",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-finite-window-second-witness/entry.json"
+  },
+  "candidate": "528326a801dc457aaafd2e344b37e000adfad234",
+  "register": {
+    "commit": "528326a801dc457aaafd2e344b37e000adfad234",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only Bill review lineage; independent source review of exact Gobbs executable 96100a1a4acccbe261c0ad74bfefb573436f1ffc"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-finite-window-second-witness/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-finite-window-second-witness.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Recovered separate Reference and Traversaling Arc PINNING sources and the guarded current/prior OAG read. Both actual fitted PINNINGs and the same-source second-witness arrival remain open."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Each authorized native TURN produces ordered FOUR with 4-u edges and exact B chart inverse. A ascending and B descending names remain in their sources."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "The reliable SIX comparison stands, with two independent physical halves and mounted common TWELVE still held."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Recomputed both finite NINTH cuts and the EIGHTH projected section. Seated Eye and aimed Light pass their local prepared controls; upper descent misses the two NINTH cuts behind its origin."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "Recomputed the archived two-plane center parameters and preserved the independent current Glass stock refusal, local NINTH controls and common forward Light requirement."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The already signed SEAM and window Inscriptioning placements retain distinct finite stock, UV and prepared square reference operands."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The ordered FOUR-extent upper SEAM and independent prepared four-leg size remain source addressed."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The existing Gallery and private owner-scoped reads keep selected range, source and independent election. The new inquiry confers no further discovery or ranking authority."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The existing same-source bounds keep Reference and particular Traversaling and their developed reads apart. Equalizing the paired owner budgets still requires the actual independent anchors and commensurate allocation."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The prepared half-turn and each owner source retain separate provenance and control. Actual same-source joined finite Horn path and receipt remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Existing RE-STEPPING remains the Wharf material receiving office. Offered HAILING and around-center geometry grant no material receipt."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The existing RE-SOUNDING invitation and PENDING UN-BUTTONING retain separate request, elected preview and qualified release from Hailing and material receipt."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Two own ready states with separate sources preserved TURN before Hailing and resumed separately authorized synthetic TURNs."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The signed authored range and exact File source/TERM/TURN remain in owner custody. Offer, Regard, Hailing and actual material acquisition are separate guard scopes."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authored scope, signed invitation, informational acceptance and outward response have their separately guarded actors and writers. Material remains dependent on the receiver's own qualified event."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "The named OAG Gauge station and historic Weather Shape dispositions are recovered. The signed Road-to-Gauge transform, elected WHERE WITHIN and registered arrival remain held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The existing current-packet and selected-source checks precede the full Sounding reply. The hook checks context again before applying the callback. Connected replay remains unexecuted in this source review."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Native finite EIGHTH opening and prepared R59 wall center verify. The physical registered OUTING departure and common independently authorized receiving course remain held."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The same prepared NINTH displacement gives zero scalar oblique OUT and +2.121320344 u of OAG OUT basis coefficient. Independent bodily B and the actual returning material line still need their signed operands."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Eight native Door choices and separate finite comparison outcomes are available. Seven own-Door Pocketing pairs and actual mounted FIVE and SEVENTH support remain held."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The archive's beyond-pair prepared Eye reaches both finite sections. Live stock and common forward Light retain adverse, and the independently mounted E3-to-Screen course is open."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "FIVE center, height, length and registered arrival remain separately measured. The prepared NEAR comparison lowers height toward center and supplies no arrival order."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The already constituted receiving writer and exact lock and authorized predecessor keep their existing bounds."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Own view Return and the NINTH toward EIGHTH reference retain scope. The signed elected Snail Shell target and same-occurrence mounted path remain unregistered."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recovered exact Glass, Bar, OAG and FIVE source. Independently recomputed archived Glass parameters, signed plane separations, chart arithmetic, OAG dual coefficients and prepared FIVE point measures.",
+      "evidence": {
+        "commit": "528326a801dc457aaafd2e344b37e000adfad234",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-finite-window-second-witness.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "This source-only interim did not run native or connected replay or qualify the actual fitted path or material receipt."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Return, Hallway index and issue pointer checks follow the seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read the prior independently reproduced reciprocal control and separately pinned Glass, OAG and FIVE source evidence. New results are bounded source and arithmetic findings.",
+      "evidence": {
+        "commit": "528326a801dc457aaafd2e344b37e000adfad234",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-finite-window-second-witness.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed with 137 dependencies. Receipt and range run after sealing.",
+      "evidence": {
+        "commit": "6ab7ec71307716ca24034e33aca38680db53e2ba",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-finite-window-second-witness/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "Preserve historical facts and source privacy, individual election and full elected Standing. Hold inferred ranking, prediction, automatic consequence and acquired receipt.",
+    "Hold installation of the wider-aperture constraint and budget equalization until independent source, finite geometry, and authorized receiver qualify.",
+    "Retain independently authored HEREs, exact FROM lineage, receiver assent and actual receipt. Hold any transfer, ranking or inference of temporal precedence from geometry."
+  ]
+}
