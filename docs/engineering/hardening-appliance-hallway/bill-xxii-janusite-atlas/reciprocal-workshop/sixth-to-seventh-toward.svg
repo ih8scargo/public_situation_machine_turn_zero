@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2020" viewBox="0 0 1200 2020" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3182" viewBox="0 0 1200 3182" role="img" aria-labelledby="title desc">
 <title id="title">Corrected SIXTH references. Diagonal A ascends and Diagonal B descends.</title>
 <desc id="desc">Historic elevation and exact native FOUR signed corner order share A ascending and B descending with no relabeling. The signed plates retain the original SIXTH survey and add the FOUR directed legs, invariant Table arc, reciprocal elevation and Gallery Head controls.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26665b"/></marker>
 <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a45428"/></marker>
 <style>text{font-family:system-ui,sans-serif;fill:#1b3530}.title{font-size:31px;font-weight:700}.sub{font-size:16px;fill:#455f54}.head{font-size:19px;font-weight:700}.txt{font-size:15px}.small{font-size:13px;fill:#455f54}.aText{font-size:15px;font-weight:700;fill:#26665b}.bText{font-size:15px;font-weight:700;fill:#a45428}.panel{fill:#fffefa;stroke:#91a99d}.shape{fill:#edf5ed;stroke:#a3b8ab}.edge{stroke:#749286;stroke-width:1.5;fill:none}.a{stroke:#26665b;stroke-width:3;fill:none;marker-end:url(#a)}.b{stroke:#a45428;stroke-width:3;fill:none;marker-end:url(#b)}.l{stroke:#59796e;stroke-width:2;fill:none}.dash{stroke:#a45428;stroke-dasharray:5 5;stroke-width:2;fill:none}</style>
-</defs><rect width="1200" height="2020" fill="#f6f6ec"/>
+</defs><rect width="1200" height="3182" fill="#f6f6ec"/>
 <text x="32" y="49" class="title">SIXTH straight references · A ascends, B descends</text>
 <text x="33" y="79" class="sub">Richard’s retained orientation · historical elevation, native corner chart and signed sections</text>
 <rect x="32" y="106" width="555" height="324" rx="12" class="panel"/>
@@ -242,4 +242,142 @@
 <text class="small" x="635" y="1955">Solid · source SIX path TOWARD upper SEAM     Dashed · archived Bow samples</text>
 <text class="small" x="635" y="1975">Physical Monitor front center lies .01 u from the SEAM datum.</text>
 <text class="small" x="35" y="2004">Owner-local centered material Return and Bow PINNINGs await the same signed face, phase and support.</text>
+
+<text x="32" y="2065" class="title" text-anchor="start">Independent AT REST · TWELVE reference and discrete Coiling</text>
+<text x="33" y="2092" class="sub" text-anchor="start">Exact a014c9a4 · separate native owner frames · source comparison plate</text>
+<rect x="32" y="2114" width="555" height="343" rx="12" class="panel"/>
+<rect x="612" y="2114" width="555" height="343" rx="12" class="panel"/>
+<rect x="32" y="2474" width="555" height="374" rx="12" class="panel"/>
+<rect x="612" y="2474" width="555" height="374" rx="12" class="panel"/>
+<text x="53" y="2144" class="head" text-anchor="start">Owner A · native plan X/−Z</text>
+<text x="633" y="2144" class="head" text-anchor="start">Owner B · native plan X/−Z</text>
+<text x="54" y="2167" class="small" text-anchor="start">Ordinary seated source · filed TURNs 1 and 2</text>
+<text x="634" y="2167" class="small" text-anchor="start">Prepared own TURN 0 · then independently elected TURNs 1 and 2</text>
+<polyline points="82.000,2263.000 430.600,2263.000" class="edge"/>
+<polyline points="82.000,2288.000 430.600,2288.000" class="edge"/>
+<polyline points="82.000,2313.000 430.600,2313.000" class="edge"/>
+<polyline points="82.000,2338.000 430.600,2338.000" class="edge"/>
+<polyline points="128.200,2288.000 128.200,2311.500" class="a"/>
+<circle cx="128.200" cy="2288.000" fill="#26665b" r="4"/>
+<polyline points="128.200,2338.000 102.851,2359.339" class="b"/>
+<circle cx="128.200" cy="2338.000" fill="#a45428" r="4"/>
+<circle cx="143.917" cy="2284.958" fill="#3c7686" r="3.7"/>
+<circle cx="114.963" cy="2286.477" fill="#3c7686" r="3.7"/>
+<circle cx="128.200" cy="2283.625" fill="#923f5d" r="4"/>
+<polyline points="128.200,2283.625 175.000,2207.000" class="edge"/>
+<text x="181" y="2211" class="small" text-anchor="start">Own sacral and HIP sources</text>
+<polyline points="128.200,2288.000 202.000,2234.000" class="edge"/>
+<text x="208" y="2238" class="small" text-anchor="start">Own seated Eye · Light alongside</text>
+<polyline points="372.123,2388.064 304.002,2290.141 304.002,2290.141 372.123,2388.064 372.123,2388.064" class="l"/>
+<circle cx="338.062" cy="2339.103" fill="#26665b" r="4.5"/>
+<polyline points="338.062,2339.103 374.000,2260.000" class="edge"/>
+<text x="380" y="2264" class="small" text-anchor="start">Own full Screen center</text>
+<polyline points="128.200,2288.000 338.062,2339.103" class="dash"/>
+<text x="53" y="2397" class="small" text-anchor="start">Orange dashed diagnostic aims at the other owner’s compared center.</text>
+<polyline points="61.000,2337.150 195.400,2337.150" class="dash"/>
+<text x="53" y="2420" class="small" text-anchor="start">Literal NEAR stock comparison · source plane Z=−1.034</text>
+<text x="53" y="2443" class="small" text-anchor="start">Independent ownership is verified by File, TERM, Screen and guarded Return.</text>
+<polyline points="660.000,2263.000 1008.600,2263.000" class="edge"/>
+<polyline points="660.000,2288.000 1008.600,2288.000" class="edge"/>
+<polyline points="660.000,2313.000 1008.600,2313.000" class="edge"/>
+<polyline points="660.000,2338.000 1008.600,2338.000" class="edge"/>
+<polyline points="706.200,2288.000 706.200,2311.500" class="a"/>
+<circle cx="706.200" cy="2288.000" fill="#26665b" r="4"/>
+<polyline points="706.200,2338.000 680.851,2359.339" class="b"/>
+<circle cx="706.200" cy="2338.000" fill="#a45428" r="4"/>
+<circle cx="721.917" cy="2284.958" fill="#3c7686" r="3.7"/>
+<circle cx="692.963" cy="2286.477" fill="#3c7686" r="3.7"/>
+<circle cx="706.200" cy="2283.625" fill="#923f5d" r="4"/>
+<polyline points="706.200,2283.625 753.000,2207.000" class="edge"/>
+<text x="759" y="2211" class="small" text-anchor="start">Own sacral and HIP sources</text>
+<polyline points="706.200,2288.000 780.000,2234.000" class="edge"/>
+<text x="786" y="2238" class="small" text-anchor="start">Own seated Eye · Light alongside</text>
+<polyline points="809.678,2377.801 1022.446,2300.405 1022.446,2300.405 809.678,2377.801 809.678,2377.801" class="l"/>
+<circle cx="916.062" cy="2339.103" fill="#26665b" r="4.5"/>
+<polyline points="916.062,2339.103 952.000,2260.000" class="edge"/>
+<text x="958" y="2264" class="small" text-anchor="start">Own full Screen center</text>
+<polyline points="706.200,2288.000 706.200,2338.000" class="dash"/>
+<text x="631" y="2397" class="small" text-anchor="start">Orange dashed diagnostic aims at the other owner’s compared center.</text>
+<polyline points="639.000,2337.150 773.400,2337.150" class="dash"/>
+<text x="631" y="2420" class="small" text-anchor="start">Literal NEAR stock comparison · source plane Z=−1.034</text>
+<text x="631" y="2443" class="small" text-anchor="start">Independent ownership is verified by File, TERM, Screen and guarded Return.</text>
+<text x="53" y="2505" class="head" text-anchor="start">SIX + SIX · straight-line tests in A</text>
+<text x="54" y="2528" class="small" text-anchor="start">Vertical section · bearings and lengths from placed sources</text>
+<polyline points="83.000,2690.800 510.000,2690.800" class="edge"/>
+<polyline points="83.000,2597.800 510.000,2597.800" class="edge"/>
+<polyline points="83.000,2783.800 510.000,2783.800" class="edge"/>
+<polyline points="112.000,2597.800 112.000,2690.800" class="a"/>
+<circle cx="112.000" cy="2597.800" fill="#26665b" r="4"/>
+<circle cx="112.000" cy="2690.800" fill="#26665b" r="4"/>
+<polyline points="112.000,2597.800 145.000,2583.000" class="edge"/>
+<text x="151" y="2587" class="small" text-anchor="start">Filed YT TO XT and YT TO YT share this SIX</text>
+<polyline points="112.000,2690.800 149.000,2687.000" class="edge"/>
+<text x="155" y="2691" class="small" text-anchor="start">Reference low end · (3,2.4,−3)</text>
+<polyline points="475.000,2702.735 475.000,2609.735" class="l"/>
+<circle cx="475.000" cy="2702.735" fill="#26665b" r="4"/>
+<circle cx="475.000" cy="2609.735" fill="#26665b" r="4"/>
+<polyline points="475.000,2609.735 263.000,2624.000" class="edge"/>
+<text x="269" y="2628" class="small" text-anchor="start">Separate Collar comparison</text>
+<text x="272" y="2647" class="small" text-anchor="start">Parallel axis · 1.5 u sideways</text>
+<polyline points="112.000,2690.800 112.000,2783.800" class="dash"/>
+<polyline points="112.000,2783.800 144.000,2777.000" class="edge"/>
+<text x="150" y="2781" class="small" text-anchor="start">Illustrative continuation only · actual second SIX held</text>
+<text x="54" y="2813" class="small" text-anchor="start">The reversed filed segment spans 6 u on the same supporting line.</text>
+<text x="54" y="2835" class="small" text-anchor="start">A mounted junction, two true endpoints and common owner transform remain due.</text>
+<text x="634" y="2505" class="head" text-anchor="start">Prepared Coiling and exact TURNs</text>
+<text x="634" y="2528" class="small" text-anchor="start">A plan inset · 8 addresses per winding · display path only</text>
+<polyline points="862.000,2654.000 839.154,2709.154 784.000,2732.000 728.846,2709.154 706.000,2654.000 728.846,2598.846 784.000,2576.000 839.154,2598.846 862.000,2654.000" class="l"/>
+<circle cx="862.000" cy="2654.000" fill="#26665b" r="4"/>
+<text x="869.0" y="2665.0" class="small" text-anchor="start">0</text>
+<circle cx="839.154" cy="2709.154" fill="#26665b" r="4"/>
+<text x="846.1543289325507" y="2720.154328932551" class="small" text-anchor="start">1</text>
+<circle cx="784.000" cy="2732.000" fill="#26665b" r="4"/>
+<text x="768.0" y="2743.0" class="small" text-anchor="start">2</text>
+<circle cx="728.846" cy="2709.154" fill="#26665b" r="4"/>
+<text x="712.8456710674493" y="2720.1543289325505" class="small" text-anchor="start">3</text>
+<circle cx="706.000" cy="2654.000" fill="#26665b" r="4"/>
+<text x="690.0" y="2646.0" class="small" text-anchor="start">4</text>
+<circle cx="728.846" cy="2598.846" fill="#26665b" r="4"/>
+<text x="712.8456710674493" y="2590.845671067449" class="small" text-anchor="start">5</text>
+<circle cx="784.000" cy="2576.000" fill="#26665b" r="4"/>
+<text x="791.0" y="2568.0" class="small" text-anchor="start">6</text>
+<circle cx="839.154" cy="2598.846" fill="#26665b" r="4"/>
+<text x="846.1543289325507" y="2590.845671067449" class="small" text-anchor="start">7</text>
+<polyline points="862.000,2654.000 887.000,2571.000" class="edge"/>
+<text x="893" y="2575" class="small" text-anchor="start">0 → 8 repeats bearing, UP +1 u</text>
+<text x="887" y="2598" class="small" text-anchor="start">45° per prepared step</text>
+<text x="887" y="2621" class="small" text-anchor="start">UP +.125 u · placed radius 1.5 u</text>
+<text x="887" y="2645" class="small" text-anchor="start">Analytic Snail 8.150282364 u in its own frame</text>
+<text x="635" y="2760" class="small" text-anchor="start">Recorded TURN 1 → 2 in each owner · bearing change +.187470458°</text>
+<text x="635" y="2783" class="small" text-anchor="start">Center offset 0 in each source · successor FROM and Return retain owner scope</text>
+<text x="635" y="2808" class="small" text-anchor="start">Appointed maximum · TWELVE Bug count and EIGHT spatial upshift</text>
+<text x="635" y="2834" class="small" text-anchor="start">Actual maximum attainment, Road/OAG and mounted helix fit remain held.</text>
+<rect x="32" y="2864" width="555" height="267" rx="12" class="panel"/>
+<rect x="612" y="2864" width="555" height="267" rx="12" class="panel"/>
+<text x="54" y="2896" class="head" text-anchor="start">Reciprocal A chart · X/Y elevation</text>
+<text x="634" y="2896" class="head" text-anchor="start">Reciprocal B chart · Y/Z elevation</text>
+<text x="54" y="2919" class="small" text-anchor="start">Own acquired face and A Eye toward B saved center</text>
+<text x="634" y="2919" class="small" text-anchor="start">Own saved face and B Eye toward nominal A FOUR center</text>
+<polyline points="125.600,2983.600 155.360,2972.440" class="b"/>
+<polyline points="155.360,2972.440 177.000,2967.000" class="edge"/>
+<text x="183" y="2971" class="small" text-anchor="start">Archived .31/.31 corner</text>
+<polyline points="404.369,3083.320 326.516,3083.320 326.516,2939.320 404.369,2939.320 404.369,3083.320" class="l"/>
+<polyline points="125.600,3011.320 365.443,3011.320" class="dash"/>
+<circle cx="125.600" cy="3011.320" fill="#a45428" r="3.7"/>
+<circle cx="365.443" cy="3011.320" fill="#a45428" r="3.7"/>
+<circle cx="404.369" cy="3083.320" fill="#26665b" r="2.8"/>
+<circle cx="326.516" cy="3083.320" fill="#26665b" r="2.8"/>
+<circle cx="326.516" cy="2939.320" fill="#26665b" r="2.8"/>
+<circle cx="404.369" cy="2939.320" fill="#26665b" r="2.8"/>
+<text x="55" y="3108" class="small" text-anchor="start">Literal NEAR diagnostic UV (+2.001806, -0.092308) · outside</text>
+<polyline points="1023.195,2952.590 741.474,2952.590 741.474,3084.590 1023.195,3084.590 1023.195,2952.590" class="l"/>
+<polyline points="696.320,3018.590 878.320,2978.000" class="dash"/>
+<circle cx="696.320" cy="3018.590" fill="#a45428" r="3.7"/>
+<circle cx="878.320" cy="2978.000" fill="#a45428" r="3.7"/>
+<circle cx="1023.195" cy="2952.590" fill="#26665b" r="2.8"/>
+<circle cx="741.474" cy="2952.590" fill="#26665b" r="2.8"/>
+<circle cx="741.474" cy="3084.590" fill="#26665b" r="2.8"/>
+<circle cx="1023.195" cy="3084.590" fill="#26665b" r="2.8"/>
+<text x="636" y="3108" class="small" text-anchor="start">Literal NEAR diagnostic UV (+0.500000, -1.022377) · outside</text>
+<text x="34" y="3156" class="small" text-anchor="start">Owner-separated panels use signed local sources. Their relative physical 180° installation is unregistered.</text>
 </svg>

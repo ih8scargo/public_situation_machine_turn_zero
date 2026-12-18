@@ -564,3 +564,7 @@ Bill returns the appointed departure alongside the independent signed Table and 
 ### Bill Green the Twenty-Third · Upstanding Triangle and Bow String
 
 Bill returns the signed Gallery triangle, clearly differentiated Screen centers, fixed SIX and Card 8 Bow endpoints, exact optical adverse and the same-text File control on both verified executables. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-witness.json)
+
+### Bill Green the Twenty-Third · TWELVE Reference Bar, independent AT REST and Coiling
+
+Bill returns two independently owned File and Screen histories, the signed straight-Bar and near-Aperture tests, separate actual Bow and prepared Coiling records, and the lawful shared Lanterning rule with owner-bound authorization. The physical 180° junction and mounted TWELVE remain held. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/twelve-reference-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/twelve-reference.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/twelve-reference-witness.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-twelve-reference-at-rest-coiling/entry.json)
