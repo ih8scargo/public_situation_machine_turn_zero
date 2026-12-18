@@ -481,3 +481,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · READYING-MENTING FROM HERE · Receiving and First Independent Return](earline-readying-menting-convenience.md)
 - [Earline · Final SEAMs, HERE Square and Common Plane · Receiving and First Independent Return](earline-final-seams-here-square.md)
 - [Earline · Recursive Pocketings, Common Screen and COB Tidings · Receiving and First Independent Return](earline-recursive-pocketing-common-screen.md)
+- [Earline · Monitor-center SEAM and Helical Regarding · Receiving and First Independent Return](earline-monitor-center-helical-regarding.md)
