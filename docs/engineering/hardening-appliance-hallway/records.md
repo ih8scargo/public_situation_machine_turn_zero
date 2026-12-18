@@ -486,3 +486,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · PRETEND Pocketing outside the ROOMING Floor · Corrective Receiving and Independent Return](earline-pretend-pocketing-floor-qualification.md)
 - [Earline · Groundward Floor-to-Door inlet · Independent receiving support Return](earline-groundward-inlet-independent-receiving.md)
 - [Earline · Receiver-side contact surface and threshold/jamb · Independent Return](earline-receiver-contact-threshold-jamb.md)
+- [Earline · Downstream support and receiver-side contact under load · Independent Return](earline-downstream-support-under-load.md)
