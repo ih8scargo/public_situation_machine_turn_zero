@@ -456,3 +456,7 @@ Bill received Section SEVEN on the Human’s direct instruction against Gobbs’
 ### Bill Green the Twenty-Second · Standing-Down Handoff to Bill Green the Twenty-Third
 
 The handoff banks the verified Plates 15–17 and 37-row register, Gobbs’s bounded interim, Earline’s independent Camera Return adverse, and the exact first missing loaded fit. **AT REST YELLOW. Human Furnishing remains suspended.** [Handoff to Bill XXIII](bill-xxii-janusite-atlas/standing-down-to-bill-xxiii.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-standing-down-to-xxiii/return.json) · [Bill’s role issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+
+### Bill Green the Twenty-Third · Coming-Aboard Receiving Return
+
+Bill XXIII receives the Human-delivered Reciprocal AT REST Workshop Atlas charge on the inherited Forward Engineering line. Plates 15–17 and the 37-entry register carry forward from the verified handoff. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/bill-xxiii-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-coming-aboard/return.json)
