@@ -1,0 +1,267 @@
+{
+  "entry": {
+    "commit": "7396604f40a841f1fb118a81e6ec1807c1f3d032",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-weightless-cob-retreading/entry.json"
+  },
+  "candidate": "f075f46733acb1fe7b4552fa2302cc9b41a0eb26",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-signed-source-registration"
+  },
+  "register": {
+    "commit": "f075f46733acb1fe7b4552fa2302cc9b41a0eb26",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-weightless-cob-retreading/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/weightless-cob-retreading.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-088": {
+      "standing": "held",
+      "account": "No new supported or voluntary whole RE-STEP evidence follows from either registered Standing."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The inaugural seated phase and succeeding ROOMING election retain exact ordered scope."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Independent Groundward File and authorized receiver identity are preserved."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Native material and projected staging remain source-bound to the issuing interval and revision."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human hand-delivered supplemental correction is taken within the existing charge."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The centered SIX and exact reciprocal Return are independent of PRETEND Weighting."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The Machine Piece remains the appointed geometric support of Standing."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Required finite issuing and elected receiving geometry keep their qualification."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The Eye, Ray and corresponding Light retain their separate optical sources."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "The central Needle office is recovered. The two actual finite Cushion footprints remain due in successive phases."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The source distinguishes native Cage section and projected interval. The ordered finite issuing section remains unqualified."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The elected single-point Projectioning and installed WIDTH through the named surfaces remains to be registered."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The existing OAG and Stringing/Chaining offices are recovered. The authorized re-reference consumer and realized station bind remain due."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Operative OAG and whole-election control paths retain their guard."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "B has a separately prepared receiver with its own evidence. The actual B forward and reverse reciprocal Bearing is still due."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Native optical and source Stringing references remain distinct and retained."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Verified six target rows revised, two additional atomic rows, 43 unaffected rows and local source links.",
+      "evidence": {
+        "commit": "f075f46733acb1fe7b4552fa2302cc9b41a0eb26",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/weightless-cob-retreading.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Source readback with historical scoped fixture references. Native or browser replay requires its own applicable witness."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Readback of the published artifact and role pointer follows local validation."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read historical native tick and independently sourced B preparation at their separate scopes.",
+      "evidence": {
+        "commit": "f075f46733acb1fe7b4552fa2302cc9b41a0eb26",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/weightless-cob-retreading.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed continuation preflight passed. Receipt and range are checked after the seal.",
+      "evidence": {
+        "commit": "7396604f40a841f1fb118a81e6ec1807c1f3d032",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-weightless-cob-retreading/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
