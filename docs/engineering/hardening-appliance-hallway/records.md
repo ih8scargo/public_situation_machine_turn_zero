@@ -490,3 +490,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · FOUR Glass CUBICAL and ROUNDABOUT PRETENDING · Independent Return](earline-four-glass-cubical-roundabout.md)
 - [Earline · Visiting NINTH, reciprocal Glass Pair and common forward Light · Independent Return](earline-visiting-ninth-glass-forward-light.md)
 - [Earline · COB UPSTANDING, SIXTEEN and Invitationing · Independent Return](earline-cob-upstanding-sixteen-invitationing.md)
+- [Earline · Independent reciprocal CLAMSHELL FROM B TOWARD A · Return](earline-reciprocal-clamshell-from-b.md)
