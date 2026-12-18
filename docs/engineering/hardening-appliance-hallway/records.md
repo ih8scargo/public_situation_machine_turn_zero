@@ -694,3 +694,7 @@ Gobbs receives the common appointment and the companion native Constructioning c
 ### Gobbs · COB UPSTANDING and INVITATIONING · Qualification Return
 
 The sixteen native B corner readbacks, one-unit COB rise, separate Caging and pending RE-SOUNDING/refusal controls reproduce. The joined visiting Screen, receiving fit and material receipt remain held. [Qualification Return](gobbs-cob-invitationing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cob-invitationing-final/return.json)
+
+### Gobbs · Reciprocal CLAMSHELL from B · Interim Receiving
+
+Gobbs receives B’s independently constituted HERE and the authenticated capability comparison through the existing ordinary LiveView. The prior signed Crossing, PRETEND and material holds carry. [Interim Return](gobbs-reciprocal-clamshell-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-clamshell-interim/return.json)
