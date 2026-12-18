@@ -1,0 +1,308 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-re-stepping-road-oag/entry.json",
+    "commit": "d1234e8180b9b4c26b00a8ab6fae15e2975d8ad1"
+  },
+  "candidate": "29813049c1ef443017b5a762a02e11209e312f31",
+  "executable": {
+    "commit": "29813049c1ef443017b5a762a02e11209e312f31",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "29813049c1ef443017b5a762a02e11209e312f31",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-re-stepping-road-oag/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-re-stepping-road-oag.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+    "test/cr089_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The same-Holding guard refuses mismatched signed Road. Existing willing election, prepared charts, admitted travel, held station arrival, source provenance and corrected Projectioning scope carry."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "696 focused-inclusive Elixir tests with one inherited skip, related JavaScript, signed Road and B-preparation readbacks and Invariants conformity passed.",
+      "evidence": {
+        "commit": "b3e5d540272198fbcb3b6bf8bb9e5346ec94a03a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-re-stepping-road-oag/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected current owner course and Gauge return verified. Both directions recorded effective travel with the elected station still held.",
+      "evidence": {
+        "commit": "b3e5d540272198fbcb3b6bf8bb9e5346ec94a03a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-re-stepping-road-oag/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill and Earline Returns were read at their own published sources. Fresh independent replay of the corrected native candidate remains open."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted readback follows publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Local protected conformity through Eighteenth passed; historical full postflight carries at its original source.",
+      "evidence": {
+        "commit": "b3e5d540272198fbcb3b6bf8bb9e5346ec94a03a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-re-stepping-road-oag/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance.",
+    "Camera–Monitor common incidence, the THROUGHBY SEVENTH transform, actual signed pivot and elected Reservationing-to-Standing remain to be qualified. Maintain Camera WITH Eye, the independent stationary references and owner-local scope.",
+    "The Human has appointed the Hip–Sacral PITTONING THREE as the source carried THROUGHBY SEVENTH in Doll Upstanding. Qualify same-occurrence transport, carried frame, Camera WITH Eye pose, incidence and inverse separately.",
+    "Recover the appointed ordered THREE–FOUR–FIVE through the Purchasing Point toward SEVENTH. Retain A’s established computational RE-STEP and B’s separate native readiness and Human choice.",
+    "Directed Road travel, elected OAG station arrival, same-TURN signed UP BY and OUT BY, Side–Side retention and Folder PINNING require their exact native inputs. No assignment of available CUBICAL faces is authorized.",
+    "Road rotary return resolves toward Point/ZERO. Qualify the elected HERE/THERE Ray/Light extent and native signed station registration. Stand down from additional Projectioning storage and face-allocation work."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-re-stepping-road-oag.json"
+}
