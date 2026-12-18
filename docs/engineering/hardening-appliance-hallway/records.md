@@ -506,3 +506,7 @@ The individually delivered charge carries the exact FT/TF predecessor and correc
 ### Gobbs · Workshop-first native Registrationing Interim Return
 
 The lawful elected RE-STEP now supplies Needle relinquishment from its signed Card event. The ordinary reads carry the current Road Point, ZEROETH guide, NINTH Return endpoints and signed SEVENTH Bar measure. The measured folded FIFTH, mounted Crossing, actual B center placement, finite FT/TF acquisition and elected Gauge station remain held. AT REST YELLOW. [Interim Return](gobbs-workshop-first/README.md) · [Verification](gobbs-workshop-first/verification.json) · [Native readiness audit](gobbs-workshop-first/readiness-audit.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-workshop-first-registration/return.json)
+
+### Gobbs · Reciprocal BEARINGING ARCHWAYS Receiving
+
+The individually delivered PRINT carries the latest independently verified Workshop-first executable and appoints both canonical Archway directions, one near aperture per owner, NINTH Regarding, projected TWO and actual SEVENTH. The Table-half relation and independent B course retain their distinct signed fitments. [Receiving Return](gobbs-reciprocal-archways/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-archways-receiving/return.json)
