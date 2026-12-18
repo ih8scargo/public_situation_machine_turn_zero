@@ -668,3 +668,7 @@ The Atlas records the distinct historical material axis, native particular prese
 ### Bill Green XXIV · COB UPSTANDING, SIXTEEN and INVITATIONING
 
 The signed B Return recovers the structural FIVE, COB UP BY ONE, Groundward bearings and sixteen corner/office addresses. The Caging, −.016 u adverse and detached controls retain their sources. The installed conjoint pivots, loaded receipt and common Light remain held. RE-SOUNDING stands **PENDING UN-BUTTONING**. [Return](bill-xxii-janusite-atlas/bill-xxiv-cob-upstanding-sixteen.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#cob-upstanding-sixteen) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-cob-upstanding-sixteen/return.json)
+
+### Bill Green XXIV · Reciprocal CLAMSHELL FROM B TOWARD A
+
+The signed plan, elevation and Regarding retain independent origin and receipt, the folded ZERO–ONE references, sixteen prepared finite station shots and /10’s outside refusal. The native paired Cupping controls retain their own Held TURNs. Actual B corner-to-station binding, CLAMSHELL and visiting NINTH mount remain held. [Return](bill-xxii-janusite-atlas/bill-xxiv-reciprocal-clamshell-from-b.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#reciprocal-clamshell-from-b) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-reciprocal-clamshell-from-b/return.json)
