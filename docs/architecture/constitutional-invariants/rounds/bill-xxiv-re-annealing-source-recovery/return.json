@@ -1,0 +1,258 @@
+{
+  "entry": {
+    "commit": "31eb4aefc814ad93288ab70d397ad8cc5170641c",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-re-annealing-source-recovery/entry.json"
+  },
+  "candidate": "9cd7746eb553ec7237f844ff00a379b19784d041",
+  "register": {
+    "commit": "9cd7746eb553ec7237f844ff00a379b19784d041",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only Bill review lineage; independent source review of exact Gobbs executable 96100a1a4acccbe261c0ad74bfefb573436f1ffc"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-re-annealing-source-recovery/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-re-annealing-source-recovery.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The existing Gallery and private owner-scoped reads keep selected range, source and independent election. The new inquiry confers no further discovery or ranking authority."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The prepared half-turn and each owner source retain separate provenance and control. Actual same-source joined finite Horn path and receipt remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "RE-SOUNDING and HAILING preserve their existing offices. Lawful material RE-STEP remains contingent on exact guarded qualification and finite fit."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The existing RE-SOUNDING invitation and PENDING UN-BUTTONING retain separate request, elected preview and qualified release from Hailing and material receipt."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Two own ready states with separate sources preserved TURN before Hailing and resumed separately authorized synthetic TURNs."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The signed authored range and exact File source/TERM/TURN remain in owner custody. Offer, Regard, Hailing and actual material acquisition are separate guard scopes."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authored scope, signed invitation, informational acceptance and outward response have their separately guarded actors and writers. Material remains dependent on the receiver's own qualified event."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Recovered historical outreach and scoped event evidence. The Antique uncertainty-conditioning producer and actual qualified Lanterning remain open."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The existing current-packet and selected-source checks precede the full Sounding reply. The hook checks context again before applying the callback. Connected replay remains unexecuted in this source review."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Recomputed inverse direction and signed rise in both chart expressions on the prepared EIGHTH/NINTH control. The physical independent B pose and reflected native through-course require their own sources."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Connected private Harbor range and source remain confined to their present authorized owner. Exact Return and foreign reference refusal replayed."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Appointed OUTING EIGHTH and prepared/retained reads carry, with actual qualifying Lanterning, OAG arrival and material receipt held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The already constituted receiving writer and exact lock and authorized predecessor keep their existing bounds."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Read the exact signed source, historical clarification, native boundaries and chart sources. Recomputed reciprocal signed components and chart orientation.",
+      "evidence": {
+        "commit": "9cd7746eb553ec7237f844ff00a379b19784d041",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-re-annealing-source-recovery.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "This bounded return includes source/arithmetic inspection. Native verification and connected/browser replay remain due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted record, Hallway index and issue pointer are checked after the seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Compared Human archaeology, Gobbs's distinctly scoped ZEROTH and Wharf evidence, and exact versioned external B-tree and classical sampler implementations.",
+      "evidence": {
+        "commit": "9cd7746eb553ec7237f844ff00a379b19784d041",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-re-annealing-source-recovery.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed with 137 dependencies. The receipt and range follow sealing.",
+      "evidence": {
+        "commit": "31eb4aefc814ad93288ab70d397ad8cc5170641c",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-re-annealing-source-recovery/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "Preserve historical facts and source privacy, individual election and full elected Standing. Hold inferred ranking, prediction, automatic consequence and acquired receipt."
+  ]
+}
