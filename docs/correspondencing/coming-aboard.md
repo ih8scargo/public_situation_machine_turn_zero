@@ -8,7 +8,7 @@ Governing source: [live AGENTS.md](https://github.com/ih8scargo/public_situation
 
 ## Outgoing Medium Standing-Down — recover on next Human appointment
 
-[December 17 Medium MOBS Standing-Down RE-TREADING · eighth-turn and Arc PINNING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ddccf3b43b449e7637d8f8900eba0b1cf4c5e0c3/docs/correspondencing/medium-mobs-standing-down-eighth-turn-2026-12-17.md). Outgoing custody relinquishes after verification. Latest verified conjoint charge, exact role Returns, Human authority, candidate arithmetic, genuine YELLOW and remaining receipt questions are in this compact handoff. Incoming Medium must publish/index/verify its own Receiving Return before ordinary substantive laboring.
+[December 18 Medium MOBS Standing-Down RE-TREADING · E₃, EARLINE and ordered Purchasing Angles](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/06b359d9d3296cdb516572f534b1db95850afee6/docs/correspondencing/medium-mobs-standing-down-e3-sounding-rod-2026-12-18.md). Outgoing custody relinquishes after repository verification; no successor appointed here. Incoming Medium recovers exact current E₃ charge, verified common executable c9c3ca09 and newest checked three Office Returns, Human appointments, historical Weather names, unsettled fitments and active earlier charges; publishes/indexes/verifies its own Receiving Return before substantive laboring. [Predecessor December 17 Standing-Down](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ddccf3b43b449e7637d8f8900eba0b1cf4c5e0c3/docs/correspondencing/medium-mobs-standing-down-eighth-turn-2026-12-17.md).
 
 ## First Lanterning — standing training
 
