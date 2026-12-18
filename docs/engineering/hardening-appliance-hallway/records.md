@@ -526,3 +526,7 @@ The authenticated ordinary ROUNDABOUT read carries the filed Return, computation
 ### Gobbs · J06 reference incidence and SEVENTH elevation Receiving
 
 The individually delivered supplemental PRINT carries the ROUNDABOUT seal, exact selected J06 adverse and the Human’s separate 45° PRETEND and 35.264389683° Resolutioned SEVENTH elevations. [Receiving Return](gobbs-j06-elevation/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-j06-elevation-receiving/return.json)
+
+### Gobbs · J06 reference incidence and B SEVENTH elevation Return
+
+The ordinary read recovers the filed J06 Road and receiving Screen apart from the literal NEAR pane and Monitor planes. B’s prepared receiver repeats the exact shortfall. Both signed Cloth rail trials lie outside the finite Cloth and give no common forward Light. Actual loaded B SEVENTH and its depth change remain due in the same elected occurrence. AT REST YELLOW. [Return](gobbs-j06-elevation/README.md) · [Signed evidence](gobbs-j06-elevation/verification.json) · [Hallway Return](returns/gobbs-j06-elevation.json) · [Invariants seal](../../architecture/constitutional-invariants/rounds/gobbs-j06-elevation/return.json)
