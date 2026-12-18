@@ -1420,15 +1420,19 @@ class Aperture {
     if (release && !held) return
     const ship = release ? held.ship : action === "own" ? "own" : "approaching"
     const hand = release ? held.ribbon?.signed_hand ?? 1 : ship === "own" ? 1 : Number(action)
+    const enteredLock = this.context.restep?.token
     const request = this.hornRibbonRequest = Symbol()
     this.sendPreference("at-rest-horn-ribbon", {
       action: release ? "re-sound" : "regard", chart: this.helicalSource.chart,
       revision: this.root.dataset.build, source: this.context.selected.source, a: this.nativeBasisA,
-      ship, hand, receiver: held?.receiving.source
-    }, ({reading, refusal}) => {
+      ship, hand, receiver: held?.receiving.source,
+      lock: release && ship === "own" ? held.lock : undefined
+    }, ({reading, refusal, context}) => {
       if (this.hornRibbonRequest !== request || !panel.isConnected || !panel.open) return
+      if (context) this.acceptReply({context})
       if (reading) {
         this.hornRibbon = reading
+        if (!release && reading.ship === "own") this.hornRibbon.lock = enteredLock
         this.showRibbonHorn(0)
       }
       if (refusal) status.textContent = refusal
@@ -1443,9 +1447,12 @@ class Aperture {
     panel.querySelector('[data-ribbon-horn="return"]').disabled = !reading
     panel.querySelector('[data-ribbon-horn="re-sound"]').disabled = !reading
     this.element("ribbon-horn-measures").textContent = reading ?
-      JSON.stringify({...reading, elected_station: station}, null, 2) : ""
+      JSON.stringify({...reading, lock: undefined, elected_station: station}, null, 2) : ""
     if (!reading) return
-    this.element("ribbon-horn-status").textContent = station ?
+    const pending = reading.pending_return
+    this.element("ribbon-horn-status").textContent = pending?.released ?
+      "UN-BUTTONING Return qualified through the Lanterning Bugs." :
+      pending?.refusal ? pending.refusal : station ?
       `PRETEND Ribbon purchase ${station.purchase} · ${Math.round(station.degrees)}° · View ${reading.chart}. ` +
         reading.consequential :
       "Own Tuple Ship · ZERO, ZERO Regarding held. " + reading.consequential
@@ -3041,12 +3048,15 @@ class Aperture {
     const sequence = closure.sequence
     const body = closure.encompassing.body
     const neighbour = sequence?.trial_neighbour
+    const pocketing = sequence?.pocketing
+    const course = pocketing?.parent ? `FROM WITHIN ${pocketing.parent}` :
+      pocketing ? `${pocketing.standing} ALONGSIDE WITH ${pocketing.approaching}` : ""
     this.element("closure-sequence").textContent = closure.body_regard ?
       `Seat Cushion and Windbag · issued extent FOR OUT-Reading ${formatValue(body.issued_extent)} · ` +
         `retained Road ${formatValue(body.remaining_road)}. Mounted pressure transfer remains open.` :
       closure.facet_direction ?
       "Reciprocal finite facet comparison. Displaced incidence refuses. Occupied passage remains open." :
-      sequence ? `Standing ${sequence.standing.address} · HALF ${formatValue(sequence.standing.interval)}. ` +
+      sequence ? `${course}. Standing ${sequence.standing.address} · HALF ${formatValue(sequence.standing.interval)}. ` +
         `THROUGHBY ${sequence.incoming.address} · HALF ${formatValue(sequence.incoming.interval)}. ` +
         `Trial swept bounds separate from ${sequence.sweep.nearest_stock.id} by ${formatValue(sequence.sweep.nearest_stock.bound_separation)}. ` +
         (neighbour.translation_clear ? "Prepared neighbour clear of this translation. " :
@@ -3077,6 +3087,10 @@ class Aperture {
     const fixedLight = boundary.light.incidence
     const passage = boundary.passage
     const stock = passage.support.stock_candidates[0]
+    const piece = boundary.support.machine_piece
+    const chart = closure.side.toLowerCase()
+    const ceiling = boundary.shared.ceiling.receiving_normal[chart]
+    const flooring = boundary.shared.flooring.receiving_normal[chart]
     const mouthReading = !fixedLight ? "parallel to the trial mouth" :
       fixedLight.parameter <= 0 ? "meets the trial mouth plane behind its origin" :
         !fixedLight.inside ? "passes outside the finite trial mouth" :
@@ -3086,12 +3100,12 @@ class Aperture {
       (carrier ? `Centered trial ${carrier.address} clears with margins ${formatValue(carrier.margins)}. ` : "Both occupied trial sections share this inlet. ") +
       `HALF ${closure.half} · local ${formatValue(closure.light.local_height)}. ` +
       `Light ${light?.parameter < 0 ? "reaches the Crossing plane behind its origin" : "awaits a qualified forward receiver"}. ` +
-      `${boundary.door.id} · Acquired Ceiling and Approaching Flooring separation ${formatValue(boundary.shared.separation)}. ` +
+      `${boundary.door.id} · Ceiling Closure ${formatValue(ceiling)} · approaching Floor ${formatValue(flooring)}. ` +
       `Independent Light ${mouthReading}. ` +
       `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
       `Surveyed threshold to inlet rise ${formatValue(passage.survey.inlet_rise)}. ` +
-      `Collar support candidate ${stock.id} · bound separation ${formatValue(stock.bound_separation)}. ` +
-      "Same-Door mount and successor receipt remain open."
+      `Nearby Collar stock ${stock.id} · bound separation ${formatValue(stock.bound_separation)}. ` +
+      `${piece.appointment} · signed loaded Needle–Collar–receiver purchase and successor receipt remain open.`
   }
 
   closeArchitecture(restorePresentation = true) {

@@ -63,6 +63,13 @@ try {
     state=await attempt("begin")
     if(!state.token) throw Error(state.refusal)
     const first=state.closure.fit
+    const {support,shared}=state.closure.receiving_boundary
+    const piece=support.machine_piece
+    if(piece.appointment!=="Constitutioning Human Machine Piece" || piece.signed_loaded_purchase!==null ||
+      piece.installed_screen!==null || piece.mounted_ray_light_width!==null || support.receipt!==null)
+      throw Error("Machine Piece standing")
+    if(shared.separation!==0 || shared.ceiling.receiving_normal.a[1]!==-1 ||
+      shared.flooring.receiving_normal.a[1]!==1) throw Error("opposite boundary facings")
     const variants=[]
     for (const relation of ["within","alongside"]) for(const incoming of ["first","second"]) {
       state=await attempt("arrange",relation)
@@ -70,15 +77,23 @@ try {
       state=await attempt("fit",incoming)
       if(!state.token) throw Error(state.refusal)
       const {sequence:s}=state.closure
+      const {standing,approaching,parent}=s.pocketing
+      if(standing!==piece.binding.pocket || (relation==="within" ? (parent!==standing || approaching!==null) :
+        (parent!==null || !approaching || approaching===standing))) throw Error("Pocketing scope")
+      if(s.framing.footings.extent.footing!==3 || s.framing.footings.extent.framing!==6 ||
+        s.framing.next_footing.address!==s.incoming.address || s.framing.next_footing.receipt!==null)
+        throw Error("prepared next Footing")
       if(s.cob.from!==0 || s.cob.retained!==null || s.cob.release!==null || s.cob.following.debit!==null || s.cob.outstanding!==(relation==="within") || (s.cob.prior_pocket===s.cob.toward)!==s.cob.outstanding) throw Error("held COB")
       const denied=await attempt("entry")
       variants.push({relation:s.arrangement,carrier:s.incoming.address,prior:s.standing.address,
         margins:s.sweep.bore_margins,interval:s.trial_neighbour.contact_interval,
-        mounted:s.trial_neighbour.installed_clear,receipt:s.receipt,refused:!!denied.refusal})
+        mounted:s.trial_neighbour.installed_clear,receipt:s.receipt,refused:denied.refusal?.includes("Machine Piece"),
+        pocketing:s.pocketing, footings:s.framing.footings.extent})
     }
     const back=await send({operation:"return",token:state.token})
     return {variants,turn:app.context.standing.turn,unchanged:before===snapshot(),returned:back.returned,stale:!!stale.refusal,
-      floor:first.floor}
+      floor:first.floor, ceiling:shared.ceiling.a, approachingFloor:shared.flooring.a,
+      piece:{appointment:piece.appointment,purchase:piece.signed_loaded_purchase}}
   },bar)
   assert.equal(result.turn,0)
   assert.ok(result.stale&&result.returned&&result.unchanged)

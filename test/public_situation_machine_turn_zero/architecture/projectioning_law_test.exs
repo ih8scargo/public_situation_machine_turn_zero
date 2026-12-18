@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     BoundedStageOne,
     CardMotor,
     CardRelationings,
+    ConditionalCorrespondencing,
     HelicalNext,
     InscriptionResolution,
     ProjectioningLaw,
@@ -126,6 +127,76 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert hand =~ "unregistered hand"
     assert {:error, refusal} = ProjectioningLaw.horn_release(phase, selected)
     assert refusal =~ "assenting"
+  end
+
+  test "the Horn reads the exact pending Return without qualifying an early release" do
+    cards = CardMotor.initial()
+    pocket = "rooming:pretend/01/pocketing/02"
+
+    story = %{
+      phase: "prepared",
+      chart: "A",
+      term: "term",
+      turn: 2,
+      pocket: pocket,
+      address: [0, 0],
+      order: "order",
+      road: "road"
+    }
+
+    lock = %{
+      token: "lock",
+      pending_buttoning: %{
+        "frame" => "frame",
+        "pending" => "pending",
+        "election" => "election",
+        "pin" => "pin"
+      },
+      prepared: %{
+        draft_revision: story.term,
+        preceding: story.turn,
+        pocket: pocket,
+        address: story.address,
+        documented_source: %{"descriptor" => %{"id" => "file", "revision" => "revision"}},
+        head: %{"source" => "head"},
+        tail: %{"source" => "tail"}
+      }
+    }
+
+    assert {:ok, reading} = ConditionalCorrespondencing.pending_return(story, lock, "lock", cards)
+    assert reading.pocket == pocket
+    assert reading.file["revision"] == "revision"
+    assert reading.cupping.requested
+    assert reading.cupping.twist.applied == false
+    assert reading.direction == "Sail Cloth FROM BEHIND standing TOWARD"
+    assert reading.released == false
+    assert reading.out_reading == nil
+
+    assert {:error, "The Lanterning Bugs have not qualified this UN-BUTTONING."} =
+             CardMotor.command(cards, :ft, "ordinary_unbutton", %{
+               "turn" => "2",
+               "digest" => "term"
+             })
+
+    for {corrupt_story, corrupt_lock, token} <- [
+          {story, lock, "old"},
+          {%{story | chart: "B"}, lock, "lock"},
+          {%{story | phase: "acquired"}, lock, "lock"},
+          {%{story | term: "changed"}, lock, "lock"},
+          {%{story | turn: 3}, lock, "lock"},
+          {%{story | pocket: "other"}, lock, "lock"},
+          {%{story | address: [1, 0]}, lock, "lock"},
+          {story, %{lock | pending_buttoning: nil}, "lock"},
+          {story, put_in(lock, [:prepared, :documented_source], nil), "lock"}
+        ] do
+      assert {:error, _} =
+               ConditionalCorrespondencing.pending_return(
+                 corrupt_story,
+                 corrupt_lock,
+                 token,
+                 cards
+               )
+    end
   end
 
   test "World coil and historical Rail rows recover separate signed course measures" do

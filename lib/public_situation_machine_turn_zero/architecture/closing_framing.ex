@@ -16,26 +16,57 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClosingFraming do
 
   def offices do
     a = read("A")
-    b = read("B")
+
+    boundaries(
+      a["floor"],
+      a["acquiredCeiling"],
+      a["approachingFloor"],
+      a["nextApproachingCeiling"],
+      @record["closure"]["source"]
+    )
+    |> Enum.map(fn
+      %{key: "acquiredCeiling"} = office -> %{office | label: "Acquired Ceiling FROM HERE"}
+      office -> office
+    end)
+  end
+
+  def current(%{
+        floor: floor,
+        ceiling: ceiling,
+        approaching_floor: approaching_floor,
+        approaching_ceiling: approaching_ceiling
+      }) do
+    boundaries(
+      floor,
+      ceiling,
+      approaching_floor,
+      approaching_ceiling,
+      "ConjointDiorama.framing/2"
+    )
+  end
+
+  defp boundaries(floor, ceiling, approaching_floor, approaching_ceiling, source) do
     basis = [[1, 0, 0], [0, 0, -1], [0, 1, 0]]
 
-    for {key, label, normal} <- [
-          {"floor", "Grounding Flooring FROM HERE", [0, 1, 0]},
-          {"acquiredCeiling", "Acquired Ceiling FROM HERE", [0, -1, 0]},
-          {"approachingFloor", "Approaching Flooring FROM HERE", [0, 1, 0]},
-          {"nextApproachingCeiling", "THIS NEXT APPROACHING CEILING FROM HERE", [0, -1, 0]}
+    for {key, label, center, normal} <- [
+          {"floor", "Grounding Flooring FROM HERE", floor, [0, 1, 0]},
+          {"acquiredCeiling", "Ceiling Closure FROM HERE", ceiling, [0, -1, 0]},
+          {"approachingFloor", "Approaching Flooring FROM HERE", approaching_floor, [0, 1, 0]},
+          {"nextApproachingCeiling", "THIS NEXT APPROACHING CEILING FROM HERE",
+           approaching_ceiling, [0, -1, 0]}
         ] do
-      corners = ProjectioningManifold.square(a[key], basis, 6)["corners"]
+      corners = ProjectioningManifold.square(center, basis, 6)["corners"]
       corners = if normal == [0, 1, 0], do: corners, else: Enum.reverse(corners)
+      reciprocal = CardRelationings.point(center, "B")
 
       %{
         key: key,
         label: label,
-        source: @record["closure"]["source"],
-        a: %{center: a[key], normal: normal, corners: corners},
+        source: source,
+        a: %{center: center, normal: normal, corners: corners},
         b: %{
-          center: b[key],
-          normal: sub(CardRelationings.point(add(a[key], normal), "B"), b[key]),
+          center: reciprocal,
+          normal: sub(CardRelationings.point(add(center, normal), "B"), reciprocal),
           corners: Enum.map(corners, &CardRelationings.point(&1, "B"))
         }
       }

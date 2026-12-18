@@ -497,6 +497,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
       floor: project.(floor),
       ceiling: project.(ceiling),
       approaching_floor: project.(ceiling),
+      approaching_ceiling: project.(add(ceiling, [0, rise, 0])),
       maximum: %{high | point: project.(high.point)},
       completed: completed |> Enum.reverse() |> Enum.map(&%{&1 | point: project.(&1.point)}),
       footings: Enum.map(footings, &%{&1 | point: project.(&1.point)}),

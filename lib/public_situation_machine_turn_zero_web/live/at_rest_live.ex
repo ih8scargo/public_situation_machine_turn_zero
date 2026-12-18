@@ -576,11 +576,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       result =
         case params["action"] do
           "regard" -> ProjectioningLaw.horn_regarding(trials, phase, cards, chart, params)
-          "re-sound" -> ProjectioningLaw.horn_release(phase, params)
+          "re-sound" -> :release
           _ -> {:error, "Elect a registered Horn Regarding."}
         end
 
       case result do
+        :release -> horn_return(socket, trials, phase, chart, params)
         {:ok, reading} -> {:reply, %{reading: reading}, socket}
         {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       end
@@ -1839,7 +1840,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           <button type="button" data-ribbon-horn="own">Regard my Tuple Ship</button>
           <button type="button" data-ribbon-horn="-1">Regard approaching −180°</button>
           <button type="button" data-ribbon-horn="1">Regard approaching +180°</button>
-          <button type="button" data-ribbon-horn="re-sound" disabled>Check RE-SOUNDING</button>
+          <button type="button" data-ribbon-horn="re-sound" disabled>RE-SOUNDING</button>
           <button type="button" data-ribbon-horn="return" disabled>Return Horn Regard</button>
         </div>
         <div id="at-rest-ribbon-horn-samples" class="at-rest-draft-actions" hidden>
@@ -2648,6 +2649,69 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        token: next.token,
        reading: SituatedCamera.tamping_comparison(next.reference, next.position, next.chart)
      }, assign(socket, tamping_session: next)}
+  end
+
+  defp horn_return(
+         socket,
+         trials,
+         %{receiver: receiver} = phase,
+         "A",
+         %{"ship" => "own", "receiver" => receiver, "hand" => 1, "lock" => lock} = params
+       )
+       when is_binary(lock) do
+    %{owner: owner, holding: holding, cards: cards, context: context, identity: identity} =
+      socket.assigns
+
+    with true <- identity == :recognized and socket.assigns.succession == true,
+         false <- params["already_rolled"] == true,
+         %{token: ^lock, pending_buttoning: %{}} = restep <- context.restep,
+         true <- AtRestRestep.current_buttoning?(owner, holding, cards, restep),
+         story = AtRestStorybooking.local(cards, "A", restep, nil),
+         {:ok, pending} <- ConditionalCorrespondencing.pending_return(story, restep, lock, cards),
+         {:ok, horn} <- ProjectioningLaw.horn_regarding(trials, phase, cards, "A", params) do
+      command = %{
+        "turn" => to_string(pending.turn),
+        "digest" => pending.term,
+        "expected_holding" => holding,
+        "expected_standing" => Enum.take(context.receiver_revision, 3),
+        "expected_sequence" => cards["sequence"]
+      }
+
+      case Grounding.card_event(owner, :ft, "ordinary_unbutton", command, cards) do
+        {:ok, _next} ->
+          socket = socket |> assign(:restep_lock, nil) |> refresh_context()
+          reading = %{pending | released: true, out_reading: pending.lanterning}
+
+          {:reply,
+           %{reading: Map.put(horn, :pending_return, reading), context: socket.assigns.context},
+           socket}
+
+        {:error, refusal} ->
+          reading = Map.put(pending, :refusal, refusal)
+          {:reply, %{reading: Map.put(horn, :pending_return, reading), refusal: refusal}, socket}
+      end
+    else
+      {:error, refusal} ->
+        {:reply, %{refusal: refusal}, socket}
+
+      _ ->
+        {:reply, %{refusal: "Recover your current View A Cross LOCK and signed pending Return."},
+         socket}
+    end
+  end
+
+  defp horn_return(socket, _trials, %{receiver: receiver}, _chart, %{
+         "ship" => "own",
+         "receiver" => receiver,
+         "hand" => 1
+       }) do
+    {:reply, %{refusal: "Recover your current View A Cross LOCK and signed pending Return."},
+     socket}
+  end
+
+  defp horn_return(socket, _trials, phase, _chart, params) do
+    {:error, refusal} = ProjectioningLaw.horn_release(phase, params)
+    {:reply, %{refusal: refusal}, socket}
   end
 
   defp on_on_info(socket, cards, state) do

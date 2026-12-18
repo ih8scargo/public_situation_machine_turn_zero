@@ -160,6 +160,9 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
       next = frame(s.whole, h)
       assert next.floor == start.ceiling
       assert next.ceiling == ClosingFraming.read(h)["nextApproachingCeiling"]
+      assert start.camera == next.camera
+      assert next.approaching_floor == next.ceiling
+      assert_in_delta norm(sub(next.approaching_ceiling, next.approaching_floor)), 6, 1.0e-9
       assert [%{turn: 3}] = next.completed
       assert frame(Jason.decode!(Jason.encode!(s.whole)), h) == next
       assert ConstitutionalAlignment.read(s.whole, h)["discreteFraming"]["floor"] == next.floor
@@ -168,6 +171,35 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
 
     actual = AtRestSuccessor.read(s.whole, "test")
     refute actual.acquired
+    assert actual.recorded_landing == %{turn: 3, point: [3, 6, -2], physical_receipt: nil}
+
+    ordinary = AtRestSuccessor.read(s.ordinary, "test")
+    assert ordinary.recorded_landing == nil
+    assert ordinary.next_footings == []
+    assert [first, second] = actual.next_footings
+    assert first.address != second.address
+
+    for footing <- actual.next_footings do
+      assert footing.pocket == turn(s.whole)["aperture"]
+      assert footing.receipt == nil
+
+      for {a, b} <- Enum.zip(Enum.concat(footing.a), Enum.concat(footing.b)) do
+        assert norm(sub(a, CardRelationings.native_point(b, "B"))) < 1.0e-9
+      end
+    end
+
+    assert ordinary.frame.floor == [3, 0, -2]
+
+    for successor <- [ordinary, actual] do
+      [floor, closing, opening, next] = successor.offices
+      assert floor.a.center == successor.frame.floor
+      assert closing.a.center == opening.a.center
+      assert closing.a.normal == [0, -1, 0]
+      assert opening.a.normal == [0, 1, 0]
+      assert norm(sub(closing.b.normal, Enum.map(opening.b.normal, &(-&1)))) < 1.0e-9
+      assert closing.a.corners == Enum.reverse(opening.a.corners)
+      assert next.a.center == successor.frame.approaching_ceiling
+    end
 
     assert actual.computational_framing == %{
              "standing" => "acquired",
@@ -177,6 +209,8 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
 
     assert AtRestSuccessor.read(s.whole, "other").frame.completed == []
     assert AtRestSuccessor.read(s.whole, "other").computational_framing == %{}
+    assert AtRestSuccessor.read(s.whole, "other").recorded_landing == nil
+    assert AtRestSuccessor.read(s.whole, "other").next_footings == []
 
     assert turn(s.whole)["reciprocalSuccession"]["tailLink"] ==
              turn(s.ordinary)["reciprocalSuccession"]["tailLink"]
@@ -367,14 +401,56 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
       })
     end
 
-    {:ok, opened, _} = call.(moved, "begin", nil)
+    {:ok, opened, %{closure: initial}} = call.(moved, "begin", nil)
     assert {:error, _} = call.(opened, "arrange", "other")
+
+    assert {:error, _} =
+             AtRestOnOn.closure(opened, 1, s.third, "other", %{
+               "token" => opened.token,
+               "action" => "fit",
+               "value" => "first"
+             })
+
+    assert {:error, _} =
+             AtRestOnOn.closure(opened, 1, s.third, "test", %{
+               "token" => moved.token,
+               "action" => "fit",
+               "value" => "first"
+             })
+
+    piece = initial.receiving_boundary.support.machine_piece
+    assert piece.appointment == "Constitutioning Human Machine Piece"
+    assert piece.binding == initial.held
+    assert piece.binding.file["revision"] == "synthetic-file-revision"
+    assert piece.holding == "test"
+    assert piece.ribbon_cap != []
+    assert piece.prepared_receiver != []
+    assert piece.projection
+    assert piece.signed_loaded_purchase == nil
+    assert piece.installed_screen == nil
+    assert piece.mounted_ray_light_width == nil
 
     for relation <- ~w(within alongside), which <- ~w(first second) do
       {:ok, chosen, _} = call.(opened, "arrange", relation)
       {:ok, fitted, %{closure: out}} = call.(chosen, "fit", which)
       seq = out.sequence
       assert seq.arrangement == relation
+      assert seq.held == initial.held
+      assert seq.framing.footings.extent == %{footing: 3, framing: 6, alternatives: [3, 12]}
+      assert seq.framing.next_footing.address == seq.incoming.address
+      assert seq.framing.next_footing.receipt == nil
+      assert seq.pocketing.standing == initial.held.pocket
+
+      case relation do
+        "within" ->
+          assert seq.pocketing.parent == seq.pocketing.standing
+          assert seq.pocketing.approaching == nil
+
+        "alongside" ->
+          assert seq.pocketing.parent == nil
+          refute seq.pocketing.approaching == seq.pocketing.standing
+      end
+
       refute seq.standing.address == seq.incoming.address
       assert seq.trial_neighbour.translation_clear == (relation == "alongside")
       assert Enum.all?(seq.sweep.bore_margins, &(&1 > 0))

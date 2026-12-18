@@ -171,6 +171,9 @@ try {
     await press(horn("own"))
     await hornStatus.filter({hasText:"Own Tuple Ship · ZERO,ZERO"}).waitFor()
     assert.equal((await hornState()).ribbon,null)
+    await press(horn("re-sound"))
+    await hornStatus.filter({hasText:"current View A Cross LOCK and signed pending Return"}).waitFor()
+    assert.equal((await hornState()).pending_return,undefined)
     const readings = []
     for (const hand of [-1,1]) {
       await press(horn(String(hand)))

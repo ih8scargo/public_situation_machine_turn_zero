@@ -3,9 +3,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStorybooking,
     FurnishingSurface,
+    HornTunneling,
     ReciprocalWedging,
     ResoundingReadiness,
-    ResponsiveApproach
+    ResponsiveApproach,
+    TheatreMotor
   }
 
   def own(
@@ -46,6 +48,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
   end
 
   def own(_, _, _, _), do: nil
+
+  def pending_return(
+        %{phase: "prepared", chart: "A", term: term, turn: turn, pocket: pocket, address: address} =
+          story,
+        %{
+          token: lock,
+          pending_buttoning: %{"frame" => _, "pending" => _, "election" => _, "pin" => _},
+          prepared:
+            %{
+              draft_revision: term,
+              preceding: turn,
+              pocket: pocket,
+              address: address,
+              documented_source: %{"descriptor" => %{"id" => id, "revision" => revision}} = file
+            } = prepared
+        } = restep,
+        lock,
+        cards
+      )
+      when is_binary(lock) and is_binary(id) and is_binary(revision) do
+    rule = TheatreMotor.stationary_rule(cards)
+
+    {:ok,
+     %{
+       file: file["descriptor"],
+       term: term,
+       turn: turn,
+       pocket: pocket,
+       address: address,
+       road: story.road,
+       head: prepared.head,
+       tail: prepared.tail,
+       cupping: own(story, restep, lock, cards),
+       direction: "Sail Cloth FROM BEHIND standing TOWARD",
+       horn: HornTunneling.read(cards, "A")["staged"],
+       lanterning:
+         rule && Map.take(rule, ~w(bugs branch if then status result entry materialCourse)),
+       released: false,
+       out_reading: nil
+     }}
+  end
+
+  def pending_return(_, _, _, _),
+    do: {:error, "Recover View A and the current signed Cross LOCK, File and elected Pocketing."}
 
   # Each offering Human permits the finite result only in this receiving
   # frame, from this pose. No private pose or LOCK enters the derivative.

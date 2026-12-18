@@ -210,12 +210,19 @@ export class RecursiveRegarding {
     }
     for (const {opening, outside} of fit.interfaces)
       this.group.add(stroke(opening, color.four, outlined), stroke(outside, color.outer, outlined))
-    for (const [key, carrier] of Object.entries(fit.carriers)) {
-      if (selected && key !== selected && this.closure.sequence) continue
-      const ink = key === selected ? color.active : color.blocked
-      for (const section of carrier.section) this.group.add(stroke(section, ink, outlined))
-      const [near, far] = carrier.section
+    const sequence = this.closure.sequence
+    const fitted = sequence ? [
+      [sequence.trial_neighbour.poses.standing.a, color.outer],
+      [sequence.trial_neighbour.poses.incoming.a, color.active]
+    ] : Object.entries(fit.carriers).map(([key, carrier]) =>
+      [carrier.section, key === selected ? color.active : color.blocked])
+    for (const [[near, far], ink] of fitted) {
+      this.group.add(stroke(near, ink, outlined), stroke(far, ink, outlined))
       for (let i = 0; i < near.length; i++) this.group.add(stroke([near[i], far[i]], ink))
+    }
+    if (sequence) {
+      const {line} = sequence.framing.cob
+      this.group.add(stroke(line.a, color.six, comparison))
     }
     this.group.add(stroke([light.light_origin, light.a], color.six, comparison),
       marker(light.a, color.six, .02), marker(fit.a, color.four, .015))
@@ -246,15 +253,26 @@ export class RecursiveRegarding {
   }
 
   drawSuccessor() {
-    const {successor, volumes} = this.source
-    const office = successor.offices.find(office => office.key === this.framingOffice)
-    const [[left,,near],[right,,far]] = volumes.six
-    const boundary = (height, ink) => stroke([[left,height,near],[right,height,near],
-      [right,height,far],[left,height,far]], ink, outlined)
-    this.group.add(boundary(successor.ceiling.a[1], this.ceiling ? color.active : color.outer),
-      boundary(successor.frame.floor[1], color.six))
-    if (this.flooring) this.group.add(boundary(successor.opening.next_approaching_ceiling[1], color.six))
-    if (office) this.group.add(stroke(office[this.side.toLowerCase()].corners, color.active, outlined))
+    const {successor} = this.source
+    const [floor, closure, opening, nextCeiling] = successor.offices
+    const chart = this.side.toLowerCase()
+    const office = successor.offices.find(item => item.key === this.framingOffice)
+    this.group.add(stroke(floor[chart].corners, color.six, outlined),
+      stroke(closure[chart].corners, this.ceiling ? color.active : color.outer, outlined))
+    if (successor.recorded_landing) {
+      for (const [index, point] of floor[chart].corners.entries()) {
+        const ceiling = closure[chart].corners.at(-1 - index)
+        this.group.add(stroke([point, ceiling], color.six, comparison))
+      }
+      this.group.add(marker(floor[chart].center, color.active, .06))
+      for (const footing of successor.next_footings) {
+        for (const face of footing[chart]) this.group.add(stroke(face, color.four, outlined))
+      }
+    }
+    if (this.flooring)
+      this.group.add(stroke(opening[chart].corners, color.six, {closed: true, dashed: true}),
+        stroke(nextCeiling[chart].corners, color.six, outlined))
+    if (office) this.group.add(stroke(office[chart].corners, color.active, outlined))
     if (this.ceilingProspect) {
       const section = this.ceilingProspect.section
       this.group.add(stroke(this.side === "A" ? section.path : section.path_b, color.four, comparison))
@@ -323,6 +341,7 @@ export class RecursiveRegarding {
         offices: successor.offices, electedOffice: this.framingOffice, prospect: this.ceilingProspect,
         ceiling: {...successor.ceiling, prepared: this.ceiling},
         opening: {...successor.opening, prepared: this.flooring}, acquired: successor.acquired,
+        landinging: successor.recorded_landing, nextFootings: successor.next_footings,
         localOut: successor.local_out, localUp: successor.local_up,
         preparedCount: this.electedPockets.size,
         pockets: successor.pockets.map(pocket => ({...pocket, elected: this.electedPockets.has(pocket.key)})),

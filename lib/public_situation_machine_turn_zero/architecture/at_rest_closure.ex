@@ -8,12 +8,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     AtRestStorybooking,
     CardRelationings,
     CardThreshold,
+    CommonPittoning,
     Computatorium,
     FootingPassage,
     InauguralComingAboard,
     ProjectioningManifold,
     ResponsiveApproach,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
@@ -42,13 +44,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       encompassing = AtRestEncompassing.read(cards, election)
       pockets = InauguralComingAboard.pockets(receipt["door"])
       adjacent = Enum.find(pockets, &(&1["key"] != pocket["key"]))
+      cob = AtRestStorybooking.cob(cards, election.regarding_side)
+      held = Map.take(election.subject, [:source, :revision, :file, :pocket, :address, :turn])
 
       {:ok,
        %{
          fit: fit,
          following: AtRestStorybooking.following(cards, election.regarding_side),
-         held_cob: held_cob(cards, election.regarding_side),
-         held: Map.take(election.subject, [:source, :revision, :pocket, :address, :turn]),
+         held_cob: held_cob(cob),
+         held: held,
+         framing: %{offices: successor.offices, landinging: successor.recorded_landing},
+         footing_framing: %{extent: footings.extent, signed_intervals: footings.signed_intervals},
          from_here: election.instrument.from_here,
          six: election.instrument.six,
          origin_station: election.approach.bar_scan,
@@ -68,7 +74,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
          head_turn: 0,
          preceding: preceding(TheatreStanding.current_turn(cards)),
          receiving_boundary:
-           receiving_boundary(receipt["door"], pocket, successor, fit, election.instrument.light),
+           receiving_boundary(
+             receipt["door"],
+             pocket,
+             successor,
+             fit,
+             election.instrument.light,
+             machine_piece(holding, held, election, encompassing, cob)
+           ),
          approach: light_approach(fit, pocket, election.instrument),
          opening: successor.opening,
          ceiling: successor.ceiling,
@@ -176,7 +189,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
   def operate(_state, %{"action" => "entry"}),
     do:
       {:error,
-       "Successor entry remains held at the outer-stock mount. Same-Door support and forward Light require qualification before a separately issued RE-STEP."}
+       "Successor entry remains held. The appointed Machine Piece needs a signed, loaded Needle–Collar–receiver relation in this File, TERM and TURN, with installed Screen and forward Ray/Light WIDTH."}
 
   def operate(%{reclasp: true}, %{"action" => action})
       when action in ["hold", "shift", "reclasp"],
@@ -198,10 +211,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     end)
   end
 
-  defp held_cob(cards, side) do
-    if cob = AtRestStorybooking.cob(cards, side) do
-      Map.take(cob, [:turn, :opening, :pin, :head, :tail, :phase, :yt_toward_yt, :seventh])
-    end
+  defp held_cob(nil), do: nil
+
+  defp held_cob(cob),
+    do: Map.take(cob, [:turn, :opening, :pin, :head, :tail, :phase, :yt_toward_yt, :seventh])
+
+  defp machine_piece(holding, held, election, encompassing, retained_cob) do
+    subject = election.subject
+    piece = TraversalingPurchase.medium()["machinePiece"]
+    point = &CardRelationings.point(&1, election.regarding_side)
+
+    %{
+      appointment: "Constitutioning Human Machine Piece",
+      source: piece["id"],
+      holding: holding,
+      binding: held,
+      chart: election.regarding_side,
+      fittings:
+        piece["fittings"]
+        |> Map.take(~w(sail needle collar human-bearing main-projection))
+        |> Map.new(fn {name, lines} ->
+          {name, Enum.map(lines, &Enum.map(&1, point))}
+        end),
+      ribbon_cap: Enum.map(subject.section, point),
+      prepared_receiver: Enum.map(subject.receiver["corners"] || [], point),
+      projection:
+        if(held.source["roadRegistration"] == encompassing.road["registration"],
+          do: encompassing.projection
+        ),
+      retained_common_pittoning:
+        if(retained_cob,
+          do: %{
+            turn: retained_cob.turn,
+            intersection: CommonPittoning.read(retained_cob.reference, retained_cob.seventh)
+          }
+        ),
+      signed_loaded_purchase: nil,
+      installed_screen: nil,
+      mounted_ray_light_width: nil
+    }
   end
 
   defp preceding(nil), do: nil
@@ -230,8 +278,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     [pocket, adjacent] = state.pocket_pair
     sweep = sweep(incoming, state.fit)
 
+    neighbour =
+      FootingPassage.neighbour(
+        arrangement,
+        standing,
+        incoming,
+        state.fit,
+        sweep.travel,
+        pocket,
+        adjacent
+      )
+
     %{
       arrangement: arrangement,
+      pocketing: %{
+        standing: neighbour.standing_pocket,
+        approaching: neighbour.incoming_pocket,
+        parent: neighbour.parent
+      },
+      framing: %{
+        footings: state.footing_framing,
+        cob: %{line: state.encompassing.relations.receiving, centered_six: state.six},
+        larger: state.framing,
+        next_footing: %{
+          address: incoming.address,
+          sections: neighbour.poses.incoming,
+          receipt: nil
+        }
+      },
       cob: %{
         from: state.held.turn,
         retained: state.held_cob,
@@ -267,16 +341,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         direction: "UP FROM DOWN UNDER FROM HERE · THROUGHBY Projectioning TOWARD HERE"
       },
       sweep: sweep,
-      trial_neighbour:
-        FootingPassage.neighbour(
-          arrangement,
-          standing,
-          incoming,
-          state.fit,
-          sweep.travel,
-          pocket,
-          adjacent
-        ),
+      trial_neighbour: neighbour,
       occupied_preceding: state.fit.interference,
       installed_support: nil,
       same_door_qualified: false,
@@ -354,7 +419,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         )
     }
 
-  defp receiving_boundary(door, pocket, successor, fit, light) do
+  defp receiving_boundary(door, pocket, successor, fit, light, piece) do
     survey = ResponsiveApproach.rooming(door)
     [_, %{opening: mouth}, _] = fit.interfaces
     [floor_a, ceiling_a] = fit.normals.a
@@ -383,7 +448,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
           residual: mouth |> Enum.zip_with(returned, &norm(sub(&1, &2))) |> Enum.max()
         }
       },
-      support: %{stock: fit.nearest_stock, installed: fit.mounted, receipt: fit.receipt},
+      support: %{
+        machine_piece: piece,
+        stock: fit.nearest_stock,
+        installed: fit.mounted,
+        receipt: fit.receipt
+      },
       light: %{
         source: light.source,
         origin: light.origin,
@@ -395,42 +465,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
 
   defp fit(successor, footings, pocket) do
     %{floor: floor, ceiling: boundary} = successor.frame
-    up = unit(sub(boundary, floor))
-    [pocket_xt | _] = pocket["basis"]
-    xt = unit(sub(pocket_xt, scale(up, dot(pocket_xt, up))))
-    basis = [up, xt, cross(up, xt)]
+    {basis, signed_carriers} = AtRestSuccessor.inlet(successor.frame, footings.footings, pocket)
+    [up | _] = basis
     place = &CardThreshold.resolve(&1, boundary, basis)
     [u, v] = pocket["halfSpans"]
     [first | _] = footings.footings
     stock = first.trial.thickness
 
     carriers =
-      footings.footings
-      |> Enum.zip(@footings)
-      |> Map.new(fn {foot, key} ->
-        vertices =
-          Enum.map(foot.trial.entry_sections, fn section ->
-            Enum.map(section.corners, &sub(&1, foot.trial.entrance))
-          end)
-
-        flat = Enum.concat(vertices)
+      Map.new(Enum.zip(@footings, signed_carriers), fn {key, carrier} ->
+        flat = Enum.concat(carrier.vertices)
         margins = for {span, axis} <- [{u, 1}, {v, 2}], do: span - max_abs(flat, axis, 0)
 
         {key,
-         %{
-           address: foot.id,
-           source: foot.trial.id <> ":segment-0",
-           interval: Enum.map(foot.trial.entry_sections, & &1.address),
-           section: Enum.map(vertices, &Enum.map(&1, place)),
-           margins: margins,
-           centered_clear: Enum.all?(margins, &(&1 > @epsilon))
-         }}
+         carrier
+         |> Map.drop([:vertices])
+         |> Map.merge(%{margins: margins, centered_clear: Enum.all?(margins, &(&1 > @epsilon))})}
       end)
 
-    first_vertices =
-      Enum.flat_map(first.trial.entry_sections, fn section ->
-        Enum.map(section.corners, &sub(&1, first.trial.entrance))
-      end)
+    first_vertices = signed_carriers |> hd() |> Map.fetch!(:vertices) |> Enum.concat()
 
     interfaces =
       for w <- [-stock, 0, stock] do

@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     ClaspedSections,
     ClosingFraming,
     Computatorium,
+    ConjointDiorama,
     FurnishingSurface,
     HeadTailRegistration,
     RibbonSection,
@@ -97,7 +98,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
            read(prospective, sources, holding) do
       {:ok,
        %{
-         target: List.last(ClosingFraming.offices()),
+         target: cards |> ConjointDiorama.framing("A") |> ClosingFraming.current() |> List.last(),
          occasion: occasion,
          revision: revision,
          turn: turn,
