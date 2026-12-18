@@ -738,3 +738,7 @@ The existing recipient-local addressed Frame distinguishes informational offers,
 ### Gobbs · STEADY PLUS STEADY, Return Line and SEVENTH · Interim Receiving
 
 The two OVER ACROSS offices and the native Return Line inquiry carry from independent B Standing. [Interim Return](gobbs-return-line-seventh-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-seventh-interim/return.json)
+
+### Gobbs · STEADY PLUS STEADY, Return Line and SEVENTH · Final Return
+
+The native Medium Case, owner-local Table and recipient-owned reciprocal Regard were qualified at their own phases. The authored Road Return Line and visited SEVENTH have exact witnesses. The mounted Return Line binding remains held. [Final Return](gobbs-return-line-seventh-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-seventh-final/return.json)

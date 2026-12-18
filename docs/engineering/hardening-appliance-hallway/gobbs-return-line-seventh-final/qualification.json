@@ -1,0 +1,329 @@
+{
+  "nativeExecutable": "7d4fea3667892860f54c802d18dea7133b83a4c1",
+  "servedTree": "517f16d5e6e2453aed31c2cd84078fe965f5ad13",
+  "focusedExUnit": 45,
+  "native": {
+    "registeredMedium": [
+      "MEDIUM CASE",
+      "MEDIUM SHOE",
+      "STEADY PLUS STEADY"
+    ],
+    "dimensionalParity": {
+      "monitorStock": {
+        "a": [
+          2.4000000000000004,
+          1.7999999999999998
+        ],
+        "b": [
+          2.4000000000000004,
+          1.7999999999999998
+        ],
+        "inverse": 3.1401849173675503e-16
+      },
+      "glassNear": {
+        "a": [
+          1.5999999999999996,
+          1.2999999999999998
+        ],
+        "b": [
+          1.5999999999999996,
+          1.2999999999999998
+        ],
+        "inverse": 2.220446049250313e-16
+      },
+      "glassFar": {
+        "a": [
+          1.5999999999999996,
+          1.2999999999999998
+        ],
+        "b": [
+          1.5999999999999996,
+          1.2999999999999998
+        ],
+        "inverse": 0.0
+      },
+      "ninthFlat": {
+        "a": [
+          1.6999999999999997,
+          0.7400000000000002
+        ],
+        "b": [
+          1.7000000000000002,
+          0.7400000000000002
+        ],
+        "inverse": 4.440892098500626e-16
+      },
+      "ninthNear": {
+        "a": [
+          1.6999999999999997,
+          0.7400000000000002
+        ],
+        "b": [
+          1.7000000000000002,
+          0.7400000000000002
+        ],
+        "inverse": 4.440892098500626e-16
+      },
+      "ninthFar": {
+        "a": [
+          1.6999999999999997,
+          0.7400000000000002
+        ],
+        "b": [
+          1.7000000000000002,
+          0.7400000000000002
+        ],
+        "inverse": 4.577566798522237e-16
+      },
+      "widerPrepared": {
+        "a": [
+          3.6084905660377347,
+          1.3275000000000006
+        ],
+        "b": [
+          3.6084905660377347,
+          1.3275000000000006
+        ],
+        "inverse": 0.0
+      },
+      "reliableHere": {
+        "a": [
+          4.0,
+          4.0
+        ],
+        "b": [
+          4.0,
+          4.0
+        ],
+        "inverse": 0.0
+      }
+    },
+    "seatedBChartReference": {
+      "eye": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "hips": {
+        "left": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ],
+        "right": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ]
+      },
+      "sacral": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    },
+    "bothOwnerFramesDistinct": true,
+    "sameLocalReferenceNumbers": true,
+    "preparedAtRest": {
+      "turn": 0,
+      "ownRoomingFrames": true,
+      "bothLackSavedOneTwo": true,
+      "bothLackReceipt": true,
+      "noOwnerLocalOpeningWithoutSavedSource": true,
+      "noMaterialLockWithoutAuthoredFile": true,
+      "exactStanding": true
+    },
+    "inheritedReturn": {
+      "id": "cob-return-from-N18",
+      "status": "waypoint_trial",
+      "inherited": [
+        "n-ground-return",
+        "machine-from-n",
+        "u-projection-return"
+      ]
+    },
+    "physicalReturnTrial": {
+      "status": "blocked_missing_correspondence",
+      "intersection": "not_computable",
+      "current_return_line": "unappointed",
+      "physical_transform": null,
+      "current_frame": "exploration-six-v1",
+      "inherited_frame": "steeling-xy-v1",
+      "occupied_wedge": null,
+      "previous_acquisition": "not_attested"
+    }
+  },
+  "ownerLocalHere": {
+    "profiles": [
+      {
+        "input": "pointer",
+        "turn": 0,
+        "developed": 3.592112571238583,
+        "closureGap": 3.318600685547896,
+        "table": {
+          "depth": 0.040000000000000036,
+          "area": 6.703615608989393,
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "hereToTwoAlignment": 0
+        },
+        "maximumInverseResidual": 2.220446049250313e-16,
+        "exactReturn": true,
+        "reloaded": true,
+        "materialReceipt": null,
+        "newOccupancy": 0,
+        "publicFile": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "addressCount": 25,
+        "returnLine": {
+          "beginIndex": 18,
+          "count": 7,
+          "inscription": "MACHINE"
+        },
+        "seventhPhases": [
+          {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          }
+        ]
+      },
+      {
+        "input": "touch",
+        "turn": 0,
+        "developed": 3.592112571238583,
+        "closureGap": 3.318600685547896,
+        "table": {
+          "depth": 0.040000000000000036,
+          "area": 6.703615608989393,
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "hereToTwoAlignment": 0
+        },
+        "maximumInverseResidual": 2.220446049250313e-16,
+        "exactReturn": true,
+        "reloaded": true,
+        "materialReceipt": null,
+        "newOccupancy": 0,
+        "publicFile": {
+          "id": "garden-log",
+          "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+        },
+        "addressCount": 25,
+        "returnLine": {
+          "beginIndex": 18,
+          "count": 7,
+          "inscription": "MACHINE"
+        },
+        "seventhPhases": [
+          {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          }
+        ]
+      }
+    ],
+    "refusals": [
+      "foreign token",
+      "foreign local reference",
+      "foreign Holding",
+      "unknown chart",
+      "swapped receiver corner order",
+      "stale receiver",
+      "returned token",
+      "replaced File draft"
+    ]
+  },
+  "reciprocal": {
+    "ownerChecks": [
+      {
+        "owner": "B",
+        "turn": 0,
+        "returned": true
+      },
+      {
+        "owner": "A",
+        "turn": 0,
+        "returned": true
+      }
+    ],
+    "distinctTerms": true,
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "visitingSeventh": {
+    "a": {
+      "inverse": 5.438959822042073e-16,
+      "phase": "visiting",
+      "sourceTurn": 1,
+      "retainedFraction": 0,
+      "authoredShapeCarried": true,
+      "ownEyeAndLight": true,
+      "exactStanding": true,
+      "ownerLocalPocket": "rooming:pretend/01/pocketing/02",
+      "recipientIssueIsDifferent": true
+    },
+    "b": {
+      "inverse": 5.438959822042073e-16,
+      "phase": "visiting",
+      "sourceTurn": 1,
+      "retainedFraction": 0,
+      "authoredShapeCarried": true,
+      "ownEyeAndLight": true,
+      "exactStanding": true,
+      "ownerLocalPocket": "rooming:pretend/01/pocketing/02",
+      "recipientIssueIsDifferent": true
+    },
+    "distinctTerms": true,
+    "foreignReceiptVisitRefused": true
+  }
+}
