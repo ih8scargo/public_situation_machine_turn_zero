@@ -1,0 +1,2732 @@
+{
+  "authority": "6608e4b8e6799760b067c912d525b84559ef5e29",
+  "executable": "c9c3ca091d17077f67c9f4708b7c01034c9d0209",
+  "standing": "AT REST YELLOW. Human Furnishing suspended.",
+  "historical_weather": {
+    "antique_hallway": "290a196eb4d859ec8d5707d6b8cc80d26c575ec3",
+    "continuity_lab": "12cd2d6b2ab8bfbd653ed41ae4d7b5d3a6ccf5d4",
+    "older_turn_sequence": "c0c3a47e7228aeaf1eba39abd2783dffa13aabf9",
+    "display_registry": "lib/portal_esm/situational_staging/situation_shape_display.ex",
+    "family_table": "priv/geometry/situation_families.csv",
+    "patterns_source": "priv/geometry/canonical_geometry_patterns.csv",
+    "named": {
+      "stable_wobble": {
+        "display_id": "shape_stable_wobble_wobbling",
+        "historical_family": {
+          "shape_id": "shape_stable_wobble",
+          "default_family_hint": "stable_wobble",
+          "balance_class": "centered",
+          "intensity_class": "low",
+          "wobble_class": "stable_wobble",
+          "drift_bias": "neutral",
+          "notes": "Diagnostic baseline. The situation is moving lightly enough to be measured."
+        },
+        "sequence_examples": [
+          {
+            "example_id": "example_stable_wobble_01",
+            "family": "stable_wobble",
+            "sequence_position": "1",
+            "sequence_length": "3",
+            "shape_id": "shape_stable_wobble",
+            "xt_pull": 50,
+            "yt_pull": 54,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "onset",
+            "notes": "Slight right pull entering stable window; near-centered",
+            "signed_xt_minus_yt": -4
+          },
+          {
+            "example_id": "example_stable_wobble_01",
+            "family": "stable_wobble",
+            "sequence_position": "2",
+            "sequence_length": "3",
+            "shape_id": "shape_stable_wobble",
+            "xt_pull": 52,
+            "yt_pull": 52,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "core",
+            "notes": "Canonical centered pull; low delta; continuity holding",
+            "signed_xt_minus_yt": 0
+          },
+          {
+            "example_id": "example_stable_wobble_01",
+            "family": "stable_wobble",
+            "sequence_position": "3",
+            "sequence_length": "3",
+            "shape_id": "shape_stable_wobble",
+            "xt_pull": 53,
+            "yt_pull": 51,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "resolution",
+            "notes": "Minor left drift within stable range; window closes cleanly",
+            "signed_xt_minus_yt": 2
+          }
+        ]
+      },
+      "wobble_wobble": {
+        "display_id": "shape_free_wobble_wobbling",
+        "historical_family": {
+          "shape_id": "shape_wobble_wobble",
+          "default_family_hint": "wobble_wobble",
+          "balance_class": "centered",
+          "intensity_class": "medium",
+          "wobble_class": "wobble_wobble",
+          "drift_bias": "alternating",
+          "notes": "Attention is brought to bear. The learner becomes aware that the situation is moving."
+        },
+        "sequence_examples": [
+          {
+            "example_id": "example_wobble_wobble_01",
+            "family": "wobble_wobble",
+            "sequence_position": "1",
+            "sequence_length": "4",
+            "shape_id": "shape_wobble_wobble",
+            "xt_pull": 62,
+            "yt_pull": 62,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "onset",
+            "notes": "Symmetric elevated pull; oscillation not yet declared but tension rising",
+            "signed_xt_minus_yt": 0
+          },
+          {
+            "example_id": "example_wobble_wobble_01",
+            "family": "wobble_wobble",
+            "sequence_position": "2",
+            "sequence_length": "4",
+            "shape_id": "shape_wobble_wobble",
+            "xt_pull": 68,
+            "yt_pull": 56,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "core",
+            "notes": "First left lean at moderate amplitude; alternation declared",
+            "signed_xt_minus_yt": 12
+          },
+          {
+            "example_id": "example_wobble_wobble_01",
+            "family": "wobble_wobble",
+            "sequence_position": "3",
+            "sequence_length": "4",
+            "shape_id": "shape_wobble_wobble",
+            "xt_pull": 56,
+            "yt_pull": 68,
+            "expected_traversal_lean": "lean_yt",
+            "turn_role": "core",
+            "notes": "Matched reversal; oscillation established at consistent amplitude",
+            "signed_xt_minus_yt": -12
+          },
+          {
+            "example_id": "example_wobble_wobble_01",
+            "family": "wobble_wobble",
+            "sequence_position": "4",
+            "sequence_length": "4",
+            "shape_id": "shape_wobble_wobble",
+            "xt_pull": 72,
+            "yt_pull": 54,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "transition",
+            "notes": "Amplitude beginning to widen; oscillation persisting into expansion",
+            "signed_xt_minus_yt": 18
+          }
+        ]
+      },
+      "directional_escalation": {
+        "display_id": "shape_directionally_escalationing_excursioning",
+        "historical_family": {
+          "shape_id": "shape_directional_escalation",
+          "default_family_hint": "directional_escalation",
+          "balance_class": "skewed",
+          "intensity_class": "high",
+          "wobble_class": "wobble_wobble",
+          "drift_bias": "directional",
+          "notes": "One side of the traversal begins to overweight the other."
+        },
+        "sequence_examples": [
+          {
+            "example_id": "example_directional_escalation_01",
+            "family": "directional_escalation",
+            "sequence_position": "1",
+            "sequence_length": "4",
+            "shape_id": "shape_stable_wobble",
+            "xt_pull": 54,
+            "yt_pull": 52,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "onset",
+            "notes": "Near-center entry using stable posture; escalation not yet declared",
+            "signed_xt_minus_yt": 2
+          },
+          {
+            "example_id": "example_directional_escalation_01",
+            "family": "directional_escalation",
+            "sequence_position": "2",
+            "sequence_length": "4",
+            "shape_id": "shape_directional_escalation",
+            "xt_pull": 64,
+            "yt_pull": 44,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "core",
+            "notes": "Left side beginning to dominate; asymmetry gap opening",
+            "signed_xt_minus_yt": 20
+          },
+          {
+            "example_id": "example_directional_escalation_01",
+            "family": "directional_escalation",
+            "sequence_position": "3",
+            "sequence_length": "4",
+            "shape_id": "shape_directional_escalation",
+            "xt_pull": 74,
+            "yt_pull": 36,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "core",
+            "notes": "Continued left escalation; right recalibration capacity narrowing",
+            "signed_xt_minus_yt": 38
+          },
+          {
+            "example_id": "example_directional_escalation_01",
+            "family": "directional_escalation",
+            "sequence_position": "4",
+            "sequence_length": "4",
+            "shape_id": "shape_directional_escalation",
+            "xt_pull": 80,
+            "yt_pull": 30,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "transition",
+            "notes": "Peak directional load; asymmetry at authored canonical high",
+            "signed_xt_minus_yt": 50
+          }
+        ]
+      },
+      "repair_rebalancing": {
+        "display_id": "shape_repairing_rebalancing_through_recursioning_directioning_able_escalationing_excursioning",
+        "historical_family": {
+          "shape_id": "shape_repair_rebalancing",
+          "default_family_hint": "repair_rebalancing",
+          "balance_class": "centered",
+          "intensity_class": "medium",
+          "wobble_class": "wobble_wobble",
+          "drift_bias": "recovering",
+          "notes": "The learner recruits support, perspective, or adjustment to rebalance the traversal."
+        },
+        "sequence_examples": [
+          {
+            "example_id": "example_repair_rebalancing_01",
+            "family": "repair_rebalancing",
+            "sequence_position": "1",
+            "sequence_length": "4",
+            "shape_id": "shape_directional_escalation",
+            "xt_pull": 76,
+            "yt_pull": 34,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "onset",
+            "notes": "High left skew entering repair window from escalated state",
+            "signed_xt_minus_yt": 42
+          },
+          {
+            "example_id": "example_repair_rebalancing_01",
+            "family": "repair_rebalancing",
+            "sequence_position": "2",
+            "sequence_length": "4",
+            "shape_id": "shape_repair_rebalancing",
+            "xt_pull": 64,
+            "yt_pull": 46,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "transition",
+            "notes": "Left pull reducing; rebalancing motion visible",
+            "signed_xt_minus_yt": 18
+          },
+          {
+            "example_id": "example_repair_rebalancing_01",
+            "family": "repair_rebalancing",
+            "sequence_position": "3",
+            "sequence_length": "4",
+            "shape_id": "shape_repair_rebalancing",
+            "xt_pull": 57,
+            "yt_pull": 53,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "core",
+            "notes": "Near-centered pull; rebalancing carrying forward",
+            "signed_xt_minus_yt": 4
+          },
+          {
+            "example_id": "example_repair_rebalancing_01",
+            "family": "repair_rebalancing",
+            "sequence_position": "4",
+            "sequence_length": "4",
+            "shape_id": "shape_repair_rebalancing",
+            "xt_pull": 54,
+            "yt_pull": 56,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "resolution",
+            "notes": "Centered resolution; rebalancing sustained through window",
+            "signed_xt_minus_yt": -2
+          }
+        ]
+      },
+      "regulated_wobble": {
+        "display_id": "shape_regulationing_wobble_wobbling",
+        "historical_family": {
+          "shape_id": "shape_regulated_wobble",
+          "default_family_hint": "regulated_wobble",
+          "balance_class": "centered",
+          "intensity_class": "high",
+          "wobble_class": "stable_wobble",
+          "drift_bias": "regulated",
+          "notes": "XT and YT are successfully balanced so output can be sustained."
+        },
+        "sequence_examples": [
+          {
+            "example_id": "example_regulated_wobble_01",
+            "family": "regulated_wobble",
+            "sequence_position": "1",
+            "sequence_length": "4",
+            "shape_id": "shape_regulated_wobble",
+            "xt_pull": 62,
+            "yt_pull": 60,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "onset",
+            "notes": "Balanced entry; both sides slightly elevated; regulation window beginning",
+            "signed_xt_minus_yt": 2
+          },
+          {
+            "example_id": "example_regulated_wobble_01",
+            "family": "regulated_wobble",
+            "sequence_position": "2",
+            "sequence_length": "4",
+            "shape_id": "shape_regulated_wobble",
+            "xt_pull": 67,
+            "yt_pull": 55,
+            "expected_traversal_lean": "lean_xt",
+            "turn_role": "core",
+            "notes": "Moderate left lean; bounded oscillation active",
+            "signed_xt_minus_yt": 12
+          },
+          {
+            "example_id": "example_regulated_wobble_01",
+            "family": "regulated_wobble",
+            "sequence_position": "3",
+            "sequence_length": "4",
+            "shape_id": "shape_regulated_wobble",
+            "xt_pull": 57,
+            "yt_pull": 66,
+            "expected_traversal_lean": "lean_yt",
+            "turn_role": "core",
+            "notes": "Reversal within bounds; amplitude not widening",
+            "signed_xt_minus_yt": -9
+          },
+          {
+            "example_id": "example_regulated_wobble_01",
+            "family": "regulated_wobble",
+            "sequence_position": "4",
+            "sequence_length": "4",
+            "shape_id": "shape_regulated_wobble",
+            "xt_pull": 63,
+            "yt_pull": 59,
+            "expected_traversal_lean": "restep_steady",
+            "turn_role": "resolution",
+            "notes": "Pull returns near canonical center; regulation confirmed",
+            "signed_xt_minus_yt": 4
+          }
+        ]
+      }
+    },
+    "same_historical_fifth_shape_in_distinct_outcomes": {
+      "ribbon_repair_success_path": {
+        "path": "priv/geometry/situation_bobbin_core/ribbon_repair_success_path.csv",
+        "sequence": [
+          {
+            "ordinal": 1,
+            "shape": "shape_stable_wobble",
+            "lean": "restep_steady",
+            "observation": "Stable wobble is available for diagnosis."
+          },
+          {
+            "ordinal": 2,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_yt",
+            "observation": "Wobble-wobble appears under continuation pressure."
+          },
+          {
+            "ordinal": 3,
+            "shape": "shape_repair_rebalancing",
+            "lean": "lean_xt",
+            "observation": "Repair rebalancing becomes active."
+          },
+          {
+            "ordinal": 4,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_yt",
+            "observation": "Residual instability remains active."
+          },
+          {
+            "ordinal": 5,
+            "shape": "shape_repair_rebalancing",
+            "lean": "lean_xt",
+            "observation": "Repair rebalancing remains active."
+          },
+          {
+            "ordinal": 6,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble becomes active."
+          },
+          {
+            "ordinal": 7,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing restores bounded regulation."
+          },
+          {
+            "ordinal": 8,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 9,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 10,
+            "shape": "shape_stable_wobble",
+            "lean": "restep_steady",
+            "observation": "Stable wobble returns locally."
+          },
+          {
+            "ordinal": 11,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 12,
+            "shape": "shape_stable_wobble",
+            "lean": "restep_steady",
+            "observation": "Stable wobble remains present."
+          }
+        ]
+      },
+      "ribbon_false_recovery_path": {
+        "path": "priv/geometry/situation_bobbin_core/ribbon_false_recovery_path.csv",
+        "sequence": [
+          {
+            "ordinal": 1,
+            "shape": "shape_stable_wobble",
+            "lean": "restep_steady",
+            "observation": "Stable wobble is available for diagnosis."
+          },
+          {
+            "ordinal": 2,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble is active."
+          },
+          {
+            "ordinal": 3,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_yt",
+            "observation": "Wobble-wobble appears under continuation load."
+          },
+          {
+            "ordinal": 4,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing becomes active."
+          },
+          {
+            "ordinal": 5,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble reappears."
+          },
+          {
+            "ordinal": 6,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_xt",
+            "observation": "Wobble-wobble reappears under renewed continuation pressure."
+          },
+          {
+            "ordinal": 7,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing becomes active."
+          },
+          {
+            "ordinal": 8,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble is active."
+          },
+          {
+            "ordinal": 9,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_xt",
+            "observation": "Wobble-wobble reappears."
+          },
+          {
+            "ordinal": 10,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing becomes active."
+          },
+          {
+            "ordinal": 11,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble is active."
+          },
+          {
+            "ordinal": 12,
+            "shape": "shape_wobble_wobble",
+            "lean": "restep_steady",
+            "observation": "Wobble-wobble remains active."
+          }
+        ]
+      },
+      "ribbon_mastery_path": {
+        "path": "priv/geometry/situation_bobbin_core/ribbon_mastery_path.csv",
+        "sequence": [
+          {
+            "ordinal": 1,
+            "shape": "shape_stable_wobble",
+            "lean": "restep_steady",
+            "observation": "Stable wobble is available for diagnosis."
+          },
+          {
+            "ordinal": 2,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_xt",
+            "observation": "Wobble-wobble emerges under continuation demand."
+          },
+          {
+            "ordinal": 3,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing becomes active."
+          },
+          {
+            "ordinal": 4,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble becomes active."
+          },
+          {
+            "ordinal": 5,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_xt",
+            "observation": "Wobble-wobble reappears under renewed continuation pressure."
+          },
+          {
+            "ordinal": 6,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing remains active."
+          },
+          {
+            "ordinal": 7,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 8,
+            "shape": "shape_wobble_wobble",
+            "lean": "lean_xt",
+            "observation": "Localized instability reappears under continuation load."
+          },
+          {
+            "ordinal": 9,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 10,
+            "shape": "shape_repair_rebalancing",
+            "lean": "restep_steady",
+            "observation": "Repair rebalancing restores bounded regulation."
+          },
+          {
+            "ordinal": 11,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          },
+          {
+            "ordinal": 12,
+            "shape": "shape_regulated_wobble",
+            "lean": "lean_yt",
+            "observation": "Regulated wobble remains active."
+          }
+        ]
+      }
+    },
+    "older_turn_rows": 381,
+    "psm_wider_arc_binding": null,
+    "scope": "Historical reference labels and ordered readings only. No quantitative Gauge or receipt rules inherited."
+  },
+  "sounding": {
+    "office_scopes": {
+      "prepared": {
+        "bar": {
+          "source": "civic-registration.json#/registration/inscription/letters",
+          "pivot": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "opening": {
+            "address": [
+              18,
+              19
+            ],
+            "registered_boundary": 0.72,
+            "signed_open_faces": null
+          },
+          "mounting": null,
+          "extents": {
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "middle": {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "interval": [
+              0.48,
+              0.52
+            ],
+            "glyph": "U"
+          }
+        },
+        "twist": {
+          "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+          "degrees": 180,
+          "reciprocal": "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+          "applied": false,
+          "midpoint_comparisons": null,
+          "own_ship": "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+          "receiving_axis": null,
+          "recipient_source": "6167f51d339917d943bf7f4957f1006118cec5b9 · SECOND XT Correspondencing",
+          "signed_intermediate_handoff": null,
+          "supported_cup": null
+        },
+        "gauge": null,
+        "cloth": {
+          "disposition": "prepared comparison",
+          "native_through": {
+            "addresses": [
+              "/route/ribbon/15",
+              "/route/ribbon/16",
+              "/route/ribbon/17"
+            ],
+            "collarPlane": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": false,
+              "intersection": null,
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": null,
+              "signedIncidence": 0.0
+            },
+            "valve": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": true,
+              "intersection": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": 0.27,
+              "signedIncidence": 1.0
+            }
+          },
+          "seat_pan_margin": -0.1499999999999999,
+          "fitted_support": null
+        },
+        "received_comparisons": {
+          "appointment": "de4a4d40636e8bf4478c39caf2dc9df5699e4be4 · CR-043-C",
+          "five": {
+            "a": [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            "b": [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            "source": "NinthPerch.read/0#/optics/five_control/from",
+            "structural_table": [
+              6,
+              3,
+              -2
+            ]
+          },
+          "seventh": {
+            "a": [
+              6,
+              4.1,
+              -1
+            ],
+            "b": [
+              9.0,
+              4.02,
+              -3.6999999999999997
+            ],
+            "source": "9e2f7e4a9c45e0bd39c20de5a31bb16af4730793 · fitment-witness.json#/material/historicalUpper/pickup",
+            "historical_seam_fraction": 1.25
+          },
+          "five_comparison": {
+            "four": {
+              "signed": 0.5118978096702699,
+              "parameter": 0.5324316784804899,
+              "point": [
+                6.460660720424083,
+                3.922295864063446,
+                -1.1992396370679281
+              ],
+              "inside": false,
+              "uv": [
+                -0.020456860360012527,
+                0.4484872838416947
+              ]
+            },
+            "glass": {
+              "signed": -0.3742069548463747,
+              "parameter": 0.06680795125858445,
+              "point": [
+                6.057802343851267,
+                4.0777022109466134,
+                -1.025
+              ],
+              "inside": false,
+              "uv": [
+                2.4111264649070425,
+                1.790540162266626
+              ]
+            },
+            "directed_projection": null
+          },
+          "original_cup": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "mounting": null,
+          "historical_fitment": {
+            "source": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+            "stock": [
+              0.12,
+              0.02
+            ],
+            "comparison": "Unchanged historical stock, centered and perpendicular",
+            "table_source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+            "horn_margin": -0.020827625302982197,
+            "horn_radius": 0.04,
+            "lower_three_occupied": 0.20000000000000018,
+            "table_margin": 0.2576314872321211
+          }
+        },
+        "cupping": {
+          "prepared": {
+            "source": "THIS ONE CONSTITUTIONING HUMAN",
+            "cup": [
+              3,
+              1.81,
+              -3.69
+            ]
+          },
+          "retained": [],
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null
+        }
+      },
+      "a": {
+        "bar": {
+          "source": "civic-registration.json#/registration/inscription/letters",
+          "pivot": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "opening": {
+            "address": [
+              18,
+              19
+            ],
+            "registered_boundary": 0.72,
+            "signed_open_faces": null
+          },
+          "mounting": null,
+          "extents": {
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "middle": {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "interval": [
+              0.48,
+              0.52
+            ],
+            "glyph": "U"
+          }
+        },
+        "twist": {
+          "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+          "degrees": 180,
+          "reciprocal": "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+          "applied": false,
+          "midpoint_comparisons": {
+            "A": {
+              "original": [
+                -0.20594499088573556,
+                0.0,
+                -0.9785635701011324
+              ],
+              "inverse_residual": 0.0,
+              "negative_midpoint": [
+                0.9785635701011324,
+                0.0,
+                -0.20594499088573562
+              ],
+              "positive_midpoint": [
+                -0.9785635701011324,
+                0.0,
+                0.2059449908857355
+              ]
+            },
+            "B": {
+              "original": [
+                -0.20594499088573537,
+                -0.9785635701011319,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "negative_midpoint": [
+                0.9785635701011319,
+                -0.20594499088573542,
+                0.0
+              ],
+              "positive_midpoint": [
+                -0.9785635701011319,
+                0.2059449908857353,
+                0.0
+              ]
+            }
+          },
+          "own_ship": "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+          "receiving_axis": {
+            "a": {
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ]
+            },
+            "b": {
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "recipient_source": "6167f51d339917d943bf7f4957f1006118cec5b9 · SECOND XT Correspondencing",
+          "signed_intermediate_handoff": null,
+          "supported_cup": null
+        },
+        "gauge": {
+          "address": [
+            0,
+            0
+          ],
+          "a": {
+            "signed": -0.19833711688046243,
+            "parameter": 2.520810860985494,
+            "point": [
+              5.498361316135508,
+              1.6300000000000003,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          },
+          "b": {
+            "signed": -0.19833711688046252,
+            "parameter": 2.520810860985493,
+            "point": [
+              8.498361316135508,
+              4.064113804110871,
+              -1.2300000000000009
+            ],
+            "inside": true,
+            "uv": [
+              0.4999999999999998,
+              0.5000000000000002
+            ]
+          },
+          "tail": {
+            "turn": 1,
+            "bearing": 50.98675990920441
+          },
+          "from": {
+            "turn": 2,
+            "bearing": 51.174230366952585
+          },
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "inverse_residual": 9.930136612989092e-16,
+          "material_presentation": {
+            "a": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "rolled_u": [
+                0.20594499088573545,
+                0.0,
+                0.9785635701011324
+              ],
+              "rolled_normal": [
+                -0.9785635701011324,
+                0.0,
+                0.20594499088573545
+              ],
+              "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+              "negative_mark_depth": 0.3199999999999999,
+              "original_normal": [
+                0.9785635701011324,
+                0.0,
+                -0.20594499088573556
+              ],
+              "positive_mark_depth": -0.3199999999999999
+            },
+            "b": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "rolled_u": [
+                0.20594499088573526,
+                0.9785635701011319,
+                0.0
+              ],
+              "rolled_normal": [
+                -0.9785635701011324,
+                0.2059449908857357,
+                -0.0
+              ],
+              "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+              "negative_mark_depth": 0.31999999999999973,
+              "original_normal": [
+                0.9785635701011324,
+                -0.2059449908857358,
+                0.0
+              ],
+              "positive_mark_depth": -0.31999999999999973
+            }
+          },
+          "intermediate_contacts": {
+            "source": "035e9a8e2a0c9d1a1a45be3dc3b221401f2464d8 · CR-046 transverse-witness.json",
+            "hands": [
+              {
+                "out": {
+                  "a": [
+                    3.0,
+                    3.869909995795817,
+                    -0.430090004204182
+                  ],
+                  "b": [
+                    6.0,
+                    4.589909995795818,
+                    -3.4699099957958173
+                  ],
+                  "parameter": 0.8059744453864388,
+                  "incidence": -0.6919489362406287,
+                  "within_native_one": true
+                },
+                "up": {
+                  "parallel": true,
+                  "signed_offset": 0.9184217575662028
+                },
+                "hand": 90,
+                "normal_a": [
+                  -0.20594499088573556,
+                  0.0,
+                  -0.9785635701011324
+                ],
+                "normal_b": [
+                  -0.20594499088573537,
+                  -0.9785635701011319,
+                  0.0
+                ]
+              },
+              {
+                "out": {
+                  "a": [
+                    3.0,
+                    3.869909995795817,
+                    -0.430090004204182
+                  ],
+                  "b": [
+                    6.0,
+                    4.589909995795818,
+                    -3.4699099957958173
+                  ],
+                  "parameter": 0.8059744453864388,
+                  "incidence": 0.6919489362406287,
+                  "within_native_one": true
+                },
+                "up": {
+                  "parallel": true,
+                  "signed_offset": -0.9184217575662028
+                },
+                "hand": -90,
+                "normal_a": [
+                  0.20594499088573556,
+                  -0.0,
+                  0.9785635701011324
+                ],
+                "normal_b": [
+                  0.20594499088573537,
+                  0.9785635701011319,
+                  0.0
+                ]
+              }
+            ],
+            "bump_assignment": null
+          },
+          "fixed_normal": {
+            "a": [
+              0.9785635701011324,
+              0.0,
+              -0.20594499088573556
+            ],
+            "b": [
+              0.9785635701011324,
+              -0.2059449908857358,
+              0.0
+            ]
+          },
+          "prior_eye_signed": 0.6307020348310369
+        },
+        "cloth": {
+          "disposition": "retained signed comparison",
+          "native_through": {
+            "addresses": [
+              "/route/ribbon/15",
+              "/route/ribbon/16",
+              "/route/ribbon/17"
+            ],
+            "collarPlane": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": false,
+              "intersection": null,
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": null,
+              "signedIncidence": 0.0
+            },
+            "valve": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": true,
+              "intersection": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": 0.27,
+              "signedIncidence": 1.0
+            }
+          },
+          "seat_pan_margin": -0.1499999999999999,
+          "fitted_support": null
+        },
+        "received_comparisons": {
+          "appointment": "de4a4d40636e8bf4478c39caf2dc9df5699e4be4 · CR-043-C",
+          "five": {
+            "a": [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            "b": [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            "source": "NinthPerch.read/0#/optics/five_control/from",
+            "structural_table": [
+              6,
+              3,
+              -2
+            ]
+          },
+          "seventh": {
+            "a": [
+              6,
+              4.1,
+              -1
+            ],
+            "b": [
+              9.0,
+              4.02,
+              -3.6999999999999997
+            ],
+            "source": "9e2f7e4a9c45e0bd39c20de5a31bb16af4730793 · fitment-witness.json#/material/historicalUpper/pickup",
+            "historical_seam_fraction": 1.25
+          },
+          "five_comparison": {
+            "four": {
+              "signed": 0.5118978096702699,
+              "parameter": 0.5324316784804899,
+              "point": [
+                6.460660720424083,
+                3.922295864063446,
+                -1.1992396370679281
+              ],
+              "inside": false,
+              "uv": [
+                -0.020456860360012527,
+                0.4484872838416947
+              ]
+            },
+            "glass": {
+              "signed": -0.3742069548463747,
+              "parameter": 0.06680795125858445,
+              "point": [
+                6.057802343851267,
+                4.0777022109466134,
+                -1.025
+              ],
+              "inside": false,
+              "uv": [
+                2.4111264649070425,
+                1.790540162266626
+              ]
+            },
+            "directed_projection": null
+          },
+          "original_cup": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "mounting": null,
+          "historical_fitment": {
+            "source": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+            "stock": [
+              0.12,
+              0.02
+            ],
+            "comparison": "Unchanged historical stock, centered and perpendicular",
+            "table_source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+            "horn_margin": -0.020827625302982197,
+            "horn_radius": 0.04,
+            "lower_three_occupied": 0.20000000000000018,
+            "table_margin": 0.2576314872321211
+          }
+        },
+        "cupping": {
+          "prepared": {
+            "source": "THIS ONE CONSTITUTIONING HUMAN",
+            "cup": [
+              3,
+              1.81,
+              -3.69
+            ]
+          },
+          "retained": [
+            {
+              "turn": 1,
+              "bearing": 101.69735304670405,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "opened_at": 1
+            },
+            {
+              "turn": 2,
+              "bearing": 101.88482350445223,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.234683748266177,
+                  -0.3299999999999992,
+                  -2.20877057564545
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "opened_at": 2
+            }
+          ],
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null
+        }
+      },
+      "b": {
+        "bar": {
+          "source": "civic-registration.json#/registration/inscription/letters",
+          "pivot": [
+            3.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          "opening": {
+            "address": [
+              18,
+              19
+            ],
+            "registered_boundary": 0.72,
+            "signed_open_faces": null
+          },
+          "mounting": null,
+          "extents": {
+            "bar_extents": 26,
+            "letter_extents": 25,
+            "ordered_signed_measure": null
+          },
+          "middle": {
+            "id": "inscription-letter-13",
+            "index": 13,
+            "interval": [
+              0.48,
+              0.52
+            ],
+            "glyph": "U"
+          }
+        },
+        "twist": {
+          "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+          "degrees": 180,
+          "reciprocal": "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+          "applied": false,
+          "midpoint_comparisons": {
+            "A": {
+              "original": [
+                -0.20594499088573556,
+                0.0,
+                -0.9785635701011324
+              ],
+              "inverse_residual": 0.0,
+              "negative_midpoint": [
+                0.9785635701011324,
+                0.0,
+                -0.20594499088573562
+              ],
+              "positive_midpoint": [
+                -0.9785635701011324,
+                0.0,
+                0.2059449908857355
+              ]
+            },
+            "B": {
+              "original": [
+                -0.20594499088573537,
+                -0.9785635701011319,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "negative_midpoint": [
+                0.9785635701011319,
+                -0.20594499088573542,
+                0.0
+              ],
+              "positive_midpoint": [
+                -0.9785635701011319,
+                0.2059449908857353,
+                0.0
+              ]
+            }
+          },
+          "own_ship": "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+          "receiving_axis": {
+            "a": {
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ]
+            },
+            "b": {
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "direction": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          },
+          "recipient_source": "6167f51d339917d943bf7f4957f1006118cec5b9 · SECOND XT Correspondencing",
+          "signed_intermediate_handoff": null,
+          "supported_cup": null
+        },
+        "gauge": {
+          "address": [
+            0,
+            0
+          ],
+          "a": {
+            "signed": -0.19833711688046243,
+            "parameter": 2.520810860985494,
+            "point": [
+              5.498361316135508,
+              1.6300000000000003,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5000000000000001
+            ]
+          },
+          "b": {
+            "signed": -0.19833711688046252,
+            "parameter": 2.520810860985493,
+            "point": [
+              8.498361316135508,
+              4.064113804110871,
+              -1.2300000000000009
+            ],
+            "inside": true,
+            "uv": [
+              0.4999999999999998,
+              0.5000000000000002
+            ]
+          },
+          "tail": {
+            "turn": 1,
+            "bearing": 50.98675990920441
+          },
+          "from": {
+            "turn": 2,
+            "bearing": 51.174230366952585
+          },
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "inverse_residual": 9.930136612989092e-16,
+          "material_presentation": {
+            "a": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "rolled_u": [
+                0.20594499088573545,
+                0.0,
+                0.9785635701011324
+              ],
+              "rolled_normal": [
+                -0.9785635701011324,
+                0.0,
+                0.20594499088573545
+              ],
+              "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+              "negative_mark_depth": 0.3199999999999999,
+              "original_normal": [
+                0.9785635701011324,
+                0.0,
+                -0.20594499088573556
+              ],
+              "positive_mark_depth": -0.3199999999999999
+            },
+            "b": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "rolled_u": [
+                0.20594499088573526,
+                0.9785635701011319,
+                0.0
+              ],
+              "rolled_normal": [
+                -0.9785635701011324,
+                0.2059449908857357,
+                -0.0
+              ],
+              "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+              "negative_mark_depth": 0.31999999999999973,
+              "original_normal": [
+                0.9785635701011324,
+                -0.2059449908857358,
+                0.0
+              ],
+              "positive_mark_depth": -0.31999999999999973
+            }
+          },
+          "intermediate_contacts": {
+            "source": "035e9a8e2a0c9d1a1a45be3dc3b221401f2464d8 · CR-046 transverse-witness.json",
+            "hands": [
+              {
+                "out": {
+                  "a": [
+                    3.0,
+                    3.869909995795817,
+                    -0.430090004204182
+                  ],
+                  "b": [
+                    6.0,
+                    4.589909995795818,
+                    -3.4699099957958173
+                  ],
+                  "parameter": 0.8059744453864388,
+                  "incidence": -0.6919489362406287,
+                  "within_native_one": true
+                },
+                "up": {
+                  "parallel": true,
+                  "signed_offset": 0.9184217575662028
+                },
+                "hand": 90,
+                "normal_a": [
+                  -0.20594499088573556,
+                  0.0,
+                  -0.9785635701011324
+                ],
+                "normal_b": [
+                  -0.20594499088573537,
+                  -0.9785635701011319,
+                  0.0
+                ]
+              },
+              {
+                "out": {
+                  "a": [
+                    3.0,
+                    3.869909995795817,
+                    -0.430090004204182
+                  ],
+                  "b": [
+                    6.0,
+                    4.589909995795818,
+                    -3.4699099957958173
+                  ],
+                  "parameter": 0.8059744453864388,
+                  "incidence": 0.6919489362406287,
+                  "within_native_one": true
+                },
+                "up": {
+                  "parallel": true,
+                  "signed_offset": -0.9184217575662028
+                },
+                "hand": -90,
+                "normal_a": [
+                  0.20594499088573556,
+                  -0.0,
+                  0.9785635701011324
+                ],
+                "normal_b": [
+                  0.20594499088573537,
+                  0.9785635701011319,
+                  0.0
+                ]
+              }
+            ],
+            "bump_assignment": null
+          },
+          "fixed_normal": {
+            "a": [
+              0.9785635701011324,
+              0.0,
+              -0.20594499088573556
+            ],
+            "b": [
+              0.9785635701011324,
+              -0.2059449908857358,
+              0.0
+            ]
+          },
+          "prior_eye_signed": 0.6307020348310369
+        },
+        "cloth": {
+          "disposition": "retained signed comparison",
+          "native_through": {
+            "addresses": [
+              "/route/ribbon/15",
+              "/route/ribbon/16",
+              "/route/ribbon/17"
+            ],
+            "collarPlane": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": false,
+              "intersection": null,
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": null,
+              "signedIncidence": 0.0
+            },
+            "valve": {
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "forwardInsideSection": true,
+              "intersection": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "origin": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "parameter": 0.27,
+              "signedIncidence": 1.0
+            }
+          },
+          "seat_pan_margin": -0.1499999999999999,
+          "fitted_support": null
+        },
+        "received_comparisons": {
+          "appointment": "de4a4d40636e8bf4478c39caf2dc9df5699e4be4 · CR-043-C",
+          "five": {
+            "a": [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            "b": [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            "source": "NinthPerch.read/0#/optics/five_control/from",
+            "structural_table": [
+              6,
+              3,
+              -2
+            ]
+          },
+          "seventh": {
+            "a": [
+              6,
+              4.1,
+              -1
+            ],
+            "b": [
+              9.0,
+              4.02,
+              -3.6999999999999997
+            ],
+            "source": "9e2f7e4a9c45e0bd39c20de5a31bb16af4730793 · fitment-witness.json#/material/historicalUpper/pickup",
+            "historical_seam_fraction": 1.25
+          },
+          "five_comparison": {
+            "four": {
+              "signed": 0.5118978096702699,
+              "parameter": 0.5324316784804899,
+              "point": [
+                6.460660720424083,
+                3.922295864063446,
+                -1.1992396370679281
+              ],
+              "inside": false,
+              "uv": [
+                -0.020456860360012527,
+                0.4484872838416947
+              ]
+            },
+            "glass": {
+              "signed": -0.3742069548463747,
+              "parameter": 0.06680795125858445,
+              "point": [
+                6.057802343851267,
+                4.0777022109466134,
+                -1.025
+              ],
+              "inside": false,
+              "uv": [
+                2.4111264649070425,
+                1.790540162266626
+              ]
+            },
+            "directed_projection": null
+          },
+          "original_cup": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "mounting": null,
+          "historical_fitment": {
+            "source": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+            "stock": [
+              0.12,
+              0.02
+            ],
+            "comparison": "Unchanged historical stock, centered and perpendicular",
+            "table_source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+            "horn_margin": -0.020827625302982197,
+            "horn_radius": 0.04,
+            "lower_three_occupied": 0.20000000000000018,
+            "table_margin": 0.2576314872321211
+          }
+        },
+        "cupping": {
+          "prepared": {
+            "source": "THIS ONE CONSTITUTIONING HUMAN",
+            "cup": [
+              3,
+              1.81,
+              -3.69
+            ]
+          },
+          "retained": [
+            {
+              "turn": 1,
+              "bearing": 101.69735304670405,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.238784560940042,
+                  -0.3299999999999992,
+                  -2.2096266143957113
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "opened_at": 1
+            },
+            {
+              "turn": 2,
+              "bearing": 101.88482350445223,
+              "projected_footing": {
+                "index": 1,
+                "receiving": [
+                  5.234683748266177,
+                  -0.3299999999999992,
+                  -2.20877057564545
+                ],
+                "section": "snail:coil/12"
+              },
+              "sail_cloth": "/piece/fittings/sail/0/0–3",
+              "opened_at": 2
+            }
+          ],
+          "oag": null,
+          "observationing_bell": null,
+          "operative_tone": null,
+          "qualified_resounding": null
+        }
+      }
+    },
+    "duplicate_roll_refusal": "The same Letter refuses a duplicate roll.",
+    "A_and_B_same_owner_specific_numbers_distinct_scope": true,
+    "B_unchanged_during_hailing": true,
+    "A_retained_when_B_separately_elected": true,
+    "mounted_common_horn_course": null,
+    "physical_seated_180": null
+  },
+  "oag": {
+    "Table_road": {
+      "ordinary_oag": {
+        "required": "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address.",
+        "station": {
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "station": "toy-box/rail/gauge/gauge",
+          "thing": "gauge",
+          "purpose": "read-prepared-gauge"
+        },
+        "arrival": null
+      },
+      "road_basis_A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0.7071067811865469,
+          0.707106781186548
+        ]
+      ],
+      "road_basis_B": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0.707106781186548,
+          -0.7071067811865469
+        ]
+      ],
+      "road_components_u": {
+        "across": 2.498361316135508,
+        "up_by": -2.814113804110867,
+        "out_by": 2.890813464807651
+      },
+      "world_displacement_u": [
+        2.498361316135508,
+        -0.77,
+        2.0441138041108706
+      ],
+      "selected_a04_where_within": null,
+      "gauge_receipt_independent": {
+        "unit": "dimensionless integer",
+        "reference": 8,
+        "value": 9,
+        "delta": 1,
+        "previous": 7,
+        "successive_delta": 2,
+        "source": "test/public_situation_machine_turn_zero/architecture/thirteenth_grounding_test.exs"
+      },
+      "table_tail_uv_normal_u": [
+        -0.501638683864492,
+        -1.0441138041108706,
+        -1.3900000000000001
+      ]
+    },
+    "reliable_SIX": {
+      "A": [
+        [
+          3,
+          8.4,
+          -3
+        ],
+        [
+          3,
+          2.4,
+          -3
+        ]
+      ],
+      "B_expression": [
+        [
+          6,
+          2.0199999999999996,
+          -8.0
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -2.0
+        ]
+      ],
+      "length_u": 6.0,
+      "vector_A": [
+        0,
+        -6.0,
+        0
+      ],
+      "vector_B_expression": [
+        0,
+        0,
+        6.0
+      ],
+      "round_trip_A_u": 0.0
+    },
+    "separate_Reference_and_particular_PINNING": {
+      "A": {
+        "head": {
+          "conditioning": {
+            "phase": "AT REST",
+            "source": "SIXTH · Standinging Landinging"
+          },
+          "arcPinning": {
+            "mounted": null,
+            "office": "Reference Arc PINNING"
+          },
+          "directions": {
+            "charts": {
+              "A": {
+                "bearingAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    1.2232330593740777,
+                    1.1344478339678685,
+                    1.9911572790181609
+                  ],
+                  "from": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signedBearing": -58.4362329876736,
+                  "toward": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -1.2232330593740777,
+                    -1.1344478339678685,
+                    -1.9911572790181609
+                  ],
+                  "from": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "signedBearing": 121.56376701232642,
+                  "toward": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ]
+                },
+                "source_length_u": 2.597687108819509
+              },
+              "B": {
+                "bearingAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    1.2232330593740777,
+                    1.9911572790181609,
+                    -1.1344478339678685
+                  ],
+                  "from": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "signedBearing": -58.4362329876736,
+                  "toward": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -1.2232330593740777,
+                    -1.9911572790181609,
+                    1.1344478339678685
+                  ],
+                  "from": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  "signedBearing": 121.56376701232642,
+                  "toward": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ]
+                },
+                "source_length_u": 2.597687108819509
+              }
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "standing": "signed source segment"
+          }
+        },
+        "tail": {
+          "conditioning": {
+            "phase": "AT REST",
+            "source": "SIXTH · Standinging Landinging"
+          },
+          "arcPinning": {
+            "mounted": null,
+            "office": "Traversaling Arc PINNING"
+          },
+          "directions": {
+            "charts": {
+              "A": {
+                "bearingAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    0.1200000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    2.94,
+                    2.4,
+                    -1
+                  ],
+                  "signedBearing": 0,
+                  "toward": [
+                    3.06,
+                    2.4,
+                    -1
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -0.1200000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    3.06,
+                    2.4,
+                    -1
+                  ],
+                  "signedBearing": 180,
+                  "toward": [
+                    2.94,
+                    2.4,
+                    -1
+                  ]
+                },
+                "source_length_u": 0.1200000000000001
+              },
+              "B": {
+                "bearingAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    0.120000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    5.9399999999999995,
+                    4.02,
+                    -2
+                  ],
+                  "signedBearing": 0,
+                  "toward": [
+                    6.0600000000000005,
+                    4.02,
+                    -2
+                  ]
+                },
+                "inverseResidual": 4.440892098500626e-16,
+                "reciprocal": {
+                  "direction": [
+                    -0.120000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    6.0600000000000005,
+                    4.02,
+                    -2
+                  ],
+                  "signedBearing": 180,
+                  "toward": [
+                    5.9399999999999995,
+                    4.02,
+                    -2
+                  ]
+                },
+                "source_length_u": 0.120000000000001
+              }
+            },
+            "source": "room-ribbon:1",
+            "standing": "signed source segment"
+          }
+        }
+      },
+      "B": {
+        "head": {
+          "conditioning": {
+            "phase": "AT REST",
+            "source": "SIXTH · Standinging Landinging"
+          },
+          "arcPinning": {
+            "mounted": null,
+            "office": "Reference Arc PINNING"
+          },
+          "directions": {
+            "charts": {
+              "A": {
+                "bearingAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    1.2232330593740777,
+                    1.1344478339678685,
+                    1.9911572790181609
+                  ],
+                  "from": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  "signedBearing": -58.4362329876736,
+                  "toward": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -1.2232330593740777,
+                    -1.1344478339678685,
+                    -1.9911572790181609
+                  ],
+                  "from": [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  "signedBearing": 121.56376701232642,
+                  "toward": [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ]
+                },
+                "source_length_u": 2.597687108819509
+              },
+              "B": {
+                "bearingAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    1.2232330593740777,
+                    1.9911572790181609,
+                    -1.1344478339678685
+                  ],
+                  "from": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  "signedBearing": -58.4362329876736,
+                  "toward": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -1.2232330593740777,
+                    -1.9911572790181609,
+                    1.1344478339678685
+                  ],
+                  "from": [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  "signedBearing": 121.56376701232642,
+                  "toward": [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ]
+                },
+                "source_length_u": 2.597687108819509
+              }
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "standing": "signed source segment"
+          }
+        },
+        "tail": {
+          "conditioning": {
+            "phase": "AT REST",
+            "source": "SIXTH · Standinging Landinging"
+          },
+          "arcPinning": {
+            "mounted": null,
+            "office": "Traversaling Arc PINNING"
+          },
+          "directions": {
+            "charts": {
+              "A": {
+                "bearingAxis": [
+                  0,
+                  1,
+                  0
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    0.1200000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    2.94,
+                    2.4,
+                    -1
+                  ],
+                  "signedBearing": 0,
+                  "toward": [
+                    3.06,
+                    2.4,
+                    -1
+                  ]
+                },
+                "inverseResidual": 0,
+                "reciprocal": {
+                  "direction": [
+                    -0.1200000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    3.06,
+                    2.4,
+                    -1
+                  ],
+                  "signedBearing": 180,
+                  "toward": [
+                    2.94,
+                    2.4,
+                    -1
+                  ]
+                },
+                "source_length_u": 0.1200000000000001
+              },
+              "B": {
+                "bearingAxis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "bearingGuide": [
+                  1,
+                  0,
+                  0
+                ],
+                "forward": {
+                  "direction": [
+                    0.120000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    5.9399999999999995,
+                    4.02,
+                    -2
+                  ],
+                  "signedBearing": 0,
+                  "toward": [
+                    6.0600000000000005,
+                    4.02,
+                    -2
+                  ]
+                },
+                "inverseResidual": 4.440892098500626e-16,
+                "reciprocal": {
+                  "direction": [
+                    -0.120000000000001,
+                    0,
+                    0
+                  ],
+                  "from": [
+                    6.0600000000000005,
+                    4.02,
+                    -2
+                  ],
+                  "signedBearing": 180,
+                  "toward": [
+                    5.9399999999999995,
+                    4.02,
+                    -2
+                  ]
+                },
+                "source_length_u": 0.120000000000001
+              }
+            },
+            "source": "room-ribbon:1",
+            "standing": "signed source segment"
+          }
+        }
+      }
+    },
+    "historical_J06_and_through_span": {
+      "J06_original": 0.053949487167704646,
+      "J06_sacral_45": 0.026851360096937338,
+      "both_retained_refuse": true,
+      "through_span": false
+    },
+    "actual_where_within_and_road_arrival": null
+  },
+  "near_purchase": {
+    "P0_to_P1": {
+      "A": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.2,
+          2.75,
+          -1.034
+        ]
+      ],
+      "B_expression": [
+        [
+          5.2,
+          3.9859999999999998,
+          -1.35
+        ],
+        [
+          6.2,
+          3.9859999999999998,
+          -2.35
+        ]
+      ],
+      "vector_A": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "vector_B": [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "length": 1.4142135623730951
+    },
+    "P1_toward_C": {
+      "A": [
+        [
+          3.2,
+          2.75,
+          -1.034
+        ],
+        [
+          3,
+          2.4,
+          -1.034
+        ]
+      ],
+      "B_expression": [
+        [
+          6.2,
+          3.9859999999999998,
+          -2.35
+        ],
+        [
+          6,
+          3.9859999999999998,
+          -2.0
+        ]
+      ],
+      "vector_A": [
+        -0.20000000000000018,
+        -0.3500000000000001,
+        0.0
+      ],
+      "vector_B": [
+        -0.20000000000000018,
+        0.0,
+        0.3500000000000001
+      ],
+      "length": 0.4031128874149276
+    },
+    "P0_strict_edge": false,
+    "P1_UV": [
+      0.625,
+      0.769230769230769
+    ],
+    "C_UV": [
+      0.5,
+      0.5
+    ],
+    "mounted_preceding_FROM": null,
+    "native_Purchase_peer": {
+      "source": "26dee92e502bb9bbe2ea1ed47fc95c2438ad88cf:clasped_sections.ex#L216-L252",
+      "native": {
+        "charts": {
+          "A": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              6.6000000000000005,
+              3.02,
+              -2
+            ],
+            "inherited": [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              7.6000000000000005,
+              3.02,
+              -2.0
+            ],
+            "zeroeth": {
+              "axis": [
+                1,
+                0.0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            }
+          },
+          "B": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              9.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "inherited": [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              10.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "zeroeth": {
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "toward": [
+                7.0,
+                4.02,
+                -2.0
+              ],
+              "width": 0
+            }
+          }
+        },
+        "contact": "Table support begins",
+        "departure": "Tail at Table receiving address",
+        "preceding": 3,
+        "precedingAnchor": [
+          3,
+          "rooming:pretend/01/pocketing/01",
+          [
+            0,
+            0
+          ]
+        ],
+        "precedingBearing": 0,
+        "throughFit": null
+      },
+      "wrong_purchase_refused": true,
+      "premature_restep_refused": true
+    }
+  },
+  "camera": {
+    "peer_seal": "a65c74a4f4c71feb69323a6a721a30047abee0c6",
+    "ordinary_A_and_B": {
+      "A": {
+        "chart": "A",
+        "position": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ],
+        "direction": [
+          0.311444709957692,
+          -0.46177917554148296,
+          -0.8305192265538452
+        ],
+        "field": {
+          "vertical": 44,
+          "horizontal": 43.99999999999999,
+          "near": 0.025,
+          "far": 138.56406460551017
+        },
+        "first_obstruction": {
+          "source": "cob",
+          "distance": 13.895751407158915
+        },
+        "points": [
+          {
+            "id": "upper-seam",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "nominal-four",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "monitor-stock",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "literal-near",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "seat",
+            "projected": true,
+            "visible": false,
+            "obstruction": {
+              "source": "seat",
+              "distance": 20.237383191517655
+            }
+          },
+          {
+            "id": "sacral-point",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "left-hip",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "right-hip",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "eye-origin",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "light-origin",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "cob-center",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "five-point",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          }
+        ],
+        "situated_eye": {
+          "origin": [
+            3,
+            1.63,
+            -3
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "B": {
+        "chart": "B",
+        "position": [
+          7.5,
+          6.52,
+          -6.1
+        ],
+        "direction": [
+          -0.22064335530085488,
+          -0.6619300659025646,
+          0.7163554268767756
+        ],
+        "field": {
+          "vertical": 44,
+          "horizontal": 43.99999999999999,
+          "near": 0.025,
+          "far": 138.56406460551017
+        },
+        "first_obstruction": {
+          "source": "seat",
+          "distance": 7.311950687828395
+        },
+        "points": [
+          {
+            "id": "upper-seam",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "nominal-four",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "monitor-stock",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "literal-near",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "seat",
+            "projected": true,
+            "visible": false,
+            "obstruction": {
+              "source": "ninth-perch",
+              "distance": 3.908771236057197
+            }
+          },
+          {
+            "id": "sacral-point",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "left-hip",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "right-hip",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "eye-origin",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "light-origin",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "cob-center",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          },
+          {
+            "id": "five-point",
+            "projected": true,
+            "visible": true,
+            "obstruction": null
+          }
+        ],
+        "situated_eye": {
+          "origin": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "same_occurrence_mounted": null
+  },
+  "verification": {
+    "Elixir": 8,
+    "JavaScript": 6,
+    "historical_SL5": true,
+    "two_independent_native_owners": true
+  }
+}
