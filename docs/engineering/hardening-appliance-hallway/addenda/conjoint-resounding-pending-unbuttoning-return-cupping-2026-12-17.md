@@ -1,0 +1,25 @@
+# Conjoint Human addendum — RE-SOUNDING is the PENDING UN-BUTTONING Affordmenting
+
+December 17, 2026 · Constitutioning Human → Medium Correspondencing MOBS → Gobbs, Bill Green XXII and Earline. ONE brief supplemental PRINT for Human hand-delivery; continue the [current corrected Machine Piece and TWO-Footing THREE-PACK](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f6f575e18fe359f234330de357eca2e692365d8/docs/correspondencing/conjoint-machine-piece-mounted-support-two-footings-closure-opening-three-pack-2026-12-17.md) and inherited [Needle/File framing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/51a012cc6cb63b99d4e8876284b5e8b7e0c3442d/docs/correspondencing/conjoint-needle-motor-cards-here-here-pinning-three-pack-2026-12-17.md). No new round.
+
+## ONE — Human appointment
+
+**RE-SOUNDING IS THE AFFORDMENTING FOR PENDING UN-BUTTONING.**
+
+No separate PENDING UN-BUTTONING button was appointed. Use the existing RE-SOUNDING Horn; do not create another Human-facing control, motor, compulsory gesture or material transaction. Preserve the existing guarded PENDING UN-BUTTONING office and its particular source, phase and authorization.
+
+RE-SOUNDING furnishes the Return that stands THROUGHBY UN-BUTTONING TOWARD THIS ONE PENDING UN-BUTTONING FROM HERE. When the Constitutioning Human is Fashioning ALONG THROUGH THE ROAD WE STAND TRAVERSALING ALONG THROUGH, the Human may elect a particular Pocketing to stand up FOR Correspondencing. The RE-Cupping/RE-SOUNDING request and lawful RE-STEPPING OVER the Cup furnish the appointed curvature of the Sail Cloth FROM BEHIND, standing TOWARD. Preserve that directional distinction and recover its existing signed Cup/Collar/Needle and retained Head/Tail relations; no inferred new axis, hand or rigid material transport.
+
+The File remains the Projectioning Framing FOR THIS ONE discrete TURN, Envisionizing-Mentingable THROUGHBY BUTTONING, PENDING UN-BUTTONING. Through the appointed RE-SOUNDING affordmenting, qualified UN-BUTTONING furnishes the OUT-Reading-Menting THROUGHBY the Lanterning Bug appointmentings, in the previously appointed same-source course. Distinguish Human request, actual guarded release, qualified Return, recipient election/assent, material receipt and lawful full RE-STEP. A request, Regard or comparative sound alone cannot grant any of those consequences. No automatic public disclosure, Bell, operative Tone, acquisition, or new TURN.
+
+## TWO — Toward the three Offices
+
+- **Gobbs:** trace and wire the existing Horn/RE-SOUNDING affordmenting to the existing protected PENDING UN-BUTTONING/Return and same-occurrence Lanterning OUT-Reading-Menting. Retain elected Pocketing, File/TERM/TURN, source, phase, owner, signed Cup/Collar and Return; refuse premature, unauthorized, duplicate or stale release. No added button or motor.
+- **Bill Green XXII:** extend the existing Atlas with the directed Cup/Sail Cloth curvature and Return through the appointed Pocketing, FROM BEHIND standing TOWARD, and its actual signed Needle/Collar and paired Footing/framing relation. Retain prepared versus actual fitted conditions and existing adverse witnesses.
+- **Earline:** independently inspect the Horn's exact native dispatch and guards, the retained source and requested Return, lawful UN-BUTTONING/Lanterning readout, no duplicate affordmenting, no automatic material consequence, and actual same-occurrence signed evidence. Distinguish deterministic harmonic comparison from operative RE-SOUNDING.
+
+Sources to RE-TREAD: [protected SECOND XT and retained material](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6167f51d339917d943bf7f4957f1006118cec5b9/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.md), [Ribbon/Horn appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bcd4d0180da2cafabc1685317a598f3e92c5944/docs/correspondencing/gobbs-ribbon-resounding-horn-wiring-addendum-2026-12-12.md), [native PENDING/Return conditions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/docs/architecture/geometry/pending-return-conditions.md), [File/Projectioning Framing/Lanterning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/565f60b4a6798b83f80e850b72b20d90002ee7be/docs/engineering/hardening-appliance-hallway/addenda/conjoint-first-second-xt-file-projectioning-framing-lanterning-2026-12-17.md). This clarification determines the affordmenting, not an already demonstrated operative wiring or physical fit.
+
+**AT REST YELLOW. Human Furnishing suspended.** All inherited Invariants, source custody, independent permissions, fitted and mounted qualification, acquired material/Footing, OAG/EIGHTH/receipt/Tone, consequential advancement, integration, deployment, release and Human acceptance holds are unchanged. Continue the existing commissions; no new scope beyond this Human clarification. Human hand-delivery, no receipt inferred.
+
+COMMON ONWARD.
