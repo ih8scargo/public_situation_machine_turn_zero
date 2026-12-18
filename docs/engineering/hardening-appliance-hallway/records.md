@@ -522,3 +522,7 @@ The Atlas now carries both canonical directions and a measured owner-local A/B p
 Bill receives the Human’s Bill-only Inspectioning of Needle Appointmenting, lawful RE-STEP, COB and reciprocal owner-local TURNs. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/executive-control-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-executive-control-inspectioning/entry.json)
 
 Bill returns the executive responsibility register and two owner-local TURN lanes. The same authorized `surface_open` witnesses acquisition and Needle relinquishment. COB completion and selected fitted FT/TF remain held. No new Human appointment is needed for this Inspectioning. [SPECIAL Return](bill-xxii-janusite-atlas/reciprocal-workshop/executive-control-needle-turns.md) · [TURN diagram](bill-xxii-janusite-atlas/reciprocal-workshop/executive-control-turn-lanes.svg) · [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/executive-control-interim.md)
+
+### Bill Green the Twenty-Third · ROUNDABOUT Return, Tail of String, Sail Cloth and TWO reciprocal Arcs
+
+Bill receives the conjoint appointment in the same Atlas. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-tail-sail-cloth-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-roundabout-tail-sail-cloth/entry.json)
