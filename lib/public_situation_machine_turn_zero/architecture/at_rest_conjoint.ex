@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     ClaspedSections,
     CollarRegistration,
     Computatorium,
+    ConjointTurnRegard,
     ConjointZero,
     ConstitutionalAlignment,
     EighteenthFiling,
@@ -151,7 +152,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     signed_collar = if(chart == "A", do: native_collar, else: collar(cards, current, "B"))
     tunnel = TunnelingReference.read(AtRestNativeIII.locative_receipts(cards), chart)
     %{from: reciprocal_from, toward: reciprocal_toward} = perch.optics.reciprocal_eye
-    {:error, missing} = ProjectioningLaw.require_integrated(ProjectioningLaw.read(phase))
+    law = ProjectioningLaw.read(phase)
+    {:error, missing} = ProjectioningLaw.require_integrated(law)
     {:error, onward} = HelicalNext.onward(cards)
     needle = NeedleMixingRegarding.read(cards, chart, filing)
     string = string_regarding(cards, reference, medium, groundward, signed_collar, chart)
@@ -164,6 +166,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       groundward: groundward,
       reliable_six: reliable_six,
       caging_passage: CagingPassage.read(cards, chart),
+      turn_regard:
+        ConjointTurnRegard.read(cards, chart, @workshop_readback.offset, law.catalogue),
       sixth_to:
         SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six, %{
           crossing: sources["projectioning-crossing"],

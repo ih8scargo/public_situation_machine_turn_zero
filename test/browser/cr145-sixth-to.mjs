@@ -54,8 +54,11 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       return {standing: app.context.standing, receiver: app.context.receiver_revision,
         view: app.aperture.dataset.view, source: app.context.selected.source}
     })
-    const read = () => hook.evaluate(element =>
-      window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.sixth_to)
+    const read = () => hook.evaluate(element => {
+      const {sixth_to, turn_regard} = window.liveSocket.owner(element).getHook(element)
+        .appliance.conjointRegard.measurement
+      return {sixth: sixth_to, conjoint: turn_regard}
+    })
 
     await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
     const before = await snapshot()
@@ -66,7 +69,12 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     await panel.and(page.locator('[data-chart="A"]')).waitFor()
     await panel.getByText(/XT TO YT · Straight Doll Upstanding Stand reference/).waitFor()
     await panel.getByText(/YT TO XT · Situationing Stage Floor \/ ROUNDABOUT Gallery Ceiling/).waitFor()
-    const A = await read()
+    const enteringPose = await hook.evaluate(element => {
+      const {entry} = window.liveSocket.owner(element).getHook(element).appliance.conjointRegard
+      const {center, yaw, elevation, range, zoom} = entry.view
+      return {center: center.toArray(), yaw, elevation, range, zoom}
+    })
+    const {sixth: A, conjoint: conjointA} = await read()
     const caging = await hook.evaluate(element =>
       window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.caging_passage)
     assert.equal(caging.stand, "Separate straight Doll Upstanding Stand")
@@ -88,10 +96,17 @@ async function owner(profile, electedTurn, [width, height, mode]) {
         assert.equal(pair.leading, authored.toe_order[i+1].mark_identity)
       })
       assert.equal(authored.mounted_stitches, null)
+      const {groups, bridges} = authored.three_nines
+      assert.deepEqual(groups.flatMap(group => group.addresses), authored.toe_order.map(row => row.address))
+      assert.deepEqual(groups.map(group => group.internal.length), [8, 8, 8])
+      assert.deepEqual(bridges.map(bridge => bridge.addresses), [[9, 10], [18, 19]])
+      assert.deepEqual(bridges.map(bridge => bridge.toes), [authored.adjacency[8], authored.adjacency[17]])
+      assert.deepEqual(groups.flatMap((group, i) =>
+        i < bridges.length ? group.internal.concat(bridges[i].toes) : group.internal), authored.adjacency)
     }
     await act(control("B"))
     await panel.and(page.locator('[data-chart="B"]')).waitFor()
-    const B = await read()
+    const {sixth: B, conjoint: conjointB} = await read()
     assert.equal(A.chart, "A")
     assert.equal(B.chart, "B")
     for (const reading of [A, B]) {
@@ -151,6 +166,41 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     reciprocal(A.tunneling.ordered_circuit, B.tunneling.ordered_circuit)
     reciprocal(A.yt_to_xt.surveyed.signed, B.yt_to_xt.surveyed.signed)
     reciprocal(A.yt_to_xt.collar.signed, B.yt_to_xt.collar.signed)
+    for (const {projectioning_reference: reference, gauge, purchases, scissors, succession} of
+        [conjointA, conjointB]) {
+      assert.equal(reference.curvature.positions.length, 25)
+      assert.deepEqual(reference.curvature.intervals, Array.from({length: 24}, (_, i) => [i, i + 1]))
+      assert.equal(reference.inscription.letters.length, 25)
+      assert.deepEqual(reference.inscription.letters.slice(12, 13).map(({index, glyph}) => [index, glyph]), [[13, "U"]])
+      assert.equal(reference.correspondence, null)
+      assert.equal(gauge.a04.fixed, "gauge-6-x")
+      assert.deepEqual(gauge.a04.addresses.map(row => row.degrees),
+        Array.from({length: 25}, (_, address) => 90 * address / 24))
+      assert.deepEqual(gauge.a04.comparisons.map(row => [row.radius, row.delta]), [[1, -.5], [1.5, 0], [2, .5]])
+      assert.deepEqual(purchases.map(row => [row.locality, row.amount]), [["HERE", .01], ["OVER ACROSS", .01]])
+      assert.equal(scissors.bridge_binding, null)
+      if (electedTurn === 0) assert.equal(succession, null)
+      else {
+        assert.equal(succession.turn, caging.authored.turn)
+        assert.equal(succession.road.registration, caging.authored.road)
+        assert.deepEqual(succession.road.reciprocal, [...succession.road.forward].reverse())
+        assert.equal(succession.occurrence.operation, "surface_open")
+        assert.equal(succession.oag.arrival, null)
+        assert.equal(succession.light_toward_here.measured, null)
+        assert.ok(Number.isFinite(succession.up_by) && Number.isFinite(succession.out_by))
+        const {history, first_delta, successive_delta} = succession.anchored_traversaling
+        assert.deepEqual(history.map(row => row.turn), [1, 2])
+        close(first_delta, history[1].delta - history[0].delta)
+        assert.equal(successive_delta, null)
+        if (succession.issuing) {
+          const {forward, reciprocal, camera} = succession.issuing
+          forward.forEach((x, i) => close(x, -reciprocal[i]))
+          assert.equal(camera, null)
+        }
+      }
+    }
+    reciprocal(conjointA.projectioning_reference.curvature.positions.map(row => row.point),
+      conjointB.projectioning_reference.curvature.positions.map(row => row.point))
     if (electedTurn > 0) {
       reciprocal(A.turn.quadrangling.circuit, B.turn.quadrangling.circuit)
       reciprocal(A.turn.seventh.carried.signed, B.turn.seventh.carried.signed)
@@ -158,9 +208,17 @@ async function owner(profile, electedTurn, [width, height, mode]) {
 
     await act(control("return"))
     assert.equal(await panel.getAttribute("open"), null)
-    assert.deepEqual(await snapshot(), before)
+    const afterPose = await hook.evaluate(element => {
+      const {center, yaw, elevation, range, zoom} =
+        window.liveSocket.owner(element).getHook(element).appliance.model.view
+      return {center: center.toArray(), yaw, elevation, range, zoom}
+    })
+    assert.deepEqual(afterPose, enteringPose)
+    const {view: _afterView, ...after} = await snapshot()
+    const {view: _beforeView, ...antecedent} = before
+    assert.deepEqual(after, antecedent)
     assert.deepEqual(errors, [])
-    return {A, B, caging, exactReturn: true}
+    return {A, B, caging, conjoint: {A: conjointA, B: conjointB}, exactReturn: true}
   } finally {
     await context.close()
   }

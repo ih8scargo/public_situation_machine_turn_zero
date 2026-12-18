@@ -50,29 +50,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.CagingPassage do
       receipt = turn["reciprocalSuccession"]
       road = receipt["road"]
 
+      toe_order =
+        Enum.map(marks, fn mark ->
+          %{
+            address: mark["address"],
+            mark_identity: mark["identity"],
+            offices: ["leading", "trailing"]
+          }
+        end)
+
+      adjacency =
+        marks
+        |> Enum.chunk_every(2, 1, :discard)
+        |> Enum.map(fn [prior, next] ->
+          %{trailing: prior["identity"], leading: next["identity"]}
+        end)
+
       %{
         turn: turn["index"],
         road: road["registration"],
         boundaries: Enum.map([hd(road["path"]), List.last(road["path"])], point),
         count: length(marks),
-        toe_order:
-          Enum.map(
-            marks,
-            &%{
-              address: &1["address"],
-              mark_identity: &1["identity"],
-              offices: ["leading", "trailing"]
-            }
-          ),
-        adjacency:
-          marks
-          |> Enum.chunk_every(2, 1, :discard)
-          |> Enum.map(fn [prior, next] ->
-            %{trailing: prior["identity"], leading: next["identity"]}
-          end),
+        toe_order: toe_order,
+        adjacency: adjacency,
+        three_nines: three_nines(toe_order, adjacency),
         tail_of_string: point.(receipt["headTail"]["tail"]["point"]),
         mounted_stitches: nil
       }
     end
   end
+
+  defp three_nines(occurrences, adjacency) when length(occurrences) == 27 do
+    groups =
+      occurrences
+      |> Enum.chunk_every(9)
+      |> Enum.with_index(fn group, index ->
+        %{addresses: Enum.map(group, & &1.address), internal: Enum.slice(adjacency, index * 9, 8)}
+      end)
+
+    %{
+      groups: groups,
+      bridges:
+        Enum.map([9, 18], fn trailing ->
+          %{addresses: [trailing, trailing + 1], toes: Enum.at(adjacency, trailing - 1)}
+        end)
+    }
+  end
+
+  defp three_nines(_, _), do: nil
 end

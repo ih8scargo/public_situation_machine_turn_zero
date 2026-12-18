@@ -97,6 +97,9 @@ export function receiptLines(r) {
     ...(r.optical_course ? [r.optical_course.order.join(" → ")+
       (r.optical_course.same_forward_address ? " · common forward Light address." :
         " · no common forward Light address.")] : []),
+    ...(r.optical_approach ? [
+      r.optical_approach.order.join(" → ") + " · " + r.optical_approach.required
+    ] : []),
     ...(r.standing ? [
       r.standing.furnished.office + " · Hailing " + r.standing.furnished.hailing,
       r.standing.readiness.office + " · " + r.standing.readiness.receiver +

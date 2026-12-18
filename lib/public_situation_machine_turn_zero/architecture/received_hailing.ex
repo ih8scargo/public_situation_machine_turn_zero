@@ -405,6 +405,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         inverse: inverse,
         issuing: issuing,
         optical_course: optics,
+        optical_approach: optical_approach(a, b, issuing, receiving),
         reference_incidence:
           J06ReferenceIncidence.read(
             r,
@@ -433,6 +434,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       end
     end
   end
+
+  defp optical_approach(a, b, issuing, receiving) do
+    {from, toward} = ray_endpoints(a.rays["eye"])
+    transported = [transport(from, a.plane, b.plane), transport(toward, a.plane, b.plane)]
+    [start, finish] = Enum.map(transported, &CardRelationings.point(&1, b.chart))
+
+    inverse =
+      Enum.zip_with([from, toward], transported, fn point, carried ->
+        norm(sub(point, transport(carried, b.plane, a.plane)))
+      end)
+      |> Enum.max()
+
+    %{
+      order: ["furnishing Ray", "approaching Ray", "approaching Light"],
+      furnishing: %{
+        turn: issuing.turn,
+        phase: issuing.phase,
+        provenance: issuing.provenance,
+        ray: issuing.rays["eye"],
+        light: issuing.rays["light"],
+        first_offered_occurrence: List.first(a.section.identities),
+        offered_screen: issuing.screen
+      },
+      furnished_ray_in_approaching_chart: %{
+        origin: start,
+        direction: sub(finish, start),
+        inverse_residual: inverse
+      },
+      approaching: %{
+        turn: receiving.turn,
+        phase: receiving.phase,
+        provenance: receiving.provenance,
+        ray: receiving.rays["eye"],
+        light: receiving.rays["light"],
+        own_screen: receiving.screen,
+        ray_interface: get_in(receiving, [:seams, :readings, "eye", :interface]),
+        light_interface: get_in(receiving, [:seams, :readings, "light", :interface])
+      },
+      finite_following: nil,
+      required:
+        "Common finite forward course for the independently retained Rays and approaching Light."
+    }
+  end
+
+  defp ray_endpoints(%{"origin" => from, "direction" => direction}),
+    do: {from, add(from, direction)}
 
   defp standing(r, hailing) do
     %{

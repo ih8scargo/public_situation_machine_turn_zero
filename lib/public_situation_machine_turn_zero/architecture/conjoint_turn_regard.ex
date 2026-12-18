@@ -1,0 +1,220 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
+  @moduledoc "Read the 25-position reference and measurements on authenticated ordinary TURNs."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
+    CardRelationings,
+    Computatorium,
+    FurnishingSurface,
+    OrdinaryFraming,
+    RetainedFifth,
+    SameMaterialSource,
+    SeventhStaging
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.CubicalConstruction
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+
+  @gauges Enum.map(~w(FOUR SIX EIGHT), &CubicalConstruction.gauge/1)
+
+  def read(cards, chart, workshop, catalogue) do
+    fixed = AtRestTableGauge.gauge()
+
+    %{
+      projectioning_reference: projectioning_reference(workshop, catalogue, chart),
+      gauge: %{
+        office: fixed.title,
+        fixed: fixed.fixed,
+        source: fixed.source,
+        section: Enum.map(fixed.section, &CardRelationings.point(&1, chart)),
+        a04: a04()
+      },
+      purchases: [
+        %{locality: "HERE", amount: 0.01},
+        %{locality: "OVER ACROSS", amount: 0.01}
+      ],
+      scissors: %{
+        through: ["Reference Arc PINNING", "Traversaling Arc PINNING"],
+        bridge_binding: nil,
+        required:
+          "Signed bridge-to-purchase correspondence, two mounted Arc endpoints and their pivot and support through the same SEVENTH."
+      },
+      succession: succession(cards, chart)
+    }
+  end
+
+  defp projectioning_reference(workshop, catalogue, chart) do
+    positions =
+      Enum.with_index(workshop.material, fn point, address ->
+        %{address: address, point: CardRelationings.point(point, chart)}
+      end)
+
+    %{
+      office: "25 as the Projectioning Law basis · 26 as 25 plus ONE FOR Projectioning",
+      curvature: %{
+        source: workshop.source,
+        id: workshop.id,
+        positions: positions,
+        intervals:
+          positions
+          |> Enum.chunk_every(2, 1, :discard)
+          |> Enum.map(fn [from, toward] -> [from.address, toward.address] end)
+      },
+      inscription: catalogue,
+      correspondence: nil
+    }
+  end
+
+  defp a04 do
+    [four, six, eight] = @gauges
+    positions = six.reference.points
+
+    %{
+      source: six.source,
+      frame: six.frame,
+      fixed: six.reference.id,
+      comparisons:
+        Enum.map([four, six, eight], fn trial ->
+          %{
+            id: trial.candidate.id,
+            radius: trial.candidate.radius,
+            delta: trial.signed_radius_difference
+          }
+        end),
+      addresses:
+        Enum.with_index(positions, fn point, address ->
+          %{address: address, degrees: 90 * address / (length(positions) - 1), reference: point}
+        end)
+    }
+  end
+
+  defp succession(cards, chart) do
+    with %{turn: turn, binding: binding} <- SameMaterialSource.read(cards),
+         %{} = occurrence <- OrdinaryFraming.restep_event(cards, turn),
+         %{} = current <- registered_turn(cards, turn, chart) do
+      history =
+        cards["traversaling_purchase"]["turns"]
+        |> Enum.take(-3)
+        |> Enum.drop(-1)
+        |> Enum.map(&registered_turn(cards, &1, chart))
+
+      [previous, preceding] = Enum.take(Enum.reverse(history) ++ [nil, nil], 2)
+      delta = change(previous, current)
+      prior_delta = change(preceding, previous)
+
+      %{
+        turn: turn["index"],
+        occurrence: occurrence,
+        revision: binding.term,
+        road: current.road,
+        oag: %{
+          station: AtRestTableGauge.toy_station(),
+          arrival: nil,
+          required: "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address."
+        },
+        up_by: current.up_by,
+        out_by: current.out_by,
+        anchored_traversaling: %{
+          history: Enum.reject(history, &is_nil/1) ++ [current],
+          first_delta: delta,
+          successive_delta:
+            if(is_number(delta) and is_number(prior_delta), do: delta - prior_delta)
+        },
+        bar: SeventhStaging.observation(cards, turn["ship"]),
+        filed_bar_history:
+          Enum.flat_map(history ++ [current], fn
+            %{filed_bar: %{} = filed, turn: index} -> [%{turn: index, station: filed}]
+            _ -> []
+          end),
+        issuing: issuing_reference(cards, turn, chart),
+        light_toward_here: %{
+          measured: nil,
+          required:
+            "Ordered signed Light poses at the filed Bar stations and common Road arrival."
+        }
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp registered_turn(cards, turn, chart) do
+    with %{} = occasion <- OrdinaryFraming.restep_event(cards, turn),
+         %{"six" => chord, "developed" => measure} = anchor <- turn["anchored"],
+         %{"path" => [from | _] = path} = road <- FurnishingSurface.acquired_road(turn) do
+      toward = List.last(path)
+      displacement = sub(toward, from)
+      %{across: across, up: up, out: out} = Computatorium.axes()
+      volume = dot(across, cross(up, out))
+      points = Enum.map(path, &CardRelationings.point(&1, chart))
+
+      %{
+        turn: turn["index"],
+        occurrence: occasion["occasion"],
+        anchored_address: anchor["index"],
+        preceding_address: anchor["preceding"],
+        measured: measure,
+        reference_chord: chord,
+        delta: measure - chord,
+        up_by: dot(displacement, cross(out, across)) / volume,
+        out_by: dot(displacement, cross(across, up)) / volume,
+        filed_bar: filed_bar(cards, turn),
+        road: %{
+          registration: road["registration"],
+          interval: road["interval"],
+          developed: road["developed"],
+          forward: points,
+          reciprocal: Enum.reverse(points)
+        }
+      }
+    end
+  end
+
+  defp filed_bar(cards, %{"seventhStaging" => %{}, "ship" => holding} = turn) do
+    material = turn["reciprocalSuccession"]["material"]
+
+    with [%{} = piece] <- Enum.filter(cards["versions"], &(&1["id"] == material)) do
+      cards
+      |> Map.put("piece", piece)
+      |> put_in(
+        ["traversaling_purchase", "turns"],
+        Enum.take(cards["traversaling_purchase"]["turns"], turn["index"])
+      )
+      |> SeventhStaging.observation(holding)
+      |> get_in([:filed])
+    end
+  end
+
+  defp filed_bar(_, _), do: nil
+
+  defp change(
+         %{turn: earlier, anchored_address: before, delta: first},
+         %{turn: later, preceding_address: before, delta: second}
+       )
+       when later == earlier + 1,
+       do: second - first
+
+  defp change(_, _), do: nil
+
+  defp issuing_reference(cards, turn, chart) do
+    with %{purchase: %{"xtTowardYt" => [from, toward], "opening" => opening}, phase: phase} <-
+           RetainedFifth.read(cards, turn, chart),
+         direction <- sub(toward, from),
+         length when length > 0 <- norm(direction) do
+      presented = scale(direction, 1 / length)
+
+      %{
+        source: "RetainedFifth.read/3 · XT TOWARD YT",
+        opening: opening,
+        phase: phase,
+        endpoint: toward,
+        forward: presented,
+        reciprocal: scale(presented, -1),
+        camera: nil,
+        required: "Same-occasion Camera WITH Eye and Light at this endpoint and finite passage."
+      }
+    end
+  end
+end

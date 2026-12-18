@@ -26,6 +26,7 @@ async function approach(profile, [width,height,input]) {
   }
 
   assert.equal((await page.goto(entrance)).status(),200)
+  if (input === "keyboard") await page.setViewportSize({width:1280,height:920})
   const profilePanel = page.locator(".phx-connected #steward-profile")
   await profilePanel.waitFor()
   await open(profilePanel)
@@ -33,8 +34,9 @@ async function approach(profile, [width,height,input]) {
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
-    button(form.locator('[name="profile[action]"][value="return"]'))])
+    form.locator('[name="profile[action]"][value="return"]').click()])
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  if (input === "keyboard") await page.setViewportSize({width,height})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
   await open(page.locator("#at-rest-things"))
   await button(page.locator("#at-rest-choice-ninth-perch"))
@@ -282,6 +284,19 @@ try {
     assert.deepEqual(incidence.owner_local.B.seventh.corners,receiving.section)
     assert.equal(incidence.owner_local.B.phase.office,"prepared")
     assert.equal(incidence.mounted_seventh,null)
+    const opticalApproach = receipt.optical_approach
+    assert.deepEqual(opticalApproach.order, ["furnishing Ray", "approaching Ray", "approaching Light"])
+    assert.deepEqual(opticalApproach.furnishing.ray, issuing.rays.eye)
+    assert.deepEqual(opticalApproach.furnishing.light, issuing.rays.light)
+    assert.deepEqual(opticalApproach.approaching.ray, receiving.rays.eye)
+    assert.deepEqual(opticalApproach.approaching.light, receiving.rays.light)
+    assert.notEqual(opticalApproach.furnishing.provenance, opticalApproach.approaching.provenance)
+    assert.deepEqual([opticalApproach.furnishing.turn, opticalApproach.approaching.turn], [1, 0])
+    assert.equal(opticalApproach.approaching.phase.office, "prepared")
+    assert.ok(opticalApproach.furnished_ray_in_approaching_chart.inverse_residual < 1e-9)
+    assert.equal(opticalApproach.finite_following, null)
+    assert.equal(opticalApproach.approaching.ray_interface.forward_hit, false)
+    assert.equal(opticalApproach.approaching.light_interface.forward_hit, false)
     const eighth = incidence.eighth_turn
     assert.equal(eighth.appointed_turn_degrees,45)
     assert.deepEqual(eighth.comparison_axis,[0,0,-1])
@@ -392,7 +407,7 @@ try {
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},referenceIncidence:incidence,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
       standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
-      order:receipt.optical_course, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
+      order:receipt.optical_course, opticalApproach, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,
       perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,
       incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})

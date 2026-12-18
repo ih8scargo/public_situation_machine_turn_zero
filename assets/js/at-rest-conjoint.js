@@ -1114,6 +1114,14 @@ export class AtRestConjoint {
     })
     const {xt_to_xt: transverse, xt_to_yt: stand, yt_to_xt: wall, diagonals, tunneling, toward_table: table, turn} = reading.sixth_to
     const passage = reading.caging_passage
+    const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession} = reading.turn_regard
+    const nines = passage.authored?.three_nines
+    const bridges = nines?.bridges.map(bridge => bridge.addresses.join(" → ")).join(" and ")
+    const fixed = gauge.a04
+    const range = projectioningReference.curvature
+    const nativeDeltas = succession?.anchored_traversaling
+    const filedBar = succession?.bar?.filed
+    const preparedBar = succession?.bar?.prepared
     const sixthRows = [
       [transverse.inscription, `${transverse.transverse.chord} u through the centered ROOMING reference · local ${transverse.local_unit.chord} u`],
       [stand.inscription, `${stand.appointed} · ${stand.toward}. ${stand.required}`],
@@ -1122,6 +1130,24 @@ export class AtRestConjoint {
       ["CUBICAL Letter Caging", `${passage.entrance} → ${passage.exit}. ${passage.stand}. ${passage.required}`],
       [wall.inscription, `${wall.face_offices.join(" / ")} · appointed ${wall.appointed_extent} u · ` +
         `filed Wall ${wall.surveyed.developed.toFixed(6)} u · ${wall.toward}. ${wall.required}`],
+      ...(nines ? [["Three NINES",
+        `${passage.authored.count} occurrences · ${passage.authored.adjacency.length} Toe adjacencies · bridges ${bridges}`]] : []),
+      ["Projectioning reference", `${range.positions.length} historical positions · ${range.intervals.length} intervals`],
+      ["Two .01 purchases", `${purchases.map(({locality, amount}) => `${amount} ${locality}`).join(" and ")} · ${scissors.required}`],
+      [gauge.office, `${fixed.addresses.length} A04 addresses · ${gauge.fixed}`],
+      ...(succession ? [
+        ["TURN and Road", `TURN ${succession.turn} · UP BY ${succession.up_by.toFixed(6)} · OUT BY ${succession.out_by.toFixed(6)}. ${succession.oag.required}`],
+        ...(nativeDeltas.first_delta == null ? [] : [["Anchored Traversaling change",
+          `${nativeDeltas.first_delta.toFixed(6)}` + (nativeDeltas.successive_delta == null
+            ? "" : ` · successive change ${nativeDeltas.successive_delta.toFixed(6)}`)]]),
+        ...(preparedBar || filedBar ? [["WHAT-FOR UPON WHAT-FOR Bar", [
+          preparedBar && `prepared station ${preparedBar.station}`,
+          filedBar && `filed station ${filedBar.station}`,
+          succession.light_toward_here.required
+        ].filter(Boolean).join(" · ")]] : []),
+        ...(succession.issuing ? [["XT TOWARD YT issuing point",
+          "Signed directions both ways · " + succession.issuing.required]] : [])
+      ] : []),
       ["SIXTH and SEVENTH", turn.standing === "recorded"
         ? `TURN ${turn.index} · ${turn.quadrangling.legs.join(" → ")} · signed SEVENTH carried.`
         : turn.required ?? "Standinging Landinging AT REST · acquisition unelected."]
