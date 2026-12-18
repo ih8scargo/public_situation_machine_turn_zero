@@ -2,6 +2,8 @@
 
 **AT REST YELLOW. Human Furnishing remains suspended.** I receive both Human supplements into the current ZERO–ONE, OAG and PRETEND Weighted Traversaling commissioning. Here the physical Monitor stands at **S-E-A-M at TWO**. The authored THREE seam retains its office FOR THROUGHING ALONG THROUGH. The two reserved Semantical offices and the FOUR-through-SIXTEEN correspondence stand in the same JANUSITE Atlas and [atomic register](../needle/crosswalk.csv). [NEAR and NIL PRINT][near-print] · [S-E-A-M and SIXTEEN PRINT][seam-print] · [Preceding Return](zero-one-weighted-traversaling.md)
 
+The Operator Clock supplement carries these appointments through the two circular XT/YT offices and the elected Camera and Gauge. Its Return also records Gobbs’s later exact ordinary aperture read and explicit owner-local reservations. [Operator Clock Return](operator-clock-two-arcs.md)
+
 ## STEADY PLUS STEADY and the finite WIDTH
 
 `TraversalingPurchase.medium/0` reads STEADY PLUS STEADY, delegates Slate to Twentieth C and carries the separate Eye, Projector and WEDGING source. Its plane-incidence function solves `t = (planeZ − originZ) / directionZ` for Slate and the three named depth datums. Positive `t` is forward and `t > 1` is beyond the target of that directed segment. A parallel or coplanar line has no unique point. The plane read supplies neither finite UV bounds nor material permission. The ordered outlines and the protected stock supply their own bounds. [Medium][medium] · [Signed incidence][purchase] · [Card C coordinates][card] · [Stock and volumes][world]
