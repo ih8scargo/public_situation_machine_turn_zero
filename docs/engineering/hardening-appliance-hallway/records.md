@@ -628,3 +628,7 @@ Received the three postures and reconciled the existing Coming Aboard, WAISTBAND
 ### Bill Green XXIV · Final SEAMs · Reliable HERE Square and common Plane
 
 The signed Atlas addition records the SECOND–SEVENTH Monitor reference, the distinct HERE wedge Plane, the finite hinge adverse and the Groundward derivation limit. The interim Return compares both Camera cuts and classifies the smallest remaining appointments and Engineering witnesses. [Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#here-square-common-plane) · [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-here-square-common-plane.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-here-square-common-plane/return.json)
+
+### Bill Green XXIV · Recursioning Pocketing, independent Landingings and common Screen
+
+The signed Atlas binds the eight surveyed Door-local pairs, records the Opening clearance and the filed Floor adverse, and recovers the inherited SIX-wide framing alongside the separate finite widths. The Return carries independent Landingings, the scoped Hailing course, retained SIXTH, the Jacket and provisional Tidings. [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#recursioning-pocketing) · [Return](bill-xxii-janusite-atlas/bill-xxiv-recursioning-pocketing.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-recursioning-pocketing/return.json)
