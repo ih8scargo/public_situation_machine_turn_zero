@@ -726,3 +726,7 @@ Gobbs receives the B-first readiness inventory and the directed wider-to-near ap
 ### Gobbs · B’s AT REST Files and Folders and the NINTH Flat · Final Return
 
 The ordinary File-backed undertaking and the later filing, receipt and material gates have distinct evidence. [Final Return](gobbs-b-at-rest-files-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-b-at-rest-files-final/return.json)
+
+### Gobbs · Incoming Correspondencing and differentiated Framing · Interim Receiving
+
+Gobbs receives the directed investigation of independent receiving Framing and the proposed reciprocal incoming 180°. The finite misses carry. [Interim Return](gobbs-incoming-framing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-incoming-framing-interim/return.json)

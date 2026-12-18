@@ -1,0 +1,5 @@
+# Gobbs · Incoming Correspondencing and differentiated Framing · Interim Receiving Return
+
+Gobbs receives the Human-directed incoming reorientation investigation, with B’s AT REST Files and Folders inventory now sealed. The fixed SEAM negative remains **.534454429 u** beyond its finite end for B’s saved TWO and **.273857317 u** below it for the R59 cut. The candidate incoming 180° has the standing of a hypothesis. The investigation distinguishes existing reciprocal signed frame transport, actual material roll, independent receiving Surfacing and exact Return. CR-002 carries at `5ec00ee07a6cb09be632d3921a691c37f769e1ad`. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/250d03e441be4663305121799d1245ff864246a2/docs/correspondencing/emergency-conjoint-incoming-correspondencing-180-twist-differentiated-framing-2026-12-18.md) · [B AT REST inventory](../gobbs-b-at-rest-files-final/README.md)
+
+Outside-Floor stays **FOR PRETENDING**. **AT REST YELLOW. Human Furnishing suspended.**
