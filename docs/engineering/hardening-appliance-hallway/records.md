@@ -742,3 +742,7 @@ The two OVER ACROSS offices and the native Return Line inquiry carry from indepe
 ### Gobbs · STEADY PLUS STEADY, Return Line and SEVENTH · Final Return
 
 The native Medium Case, owner-local Table and recipient-owned reciprocal Regard were qualified at their own phases. The authored Road Return Line and visited SEVENTH have exact witnesses. The mounted Return Line binding remains held. [Final Return](gobbs-return-line-seventh-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-seventh-final/return.json)
+
+### Gobbs · TENTH, SIX–SIX, OAG and lexical Calibrationing · Interim Receiving
+
+The one-link charge carries the signed geometry and opens native conditional result and lexical custody qualification. [Interim Return](gobbs-oag-lexical-calibration-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-oag-lexical-calibration-interim/return.json)

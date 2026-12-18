@@ -1,0 +1,5 @@
+# Gobbs · TENTH, SIX–SIX, OAG and lexical Calibrationing · Interim Receiving Return
+
+Gobbs receives the one-link conjoint charge, including the retained lexical Cupping appointment. The inquiry will follow the native result writer and authorized reader, distinguish OAG conditional comparisons from receiver-local evaluation and result registration, and recover the lexical and SEVENTH sources without adding machinery. The signed FOUR PLUS FIFTH, TENTH closure, central SIX–SIX and both fixed finite misses carry with their prior qualification boundaries. CR-002 carries at `e1e70d8b6947c755b66ab36e18542183dbde44da`. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3335250800f0f38257d4b650cc171b1017002d36/docs/correspondencing/conjoint-three-pack-tenth-six-six-oag-lexical-calibrationing-2026-12-18.md) · [Prior SEVENTH Return](../gobbs-return-line-seventh-final/README.md) · [B AT REST inventory](../gobbs-b-at-rest-files-final/README.md)
+
+Outside-Floor stays **FOR PRETENDING**. RE-SOUNDING remains **PENDING UN-BUTTONING**. **AT REST YELLOW. Human Furnishing suspended.**
