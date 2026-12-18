@@ -530,3 +530,7 @@ The individually delivered supplemental PRINT carries the ROUNDABOUT seal, exact
 ### Gobbs · J06 reference incidence and B SEVENTH elevation Return
 
 The ordinary read recovers the filed J06 Road and receiving Screen apart from the literal NEAR pane and Monitor planes. B’s prepared receiver repeats the exact shortfall. Both signed Cloth rail trials lie outside the finite Cloth and give no common forward Light. Actual loaded B SEVENTH and its depth change remain due in the same elected occurrence. AT REST YELLOW. [Return](gobbs-j06-elevation/README.md) · [Signed evidence](gobbs-j06-elevation/verification.json) · [Hallway Return](returns/gobbs-j06-elevation.json) · [Invariants seal](../../architecture/constitutional-invariants/rounds/gobbs-j06-elevation/return.json)
+
+### Gobbs · SIXTH TO and SEVENTH Resolutioning Receiving
+
+The individual delivery carries the exact J06 seal and appoints two SIXTH standing references and their separate TOWARD course. The native source and occurrence-level fits enter Constructioning. AT REST YELLOW. [Receiving Return](gobbs-sixth-to/receiving.md) · [Invariants Receiving seal](../../architecture/constitutional-invariants/rounds/gobbs-sixth-to-receiving/return.json)
