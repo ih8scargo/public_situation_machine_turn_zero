@@ -65,8 +65,14 @@ export class RoundaboutRegarding {
       this.course = reading
       this.direction = 1
       this.index = 0
+      const passage = reading.prepared_passage
+      const clear = passage.central_corridor_clear
+        ? "The prepared Ribbon clears the central sightline."
+        : "The prepared Ribbon contacts the central sightline corridor."
       this.law.textContent = (law.catalogue.inscription ?? law.catalogue.refusal) +
-        " · Integrated Projectioning HELD. " + missing.join(" ")
+        " · Plump Croissant Pair Regarding compares the archived Glass surfaces and the current pane. " +
+        `ROUNDABOUT PRETEND · YT outward, AROUND ABOUT the Seat, XT return through ${passage.door}. ` +
+        clear + " Integrated Projectioning HELD. " + missing.join(" ")
       this.draw()
       this.controls()
     })
@@ -122,7 +128,8 @@ export class RoundaboutRegarding {
     this.status.textContent = "Placed " + name + " · " + station.degrees.toFixed(2) + "° · View " + this.course.chart
     this.measures.textContent = JSON.stringify({
       placed: station, spatial_source: this.course.spatial_source,
-      rail: this.course.rail, junction: this.course.junction
+      rail: this.course.rail, junction: this.course.junction,
+      prepared_passage: this.course.prepared_passage, glass: this.course.glass
     }, null, 2)
   }
 

@@ -15,6 +15,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
 
   @holding "disposable signed Groundward Holding"
 
+  test "the prepared double passage retains the same Door and separate signed phase addresses" do
+    a = AtRestConjoint.roundabout_passage("A")
+    b = AtRestConjoint.roundabout_passage("B")
+    assert a.door == b.door
+    assert a.door == "gallery-door:1"
+    assert a.course == b.course
+    assert a.central_corridor_clear && b.central_corridor_clear
+    assert a.four_point_furnishing == nil
+    assert a.material_receipt == nil
+
+    assert Enum.map(a.phases, & &1.source) == ~w(double-outward double-around double-return)
+    [outward, around, returning] = a.phases
+    assert outward.toward == around.from
+    assert around.toward == returning.from
+    assert outward.inside != []
+    assert returning.inside != []
+
+    for {left, right} <- Enum.zip(a.phases, b.phases) do
+      assert left.source == right.source
+      assert CardRelationings.point(left.from, "B") == right.from
+      assert Enum.map(left.inside, &CardRelationings.point(&1, "B")) == right.inside
+    end
+  end
+
   test "ordinary NINTH reuses native geometry without releasing the registered refusals" do
     cards = CardMotor.initial()
     a = read(cards, "A")

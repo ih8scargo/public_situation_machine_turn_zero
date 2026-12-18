@@ -542,9 +542,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       law = ProjectioningLaw.read(BoundedStageOne.phase_registration(sources))
       {:error, missing} = ProjectioningLaw.require_integrated(law)
 
-      {:reply,
-       %{reading: RoundaboutRegarding.read(roundabout, chart), law: law, missing: missing},
-       socket}
+      %{archive: archive, current: glass} =
+        AtRestGlass.engagingmenting(socket.assigns.cards, chart)
+
+      reading =
+        roundabout
+        |> RoundaboutRegarding.read(chart)
+        |> Map.put(:prepared_passage, AtRestConjoint.roundabout_passage(chart))
+        |> Map.put(:glass, %{
+          archive: Map.take(archive, [:source, :near, :far, :intervening, :through]),
+          current: Map.take(glass, [:source, :front, :back, :eye, :light, :stock_depth, :samples])
+        })
+
+      {:reply, %{reading: reading, law: law, missing: missing}, socket}
     else
       _ ->
         {:reply, %{refusal: "Recover the current signed native-basis source and View A."}, socket}

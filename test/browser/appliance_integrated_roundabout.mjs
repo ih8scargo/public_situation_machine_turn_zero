@@ -62,6 +62,17 @@ try {
     const travelled = JSON.parse(await $("roundabout-measures").textContent())
     assert.equal(travelled.rail.count,169)
     assert.equal(travelled.placed.index,120)
+    const passage = travelled.prepared_passage
+    assert.equal(passage.door, "gallery-door:1")
+    assert.deepEqual(passage.phases.map(phase => phase.source), ["double-outward","double-around","double-return"])
+    assert.deepEqual(passage.phases[0].toward, passage.phases[1].from)
+    assert.deepEqual(passage.phases[1].toward, passage.phases[2].from)
+    assert.equal(passage.central_corridor_clear, true)
+    assert.equal(passage.four_point_furnishing, null)
+    assert.equal(passage.material_receipt, null)
+    near(travelled.glass.current.stock_depth, .009)
+    assert.notDeepEqual(travelled.glass.current.eye.origin, travelled.glass.current.light.origin)
+    assert.equal(travelled.glass.current.samples[2].finite_computation, false)
     assert.deepEqual(travelled.rail.stations.find(row => row.id.endsWith("/024")).a,[4,1.43,-2.62])
     assert.deepEqual(travelled.rail.stations.find(row => row.id.endsWith("/096")).a,[7.4,.71,-4.52])
     await press(button("reverse"))
@@ -89,6 +100,8 @@ try {
     assert.match(law,/THE PUBLIC SITUATION MACHINE/)
     assert.match(law,/26-to-25/)
     assert.match(law,/ASSENT/)
+    assert.match(law,/Plump Croissant Pair Regarding/)
+    assert.match(law,/YT outward, AROUND ABOUT the Seat, XT return/)
     await press(button("return"))
     await waitStatus("Returned to the entering Regard")
     await paint()
@@ -111,7 +124,11 @@ try {
     await waitStatus("Placed 24")
     await press(button("landing"))
     await $("roundabout-condition").filter({hasText:"STANDING FROM HERE OVER ACROSS TOWARD NEXT"}).waitFor()
-    const signedJunctionB = JSON.parse(await $("roundabout-measures").textContent()).junction
+    const reciprocalMeasures = JSON.parse(await $("roundabout-measures").textContent())
+    const signedJunctionB = reciprocalMeasures.junction
+    const [outX,outY,outZ] = passage.phases[0].from
+    reciprocalMeasures.prepared_passage.phases[0].from.forEach((value,index) =>
+      near(value, [outX+3,outZ+5.02,.4-outY][index]))
     for (const key of ["placed_terminal","rail_endpoint"]) {
       const [x,y,z] = signedJunctionA[key]
       signedJunctionB[key].forEach((coordinate, index) => near(coordinate, [x+3,z+5.02,.4-y][index]))

@@ -106,6 +106,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
 
   def acquired_file_origin(_), do: nil
 
+  @doc "Read the prepared single course through the same historical Door in the elected chart."
+  def roundabout_passage(chart) when chart in ["A", "B"] do
+    %{passage: passage} = @workshop_readback
+
+    phases =
+      Enum.zip_with(passage.paths, passage.incidence, fn path, incidence ->
+        %{
+          source: path.id,
+          from: CardRelationings.point(hd(path.points), chart),
+          toward: CardRelationings.point(List.last(path.points), chart),
+          inside: signed(incidence.inside_opening, chart),
+          outside: signed(incidence.outside_opening, chart)
+        }
+      end)
+
+    %{
+      course: passage.id,
+      source: passage.source,
+      door: passage.door.id,
+      door_boundary: signed(passage.door.frame_points, chart),
+      phases: phases,
+      central_corridor_clear: passage.central_corridor_clear,
+      four_point_furnishing: passage.quadranglementing.appointed_four_points,
+      material_receipt: passage.acquired
+    }
+  end
+
   def reliable_six(seat) do
     [seam | _] = hd(CardThreshold.source()["seam"]["halfSections"])["path"]
     AnchoredProjectioning.tongue(seam, seat)
