@@ -1,0 +1,387 @@
+{
+  "candidate": "b16e0c96006f7a464392531c4b691c2538850db2",
+  "authority": [
+    "b95a3916b7fbc22292c503e3fe147b054e3d1961",
+    "4736f89ae22ddf6d9c299b9bc44f20b91e839a4f"
+  ],
+  "scope": "Consequence-bearing joins named by the TWO supplemental PRINTS, read against the exact candidate. Conditional readings, guards and resets can also use nil. Published entries carry scope descriptions without private owner identifiers.",
+  "groups": [
+    {
+      "join": "Held Regarding and Light across registered finite faces",
+      "standing": "recovered",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+          "fields": [
+            "aperture_widths",
+            "signed_ray_span"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex",
+          "fields": [
+            "aperture_outline_office"
+          ],
+          "consumers": [
+            "assets/js/at-rest-two-origins.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Current held A or B Regarding, selected source and same elected instrument",
+      "signedFrame": "A/B CardRelationings, ordered finite corners, oriented incidence and forward parameter",
+      "fileTermTurn": "Closure machine_piece.binding keeps Holding, prior TURN/material and authored revision. The aperture result inherits that scope.",
+      "required": "A finite signed span requires both forward hits strictly inside the same face. An elected mounted width has its own subsequent qualification."
+    },
+    {
+      "join": "Reserved Head and Tail reservations",
+      "standing": "reserved",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "fields": [
+            "reservedZeros",
+            "replacement"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-rooming-fashion.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Current authenticated owner scope, Holding and original signed first locative receipt",
+      "signedFrame": "Localities ONE and TWO; RibbonSection Head frame and distinct prospective Tail edge with A/B chart reads",
+      "fileTermTurn": "Frame antecedent carries TURN, material id and reciprocal-succession revision. Existing authored File provenance is carried by that succession.",
+      "required": "Head adoption requires the matching signed succession and validated AcquiredTail lineage. A Tail reservation continues until its own fitted PINNING."
+    },
+    {
+      "join": "Elected native Corner/Bearing to OAG station and inverse",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+          "fields": [
+            "mounted_registration"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+          "fields": [
+            "station_binding",
+            "station_arrival"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Same authenticated Holding and actual current Road Point, elected Crossing corner/Bearing and Gauge receiver",
+      "signedFrame": "A/B Crossing frame and directed Road and existing signed Gauge frames; ordered oblique Across/UP/OUT retained",
+      "fileTermTurn": "Gauge source carries File descriptor and revision, authored TERM, Road revision and TURN. The ordinary receiver guard also carries geometry and receiver revisions.",
+      "required": "Recover the correspondence and inverse from the elected finite issuing corner/Bearing and owner-local Road Point to the existing Gauge station under these same revisions."
+    },
+    {
+      "join": "Eye, Tail and Gauge signed same-occasion meeting",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+          "fields": [
+            "qualified_same_occasion_meeting"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Owner-local Eye and Interim Tail at the standing Gauge receiver",
+      "signedFrame": "Prepared Eye projection, Tail purchase and genuinely acquired predecessor PINNING retain their signed offices",
+      "fileTermTurn": "The held preceding TURN and its signed purchase are read in Gauge.closure; the same-occasion File/TERM/TURN must match at election.",
+      "required": "Qualify the actual common Eye/Tail/Gauge meeting and inverse through the elected station."
+    },
+    {
+      "join": "PRETEND budget to OAG effort",
+      "standing": "missing",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+          "fields": [
+            "oag_re_reference"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Chosen Holding, centered SIX COB and live ON-ON authorized contact; separate owner-local Stringing and Chaining accounts",
+      "signedFrame": "Directed Road and existing working acceleration; signed local dimensionless weight",
+      "fileTermTurn": "Signed ON-ON subject and receiver use the current owner, Holding, TURN and authored revision. Existing detached comparisons supply no qualifying effort function.",
+      "required": "One positive dimensionless effort rule mapping the separate budgets to the authorized directed motion, with same-Holding authority. Existing rate pairs are detached evidence."
+    },
+    {
+      "join": "Elected finite Cage issuance, screen and signed WIDTH",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+          "fields": [
+            "installed_screen",
+            "mounted_ray_light_width",
+            "signed_loaded_purchase"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+          "fields": [
+            "same_occurrence_joint"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Appointed Machine Piece and selected Holding, Pocketing and Eye/Light",
+      "signedFrame": "Physical Monitor S-E-A-M at TWO, distinct panes and reliable FOUR; selected finite Cage issuing chart and separate Projectioning chart",
+      "fileTermTurn": "Closure binding includes current pocket, material TURN and authored revision. Actual purchase requires the signed File and occurrence at that receiver.",
+      "required": "Qualify mounted same-occurrence Ray/Light and finite issuing boundary, then subsequent Projectioning WIDTH. COB remains weightless."
+    },
+    {
+      "join": "Finite elected Projectioning and receiving",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+          "fields": [
+            "signed_open_faces",
+            "ordered_signed_measure",
+            "clear_forward_line",
+            "moving_axis",
+            "intermediate_normal",
+            "receiving_assent",
+            "signed_cage_mount"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex"
+          ]
+        }
+      ],
+      "ownerLocality": "Elected finite Cage and Gallery in the current phase",
+      "signedFrame": "Signed issuing faces, forward Ray, moving axis, intermediate normal and Registry through Rail Line",
+      "fileTermTurn": "ProjectioningLaw reads the phase. Its incomplete fields furnish no File, TERM or TURN binding. Require the owner-local elected phase and signed File revision at the receiving gate.",
+      "required": "Common signed finite line, ordered measures and inverse, elected mounting and explicit receiving assent."
+    },
+    {
+      "join": "Authored material opening and fitted Tail",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+          "fields": [
+            "material_head_confirmation",
+            "material_tail_pinning"
+          ],
+          "consumers": [
+            "assets/js/at-rest-aperture.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "fields": [
+            "firstMaterialOpening",
+            "secondMaterialConfirmation"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-rooming-fashion.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex",
+          "fields": [
+            "operativeTail"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+          "fields": [
+            "actualPinning"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+          "fields": [
+            "actualPinning"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_wedging_needle.ex",
+            "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+          ]
+        }
+      ],
+      "ownerLocality": "The present signed ROOMING and elected material receiver, with the first and second XT localities distinct",
+      "signedFrame": "Separate Head frame, prospective Tail edge, settlement/Needle chart and receipt provenance",
+      "fileTermTurn": "Signed draft and selected File/TERM/TURN require the actual receiver and confirmed prior succession.",
+      "required": "Actual first opening and separate fit/confirmation and Tail PINNING remain due at their own phase."
+    },
+    {
+      "join": "TURN-specific Groundward PINNING and separate Folders",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+          "fields": [
+            "fittedSegmentPinning",
+            "exact_file_wall_crossing",
+            "fitted_segment_pinning"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "The active owner-local prepared /01 or acquired TURN and the independent Grounding EN-Standing-Menting and EN-Furnishing-Mentings Folder offices",
+      "signedFrame": "Groundward receiver chart, signed Side–Side Pocketing, File/Wall crossing and SEVENTH segment",
+      "fileTermTurn": "file_trace retains descriptor revision and folder, authored TERM and marks; weaving records material TURN and predecessor separately.",
+      "required": "Actual elected fit and signed TURN-specific retention to the respective Folder office."
+    },
+    {
+      "join": "Supported Pivot, Footing and Needle–Collar",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/common_pittoning.ex",
+          "fields": [
+            "supported_pivot"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+            "lib/public_situation_machine_turn_zero/architecture/held_purchase.ex",
+            "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex",
+          "fields": [
+            "fitted_footprint"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+          "fields": [
+            "mounted_joint"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "lib/public_situation_machine_turn_zero/architecture/same_material_geometry.ex"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+          "fields": [
+            "mounted_joint"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "lib/public_situation_machine_turn_zero/architecture/same_material_geometry.ex"
+          ]
+        }
+      ],
+      "ownerLocality": "Appointed Human Machine Piece in the selected successive PUFFING and SECOND XT, each Little ROUNDING Footing at its own phase",
+      "signedFrame": "Central Needle, signed bearing, Cage, Cushion, Collar, both Footings and elected common finite support",
+      "fileTermTurn": "Existing phase comparison carries the current Holding and prepared/elected revisions; require the loaded File, TERM and same TURN for an actual support fit.",
+      "required": "Actual supported common pivot and fitted footprint/joint under the selected signed Needle–Collar and Cushion."
+    },
+    {
+      "join": "Camera WITH Eye and independent B’s retained ordered source",
+      "standing": "held",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+          "fields": [
+            "mounted_camera",
+            "same_occurrence_seventh"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+          "fields": [
+            "fifthPoint"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+          ]
+        }
+      ],
+      "ownerLocality": "Elected B’s own prepared receiver, File and Camera WITH Eye at NINTH; A’s chart coordinate inverse is separately available",
+      "signedFrame": "Independent signed THREE/Purchasing Point/FOUR/FIVE THROUGHBY SEVENTH, registered NINTH optic and EIGHT Bearings",
+      "fileTermTurn": "Retained /02 receiver and authenticated File/TERM/TURN remain required for the same-occasion Camera pose and mounted incidence.",
+      "required": "Common finite Camera–Monitor incidence, exact THROUGHBY SEVENTH, appointed Doll transfer and inverse. Prepared independent B exists at its own source."
+    },
+    {
+      "join": "Unelected or refused operations",
+      "standing": "inapplicable",
+      "fields": [
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "fields": [
+            "pending",
+            "election",
+            "lastAcquisition"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+            "assets/js/at-rest-rooming-fashion.js"
+          ]
+        },
+        {
+          "producer": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+          "fields": [
+            "parallel incidence",
+            "off-face signed_ray_span"
+          ],
+          "consumers": [
+            "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+            "assets/js/at-rest-aperture.js"
+          ]
+        }
+      ],
+      "ownerLocality": "Unselected, canceled, stale, wrong-owner or guarded material/optical packet in its native scope",
+      "signedFrame": "The active frame is required for a real operation; absent or inadmissible input remains absent.",
+      "fileTermTurn": "No material or station File/TERM/TURN is issued by refusal.",
+      "required": "The applicable existing explicit election, successor, owning scope and finite evidence."
+    }
+  ]
+}
