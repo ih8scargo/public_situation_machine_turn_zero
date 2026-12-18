@@ -1,0 +1,278 @@
+{
+  "entry": {
+    "commit": "4c0eab5b873a2373507b576f3f2dcd81b1a0c9e1",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-e3-sounding-successor/entry.json"
+  },
+  "candidate": "7cbfea21c598f7d9008497c9b897695dec4e763a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-e3-sounding-successor/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/e3-sounding-successor.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "5022ddbb57186d4977417f16f7bdaeaf13bff510",
+    "profile": "Earline documentary record. Peer exact Sounding Rod and OAG executable 2352e2e62776c71bc6b6df34f8ab275a3ae60b8b, sealed at f53ab3c21b226df33f20a236379605a977a4d50b."
+  },
+  "register": {
+    "commit": "7cbfea21c598f7d9008497c9b897695dec4e763a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Signed E3 and archived paired Glass rays retain chart order and exact inverse without merging physical owners."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Keep centered SIX and separate Wall edge and full Screen center. Mounted fit remains held."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact prepared Purchase guard, ordered preceding TERM/TURN and separate independent acquisition hold."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Retain native Caging and Stand provenance. No appointed triangle linkage inferred."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Maintain owner-local Screen, Needle, and exact File revision and TERM custody."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Exact archival normal, forward/backward and Key stock refusal reproduced; current mounted E3-to-Glass and actual forward Light await qualification."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Keep straight reciprocal SIXTH references distinct from particular Arc and measured reference legs."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Keep signed J06 adverse and separate Table-normal and oblique readings."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "Preserve distinct Eye TWO, seated origin, Groundward and ZERO sources."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Retain invariant Snail House Camera and separate traveling Camera witnesses."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Preserve actor-local Theatre Groundward and independent custody."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Retain owner-local Cabinet ancestry and explicit authorization for any ordinary Folder."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Retain explicit File selection, exact source and revision, and separate File File office."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Verified historical contextual Weather labels and guarded Sounding. Neither creates material authority."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Exact Harbor Return and resumed withdrawal passed without material acquisition."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Retain distinct fixed Table, local Camera pose and measured visibility."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "Retain the distinct signed succession and prepared Coiling."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "Preserve the inherited SIX measure."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "NINTH and Sounding preserve same camera, scene source and exact Return on the signed ordinary route."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify exact artifact, index, gate and issue."
+    },
+    "local": {
+      "result": "passed",
+      "account": "52 focused Elixir and 15 JS passed; repeated exact signed E3, Key, paired Glass and ordered prepared Purchase on the successor.",
+      "evidence": {
+        "commit": "7cbfea21c598f7d9008497c9b897695dec4e763a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/e3-sounding-successor.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Computed original archived near/far ordered vertices and signed A/B inverse; reconciled previous exact probes and all five served historical names.",
+      "evidence": {
+        "commit": "7cbfea21c598f7d9008497c9b897695dec4e763a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/e3-sounding-successor.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "NINTH, Sounding and Harbor pointer, touch and keyboard returned exactly; resumed keyboard Harbor withdrew. Installed E3 receiver and owner-approved chooser remain held."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Original Key interference and finite, wrong-side and authorization refusals retain their original signed scope.",
+      "evidence": {
+        "commit": "7cbfea21c598f7d9008497c9b897695dec4e763a",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/e3-sounding-successor.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Retain the existing Diagonal A ascending and B descending signed historical identities, the straight SIXTH references, inherited J06 and actual mounted COB holds. Require a signed NINTH chart witness before making orientation claims for that viewpoint.",
+    "Preserve separate Caging and Stand, two authored Toe stitches and separate overhead guide, both Arc offices, owner-local Screens, legitimate NIL and signed J06 adverse.",
+    "Preserve arbitrary local file privacy, independently elected Folder/File, exact Return, original optical refusals and supported Camera/receiver scope."
+  ]
+}
