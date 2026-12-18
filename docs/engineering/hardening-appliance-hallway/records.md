@@ -363,3 +363,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Earline · Fitted Assembly and Native Closureing
 
 [Receiving Return](earline-fitted-assembly-closureing/receiving.md) · [Interim Return](earline-fitted-assembly-closureing/interim.md) · [Independent Return](earline-fitted-assembly-closureing/README.md) · [Verification](earline-fitted-assembly-closureing/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-fitted-assembly-closureing/entry.json)
+
+### Earline · Machine Piece, two Footings and approaching Landinging
+
+[Receiving Return](earline-machine-piece-two-footings/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json)
