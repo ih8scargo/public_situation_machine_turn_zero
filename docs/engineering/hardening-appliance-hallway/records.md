@@ -388,6 +388,10 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 [Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json) · [Interim Source Return](earline-zero-one-oag/interim.md) · [Interim Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-interim/return.json). [NEAR Aperture and Reserved ZEROs Return](earline-zero-one-oag/near-aperture-reserved-zeros.md). [S-E-A-M at TWO and FOUR THROUGH SIXTEEN Return](earline-zero-one-oag/seam-two-sixteen-oag.md). The Workshop and office matrices, all four native corner Regardings in both charts and strict finite boundary refusals were independently verified. Exact `7f41802d` connected OAG reproduced ordered UP/OUT and exact Return. NEAR/FAR, Monitor and reliable FOUR have separate source bounds. Distinct reserved references verified at phase zero. Elected station arrival, fitted WIDTH, ordinary explicit ZERO standings and the PRETEND effort mapping remain open. AT REST YELLOW.
 
+### Earline · SIXTH TO and SEVENTH TOWARD
+
+[Receiving and source crosswalk](earline-cob-roundabout/sixth-to-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-sixth-to-appointment-receiving/return.json). Human appointment received. The four existing CI offices and exact native baseline sources are traced. Ordinary signed SIXTH replay awaits the filed scoped executable. AT REST YELLOW.
+
 ### Earline · J06 reference incidence and B SEVENTH elevation
 
 [Supplemental Receiving](earline-cob-roundabout/j06-receiving.md) · [Independent exact Return](earline-cob-roundabout/j06-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-j06-seventh-elevation-replay/return.json). On `9fd9566f`, J06 traces to the retained Road and Pocketing frames. Prepared B remains .053949487 early. The independent Cloth comparison recovered both signed edge trials. Same-occurrence B elevation-to-J06 depth remains unregistered. AT REST YELLOW.
