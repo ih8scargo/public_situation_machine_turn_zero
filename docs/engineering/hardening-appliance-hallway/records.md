@@ -638,3 +638,7 @@ Gobbs receives the three-posture Come Aboard charge. Authenticated ordinary poin
 ### Gobbs · Reliable HERE Square and SECOND–SEVENTH common Plane
 
 Gobbs receives the common Monitor Plane and reliable HERE wedge lock. The first native Reading separates the prepared Monitor FOUR faces by finite bounds, reproduces signed body and plane references, and files the residual register. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-here-square-common-plane/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-here-square-common-plane-first-reading/return.json)
+
+### Gobbs · Recursive Pocketings, independent Landingings and Common Screen
+
+The first native Reading recovers the signed /01 offset and full SIX framing measure. The fourteen wrong-Door cases refuse, and the independent Landingings, retained TURN references, authorized Pathway and Jacket antecedents are filed with their remaining qualifications. [Interim Return](gobbs-recursive-pocketing/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-recursive-pocketing-first-reading/return.json)
