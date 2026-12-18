@@ -626,3 +626,7 @@ Gobbs receives RECEDING and rising Relationings and Finding FROM Looking. The fi
 ### Gobbs · Wider aperture First Reading
 
 Gobbs receives Standing FROM and FOR Regarding FROM UP UPON NINTH. Source readback reproduces signed cancellation and preserves the nonzero chord, native Gallery and SEVENTH paths, and distinct Stringing and Chaining accounts. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-wider-aperture/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-wider-aperture-first-reading/return.json)
+
+### Gobbs · Finite Window First Reading
+
+Gobbs receives THERE standing first, Second Witness and Returning Hailings through FIVE. The source read carries finite Glass and lower Wall refusals, distinct retained FROM and Gauge records, and the recomputed strict NEAR controls. Actual OAG arrival and material receipt remain held. [Interim Return](gobbs-finite-window/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-finite-window-first-reading/return.json)
