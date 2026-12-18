@@ -1,0 +1,142 @@
+import assert from "node:assert/strict"
+import {readFile, writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const profiles = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const layouts = [[1280, 920, "pointer"], [390, 844, "touch"], [844, 390, "keyboard"]]
+const pointInB = ([x, y, z]) => [x + 3, z + 5.02, .4 - y]
+const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-9, `${a} != ${b}`)
+const reciprocal = (a, b) => a.forEach((point, index) =>
+  pointInB(point).forEach((ordinate, axis) => close(ordinate, b[index][axis])))
+const corners = ["lower-left", "upper-left", "upper-right", "lower-right"]
+const legs = ["XT TOWARD XT", "XT TOWARD YT", "YT TOWARD YT", "YT TOWARD XT"]
+const evidence = {build, layouts: []}
+
+async function owner(profile, electedTurn, [width, height, mode]) {
+  const viewport = mode === "keyboard" ? {width: 1280, height: 920} : {width, height}
+  const context = await browser.newContext({viewport, hasTouch: mode === "touch", reducedMotion: "reduce"})
+  const page = await context.newPage()
+  const errors = []
+  page.on("pageerror", error => errors.push(error.message))
+  const act = locator => mode === "touch" ? locator.tap() : mode === "keyboard" ? locator.press("Enter") : locator.click()
+  const open = async locator => {
+    if (await locator.getAttribute("open") === null) await act(locator.locator(":scope > summary"))
+  }
+
+  try {
+    assert.equal((await page.goto(entrance)).status(), 200)
+    const account = page.locator(".phx-connected #steward-profile")
+    await account.waitFor()
+    if (await account.getAttribute("open") === null) await account.locator(":scope > summary").click()
+    const form = page.locator("#steward-credentials")
+    await form.locator("#profile_name").fill(profile)
+    await form.locator("#profile_password").fill("synthetic-private-passphrase")
+    await form.locator('[name="profile[action]"][value="return"]').click()
+    await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+    if (mode === "keyboard") await page.setViewportSize({width, height})
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+    await open(page.locator("#at-rest-things"))
+    await act(page.locator("#at-rest-choice-ninth-perch"))
+    const aperture = page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]')
+    await aperture.waitFor()
+    const hook = page.locator("#at-rest-hook")
+    const snapshot = () => hook.evaluate(element => {
+      const app = window.liveSocket.owner(element).getHook(element).appliance
+      return {standing: app.context.standing, receiver: app.context.receiver_revision,
+        view: app.aperture.dataset.view, source: app.context.selected.source}
+    })
+    const read = () => hook.evaluate(element =>
+      window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.sixth_to)
+
+    await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+    const before = await snapshot()
+    assert.equal(before.standing.turn, electedTurn)
+    const panel = page.locator("#at-rest-conjoint")
+    const control = name => panel.locator(`[data-conjoint-action="${name}"]`)
+    await open(panel)
+    await panel.and(page.locator('[data-chart="A"]')).waitFor()
+    await panel.getByText(/XT TO YT · Doll Upstanding Stand source review/).waitFor()
+    await panel.getByText(/YT TO XT · Situationing Stage Floor \/ ROUNDABOUT Gallery Ceiling/).waitFor()
+    const A = await read()
+    await act(control("B"))
+    await panel.and(page.locator('[data-chart="B"]')).waitFor()
+    const B = await read()
+    assert.equal(A.chart, "A")
+    assert.equal(B.chart, "B")
+    for (const reading of [A, B]) {
+      const {xt_to_yt: stand, yt_to_xt: wall, turn} = reading
+      assert.equal(stand.toward, "XT TOWARD YT OVER ACROSS XT TO YT")
+      assert.equal(wall.toward, "YT TOWARD XT OVER ACROSS YT TO XT")
+      assert.equal(stand.mounted_stand, null)
+      assert.equal(wall.mounted_wall, null)
+      assert.equal(stand.workshop.course.signed.length, 25)
+      assert.ok(stand.workshop.course.developed > stand.workshop.course.chord)
+      assert.deepEqual(wall.face_offices, ["Situationing Stage Floor", "ROUNDABOUT Gallery Ceiling"])
+      assert.equal(wall.appointed_extent, 6)
+      close(wall.collar.chord, 6)
+      close(wall.surveyed.developed, 4 * Math.SQRT2)
+      assert.deepEqual(wall.surveyed.reciprocal, [...wall.surveyed.signed].reverse())
+      close(reading.screen.diagonal_over_edge, Math.SQRT2)
+      assert.equal(reading.framing.point_fifteen_identity, null)
+      if (electedTurn === 0) {
+        assert.deepEqual(turn, {standing: "AT REST", index: 0, acquired: null})
+      } else {
+        assert.equal(turn.standing, "recorded")
+        assert.equal(turn.index, electedTurn)
+        assert.equal(turn.event.operation, "surface_open")
+        assert.equal(turn.seventh.phase.office, "new-aperture")
+        assert.ok(turn.seventh.inverse_residual < 1e-9)
+        assert.notDeepEqual(turn.seventh.source.signed, turn.seventh.carried.signed)
+        assert.deepEqual(turn.quadrangling.entrances.map(corner => corner.corner), corners)
+        assert.deepEqual(turn.quadrangling.legs, legs)
+        assert.deepEqual(turn.quadrangling.projectionings, ["A", "B", "A"])
+        close(turn.cob.address_separation, 0)
+        assert.deepEqual(turn.cob.pin, turn.cob.retained_reference.tail)
+        assert.ok(turn.cob.retained_reference.length > 0 && turn.cob.traversaling.length > 0)
+        assert.notEqual(turn.cob.retained_reference.extent, turn.cob.traversaling.extent)
+        assert.equal(turn.cob.mounted_return, null)
+      }
+    }
+
+    reciprocal(A.xt_to_yt.workshop.course.signed, B.xt_to_yt.workshop.course.signed)
+    reciprocal(A.yt_to_xt.surveyed.signed, B.yt_to_xt.surveyed.signed)
+    reciprocal(A.yt_to_xt.collar.signed, B.yt_to_xt.collar.signed)
+    if (electedTurn > 0) {
+      reciprocal(A.turn.quadrangling.circuit, B.turn.quadrangling.circuit)
+      reciprocal(A.turn.seventh.carried.signed, B.turn.seventh.carried.signed)
+    }
+
+    await act(control("return"))
+    assert.equal(await panel.getAttribute("open"), null)
+    assert.deepEqual(await snapshot(), before)
+    assert.deepEqual(errors, [])
+    return {A, B, exactReturn: true}
+  } finally {
+    await context.close()
+  }
+}
+
+try {
+  for (const layout of layouts) {
+    const acquired = await owner(profiles.teacher, 2, layout)
+    const atRest = await owner(profiles.visitor, 0, layout)
+    const pick = ({xt_to_yt, yt_to_xt, screen, return_reference}) =>
+      ({xt_to_yt, yt_to_xt, screen, return_reference})
+    assert.deepEqual(pick(acquired.A), pick(atRest.A))
+    assert.deepEqual(pick(acquired.B), pick(atRest.B))
+    evidence.layouts.push({layout, acquired, atRest})
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(evidence), {mode: 0o600})
+    console.log("Completed", layout)
+  }
+} finally {
+  await browser.close()
+}

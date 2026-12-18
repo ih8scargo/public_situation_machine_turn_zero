@@ -1112,6 +1112,22 @@ export class AtRestConjoint {
       row.title = source
       return row
     })
+    const {xt_to_yt: stand, yt_to_xt: wall, turn} = reading.sixth_to
+    const sixthRows = [
+      [stand.inscription, `${stand.appointed} · ${stand.toward}. ${stand.required}`],
+      [wall.inscription, `${wall.face_offices.join(" / ")} · appointed ${wall.appointed_extent} u · ` +
+        `filed Wall ${wall.surveyed.developed.toFixed(6)} u · ${wall.toward}. ${wall.required}`],
+      ["SIXTH and SEVENTH", turn.standing === "recorded"
+        ? `TURN ${turn.index} · ${turn.quadrangling.legs.join(" → ")} · signed SEVENTH carried.`
+        : turn.required ?? "Standinging Landinging AT REST · acquisition unelected."]
+    ].map(([label, value]) => {
+      const row = document.createElement("li")
+      const heading = document.createElement("strong")
+      heading.textContent = label
+      row.dataset.sixthReference = label
+      row.append(heading, " · ", value)
+      return row
+    })
     const heldRows = reading.held.map(({office, required}) => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -1151,7 +1167,7 @@ export class AtRestConjoint {
       description.textContent = locality
       return [term, description]
     }))
-    this.offices.replaceChildren(...officeRows)
+    this.offices.replaceChildren(...officeRows, ...sixthRows)
     this.held.replaceChildren(...heldRows)
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [
