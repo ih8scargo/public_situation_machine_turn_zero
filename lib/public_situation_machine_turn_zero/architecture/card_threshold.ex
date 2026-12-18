@@ -28,7 +28,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
     doors = ResponsiveApproach.source()["doors"]
     [antecedent | _] = doors
 
-    with %{"bearing" => onward} = door <- Enum.find(doors, &(&1["id"] == id)) do
+    with {%{"bearing" => onward} = door, index} <-
+           doors |> Enum.with_index() |> Enum.find(fn {door, _} -> door["id"] == id end) do
       world = Computatorium.native_world()
       [_, _, seat] = world["fixed"]["zero_one"]
       [foot, top] = world["fixed"]["post"]
@@ -39,6 +40,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
       pivot = &turn_about(&1, seat, normal, radians)
       inverse = &turn_about(&1, seat, normal, -radians)
       limit = gallery_limit(eye, onward, world["eight"])
+      opening = gallery_opening(door)
+      source_opening = gallery_opening(antecedent)
+      face_read = &chart(&1, opening.center, opening.axes)
+      face_return = &resolve(face_read.(&1), source_opening.center, source_opening.axes)
 
       pockets =
         Enum.map(@source["pockets"], fn pocket ->
@@ -69,9 +74,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
                 [pocket["center"] | pocket["footprint"]],
                 inverse
               ),
+            pretend: gallery_pocket(door, pocket, center, stock, face_read, face_return),
             optics: optics
           }
         end)
+
+      [first, second] = pockets
+      offset = difference(second.pretend.ordinates, first.pretend.ordinates)
 
       %{
         door: id,
@@ -97,10 +106,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
           gallery_residual([antecedent["threshold"]], [door["threshold"]], pivot),
         outline_residual: gallery_residual(antecedent["points"], door["points"], pivot),
         finite_shell_limit: limit,
+        pretend: %{
+          opening:
+            Map.put(opening, :source, "responsive-registration.json#/doors/#{index}/points"),
+          offset: offset,
+          reverse_offset: MaterialRibbon.scale(offset, -1)
+        },
         pockets: pockets,
         mounted: nil
       }
     end
+  end
+
+  defp gallery_opening(%{"points" => [low, across, high, _], "bearing" => forward}) do
+    %{
+      center: low |> MaterialRibbon.add(high) |> MaterialRibbon.scale(0.5),
+      axes: [
+        low |> difference(across) |> MaterialRibbon.unit(),
+        high |> difference(across) |> MaterialRibbon.unit(),
+        forward
+      ]
+    }
+  end
+
+  defp gallery_pocket(door, pocket, center, stock, face_read, face_return) do
+    [u, v, station] = ordinates = face_read.(center)
+    corners = Enum.map(stock, face_read)
+    half_width = door["width"] / 2
+    half_height = door["height"] / 2
+    lateral = half_width - Enum.max(Enum.map(corners, fn [u, _, _] -> abs(u) end))
+    {bottom, top} = Enum.min_max(Enum.map(corners, fn [_, v, _] -> v end))
+    margins = %{lateral: lateral, top: half_height - top, bottom: bottom + half_height}
+
+    %{
+      address: "#{door["id"]}/PRETEND/Pocketing/#{pocket["ordinal"]}",
+      antecedent: pocket["key"],
+      ordinates: ordinates,
+      projected_address: [u, v],
+      projection_extent: -station,
+      opening_margins: margins,
+      inside_opening: Enum.all?(Map.values(margins), &(&1 >= 0)),
+      returned_center: face_return.(center),
+      inverse_residual:
+        gallery_residual([center | stock], [pocket["center"] | pocket["footprint"]], face_return)
+    }
   end
 
   defp gallery_residual(from, toward, transform) do

@@ -3590,8 +3590,8 @@ class Aperture {
       const drawing = new THREE.Group()
       drawing.add(marker(pivot, accent), stroke([pivot, ...pockets.map(row => row.center)], accent, {dashed: true}))
       for (const row of pockets) {
-        const supported = row.shell_margin >= 0 && row.optics.A.directedReceiving
-        drawing.add(stroke(row.footprint, supported ? 0x82cbbf : 0xf18c79, {closed: true, dashed: true}))
+        const directed = row.shell_margin >= 0 && row.optics.A.directedReceiving
+        drawing.add(stroke(row.footprint, directed ? 0x82cbbf : 0xf18c79, {closed: true, dashed: true}))
       }
       this.scene.add(drawing)
       this.roomingRegard = {...request, reading, drawing}
@@ -3668,12 +3668,15 @@ class Aperture {
         : null
     if (regarding) {
       const {room, gallery} = regarding.reading
-      const pockets = gallery.pockets.map(row => `Pocketing ${row.ordinal} · ` +
-        (row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
-          row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"))
+      const pockets = gallery.pockets.map(row => {
+        const projected = row.pretend.inside_opening ? "within the projected Opening" : "outside the projected Opening"
+        const optical = row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
+          row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"
+        return `Pocketing ${row.ordinal} · PRETEND registration ${projected} · ${optical}`
+      })
       this.element("native-status").textContent =
         `FROM WITHIN ${room.id} · ${gallery.regarding.carrier} · Gallery ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
-        `${pockets.join(" · ")}. Mounted passage held.`
+        `${pockets.join(" · ")}. Signed PRETEND offset ${formatValue(gallery.pretend.offset[2])} u. Mounted passage held.`
     } else {
       this.element("native-status").textContent = succession ?? notes[native.phase]
     }

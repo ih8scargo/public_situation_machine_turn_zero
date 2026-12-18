@@ -1,6 +1,55 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardThresholdTest do
   use ExUnit.Case, async: true
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardThreshold}
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    CardThreshold,
+    InauguralComingAboard,
+    ResponsiveApproach
+  }
+
+  test "each surveyed Door registers its own finite PRETEND pair with an exact source inverse" do
+    sources = CardThreshold.source()["pockets"]
+    pose = ResponsiveApproach.initial()
+
+    for {door, index} <- Enum.with_index(ResponsiveApproach.source()["doors"]) do
+      id = door["id"]
+      gallery = CardThreshold.gallery_rotation(id)
+      [first, second] = gallery.pockets
+      [a, _, c, _] = door["points"]
+      assert gallery.pretend.opening.center == Enum.zip_with(a, c, &((&1 + &2) / 2))
+
+      assert gallery.pretend.opening.source ==
+               "responsive-registration.json#/doors/#{index}/points"
+
+      assert List.last(gallery.pretend.opening.axes) == door["bearing"]
+      assert gallery.pivot == gallery.rotated_seat
+      assert gallery.mounted == nil
+
+      [u, v, advance] = gallery.pretend.offset
+      assert_in_delta u, 0, 1.0e-12
+      assert_in_delta v, 0, 1.0e-12
+      assert_in_delta advance, 1.7280350850198265, 1.0e-12
+      assert gallery.pretend.reverse_offset == Enum.map(gallery.pretend.offset, &(-&1))
+
+      for {pair, inherited, depth} <- Enum.zip([[first, second], sources, [3.1, 1.371964915]]) do
+        registered = pair.pretend
+        assert registered.address == "#{id}/PRETEND/Pocketing/#{inherited["ordinal"]}"
+        assert registered.antecedent == inherited["key"]
+        assert registered.inside_opening
+        assert registered.inverse_residual < 1.0e-12
+        assert_in_delta registered.projection_extent, depth, 1.0e-9
+        assert_in_delta registered.opening_margins.lateral, 0.27, 1.0e-12
+        assert_in_delta registered.opening_margins.top, 0.32, 1.0e-12
+        assert_in_delta registered.opening_margins.bottom, 1.53, 1.0e-12
+        assert {:error, _} = InauguralComingAboard.prospect(id, registered.address, [0, 0], pose)
+      end
+
+      if index > 0, do: assert(InauguralComingAboard.pockets(id) == [])
+    end
+
+    assert CardThreshold.gallery_rotation("ROOMING/09") == nil
+  end
 
   test "a named originating ROOMING precedes election, particularization and READYING-MENTING" do
     initial = CardMotor.initial()

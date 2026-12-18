@@ -175,8 +175,16 @@ try {
       assert.deepEqual(await read(), galleryStanding)
       assert.equal(compared.mounted, null)
       assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
+      assert.equal(compared.pretend.opening.source, `responsive-registration.json#/doors/${ordinal - 1}/points`)
+      assert.ok(Math.abs(compared.pretend.offset[2] - 1.728035085) < 1e-9)
+      assert.ok(compared.pretend.offset.every((value, i) => value + compared.pretend.reverse_offset[i] === 0))
+      assert.match(await $("native-status").textContent(), /PRETEND registration within the projected Opening/)
       for (const row of compared.pockets) {
         assert.ok(row.inverse_residual < 1e-9)
+        assert.equal(row.pretend.address, `${door}/PRETEND/Pocketing/${row.ordinal}`)
+        assert.equal(row.pretend.antecedent, row.antecedent)
+        assert.ok(row.pretend.inside_opening && row.pretend.inverse_residual < 1e-9)
+        assert.ok(Math.abs(row.pretend.opening_margins.lateral - 0.27) < 1e-9)
         assert.notDeepEqual(row.optics.A.eye.origin, row.optics.A.projection.origin)
         assert.equal(row.optics.A.directedReceiving, row.optics.B.directedReceiving)
         assert.equal(row.optics.A.monitorThrough, false)
@@ -188,6 +196,10 @@ try {
       assert.deepEqual(await read(), galleryStanding)
       assert.deepEqual(galleryStanding.approach, within.approach)
       if (ordinal !== 1) {
+        const preparedReceiver = await request({
+          action:"door", door, receiver:compared.pockets[0].pretend.address
+        })
+        assert.match(preparedReceiver.refusal, /no directed receiver/)
         const foreign = await request({action:"door", door, receiver:"rooming:pretend/01/pocketing/01"})
         assert.match(foreign.refusal, /no directed receiver/)
         assert.deepEqual(await read(), galleryStanding)
