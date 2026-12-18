@@ -1,0 +1,25 @@
+# Conjoint addendum — J06 reference incidence · 45° PRETEND and actual SEVENTH elevationing · Tuple Ship B
+
+December 17, 2026 · Human-authorized supplemental PRINT toward Gobbs, Bill Green XXIII and Earline. Deliver individually. Continue the [current ROUNDABOUT conjoint commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f642f18672ff6d801d765a53f2070c4d07aa494b/docs/correspondencing/conjoint-cob-roundabout-tail-sail-cloth-two-reciprocal-arcs-composementing-2026-12-17.md), SAME JANUSITE Atlas, current custody, Invariants and holds.
+
+## Human recovery and existing appointmenting
+
+Human identifies J06 as likely **reference geometry of incidence where the NEAR aperture meets the Monitor plane**. Recover the exact J06 surface/plane, selected interval, actual phase, normal, source and orientation in the Atlas and native records; verify this identification rather than assume it. Keep reference as reference; do not shift the reference plane or enlarge the aperture to erase a miss.
+
+The [December 13 Human SEVENTH Sail Cloth elevation appointmenting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36513dcbb711cfb1cc5e28350d520916e5252a44/docs/correspondencing/seventh-sail-cloth-elevation-appointmenting-2026-12-13.md) explicitly establishes:
+
+- 45° PRETEND prepared reference elevation.
+- Actual Resolutioned elevation atan(1/√2) = 35.264389683° FOR DEFORMATIONING WITHIN SEVENTH, through RE-STEPPING CUBICAL framing.
+- Signed difference actual minus prepared = −9.735610317°. Collar takes on DEFORMATIONING THROUGH BY Sail Cloth upon RE-STEPPING; prepared Cloth .96 × .22 remains reference. Do not treat the difference as an invented hinge, per-TURN cumulative twist or universal azimuth shift.
+
+## Specific inspectioning
+
+Take the [exact J06 adverse](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1c7cfb1dea709db0449e2f287513941e8162020e/docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-archways/verification.json), independently corroborated in [Bill's ROUNDABOUT Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a240e90dcfa8279b6b3d4549fd2f13eb75e7377/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-tail-sail-cloth.md) and [Earline's replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e70a99be5c5f485ee536eb4e428b80d147bf8125/docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/archways-replay.md): A TURN 1 / independently prepared B TURN 0, RE-SEATING unelected; nearest finite intersection depth 1.9460505128322954 before elected interval [2,10] by .05394948716770464 depth units, perpendicular residual .017423593 u, no common forward Light. Preserve these signed controls and actual negative/positive comparators.
+
+1. Recover and independently read the J06 reference geometry, literal near aperture / Monitor plane vs actual SEVENTH operative receiving extent, projected TWO, NINTH and signed Eye/Ray and Light ALONGSIDE WITH. Distinguish reference incidence, projected appearance, physical stock and qualified receiving passage.
+2. Compare prepared 45° against actual appointed 35.264389683° SEVENTH Resolutioning with exact axis/local origin, signed plane, ordered corners, phase, same source and receiver, appropriate CUBICAL framing and existing Collar/Sail Cloth DEFORMATIONING. Evaluate in **Tuple Ship B's own seated locality, actual elected Bearing and own near aperture**, especially the approach TOWARD the offered material, not merely A's chart re-expressed or a diagnostic reversal. Show A and independent B reciprocal signed forward/inverse readings; preserve separate Table-relative half-extent and reciprocal OVER ACROSS.
+3. Calculate the signed intersection/depth change, finite UV, interval/through-span and common forward Light for each qualified comparison. Can the elevationing difference account for the .053949487 residual? Measure, do not presume. No invented transform, source shift, arbitrary fixture or premature acquisition. If reference/actual phases differ, register their separate scopes. A signed positive result at the correct elected phase and retained contrary controls are distinct from informational Hailing or prepared B readiness.
+
+**Bill:** recover exact source and geometry in SAME Atlas, comparative signed plates/operands and exact remaining gap. **Gobbs:** exercise smallest native join with signed existing producer/consumer, prove same-occasion finite receipt where lawful; no new control, no change to invariant reference. **Earline:** independently replay both ordered elevations, especially B's own viewpoint, confirm exact residual and refusals; distinguish legitimately NIL unelected acquisition and required readiness. Publish exact source, phase, test and result in individual role Returns. Preserve COB ONE completion, both arcs and all other ROUNDABOUT scope; no inferred resolution, Human Furnishing suspended, AT REST YELLOW.
+
+COMMON ONWARD.
