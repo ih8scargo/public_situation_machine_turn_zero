@@ -156,7 +156,7 @@ export class SameMaterial {
   advance(key) {
     const p = this.reading
     if (!p || order[this.step] !== key || this.button(key).disabled) return
-    const {collar,faces,phases,bar,light,ray} = this.mount
+    const {collar,faces,phases,bar,light,ray,central_needle} = this.mount
     const status = this.part("course-status")
     const fixed = [ray.native,light.native,bar.seated]
     if (collar) fixed.push(collar.here.native,collar.there.native)
@@ -167,7 +167,9 @@ export class SameMaterial {
       this.draw(fixed,[...faces.map(f => f.native),...ends,p.seventh.carried,p.frame.native.corners])
       const through = collar ? [collar.here,collar.there].filter(line => line.prepared_stock.interval).length : null
       const stock = through === null ? "" : ` · Prepared Cushion–Pan span ${through}/2 Collar lines · Loaded fit held.`
-      note = p.staging.locality + " · SEVENTH retained." + stock + " No RE-STANDING or RE-STEP."
+      const halfSpans = central_needle.trial_spans.map(trial => trial.half.toFixed(10)).join(", ")
+      note = p.staging.locality + " · SEVENTH retained." + stock +
+        " · Needle through the center · Comparative HALFs " + halfSpans + " u."
     } else if (key === "head") {
       const {presentation:r} = p
       this.draw([p.frame.native.body,...p.frame.native.paths],r.faces.map(face => face.map(v => v.native)))

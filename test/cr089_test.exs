@@ -2,6 +2,8 @@ defmodule CR089Test do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    ClaspedSections,
     SameMaterialSource,
     SameMaterialCourse,
     SameMaterialGeometry,
@@ -252,6 +254,16 @@ defmodule CR089Test do
     assert a.ray.origin == [3, 1.63, -3] and a.light.origin == [3, 3.63, -1]
     assert a.ray.sacral_line_distance > 0 and a.light.sacral_line_distance > 0
     assert_in_delta a.tongue_miss, 1.310419780, 1.0e-9
+
+    assert a.central_needle.center_appointment == "THE NEEDLE STANDS THROUGH THE CENTER"
+    assert is_nil(a.central_needle.fitted_center)
+
+    for {trial, half} <-
+          Enum.zip(a.central_needle.trial_spans, [0.106536379, 0.127008858, 0.1362188625]) do
+      assert_in_delta trial.half, half, 1.0e-9
+      assert_in_delta trial.whole, trial.half * 2, 1.0e-12
+    end
+
     assert a.trial.inside_cushion_face and not a.trial.inside_projected_support
 
     for {got, expected} <-
@@ -272,6 +284,19 @@ defmodule CR089Test do
 
     for chart <- ~w(A B) do
       m = SameMaterialGeometry.mount(cards, chart)
+      assert m.central_needle.center_appointment == a.central_needle.center_appointment
+      assert m.central_needle.fitted_center == nil
+
+      for {signed, native} <- Enum.zip(m.central_needle.trial_spans, a.central_needle.trial_spans) do
+        assert signed.half == native.half
+        assert signed.endpoints == Enum.map(native.endpoints, &CardRelationings.point(&1, chart))
+        assert signed.signed_axis == ClaspedSections.vector(native.signed_axis, chart)
+
+        for {offset, original} <- Enum.zip(signed.signed_half_offsets, native.signed_half_offsets) do
+          assert norm(sub(offset, ClaspedSections.vector(original, chart))) < 1.0e-12
+        end
+      end
+
       assert m.collar.opening == 2
       assert abs(dot(m.collar.axis, m.collar.normal)) < 1.0e-9
       assert abs(dot(m.collar.axis, m.collar.across)) < 1.0e-9

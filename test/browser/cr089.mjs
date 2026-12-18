@@ -59,6 +59,14 @@ async function approach(profile, width, height, input) {
     assert.equal(read.chart,chart)
     assert.equal(read.acquired.turn,2)
     assert.equal(read.mount.mounted,null)
+    const needle = read.mount.central_needle
+    assert.equal(needle.center_appointment,"THE NEEDLE STANDS THROUGH THE CENTER")
+    assert.equal(needle.fitted_center,null)
+    for (const [i,trial] of needle.trial_spans.entries()) {
+      assert.ok(Math.abs(trial.half-[.106536379,.127008858,.1362188625][i])<1e-9)
+      const [from,toward] = trial.signed_half_offsets
+      assert.ok(from.every((value,k)=>Math.abs(value+toward[k])<1e-12))
+    }
     assert.ok(Math.abs(read.mount.collar.separation-(crossed ? 1.728035085 : 0)) < 1e-9)
     for (const line of [read.mount.collar.here,read.mount.collar.there]) {
       assert.equal(line.prepared_stock.interval,null)
@@ -99,7 +107,11 @@ async function approach(profile, width, height, input) {
     for (const action of ["seat","over","around-about"]) {
       assert.equal(await button("head").isDisabled(),true)
       await operate(action)
-      if (action === "seat") assert.match(await part("course-status").textContent(),/Cushion–Pan span 0\/2 Collar lines/)
+      if (action === "seat") {
+        const note = await part("course-status").textContent()
+        assert.match(note,/Cushion–Pan span 0\/2 Collar lines/)
+        assert.match(note,/Needle through the center/)
+      }
       assert.equal(await button(action).isDisabled(),true)
     }
     assert.equal(await button("head").isDisabled(),crossed)
@@ -124,6 +136,7 @@ async function approach(profile, width, height, input) {
     assert.equal(await page.locator("#at-rest-canvas").count(),1)
     evidence.push({width,height,input,chart,crossed,turn:course.binding.turn,
       separation:read.mount.collar.separation,nearest:course.terminal.sample_distance,
+      comparativeNeedleHalves:needle.trial_spans.map(trial=>trial.half),
       preparedStock:[read.mount.collar.here,read.mount.collar.there].map(line=>({
         cushionParameter:line.prepared_stock.cushion.forward.parameter,
         panParameter:line.prepared_stock.pan_interface.forward.parameter,

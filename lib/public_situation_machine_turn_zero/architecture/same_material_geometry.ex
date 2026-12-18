@@ -59,6 +59,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
       bar: Map.take(n.bar, [:source, :seated, :signed_axis, :held, :free, :mounted_joint]),
       tongue_miss: n.cushion.plan_separation,
       phases: fit.support_phases,
+      central_needle: %{
+        center_appointment: "THE NEEDLE STANDS THROUGH THE CENTER",
+        trial_spans:
+          Enum.map(fit.candidates ++ [fit.conjoint_investigation.trial], fn trial ->
+            %{axis: axis, ends: ends, length: whole} = trial.stock
+            half = whole / 2
+            signed_axis = ClaspedSections.vector(axis, chart)
+
+            %{
+              name: trial.name,
+              whole: whole,
+              half: half,
+              endpoints: Enum.map(ends, point),
+              signed_axis: signed_axis,
+              signed_half_offsets: [scale(signed_axis, -half), scale(signed_axis, half)]
+            }
+          end),
+        fitted_center: nil
+      },
       trial: trial,
       faces: faces,
       sacral: point.(sacral),
