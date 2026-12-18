@@ -1,0 +1,41 @@
+# Earline · EIGHTH TURN and Teacher–Student Screen · Independent baseline Return
+
+Exact executable **511ce69fb62dee1665f1de521726d928a1e11e98** matched **9ef38224b8ac047b23c4378e1bfe275e4c9fef51** across operative code, assets, configuration, tests and lockfile. This independently replays straight SIXTH and evaluates the detached signed EIGHTH TURN comparison while Gobbs’s scoped successor is in Receiving. [Human PRINT][human] · [Receiving](eighth-turn-receiving.md) · [Exact straight SIXTH seal][sixth] · [Gobbs’s EIGHTH Receiving][gobbs]
+
+## Straight SIXTH, ownership and authorship
+
+- Both signed views preserved **A ascending, B descending**, the straight Stand reference and the shared native FOUR center reached by central NINTH and the lower-left corner. Prepared and recorded TURNs preserved the same reference. The acquired control returned the original `surface_open`, ordered FOUR legs and source/carried SEVENTH in **A → B → A**, with inverse below **1×10⁻⁹ u**. The 24- and 27-mark histories share a computational COB address and retain independent recorded extents. Each developed Road measured **3.592112571238583 u**. The distinct coincident-endpoint closing segment refused as zero length. Mounted Wall, Stand, historical-to-NINTH join and exact .15 framing stayed held. [Native reads][producer] · [NINTH connected driver][browser]
+- The independent synthetic Harbor retains student readiness, the teacher’s scoped offer, informational Hailing, exact Return and withdrawal, with separate owner material. A separate own-File B control acquired TURN 1 and left A unchanged. Wrong-face and duplicate sweeps refused. Independent Arc identities and directions retain the same prepared AT REST conditioning. This evidence carries prepared local Screens, authorization and informational delivery. Actual same-occurrence mounted receiving and Rail movement require their own evidence. [Ordinary Harbor driver][harbor] · [Prior three-layout reciprocal witness](archways-replay.md)
+- The Human distinguishes the Caging passage from the straight Stand. The R28 Workshop keeps the separate overhead guide. An independent four-letter native authored control recovered eight unique Toe IDs and three adjacent ordered joints with equal boundary points and distinct authored identities. The separate Workshop model returned a guide for each letter marked outside stitching. Physical stitching stayed NIL. The signed RAIL entrance, issuing exit and mounted joint remain due in the appointed passage. [R28][r28] · [Native Toe producers][toes] · [Workshop guide][guide]
+
+## Independent signed J06 counterfactual
+
+I used the filed B-local prepared SEVENTH corners and ordered J06 source endpoints at **[2,10]**. I held the source endpoints and both retained rays fixed while rotating the finite receiving face about its stated trial pivot. The plane intersection gives segment parameter `t` and source depth `2 + 8t`. Each reverse parameter sums with its forward parameter to one. The same independently prepared B geometry expressed in chart A reproduced identical depths and finite UV under the proper chart inverse. This change of basis retains B ownership. [Exact signed input operands][operands] · [Lawful chart and inverse][chart]
+
+| Detached trial | Four source depths in boundary order | Finite and optical result |
+| --- | --- | --- |
+| Filed B TURN 0 | .711736668, 1.946050513, −.711736668, −1.946050513 | All four inside UV and early. |
+| B sacral +45° | 1.868278035, 1.973148640, .290896755, .186026150 | Boundaries 1 and 4 outside UV. All early. Eye t=−33.730044285 and Light t=−.243152316, both outside. |
+| B sacral −45° | −11.710796074, −21.246356586, −5.205141938, 4.330418575 | All four outside UV. A forward Eye by itself supplies no common Light. |
+| B sacral +22.5° | 1.028580108, 1.571236638, −.332307401, −.874963932 | Boundary 4 outside UV, all early. |
+| Withdrawn +90° control | 5.953126897, 5.142960176, 2.989709451, 3.799876172 | All in depth, all outside UV. |
+| Wrong +X axis at sacral, +45° | −5.210026379, −1.105038104, −2.825991572, −6.930979847 | All early, three outside UV. |
+
+The other +45° pivots yielded closest depths **.893561245** at saved Screen, **1.402466560** at seated HERE and **−.186129949** at Table. Each missed [2,10]. The positive sacral trial reduced the closest gap by **50.2287%** while leaving a measured miss and failing finite and optical qualification. This comparison does not identify the actual B YT TOWARD YT axis or a loaded SEVENTH receiver. [Input and exact prior signed adverse][operands] · [Prior J06 independent Return](j06-independent.md)
+
+I reproduced **g₀=.05394948716770464**, **g₄₅=.02685136009693756**, **g₀/2=.02697474358385232**, **g₄₅/2=.01342568004846878**, **r=g₀/2−g₄₅=.00012338348691476**, and **r/2=.00006169174345738** in selected **source depth units**. Reversing the signed axis changes directed readings. An algebraic pair of opposed halves can cancel while the underlying measured gap persists. The split derives from the same two trial measurements. It supplies neither an independently measured correction nor a conversion to the two Arc material extents. Each actual PINNING requires its own signed native tangent, station, owner, TURN and revision, with the same-occurrence supported B Collar/SEVENTH and finite receiver. The two distinguished Arc histories carry. [Human comparison scope][human]
+
+55 Elixir checks and 13 JavaScript checks passed. Both connected drivers passed on pointer, portrait touch and landscape keyboard. The first SIXTH launch had reused B after the independent own-File exercise, so the retry restored a fresh prepared TURN 0 fixture. Harbor keyboard sign-in timed out on the first run. The retry authenticated at a wider viewport before the landscape keyboard course. A fresh keyboard session verified the preserved Hailing Return and withdrawal. No material or authority crossed the owner boundary. **AT REST YELLOW. Human Furnishing remains suspended.** Actual COB ONE, Tail PINNING, both Arc mounts, same-occurrence loaded B Collar/SEVENTH, common forward Light, through-span and mounted WIDTH remain held. [Invariants Entry and Return][gate]
+
+[human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d6088241fd0f0f58ee6459f0b1696e1b36d5ba6a/docs/correspondencing/conjoint-eighth-turn-arc-pinning-teacher-student-screen-2026-12-17.md
+[sixth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7833055704
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1fcdf3d536b9803aa20ce7f8c5bbfb36115e919e/docs/engineering/hardening-appliance-hallway/gobbs-eighth-turn/receiving.md
+[producer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/511ce69fb62dee1665f1de521726d928a1e11e98/lib/public_situation_machine_turn_zero/architecture/sixth_references.ex
+[browser]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/511ce69fb62dee1665f1de521726d928a1e11e98/test/browser/cr145-sixth-to.mjs
+[harbor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/511ce69fb62dee1665f1de521726d928a1e11e98/test/browser/cr115.mjs
+[r28]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/docs/architecture/geometry/janusite-shared-yt-one-two.md
+[toes]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/511ce69fb62dee1665f1de521726d928a1e11e98/lib/public_situation_machine_turn_zero/architecture/tenth_material/authorship.ex#L541
+[guide]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/511ce69fb62dee1665f1de521726d928a1e11e98/lib/public_situation_machine_turn_zero/workshop/janusite_inheritance.ex#L123
+[operands]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/acd1a34d1d82738a1a54ebe1214c22f25b6874b5/docs/engineering/hardening-appliance-hallway/gobbs-j06-elevation/verification.json
+[chart]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7726af5dbfbd9ec4f3492f2a133f0b7ec050a4d3/priv/grounding/twentieth/lawful-relationings.json
+[gate]: ../../../architecture/constitutional-invariants/rounds/earline-eighth-turn-exact/return.json

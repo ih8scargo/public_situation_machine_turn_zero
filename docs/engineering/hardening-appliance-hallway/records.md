@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · ONE Little ROUNDING Footing, two Arc PINNINGs and Teacher–Student Screen
 
-[Receiving Return](earline-cob-roundabout/eighth-turn-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-eighth-turn-receiving/return.json). Exact straight SIXTH executable `511ce69f` is ready for independent replay. The detached EIGHTH TURN comparison and separate elected owner histories carry. AT REST YELLOW.
+[Receiving Return](earline-cob-roundabout/eighth-turn-receiving.md) · [Independent exact baseline](earline-cob-roundabout/eighth-turn-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-eighth-turn-exact/return.json). Exact `511ce69f` preserves straight SIXTH, independent owner and Toe records, and ordinary Return across all three layouts. Detached B +45° leaves .026851360 depth units early with two finite UV misses and no common forward Light. Actual local turn, mounted receiver and Arc PINNINGs remain held. AT REST YELLOW.
 
 ### Earline · SIXTH TO and SEVENTH TOWARD
 
