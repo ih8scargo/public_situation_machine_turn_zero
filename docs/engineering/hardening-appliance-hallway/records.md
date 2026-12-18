@@ -634,3 +634,7 @@ Gobbs receives THERE standing first, Second Witness and Returning Hailings throu
 ### Gobbs · Readying-Menting First Reading
 
 Gobbs receives the three-posture Come Aboard charge. Authenticated ordinary pointer, touch and keyboard covered RE-CLASP and WAISTBAND Return. The signed SWIRL and Door-election witness is scoped to pointer and touch, with keyboard reach open and the YELLOW dispositions filed. [Interim Return](gobbs-readying-menting/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-readying-menting-first-reading/return.json)
+
+### Gobbs · Reliable HERE Square and SECOND–SEVENTH common Plane
+
+Gobbs receives the common Monitor Plane and reliable HERE wedge lock. The first native Reading separates the prepared Monitor FOUR faces by finite bounds, reproduces signed body and plane references, and files the residual register. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-here-square-common-plane/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-here-square-common-plane-first-reading/return.json)
