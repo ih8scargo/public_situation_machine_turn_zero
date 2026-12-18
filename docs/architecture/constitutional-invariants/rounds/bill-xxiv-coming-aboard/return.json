@@ -1,0 +1,269 @@
+{
+  "entry": {
+    "commit": "65cf3d522260b9d2af2462a4497ef73b07b2130d",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-coming-aboard/entry.json"
+  },
+  "candidate": "a12cc0a7bb5ecfa410fead11917b5574092ecf96",
+  "register": {
+    "commit": "a12cc0a7bb5ecfa410fead11917b5574092ecf96",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only Office Receiving on the Bill review lineage. Gobbs source pointer 96100a1a4acccbe261c0ad74bfefb573436f1ffc is separately qualified."
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-coming-aboard/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Each authorized native TURN produces ordered FOUR with 4-u edges and exact B chart inverse. A ascending and B descending names remain in their sources."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "The reliable SIX comparison stands, with two independent physical halves and mounted common TWELVE still held."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "Prepared Crossing and all eight corner reads carry native geometry. Actual owner-specific through-plane, material span and authorized receiver still need signed support and inverse."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Signed owner-local Pocketing, exact range/address, changed draft source and owner-local offer stay separate from receipt."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "Distinguish local Cylinder and publicly appointed relation, retained native curvature and an unelected real joint. The signed physical route and receiving coordinates remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The Human appoints RE-STEPPING as the common Wharf receiving office. The exact source, predecessor, selected Pocketing, Wall/E/Wharf support, optical pass and recipient authority are still due for actual physical receipt."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The existing RE-SOUNDING invitation and PENDING UN-BUTTONING retain separate request, elected preview and qualified release from Hailing and material receipt."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authored scope, signed invitation, informational acceptance and outward response have their separately guarded actors and writers. Material remains dependent on the receiver's own qualified event."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Gobbs reports connected exact Return at 96100a1a. Bill and Earline's independent connected evidence remains on the predecessor. This lifecycle round preserves the scope of both."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Native finite EIGHTH opening and prepared R59 wall center verify. The physical registered OUTING departure and common independently authorized receiving course remain held."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Retrieved the sealed directed endpoint measurements. The native oblique OUT projection and Bill's seated +Z component retain separate bases. Independent bodily B and actual receiving fit remain held."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Eight native Door choices and separate finite comparison outcomes are available. Seven own-Door Pocketing pairs and actual mounted FIVE and SEVENTH support remain held."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Structural DOWN, issued NINTH rail-down and prepared Snail Shell stations retain exact sources. Elected Camera/Eye target and actual finite independently authorized path remain held."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "R59 positive center, outside shifted UV, independent Eye and Light finite apertures, inherited DOWN misses, retained J06 and stock adverse all remain separately sourced. Common forward Light through Cylinder/E and into receiving remains held."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Appointed OUTING EIGHTH and prepared/retained reads carry, with actual qualifying Lanterning, OAG arrival and material receipt held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The already constituted receiving writer and exact lock and authorized predecessor keep their existing bounds."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Own view Return and the NINTH toward EIGHTH reference retain scope. The signed elected Snail Shell target and same-occurrence mounted path remain unregistered."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Verified the clean selected PSM Cloud review checkout against its published tip, read the exact native reference, and committed the Receiving Return and Hallway pointer.",
+      "evidence": {
+        "commit": "a12cc0a7bb5ecfa410fead11917b5574092ecf96",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The lifecycle scope carries the exact distinct native and independent predecessor evidence. No executable or browser replay ran for Receiving."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Return, index and issue pointer readback follows the committed seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recovered the exact Bill XXIII closure, Gobbs successor signed ledger and Earline predecessor-scoped independent Return.",
+      "evidence": {
+        "commit": "a12cc0a7bb5ecfa410fead11917b5574092ecf96",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-receiving.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight passed with 137 dependencies after fetching the protected historical source objects. Receipt and range follow the seal.",
+      "evidence": {
+        "commit": "65cf3d522260b9d2af2462a4497ef73b07b2130d",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-coming-aboard/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds."
+  ]
+}
