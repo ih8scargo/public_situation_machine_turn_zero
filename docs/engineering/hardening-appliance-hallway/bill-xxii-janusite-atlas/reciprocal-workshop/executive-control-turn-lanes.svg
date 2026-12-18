@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="758" viewBox="0 0 1160 758" role="img" aria-labelledby="title desc">
+  <title id="title">FT and TF through independent owner-local TURNs</title>
+  <desc id="desc">Owner A and owner B each retain their own NINTH, optics, near aperture and canonical Archways. A signed invitation can cross in either direction. Each local RE-STEP consumes its own lock and writes one material TURN. COB completion through the actual SEVENTH remains held.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#875519"/></marker>
+    <marker id="local" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4d6863"/></marker>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#182d2a}
+      .headline{font-size:32px;font-weight:700}.subtitle{font-size:17px;fill:#435852}
+      .heading{font-size:23px;font-weight:700}.title{font-size:17px;font-weight:700}
+      .body{font-size:15px}.minor{font-size:13px;fill:#435852}
+      .cross{font-size:15px;font-weight:700;fill:#74490f}.lane{fill:#f0f5f0;stroke:#9eafa7}
+      .card{fill:#fff;stroke:#bccac2}.held{fill:#fff2d8;stroke:#b98947}
+      .step{fill:none;stroke:#4d6863;stroke-width:2;marker-end:url(#local)}
+      .link{fill:none;stroke:#875519;stroke-width:2;stroke-dasharray:5 6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1160" height="758" fill="#fcfaf4"/>
+  <text x="42" y="53" class="headline">Executive Control in two owner-local lanes</text>
+  <text x="42" y="84" class="subtitle">FT / TF · Signed correspondence crosses between owners. Each local acquisition has its own clock.</text>
+  <g aria-label="A and B local lanes">
+    <rect x="40" y="110" width="397" height="570" rx="14" class="lane"/>
+    <rect x="723" y="110" width="397" height="570" rx="14" class="lane"/>
+    <text x="60" y="145" class="heading">Owner A · furnishes FT</text>
+    <text x="743" y="145" class="heading">Owner B · visits TF</text>
+    <g id="regarding">
+      <rect x="58" y="163" width="361" height="141" rx="9" class="card"/>
+      <text x="74" y="187" class="title">Local Tunneling Regarding</text>
+      <text x="74" y="210" class="body">FOUR Squares / SIXTEEN · one near aperture</text>
+      <text x="74" y="232" class="body">Own NINTH mediates Ray and Light</text>
+      <text x="74" y="255" class="body">XT → YT → OVER ACROSS THERE</text>
+      <text x="74" y="278" class="body">YT → YT → HERE · actual SEVENTH Return held</text>
+    </g>
+    <use href="#regarding" x="683"/>
+    <path d="M239 304v16" class="step"/><path d="M922 304v16" class="step"/><path d="M239 404v23" class="step"/><path d="M922 404v23" class="step"/><path d="M239 517v22" class="step"/><path d="M922 517v22" class="step"/>
+    <rect x="58" y="323" width="361" height="81" rx="9" class="card"/>
+    <text x="74" y="349" class="title">Elect and furnish the authored offering</text>
+    <text x="74" y="372" class="body">File, Head, marks, extent, NINTH and recipient</text>
+    <text x="74" y="392" class="minor">May originate from ONE · owner can withdraw grant</text>
+    <rect x="741" y="323" width="361" height="81" rx="9" class="card"/>
+    <text x="757" y="349" class="title">Elect own Door and saved TWO</text>
+    <text x="757" y="372" class="body">Own Groundward, half-Table and receiver</text>
+    <text x="757" y="392" class="minor">Prepared ROOMING/01 · informational receipt possible</text>
+    <rect x="58" y="430" width="361" height="87" rx="9" class="card"/>
+    <text x="74" y="456" class="title">A's local signed RE-STEP</text>
+    <text x="74" y="478" class="body">Matched LOCK + sweep → A TURN 2, occasion 13</text>
+    <text x="74" y="499" class="minor">A's authored control · filed material and relinquishment</text>
+    <rect x="741" y="430" width="361" height="87" rx="9" class="card"/>
+    <text x="757" y="456" class="title">B's local signed RE-STEP</text>
+    <text x="757" y="478" class="body">Matched LOCK + sweep → B TURN 1, occasion 9</text>
+    <text x="757" y="499" class="minor">B's own-File control · selected J06 acquisition held</text>
+    <g id="cob">
+      <rect x="58" y="542" width="361" height="110" rx="9" class="held"/>
+      <text x="74" y="568" class="title">COB ONE · RE-ZIPPERING and Return</text>
+      <text x="74" y="592" class="body">Actual SEVENTH and Bar · completion held</text>
+      <text x="74" y="615" class="body">Human TWO may pivot and stage for standing</text>
+      <text x="74" y="637" class="minor">Local conditional office · completion needs its event</text>
+    </g>
+    <use href="#cob" x="683"/>
+  </g>
+  <g aria-label="Cross-owner correspondence">
+    <text x="580" y="345" text-anchor="middle" class="cross">A → B · signed FT invitation</text>
+    <path d="M425 361H732" class="link"/>
+    <text x="580" y="384" text-anchor="middle" class="minor">Optional informational acknowledgment</text>
+    <text x="580" y="442" text-anchor="middle" class="cross">B → A · independent reverse</text>
+    <path d="M704 460H455" class="link"/>
+    <text x="580" y="483" text-anchor="middle" class="minor">Requires its own authored scope and grant</text>
+  </g>
+  <text x="42" y="716" class="body">Solid arrows give prerequisites within a lane. Dashed arrows show permitted correspondence in either direction.</text>
+  <text x="42" y="739" class="minor">The numbered native examples are separate control occurrences. Positions in this diagram carry no geometric measurement.</text>
+</svg>
