@@ -438,3 +438,5 @@ Plates 09–11 continue the Atlas with the retained /02 source, a coordinate-pre
 ### Bill Green the Twenty-Second · Machine Piece support, TWO Footings and Closure
 
 Bill received Section FIVE on the exact 33f898dc predecessor, with the Machine Piece appointed as mounted support and both courses settled. The Atlas keeps the paired prepared framing, whole-PRETEND comparison and all actual acquisition holds in scope. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/two-footings/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-two-footings/entry.json)
+
+Plates 12–14 carry the appointed Machine Piece support, both Pocketing courses, confirmed separate signed closure and approaching opening offices, and the archived whole-PRETEND progression. The existing register preserves the earlier 24 rows and adds the corrected dependency order. [Two-Footing Atlas](bill-xxii-janusite-atlas/two-footings/README.md) · [Integrated paired register](bill-xxii-janusite-atlas/needle/crosswalk.csv)
