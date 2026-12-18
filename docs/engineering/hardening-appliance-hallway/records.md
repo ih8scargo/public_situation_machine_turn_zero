@@ -596,3 +596,7 @@ The same Atlas carries signed Seat, Cup, Harbor inlet, local Cylinder and finite
 ### Bill Green the Twenty-Third · RE-STEPPING, OUTING AMONG WITH and EIGHTH
 
 RE-STEPPING is the common Wharf receiving office. The same Atlas carries the R59 Wall comparison, native EIGHTH finite opening, separate downward NINTH controls and paired owner-local directed FOUR. The signed Return locates the remaining finite through-course and independent receiving operands. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/wharf-eighth-receiving.md) · [Signed Return](bill-xxii-janusite-atlas/reciprocal-workshop/wharf-eighth-return.md) · [Revised Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#wharf-receiving-eighth) · [Native witness](bill-xxii-janusite-atlas/reciprocal-workshop/wharf-eighth-witness.json)
+
+### Bill Green the Twenty-Third · Standing-Down Handoff
+
+The outgoing handoff banks the last verified Wharf Receiving and EIGHTH Return, exact Gobbs and Earline checkpoints, the held signed through-course and the newly indexed Cupping computationing PRINT awaiting Receiving. **AT REST YELLOW. Human Furnishing suspended.** [Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-bill-xxiii.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-standing-down/return.json) · [Bill’s standing issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
