@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · J06 reference incidence and B SEVENTH elevation
 
-[Supplemental Receiving Return](earline-cob-roundabout/j06-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-j06-seventh-elevation-receiving/return.json). The J06 adverse and both appointed elevations carry. Signed same-source, same-phase B SEVENTH fit remains to be assessed. AT REST YELLOW.
+[Supplemental Receiving](earline-cob-roundabout/j06-receiving.md) · [Independent exact Return](earline-cob-roundabout/j06-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-j06-seventh-elevation-replay/return.json). On `9fd9566f`, J06 traces to the retained Road and Pocketing frames. Prepared B remains .053949487 early. The independent Cloth comparison recovered both signed edge trials. Same-occurrence B elevation-to-J06 depth remains unregistered. AT REST YELLOW.
 
 ### Earline · COB ROUNDABOUT, Sail Cloth and TWO reciprocal Arcs
 
