@@ -1,0 +1,549 @@
+{
+  "entry": {
+    "commit": "88b1a27dc3073edc9258d720a2288908480e97df",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-live-harbor-tail-readback/entry.json"
+  },
+  "candidate": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-live-harbor-tail-readback/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-live-harbor-tail-readback.md",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+    "test/public_situation_machine_turn_zero/cabinet_test.exs"
+  ],
+  "executable": {
+    "commit": "15e2e1aaa650bf095c0899e537e00ae2de299de9",
+    "profile": "Minimal Harbor consumer correction on the reporting branch; isolated exact native 96100a1 replay with identical one-line correction. No installed change."
+  },
+  "register": {
+    "commit": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain separately authorized B saved Standing and owner-local contact frame."
+    },
+    "CI-002": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep the applicable approaching Landinging source and finite contact separate from the offer."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep next approaching Landinging subject to same-source supported passage, assent and guarded receipt."
+    },
+    "CI-005": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep separately elected Regarding, acquisition and full Standing."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "The live signed Tail event now reads in both charts with the same event and occasion as the filed observer. B's independent mounted receiving Pointer stays held."
+    },
+    "CI-007": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed ordered FOUR corners without assuming a B owner-local corner-to-SIXTEEN map."
+    },
+    "CI-009": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Recover the native EIGHT and four/four chart distinctions. Opposite-face identification with the Shell and Monitor refuses."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep centered SIX and separate Wall edge and full Screen center. Mounted fit remains held."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve distinct Eye TWO, seated origin, Groundward and ZERO sources."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep particular Screen axis and signed material pivot distinct from the invariant bodily pivot."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Retain A-authored Tail provenance and the reciprocal chart relation. B's own mounted frame is still unqualified."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "Both signed controls reproduce the bilateral swing with the Seat, sacrum and Light fixed. Ordered acquired single-hip succession remains held."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve invariant Seat, reversible comparison chart and separately authored owner-local support."
+    },
+    "CI-022": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep the actual Cup/Horn provenance and independently authorized offer, return and receipt."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed current TURN Cup-to-Collar signed offset and exact chart inverse."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain distinct appointed COB Standing and the historical material half-twist adverse."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain originating four Sail Cloth purchases, transported comparison and missing independently mounted B Cloth relation."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "Corrected live and filed Harbor Tail agree at the same occurrence. Prior /10 and exact TENTH closure dispositions carry."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain invariant Snail House Camera and separate traveling Camera witnesses."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain OAG READing, authorized owner-local visiting NINTH and distinct outgoing SEVENTH."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain the appointed Diorama and bounded optical crop as separate scope from acquisition."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed native NINTH plate, sill and finite aperture. Installed visiting Screen correspondence remains held."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed native finite Glass relay, reverse and reciprocal return, and historical near/far Pair. Mounted independent pair remains held."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. The inherited Forward Light and B-owned emission remain appointed. Exact peer simultaneous comparison retained light.passage = null. B's optical launch remained unexecuted."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed ordered B chart Crossing and strict center/boundary controls. Owner-local joined face remains held."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed the working SEAM and reliable transverse hinge on A Z=-1 with distinct finite stock."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed both directed readings of the FOUR-extent hinge and its A/B midpoint inverse."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed opposite signs of the prepared seam pivot. Appointed actual Screen PINNING and material/Screen order require same-occurrence evidence."
+    },
+    "CI-043": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain Stage Apron source office and the outward/return double passage to the same historical Gallery Door."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Recover prepared HERE and the different constitutional enclosing relation from the seated datum."
+    },
+    "CI-045": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain signed ZERO–ONE fold witness and separate actual owner-local attachment."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed signed FIVE-to-Groundward endpoints and straight-path obstruction without claiming mounted passage."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "Reconfirmed zero intersections in the PRETENDING crop and 16 in the wider control. Preserve the installed support hold."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed the eight threshold setbacks and native jamb endpoints. Verified all eight and the Cylinder remain installation-unqualified."
+    },
+    "CI-055": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain one ROUNDABOUT course and its different phases alongside the native Regarding carrier."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retained native independent ROOMING bounds and floor office. Contact-support attachment remains held."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed one carrier through eight signed PIVOTING comparisons without moving the Seat."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain the distinct signed succession and prepared Coiling."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Recomputed Snail House developed and chord lengths and retained source-scoped curvature."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain the inherited Gallery and continuing directed course in its own source and Footing scope."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed bore margins, bounded neighbor translation and missing installed support as separate operative conditions."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep the COB's Traversaling Furnishing Pathway, prepared staging, and actual standing independently addressed."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve exact lawful TURN histories and separate Regarding vs acquisition."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed sixteen intervals, terminal seventeenth position, fixed Eye and /10 measured finite refusal."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve the inherited SIX measure."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. All four filed trial sections straddle their Footing planes with no loaded purchase mounted."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "The authenticated A Tail signing only furnishes the native Regarding read. B writer refused. Its separately mounted Head, Tail and PINNING remain held."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve separate Caging address inventory, face ordering, and missing assigned face/stitch."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep native navigational selection and exact Return distinct from guarded acquisition."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain existing finite refusal and no acquired material passage."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed B-origin invitation, repeated Regard, withdrawal, informational response and replay refusal with both material Standings held."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain source TERM/TURN, Head/Tail, owner and predecessor custody with no inferred material consequence."
+    },
+    "CI-093": {
+      "standing": "held",
+      "account": "Exact filed material, TERM and TURN remain addressable across the Tail read. The received Pointer's finite B-local mounting remains unqualified."
+    },
+    "CI-094": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain REAL PRETEND's separate native filing point and reciprocal comparison."
+    },
+    "CI-095": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain PRETEND PRETEND's reciprocal cabinet and Projectioning office, preserving archived wording."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Carry exact originating Folder File provenance, Groundward registration, private authorization and scoped membership."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Carry exact particular File File TOWARD, directed revision, address and authorization."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain source-bound current READing and outgoing/return Presentationing across the same held subject."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain existing Glass and aperture source. Local visibility and signed controls pass within their scope; independent mount and rendered connected receipt remain held."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Separate verified prospective Stringing and Chaining readings. Paid-out material, actual securing and budget equality remain due."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve lawful shared rule readback and particular owner, station, phase and File/TURN approval."
+    },
+    "CI-110": {
+      "standing": "held",
+      "account": "Keep the reproduced informational receipt and independent outgoing election in their isolated scopes. No qualified downstream mounted receipt."
+    },
+    "CI-111": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Exact protected public Field and historical Tidings order recovered. Keep provisional name, particular publication election and authorized recipient scope distinct and open."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Ready controls and material authority remained distinct through positive and adverse ordinary synthetic inspection."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Exact local Gallery, reciprocal and WAISTBAND Returns reproduced within their tested input modes."
+    },
+    "CI-121": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain the source Groundward WEDGING circles and separately qualified Hamburger RE-CLASPING."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep FOUR, SIX, EIGHT, Monitor, pane, projected aperture, and independent Letter Cage measured in their named scopes."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserved native historical -.016 material adverse and supported receiving requirement at actual installation."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve historical Glass Pair/Helmet and native PIVOTING into the existing Diorama."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Preserve elected source and exact phase."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain signed UP ONE THROUGHBY OUT ONE comparison and independent qualified receipt condition."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep straight reciprocal SIXTH references distinct from particular Arc and measured reference legs."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep signed J06 adverse and separate Table-normal and oblique readings."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain distinct fixed Table, local Camera pose and measured visibility."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain invariant registered Eye and signed independent source rays, with mounted fit held."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain originating signed stock and separate candidate alignment from actual supported receiving and mounting."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Retain ordered finite Ribbon section and positive and negative terminal clearance witnesses with physical purchase held."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Replayed reciprocal exact read, owner/custody refusal and preserved authored Standing."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Inherited disposition carried from the TENTH/Harbor Return. Keep owner-origin independence, signed View inverse and recipient-specific lawful receiving boundary."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Inherited disposition carried from the B PINNING Return. Keep the authorized pointing office and the differently scoped independent B Light. Elected optical emission and downstream receipt lack their same-occurrence mounted source."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the hosted range, immutable Hallway file, index and the final issue Return after GitHub publication."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Committed source-pinned preflight, scope and reproducible test fixture.",
+      "evidence": {
+        "commit": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-live-harbor-tail-readback.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Rechecked both signed hip controls, the B writer refusal, acquired TURN retention and the exact archived clear and widened crops.",
+      "evidence": {
+        "commit": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-live-harbor-tail-readback.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "27 candidate and 34 detached native focused checks passed, including both ordinary Shellhouse chart renderings and signed, scoped writer controls. The connected Chromium course stopped before the Tail control. Mounted and Human Furnishing remain unexecuted.",
+      "evidence": {
+        "commit": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-live-harbor-tail-readback.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved distinct authorship, readback occasion, favorable PRETEND and the physical/receiving holds.",
+      "evidence": {
+        "commit": "e69e951d5884b5caca98ae41a59ff19bb06843df",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-live-harbor-tail-readback.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Finite receiver and passage, source-bound ownership and independent assent, actual acquisition and TURN/Tail PINNING remain held.",
+    "Preserve integration, deployment, release, consequential advancement and Human acceptance holds.",
+    "Preserve private education/source custody, faint and new paths, Human election and full elected Standing. No Human prediction or automatic advancement.",
+    "Keep wider-aperture plane fitment and both owner-local budget equality and operative offset registration held pending exact signed source and finite support.",
+    "Actual independent finite-window receiving, same-source OAG arrival and Returning Hailing through FIVE remain held pending joint measurement and qualified elected receipt.",
+    "Third inscription placement remains available for Human fashioning; preserve independent material qualification and Human interface acceptance.",
+    "Keep HERE Square locking and independent mounted support, registered ordered Lines and supported common finite passage held pending exact source-bound witness.",
+    "Own-Door recursive issuing, the exact common-framing width, actual qualified student-side passage and native Jacket/OAG mapping remain held pending applicable signed evidence. COB Tidings wording remains provisional.",
+    "Reserve actual working apparatus transform, supporting receiver, owner-local mounts, connected independent RE-SOUNDING, guarded RE-STEP and qualified receipts pending source-bound evidence.",
+    "Preserve outside surveyed local Floor as favorable FOR PRETENDING and omit local Floor containment as a readiness condition. Actual support, independent assent, source qualification, passage and receipt remain separately held.",
+    "Only a signed owner-local finite support and passage witness can qualify actual receipt. Keep the historical gauge and current surveyed Opening as separately scoped sources.",
+    "Keep receiver-side contact and threshold/jamb attachment unresolved until elected, source-bound and evidenced against the offered material. Survey geometry does not confer actual support.",
+    "Installed receiver support under load requires actual same-source contact and measured load transfer through the elected attachment and downstream stock. Preserve the retained positive clearances and adverse controls.",
+    "Retain selected Monitor-to-helical target, elected source-bound deformation and actual common receiving passage held until independently qualified. Preserve unresolved historical Meat Slicer placement. READing the OAG is the operative correction and retires the former RED inscription inquiry.",
+    "Keep finite mounted reciprocal Glass Pair placement, full same-source forward Light and occupied ROUNDABOUT support and acquisition held pending their own exact receiving evidence.",
+    "Retain visiting NINTH particular Screen and material pivots separately. Exact elected Screen PINNING/axis, ordered signed same-occurrence pivots, mounted reciprocal Glass Pair, common forward Light and supported receipt await qualified native evidence.",
+    "Retain appointed COB UPSTANDING through Caging and distinguish SIXTEEN from measured .016. Keep the exact B owner-local FOUR corner binding, mounted support, common Light and invited owner's independent response within their own held qualifications.",
+    "Retain B-origin owner-local loaded and authorized Cupping/Screen/SIXTEEN and receiving correspondence as distinct from prepared signed chart transport. Only qualified and elected action can acquire material.",
+    "Keep TENTH closure relation and the fixed-Eye /10 finite miss separately qualified. Preserve inherited forward Light and B's appointed reception/emitting office; actual joined owner-local PINNING, ordered single-hip succession, mounted optical fit and material receipt remain held.",
+    "B-mounted PINNING, single-hip succession, elected emission and downstream receipt require an exact same-occurrence chain; retain clear FOR PRETENDING.",
+    "Live Tail readback correction carries no B-local mounted succession, physical qualification, or governing integration."
+  ]
+}
