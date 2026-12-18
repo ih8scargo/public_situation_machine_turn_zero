@@ -1,0 +1,7592 @@
+{
+  "candidate": "a014c9a457cd32176982aad8fa944438ea0d65e7",
+  "ordinary_layouts": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "acquired": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410083333333333,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8498
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 25.3315,
+          "anchor": [
+            0.8846208333333333,
+            0.6047833333333333
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 19.1517,
+          "anchor": [
+            0.695525,
+            0.6152291666666667
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.44153749999999997,
+            0.608675
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 92.0907,
+          "anchor": [
+            0.5473208333333334,
+            0.5162875
+          ]
+        }
+      ],
+      "prepared": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410083333333333,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8498
+          ]
+        },
+        {
+          "id": "xt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 31.5019,
+          "anchor": [
+            0.08697166666666667,
+            0.5157458333333333
+          ]
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.25715083333333333,
+            0.7883291666666667
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 18.6816,
+          "anchor": [
+            0.851325,
+            0.716075
+          ]
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.5394416666666667,
+            0.5132833333333333
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 92.0907,
+          "anchor": [
+            0.5473208333333334,
+            0.5162875
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 54.7599,
+          "anchor": [
+            0.9830375,
+            0.5619999999999999
+          ]
+        }
+      ],
+      "exact_return": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "acquired": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355136612021856,
+            0.8498005464480874
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 14.2965,
+          "anchor": [
+            0.884620218579235,
+            0.6047841530054645
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.6955245901639344,
+            0.6152267759562842
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.44153825136612024,
+            0.6086748633879782
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.5473224043715846,
+            0.5162896174863387
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5326092896174863,
+            0.46835245901639344
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 65.0448,
+          "anchor": [
+            0.9830382513661201,
+            0.562
+          ]
+        },
+        {
+          "id": "reference-pinning",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5,
+            0.39356284153005466
+          ]
+        },
+        {
+          "id": "traversaling-pinning",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        },
+        {
+          "id": "purchase-there",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.21085300546448088,
+            0.26116775956284155
+          ]
+        },
+        {
+          "id": "linchpin",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.49753005464480876,
+            0.5131639344262295
+          ]
+        },
+        {
+          "id": "head-midpoint",
+          "within": true,
+          "menuClear": true,
+          "leader": 20.7193,
+          "anchor": [
+            0.1355450819672131,
+            0.5271010928961749
+          ]
+        }
+      ],
+      "prepared": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355136612021856,
+            0.8498005464480874
+          ]
+        },
+        {
+          "id": "xt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 21.7736,
+          "anchor": [
+            0.08697158469945356,
+            0.5157459016393443
+          ]
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.25715081967213116,
+            0.7883278688524591
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.8513251366120218,
+            0.7160737704918033
+          ]
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.5394398907103826,
+            0.5132841530054645
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.44153825136612024,
+            0.6086748633879782
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.5473224043715846,
+            0.5162896174863387
+          ]
+        },
+        {
+          "id": "six-arc",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.42225683060109287,
+            0.7100437158469944
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5326092896174863,
+            0.46835245901639344
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 52.6767,
+          "anchor": [
+            0.9830382513661201,
+            0.562
+          ]
+        },
+        {
+          "id": "reference-pinning",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5,
+            0.39356284153005466
+          ]
+        },
+        {
+          "id": "traversaling-pinning",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        }
+      ],
+      "exact_return": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "acquired": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.341009375,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8497999999999999
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 17.7496,
+          "anchor": [
+            0.8846187499999999,
+            0.604784375
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.6955250000000001,
+            0.615228125
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.4415375,
+            0.6086750000000001
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.547321875,
+            0.5162875
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.532609375,
+            0.46835000000000004
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 85.6474,
+          "anchor": [
+            0.9830375,
+            0.562
+          ]
+        },
+        {
+          "id": "purchase-there",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.2108528125,
+            0.2611678125
+          ]
+        },
+        {
+          "id": "linchpin",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.49753125000000004,
+            0.5131625
+          ]
+        },
+        {
+          "id": "head-midpoint",
+          "within": true,
+          "menuClear": true,
+          "leader": 26.0537,
+          "anchor": [
+            0.135545,
+            0.527103125
+          ]
+        }
+      ],
+      "prepared": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.341009375,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8497999999999999
+          ]
+        },
+        {
+          "id": "xt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 25.2085,
+          "anchor": [
+            0.0869715625,
+            0.5157468749999999
+          ]
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 96,
+          "anchor": [
+            0.2571509375,
+            0.7883281249999999
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 12.2423,
+          "anchor": [
+            0.8513249999999999,
+            0.716075
+          ]
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.539440625,
+            0.513284375
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.4415375,
+            0.6086750000000001
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.547321875,
+            0.5162875
+          ]
+        },
+        {
+          "id": "six-arc",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.42225625000000006,
+            0.71004375
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.532609375,
+            0.46835000000000004
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 85.6474,
+          "anchor": [
+            0.9830375,
+            0.562
+          ]
+        },
+        {
+          "id": "purchase-there",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.2108528125,
+            0.2611678125
+          ]
+        },
+        {
+          "id": "head-midpoint",
+          "within": true,
+          "menuClear": true,
+          "leader": 46.2038,
+          "anchor": [
+            0.135545,
+            0.527103125
+          ]
+        }
+      ],
+      "exact_return": true
+    }
+  ],
+  "signed_inscriptions": {
+    "acquired": {
+      "A": {
+        "scope": "Owner-local NINTH Regard",
+        "chart": "A",
+        "lanterning": null,
+        "fixed": [
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 seam and guide",
+            "from": [
+              1,
+              2.4,
+              -1
+            ],
+            "standing": null,
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              5,
+              2.4,
+              -1
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "inscription": "XT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "xt-to-yt",
+            "native": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "source": "diagonal-B \u00b7 straight Doll Stand comparison",
+            "from": [
+              0,
+              6,
+              0
+            ],
+            "standing": "Historical straight reference \u00b7 mounted Stand held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              6,
+              0,
+              0
+            ],
+            "axis": [
+              6,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "inscription": "XT TO YT",
+            "measure": null
+          },
+          {
+            "id": "yt-to-yt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              3,
+              8.4,
+              -3
+            ],
+            "standing": "Same SIX Reference as YT TO XT \u00b7 separate office",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "YT TO YT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              3,
+              8.4,
+              -3
+            ],
+            "standing": "SIX Collar reference \u00b7 shared Wall mount held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "YT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "wall-survey",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": {
+              "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+              "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+            },
+            "from": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "standing": "Separate 4\u221a2 candidate",
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "axis": [
+              4,
+              -2.0521764093726045,
+              -3.4334489926041654
+            ],
+            "points": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "inscription": "Surveyed Wall",
+            "measure": {
+              "unit": "u",
+              "value": 5.65685424949238,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "transverse-one",
+            "native": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "source": "xt-to-xt-from-here",
+            "from": [
+              3,
+              0,
+              -4
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              3,
+              1,
+              -4
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "points": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "inscription": "Local ONE",
+            "measure": {
+              "unit": "u",
+              "value": 1,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "six-arc",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.0921298354197193
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088638
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305597
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.3281767269373608
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.4488739972118319
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "source": "AnchoredProjectioning.tongue/2 \u00b7 Return ALONG THROUGH SIX \u00b7 PRETEND",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "standing": "Native Return comparison \u00b7 mounted fit held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              1.0000000000000002,
+              -3
+            ],
+            "axis": [
+              0,
+              -1.3999999999999997,
+              -2
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.0921298354197193
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088638
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305597
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.3281767269373608
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.4488739972118319
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "inscription": "Reference Arc OF SIX",
+            "measure": {
+              "unit": "u",
+              "value": 2.6513702592001986,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "four-gauge",
+            "native": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "from": [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              3,
+              1.63,
+              -3
+            ],
+            "axis": [
+              -0.2200000000000002,
+              -0.10000000000000009,
+              0.4900000000000002
+            ],
+            "points": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "inscription": "FOUR Gauge return",
+            "measure": null
+          },
+          {
+            "id": "table-three",
+            "native": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "source": "Computatorium.registration/0 \u00b7 finished Table",
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              6,
+              3.02,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "inscription": "THREE \u00b7 Table datum",
+            "measure": null
+          },
+          {
+            "id": "table-here",
+            "native": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              4.5,
+              3,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              6,
+              3,
+              -2
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "inscription": "Table \u00b7 HERE 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "table-across",
+            "native": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              6,
+              3,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              7.5,
+              3,
+              -2
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "inscription": "Table \u00b7 OVER ACROSS 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "reference-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 reliable HERE",
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "standing": "FIRST Holding ZERO \u00b7 Reference Arc mount held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "Reference Arc PINNING",
+            "measure": null
+          },
+          {
+            "id": "traversaling-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "room-ribbon:1",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "standing": "SECOND Holding ZERO \u00b7 Traversaling Arc mount held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -1
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "inscription": "Traversaling Arc PINNING",
+            "measure": null
+          }
+        ],
+        "table_regarding": {
+          "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+          "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+          "fixed_datum": [
+            6,
+            3,
+            -2
+          ],
+          "signed_displacement": {
+            "turn": 2,
+            "out_by": 2.890813464807651,
+            "up_by": -2.814113804110867,
+            "oag": {
+              "required": "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address.",
+              "station": {
+                "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+                "thing": "gauge",
+                "station": "toy-box/rail/gauge/gauge",
+                "purpose": "read-prepared-gauge"
+              },
+              "arrival": null
+            }
+          },
+          "stand_binding": null,
+          "surface_origin": [
+            6,
+            3.02,
+            -2
+          ],
+          "where_within": null
+        },
+        "comparisons": [
+          {
+            "id": "linchpin",
+            "native": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "source": "CardThreshold.source/0#/paths/c-voice/0",
+            "from": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "standing": "VOICING source \u00b7 signed ONE endpoints to mounted Caging held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "inscription": "SIX linchpin \u00b7 \u221a2 held",
+            "measure": null
+          },
+          {
+            "id": "head-corner",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "source": "ProjectioningManifold.corner_regard/3",
+            "from": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "standing": "Retained corner and its established course",
+            "office": "comparison",
+            "chart": "A",
+            "toward": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "axis": [
+              2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "points": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "inscription": "Lower-left Regard",
+            "measure": null
+          },
+          {
+            "id": "head-midpoint",
+            "native": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321072
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "from": [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            "standing": "Midpoint of registered Longhouse wall edge \u00b7 mounted Head held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ],
+            "axis": [
+              0,
+              0.6363961030678924,
+              0.6363961030678928
+            ],
+            "points": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321072
+              ]
+            ],
+            "inscription": "Center-left Head trial",
+            "measure": null
+          }
+        ],
+        "particular": [
+          {
+            "id": "xt-to-xt-leg",
+            "native": [
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            "axis": [
+              0,
+              4,
+              0
+            ],
+            "points": [
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "inscription": "XT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+          },
+          {
+            "id": "xt-to-yt-leg",
+            "native": [
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            "axis": [
+              -0.8237799635429415,
+              0,
+              -3.9142542804045295
+            ],
+            "points": [
+              [
+                5.910251297906979,
+                3.63,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ]
+            ],
+            "inscription": "XT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 3.9999999999999987,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+          },
+          {
+            "id": "yt-to-yt-leg",
+            "native": [
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            "axis": [
+              0,
+              -4,
+              0
+            ],
+            "points": [
+              [
+                5.086471334364037,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ]
+            ],
+            "inscription": "YT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+          },
+          {
+            "id": "yt-to-xt-leg",
+            "native": [
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            "axis": [
+              0.8237799635429415,
+              0,
+              3.9142542804045295
+            ],
+            "points": [
+              [
+                5.086471334364037,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906979,
+                -0.3700000000000001,
+                1.0012409443131354
+              ]
+            ],
+            "inscription": "YT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 3.9999999999999987,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+          },
+          {
+            "id": "purchase-there",
+            "native": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "source": "AtRestGlass.traversaling_reservation/1 \u00b7 glass-particular",
+            "from": [
+              2.074484837605337,
+              3.601455808502141,
+              -2.0884089352246478
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "A",
+            "toward": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            "axis": [
+              0.006276346852151171,
+              -0.0014558085021407763,
+              0.007647750767159511
+            ],
+            "points": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "inscription": ".01 OVER ACROSS",
+            "measure": {
+              "unit": "u",
+              "value": 0.01000000000000011,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "new-material",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "FurnishingSurface.acquired_road/1 \u00b7 authenticated Road",
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "axis": [
+              2.498361316135508,
+              -0.77,
+              2.0441138041108706
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813427
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.552563716375612
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inscription": "YT TOWARD YT \u00b7 New Material",
+            "measure": {
+              "unit": "u",
+              "value": 3.592112571238583,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "nozzle",
+            "native": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "RetainedFifth.read/3 \u00b7 xtTowardYt",
+            "from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "standing": "Recorded TURN 2 \u00b7 opened TURN 2",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ],
+            "axis": [
+              0,
+              6,
+              0
+            ],
+            "points": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inscription": "XT TOWARD YT \u00b7 Nozzle",
+            "measure": null
+          },
+          {
+            "id": "purchase-here",
+            "native": [
+              [
+                5.491975801990148,
+                1.636924855827824,
+                -0.9592435133991755
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "SameMaterialCourse \u00b7 signed authored Road Tail",
+            "from": [
+              5.491975801990148,
+              1.636924855827824,
+              -0.9592435133991755
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "A",
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "axis": [
+              0.006385514145359927,
+              -0.006924855827824095,
+              0.0033573175100460872
+            ],
+            "points": [
+              [
+                5.491975801990148,
+                1.636924855827824,
+                -0.9592435133991755
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "inscription": ".01 HERE",
+            "measure": {
+              "unit": "u",
+              "value": 0.01,
+              "kind": "chord"
+            }
+          }
+        ],
+        "head_trial": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "turn": 2,
+          "displacement": 0.4499999999999999,
+          "wall": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.9363961030678927,
+              -0.3636038969321072
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "corner": [
+            2.55,
+            3.3000000000000003,
+            -1
+          ],
+          "midpoint": [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          "retained_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+          "boundary_controls": {
+            "corner": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0
+              ]
+            },
+            "midpoint": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                2.55,
+                3.6181980515339465,
+                -0.6818019484660534
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0.5000000000000001
+              ]
+            }
+          },
+          "mounted_head": null,
+          "posed_hits": {
+            "eye": {
+              "signed": 0.7071067811865474,
+              "parameter": 0.3299999999999987,
+              "point": [
+                3,
+                1.63,
+                -2.6700000000000013
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -2.6241518324034114
+              ]
+            },
+            "light": {
+              "signed": 0.8323602843498109,
+              "parameter": 0.28034162871410373,
+              "point": [
+                2.91,
+                3.5545584412271576,
+                -0.7454415587728427
+              ],
+              "inside": true,
+              "uv": [
+                0.4000000000000002,
+                0.4000000000000004
+              ]
+            }
+          },
+          "withdraw_existing_transform": null,
+          "direct_candidates": {
+            "centered": {
+              "monitor": {
+                "signed": 0.2740842474230758,
+                "parameter": 1.160949797464196,
+                "point": [
+                  5.9728994728187885,
+                  1.3099999262869022,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.2432248682046971,
+                  0.2725000184282744
+                ]
+              },
+              "from": [
+                2.55,
+                3.6181980515339465,
+                -0.6818019484660536
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "left_corner": {
+              "monitor": {
+                "signed": -0.044113804110870625,
+                "parameter": 0,
+                "point": [
+                  2.55,
+                  3.3000000000000003,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  0.38749999999999996,
+                  -0.2250000000000001
+                ]
+              },
+              "from": [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            }
+          },
+          "retained_head": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ]
+        },
+        "linchpin": {
+          "required": "Signed ONE relation and mounted Caging emission locality.",
+          "appointment": "YT TOWARD XT FROM HERE is SIX \u00b7 YT TOWARD XT is \u221a2",
+          "voicing": [
+            3,
+            1.568,
+            -2.9570000000000003
+          ],
+          "caging_source_comparison": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "chord": 1.6661919337716586,
+            "candidate": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          "fitted_cage_endpoint": null,
+          "measured_extent": null,
+          "nozzle_comparison": {
+            "source": "AtRestTableGauge.table/0 \u00b7 finished Table Nozzle",
+            "from": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "toward": [
+              3,
+              2.0999999999999996,
+              0
+            ],
+            "chord": 1.414213562373095
+          }
+        }
+      },
+      "B": {
+        "scope": "Owner-local NINTH Regard",
+        "chart": "B",
+        "lanterning": null,
+        "fixed": [
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 seam and guide",
+            "from": [
+              4,
+              4.02,
+              -2
+            ],
+            "standing": null,
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              8,
+              4.02,
+              -2
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                4,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                4.02,
+                -2
+              ]
+            ],
+            "inscription": "XT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "xt-to-yt",
+            "native": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "source": "diagonal-B \u00b7 straight Doll Stand comparison",
+            "from": [
+              3,
+              5.02,
+              -5.6
+            ],
+            "standing": "Historical straight reference \u00b7 mounted Stand held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              9,
+              5.02,
+              0.3999999999999999
+            ],
+            "axis": [
+              6,
+              0,
+              6
+            ],
+            "points": [
+              [
+                3,
+                5.02,
+                -5.6
+              ],
+              [
+                9,
+                5.02,
+                0.3999999999999999
+              ]
+            ],
+            "inscription": "XT TO YT",
+            "measure": null
+          },
+          {
+            "id": "yt-to-yt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            "standing": "Same SIX Reference as YT TO XT \u00b7 separate office",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              6
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -8
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "YT TO YT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            "standing": "SIX Collar reference \u00b7 shared Wall mount held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              6
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -8
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "YT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "wall-survey",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": {
+              "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+              "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+            },
+            "from": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "standing": "Separate 4\u221a2 candidate",
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "axis": [
+              4,
+              -3.4334489926041654,
+              2.0521764093726045
+            ],
+            "points": [
+              [
+                4,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                8,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "inscription": "Surveyed Wall",
+            "measure": {
+              "unit": "u",
+              "value": 5.65685424949238,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "transverse-one",
+            "native": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "source": "xt-to-xt-from-here",
+            "from": [
+              6,
+              1.0199999999999996,
+              0.3999999999999999
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              6,
+              1.0199999999999996,
+              -0.6000000000000001
+            ],
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "points": [
+              [
+                6,
+                1.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6,
+                1.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "inscription": "Local ONE",
+            "measure": {
+              "unit": "u",
+              "value": 1,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "six-arc",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.092129835419719
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088636
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305595
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.328176726937361
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.448873997211832
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "source": "AnchoredProjectioning.tongue/2 \u00b7 Return ALONG THROUGH SIX \u00b7 PRETEND",
+            "from": [
+              6,
+              4.02,
+              -2
+            ],
+            "standing": "Native Return comparison \u00b7 mounted fit held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -0.6000000000000003
+            ],
+            "axis": [
+              0,
+              -2,
+              1.3999999999999997
+            ],
+            "points": [
+              [
+                6,
+                4.02,
+                -2
+              ],
+              [
+                6,
+                3.9936231958027566,
+                -1.9105400078436094
+              ],
+              [
+                6,
+                3.962888569860874,
+                -1.822482022603805
+              ],
+              [
+                6,
+                3.9278701645802805,
+                -1.7360381836799972
+              ],
+              [
+                6,
+                3.888652342366547,
+                -1.6514167418517394
+              ],
+              [
+                6,
+                3.845329582388463,
+                -1.5688215575843598
+              ],
+              [
+                6,
+                3.812888578691136,
+                -1.513726495558366
+              ],
+              [
+                6,
+                3.79800625296944,
+                -1.4884516099112417
+              ],
+              [
+                6,
+                3.746796360155083,
+                -1.4105005170759053
+              ],
+              [
+                6,
+                3.6918232730626386,
+                -1.335156070088701
+              ],
+              [
+                6,
+                3.633219426673987,
+                -1.262599780321814
+              ],
+              [
+                6,
+                3.5711260027881675,
+                -1.1930064422324747
+              ],
+              [
+                6,
+                3.505692589902065,
+                -1.1265437122677953
+              ],
+              [
+                6,
+                3.4802336424292393,
+                -1.1031045978413774
+              ],
+              [
+                6,
+                3.43707682283861,
+                -1.063371704965709
+              ],
+              [
+                6,
+                3.3654440029906905,
+                -1.003642607225021
+              ],
+              [
+                6,
+                3.2909667000956144,
+                -0.947500311673839
+              ],
+              [
+                6,
+                3.213824336499497,
+                -0.8950800700196311
+              ],
+              [
+                6,
+                3.134202754913115,
+                -0.8465081672160126
+              ],
+              [
+                6,
+                3.0522937707005355,
+                -0.8019016172312341
+              ],
+              [
+                6,
+                3.0475432368985937,
+                -0.7996092477540693
+              ],
+              [
+                6,
+                2.9682947097791073,
+                -0.7613678811512805
+              ],
+              [
+                6,
+                2.8824079332440387,
+                -0.7250046082967052
+              ],
+              [
+                6,
+                2.794840349862796,
+                -0.6928994009768601
+              ],
+              [
+                6,
+                2.705802917613758,
+                -0.6651296034482646
+              ],
+              [
+                6,
+                2.6155101354699726,
+                -0.6417621155855104
+              ],
+              [
+                6,
+                2.547736174117939,
+                -0.627730347032394
+              ],
+              [
+                6,
+                2.524179526652336,
+                -0.6228532317136097
+              ],
+              [
+                6,
+                2.432031114597107,
+                -0.6084485049900334
+              ],
+              [
+                6,
+                2.3392868929001747,
+                -0.598582637663162
+              ],
+              [
+                6,
+                2.2461702905150416,
+                -0.5932793974715349
+              ],
+              [
+                6,
+                2.152905633492904,
+                -0.5925515603852831
+              ],
+              [
+                6,
+                2.059717604561547,
+                -0.5964008798276974
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000003
+              ]
+            ],
+            "inscription": "Reference Arc OF SIX",
+            "measure": {
+              "unit": "u",
+              "value": 2.651370259200198,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "four-gauge",
+            "native": [
+              [
+                3.2200000000000006,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "from": [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "axis": [
+              -0.22000000000000064,
+              0.4900000000000002,
+              0.10000000000000009
+            ],
+            "points": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "inscription": "FOUR Gauge return",
+            "measure": null
+          },
+          {
+            "id": "table-three",
+            "native": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "source": "Computatorium.registration/0 \u00b7 finished Table",
+            "from": [
+              9,
+              3.0199999999999996,
+              -2.62
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              9,
+              3.0199999999999996,
+              -2.62
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                9,
+                3.0199999999999996,
+                -2.62
+              ]
+            ],
+            "inscription": "THREE \u00b7 Table datum",
+            "measure": null
+          },
+          {
+            "id": "table-here",
+            "native": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              7.5,
+              3.0199999999999996,
+              -2.6
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                7.5,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                9,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "inscription": "Table \u00b7 HERE 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "table-across",
+            "native": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              10.5,
+              3.0199999999999996,
+              -2.6
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                9,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                10.5,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "inscription": "Table \u00b7 OVER ACROSS 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "reference-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 reliable HERE",
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "standing": "FIRST Holding ZERO \u00b7 Reference Arc mount held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "Reference Arc PINNING",
+            "measure": null
+          },
+          {
+            "id": "traversaling-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "room-ribbon:1",
+            "from": [
+              6,
+              4.02,
+              -2
+            ],
+            "standing": "SECOND Holding ZERO \u00b7 Traversaling Arc mount held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              4.02,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                4.02,
+                -2
+              ]
+            ],
+            "inscription": "Traversaling Arc PINNING",
+            "measure": null
+          }
+        ],
+        "table_regarding": {
+          "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+          "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+          "fixed_datum": [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          "signed_displacement": {
+            "turn": 2,
+            "out_by": 2.890813464807651,
+            "up_by": -2.814113804110867,
+            "oag": {
+              "required": "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address.",
+              "station": {
+                "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+                "thing": "gauge",
+                "station": "toy-box/rail/gauge/gauge",
+                "purpose": "read-prepared-gauge"
+              },
+              "arrival": null
+            }
+          },
+          "stand_binding": null,
+          "surface_origin": [
+            9,
+            3.0199999999999996,
+            -2.62
+          ],
+          "where_within": null
+        },
+        "comparisons": [
+          {
+            "id": "linchpin",
+            "native": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "source": "CardThreshold.source/0#/paths/c-voice/0",
+            "from": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "standing": "VOICING source \u00b7 signed ONE endpoints to mounted Caging held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                2.0629999999999993,
+                -1.1680000000000001
+              ]
+            ],
+            "inscription": "SIX linchpin \u00b7 \u221a2 held",
+            "measure": null
+          },
+          {
+            "id": "head-corner",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "source": "ProjectioningManifold.corner_regard/3",
+            "from": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "standing": "Retained corner and its established course",
+            "office": "comparison",
+            "chart": "B",
+            "toward": [
+              6,
+              2.9324999999999997,
+              -1.35
+            ],
+            "axis": [
+              2,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "points": [
+              [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                6,
+                2.9324999999999997,
+                -1.35
+              ]
+            ],
+            "inscription": "Lower-left Regard",
+            "measure": null
+          },
+          {
+            "id": "head-midpoint",
+            "native": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321067
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "from": [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            "standing": "Midpoint of registered Longhouse wall edge \u00b7 mounted Head held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ],
+            "axis": [
+              0,
+              0.6363961030678933,
+              -0.6363961030678924
+            ],
+            "points": [
+              [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              [
+                5.55,
+                4.656396103067893,
+                -3.5363961030678928
+              ]
+            ],
+            "inscription": "Center-left Head trial",
+            "measure": null
+          }
+        ],
+        "particular": [
+          {
+            "id": "xt-to-xt-leg",
+            "native": [
+              [
+                5.910251297906978,
+                -0.3700000000000001,
+                1.0012409443131354
+              ],
+              [
+                5.910251297906978,
+                3.63,
+                1.0012409443131354
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ],
+            "axis": [
+              0,
+              0,
+              -4
+            ],
+            "points": [
+              [
+                8.910251297906978,
+                6.021240944313135,
+                0.77
+              ],
+              [
+                8.910251297906978,
+                6.021240944313135,
+                -3.23
+              ]
+            ],
+            "inscription": "XT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+          },
+          {
+            "id": "xt-to-yt-leg",
+            "native": [
+              [
+                5.910251297906978,
+                3.63,
+                1.0012409443131354
+              ],
+              [
+                5.086471334364038,
+                3.63,
+                -2.913013336091394
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            "axis": [
+              -0.8237799635429397,
+              -3.9142542804045295,
+              0
+            ],
+            "points": [
+              [
+                8.910251297906978,
+                6.021240944313135,
+                -3.23
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                -3.23
+              ]
+            ],
+            "inscription": "XT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 3.9999999999999987,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+          },
+          {
+            "id": "yt-to-yt-leg",
+            "native": [
+              [
+                5.086471334364038,
+                3.63,
+                -2.913013336091394
+              ],
+              [
+                5.086471334364038,
+                -0.3700000000000001,
+                -2.913013336091394
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            "axis": [
+              0,
+              0,
+              4
+            ],
+            "points": [
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                -3.23
+              ],
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                0.77
+              ]
+            ],
+            "inscription": "YT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+          },
+          {
+            "id": "yt-to-xt-leg",
+            "native": [
+              [
+                5.086471334364038,
+                -0.3700000000000001,
+                -2.913013336091394
+              ],
+              [
+                5.910251297906978,
+                -0.3700000000000001,
+                1.0012409443131354
+              ]
+            ],
+            "source": "CardMotor \u00b7 filed reciprocalSuccession",
+            "from": [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            "axis": [
+              0.8237799635429397,
+              3.9142542804045295,
+              0
+            ],
+            "points": [
+              [
+                8.086471334364038,
+                2.1069866639086055,
+                0.77
+              ],
+              [
+                8.910251297906978,
+                6.021240944313135,
+                0.77
+              ]
+            ],
+            "inscription": "YT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 3.9999999999999987,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+          },
+          {
+            "id": "purchase-there",
+            "native": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "source": "AtRestGlass.traversaling_reservation/1 \u00b7 glass-particular",
+            "from": [
+              5.074484837605337,
+              2.931591064775352,
+              -3.201455808502141
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "B",
+            "toward": [
+              5.080761184457488,
+              2.9392388155425113,
+              -3.2
+            ],
+            "axis": [
+              0.006276346852151171,
+              0.007647750767159511,
+              0.0014558085021407763
+            ],
+            "points": [
+              [
+                5.074484837605337,
+                2.931591064775352,
+                -3.201455808502141
+              ],
+              [
+                5.080761184457488,
+                2.9392388155425113,
+                -3.2
+              ]
+            ],
+            "inscription": ".01 OVER ACROSS",
+            "measure": {
+              "unit": "u",
+              "value": 0.01000000000000011,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "new-material",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3.459013423462734,
+                2.614208282968721,
+                -2.490463056130661
+              ],
+              [
+                3.9788823931769075,
+                2.6392377215706224,
+                -1.9953320975813424
+              ],
+              [
+                4.519750077955546,
+                2.4731790671944003,
+                -1.5525637163756123
+              ],
+              [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "FurnishingSurface.acquired_road/1 \u00b7 authenticated Road",
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "standing": "Recorded TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "axis": [
+              2.498361316135508,
+              2.0441138041108706,
+              0.77
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              [
+                6.459013423462734,
+                2.5295369438693385,
+                -2.214208282968721
+              ],
+              [
+                6.9788823931769075,
+                3.024667902418657,
+                -2.2392377215706225
+              ],
+              [
+                7.519750077955546,
+                3.4674362836243873,
+                -2.0731790671944004
+              ],
+              [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inscription": "YT TOWARD YT \u00b7 New Material",
+            "measure": {
+              "unit": "u",
+              "value": 3.592112571238583,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "nozzle",
+            "native": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.630000000000001,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "RetainedFifth.read/3 \u00b7 xtTowardYt",
+            "from": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "standing": "Recorded TURN 2 \u00b7 opened TURN 2",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -7.23
+            ],
+            "axis": [
+              0,
+              0,
+              -6
+            ],
+            "points": [
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ]
+            ],
+            "inscription": "XT TOWARD YT \u00b7 Nozzle",
+            "measure": null
+          },
+          {
+            "id": "purchase-here",
+            "native": [
+              [
+                5.491975801990147,
+                1.636924855827824,
+                -0.9592435133991755
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "source": "SameMaterialCourse \u00b7 signed authored Road Tail",
+            "from": [
+              8.491975801990147,
+              4.060756486600824,
+              -1.236924855827824
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "B",
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "axis": [
+              0.0063855141453608155,
+              0.0033573175100460872,
+              0.006924855827824095
+            ],
+            "points": [
+              [
+                8.491975801990147,
+                4.060756486600824,
+                -1.236924855827824
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "inscription": ".01 HERE",
+            "measure": {
+              "unit": "u",
+              "value": 0.01,
+              "kind": "chord"
+            }
+          }
+        ],
+        "head_trial": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "turn": 2,
+          "displacement": 0.4499999999999999,
+          "wall": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.656396103067893,
+              -3.5363961030678928
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "corner": [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          "midpoint": [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          "retained_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+          "boundary_controls": {
+            "corner": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0
+              ]
+            },
+            "midpoint": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                5.55,
+                4.338198051533946,
+                -3.2181980515339466
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0.5000000000000001
+              ]
+            }
+          },
+          "mounted_head": null,
+          "posed_hits": {
+            "eye": {
+              "signed": 0.7071067811865474,
+              "parameter": 0.3299999999999987,
+              "point": [
+                6,
+                2.3499999999999983,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -2.6241518324034114
+              ]
+            },
+            "light": {
+              "signed": 0.8323602843498109,
+              "parameter": 0.28034162871410373,
+              "point": [
+                5.91,
+                4.274558441227157,
+                -3.1545584412271577
+              ],
+              "inside": true,
+              "uv": [
+                0.4000000000000002,
+                0.4000000000000004
+              ]
+            }
+          },
+          "withdraw_existing_transform": null,
+          "direct_candidates": {
+            "centered": {
+              "monitor": {
+                "signed": 0.2740842474230758,
+                "parameter": 1.160949797464196,
+                "point": [
+                  8.972899472818789,
+                  4.02,
+                  -0.9099999262869023
+                ],
+                "inside": false,
+                "uv": [
+                  1.2432248682046971,
+                  0.2725000184282744
+                ]
+              },
+              "from": [
+                5.55,
+                4.338198051533946,
+                -3.2181980515339466
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "left_corner": {
+              "monitor": {
+                "signed": -0.044113804110870625,
+                "parameter": 0,
+                "point": [
+                  5.55,
+                  4.02,
+                  -2.9000000000000004
+                ],
+                "inside": false,
+                "uv": [
+                  0.38749999999999996,
+                  -0.2250000000000001
+                ]
+              },
+              "from": [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "retained_head": [
+            7.27512825676143,
+            2.0729565250927093,
+            -0.09555216603213146
+          ]
+        },
+        "linchpin": {
+          "required": "Signed ONE relation and mounted Caging emission locality.",
+          "appointment": "YT TOWARD XT FROM HERE is SIX \u00b7 YT TOWARD XT is \u221a2",
+          "voicing": [
+            6,
+            2.0629999999999993,
+            -1.1680000000000001
+          ],
+          "caging_source_comparison": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "chord": 1.6661919337716586,
+            "candidate": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "fitted_cage_endpoint": null,
+          "measured_extent": null,
+          "nozzle_comparison": {
+            "source": "AtRestTableGauge.table/0 \u00b7 finished Table Nozzle",
+            "from": [
+              6,
+              4.02,
+              -0.7
+            ],
+            "toward": [
+              6,
+              5.02,
+              -1.6999999999999997
+            ],
+            "chord": 1.414213562373095
+          }
+        }
+      }
+    },
+    "atRest": {
+      "A": {
+        "scope": "Owner-local NINTH Regard",
+        "chart": "A",
+        "lanterning": null,
+        "fixed": [
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 seam and guide",
+            "from": [
+              1,
+              2.4,
+              -1
+            ],
+            "standing": null,
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              5,
+              2.4,
+              -1
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "inscription": "XT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "xt-to-yt",
+            "native": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "source": "diagonal-B \u00b7 straight Doll Stand comparison",
+            "from": [
+              0,
+              6,
+              0
+            ],
+            "standing": "Historical straight reference \u00b7 mounted Stand held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              6,
+              0,
+              0
+            ],
+            "axis": [
+              6,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "inscription": "XT TO YT",
+            "measure": null
+          },
+          {
+            "id": "yt-to-yt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              3,
+              8.4,
+              -3
+            ],
+            "standing": "Same SIX Reference as YT TO XT \u00b7 separate office",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "YT TO YT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              3,
+              8.4,
+              -3
+            ],
+            "standing": "SIX Collar reference \u00b7 shared Wall mount held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              -6,
+              0
+            ],
+            "points": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "YT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "wall-survey",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": {
+              "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+              "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+            },
+            "from": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "standing": "Separate 4\u221a2 candidate",
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "axis": [
+              4,
+              -2.0521764093726045,
+              -3.4334489926041654
+            ],
+            "points": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "inscription": "Surveyed Wall",
+            "measure": {
+              "unit": "u",
+              "value": 5.65685424949238,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "transverse-one",
+            "native": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "source": "xt-to-xt-from-here",
+            "from": [
+              3,
+              0,
+              -4
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              3,
+              1,
+              -4
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "points": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "inscription": "Local ONE",
+            "measure": {
+              "unit": "u",
+              "value": 1,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "six-arc",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.0921298354197193
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088638
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305597
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.3281767269373608
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.4488739972118319
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "source": "AnchoredProjectioning.tongue/2 \u00b7 Return ALONG THROUGH SIX \u00b7 PRETEND",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "standing": "Native Return comparison \u00b7 mounted fit held",
+            "office": "reference",
+            "chart": "A",
+            "toward": [
+              3,
+              1.0000000000000002,
+              -3
+            ],
+            "axis": [
+              0,
+              -1.3999999999999997,
+              -2
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.0921298354197193
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088638
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305597
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.3281767269373608
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.4488739972118319
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "inscription": "Reference Arc OF SIX",
+            "measure": {
+              "unit": "u",
+              "value": 2.6513702592001986,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "four-gauge",
+            "native": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "from": [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              3,
+              1.63,
+              -3
+            ],
+            "axis": [
+              -0.2200000000000002,
+              -0.10000000000000009,
+              0.4900000000000002
+            ],
+            "points": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "inscription": "FOUR Gauge return",
+            "measure": null
+          },
+          {
+            "id": "table-three",
+            "native": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "source": "Computatorium.registration/0 \u00b7 finished Table",
+            "from": [
+              6,
+              3.02,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              6,
+              3.02,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "inscription": "THREE \u00b7 Table datum",
+            "measure": null
+          },
+          {
+            "id": "table-here",
+            "native": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              4.5,
+              3,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              6,
+              3,
+              -2
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "inscription": "Table \u00b7 HERE 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "table-across",
+            "native": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              6,
+              3,
+              -2
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "A",
+            "toward": [
+              7.5,
+              3,
+              -2
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "inscription": "Table \u00b7 OVER ACROSS 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "reference-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 reliable HERE",
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "standing": "FIRST Holding ZERO \u00b7 Reference Arc mount held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "inscription": "Reference Arc PINNING",
+            "measure": null
+          },
+          {
+            "id": "traversaling-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "room-ribbon:1",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "standing": "SECOND Holding ZERO \u00b7 Traversaling Arc mount held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              2.4,
+              -1
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "inscription": "Traversaling Arc PINNING",
+            "measure": null
+          }
+        ],
+        "table_regarding": {
+          "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+          "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+          "fixed_datum": [
+            6,
+            3,
+            -2
+          ],
+          "signed_displacement": null,
+          "stand_binding": null,
+          "surface_origin": [
+            6,
+            3.02,
+            -2
+          ],
+          "where_within": null
+        },
+        "comparisons": [
+          {
+            "id": "linchpin",
+            "native": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "source": "CardThreshold.source/0#/paths/c-voice/0",
+            "from": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "standing": "VOICING source \u00b7 signed ONE endpoints to mounted Caging held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "inscription": "SIX linchpin \u00b7 \u221a2 held",
+            "measure": null
+          },
+          {
+            "id": "head-corner",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "source": "ProjectioningManifold.corner_regard/3",
+            "from": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "standing": "Retained corner and its established course",
+            "office": "comparison",
+            "chart": "A",
+            "toward": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "axis": [
+              2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "points": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "inscription": "Lower-left Regard",
+            "measure": null
+          },
+          {
+            "id": "head-midpoint",
+            "native": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321072
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "from": [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            "standing": "Midpoint of registered Longhouse wall edge \u00b7 mounted Head held",
+            "office": "held",
+            "chart": "A",
+            "toward": [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ],
+            "axis": [
+              0,
+              0.6363961030678924,
+              0.6363961030678928
+            ],
+            "points": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321072
+              ]
+            ],
+            "inscription": "Center-left Head trial",
+            "measure": null
+          }
+        ],
+        "particular": [
+          {
+            "id": "xt-to-xt-leg",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "axis": [
+              0,
+              2.0521764093726045,
+              3.4334489926041654
+            ],
+            "points": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "inscription": "XT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 3.999999999999999,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+          },
+          {
+            "id": "xt-to-yt-leg",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "inscription": "XT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+          },
+          {
+            "id": "yt-to-yt-leg",
+            "native": [
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "axis": [
+              0,
+              -2.0521764093726045,
+              -3.4334489926041654
+            ],
+            "points": [
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "inscription": "YT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 3.999999999999999,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+          },
+          {
+            "id": "yt-to-xt-leg",
+            "native": [
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "A",
+            "toward": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "axis": [
+              -4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "inscription": "YT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+          },
+          {
+            "id": "purchase-there",
+            "native": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "source": "AtRestGlass.traversaling_reservation/1 \u00b7 glass-particular",
+            "from": [
+              2.074484837605337,
+              3.601455808502141,
+              -2.0884089352246478
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "A",
+            "toward": [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            "axis": [
+              0.006276346852151171,
+              -0.0014558085021407763,
+              0.007647750767159511
+            ],
+            "points": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "inscription": ".01 OVER ACROSS",
+            "measure": {
+              "unit": "u",
+              "value": 0.01000000000000011,
+              "kind": "chord"
+            }
+          }
+        ],
+        "head_trial": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "displacement": 0.4499999999999999,
+          "wall": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.9363961030678927,
+              -0.3636038969321072
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "corner": [
+            2.55,
+            3.3000000000000003,
+            -1
+          ],
+          "midpoint": [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          "boundary_controls": {
+            "corner": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0
+              ]
+            },
+            "midpoint": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                2.55,
+                3.6181980515339465,
+                -0.6818019484660534
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0.5000000000000001
+              ]
+            }
+          },
+          "mounted_head": null,
+          "posed_hits": {
+            "eye": {
+              "signed": 0.7071067811865474,
+              "parameter": 0.3299999999999987,
+              "point": [
+                3,
+                1.63,
+                -2.6700000000000013
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -2.6241518324034114
+              ]
+            },
+            "light": {
+              "signed": 0.8323602843498109,
+              "parameter": 0.28034162871410373,
+              "point": [
+                2.91,
+                3.5545584412271576,
+                -0.7454415587728427
+              ],
+              "inside": true,
+              "uv": [
+                0.4000000000000002,
+                0.4000000000000004
+              ]
+            }
+          },
+          "withdraw_existing_transform": null
+        },
+        "linchpin": {
+          "required": "Signed ONE relation and mounted Caging emission locality.",
+          "appointment": "YT TOWARD XT FROM HERE is SIX \u00b7 YT TOWARD XT is \u221a2",
+          "voicing": [
+            3,
+            1.568,
+            -2.9570000000000003
+          ],
+          "caging_source_comparison": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "chord": 1.6661919337716586,
+            "candidate": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          "fitted_cage_endpoint": null,
+          "measured_extent": null,
+          "nozzle_comparison": {
+            "source": "AtRestTableGauge.table/0 \u00b7 finished Table Nozzle",
+            "from": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "toward": [
+              3,
+              2.0999999999999996,
+              0
+            ],
+            "chord": 1.414213562373095
+          }
+        }
+      },
+      "B": {
+        "scope": "Owner-local NINTH Regard",
+        "chart": "B",
+        "lanterning": null,
+        "fixed": [
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 seam and guide",
+            "from": [
+              4,
+              4.02,
+              -2
+            ],
+            "standing": null,
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              8,
+              4.02,
+              -2
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                4,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                4.02,
+                -2
+              ]
+            ],
+            "inscription": "XT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "xt-to-yt",
+            "native": [
+              [
+                0,
+                6,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "source": "diagonal-B \u00b7 straight Doll Stand comparison",
+            "from": [
+              3,
+              5.02,
+              -5.6
+            ],
+            "standing": "Historical straight reference \u00b7 mounted Stand held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              9,
+              5.02,
+              0.3999999999999999
+            ],
+            "axis": [
+              6,
+              0,
+              6
+            ],
+            "points": [
+              [
+                3,
+                5.02,
+                -5.6
+              ],
+              [
+                9,
+                5.02,
+                0.3999999999999999
+              ]
+            ],
+            "inscription": "XT TO YT",
+            "measure": null
+          },
+          {
+            "id": "yt-to-yt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            "standing": "Same SIX Reference as YT TO XT \u00b7 separate office",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              6
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -8
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "YT TO YT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "from": [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            "standing": "SIX Collar reference \u00b7 shared Wall mount held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              6
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -8
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "YT TO XT",
+            "measure": {
+              "unit": "u",
+              "value": 6,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "wall-survey",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": {
+              "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+              "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+            },
+            "from": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "standing": "Separate 4\u221a2 candidate",
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "axis": [
+              4,
+              -3.4334489926041654,
+              2.0521764093726045
+            ],
+            "points": [
+              [
+                4,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                8,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "inscription": "Surveyed Wall",
+            "measure": {
+              "unit": "u",
+              "value": 5.65685424949238,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "transverse-one",
+            "native": [
+              [
+                3,
+                0,
+                -4
+              ],
+              [
+                3,
+                1,
+                -4
+              ]
+            ],
+            "source": "xt-to-xt-from-here",
+            "from": [
+              6,
+              1.0199999999999996,
+              0.3999999999999999
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              6,
+              1.0199999999999996,
+              -0.6000000000000001
+            ],
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "points": [
+              [
+                6,
+                1.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6,
+                1.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "inscription": "Local ONE",
+            "measure": {
+              "unit": "u",
+              "value": 1,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "six-arc",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ],
+              [
+                3,
+                2.3105400078436094,
+                -1.026376804197243
+              ],
+              [
+                3,
+                2.222482022603805,
+                -1.0571114301391256
+              ],
+              [
+                3,
+                2.136038183679997,
+                -1.092129835419719
+              ],
+              [
+                3,
+                2.0514167418517393,
+                -1.1313476576334525
+              ],
+              [
+                3,
+                1.9688215575843597,
+                -1.1746704176115368
+              ],
+              [
+                3,
+                1.913726495558366,
+                -1.2071114213088636
+              ],
+              [
+                3,
+                1.8884516099112416,
+                -1.2219937470305595
+              ],
+              [
+                3,
+                1.8105005170759052,
+                -1.2732036398449167
+              ],
+              [
+                3,
+                1.735156070088701,
+                -1.328176726937361
+              ],
+              [
+                3,
+                1.662599780321814,
+                -1.3867805733260128
+              ],
+              [
+                3,
+                1.5930064422324746,
+                -1.448873997211832
+              ],
+              [
+                3,
+                1.5265437122677952,
+                -1.5143074100979348
+              ],
+              [
+                3,
+                1.5031045978413773,
+                -1.5397663575707603
+              ],
+              [
+                3,
+                1.463371704965709,
+                -1.5829231771613896
+              ],
+              [
+                3,
+                1.403642607225021,
+                -1.654555997009309
+              ],
+              [
+                3,
+                1.3475003116738389,
+                -1.7290332999043851
+              ],
+              [
+                3,
+                1.295080070019631,
+                -1.8061756635005026
+              ],
+              [
+                3,
+                1.2465081672160125,
+                -1.8857972450868847
+              ],
+              [
+                3,
+                1.201901617231234,
+                -1.967706229299464
+              ],
+              [
+                3,
+                1.1996092477540692,
+                -1.9724567631014058
+              ],
+              [
+                3,
+                1.1613678811512804,
+                -2.0517052902208923
+              ],
+              [
+                3,
+                1.1250046082967051,
+                -2.137592066755961
+              ],
+              [
+                3,
+                1.09289940097686,
+                -2.2251596501372037
+              ],
+              [
+                3,
+                1.0651296034482645,
+                -2.3141970823862414
+              ],
+              [
+                3,
+                1.0417621155855104,
+                -2.404489864530027
+              ],
+              [
+                3,
+                1.027730347032394,
+                -2.4722638258820604
+              ],
+              [
+                3,
+                1.0228532317136096,
+                -2.4958204733476634
+              ],
+              [
+                3,
+                1.0084485049900334,
+                -2.5879688854028924
+              ],
+              [
+                3,
+                0.9985826376631619,
+                -2.680713107099825
+              ],
+              [
+                3,
+                0.9932793974715348,
+                -2.773829709484958
+              ],
+              [
+                3,
+                0.992551560385283,
+                -2.8670943665070956
+              ],
+              [
+                3,
+                0.9964008798276973,
+                -2.9602823954384525
+              ],
+              [
+                3,
+                1.0000000000000002,
+                -3
+              ]
+            ],
+            "source": "AnchoredProjectioning.tongue/2 \u00b7 Return ALONG THROUGH SIX \u00b7 PRETEND",
+            "from": [
+              6,
+              4.02,
+              -2
+            ],
+            "standing": "Native Return comparison \u00b7 mounted fit held",
+            "office": "reference",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -0.6000000000000003
+            ],
+            "axis": [
+              0,
+              -2,
+              1.3999999999999997
+            ],
+            "points": [
+              [
+                6,
+                4.02,
+                -2
+              ],
+              [
+                6,
+                3.9936231958027566,
+                -1.9105400078436094
+              ],
+              [
+                6,
+                3.962888569860874,
+                -1.822482022603805
+              ],
+              [
+                6,
+                3.9278701645802805,
+                -1.7360381836799972
+              ],
+              [
+                6,
+                3.888652342366547,
+                -1.6514167418517394
+              ],
+              [
+                6,
+                3.845329582388463,
+                -1.5688215575843598
+              ],
+              [
+                6,
+                3.812888578691136,
+                -1.513726495558366
+              ],
+              [
+                6,
+                3.79800625296944,
+                -1.4884516099112417
+              ],
+              [
+                6,
+                3.746796360155083,
+                -1.4105005170759053
+              ],
+              [
+                6,
+                3.6918232730626386,
+                -1.335156070088701
+              ],
+              [
+                6,
+                3.633219426673987,
+                -1.262599780321814
+              ],
+              [
+                6,
+                3.5711260027881675,
+                -1.1930064422324747
+              ],
+              [
+                6,
+                3.505692589902065,
+                -1.1265437122677953
+              ],
+              [
+                6,
+                3.4802336424292393,
+                -1.1031045978413774
+              ],
+              [
+                6,
+                3.43707682283861,
+                -1.063371704965709
+              ],
+              [
+                6,
+                3.3654440029906905,
+                -1.003642607225021
+              ],
+              [
+                6,
+                3.2909667000956144,
+                -0.947500311673839
+              ],
+              [
+                6,
+                3.213824336499497,
+                -0.8950800700196311
+              ],
+              [
+                6,
+                3.134202754913115,
+                -0.8465081672160126
+              ],
+              [
+                6,
+                3.0522937707005355,
+                -0.8019016172312341
+              ],
+              [
+                6,
+                3.0475432368985937,
+                -0.7996092477540693
+              ],
+              [
+                6,
+                2.9682947097791073,
+                -0.7613678811512805
+              ],
+              [
+                6,
+                2.8824079332440387,
+                -0.7250046082967052
+              ],
+              [
+                6,
+                2.794840349862796,
+                -0.6928994009768601
+              ],
+              [
+                6,
+                2.705802917613758,
+                -0.6651296034482646
+              ],
+              [
+                6,
+                2.6155101354699726,
+                -0.6417621155855104
+              ],
+              [
+                6,
+                2.547736174117939,
+                -0.627730347032394
+              ],
+              [
+                6,
+                2.524179526652336,
+                -0.6228532317136097
+              ],
+              [
+                6,
+                2.432031114597107,
+                -0.6084485049900334
+              ],
+              [
+                6,
+                2.3392868929001747,
+                -0.598582637663162
+              ],
+              [
+                6,
+                2.2461702905150416,
+                -0.5932793974715349
+              ],
+              [
+                6,
+                2.152905633492904,
+                -0.5925515603852831
+              ],
+              [
+                6,
+                2.059717604561547,
+                -0.5964008798276974
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000003
+              ]
+            ],
+            "inscription": "Reference Arc OF SIX",
+            "measure": {
+              "unit": "u",
+              "value": 2.651370259200198,
+              "kind": "developed"
+            }
+          },
+          {
+            "id": "four-gauge",
+            "native": [
+              [
+                3.2200000000000006,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+            "from": [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            "standing": "A04 fixed SIX radius 1.5 in its own registered chart",
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "axis": [
+              -0.22000000000000064,
+              0.4900000000000002,
+              0.10000000000000009
+            ],
+            "points": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "inscription": "FOUR Gauge return",
+            "measure": null
+          },
+          {
+            "id": "table-three",
+            "native": [
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "source": "Computatorium.registration/0 \u00b7 finished Table",
+            "from": [
+              9,
+              3.0199999999999996,
+              -2.62
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              9,
+              3.0199999999999996,
+              -2.62
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                9,
+                3.0199999999999996,
+                -2.62
+              ]
+            ],
+            "inscription": "THREE \u00b7 Table datum",
+            "measure": null
+          },
+          {
+            "id": "table-here",
+            "native": [
+              [
+                4.5,
+                3,
+                -2
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              7.5,
+              3.0199999999999996,
+              -2.6
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                7.5,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                9,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "inscription": "Table \u00b7 HERE 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "table-across",
+            "native": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                7.5,
+                3,
+                -2
+              ]
+            ],
+            "source": "SeatedSection.read/1 \u00b7 table halves on the retained HERE axis",
+            "from": [
+              9,
+              3.0199999999999996,
+              -2.6
+            ],
+            "standing": null,
+            "office": "dimension",
+            "chart": "B",
+            "toward": [
+              10.5,
+              3.0199999999999996,
+              -2.6
+            ],
+            "axis": [
+              1.5,
+              0,
+              0
+            ],
+            "points": [
+              [
+                9,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                10.5,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "inscription": "Table \u00b7 OVER ACROSS 1.5 u",
+            "measure": {
+              "unit": "u",
+              "value": 1.5,
+              "kind": "chord"
+            }
+          },
+          {
+            "id": "reference-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 reliable HERE",
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "standing": "FIRST Holding ZERO \u00b7 Reference Arc mount held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -2
+              ]
+            ],
+            "inscription": "Reference Arc PINNING",
+            "measure": null
+          },
+          {
+            "id": "traversaling-pinning",
+            "native": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "room-ribbon:1",
+            "from": [
+              6,
+              4.02,
+              -2
+            ],
+            "standing": "SECOND Holding ZERO \u00b7 Traversaling Arc mount held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              4.02,
+              -2
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                4.02,
+                -2
+              ]
+            ],
+            "inscription": "Traversaling Arc PINNING",
+            "measure": null
+          }
+        ],
+        "table_regarding": {
+          "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+          "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+          "fixed_datum": [
+            9,
+            3.0199999999999996,
+            -2.6
+          ],
+          "signed_displacement": null,
+          "stand_binding": null,
+          "surface_origin": [
+            9,
+            3.0199999999999996,
+            -2.62
+          ],
+          "where_within": null
+        },
+        "comparisons": [
+          {
+            "id": "linchpin",
+            "native": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ]
+            ],
+            "source": "CardThreshold.source/0#/paths/c-voice/0",
+            "from": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "standing": "VOICING source \u00b7 signed ONE endpoints to mounted Caging held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "axis": [
+              0,
+              0,
+              0
+            ],
+            "points": [
+              [
+                6,
+                2.0629999999999993,
+                -1.1680000000000001
+              ]
+            ],
+            "inscription": "SIX linchpin \u00b7 \u221a2 held",
+            "measure": null
+          },
+          {
+            "id": "head-corner",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "source": "ProjectioningManifold.corner_regard/3",
+            "from": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "standing": "Retained corner and its established course",
+            "office": "comparison",
+            "chart": "B",
+            "toward": [
+              6,
+              2.9324999999999997,
+              -1.35
+            ],
+            "axis": [
+              2,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "points": [
+              [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                6,
+                2.9324999999999997,
+                -1.35
+              ]
+            ],
+            "inscription": "Lower-left Regard",
+            "measure": null
+          },
+          {
+            "id": "head-midpoint",
+            "native": [
+              [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              [
+                2.55,
+                3.9363961030678927,
+                -0.3636038969321067
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "from": [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            "standing": "Midpoint of registered Longhouse wall edge \u00b7 mounted Head held",
+            "office": "held",
+            "chart": "B",
+            "toward": [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ],
+            "axis": [
+              0,
+              0.6363961030678933,
+              -0.6363961030678924
+            ],
+            "points": [
+              [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              [
+                5.55,
+                4.656396103067893,
+                -3.5363961030678928
+              ]
+            ],
+            "inscription": "Center-left Head trial",
+            "measure": null
+          }
+        ],
+        "particular": [
+          {
+            "id": "xt-to-xt-leg",
+            "native": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "axis": [
+              0,
+              3.4334489926041654,
+              -2.0521764093726045
+            ],
+            "points": [
+              [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                4,
+                4.649224496302082,
+                -2.3760882046863023
+              ]
+            ],
+            "inscription": "XT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 3.999999999999999,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD XT OVER ACROSS XT TO XT"
+          },
+          {
+            "id": "xt-to-yt-leg",
+            "native": [
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "axis": [
+              4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                4,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                8,
+                4.649224496302082,
+                -2.3760882046863023
+              ]
+            ],
+            "inscription": "XT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "XT TOWARD YT OVER ACROSS XT TO YT"
+          },
+          {
+            "id": "yt-to-yt-leg",
+            "native": [
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              8,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "axis": [
+              0,
+              -3.4334489926041654,
+              2.0521764093726045
+            ],
+            "points": [
+              [
+                8,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                8,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "inscription": "YT TOWARD YT",
+            "measure": {
+              "unit": "u",
+              "value": 3.999999999999999,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD YT OVER ACROSS YT TO YT"
+          },
+          {
+            "id": "yt-to-xt-leg",
+            "native": [
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+            "from": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "standing": "Prepared FOUR Crossing",
+            "office": "directed",
+            "chart": "B",
+            "toward": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "axis": [
+              -4,
+              0,
+              0
+            ],
+            "points": [
+              [
+                8,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                4,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "inscription": "YT TOWARD XT",
+            "measure": {
+              "unit": "u",
+              "value": 4,
+              "kind": "chord"
+            },
+            "over_across": "YT TOWARD XT OVER ACROSS YT TO XT"
+          },
+          {
+            "id": "purchase-there",
+            "native": [
+              [
+                2.074484837605337,
+                3.601455808502141,
+                -2.0884089352246478
+              ],
+              [
+                2.0807611844574883,
+                3.6,
+                -2.0807611844574883
+              ]
+            ],
+            "source": "AtRestGlass.traversaling_reservation/1 \u00b7 glass-particular",
+            "from": [
+              5.074484837605337,
+              2.931591064775352,
+              -3.201455808502141
+            ],
+            "standing": null,
+            "office": "comparison",
+            "chart": "B",
+            "toward": [
+              5.080761184457488,
+              2.9392388155425113,
+              -3.2
+            ],
+            "axis": [
+              0.006276346852151171,
+              0.007647750767159511,
+              0.0014558085021407763
+            ],
+            "points": [
+              [
+                5.074484837605337,
+                2.931591064775352,
+                -3.201455808502141
+              ],
+              [
+                5.080761184457488,
+                2.9392388155425113,
+                -3.2
+              ]
+            ],
+            "inscription": ".01 OVER ACROSS",
+            "measure": {
+              "unit": "u",
+              "value": 0.01000000000000011,
+              "kind": "chord"
+            }
+          }
+        ],
+        "head_trial": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "displacement": 0.4499999999999999,
+          "wall": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.656396103067893,
+              -3.5363961030678928
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "corner": [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          "midpoint": [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          "boundary_controls": {
+            "corner": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0
+              ]
+            },
+            "midpoint": {
+              "signed": 0.2333452377915597,
+              "parameter": 1,
+              "point": [
+                5.55,
+                4.338198051533946,
+                -3.2181980515339466
+              ],
+              "inside": false,
+              "uv": [
+                0,
+                0.5000000000000001
+              ]
+            }
+          },
+          "mounted_head": null,
+          "posed_hits": {
+            "eye": {
+              "signed": 0.7071067811865474,
+              "parameter": 0.3299999999999987,
+              "point": [
+                6,
+                2.3499999999999983,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -2.6241518324034114
+              ]
+            },
+            "light": {
+              "signed": 0.8323602843498109,
+              "parameter": 0.28034162871410373,
+              "point": [
+                5.91,
+                4.274558441227157,
+                -3.1545584412271577
+              ],
+              "inside": true,
+              "uv": [
+                0.4000000000000002,
+                0.4000000000000004
+              ]
+            }
+          },
+          "withdraw_existing_transform": null
+        },
+        "linchpin": {
+          "required": "Signed ONE relation and mounted Caging emission locality.",
+          "appointment": "YT TOWARD XT FROM HERE is SIX \u00b7 YT TOWARD XT is \u221a2",
+          "voicing": [
+            6,
+            2.0629999999999993,
+            -1.1680000000000001
+          ],
+          "caging_source_comparison": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "chord": 1.6661919337716586,
+            "candidate": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "fitted_cage_endpoint": null,
+          "measured_extent": null,
+          "nozzle_comparison": {
+            "source": "AtRestTableGauge.table/0 \u00b7 finished Table Nozzle",
+            "from": [
+              6,
+              4.02,
+              -0.7
+            ],
+            "toward": [
+              6,
+              5.02,
+              -1.6999999999999997
+            ],
+            "chord": 1.414213562373095
+          }
+        }
+      }
+    }
+  },
+  "harbor_layouts": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exact_return": true,
+      "common_forward_light": false,
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exact_return": true,
+      "common_forward_light": false,
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exact_return": true,
+      "common_forward_light": false,
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    }
+  ],
+  "lanterning_native_checks": {
+    "b": {
+      "turn": 2,
+      "station": "projectioning-cross",
+      "material_extent": null,
+      "oag_binding": null,
+      "inscription": {
+        "id": "lanterning",
+        "native": [
+          [
+            3.0,
+            2.4,
+            -1.0
+          ]
+        ],
+        "source": "civic-registration.json#/cross",
+        "from": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "points": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "chart": "B",
+        "inscription": "Lanterning Bug \u00b7 elected",
+        "axis": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "office": "comparison",
+        "toward": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "standing": "Human Attentioning \u00b7 signed Jacket stitch \u00b7 extent binding held",
+        "measure": null
+      },
+      "road": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+      "disposition": "satisfied",
+      "pointingable": {
+        "origin": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "source": "CivicInstrument.source/0 \u00b7 Cross; Computatorium.axes/0 \u00b7 OUT; responsive-registration.json#/pointer"
+      },
+      "predicate": "seated",
+      "signed_needle": [
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ]
+    },
+    "a": {
+      "turn": 2,
+      "station": "projectioning-cross",
+      "material_extent": null,
+      "oag_binding": null,
+      "inscription": {
+        "id": "lanterning",
+        "native": [
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "source": "civic-registration.json#/cross",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "points": [
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "chart": "A",
+        "inscription": "Lanterning Bug \u00b7 elected",
+        "axis": [
+          0,
+          0.0,
+          0
+        ],
+        "office": "comparison",
+        "toward": [
+          3,
+          2.4,
+          -1
+        ],
+        "standing": "Human Attentioning \u00b7 signed Jacket stitch \u00b7 extent binding held",
+        "measure": null
+      },
+      "road": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+      "disposition": "satisfied",
+      "pointingable": {
+        "origin": [
+          3,
+          2.4,
+          -1
+        ],
+        "source": "CivicInstrument.source/0 \u00b7 Cross; Computatorium.axes/0 \u00b7 OUT; responsive-registration.json#/pointer"
+      },
+      "predicate": "seated",
+      "signed_needle": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ]
+    },
+    "unelected_held": true,
+    "stale_refused": true,
+    "wrong_station_refused": true,
+    "foreign_material_refused": true
+  }
+}

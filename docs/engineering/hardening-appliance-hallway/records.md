@@ -564,3 +564,5 @@ The ordinary NINTH and Harbor witness the three NINES, both bridges, the fixed G
 ### Gobbs · placed Inscriptionings and concurrent Offices
 
 Richard’s corrected hand-delivery starts from the sealed 27–26–25 executable. The four TO/TOWARD pairs, SIX, the Table source and the Head comparison enter the same Constructioning Office. Bill and Earline can inspect the common executable concurrently. [Receiving Return](gobbs-placed-inscriptions/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-placed-inscriptions-receiving/return.json)
+
+The exact ordinary view places the TO and TOWARD offices, Table and Reference measures, and held source markers. Separate native Lanterning and Harbor witnesses carry exact election, the PRETENDING departure and the finite refusal. [Return](gobbs-placed-inscriptions/README.md) · [Miss Supplemental Receiving](gobbs-placed-inscriptions/supplemental-receiving.md) · [Evidence](gobbs-placed-inscriptions/verification.json)
