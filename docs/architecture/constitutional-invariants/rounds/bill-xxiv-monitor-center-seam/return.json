@@ -1,0 +1,341 @@
+{
+  "entry": {
+    "commit": "43ef2ee406438b39d6494bffc8234dffbda3645c",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-monitor-center-seam/entry.json"
+  },
+  "candidate": "d1dff32ad1ef3f86f24c6e4a378a095a2987ed24",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only Bill review lineage; independent source review of exact Gobbs executable 96100a1a4acccbe261c0ad74bfefb573436f1ffc"
+  },
+  "register": {
+    "commit": "d1dff32ad1ef3f86f24c6e4a378a095a2987ed24",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiv-monitor-center-seam/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-monitor-center-seam.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Both Arc PINNINGs and the originating FROM remain distinct while current SIXTH is carried as the next TURN Reference. Successor consumption still awaits the exact qualified event."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "The new outgoing center Bar comparator spans the Monitor stock about Y=2.4. Existing signed working stages at Y=1.1 retain their source; binding the new center to the elected SEVENTH remains open."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The signed NINTH Flat and its independent mounted section comparison remain distinct. The red incoming Screen inscription still needs historical provenance."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Separate native NINTH Camera placement and signed incidence retain their own sources. Earlier connected A/B Camera poses remain prior scoped evidence."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The separate situated Camera at A (6,6,-2) retains its addressed Station 0 and perspective. The Bar +5 comparator gives ordered aperture and tamp hits."
+    },
+    "CI-036": {
+      "standing": "held",
+      "account": "Prepared fixed Eye and separate Light readings retain direction, finite section, selection and inverse. No joined operative receiver is claimed."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The historical intentional Miss and source-depth gaps retain their scopes. A presentation-only compression remains to be registered with an exact inverse."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The scoped finite Opening projection and separately clipped optical witness carry their own limits. Actual independently authorized finite receiver remains held."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The filed Monitor center SEAM and lower executable working SEAM retain their measured 1.3-u separation."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The constitutional transverse span remains four with two signed halves. The finite Monitor stock supplies its own shorter center comparator."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "The prepared Eye/Light NINTH and EIGHTH face cuts and upper descent adverse remain scoped. Actual supported NINTH/EIGHTH passage still needs one selected source."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Both /01 center prospects pass. Foreign /01 keys and a sampled outside address refuse. Own-Door source and phase qualification for seven additional pairs remains held."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The existing same-source bounds keep Reference and particular Traversaling and their developed reads apart. Equalizing the paired owner budgets still requires the actual independent anchors and commensurate allocation."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Retains the exact 25-letter catalogue, native authored 27 occurrences with 26 adjacent toes, and separately developed signed station spans."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The prepared half-turn and each owner source retain separate provenance and control. Actual same-source joined finite Horn path and receipt remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The located ordinary controls and successful locative confirmation preserve readiness without material acquisition. Both material sweep without its own LOCK and reuse of the locative LOCK were refused."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Scoped Hailing, PENDING UN-BUTTONING, RE-SOUNDING, response and qualified material receipt retain separately authorized offices."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "A and B retain independent authored HERE and holding. Native saved preview and separate response do not move the receiving Seat."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The offer retains the exact selected section, File, TERM, phase and TURN custody. OAG holds authored-course lineage."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Existing source-addressed Hailing metadata, guarded response, exact Return, and separate receipt require the current issuer and receiver."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "A prepared addressed helix station projects into both FOUR references while NEAR and Monitor stock miss. Live election-to-Monitor binding and a source-authorized compression remain open."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Incoming NINTH and OAG retain separate finite presentation and historical received Referencing. A04 WHERE WITHIN and actual signed OAG arrival remain open."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Prior exact Gallery and NINTH Flat Return and distinct connected Camera scopes are carried forward with published attribution."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Prepared R59 Wall face and inverse retain their own scope. Its mounted entrance, through section, exit and actual purchase remain unregistered."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The inherited SIX framing width, common Monitor, and reliable HERE lock are read under separate signed sources. Mounted support and same-occurrence finite passage remain held."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Situated Camera baseline and Bar +5 and the historical Bellows occlusion remain distinguishable from independent moving Snail camera and its owner-specific mounted course."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "Native preview preserves private scope and separate receiver Guard and Return. Linked two-ship across-TURN scope withdrawal and re-disclosure require a fresh connected witness."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Reversible finite Monitor comparisons and the NINTH cuts retain exact signs. The actual fitted, independently authorized forward course remains vacant."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "FIVE center, height, length and registered arrival remain separately measured. The prepared NEAR comparison lowers height toward center and supplies no arrival order."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Qualified Hailing acceptance writes only its signed reference. Subsequent material RE-STEP and RE-SEATING keep their existing separate authority."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Own view Return and the NINTH toward EIGHTH reference retain scope. The signed elected Snail Shell target and same-occurrence mounted path remain unregistered."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Originating String Line and Eye stay independently addressed. Fresh station history and Monitor comparison carry no mounted same-occurrence receiver or temporal passage."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Checked the native Monitor center / working Bar fork, signed NINTH and EIGHTH optical sections, all seventeen coil station comparisons, separate Camera and Bellows controls, and two signed THROUGH-ALONG lengths. Rendered and reviewed the Atlas addition.",
+      "evidence": {
+        "commit": "d1dff32ad1ef3f86f24c6e4a378a095a2987ed24",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-monitor-center-seam.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Twenty-eight native focused tests passed for CR-130, CR-141, CR-143 framing, HelicalNext, Docenting and Projectioning Law. No new connected independent receiver or mounted passage was exercised.",
+      "evidence": {
+        "commit": "d1dff32ad1ef3f86f24c6e4a378a095a2987ed24",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-monitor-center-seam.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the published report, Atlas addition, Hallway index and issue #36 pointer after sealing."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Compared the exact Pocketing predecessor Returns, historical Macaroni, paired aperture, Snail, Round Five COB slicing, and signed native centers and Camera provenance.",
+      "evidence": {
+        "commit": "d1dff32ad1ef3f86f24c6e4a378a095a2987ed24",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-monitor-center-seam.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed preflight passed with 137 closed dependencies. Receipt and range follow sealing.",
+      "evidence": {
+        "commit": "43ef2ee406438b39d6494bffc8234dffbda3645c",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiv-monitor-center-seam/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "Preserve historical facts and source privacy, individual election and full elected Standing. Hold inferred ranking, prediction, automatic consequence and acquired receipt.",
+    "Hold installation of the wider-aperture constraint and budget equalization until independent source, finite geometry, and authorized receiver qualify.",
+    "Retain independently authored HEREs, exact FROM lineage, receiver assent and actual receipt. Hold any transfer, ranking or inference of temporal precedence from geometry.",
+    "Keep source authority, Human election and separate evidence for ready Regarding, new ordinary particulars and material acquisition. Leave working wording available FOR Human fashioning.",
+    "Keep the appointed reliable plane and common Monitor plane distinct. Hold physical lock and receiving until signed, supported owner-local fit and exact phase are proved.",
+    "Retain owner-local address and elected current material. Keep common framing separate from aperture, directional fit separate from occupation, and Jacket and Tidings morphology open as appointed.",
+    "Keep the Monitor-center source bound before operative SEVENTH, retain the older working SEAM and inherited source geometry. Hold actual red Screen mounting, signed source-to-selected curved target registration and compressed phase parameters until independently qualified."
+  ]
+}
