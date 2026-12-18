@@ -1,0 +1,44 @@
+{
+  "office": "Gobbs · Weighting, Ear/Cupping, OAG RE-SOUNDING and Harmonic Resolutioning",
+  "entry": {
+    "commit": "c1c44ea6ac4b5d26b72f076bfa5eeead4f6bc4bc",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-weighting-cupping-native.json"
+  },
+  "candidate": "a8dca2b646a083acd8768a65a0f36fc955e439da",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-03",
+      "disposition": "continuing",
+      "account": "The signed Horn continues through the existing protected guard. Its owner-local Cup and retained readings do not release it."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Invariant Weighting and signed native placement are readable. Actual mounted support, load transfer and associated physical fit remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Three-layout ordinary Horn refusal and exact Return verified. Separate authenticated browser replay verified Weighting and reciprocal Regarding in three layouts, and the desktop audio enable and mute control.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "a8dca2b646a083acd8768a65a0f36fc955e439da",
+      "check": "test/browser/appliance_integrated_roundabout.mjs",
+      "covers": [
+        "AC-03"
+      ],
+      "encompassing": false,
+      "evidence": {
+        "commit": "2e5ea1243cc96722586941387c2e35fe7d945344",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-weighting-cupping/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
