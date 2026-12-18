@@ -1,0 +1,15 @@
+# Bill Green XXIII · Sounding Rod and Weather Shapes · Interim Return
+
+**AT REST YELLOW. Human Furnishing suspended.** Antique Engineering Hallway 290a196e yields the exact fifth historical public label **Regulationing Wobble-Wobbling**, registered as shape_regulationing_wobble_wobbling for internal shape_regulated_wobble. Its actual readout test expressly renders SL5 with that name. The canonical illustrated path alternates XT and YT under bounded oscillation and returns near center. Both repair-success and false-recovery ribbons use that shape. The Human’s proposed acquired wider arc through successive lawful RE-STEPs remains a separate unverified relation. [Exact display registry][labels] · [SL5 test][test] · [Canonical pattern][patterns]
+
+The other display labels are **Stable Wobble-Wobbling**, **Free Wobble-Wobbling**, **Directionally Escalationing Excursioning**, and **Repairing-Rebalancing through Recursioning Directioning-able Escalationing Excursioning**. Contextual inscriptions carry their historical offices alongside the existing OAG. The older Stable Wobble and Awareness DIRs, historic example values and runtime classifier each retain their own source scope. The fifth historical shape has its own display registration while the historical public departure catalog has four entries. [Historical family table][families] · [Departure Harbor catalog][harbors]
+
+CR-087 furnishes the appointed opposite Screen center, side-side SEVENTH and the existing Cup-UP-OVER-Horn one-roll purpose. It preserves the signed Tail axis +Y in A and −Z in B and original finite optical and material limits. Preserve the later PENDING UN-BUTTONING clarification. The signed roll, respective E elections and independent physical seated 180° mounting retain their separate evidence. The latest verified executable at receiving is Gobbs’s c9c3ca09. [CR-087][cr87] · [Gobbs seal][seal]
+
+[labels]: https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L9-L16
+[test]: https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/test/portal_esm/situational_staging/situation_shape_display_test.exs#L21-L46
+[patterns]: https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/canonical_geometry_patterns.csv#L13-L16
+[families]: https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv
+[harbors]: https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/traversal/departure_harbor_catalog.ex
+[cr87]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d2f6afe6d041e6a46bdfe6075d15c88fe1621fae/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2592-L2612
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a65c74a4f4c71feb69323a6a721a30047abee0c6/docs/engineering/hardening-appliance-hallway/gobbs-there-here/README.md
