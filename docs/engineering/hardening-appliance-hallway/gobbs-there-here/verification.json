@@ -1,0 +1,2016 @@
+{
+  "candidate": "c9c3ca091d17077f67c9f4708b7c01034c9d0209",
+  "ordinary": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "native_labels": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410083333333333,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8498
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 31.8188,
+          "anchor": [
+            0.135545,
+            0.5271
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 16.1373,
+          "anchor": [
+            0.23004375000000002,
+            0.5422041666666666
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.37651166666666663,
+            0.62525
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 25.3315,
+          "anchor": [
+            0.8846208333333333,
+            0.6047833333333333
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 92.0907,
+          "anchor": [
+            0.5473208333333334,
+            0.5162875
+          ]
+        }
+      ],
+      "signed_opening": {
+        "first": {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            1,
+            2,
+            3
+          ],
+          "developed": 0.8377414267532062,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        "second": {
+          "from": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "toward": [
+            1.6,
+            0,
+            1.5999999999999999
+          ],
+          "addresses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "developed": 1.6754828535064126,
+          "end_tangent": [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          "start_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        },
+        "source": "civic-registration.json#/registration/inscription · the-public-bend",
+        "e": {
+          "from": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            3
+          ],
+          "developed": 0.2792471422510687,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ]
+        },
+        "developed": 2.5132242802596187,
+        "offices": [
+          "T THERE",
+          "H HERE",
+          "E ENGAGINGMENTING"
+        ],
+        "mounted": null,
+        "boundary_gap": 0,
+        "tangent_difference": 0
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "native_labels": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355136612021856,
+            0.8498005464480874
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 17.2489,
+          "anchor": [
+            0.1355450819672131,
+            0.5271010928961749
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.23004371584699454,
+            0.5422049180327869
+          ]
+        },
+        {
+          "id": "screen-center",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.26371857923497266,
+            0.5606584699453552
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.37651092896174865,
+            0.6252486338797815
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 14.2965,
+          "anchor": [
+            0.884620218579235,
+            0.6047841530054645
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.6955245901639344,
+            0.6152267759562842
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.44153825136612024,
+            0.6086748633879782
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5473224043715846,
+            0.5162896174863387
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 96,
+          "anchor": [
+            0.5326092896174863,
+            0.46835245901639344
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 65.0448,
+          "anchor": [
+            0.9830382513661201,
+            0.562
+          ]
+        },
+        {
+          "id": "wall-edge",
+          "within": true,
+          "menuClear": true,
+          "leader": 71.9105,
+          "anchor": [
+            0.1355450819672131,
+            0.5271010928961749
+          ]
+        },
+        {
+          "id": "purchase-there",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.21085300546448088,
+            0.26116775956284155
+          ]
+        },
+        {
+          "id": "seat",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.5,
+            0.5750382513661202
+          ]
+        }
+      ],
+      "signed_opening": {
+        "first": {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            1,
+            2,
+            3
+          ],
+          "developed": 0.8377414267532062,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        "second": {
+          "from": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "toward": [
+            1.6,
+            0,
+            1.5999999999999999
+          ],
+          "addresses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "developed": 1.6754828535064126,
+          "end_tangent": [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          "start_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        },
+        "source": "civic-registration.json#/registration/inscription · the-public-bend",
+        "e": {
+          "from": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            3
+          ],
+          "developed": 0.2792471422510687,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ]
+        },
+        "developed": 2.5132242802596187,
+        "offices": [
+          "T THERE",
+          "H HERE",
+          "E ENGAGINGMENTING"
+        ],
+        "mounted": null,
+        "boundary_gap": 0,
+        "tangent_difference": 0
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "native_labels": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.341009375,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8497999999999999
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 22.1565,
+          "anchor": [
+            0.135545,
+            0.527103125
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.23004375000000002,
+            0.54220625
+          ]
+        },
+        {
+          "id": "screen-center",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.2637184375,
+            0.560659375
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.37651249999999997,
+            0.6252500000000001
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 17.7496,
+          "anchor": [
+            0.8846187499999999,
+            0.604784375
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.6955250000000001,
+            0.615228125
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.4415375,
+            0.6086750000000001
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.547321875,
+            0.5162875
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 53.4367,
+          "anchor": [
+            0.9830375,
+            0.562
+          ]
+        },
+        {
+          "id": "left-hip",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.53733125,
+            0.547303125
+          ]
+        }
+      ],
+      "signed_opening": {
+        "first": {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            1,
+            2,
+            3
+          ],
+          "developed": 0.8377414267532062,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        "second": {
+          "from": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "toward": [
+            1.6,
+            0,
+            1.5999999999999999
+          ],
+          "addresses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "developed": 1.6754828535064126,
+          "end_tangent": [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          "start_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        },
+        "source": "civic-registration.json#/registration/inscription · the-public-bend",
+        "e": {
+          "from": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            3
+          ],
+          "developed": 0.2792471422510687,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ]
+        },
+        "developed": 2.5132242802596187,
+        "offices": [
+          "T THERE",
+          "H HERE",
+          "E ENGAGINGMENTING"
+        ],
+        "mounted": null,
+        "boundary_gap": 0,
+        "tangent_difference": 0
+      }
+    }
+  ],
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "centers": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "independent": true,
+      "local_upper_seams": [
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            6,
+            4.02,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "centers": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "independent": true,
+      "local_upper_seams": [
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            6,
+            4.02,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "centers": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      ],
+      "independent": true,
+      "local_upper_seams": [
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        {
+          "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+          "center": [
+            6,
+            4.02,
+            -2
+          ]
+        }
+      ]
+    }
+  ],
+  "signed_points": {
+    "A": {
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ]
+      },
+      "eye": {
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ]
+      },
+      "opening": {
+        "first": {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            1,
+            2,
+            3
+          ],
+          "developed": 0.8377414267532062,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        "second": {
+          "from": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "toward": [
+            1.6,
+            0,
+            1.5999999999999999
+          ],
+          "addresses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "developed": 1.6754828535064126,
+          "end_tangent": [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          "start_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        },
+        "source": "civic-registration.json#/registration/inscription · the-public-bend",
+        "e": {
+          "from": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            3
+          ],
+          "developed": 0.2792471422510687,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ]
+        },
+        "developed": 2.5132242802596187,
+        "offices": [
+          "T THERE",
+          "H HERE",
+          "E ENGAGINGMENTING"
+        ],
+        "mounted": null,
+        "boundary_gap": 0,
+        "tangent_difference": 0
+      },
+      "points": [
+        {
+          "id": "upper-seam",
+          "label": "Upper SEAM center",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        {
+          "id": "nominal-four",
+          "label": "Projected FOUR center",
+          "native": [
+            3,
+            0.3999999999999999,
+            -1
+          ],
+          "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+          "phase": "Reliable projected plane",
+          "point": [
+            3,
+            0.3999999999999999,
+            -1
+          ]
+        },
+        {
+          "id": "monitor-stock",
+          "label": "Physical Monitor front center",
+          "native": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "source": "Computatorium.native_world/0#/stock/cb:monitor",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            2.4,
+            -1.01
+          ]
+        },
+        {
+          "id": "literal-near",
+          "label": "Literal NEAR center",
+          "native": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            2.4,
+            -1.034
+          ]
+        },
+        {
+          "id": "seat",
+          "label": "Seated Standing",
+          "native": [
+            3,
+            1,
+            -3
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            1,
+            -3
+          ]
+        },
+        {
+          "id": "sacral-point",
+          "label": "Sacral PITTONING",
+          "native": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        },
+        {
+          "id": "left-hip",
+          "label": "Left hip",
+          "native": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ]
+        },
+        {
+          "id": "right-hip",
+          "label": "Right hip",
+          "native": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        {
+          "id": "eye-origin",
+          "label": "Eye FOR Regarding",
+          "native": [
+            3,
+            1.63,
+            -3
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        {
+          "id": "light-origin",
+          "label": "Light FOR Projectioning",
+          "native": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        {
+          "id": "cob-center",
+          "label": "COB center reference",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "TraversalingPurchase.medium/0#/wedging/center",
+          "phase": "Registered local point",
+          "point": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        {
+          "id": "five-point",
+          "label": "FIVE Pointing-able reference",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+          "phase": "Retained purchase · bodily contact held",
+          "point": [
+            3,
+            2.4,
+            -1
+          ]
+        }
+      ],
+      "two": {
+        "up": [
+          [
+            3,
+            0.3999999999999999,
+            -1
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "down": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            0.3999999999999999,
+            -1
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · projected FOUR → ProjectioningManifold.reliable/0 · upper SEAM",
+        "extent": 2
+      },
+      "near_corner": {
+        "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+        "extent": 1.4142135623730951,
+        "points": [
+          [
+            2.2,
+            1.75,
+            -1.034
+          ],
+          [
+            3.2,
+            2.75,
+            -1.034
+          ]
+        ]
+      },
+      "camera_chart": {
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "safety": {
+        "installed_fold": null,
+        "joined_five_incidence": null,
+        "shared_e_receiver": null
+      }
+    },
+    "B": {
+      "light": {
+        "origin": [
+          6,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ]
+      },
+      "eye": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0,
+          1,
+          0
+        ]
+      },
+      "opening": {
+        "first": {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            1,
+            2,
+            3
+          ],
+          "developed": 0.8377414267532062,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            1,
+            0,
+            0
+          ]
+        },
+        "second": {
+          "from": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "toward": [
+            1.6,
+            0,
+            1.5999999999999999
+          ],
+          "addresses": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "developed": 1.6754828535064126,
+          "end_tangent": [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          "start_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ]
+        },
+        "source": "civic-registration.json#/registration/inscription · the-public-bend",
+        "e": {
+          "from": [
+            0.54723222932107,
+            0,
+            0.09649180674254652
+          ],
+          "toward": [
+            0.7999999999999999,
+            0,
+            0.21435935394489808
+          ],
+          "addresses": [
+            3
+          ],
+          "developed": 0.2792471422510687,
+          "end_tangent": [
+            0.8660254037844387,
+            0,
+            0.49999999999999994
+          ],
+          "start_tangent": [
+            0.9396926207859084,
+            0,
+            0.3420201433256687
+          ]
+        },
+        "developed": 2.5132242802596187,
+        "offices": [
+          "T THERE",
+          "H HERE",
+          "E ENGAGINGMENTING"
+        ],
+        "mounted": null,
+        "boundary_gap": 0,
+        "tangent_difference": 0
+      },
+      "points": [
+        {
+          "id": "upper-seam",
+          "label": "Upper SEAM center",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "ProjectioningManifold.reliable/0 · upper SEAM",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "id": "nominal-four",
+          "label": "Projected FOUR center",
+          "native": [
+            3,
+            0.3999999999999999,
+            -1
+          ],
+          "source": "ProjectioningManifold.reliable/0 · projected FOUR",
+          "phase": "Reliable projected plane",
+          "point": [
+            6,
+            4.02,
+            0
+          ]
+        },
+        {
+          "id": "monitor-stock",
+          "label": "Physical Monitor front center",
+          "native": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "source": "Computatorium.native_world/0#/stock/cb:monitor",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            4.01,
+            -2
+          ]
+        },
+        {
+          "id": "literal-near",
+          "label": "Literal NEAR center",
+          "native": [
+            3,
+            2.4,
+            -1.034
+          ],
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            3.9859999999999998,
+            -2
+          ]
+        },
+        {
+          "id": "seat",
+          "label": "Seated Standing",
+          "native": [
+            3,
+            1,
+            -3
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        },
+        {
+          "id": "sacral-point",
+          "label": "Sacral PITTONING",
+          "native": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            1.8449999999999998,
+            -0.7
+          ]
+        },
+        {
+          "id": "left-hip",
+          "label": "Left hip",
+          "native": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ]
+        },
+        {
+          "id": "right-hip",
+          "label": "Right hip",
+          "native": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        {
+          "id": "eye-origin",
+          "label": "Eye FOR Regarding",
+          "native": [
+            3,
+            1.63,
+            -3
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        {
+          "id": "light-origin",
+          "label": "Light FOR Projectioning",
+          "native": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "EmbodiedRegarding.read/4 · seated pivot and registered hips",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            4.02,
+            -3.23
+          ]
+        },
+        {
+          "id": "cob-center",
+          "label": "COB center reference",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "TraversalingPurchase.medium/0#/wedging/center",
+          "phase": "Registered local point",
+          "point": [
+            6,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "id": "five-point",
+          "label": "FIVE Pointing-able reference",
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+          "phase": "Retained purchase · bodily contact held",
+          "point": [
+            6,
+            4.02,
+            -2
+          ]
+        }
+      ],
+      "two": {
+        "up": [
+          [
+            6,
+            4.02,
+            0
+          ],
+          [
+            6,
+            4.02,
+            -2
+          ]
+        ],
+        "down": [
+          [
+            6,
+            4.02,
+            -2
+          ],
+          [
+            6,
+            4.02,
+            0
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · projected FOUR → ProjectioningManifold.reliable/0 · upper SEAM",
+        "extent": 2
+      },
+      "near_corner": {
+        "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+        "extent": 1.4142135623730951,
+        "points": [
+          [
+            5.2,
+            3.9859999999999998,
+            -1.35
+          ],
+          [
+            6.2,
+            3.9859999999999998,
+            -2.35
+          ]
+        ]
+      },
+      "camera_chart": {
+        "origin": [
+          3,
+          5.02,
+          0.3999999999999999
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "safety": {
+        "installed_fold": null,
+        "joined_five_incidence": null,
+        "shared_e_receiver": null
+      }
+    }
+  },
+  "situated_camera": {
+    "A": {
+      "chart": "A",
+      "position": [
+        -1.3672669071733017,
+        12.699398604151499,
+        13.146045085795473
+      ],
+      "direction": [
+        0.311444709957692,
+        -0.46177917554148296,
+        -0.8305192265538452
+      ],
+      "field": {
+        "vertical": 44,
+        "horizontal": 43.99999999999999,
+        "near": 0.025,
+        "far": 138.56406460551017
+      },
+      "first_obstruction": {
+        "source": "cob",
+        "distance": 13.895751407158915
+      },
+      "points": [
+        {
+          "id": "upper-seam",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "nominal-four",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "monitor-stock",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "literal-near",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "seat",
+          "projected": true,
+          "visible": false,
+          "obstruction": {
+            "source": "seat",
+            "distance": 20.237383191517655
+          }
+        },
+        {
+          "id": "sacral-point",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "left-hip",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "right-hip",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "eye-origin",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "light-origin",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "cob-center",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "five-point",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        }
+      ],
+      "situated_eye": {
+        "origin": [
+          3,
+          1.63,
+          -3
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "B": {
+      "chart": "B",
+      "position": [
+        7.5,
+        6.52,
+        -6.1
+      ],
+      "direction": [
+        -0.22064335530085488,
+        -0.6619300659025646,
+        0.7163554268767756
+      ],
+      "field": {
+        "vertical": 44,
+        "horizontal": 43.99999999999999,
+        "near": 0.025,
+        "far": 138.56406460551017
+      },
+      "first_obstruction": {
+        "source": "seat",
+        "distance": 7.311950687828395
+      },
+      "points": [
+        {
+          "id": "upper-seam",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "nominal-four",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "monitor-stock",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "literal-near",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "seat",
+          "projected": true,
+          "visible": false,
+          "obstruction": {
+            "source": "ninth-perch",
+            "distance": 3.908771236057197
+          }
+        },
+        {
+          "id": "sacral-point",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "left-hip",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "right-hip",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "eye-origin",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "light-origin",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "cob-center",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        },
+        {
+          "id": "five-point",
+          "projected": true,
+          "visible": true,
+          "obstruction": null
+        }
+      ],
+      "situated_eye": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "groundward": {
+    "connected_test_handles": {
+      "exact_return": true,
+      "revision_matched": true
+    },
+    "desktop_os_chooser": {
+      "used_actual_managed_browser": true,
+      "election_denied": true,
+      "exact_return": true,
+      "policy": "DefaultFileSystemReadGuardSetting = 2"
+    },
+    "disposable_os_controls": {
+      "same_text": true,
+      "different_filesystem_identity": true,
+      "modified_digest": true,
+      "os_read_denied_after_permission_removed": true
+    },
+    "native_successful_folder_election": null
+  },
+  "receiving_purchase": {
+    "source": "26dee92e502bb9bbe2ea1ed47fc95c2438ad88cf:clasped_sections.ex#L216-L252",
+    "native": {
+      "charts": {
+        "A": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "bearingFromZeroeth": 0.0,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromHERE": [
+            6.6000000000000005,
+            3.02,
+            -2
+          ],
+          "inherited": [
+            0.6332377902572627,
+            0.0,
+            -0.773957299203321
+          ],
+          "signedDegrees": -50.71059313749964,
+          "toward": [
+            7.6000000000000005,
+            3.02,
+            -2.0
+          ],
+          "zeroeth": {
+            "axis": [
+              1,
+              0.0,
+              0
+            ],
+            "degrees": 0,
+            "face": "A",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "toward": [
+              4,
+              2.4,
+              -1
+            ],
+            "width": 0
+          }
+        },
+        "B": {
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "bearingFromZeroeth": 0.0,
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fromHERE": [
+            9.600000000000001,
+            3.0199999999999996,
+            -2.62
+          ],
+          "inherited": [
+            0.6332377902572626,
+            -0.773957299203321,
+            0.0
+          ],
+          "signedDegrees": -50.71059313749964,
+          "toward": [
+            10.600000000000001,
+            3.0199999999999996,
+            -2.62
+          ],
+          "zeroeth": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "face": "B",
+            "from": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "toward": [
+              7.0,
+              4.02,
+              -2.0
+            ],
+            "width": 0
+          }
+        }
+      },
+      "contact": "Table support begins",
+      "departure": "Tail at Table receiving address",
+      "preceding": 3,
+      "precedingAnchor": [
+        3,
+        "rooming:pretend/01/pocketing/01",
+        [
+          0,
+          0
+        ]
+      ],
+      "precedingBearing": 0,
+      "throughFit": null
+    },
+    "wrong_purchase_refused": true,
+    "premature_restep_refused": true
+  }
+}
