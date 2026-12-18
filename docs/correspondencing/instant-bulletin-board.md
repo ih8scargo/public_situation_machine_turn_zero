@@ -22,6 +22,10 @@ Human specifically directs Bill to retread prior Workshops for approaching Tuple
 
 [Previous Bulletin snapshot · Monitor center, THROUGH-ALONGs and helical Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad9ad871cf491ba7cf2509883b44964b5f355a01/docs/correspondencing/instant-bulletin-board.md).
 
+### Human corrective PRINT — Outside the ROOMING Floor is intended FOR PRETENDING
+
+[Conjoint correction · PRETENDING · Pocketing centers OVER ACROSS surveyed ROOMING Floor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a2c450b8a60eaa4d1bb319ce1161088a7694d485/docs/correspondencing/conjoint-pretend-pocketing-outside-rooming-floor-qualification-2026-12-18.md). Human reports Bill's face center/axes check reproduces prepared centers across all eight, both centers outside each surveyed Floor. **The Human appoints this outside relation as favorable FOR PRETENDING; do not impose Floor containment as a ready-geometry requirement.** Medium's alternative preceding-vertex comparison yielded containment in all eight but is diagnostic ONLY and NOT a correction to apply. No native Floor-index change, artificial enlargement or move of Pocketings to force containment. Preserve elected Opening RE-REFERENCING, invariant Seat, deterministic recurrence, and separate actual supported receiving/authority/RE-STEP holds. Bill/Earline/Gobbs must distinguish the local surveyed Floor from the true receiving support and recover inherited Groundward/Floor/Door/Hamburger/Computer offices. Human-reported new check awaits exact Return. No new Medium tests, code or receipt; Human hand-delivery pending.
+
 ### Active research Returns — neuromorphic · quantum · quadratic · CMOS · optics · Phoenix/BEAM
 
 December 18 · Medium discovery correction FOR Instant. These are **published Engineering Returns**, not merely the commissioning charge.
