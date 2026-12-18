@@ -1,0 +1,408 @@
+{
+  "entry": {
+    "commit": "c0c5f7b71dfeab493dc42885319275ee61fd4380",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-groundward-inlet-independent-receiving/entry.json"
+  },
+  "candidate": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-groundward-inlet-independent-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-groundward-inlet-independent-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "f381af22537560915e601d407ee1901409874cb7",
+    "profile": "Documentary custody and independent geometry/fixture replay on peer executable 96100a1a4acccbe261c0ad74bfefb573436f1ffc."
+  },
+  "register": {
+    "commit": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "held",
+      "account": "Keep separately elected Regarding, acquisition and full Standing."
+    },
+    "CI-007": {
+      "standing": "held",
+      "account": "Keep separate owner, phase and signed directions. New center-source witnesses due."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Keep centered SIX and separate Wall edge and full Screen center. Mounted fit remains held."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "Preserve distinct Eye TWO, seated origin, Groundward and ZERO sources."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Verified rotated Seat remains fixed. Preserve sacral PITTONING and the independent original bodily FROM."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "Preserve invariant Seat, reversible comparison chart and separately authored owner-local support."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Retain invariant Snail House Camera and separate traveling Camera witnesses."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "Replayed the working SEAM and reliable transverse hinge on A Z=-1 with distinct finite stock."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "Replayed both directed readings of the FOUR-extent hinge and its A/B midpoint inverse."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "Keep the prepared Monitor FOUR and finite native stock centers and boundaries distinct."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Retain each owner's separate Groundward HERE Square and Landingings."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Preserve actor-local Theatre Groundward and independent custody."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "Replayed signed historical Floor-sector/low Door gauge and actual material plane separations. Outside local ROOMING Floor remains favorable for PRETEND."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "Retain native historical Door references distinct from elected Opening and local ROOMING bounds."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "Retain specific native Floor survey and outside PRETEND. Applicable receiving support remains held."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "Replayed one carrier through eight signed PIVOTING comparisons without moving the Seat."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "Retain the distinct signed succession and prepared Coiling."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "Recomputed Snail House developed and chord lengths and retained source-scoped curvature."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Retain the inherited Gallery and continuing directed course in its own source and Footing scope."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "Keep historical gauge, received owner-local support, measured material and installed interfaces separately qualified."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Keep the COB's Traversaling Furnishing Pathway, prepared staging, and actual standing independently addressed."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Preserve exact lawful TURN histories and separate Regarding vs acquisition."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Replayed prepared stations, signed UP and A/B inverse. Material mount and Gauge binding remain held."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "Preserve the inherited SIX measure."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Continue the original material and Footing source with no acquired support evidenced."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Maintain owner-local Screen, Needle, and exact File revision and TERM custody."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Retain existing finite refusal and no acquired material passage."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Verified Horn and private source controls. Keep request, reception, release and material receipt distinct."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Retain source TERM/TURN, Head/Tail, owner and predecessor custody with no inferred material consequence."
+    },
+    "CI-093": {
+      "standing": "held",
+      "account": "Retain REAL REAL, authorized Pointer to THIS FILE, and actual acquired File custody."
+    },
+    "CI-094": {
+      "standing": "held",
+      "account": "Retain REAL PRETEND's separate native filing point and reciprocal comparison."
+    },
+    "CI-095": {
+      "standing": "held",
+      "account": "Retain PRETEND PRETEND's reciprocal cabinet and Projectioning office, preserving archived wording."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Carry exact originating Folder File provenance, Groundward registration, private authorization and scoped membership."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Carry exact particular File File TOWARD, directed revision, address and authorization."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "Retain existing Glass and aperture source. Local visibility and signed controls pass within their scope; independent mount and rendered connected receipt remain held."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "Separate verified prospective Stringing and Chaining readings. Paid-out material, actual securing and budget equality remain due."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Preserve lawful shared rule readback and particular owner, station, phase and File/TURN approval."
+    },
+    "CI-110": {
+      "standing": "held",
+      "account": "Retain Hailing, exact Return and separately elected acquisition with inherited phase guards."
+    },
+    "CI-111": {
+      "standing": "held",
+      "account": "Exact protected public Field and historical Tidings order recovered. Keep provisional name, particular publication election and authorized recipient scope distinct and open."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Ready controls and material authority remained distinct through positive and adverse ordinary synthetic inspection."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact local Gallery, reciprocal and WAISTBAND Returns reproduced within their tested input modes."
+    },
+    "CI-121": {
+      "standing": "held",
+      "account": "Retain the source Groundward WEDGING circles and separately qualified Hamburger RE-CLASPING."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Replayed original Seat Pan refusal, zero box contact and positive geometric gauge. Fit and passage remain held."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Preserve elected source and exact phase."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Keep straight reciprocal SIXTH references distinct from particular Arc and measured reference legs."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Keep signed J06 adverse and separate Table-normal and oblique readings."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Retain distinct fixed Table, local Camera pose and measured visibility."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Retain the unchanged R58 width/thickness, ordered cut addresses and actual material route."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back after publication."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact published corrective authority, committed Entry and 138 closure preflight passed.",
+      "evidence": {
+        "commit": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-groundward-inlet-independent-receiving.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Replayed the signed inlet and B inverse, native /62–/63 plane gaps and /88 lowest point, and all 264 surveyed triangle/box checks.",
+      "evidence": {
+        "commit": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-groundward-inlet-independent-receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "24 ExUnit and 32 JavaScript tests passed. Existing Steering verifier passed. Connected owner-local material support and receipt remained unexecuted.",
+      "evidence": {
+        "commit": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-groundward-inlet-independent-receiving.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Retained favorable outside PRETEND, original survey and signed source, and separately authorized receiving/receipt controls.",
+      "evidence": {
+        "commit": "fddc534c4bdbe5060a5b76ad31317f03d80d07ac",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-groundward-inlet-independent-receiving.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Finite receiver and passage, source-bound ownership and independent assent, actual acquisition and TURN/Tail PINNING remain held.",
+    "Preserve integration, deployment, release, consequential advancement and Human acceptance holds.",
+    "Preserve private education/source custody, faint and new paths, Human election and full elected Standing. No Human prediction or automatic advancement.",
+    "Keep wider-aperture plane fitment and both owner-local budget equality and operative offset registration held pending exact signed source and finite support.",
+    "Actual independent finite-window receiving, same-source OAG arrival and Returning Hailing through FIVE remain held pending joint measurement and qualified elected receipt.",
+    "Third inscription placement remains available for Human fashioning; preserve independent material qualification and Human interface acceptance.",
+    "Keep HERE Square locking and independent mounted support, registered ordered Lines and supported common finite passage held pending exact source-bound witness.",
+    "Own-Door recursive issuing, the exact common-framing width, actual qualified student-side passage and native Jacket/OAG mapping remain held pending applicable signed evidence. COB Tidings wording remains provisional.",
+    "Keep selected Monitor-to-helical target, elected source-bound deformation and actual common receiving passage held until independently qualified. Preserve unresolved historic red Screen and Meat Slicer placement.",
+    "Reserve actual working apparatus transform, supporting receiver, owner-local mounts, connected independent RE-SOUNDING, guarded RE-STEP and qualified receipts pending source-bound evidence.",
+    "Preserve outside surveyed local Floor as favorable FOR PRETENDING and omit local Floor containment as a readiness condition. Actual support, independent assent, source qualification, passage and receipt remain separately held.",
+    "Only a signed owner-local finite support and passage witness can qualify actual receipt. Keep the historical gauge and current surveyed Opening as separately scoped sources."
+  ]
+}
