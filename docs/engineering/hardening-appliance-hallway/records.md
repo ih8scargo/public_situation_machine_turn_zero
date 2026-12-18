@@ -606,3 +606,5 @@ The ordinary Door view follows the signed Human Regarding ray through the existi
 ### Gobbs · RE-SOUNDING, ENCOUNTERINGMENTING Wharf and authored curvature
 
 The hand-delivered charge inherits the sealed Final Seams and Human Gallery carrier. It continues the existing Horn, OAG, owner-local phrase and Pocketing source, Harbor receipt and exact Return. [Receiving Return](gobbs-resounding-wharf/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-resounding-wharf-receiving/return.json)
+
+The ordinary Sounding Return reads the signed Cup, local Cylinder and E₃ source. NINTH and the existing private Harbor carry the owner-local authored course and literal comparison under the exact elected source. The roll-only BEAM comparison preserves the exact native result with measured reductions. [Wharf Return](gobbs-resounding-wharf/README.md) · [Verification](gobbs-resounding-wharf/verification.json) · [Hallway Return](returns/gobbs-resounding-wharf.json)
