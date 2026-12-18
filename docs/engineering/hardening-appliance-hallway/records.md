@@ -620,3 +620,7 @@ Received the wider-aperture appointment. The first Atlas Return identifies the f
 ### Bill Green XXIV · Finite Window and Second Witness · Interim Return
 
 Received THERE standing first, the FOUR + FOUR measuring appointment, the retained originating FROM, and Returning Hailings through FIVE. The Atlas Return recovers the finite Glass sections and separates scalar placed OUT from OAG basis coordinates and center, height, course and arrival. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-finite-window-second-witness.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-finite-window-second-witness/return.json)
+
+### Bill Green XXIV · READYING-MENTING · Three postures and signed closure register
+
+Received the three postures and reconciled the existing Coming Aboard, WAISTBAND and Hamburger sources. Fresh browser witnesses separate operative ready Regarding and locative confirmation from material acquisition, and record exact NINTH Flat Return with the pointer/touch focus and next-act discoverability findings. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-readying-menting-closure.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-readying-menting-closure/return.json)
