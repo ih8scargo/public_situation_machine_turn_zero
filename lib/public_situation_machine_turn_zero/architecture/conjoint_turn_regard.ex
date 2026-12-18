@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
   @moduledoc "Read the 25-position reference and measurements on authenticated ordinary TURNs."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
     AtRestTableGauge,
     CardRelationings,
     Computatorium,
@@ -21,6 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
 
   def read(cards, chart, workshop, catalogue) do
     fixed = AtRestTableGauge.gauge()
+    %{here: here, over_across: across} = AtRestFitment.reservations()
 
     %{
       projectioning_reference: projectioning_reference(workshop, catalogue, chart),
@@ -32,8 +34,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
         a04: a04()
       },
       purchases: [
-        %{locality: "HERE", amount: 0.01},
-        %{locality: "OVER ACROSS", amount: 0.01}
+        %{locality: "HERE", amount: here, source: "AtRestFitment.reservations/0"},
+        %{locality: "OVER ACROSS", amount: across, source: "AtRestFitment.reservations/0"}
       ],
       scissors: %{
         through: ["Reference Arc PINNING", "Traversaling Arc PINNING"],
@@ -68,7 +70,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
   end
 
   defp a04 do
-    [four, six, eight] = @gauges
+    [_, six, _] = @gauges
     positions = six.reference.points
 
     %{
@@ -76,7 +78,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
       frame: six.frame,
       fixed: six.reference.id,
       comparisons:
-        Enum.map([four, six, eight], fn trial ->
+        Enum.map(@gauges, fn trial ->
           %{
             id: trial.candidate.id,
             radius: trial.candidate.radius,
@@ -85,7 +87,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
         end),
       addresses:
         Enum.with_index(positions, fn point, address ->
-          %{address: address, degrees: 90 * address / (length(positions) - 1), reference: point}
+          %{
+            address: address,
+            degrees: 90 * address / (length(positions) - 1),
+            reference: point,
+            samples: Enum.map(@gauges, &Enum.at(&1.candidate.points, address))
+          }
         end)
     }
   end
@@ -207,6 +214,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
 
       %{
         source: "RetainedFifth.read/3 · XT TOWARD YT",
+        turn: turn["index"],
         opening: opening,
         phase: phase,
         endpoint: toward,

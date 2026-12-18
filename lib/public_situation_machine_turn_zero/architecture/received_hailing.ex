@@ -458,6 +458,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         offered_screen: issuing.screen
       },
       furnished_ray_in_approaching_chart: %{
+        source: "Signed issuing Screen-to-approaching Screen transport",
         origin: start,
         direction: sub(finish, start),
         inverse_residual: inverse

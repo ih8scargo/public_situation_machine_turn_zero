@@ -177,6 +177,12 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       assert.deepEqual(gauge.a04.addresses.map(row => row.degrees),
         Array.from({length: 25}, (_, address) => 90 * address / 24))
       assert.deepEqual(gauge.a04.comparisons.map(row => [row.radius, row.delta]), [[1, -.5], [1.5, 0], [2, .5]])
+      for (const {reference: point, samples} of gauge.a04.addresses) {
+        assert.deepEqual(point, samples[1])
+        const distances = samples.map(sample => Math.hypot(...sample.map((x, i) => x - point[i])))
+        distances.forEach((distance, i) => close(distance, [.5, 0, .5][i]))
+      }
+      assert.ok(purchases.every(row => row.source === "AtRestFitment.reservations/0"))
       assert.deepEqual(purchases.map(row => [row.locality, row.amount]), [["HERE", .01], ["OVER ACROSS", .01]])
       assert.equal(scissors.bridge_binding, null)
       if (electedTurn === 0) assert.equal(succession, null)
@@ -192,17 +198,24 @@ async function owner(profile, electedTurn, [width, height, mode]) {
         assert.deepEqual(history.map(row => row.turn), [1, 2])
         close(first_delta, history[1].delta - history[0].delta)
         assert.equal(successive_delta, null)
-        if (succession.issuing) {
-          const {forward, reciprocal, camera} = succession.issuing
-          forward.forEach((x, i) => close(x, -reciprocal[i]))
-          assert.equal(camera, null)
-        }
+        const {turn, opening, forward, reciprocal, camera} = succession.issuing
+        assert.equal(turn, electedTurn)
+        assert.equal(opening, electedTurn)
+        forward.forEach((x, i) => close(x, -reciprocal[i]))
+        assert.equal(camera, null)
       }
     }
     reciprocal(conjointA.projectioning_reference.curvature.positions.map(row => row.point),
       conjointB.projectioning_reference.curvature.positions.map(row => row.point))
     if (electedTurn > 0) {
-      reciprocal(A.turn.quadrangling.circuit, B.turn.quadrangling.circuit)
+      const circuitA = A.turn.quadrangling
+      const circuitB = B.turn.quadrangling
+      assert.deepEqual(circuitA.circuit[0], circuitA.circuit.at(-1))
+      reciprocal(circuitA.circuit, circuitB.circuit)
+      for (const name of Object.keys(circuitA.diagonals)) {
+        const first = circuitA.diagonals[name], second = circuitB.diagonals[name]
+        reciprocal([first.from, first.toward], [second.from, second.toward])
+      }
       reciprocal(A.turn.seventh.carried.signed, B.turn.seventh.carried.signed)
     }
 
