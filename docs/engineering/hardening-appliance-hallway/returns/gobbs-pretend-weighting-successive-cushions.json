@@ -1,0 +1,44 @@
+{
+  "office": "Gobbs · Reciprocal AT REST · PRETEND Weighting and successive Cushion Standing",
+  "entry": {
+    "commit": "a46714320a9856fc52b56d964e006ceb8b9a495e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-pretend-weighting-successive-cushions.json"
+  },
+  "candidate": "6c2b6a11f74138dbf0ce066cc25b078969bc31a7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-33",
+      "disposition": "continuing",
+      "account": "The two successive signed Cushion occasions are recovered. Both prepared Collar directions refuse the bounded stock. Fitted phase footprints, finite Needle–Collar contact and Projectioning WIDTH remain due."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "The ordinary Bar reads PRETEND Weighting and recovers the same centered SIX reference and owner Standing. OAG RE-REFERENCE remains held at the missing station-to-material binding."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Eight signed /02 readings preserve the adverse stock control, comparative HALFs, successive occasions and exact Return.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "6c2b6a11f74138dbf0ce066cc25b078969bc31a7",
+      "check": "test/browser/cr089.mjs",
+      "covers": [
+        "AC-33"
+      ],
+      "encompassing": false,
+      "evidence": {
+        "commit": "c3d4826db25c420c2a553b4a19db8cb0249aea02",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-at-rest/weightless-cob-verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance."
+  ]
+}
