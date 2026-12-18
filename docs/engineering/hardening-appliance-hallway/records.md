@@ -452,3 +452,7 @@ Bill XXII receives the ordinary Engineering station and the outgoing Handoff. Th
 ### Bill Green the Twenty-Second · Weighting, Ear/Cupping and Harmonic Resolutioning
 
 Bill received Section SEVEN on the Human’s direct instruction against Gobbs’s verified executable `992756e3beba9a031df46ed29cac11e5d7ba35c0`. Plates 15–17 and the 37-row A–D register carry the native reciprocal datums, prepared Ear/Cup and signed Footings, guarded Horn Return, SEVENTH preview and distinct recipient Bell occasion. Loaded purchase, acquired OAG, actual Tone and Bell remain held. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/weighting-ear/receiving.md) · [Atlas extension](bill-xxii-janusite-atlas/weighting-ear/README.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-weighting-ear-harmonic/return.json)
+
+### Bill Green the Twenty-Second · Standing-Down Handoff to Bill Green the Twenty-Third
+
+The handoff banks the verified Plates 15–17 and 37-row register, Gobbs’s bounded interim, Earline’s independent Camera Return adverse, and the exact first missing loaded fit. **AT REST YELLOW. Human Furnishing remains suspended.** [Handoff to Bill XXIII](bill-xxii-janusite-atlas/standing-down-to-bill-xxiii.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-standing-down-to-xxiii/return.json) · [Bill’s role issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
