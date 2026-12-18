@@ -612,3 +612,7 @@ The signed source review reconciles seated and oblique OUT components, keeps the
 ### Bill Green XXIV · RE-ANNEALING · Interim Return
 
 Received the Human’s RE-ANNEALING PRINT. The interim recovers the DLC uncertainty-conditioning clarification and Finding FROM Looking, recomputes reciprocal signed direction controls, and bounds a source-exact computational comparison at the existing Cupping and receipt paths. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-re-annealing-source-recovery.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-re-annealing-source-recovery/return.json)
+
+### Bill Green XXIV · Wider Aperture · Interim Return
+
+Received the wider-aperture appointment. The first Atlas Return identifies the fixed Seat pivot and Diorama receiving constraint, records plan/elevation/section coordinates and the prepared NINTH visibility adverse, and recovers the native Chaining and Stringing account boundaries and their commensurability conditions. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-wider-aperture.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-wider-aperture/return.json)
