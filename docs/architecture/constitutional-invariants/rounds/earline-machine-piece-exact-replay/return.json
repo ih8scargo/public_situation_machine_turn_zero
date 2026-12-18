@@ -1,0 +1,604 @@
+{
+  "entry": {
+    "commit": "9e9d7ca16140de7b5da77d68025a04bb00f796a8",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-machine-piece-exact-replay/entry.json"
+  },
+  "candidate": "e4217c74c2b029903a400461cceccc053379361f",
+  "executable": {
+    "commit": "82547783fabf4a9d400dda7e5d33d074dacfc9ee",
+    "profile": "Earline documentary branch. Detached native replay of exact Gobbs 992756e3beba9a031df46ed29cac11e5d7ba35c0 under verified closeout 9bf98ca70ccea0b5ac491561725a9ee31ac15930."
+  },
+  "register": {
+    "commit": "e4217c74c2b029903a400461cceccc053379361f",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-machine-piece-exact-replay/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.json",
+    "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-007": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-008": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-009": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-018": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-021": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-026": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-045": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-046": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-047": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-052": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-058": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-059": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-061": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-072": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-079": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-087": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-093": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-098": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-100": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-101": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-103": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-110": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-116": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-119": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-143": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    },
+    "CI-145": {
+      "standing": "held",
+      "account": "Independent evidence is bounded to the exact executable and the scope in the Interim Return. Inherited qualifications carry."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Mandatory hosted verification and public readback follow publication."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Replayed both historical Pocketing histories, prepared carrier orders and signed successor. Read Bill’s exact independent Atlas and retained adverse scope.",
+      "evidence": {
+        "commit": "e4217c74c2b029903a400461cceccc053379361f",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact full suite passed 694 tests with zero failures and one skip. Ten focused tests and two ordered historical replay tests passed.",
+      "evidence": {
+        "commit": "e4217c74c2b029903a400461cceccc053379361f",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected exact prepared Footing route and scoped HERE HERE and Horn controls are recorded. A separate intermittent Camera mismatch and remaining owner-connected Horn and private 39/20 witness are recorded.",
+      "evidence": {
+        "commit": "e4217c74c2b029903a400461cceccc053379361f",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Fresh detached exact executable postflight passed through Eighteenth.",
+      "evidence": {
+        "commit": "e4217c74c2b029903a400461cceccc053379361f",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-machine-piece-two-footings/exact-replay.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended",
+    "The Machine Piece is appointed support. Loaded, mounted, actual material and consequence require their own lawful evidence.",
+    "No public capture, persistence, integration, deployment, release or Human acceptance"
+  ]
+}
