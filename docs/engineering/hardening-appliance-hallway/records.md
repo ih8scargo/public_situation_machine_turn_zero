@@ -374,4 +374,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Weighting, Ear/Cupping, OAG and Harmonic Resolutioning
 
-[Receiving Return](earline-weighting/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-weighting-receiving/return.json). Section EIGHT received by Human hand-delivery. The verified Machine Piece predecessor and independent witness scopes carry. AT REST YELLOW.
+[Receiving Return](earline-weighting/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-weighting-receiving/return.json) · [Exact inspection interim](earline-weighting/interim.md). Section EIGHT received by Human hand-delivery. Verified Gobbs closeout `718fcb99` opens the exact `a8dca2b6` independent replay. AT REST YELLOW.
