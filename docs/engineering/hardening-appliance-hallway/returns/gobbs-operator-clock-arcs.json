@@ -1,0 +1,69 @@
+{
+  "office": "Gobbs · Operator Clock, ONE–TWO and XT/YT arcs THROUGH SIX",
+  "entry": {
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-operator-clock-arcs.json",
+    "commit": "112c26f96993b9abb864327ee960f99323e56172"
+  },
+  "candidate": "95dcdab68ac27f328f9c04155829bda5b94afbff",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Native TURN and TERM now carry COB ONE and the two optional Human choices. Actual constitutional handoff and one signed COB completion and Return remain held."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Separate XT Reference Arc and right-hand YT Traversaling Arc stand in owner-local ROOMING. Actual signed circle localities and Tail PINNING remain due."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Exact reciprocal readback retains the prior Tail, acquirement and Return. The centered SIX, elected arc-to-station join, WIDTH and separate Folder custody retain their source scopes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact /machine/at-rest candidate reads synthetic acquired TURN 2 on both signed charts under ordinary pointer, touch and keyboard. It preserves prior Tail PINNING and exact Return and explicitly holds the signed Needle relinquishment and COB completion joint.",
+      "evidence": {
+        "commit": "7c9ae8e133c1f0412e62656d8149d1e16b7da149",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operator-clock-arcs/verification.json"
+      },
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "95dcdab68ac27f328f9c04155829bda5b94afbff",
+      "check": "test/browser/cr124.mjs",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "local",
+      "result": "passed",
+      "account": "Precommit ran 698 Elixir tests with zero failures and one inherited skip. Local protected Eighteenth and four score JavaScript tests passed. The detached Quilling rehearsal refused duplicate return and premature retake. Historical arc and centered SIX inverses replayed.",
+      "evidence": {
+        "commit": "7c9ae8e133c1f0412e62656d8149d1e16b7da149",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operator-clock-arcs/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance.",
+    "Camera–Monitor common incidence, the THROUGHBY SEVENTH transform, actual signed pivot and elected Reservationing-to-Standing remain to be qualified. Maintain Camera WITH Eye, the independent stationary references and owner-local scope.",
+    "The Human has appointed the Hip–Sacral PITTONING THREE as the source carried THROUGHBY SEVENTH in Doll Upstanding. Qualify same-occurrence transport, carried frame, Camera WITH Eye pose, incidence and inverse separately.",
+    "Recover the appointed ordered THREE–FOUR–FIVE through the Purchasing Point toward SEVENTH. Retain A’s established computational RE-STEP and B’s separate native readiness and Human choice.",
+    "Directed Road travel, elected OAG station arrival, same-TURN signed UP BY and OUT BY, Side–Side retention and Folder PINNING require their exact native inputs. No assignment of available CUBICAL faces is authorized.",
+    "Road rotary return resolves toward Point/ZERO. Qualify the elected HERE/THERE Ray/Light extent and native signed station registration. Stand down from additional Projectioning storage and face-allocation work.",
+    "The constitutional ZERO–ONE, registered Cage edge, Road Point and Gauge station have distinct source offices. PRETEND Weighted Traversaling is authorized for bounded comparison. Signed budget-to-effort and elected station/retention require their exact operands. The centered SIX Arc Return and genuine finite issuing bounds carry.",
+    "The two reserved Semantical ZEROs are read as separate furnished offices. Actual Head adoption requires the existing signed succession. Actual Interim Tail PINNING and independently admitted finite Cage issuing, mounted elected WIDTH and consent retain their own qualification.",
+    "Physical Monitor stands at the S-E-A-M at TWO. The authored THREE seam retains its own office. Preserve nested TWO/FOUR/SIX/EIGHT and the established FOUR-through-SIXTEEN circuit at their signed scope. Elected corner-to-Gauge registration remains due.",
+    "Keep authenticated Needle take-up and relinquishment, the sole COB ONE completion and qualified Return, optional Human PIVOTING and STAGING, and renewed Needle holding at their exact signed boundaries. Keep existing material TURN, antecedent and Cabinet gates.",
+    "Keep ordinal, event, elapsed pulse and acquired material TURN distinct. XT Head Reference Arc and right-hand YT Tail Traversaling Arc identities carry THROUGH SIX. Elected return line, two fitted arc geometries, Camera and OAG correspondence remain due."
+  ]
+}
