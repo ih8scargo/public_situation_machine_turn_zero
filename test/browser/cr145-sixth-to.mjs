@@ -282,7 +282,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const right = new Map(inscriptionRows(inscriptionsB).map(row => [row.id, row]))
     for (const row of inscriptionRows(inscriptionsA)) {
       const reflected = right.get(row.id)
-      assert.equal(row.source, reflected.source)
+      assert.deepEqual(row.source, reflected.source)
       reciprocal(row.points, reflected.points)
       row.native.forEach((point, i) => point.forEach((ordinate, j) => close(ordinate, reflected.native[i][j])))
       assert.equal(await panel.locator(`[data-placed-source="${row.id}"]`).count(), 1)

@@ -3,6 +3,8 @@ import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
 const inscriptionsInk = {reference: 0xaedfff, directed: 0xffd18b, dimension: 0xa4e4cf, comparison: 0xdbbbff, held: 0xf1b2ab}
+const inscriptionSource = source => typeof source === "string" ? source :
+  [source.path, source.fragment, source.revision].filter(Boolean).join(" · ")
 const copyView = view => ({...view, center: view.center.clone()})
 const sameView = (a, b) => a.center.equals(b.center) &&
   ["yaw", "elevation", "range", "zoom"].every(axis => a[axis] === b[axis])
@@ -1116,7 +1118,7 @@ export class AtRestConjoint {
       label.className = "at-rest-placed-inscription"
       label.dataset.placedInscription = row.id
       label.dataset.office = row.office
-      label.title = row.source
+      label.title = inscriptionSource(row.source)
       label.hidden = true
       label.textContent = row.id === "yt-to-xt" ? "YT TO XT / YT TO YT · SIX" : row.inscription
       const leader = document.createElement("i")
@@ -1219,7 +1221,7 @@ export class AtRestConjoint {
       const toward = row.toward.map(value => Number(value.toFixed(4))).join(", ")
       const direction = row.points.length > 1 ? `(${from}) → (${toward})` : `(${from})`
       const measure = row.measure && `${Number(row.measure.value.toFixed(6))} ${row.measure.unit} ${row.measure.kind}`
-      item.append(name, " · ", [row.over_across, row.standing, measure, `View ${row.chart} ${direction}`, row.source]
+      item.append(name, " · ", [row.over_across, row.standing, measure, `View ${row.chart} ${direction}`, inscriptionSource(row.source)]
         .filter(Boolean).join(" · "))
       return item
     })
