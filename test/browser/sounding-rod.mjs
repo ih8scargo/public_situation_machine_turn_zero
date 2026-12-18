@@ -67,6 +67,7 @@ async function visit([width,height,input]) {
     assert.match(reading,/Internal RE-SOUNDING HELD/)
     assert.match(reading,/Cup FROM Seat.*signed along Regard.*Eye.*Light/)
     assert.match(reading,/Projectioning THROUGH the local Cylinder through E TOWARD the ENCOUNTERINGMENTING Wharf.*E₃ 0.279247 u.*common passage held/)
+    assert.match(reading,/RE-CUPPING AROUND ABOUT FROM BEHIND.*RE-SOUNDING furnishes invitation.*HAILING furnishes offered Return.*RE-STEPPING is the common Wharf receiving office/)
     assert.match(reading,/Appointed \/02 Gauge · (opposite-side finite UV|awaits the matching retained receipt)/)
     await act(panel.locator('[data-docent="return"]'))
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()

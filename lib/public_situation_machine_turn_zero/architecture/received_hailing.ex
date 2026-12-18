@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     AcquiredTail,
     ReciprocalOptics,
     AtRestRegarding,
+    AtRestRestep,
     AtRestSeamAccounts,
     AtRestStorybooking,
     CommonPittoning,
@@ -337,6 +338,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
       prepared_receiver: r[:prepared_receiver],
       standing: standing(r, "awaiting election"),
+      wharf_receiving: AtRestRestep.wharf_receiving(),
       signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
     }
   end
@@ -384,6 +386,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
       reading = %{
         standing: standing(r, "received"),
+        wharf_receiving: AtRestRestep.wharf_receiving(),
         correspondence: %{
           shared_boundary: reciprocal_coordinates(r.purchase.boundary, a.plane, b.plane),
           offered_endpoints:

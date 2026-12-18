@@ -78,6 +78,7 @@ export function receiptLines(r) {
   const elevations = incidenceRead?.receiving_cloth?.trials?.[0]
   const eighth = incidenceRead?.eighth_turn
   const bar = r.reference_bar
+  const wharf = r.wharf_receiving
   const point = p => p.map(x => x.toFixed(6)).join(", ")
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
     ...seamLines(side),
@@ -86,6 +87,10 @@ export function receiptLines(r) {
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
+    ...(wharf ? [
+      `${wharf.invitation} furnishes invitation · ${wharf.offered_return} furnishes offered Return · ` +
+      `${wharf.office} is the common receiving office for the ${wharf.locality}. Signed material receiving held.`
+    ] : []),
     ...(bar ? [
       "TWELVE Reference Bar · SIX HERE + SIX OVER ACROSS · junction and support held",
       `Local Screen centers · A [${point(bar.here.screen.center)}] · B [${point(bar.over_across.screen.center)}] · directed extent ${bar.center_relation.chord.toFixed(6)}`,
@@ -363,6 +368,9 @@ export class DirectedHarbor {
           if (b.standing) part("choice").textContent += " " + b.standing.readiness.office +
             " · " + b.standing.readiness.receiver + " · Hailing " + b.standing.furnished.hailing +
             ". B material acquisition and Tail PINNING " + b.standing.acquisition.standing + "."
+          if (b.wharf_receiving) {
+            part("choice").textContent += ` ${b.wharf_receiving.office} · Common Wharf receiving after signed qualification.`
+          }
           control("receive-hailing").hidden=false
         } else if (!preview && reply.includesSection) {
           part("choice").textContent="Receipt unavailable. Recover the current authored and saved TWO at TURN 0 on the same signed Pocketing and address."

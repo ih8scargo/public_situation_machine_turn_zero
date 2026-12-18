@@ -372,6 +372,8 @@ export class AtRestDocenting {
             `Eye ${coordinate(wharf.seated.eye.origin)} · Light ${coordinate(wharf.seated.light.origin)}.`,
           `${wharf.direction} · local Cylinder threshold ${coordinate(wharf.cylinder.threshold)} · ` +
             `E₃ ${wharf.e.developed.toFixed(6)} u in its source frame · common passage held.`,
+          `RE-CUPPING AROUND ABOUT FROM BEHIND · ${wharf.receiving.invitation} furnishes invitation · ` +
+            `${wharf.receiving.offered_return} furnishes offered Return · ${wharf.receiving.office} is the common Wharf receiving office.`,
           `${twist.own_ship} · ${twist.degrees}° appointed material roll · ${twist.reciprocal} · ${twist.direction}. ` +
             (twist.applied ? "Roll recorded." : "Native mounting and signed handoff held."),
           `Horn through the Steering Column · ${column.source} · mount YELLOW.`,

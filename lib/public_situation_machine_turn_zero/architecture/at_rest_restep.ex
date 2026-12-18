@@ -24,6 +24,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective."
   @stale "Recover the current signed Cross LOCK on the originating Face."
 
+  @doc "The appointed common Wharf office, independently of any offered or acquired material."
+  def wharf_receiving do
+    %{
+      office: "RE-STEPPING",
+      locality: "ENCOUNTERINGMENTING Wharf",
+      invitation: "RE-SOUNDING",
+      offered_return: "HAILING",
+      material_receiving: "qualified RE-STEPPING",
+      authority: "c3c4e06021f6078fbf9db06bc40a6abd8a849f6d · ONE"
+    }
+  end
+
   def synthetic? do
     launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
     database = Repo.config()[:database]
@@ -158,6 +170,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       end
 
     reading = %{
+      wharf_receiving: wharf_receiving(),
       prepared: prepared,
       token: token,
       pending_buttoning: if(token && local, do: local.pending),

@@ -167,6 +167,22 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const {sixth: B, conjoint: conjointB, inscriptions: inscriptionsB} = await read()
     const aCrossing = inscriptionsA.crossing
     const bCrossing = inscriptionsB.crossing
+    assert.equal(inscriptionsA.wharf.outing.tuple_position, 5)
+    assert.equal(inscriptionsA.wharf.outing.outgoing_course, null)
+    assert.equal(inscriptionsB.wharf.outing.outgoing_course, null)
+    assert.ok(inscriptionsA.wharf.down_from_ninth.rise < 0)
+    reciprocal([inscriptionsA.wharf.outing.eighth], [inscriptionsB.wharf.outing.eighth])
+    for (const key of ["through_four", "down_from_ninth"]) {
+      const a = inscriptionsA.wharf[key], b = inscriptionsB.wharf[key]
+      reciprocal([a.from, a.toward], [b.from, b.toward])
+    }
+    for (const a of [...inscriptionsA.particular, ...inscriptionsA.comparisons].filter(row => row.directed)) {
+      const b = [...inscriptionsB.particular, ...inscriptionsB.comparisons].find(row => row.id === a.id)
+      const delta = a.toward.map((value, i) => value - a.from[i])
+      const projections = a.directed.axes.map(axis => axis.reduce((sum, value, i) => sum + value * delta[i], 0))
+      projections.forEach((value, i) => close(value, [a.directed.up_by, a.directed.out_by, a.directed.across_by][i]))
+      for (const key of ["up_by", "out_by", "across_by"]) close(a.directed[key], b.directed[key])
+    }
     reciprocal(aCrossing.circuit, bCrossing.circuit)
     assert.deepEqual(aCrossing.legs, legs)
     assert.deepEqual(aCrossing.entrances.map(row => row.corner), corners)

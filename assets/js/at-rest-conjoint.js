@@ -1277,9 +1277,13 @@ export class AtRestConjoint {
       name.textContent = row.inscription
       const from = row.from.map(value => Number(value.toFixed(4))).join(", ")
       const toward = row.toward.map(value => Number(value.toFixed(4))).join(", ")
-      const direction = row.points.length > 1 ? `(${from}) → (${toward})` : `(${from})`
+      const direction = row.directed
+        ? `FROM (${from}) TOWARD (${toward})`
+        : row.points.length > 1 ? `(${from}) → (${toward})` : `(${from})`
       const measure = row.measure && `${Number(row.measure.value.toFixed(6))} ${row.measure.unit} ${row.measure.kind}`
-      item.append(name, " · ", [row.over_across, row.standing, measure, `View ${row.chart} ${direction}`, inscriptionSource(row.source)]
+      const signed = row.directed && `Signed projections · UP BY ${row.directed.up_by.toFixed(6)} u · ` +
+        `OUT BY ${row.directed.out_by.toFixed(6)} u · transverse ${row.directed.across_by.toFixed(6)} u`
+      item.append(name, " · ", [row.over_across, row.standing, measure, signed, `View ${row.chart} ${direction}`, inscriptionSource(row.source)]
         .filter(Boolean).join(" · "))
       return item
     })

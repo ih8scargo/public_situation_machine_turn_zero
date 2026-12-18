@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     ClaspedSections,
     Computatorium,
     ConjointReferenceBar,
+    NinthPerch,
     ProjectioningManifold,
     RetainedFifth,
     ReciprocalOptics,
@@ -25,9 +26,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  def read(cards, chart, sixth, turn_regard, crossing) do
+  def read(cards, chart, sixth, turn_regard, crossing, perch \\ NinthPerch.read()) do
     contract = turn_regard.succession
     guide = sixth.return_reference
     wall = sixth.yt_to_xt
@@ -51,6 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     nozzle = Enum.find(TransverseCircuit.ordinary(chart, "forward").legs, &(&1.id == "nozzle"))
     elected_lantern = lanterning(cards, chart, contract)
     locality = ThereHereRegard.read(cards, chart)
+    wharf = NinthPerch.wharf_regard(perch, crossing, chart)
     prepared_head = TwoArrows.head(%{}, nil)["precedingPinning"]
     prepared_tail = ProjectioningManifold.prospective_tail(nil)
 
@@ -186,7 +188,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
           material(cards, contract, chart) ++
           List.wrap(elected_lantern && elected_lantern.inscription) ++
           own_screen_row(bow, chart),
-      comparisons: comparison ++ there_here_rows(locality, chart),
+      comparisons: comparison ++ there_here_rows(locality, chart) ++ wharf_rows(wharf, chart),
+      wharf: wharf,
       there_here: locality,
       inaugural_points: %{
         source: "EmbodiedRegarding.read/4 · own Seat and PITTONING",
@@ -556,7 +559,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
         :over_across,
         text <> " OVER ACROSS " <> String.replace(String.upcase(reference), "-", " ")
       )
+      |> directed_components()
     end)
+  end
+
+  defp wharf_rows(%{outing: eighth, through_four: four, down_from_ninth: ninth}, chart) do
+    [
+      row(
+        "outing-eighth",
+        "OUTING AMONG WITH · FROM OUT FROM UP UPON EIGHTH",
+        :held,
+        eighth.source,
+        [eighth.eighth],
+        chart,
+        nil,
+        "EIGHTH reference · signed outgoing material course held"
+      ),
+      wharf_line(
+        "regarding-through-four",
+        "Regard ALONG THROUGH FOUR",
+        four.face,
+        four,
+        chart,
+        if(four.finite_forward,
+          do: "Finite Eye comparison",
+          else: "Finite FOUR through-course held"
+        )
+      ),
+      wharf_line(
+        "regarding-down-from-ninth",
+        "FROM UP UPON NINTH · DOWN TOWARD the Snail Shell",
+        ninth.source,
+        ninth,
+        chart,
+        "Inherited downward Regard · EIGHTH boundary comparison"
+      )
+    ]
+  end
+
+  defp wharf_line(id, label, source, %{from: from, toward: toward}, chart, standing) do
+    row(
+      id,
+      label,
+      :comparison,
+      source,
+      [from, toward],
+      chart,
+      measure(:chord, norm(sub(toward, from))),
+      standing
+    )
+    |> Map.put(:arrow, true)
+    |> directed_components()
+  end
+
+  defp directed_components(%{native: native, chart: chart} = row) do
+    %{up: up, out: out} = Computatorium.axes()
+    across = unit(cross(up, out))
+    delta = sub(List.last(native), hd(native))
+    origin = point([0, 0, 0], chart)
+
+    Map.put(row, :directed, %{
+      basis_source: "CardThreshold.source/0 · UP and OUT, with their signed transverse normal",
+      axes: Enum.map([up, out, across], &sub(point(&1, chart), origin)),
+      up_by: dot(delta, up),
+      out_by: dot(delta, out),
+      across_by: dot(delta, across),
+      unit: "u"
+    })
   end
 
   defp material(cards, contract, chart) do

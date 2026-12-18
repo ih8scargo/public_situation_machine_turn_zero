@@ -172,6 +172,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.NinthPerch do
     }
   end
 
+  @doc "Keep the EIGHTH reference, the upper downward Regard and the FOUR face test distinct."
+  def wharf_regard(perch, %{source: source, registration: %{"corners" => four}}, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    eye = perch.optics.eye
+    upper = perch.optics.upper_inherited
+
+    incidence =
+      case ProjectioningManifold.incidence(four, eye.from, sub(eye.toward, eye.from)) do
+        nil -> nil
+        hit -> Map.update!(hit, :point, sign)
+      end
+
+    %{
+      chart: chart,
+      outing: %{
+        office: "OUTING AMONG WITH",
+        tuple_position: 5,
+        tuple_source: "priv/tuple/canonical_tuple_positions.md · Purchase Surface",
+        eighth: sign.(perch.eighth_reference),
+        source: perch.ancestry.eighth,
+        outgoing_course: nil
+      },
+      through_four: %{
+        from: sign.(eye.from),
+        toward: sign.(eye.toward),
+        face: source,
+        incidence: incidence,
+        finite_forward: match?(%{inside: true, parameter: t} when t > 0 and t <= 1, incidence)
+      },
+      down_from_ninth: %{
+        from: sign.(upper.from),
+        toward: sign.(upper.toward),
+        source: perch.ancestry.eighth,
+        rise: Enum.at(upper.toward, 1) - Enum.at(upper.from, 1),
+        through: upper.through
+      }
+    }
+  end
+
   defp eight_section([near, far], eye, z) do
     projected =
       Enum.map([near, far], fn corners ->

@@ -180,7 +180,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       caging_passage: CagingPassage.read(cards, chart),
       turn_regard: turn_regard,
       sixth_to: sixth,
-      placed_inscriptions: PlacedInscriptions.read(cards, chart, sixth, turn_regard, crossing),
+      placed_inscriptions:
+        PlacedInscriptions.read(cards, chart, sixth, turn_regard, crossing, perch),
       needle_mixing: needle,
       workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
       conjoint_zero: ConjointZero.regard(medium, basis, perch, groundward, signed_collar, chart),

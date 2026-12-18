@@ -3685,6 +3685,10 @@ class Aperture {
         : acquired ? `COMMON ONWARD · RE-CLASPED at TURN ${acquired.turn} · ${acquired.pocket}`
         : restep?.prepared ? "Prospective standing · elect the Projectioning Cross when ready."
         : ""
+      if (restep?.wharf_receiving && standing.textContent) {
+        const {office, locality} = restep.wharf_receiving
+        standing.textContent = `${office} · Common receiving for the ${locality}. ${standing.textContent}`
+      }
       if (restep?.seventh_staging) {
         const {prepared, filed, carried_fraction: carried} = restep.seventh_staging
         const phases = [

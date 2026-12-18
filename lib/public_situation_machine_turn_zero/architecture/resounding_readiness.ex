@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
   @moduledoc "Read-only issued and receiving references for the current Human Fashioning."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRestep,
     CardRelationings,
     ClaspedSections,
     CollarRegistration,
@@ -123,6 +124,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
       e: ThereHereRegard.opening().e,
       direction:
         "Projectioning THROUGH the local Cylinder through E TOWARD the ENCOUNTERINGMENTING Wharf",
+      receiving: AtRestRestep.wharf_receiving(),
       installed_crossing: nil
     }
   end
