@@ -550,3 +550,7 @@ The ordinary read carries A ascending and B descending from the existing identit
 ### Gobbs · ONE Little ROUNDING Footing, Arc PINNINGs and teacher–student Screen Receiving
 
 The individually delivered charge carries the sealed straight SIXTH executable into the Caging, EIGHTH TURN and independent Screen inquiry. [Receiving Return](gobbs-eighth-turn/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-eighth-turn-receiving/return.json)
+
+### Gobbs · EIGHTH TURN, Caging and independent Screen Return
+
+The signed detached trials reproduce the reduced sacral depth gap, finite boundary refusals and missing paired forward Light. Both Arc PINNING offices retain separate records. The Caging read preserves its own Rail and authoring source offices beside the straight Stand. Actual mounted and consequential fitments remain held. [Return](gobbs-eighth-turn/README.md) · [Evidence](gobbs-eighth-turn/verification.json) · [Hallway](returns/gobbs-eighth-turn.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-eighth-turn/return.json)
