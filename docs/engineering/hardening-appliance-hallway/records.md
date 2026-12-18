@@ -688,3 +688,7 @@ The signed depth comparison separates the finite prepared Harbor Wall, reliable 
 ### Bill Green XXIV · NINTH Flat, wider/near aperture and B’s AT REST Files
 
 The signed Atlas distinguishes readable Flat stock, both finite cuts, the projected wider EIGHTH and the reliable HERE boundary. The B-first inventory records the authenticated Holding and ROOMING frame before File selection or later voluntary records. The repaired Tail readback passes, with mounted TENTH and received Pointer PINNING still held. [Return](bill-xxii-janusite-atlas/bill-xxiv-ninth-flat-b-at-rest-files.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#ninth-flat-b-at-rest-files) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-ninth-flat-b-at-rest-files/return.json)
+
+### Bill Green XXIV · Incoming Correspondencing and reciprocal half-turn
+
+Existing informational paths retain independent B and C source TERMS in A’s own ROOMING. Signed reciprocal chart Return preserves the offered section. Detached 180° trials reverse orientation while all tested finite incoming crossings remain held and both signed SEAM misses stand. [Return](bill-xxii-janusite-atlas/bill-xxiv-incoming-correspondencing-half-turn.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#incoming-correspondencing-half-turn) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-incoming-correspondencing-half-turn/return.json)

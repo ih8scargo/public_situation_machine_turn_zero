@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="13416pt" viewBox="0 0 950.4 13416" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="13868pt" viewBox="0 0 950.4 13868" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -4143,5 +4143,44 @@ L 689.370728 969.743158
 <text x="313.00" y="400.00" font-size="11" fill="#172f3d" font-weight="400">No saved ONE/TWO or acquired TURN.</text>
 <text x="595.00" y="400.00" font-size="11" fill="#a43c48" font-weight="400">Mounted TENTH and received PINNING held.</text>
 <text x="25.00" y="451.00" font-size="12" fill="#172f3d" font-weight="400">Shared Diorama and WAISTBAND readable · favorable PRETEND preserved · PENDING UN-BUTTONING</text>
+</g>
+<g id="incoming-correspondencing-half-turn" transform="translate(0 13416)" role="img" aria-labelledby="incoming-half-turn-title" font-family="DejaVu Sans,sans-serif" fill="#172f3d">
+  <title id="incoming-half-turn-title">Incoming Correspondencing, signed half-turn and differentiated Framing</title>
+  <rect width="950.4" height="452" fill="#eef3f5"/>
+  <text x="25" y="39" font-size="25" font-weight="700">Incoming Correspondencing and reciprocal half-turn</text>
+  <text x="26" y="65" font-size="13">Bill Green XXIV · signed detached material trial and differentiated receipt · AT REST YELLOW</text>
+  <rect x="25" y="86" width="457" height="266" rx="8" fill="#fff" stroke="#a9b9c3"/>
+  <rect x="502" y="86" width="423" height="266" rx="8" fill="#fff" stroke="#a9b9c3"/>
+  <text x="42" y="113" font-size="15" font-weight="700">Tail-centered U/N section · A’s issuing Screen</text>
+  <text x="42" y="135" font-size="11">The original signed Tail axis points −Z′ in B.</text>
+  <path d="M258 145V284 M167 217H347" stroke="#9aadb7"/>
+  <path d="M244 162 A57 57 0 0 1 313 203" stroke="#226b55" stroke-width="2" fill="none"/>
+  <path d="M313 203 A57 57 0 0 1 272 272" stroke="#226b55" stroke-width="2" fill="none"/>
+  <path d="M244 162 A57 57 0 0 0 203 231" stroke="#976c35" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+  <path d="M203 231 A57 57 0 0 0 272 272" stroke="#976c35" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+  <circle cx="244" cy="162" r="4" fill="#285675"/>
+  <circle cx="313" cy="203" r="4" fill="#226b55"/>
+  <circle cx="203" cy="231" r="4" fill="#976c35"/>
+  <circle cx="272" cy="272" r="4" fill="#9b3941"/>
+  <text x="161" y="160" font-size="11">0° · +N side</text>
+  <text x="322" y="202" font-size="11" fill="#226b55">+90° hand</text>
+  <text x="125" y="233" font-size="11" fill="#976c35">−90° hand</text>
+  <text x="282" y="271" font-size="11" fill="#9b3941">180° · −N side</text>
+  <text x="42" y="308" font-size="11">Unrolled +10→+2 u · half-turned −10→−2 u.</text>
+  <text x="42" y="330" font-size="11" fill="#9b3941">Neither orientation reaches A’s finite Screen.</text>
+  <text x="518" y="113" font-size="15" font-weight="700">Independent informational paths</text>
+  <rect x="533" y="152" width="143" height="41" rx="6" fill="#eef3f5" stroke="#a9b9c3"/>
+  <rect x="533" y="234" width="143" height="41" rx="6" fill="#eef3f5" stroke="#a9b9c3"/>
+  <rect x="745" y="193" width="150" height="42" rx="6" fill="#eef3f5" stroke="#a9b9c3"/>
+  <text x="546" y="177" font-size="12">B · B’s own TERM</text>
+  <text x="546" y="259" font-size="12">C · C’s own TERM</text>
+  <text x="757" y="218" font-size="12">A · own ROOMING</text>
+  <path d="M676 172L745 204l-8,-1 M676 255L745 224l-8,1" stroke="#285675" stroke-width="2" fill="none"/>
+  <path d="M746 198L676 165l7,1" stroke="#226b55" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>
+  <text x="518" y="303" font-size="11">A→B, B→A and C→A each retain their own grant and receipt.</text>
+  <text x="518" y="326" font-size="11">A reads two distinct incoming TERMS. Material TURNs stay fixed.</text>
+  <text x="25" y="377" font-size="12">Finite SEAM controls · B TWO .534454429 u beyond the end · R59 .273857317 u below</text>
+  <text x="25" y="399" font-size="12">Signed reorientation remains a detached trial. Mounted incoming presentation is held.</text>
+  <text x="25" y="423" font-size="12">Favorable PRETEND OVER ACROSS preserved · RE-SOUNDING remains PENDING UN-BUTTONING</text>
 </g>
 </svg>
