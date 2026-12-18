@@ -1,0 +1,369 @@
+{
+  "executable": "6c2b6a11f74138dbf0ce066cc25b078969bc31a7",
+  "scope": "Numerical and producer scope on source-identical application",
+  "local": {
+    "preflight": "passed",
+    "hallwayEntry": "passed",
+    "extractions": [
+      {
+        "source": "EmbodiedRegarding.read/4",
+        "phases": [
+          -45,
+          0,
+          45
+        ],
+        "reversals": "A-to-B landmark inverse and Monitor ray direction reverse"
+      },
+      {
+        "source": "StandingLandinging.read/4 and VolumetricStanding.read/3",
+        "phase": "unearned initial cards"
+      }
+    ],
+    "elixir": {
+      "tests": 11,
+      "failures": 0,
+      "checks": [
+        "seventh_reference_test.exs",
+        "groundward_upstanding_test.exs",
+        "upstanding_regarding_test.exs",
+        "bearing_registration_study_test.exs",
+        "snail_near_monitor_test.exs"
+      ]
+    },
+    "javascript": {
+      "tests": 3,
+      "failures": 0,
+      "check": "test/js/fifteenth_toy_box_test.mjs"
+    }
+  },
+  "prepared": {
+    "scope": "Prepared embodied A source and its B coordinate readback",
+    "samples": [
+      {
+        "left": [
+          3.1700038001259974,
+          1.18,
+          -3.269597610660734
+        ],
+        "right": [
+          2.969252047403131,
+          1.18,
+          -2.9828943951595877
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "degrees": -45,
+        "orientedLandmarkNormal": [
+          0.5614178942734477,
+          -0.7281999926928027,
+          0.39310904165609095
+        ],
+        "landmarkNormalDotReliableMonitor": -0.39310904165609095,
+        "reciprocalLandmarkError": 4.440892098500626e-16,
+        "bodiedGimbalAxis": [
+          0,
+          -1,
+          0
+        ],
+        "fixedCamera": [
+          6,
+          6,
+          -2
+        ],
+        "eyeOrigin": [
+          3.1237436867076456,
+          1.63,
+          -3.0512563132923542
+        ],
+        "eyeDirection": [
+          0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "eyeToReliableMonitor": {
+          "signed": -0.7071067811865476,
+          "parameter": 2.9009144981614816,
+          "point": [
+            5.174999999999999,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            1.0437499999999997,
+            0.1925
+          ]
+        },
+        "reverseEyeToReliableMonitor": {
+          "signed": 0.7071067811865476,
+          "parameter": 1.0990855018385184,
+          "point": [
+            5.175,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            1.04375,
+            0.1925
+          ]
+        },
+        "inverseIncidenceError": 8.881784197001252e-16,
+        "forwardReverseParameterError": 0
+      },
+      {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "degrees": 0,
+        "orientedLandmarkNormal": [
+          0.1190123310194605,
+          -0.7281999926928023,
+          0.6749524692209941
+        ],
+        "landmarkNormalDotReliableMonitor": -0.6749524692209941,
+        "reciprocalLandmarkError": 0,
+        "bodiedGimbalAxis": [
+          0,
+          -1,
+          0
+        ],
+        "fixedCamera": [
+          6,
+          6,
+          -2
+        ],
+        "eyeOrigin": [
+          3,
+          1.63,
+          -3
+        ],
+        "eyeDirection": [
+          0,
+          0,
+          1
+        ],
+        "eyeToReliableMonitor": {
+          "signed": -1,
+          "parameter": 2,
+          "point": [
+            3,
+            1.63,
+            -1
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.1925
+          ]
+        },
+        "reverseEyeToReliableMonitor": {
+          "signed": 1,
+          "parameter": 2,
+          "point": [
+            3,
+            1.63,
+            -1
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.1925
+          ]
+        },
+        "inverseIncidenceError": 0,
+        "forwardReverseParameterError": 0
+      },
+      {
+        "left": [
+          3.0945976106607342,
+          1.18,
+          -3.0049961998740025
+        ],
+        "right": [
+          2.807894395159588,
+          1.18,
+          -3.2057479525968686
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "degrees": 45,
+        "orientedLandmarkNormal": [
+          -0.39310904165609095,
+          -0.7281999926928027,
+          0.5614178942734477
+        ],
+        "landmarkNormalDotReliableMonitor": -0.5614178942734477,
+        "reciprocalLandmarkError": 4.440892098500626e-16,
+        "bodiedGimbalAxis": [
+          0,
+          -1,
+          0
+        ],
+        "fixedCamera": [
+          6,
+          6,
+          -2
+        ],
+        "eyeOrigin": [
+          2.8762563132923544,
+          1.63,
+          -3.0512563132923542
+        ],
+        "eyeDirection": [
+          -0.7071067811865475,
+          0,
+          0.7071067811865476
+        ],
+        "eyeToReliableMonitor": {
+          "signed": -0.7071067811865476,
+          "parameter": 2.9009144981614816,
+          "point": [
+            0.8250000000000006,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            -0.043749999999999845,
+            0.1925
+          ]
+        },
+        "reverseEyeToReliableMonitor": {
+          "signed": 0.7071067811865476,
+          "parameter": 1.0990855018385184,
+          "point": [
+            0.8250000000000005,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            -0.04374999999999987,
+            0.1925
+          ]
+        },
+        "inverseIncidenceError": 1.1102230246251565e-16,
+        "forwardReverseParameterError": 0
+      }
+    ],
+    "reliableMonitor": {
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "center": [
+        3,
+        0.3999999999999999,
+        -1
+      ]
+    },
+    "preparedSeventh": {
+      "receivingPan": {
+        "appointedExtent": 0.15,
+        "mountedDatum": null,
+        "signedDirection": null,
+        "source": "twenty-sixth-seven-re-referencing.md"
+      },
+      "seams": {
+        "commonPoint": null,
+        "seventh": null,
+        "sixth": null
+      }
+    },
+    "unearnedUpstandingSource": null,
+    "preparedReservation": {
+      "candidateOne": {
+        "a": [
+          4.276676691691278,
+          0.4118100821035249,
+          -3.1419405393504523
+        ],
+        "b": [
+          7.276676691691278,
+          1.8780594606495473,
+          -0.011810082103524966
+        ],
+        "id": "c-cage/0/1"
+      },
+      "confirmation": {},
+      "localCrossing": [
+        3,
+        2.4,
+        -1
+      ],
+      "mouthCentre": {
+        "a": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "b": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "id": "mouth-centre"
+      },
+      "mouthSectionLength": 0.21213203435596378,
+      "operativeTail": null,
+      "stock": {
+        "allowancePerNewPocketing": 1.5,
+        "angularTurnFraction": 0.125,
+        "newDebit": null,
+        "recordedFashioningInterval": null
+      },
+      "zero": {
+        "a": [
+          4.466389638664956,
+          0.4118100821035249,
+          -2.9095421793076968
+        ],
+        "b": [
+          7.466389638664956,
+          2.110457820692303,
+          -0.011810082103524966
+        ],
+        "id": "c-cage/0/0"
+      }
+    }
+  },
+  "carry": {
+    "ordinaryCamera": {
+      "commit": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+      "record": "../gobbs-yt-issuing-monitor-camera/closeout.md"
+    },
+    "weightlessCob": {
+      "commit": "18b9b28abf435432f5ff8ed0d8c4c58845a7875f",
+      "record": "../gobbs-reciprocal-at-rest/weightless-cob-return.md"
+    }
+  },
+  "absent": {
+    "sameOccurrenceThreeThroughSeventhTransform": null,
+    "mountedCameraWithEye": null,
+    "commonFiniteIncidence": null,
+    "pivotAxisAndSign": null,
+    "electedExtentStanding": null,
+    "signedCageToProjectioningWidth": null,
+    "independentlyOwnedBReceiverFit": null
+  }
+}

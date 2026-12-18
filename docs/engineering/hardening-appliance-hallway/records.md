@@ -470,3 +470,5 @@ The ordinary Bar reads PRETEND Weighting and the signed same-material SEAT disti
 ### Gobbs · Camera–Monitor Incidence Receiving
 
 The Human’s Camera–Monitor THREE-PACK was taken up after the filed and hosted-verified Weightless COB Return. The prior executable, two successive Cushion phases and adverse finite controls carry at their exact scope. [Receiving Return](gobbs-camera-monitor-incidence/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-camera-monitor-incidence-receiving/return.json)
+
+The Camera–Monitor source round measured three signed prepared Eye incidences and recovered the existing unelected Reservationing. The exact THREE-through-SEVENTH/Doll-to-incidence transform, common contact and elected Standing remain held. [Source Return](gobbs-camera-monitor-incidence/source-return.md) · [Verification](gobbs-camera-monitor-incidence/source-verification.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-camera-monitor-incidence-source/return.json)

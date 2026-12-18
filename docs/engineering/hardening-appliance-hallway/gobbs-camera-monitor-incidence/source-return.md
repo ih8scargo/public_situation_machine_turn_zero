@@ -1,0 +1,40 @@
+# Gobbs · Camera–Monitor incidence and existing Reservationing
+
+**AT REST YELLOW. Human Furnishing remains suspended.** After the Receiving Return, Gobbs recovered the prepared sacral THREE, the signed SEVENTH and Upstanding read paths, the fixed Monitor reference, and the native Regarding and Reservationing readers. The application remains at the exact Weightless COB executable, `6c2b6a11f74138dbf0ce066cc25b078969bc31a7`. The comparison was run against those application bytes. [Receiving Return](receiving.md) · [Human commission][authority] · [Verification](source-verification.json)
+
+## Sacral THREE through SEVENTH
+
+`EmbodiedRegarding.read/4` provides the sacral point and both oriented hip points in the seated fixture. Its Eye origin and direction follow the bodily gimbal. The separate fixed Camera remains at (6, 6, −2) in these three A readings. The reverse chart of the three landmarks recovers A within 5 × 10⁻¹⁶ u. The ordered landmark normal used for this comparison comes from (left hip − sacral) × (right hip − sacral). It is a seated geometric comparison. Its dot product with the reliable Monitor normal varies from −.393109 to −.674952 across the samples. [Embodied source][body] · [Reliable Monitor and finite incidence][projection]
+
+| Bodily Bearing | Eye intersection with the reliable Monitor plane | Face UV | Finite face |
+| --- | --- | --- | --- |
+| −45° | (5.175, 1.63, −1) | (1.04375, .1925) | Outside |
+| 0° | (3, 1.63, −1) | (.5, .1925) | Inside |
+| +45° | (.825, 1.63, −1) | (−.04375, .1925) | Outside |
+
+Reversing each trial ray along the same four-unit segment recovered its intersection within 9 × 10⁻¹⁶ u. Its signed incidence reverses. Even the positive 0° trial does not demonstrate retention of a common locality across these Bearings. These trials concern the reliable Monitor, whose center is (3, .4, −1) and normal is (0, 0, −1). The earlier upper Monitor chord and authored Road use their own finite face and keep their signed intersections and lower-Wall refusal. [Verification](source-verification.json) · [Earlier upper Monitor and rendered Camera][upper]
+
+`SeventhReference.read/6` carries the body references and the prepared THREE and FOUR independently. The prepared pan datum, pan direction and common Cage point remain unset. `UpstandingRegarding.source/2` binds an earned TURN, material, Road, Table, Holding and Pocketing to its own signed source. The initial cards refuse an earned Upstanding source. `GroundwardUpstanding.plate/2` reads the Doll housing separately from the Human landmarks. `ConjointRegard` supplies a prepared Eye-origin Camera basis and reversible Door lock, while the ordinary Gallery consumer can return its entering rendered pose. The prior connected witness retains its cross-session Camera basis refusal. [SEVENTH reader][seventh] · [Upstanding binding][upstanding] · [Doll and bodily source][doll] · [Prepared Camera basis][conjoint] · [Prior connected witness][upper]
+
+The missing join is the signed THREE → SEVENTH → Doll Upstanding transform and its inverse at the selected owner-local Holding, TERM, TURN and Pocketing. It must supply the mounted Camera-with-Eye frame and the stationary Monitor basis at that same occurrence. A finite common contact and plane normal can then be compared across the entering and elected Bearings. Any axis claimed for PIVOTING needs its own registered point, direction and sign. The bodily gimbal axis (0, −1, 0), a plane normal and a ray intersection each carry a distinct operand. The exact common locality through ALONG THROUGH and THROUGH ALONG remains held at that missing producer-to-consumer binding. [Candidate ordinary reader][ordinary]
+
+## Reservationing and elected extent
+
+The prepared volumetric read retains Cage ZERO, candidate ONE, mouth center, local crossing and a .212132034 u mouth-center section measure. The initial reading has empty confirmation, no operative Tail and no stock debit. The ON-ON closure reader retains the Road interval and its opposed HERE and Projectioning TOWARD HERE intervals. It leaves the Standing pose, support and receipt unset. An elected extent needs the existing signed Road and Pocketing election bound to the same Bearing, Table and Camera–Monitor registration. The scope preserves FROM DOWN UNDER FROM HERE, FROM HERE UP UPON the Table, UP FROM UPON the Table FROM HERE, the extent FROM OUT OF the Table FROM HERE and Projectioning TOWARD HERE as distinct relations. [Volumetric Reservationing][reservation] · [Road interval and entry guard][closure]
+
+The eight unequal ROOMING Bearings were recovered from the existing source and its retention test, together with the four earlier prospective carrier conflicts. The selected incidence registration for those Bearings is still due. The TWO HERE and TWO THERE, existing Crossing and XT succession, and SIXTEEN scope carry. A still requires the signed Ray/Light intersection and elected WIDTH after the finite issuing section. B’s own forward and reverse bearing and apparatus require its independently bound receiver. The B chart above is the inverse check on A’s prepared landmarks. [Earlier eight-Bearing survey][eight] · [Weightless COB Return](../gobbs-reciprocal-at-rest/weightless-cob-return.md)
+
+The focused Elixir suite passed 11 tests. The retained Bearing suite passed three JavaScript tests. The signed comparisons above exercised forward/reverse incidence and the unearned source refusal locally. The ordinary renderer and cross-session refusal carry from the published prior Camera candidate. [Evidence](source-verification.json) · [Hallway Return](../returns/gobbs-camera-monitor-incidence-source.json) · [Invariants Return](../../../architecture/constitutional-invariants/rounds/gobbs-camera-monitor-incidence-source/return.json)
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e341c3feeb6d79ed9b649d01adf3135512369e3c/docs/correspondencing/conjoint-camera-monitor-incidence-sacral-three-seventh-reservationing-three-pack-2026-12-17.md
+[body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex#L191
+[projection]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex
+[upper]: ../gobbs-yt-issuing-monitor-camera/closeout.md
+[seventh]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex
+[upstanding]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex#L30
+[doll]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex#L33
+[conjoint]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/conjoint_regard.ex#L60
+[ordinary]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex#L120
+[reservation]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex#L253
+[closure]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex
+[eight]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c2b6a11f74138dbf0ce066cc25b078969bc31a7/docs/architecture/inspectioning/machine-atlas/third/geometry.md
