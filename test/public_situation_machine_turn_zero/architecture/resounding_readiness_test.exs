@@ -75,6 +75,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.cloth.fitted_support == nil
     assert_in_delta reading.cloth.seat_pan_margin, -0.15, 1.0e-9
     assert reading.continuity == nil
+    assert reading.pending_unbuttoning =~ "RE-SOUNDING affords"
     assert reading.twist.degrees == 180
     assert reading.twist.receiving_axis == nil
     assert reading.centered_receiver.gauge == nil

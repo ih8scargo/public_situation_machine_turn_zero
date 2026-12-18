@@ -85,7 +85,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
         signed_intermediate_handoff: nil,
         supported_cup: nil
       },
-      pending_unbuttoning: "Retain the separate existing Buttoning office"
+      pending_unbuttoning:
+        "RE-SOUNDING affords this presentation. Buttoning keeps its existing election."
     }
   end
 

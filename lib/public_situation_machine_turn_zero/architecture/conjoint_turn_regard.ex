@@ -19,6 +19,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
     only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @gauges Enum.map(~w(FOUR SIX EIGHT), &CubicalConstruction.gauge/1)
+  @weather_source "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv"
+  @weather_shapes [
+    {"stable_wobble", "Stable Wobble", 2, "Diagnostic baseline with light movement"},
+    {"wobble_wobble", "Wobble-Wobble", 3, "Alternating movement brought into regard"},
+    {"directional_escalation", "Directional Escalation", 4,
+     "One side increasingly outweighs the other"},
+    {"repair_rebalancing", "Repair Rebalancing", 5, "Corrective support or adjustment"},
+    {"regulated_wobble", "Regulated Wobble", 6,
+     "Balanced XT and YT sustain output in the historical register"}
+  ]
 
   def read(cards, chart, workshop, catalogue) do
     fixed = AtRestTableGauge.gauge()
@@ -43,8 +53,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
         required:
           "Signed bridge-to-purchase correspondence, two mounted Arc endpoints and their pivot and support through the same SEVENTH."
       },
+      weather_shapes: weather_shapes(),
       succession: succession(cards, chart)
     }
+  end
+
+  defp weather_shapes do
+    Enum.map(@weather_shapes, fn {id, label, line, context} ->
+      %{id: id, label: label, source: @weather_source <> "#L#{line}", context: context}
+    end)
   end
 
   defp projectioning_reference(workshop, catalogue, chart) do

@@ -275,6 +275,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
           chart,
           measure(:chord, locality.near_corner.extent),
           "Finite plane comparison"
+        ),
+        row(
+          "near-toward-center",
+          "NEAR corner TOWARD center",
+          :comparison,
+          locality.near_corner.source,
+          locality.near_corner.toward_center.points,
+          chart,
+          measure(:chord, locality.near_corner.toward_center.extent),
+          "Signed P₁ TOWARD C · separate directed return comparison"
         )
       ]
   end

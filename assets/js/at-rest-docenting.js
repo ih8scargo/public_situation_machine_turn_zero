@@ -367,7 +367,9 @@ export class AtRestDocenting {
           reading.incoming.file && `Consented incoming Horn · ${reading.incoming.file}`,
           `PITTONING BAR · What-FOR upon What-FOUR · ${bar.extents.letter_extents} Letter addresses and ${bar.extents.bar_extents} Bar extents · middle ${bar.middle.glyph}${bar.middle.index} · pivot ${coordinate(bar.pivot)} · mounted measure YELLOW.`,
           `Valve → Collar → Sail Cloth · ${cloth.disposition} · four source purchases${regards ? " at " + regards.sailclothSource : ""}. Supported Cup receives only with the signed Cloth, opened Horn and receiver.`,
-          `${twist.own_ship} · ${twist.degrees}° appointed · ${twist.reciprocal} · ${twist.direction}.`,
+          `Seat Pan control · signed closure margin ${cloth.seat_pan_margin.toFixed(2)}.`,
+          `${twist.own_ship} · ${twist.degrees}° appointed material roll · ${twist.reciprocal} · ${twist.direction}. ` +
+            (twist.applied ? "Roll recorded." : "Native mounting and signed handoff held."),
           `Horn through the Steering Column · ${column.source} · mount YELLOW.`,
           `${fitment.comparison} · ${fitment.stock.join(" × ")}. Lower THREE occupied ${fitment.lower_three_occupied.toFixed(2)}. ` +
             `32-sided Table clearance +${fitment.table_margin.toFixed(9)} · Horn interference ${(-fitment.horn_margin).toFixed(9)}. ${fitment.source}`,

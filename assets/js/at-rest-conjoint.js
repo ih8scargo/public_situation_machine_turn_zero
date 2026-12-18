@@ -1285,7 +1285,8 @@ export class AtRestConjoint {
     })
     const {xt_to_xt: transverse, xt_to_yt: stand, yt_to_xt: wall, diagonals, tunneling, toward_table: table, turn} = reading.sixth_to
     const passage = reading.caging_passage
-    const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession} = reading.turn_regard
+    const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession,
+      weather_shapes: weatherShapes} = reading.turn_regard
     const regardPlane = reading.placed_inscriptions.table_regarding
     const tableMotion = regardPlane.road_in_table_basis
     const {reference_bar: bar, coiling} = reading.placed_inscriptions
@@ -1342,6 +1343,24 @@ export class AtRestConjoint {
       row.append(heading, " · ", value)
       return row
     })
+    const gaugeRow = sixthRows.find(row => row.dataset.sixthReference === gauge.office)
+    if (gaugeRow && weatherShapes?.length) {
+      const context = document.createElement("details")
+      const title = document.createElement("summary")
+      title.textContent = "Historical Weather Shapes"
+      const sources = document.createElement("ul")
+      for (const shape of weatherShapes) {
+        const row = document.createElement("li")
+        row.dataset.weatherShape = shape.id
+        const source = document.createElement("a")
+        source.href = shape.source
+        source.textContent = shape.label
+        row.append(source, " · ", shape.context)
+        sources.append(row)
+      }
+      context.append(title, sources)
+      gaugeRow.append(context)
+    }
     const heldRows = reading.held.map(({office, required}) => {
       const row = document.createElement("li")
       const title = document.createElement("strong")

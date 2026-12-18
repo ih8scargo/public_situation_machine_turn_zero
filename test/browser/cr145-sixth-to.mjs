@@ -75,6 +75,21 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       return {center: center.toArray(), yaw, elevation, range, zoom}
     })
     const {sixth: A, conjoint: conjointA, inscriptions: inscriptionsA} = await read()
+    const historic = ["stable_wobble","wobble_wobble","directional_escalation","repair_rebalancing","regulated_wobble"]
+    assert.deepEqual(conjointA.weather_shapes.map(shape => shape.id),historic)
+    conjointA.weather_shapes.forEach((shape,i) => {
+      assert.match(shape.source,new RegExp("situation_families[.]csv#L" + (i + 2) + "$"))
+      assert.equal(Object.hasOwn(shape,"current"),false)
+    })
+    const weather = panel.getByText("Historical Weather Shapes",{exact:true}).locator("..")
+    await open(weather)
+    assert.deepEqual(await weather.locator("[data-weather-shape]").evaluateAll(rows => rows.map(row=>row.dataset.weatherShape)),historic)
+    assert.equal(await weather.locator("button").count(),0)
+    const nearA = inscriptionsA.there_here.near_corner
+    close(nearA.toward_center.extent,Math.hypot(.2,.35))
+    nearA.toward_center.points[0].forEach((v,i)=>close(v,nearA.points[1][i]))
+    assert.equal(nearA.toward_center.mounted,null)
+
     const caging = await hook.evaluate(element =>
       window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.caging_passage)
     assert.equal(caging.stand, "Separate straight Doll Upstanding Stand")
@@ -107,6 +122,9 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     await act(control("B"))
     await panel.and(page.locator('[data-chart="B"]')).waitFor()
     const {sixth: B, conjoint: conjointB, inscriptions: inscriptionsB} = await read()
+    assert.deepEqual(conjointA.weather_shapes,conjointB.weather_shapes)
+    reciprocal(nearA.toward_center.points,inscriptionsB.there_here.near_corner.toward_center.points)
+
     assert.equal(A.chart, "A")
     assert.equal(B.chart, "B")
     for (const reading of [A, B]) {

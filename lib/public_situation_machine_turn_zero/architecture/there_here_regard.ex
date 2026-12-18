@@ -39,6 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
     near = faces.near
     [lower, right, _, upper] = near.corners
     corner = add(add(lower, unit(sub(right, lower))), unit(sub(upper, lower)))
+    near_center = center(near.corners)
     fifth = fifth(cards)
 
     points =
@@ -95,7 +96,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
       near_corner: %{
         source: near.source,
         points: signed([lower, corner], chart),
-        extent: norm(sub(corner, lower))
+        extent: norm(sub(corner, lower)),
+        toward_center: %{
+          points: signed([corner, near_center], chart),
+          extent: norm(sub(near_center, corner)),
+          mounted: nil
+        }
       },
       eye: ray(eye, chart),
       light: ray(light, chart),
