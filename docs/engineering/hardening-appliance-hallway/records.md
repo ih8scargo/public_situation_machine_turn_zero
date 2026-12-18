@@ -648,3 +648,7 @@ The Human appoints the signed outside-Floor reading as favorable FOR PRETENDING.
 ### Bill Green XXIV · Independent receiving frame and finite support
 
 The Return verifies B’s independent saved frame and exact connected Hailing Return. The signed Atlas separates the elected Opening from the parallel-axis trial inlet and records both the clear ALONGSIDE and colliding WITHIN controls. Actual load-bearing support and material passage remain held. [Return](bill-xxii-janusite-atlas/bill-xxiv-independent-receiving.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#independent-receiving) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-independent-receiving/return.json)
+
+### Bill Green XXIV · Load-bearing receiving face and common forward Light
+
+The signed Atlas records the elected /01 Door preimage in saved TWO, the disjoint shared line and the separately positive aimed comparisons. It also distinguishes the surveyed lower edge, the zero-area common interface and the separated trial collar. Favorable PRETEND Pocketings OVER ACROSS stand. [Return](bill-xxii-janusite-atlas/bill-xxiv-receiving-face-light.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#receiving-face-light) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-receiving-face-light/return.json)
