@@ -1,0 +1,237 @@
+{
+  "entry": {
+    "commit": "9148b4cbb5fff9bf930efd1061101e7f9c0d3954",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-placed-inscriptionings-exact/entry.json"
+  },
+  "candidate": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-placed-inscriptionings-exact/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/placed-inscriptionings-independent.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "c32ae5c6399ff3ec63b6d5a680b993ac34aac5e7",
+    "profile": "Earline documentary record. Peer exact 27–26–25 executable 73a13018f5702e15f93447452d16ea090801e980, sealed at 3980751e27590f3706551d75cad7d0e3f84522f9."
+  },
+  "register": {
+    "commit": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Four ordered corner legs and signed native reciprocal Transverse Circuit retained in exact baseline. Placed labels require the later candidate."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "The fixed SIX, independent A04 radius and Wall measured shortfall preserve source and unit. Actual Wall, Head and linchpin placement held."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact ordinary Road phase, separate owner source and informational Return retained."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Straight Stand, separate Caging and guide retained. Actual emitting endpoint and Voicing-to-Caging fit held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Separate owner-local authorized source records and both Arc reference histories retained."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Conditional midpoint comparison retains the finite edge and unchanged rays. Actual mounted Head, transform and closure remain held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Reference geometry stable across prepared/recorded TURN and both signed views. Ordinary DOM inventory locates headings separately from geometrical objects."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Prepared/recorded phase controls and signed inverse preserve particular SEVENTH. Mounted native YT TOWARD XT √2 and related operative joints remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify exact artifact, index, gate and issue."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact seal parity, 44 focused Elixir and 13 JS tests. Independently measured Gallery Wall midpoint and finite ray tests.",
+      "evidence": {
+        "commit": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/placed-inscriptionings-independent.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Audited all eight requested offices against exact baseline source and visible ordinary headings; replayed native circuit both directions and signed midpoint inverse.",
+      "evidence": {
+        "commit": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/placed-inscriptionings-independent.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Pointer, portrait touch and landscape keyboard NINTH and Harbor Return passed; wide keyboard sign-in and separate saved Harbor Return. Geometry-attached-label finding is bounded to the exact instrumented ordinary view.",
+      "evidence": {
+        "commit": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/placed-inscriptionings-independent.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved prior finite adverse and angle/extent distinctions, independent owner custody, authentic acquisition hold and exact historical references.",
+      "evidence": {
+        "commit": "452e264c8f1ddfae96f1b696d5a75f5ea178e6e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/placed-inscriptionings-independent.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Retain the existing Diagonal A ascending and B descending signed historical identities, the straight SIXTH references, inherited J06 and actual mounted COB holds. Require a signed NINTH chart witness before making orientation claims for that viewpoint.",
+    "Preserve separate Caging and Stand, two authored Toe stitches and separate overhead guide, both Arc offices, owner-local Screens, legitimate NIL and signed J06 adverse."
+  ]
+}
