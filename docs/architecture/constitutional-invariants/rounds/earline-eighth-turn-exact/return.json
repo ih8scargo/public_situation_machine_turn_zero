@@ -1,0 +1,237 @@
+{
+  "entry": {
+    "commit": "03899b65bf95412c2424f065477a48fe76e4e15b",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-eighth-turn-exact/entry.json"
+  },
+  "candidate": "1b1c95b2056d788a6916c510a5284366903d87ab",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-eighth-turn-exact/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/eighth-turn-independent.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "a5e47dcfff07daf8392d532daba3dff10f43b64e",
+    "profile": "Earline documentary record. Peer exact straight SIXTH executable 511ce69fb62dee1665f1de521726d928a1e11e98, sealed at 9ef38224b8ac047b23c4378e1bfe275e4c9fef51."
+  },
+  "register": {
+    "commit": "1b1c95b2056d788a6916c510a5284366903d87ab",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Both signed views retained the FOUR sequence and prepared/recorded source references with exact Return."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Existing centered SIX and appointed dual Wall offices retained. Mounted endpoints, rail and receiving remain held."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Ordinary acquired record retained exact surface_open and ordered signed SEVENTH; cross-owner receipt did not advance B."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Two ordered Toe IDs per authored letter and exact three adjacent boundary points recovered. Upper guide remains a separate Workshop office; mounted stitching and Caging passage held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Shared prepared Arc conditioning retains distinct native owner, Arc and source identities."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Same computational COB address preserves independent positive Road histories; zero-length closing segment still refuses. Actual mounted COB ONE remains held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Straight Sixth, A ascending and B descending, dual Wall face offices and shared NINTH/corner center verified in prepared and acquired connected read."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Independent ordered J06 signed depths and optical adverse preserve the candidate eighth-turn comparison. Loaded owner-local actual SEVENTH and the two signed mounted Arc PINNINGs remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify exact artifact, index, gate and issue."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact seal parity, 55 Elixir checks including the independent Toe fixture, and 13 focused JavaScript checks passed.",
+      "evidence": {
+        "commit": "1b1c95b2056d788a6916c510a5284366903d87ab",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/eighth-turn-independent.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recomputed signed J06 all-four intersections, both rays, inverse/chart round trip and two residual allocations. Retained source bounds and separate authorized B own-File TURN.",
+      "evidence": {
+        "commit": "1b1c95b2056d788a6916c510a5284366903d87ab",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/eighth-turn-independent.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Prepared and acquired straight SIXTH and the ordinary informational Harbor passed pointer, portrait touch and landscape keyboard. The Return records the corrected prepared fixture and wide sign-in retry. Fresh keyboard Return and withdrawal left both owner TURNs unchanged.",
+      "evidence": {
+        "commit": "1b1c95b2056d788a6916c510a5284366903d87ab",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/eighth-turn-independent.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Kept straight SIXTH and diagonal identities, tested exact sign and phase limits, and protected independent authorizations, prior J06 adverse and centered SIX.",
+      "evidence": {
+        "commit": "1b1c95b2056d788a6916c510a5284366903d87ab",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/eighth-turn-independent.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Retain the existing Diagonal A ascending and B descending signed historical identities, the straight SIXTH references, inherited J06 and actual mounted COB holds. Require a signed NINTH chart witness before making orientation claims for that viewpoint.",
+    "Preserve separate Caging and Stand, two authored Toe stitches and separate overhead guide, both Arc offices, owner-local Screens, legitimate NIL and signed J06 adverse."
+  ]
+}
