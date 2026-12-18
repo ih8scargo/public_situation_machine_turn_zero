@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="1231.2pt" viewBox="0 0 950.4 1231.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="2060pt" viewBox="0 0 950.4 2060" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -2934,4 +2934,78 @@ L 689.370728 969.743158
    <rect x="535.109143" y="950.299564" width="372.522857" height="213.184436"/>
   </clipPath>
  </defs>
+
+<rect x="0" y="1231.2" width="950.4" height="828.8" fill="#f5f6ed"/>
+<text x="32" y="1278" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="23" font-weight="bold">E₃ Through the Glass Pair · ordered Door Purchase</text>
+<text x="32" y="1301" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal">Signed source views · historical optics, present native stock, and the prepared ROOMING/01 sequence</text>
+<rect x="32" y="1325" width="434" height="237" rx="9" fill="#fbfcf6" stroke="#cedbd3"/>
+<rect x="484" y="1325" width="434" height="237" rx="9" fill="#fbfcf6" stroke="#cedbd3"/>
+<rect x="32" y="1580" width="434" height="240" rx="9" fill="#fbfcf6" stroke="#cedbd3"/>
+<rect x="484" y="1580" width="434" height="240" rx="9" fill="#fbfcf6" stroke="#cedbd3"/>
+<rect x="32" y="1840" width="886" height="191" rx="9" fill="#fbfcf6" stroke="#cedbd3"/>
+<text x="49" y="1352" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">One E₃ Letter span · X/Z source plan</text>
+<polyline points="133.517,1478.827 163.409,1472.249 193.049,1465.291 222.421,1457.957 251.513,1450.249 280.311,1442.173 308.800,1433.731 336.968,1424.928 364.800,1415.768" fill="none" stroke="#246258" stroke-width="1.5"/>
+<circle cx="133.517" cy="1478.827" r="3.2" fill="#246258"/>
+<circle cx="364.800" cy="1415.768" r="3.2" fill="#246258"/>
+<polyline points="364.800,1415.768 428.589,1394.773" fill="none" stroke="#7d4a67" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="59" y="1506" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">E₃ starts</text>
+<text x="344" y="1415" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">E₃ / P₄ join</text>
+<text x="52" y="1529" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Shared tangent (.866025404, 0, .5) · source addresses .08 → .12</text>
+<text x="52" y="1547" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Sampled E₃ span .279247142 u · mounted Glass transform held</text>
+<text x="501" y="1352" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">Archived Living Eye · Z/X finite section</text>
+<polyline points="717.000,1483.000 717.000,1433.000" fill="none" stroke="#246258" stroke-width="1.5"/>
+<circle cx="717.000" cy="1458.000" r="3.2" fill="#246258"/>
+<text x="723.0" y="1438" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">NEAR</text>
+<polyline points="835.300,1499.250 835.300,1416.750" fill="none" stroke="#246258" stroke-width="1.5"/>
+<circle cx="835.300" cy="1458.000" r="3.2" fill="#246258"/>
+<text x="841.3" y="1438" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">FAR</text>
+<circle cx="535.000" cy="1458.000" r="3.2" fill="#246258"/>
+<text x="503" y="1480" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Eye</text>
+<polyline points="535.000,1458.000 776.150,1458.000" fill="none" stroke="#78877c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="776.150" cy="1458.000" r="3.2" fill="#78877c"/>
+<polyline points="535.000,1458.000 871.700,1458.000" fill="none" stroke="#78877c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="871.700" cy="1458.000" r="3.2" fill="#78877c"/>
+<polyline points="535.000,1458.000 776.150,1416.750" fill="none" stroke="#a34e24" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="776.150" cy="1416.750" r="3.2" fill="#a34e24"/>
+<polyline points="535.000,1458.000 498.600,1458.000" fill="none" stroke="#a34e24" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="498.600" cy="1458.000" r="3.2" fill="#a34e24"/>
+<text x="610" y="1479" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Intervening .65 u</text>
+<text x="501" y="1529" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Center test t = .754716981 / 1.245283019 · target lies between</text>
+<text x="501" y="1547" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Translated ray misses near · reverse-direction ray refuses</text>
+<text x="49" y="1609" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">Present Glass E zero · A plan X/Z</text>
+<polyline points="89.300,1687.756 290.900,1687.756" fill="none" stroke="#a34e24" stroke-width="1.5"/>
+<polyline points="348.346,1618.690 324.410,1632.853 324.410,1632.853 348.346,1618.690 348.346,1618.690" fill="none" stroke="#246258" stroke-width="1.5"/>
+<polyline points="190.100,1688.305 336.378,1625.771" fill="none" stroke="#7d4a67" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="190.742" cy="1688.031" r="3.2" fill="#a34e24"/>
+<circle cx="336.378" cy="1625.771" r="3.2" fill="#246258"/>
+<polyline points="202.700,1688.305 328.399,1630.492" fill="none" stroke="#7d4a67" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="203.297" cy="1688.031" r="3.2" fill="#a34e24"/>
+<circle cx="328.399" cy="1630.492" r="3.2" fill="#246258"/>
+<polyline points="215.300,1688.305 320.420,1635.214" fill="none" stroke="#7d4a67" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="215.844" cy="1688.031" r="3.2" fill="#a34e24"/>
+<circle cx="320.420" cy="1635.214" r="3.2" fill="#a34e24"/>
+<text x="72" y="1714" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Glass stock at launch</text>
+<text x="301" y="1656" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Finite .30×.20</text>
+<text x="52" y="1754" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Center and interior receive in computation; both hit finite Glass stock.</text>
+<text x="52" y="1774" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Outside comparator UV (1.166667, .5). Native mark samples thickness.</text>
+<text x="52" y="1795" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">E zero A (3, 2.4, −1.025) · B expression (6, 3.995, −2)</text>
+<text x="501" y="1609" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">ROOMING/01 · particular Purchase Angle</text>
+<circle cx="576.693" cy="1745.785" r="3.2" fill="#78877c"/>
+<text x="537" y="1755" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Door threshold</text>
+<polyline points="722.400,1699.000 794.589,1658.754" fill="none" stroke="#7d4a67" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="722.400,1699.000 836.400,1699.000" fill="none" stroke="#246258" stroke-width="1.5"/>
+<circle cx="722.400" cy="1699.000" r="3.2" fill="#246258"/>
+<circle cx="836.400" cy="1699.000" r="3.2" fill="#246258"/>
+<circle cx="794.589" cy="1658.754" r="3.2" fill="#246258"/>
+<text x="691" y="1692" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">FROM</text>
+<text x="844" y="1692" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">+X</text>
+<text x="716" y="1654" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Preceding transverse</text>
+<text x="501" y="1780" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">−50.710593137° about +Y in A / −Z in B</text>
+<text x="501" y="1797" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="9" font-weight="normal">Native fixture TURN 3 → 4 opening → 5 confirmation</text>
+<text x="53" y="1870" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">Door-specific condition · own TURN and mounted receiver remain distinct</text>
+<text x="53" y="1900" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">ROOMING/01: exact Pocketing and guarded Purchase. Through Fit NIL; no actual passage receipt.</text>
+<text x="53" y="1921" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">ROOMING/02–08: each refused the ROOMING/01 Pocketing at election for lack of its inherited address.</text>
+<text x="53" y="1943" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Archive: the historical Stringing Key fit has .016 u side guides and .001 u floor. +.02 Z yields overlap .00004144 u³.</text>
+<text x="53" y="1964" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Signed Eye/Light and actual peer Camera positions, field and first hit remain on the owner plots above and in the packet.</text>
+<text x="53" y="1986" fill="#183b37" font-family="DejaVu Sans,sans-serif" font-size="10" font-weight="normal">Retain original NEAR, Key, wrong audience and J06 refusals. Independent mounted Glass, E Screen and Tail remain held.</text>
 </svg>
