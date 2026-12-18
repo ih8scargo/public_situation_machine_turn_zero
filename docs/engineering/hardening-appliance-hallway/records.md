@@ -592,3 +592,5 @@ The ordinary NINTH places the signed Glass E zero and the front and back centers
 ### Gobbs · rotating ROUNDABOUT Gallery and OAG for Human Interpretationing
 
 The hand-delivered addendum inherits the sealed E₃ and ordered Purchasing read. The invariant Traversaling Seat, registered Door-specific figures and OAG’s service to Human Interpretationing enter the supplemental round. [Receiving Return](gobbs-roundabout-gallery/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-roundabout-gallery-receiving/return.json)
+
+The ordinary Gallery Regard compares the one Seat-axis rotation through all eight surveyed Doors and returns exactly. The signed native Purchase and foreign-address refusal remain scoped. The ordinary OAG supplies historical comparisons for Human Interpretationing. The moving carrier and the own-Door Pocketing sources for ROOMING/02–08 require their inherited registration. [Gallery Return](gobbs-roundabout-gallery/README.md) · [Verification](gobbs-roundabout-gallery/verification.json) · [Hallway Return](returns/gobbs-roundabout-gallery.json)
