@@ -510,3 +510,7 @@ The lawful elected RE-STEP now supplies Needle relinquishment from its signed Ca
 ### Gobbs · Reciprocal BEARINGING ARCHWAYS Receiving
 
 The individually delivered PRINT carries the latest independently verified Workshop-first executable and appoints both canonical Archway directions, one near aperture per owner, NINTH Regarding, projected TWO and actual SEVENTH. The Table-half relation and independent B course retain their distinct signed fitments. [Receiving Return](gobbs-reciprocal-archways/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-archways-receiving/return.json)
+
+### Gobbs · Reciprocal BEARINGING ARCHWAYS native Interim Return
+
+The ordinary reads carry the canonical first and other Archways, one signed near aperture and its independent Eye and Light, projected TWO through NINTH and the two signed 1.5 u Table halves. The separate owner-local synthetic B RE-STEP passed. The alternate opening, mounted Crossing, centered axis and SIX, folded FIFTH, elected station, physical Bar measure and selected FT/TF passage retain their exact qualifications. AT REST YELLOW. [Interim Return](gobbs-reciprocal-archways/README.md) · [Verification](gobbs-reciprocal-archways/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-archways/return.json)

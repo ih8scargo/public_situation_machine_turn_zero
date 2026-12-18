@@ -1,0 +1,2521 @@
+{
+  "candidate": "aee5d97ee8a4917f098ad2a93e7d58b611a5805c",
+  "published_predecessor": "1502a1c3eba44a66b3bdd9338542da51bfef8086",
+  "entry_profile": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "local": {
+    "precommit": "PSM_TEST_DATABASE=psm_gobbs_weighting_test mix precommit --timeout 180000 --max-cases 4",
+    "tests": 698,
+    "failures": 0,
+    "inherited_skips": 1,
+    "protected_eighteenth": "passed",
+    "assets_build": "passed",
+    "browser_script_syntax": "passed",
+    "browser_driver_recovery": "Used a migrated existing test database, supplied the separate and fresh browser profiles, and updated the stale Gauge expectation to include the Road Point and signed in at the wider window before using the landscape keyboard viewport. The final exact ordinary runs rechecked the signed state and Return."
+  },
+  "workshop": {
+    "archways": {
+      "outgoing": {
+        "relation": "OVER ACROSS FROM HERE TOWARD THERE",
+        "direction": "YT TOWARD YT TOWARD HERE",
+        "inscription": "THIS ONE OTHER BEARINGING ARCHWAY"
+      },
+      "incoming": {
+        "relation": "HERE OVER ACROSS HERE",
+        "direction": "XT TOWARD YT TOWARD OVER ACROSS THERE",
+        "inscription": "THIS ONE BEARINGING ARCHWAY"
+      }
+    },
+    "near_aperture": {
+      "width": 1.5999999999999996,
+      "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+      "height": 1.2999999999999998,
+      "corners": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          3.05,
+          -1.034
+        ],
+        [
+          2.2,
+          3.05,
+          -1.034
+        ]
+      ],
+      "hits": {
+        "light": {
+          "signed": 0.9080294011088863,
+          "parameter": -0.03744372149016233,
+          "point": [
+            3.0120208152801715,
+            3.6400763226939614,
+            -1.034
+          ],
+          "inside": false,
+          "uv": [
+            0.5075130095501073,
+            1.45390486361074
+          ]
+        },
+        "eye": {
+          "signed": 1,
+          "parameter": 1.966,
+          "point": [
+            3,
+            1.63,
+            -1.034
+          ],
+          "inside": false,
+          "uv": [
+            0.5,
+            -0.0923076923076924
+          ]
+        }
+      },
+      "native_depth": -1.034,
+      "signed_ray_span": null
+    },
+    "ninth_clearance": {
+      "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "faces": [
+        [
+          [
+            2.94,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            4.28,
+            -1
+          ],
+          [
+            2.94,
+            4.28,
+            -1
+          ]
+        ],
+        [
+          [
+            2.94,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            4.28,
+            -0.88
+          ],
+          [
+            2.94,
+            4.28,
+            -0.88
+          ]
+        ]
+      ]
+    },
+    "projected_two": {
+      "source": "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
+      "seam": [
+        [
+          1,
+          2.4,
+          -1
+        ],
+        [
+          5,
+          2.4,
+          -1
+        ]
+      ]
+    },
+    "reciprocal_near": {
+      "width": 1.5999999999999996,
+      "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+      "height": 1.2999999999999998,
+      "corners": [
+        [
+          5.2,
+          3.9859999999999998,
+          -1.35
+        ],
+        [
+          6.8,
+          3.9859999999999998,
+          -1.35
+        ],
+        [
+          6.8,
+          3.9859999999999998,
+          -2.65
+        ],
+        [
+          5.2,
+          3.9859999999999998,
+          -2.65
+        ]
+      ],
+      "hits": {
+        "light": {
+          "signed": 0.9080294011088865,
+          "parameter": -0.03744372149016207,
+          "point": [
+            6.012020815280171,
+            3.9859999999999998,
+            -3.2400763226939615
+          ],
+          "inside": false,
+          "uv": [
+            0.5075130095501069,
+            1.45390486361074
+          ]
+        },
+        "eye": {
+          "signed": 1,
+          "parameter": 1.9660000000000002,
+          "point": [
+            6,
+            3.9859999999999998,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            0.5,
+            -0.0923076923076924
+          ]
+        }
+      },
+      "native_depth": -1.034,
+      "signed_ray_span": null
+    },
+    "reciprocal_ninth_clearance": {
+      "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "faces": [
+        [
+          [
+            5.9399999999999995,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.02,
+            -3.8800000000000003
+          ]
+        ],
+        [
+          [
+            5.9399999999999995,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.14,
+            -3.8800000000000003
+          ]
+        ]
+      ]
+    },
+    "reciprocal_projected_two": [
+      [
+        4,
+        4.02,
+        -2
+      ],
+      [
+        8,
+        4.02,
+        -2
+      ]
+    ],
+    "doors": [
+      {
+        "id": "ROOMING/01",
+        "table": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 2,
+        "prospective_finite_receiver": true
+      },
+      {
+        "id": "ROOMING/02",
+        "table": [
+          1.480484634122634,
+          1.025,
+          -0.33603456263259623
+        ],
+        "bearing": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/03",
+        "table": [
+          -0.06248861483570689,
+          1.025,
+          -2.675449899160662
+        ],
+        "bearing": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/04",
+        "table": [
+          1.1129181310567142,
+          1.025,
+          -5.4207221153639455
+        ],
+        "bearing": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/05",
+        "table": [
+          3.8502485791445116,
+          1.025,
+          -5.9720416838879675
+        ],
+        "bearing": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/06",
+        "table": [
+          5.613721405799577,
+          1.025,
+          -4.604786564968698
+        ],
+        "bearing": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/07",
+        "table": [
+          6.05885208006253,
+          1.025,
+          -2.774932427980235
+        ],
+        "bearing": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      },
+      {
+        "id": "ROOMING/08",
+        "table": [
+          5.390253923717347,
+          1.025,
+          -1.0785856211109275
+        ],
+        "bearing": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ],
+        "table_source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pocket_count": 0,
+        "prospective_finite_receiver": false
+      }
+    ],
+    "prepared_b_in_reference": {
+      "degrees": 50.71059313749963,
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "extent": 1.5000000000000002,
+      "delta": [
+        1.1609359488049815,
+        0,
+        0.9498566853858943
+      ],
+      "b_here_in_a": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "bearing_one_signed": 50.71059313749963,
+      "b_chart_inverse": 0,
+      "fixed_post_base": [
+        3,
+        0,
+        -3
+      ]
+    },
+    "gauge_reference": [
+      [
+        3.22,
+        1.73,
+        -3.49
+      ],
+      [
+        3,
+        1.63,
+        -3
+      ]
+    ],
+    "prior": {
+      "signed_forward_control": 0.4,
+      "o_one_shaft": 0.35,
+      "o_one_shortfall": 0.633457,
+      "o_one_edge_margin": -2.873398,
+      "prepared_fifth_signed_parameter": -0.4237499973050392,
+      "acquired_fifth_signed_parameter": -0.420463067,
+      "n18_bounds": [
+        0.68,
+        0.72
+      ],
+      "m19_bounds": [
+        0.72,
+        0.76
+      ],
+      "bar_sections": 26,
+      "letter_sections": 25
+    }
+  },
+  "ordinary_wall": [
+    {
+      "layout": "pointer",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "optics": {
+        "door": "ROOMING/01",
+        "literal_near": {
+          "width": 1.5999999999999996,
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              3.05,
+              -1.034
+            ],
+            [
+              2.2,
+              3.05,
+              -1.034
+            ]
+          ],
+          "height": 1.2999999999999998,
+          "hits": {
+            "light": {
+              "signed": 0.9080294011088863,
+              "parameter": -0.03744372149016233,
+              "point": [
+                3.0120208152801715,
+                3.6400763226939614,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5075130095501073,
+                1.45390486361074
+              ]
+            },
+            "eye": {
+              "signed": 1,
+              "parameter": 1.966,
+              "point": [
+                3,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            }
+          },
+          "native_depth": -1.034,
+          "signed_ray_span": null
+        },
+        "readings": {
+          "eye": {
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "direction": [
+              0,
+              0,
+              1
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 1,
+              "forward": false,
+              "t": 2,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "rear": {
+              "signed": 1,
+              "forward": false,
+              "t": 2.12,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "through_ninth_clearance": false
+          },
+          "light": {
+            "origin": [
+              3,
+              3.63,
+              -1
+            ],
+            "direction": [
+              -0.3210368735204261,
+              -0.2691058017993422,
+              0.9080294011088863
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0,
+              "departure": true,
+              "inside": true,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ]
+            },
+            "rear": {
+              "signed": 0.9080294011088863,
+              "forward": true,
+              "t": 0.13215431114174925,
+              "departure": false,
+              "inside": true,
+              "uv": [
+                0.01033740772282792,
+                0.07356284883643203
+              ]
+            },
+            "through_ninth_clearance": false
+          }
+        }
+      },
+      "also_in_b_chart": true,
+      "table": {
+        "width": 3,
+        "source": "composition.json#/things/table",
+        "here": [
+          [
+            2.2507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "center": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "inverse_residual": 0,
+        "over_across": [
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "here_extent": 1.5,
+        "over_across_extent": 1.5
+      },
+      "wall": {
+        "width": 4,
+        "pivot": {
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -1
+          ],
+          "degrees": 0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "seam": [
+            [
+              1,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              5,
+              1.0999999999999999,
+              -1
+            ]
+          ],
+          "road_bearing": 0
+        },
+        "bounds": [
+          [
+            1,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            1,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "neutralHit": {
+          "signed": 1.0942571187249763,
+          "status": "outside_face",
+          "address": 1.6583712007893097,
+          "segment": 0,
+          "parameter": 0.9596860707086176,
+          "point": [
+            5.444444444444444,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            1.111111111111111,
+            1.1325
+          ]
+        },
+        "savedTwo": {
+          "signed": 1.7280350850198274,
+          "status": "inside",
+          "address": 1.7280350850198267,
+          "segment": 0,
+          "parameter": 0.9999999999999999,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ]
+        },
+        "through_along": null,
+        "localSquares": 4,
+        "inverseResidual": 0
+      },
+      "held": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "acquired_gauge": [
+        {
+          "direction": "forward",
+          "displacement": 0.00003125,
+          "turn": 1,
+          "phase": 0,
+          "stationArrival": null,
+          "exactReturn": true
+        },
+        {
+          "direction": "reverse",
+          "displacement": -0.000031250000000149214,
+          "turn": 1,
+          "phase": 0,
+          "stationArrival": null,
+          "exactReturn": true
+        }
+      ],
+      "finite_harbor": {
+        "common_forward_light": false,
+        "material_debit": null
+      },
+      "authorized_gallery_return": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "separate_ninth_and_issuing": {
+        "mounted_camera": null,
+        "same_occurrence_seventh": null,
+        "same_occurrence_issuing": null
+      }
+    },
+    {
+      "layout": "touch",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "optics": {
+        "door": "ROOMING/01",
+        "literal_near": {
+          "width": 1.5999999999999996,
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              3.05,
+              -1.034
+            ],
+            [
+              2.2,
+              3.05,
+              -1.034
+            ]
+          ],
+          "height": 1.2999999999999998,
+          "hits": {
+            "light": {
+              "signed": 0.9080294011088863,
+              "parameter": -0.03744372149016233,
+              "point": [
+                3.0120208152801715,
+                3.6400763226939614,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5075130095501073,
+                1.45390486361074
+              ]
+            },
+            "eye": {
+              "signed": 1,
+              "parameter": 1.966,
+              "point": [
+                3,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            }
+          },
+          "native_depth": -1.034,
+          "signed_ray_span": null
+        },
+        "readings": {
+          "eye": {
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "direction": [
+              0,
+              0,
+              1
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 1,
+              "forward": false,
+              "t": 2,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "rear": {
+              "signed": 1,
+              "forward": false,
+              "t": 2.12,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "through_ninth_clearance": false
+          },
+          "light": {
+            "origin": [
+              3,
+              3.63,
+              -1
+            ],
+            "direction": [
+              -0.3210368735204261,
+              -0.2691058017993422,
+              0.9080294011088863
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0,
+              "departure": true,
+              "inside": true,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ]
+            },
+            "rear": {
+              "signed": 0.9080294011088863,
+              "forward": true,
+              "t": 0.13215431114174925,
+              "departure": false,
+              "inside": true,
+              "uv": [
+                0.01033740772282792,
+                0.07356284883643203
+              ]
+            },
+            "through_ninth_clearance": false
+          }
+        }
+      },
+      "also_in_b_chart": true,
+      "table": {
+        "width": 3,
+        "source": "composition.json#/things/table",
+        "here": [
+          [
+            2.2507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "center": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "inverse_residual": 0,
+        "over_across": [
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "here_extent": 1.5,
+        "over_across_extent": 1.5
+      },
+      "wall": {
+        "width": 4,
+        "pivot": {
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -1
+          ],
+          "degrees": 0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "seam": [
+            [
+              1,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              5,
+              1.0999999999999999,
+              -1
+            ]
+          ],
+          "road_bearing": 0
+        },
+        "bounds": [
+          [
+            1,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            1,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "neutralHit": {
+          "signed": 1.0942571187249763,
+          "status": "outside_face",
+          "address": 1.6583712007893097,
+          "segment": 0,
+          "parameter": 0.9596860707086176,
+          "point": [
+            5.444444444444444,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            1.111111111111111,
+            1.1325
+          ]
+        },
+        "savedTwo": {
+          "signed": 1.7280350850198274,
+          "status": "inside",
+          "address": 1.7280350850198267,
+          "segment": 0,
+          "parameter": 0.9999999999999999,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ]
+        },
+        "through_along": null,
+        "localSquares": 4,
+        "inverseResidual": 0
+      },
+      "held": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "acquired_gauge": null,
+      "finite_harbor": {
+        "common_forward_light": false,
+        "material_debit": null
+      },
+      "authorized_gallery_return": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "separate_ninth_and_issuing": {
+        "mounted_camera": null,
+        "same_occurrence_seventh": null,
+        "same_occurrence_issuing": null
+      }
+    },
+    {
+      "layout": "keyboard",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "optics": {
+        "door": "ROOMING/01",
+        "literal_near": {
+          "width": 1.5999999999999996,
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              3.05,
+              -1.034
+            ],
+            [
+              2.2,
+              3.05,
+              -1.034
+            ]
+          ],
+          "height": 1.2999999999999998,
+          "hits": {
+            "light": {
+              "signed": 0.9080294011088863,
+              "parameter": -0.03744372149016233,
+              "point": [
+                3.0120208152801715,
+                3.6400763226939614,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5075130095501073,
+                1.45390486361074
+              ]
+            },
+            "eye": {
+              "signed": 1,
+              "parameter": 1.966,
+              "point": [
+                3,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            }
+          },
+          "native_depth": -1.034,
+          "signed_ray_span": null
+        },
+        "readings": {
+          "eye": {
+            "origin": [
+              3,
+              1.63,
+              -3
+            ],
+            "direction": [
+              0,
+              0,
+              1
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 1,
+              "forward": false,
+              "t": 2,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "rear": {
+              "signed": 1,
+              "forward": false,
+              "t": 2.12,
+              "departure": false,
+              "inside": false,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ]
+            },
+            "through_ninth_clearance": false
+          },
+          "light": {
+            "origin": [
+              3,
+              3.63,
+              -1
+            ],
+            "direction": [
+              -0.3210368735204261,
+              -0.2691058017993422,
+              0.9080294011088863
+            ],
+            "inverse_residual": 0,
+            "front": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0,
+              "departure": true,
+              "inside": true,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ]
+            },
+            "rear": {
+              "signed": 0.9080294011088863,
+              "forward": true,
+              "t": 0.13215431114174925,
+              "departure": false,
+              "inside": true,
+              "uv": [
+                0.01033740772282792,
+                0.07356284883643203
+              ]
+            },
+            "through_ninth_clearance": false
+          }
+        }
+      },
+      "also_in_b_chart": true,
+      "table": {
+        "width": 3,
+        "source": "composition.json#/things/table",
+        "here": [
+          [
+            2.2507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "center": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "inverse_residual": 0,
+        "over_across": [
+          [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "here_extent": 1.5,
+        "over_across_extent": 1.5
+      },
+      "wall": {
+        "width": 4,
+        "pivot": {
+          "pivot": [
+            3,
+            1.0999999999999999,
+            -1
+          ],
+          "degrees": 0,
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "seam": [
+            [
+              1,
+              1.0999999999999999,
+              -1
+            ],
+            [
+              5,
+              1.0999999999999999,
+              -1
+            ]
+          ],
+          "road_bearing": 0
+        },
+        "bounds": [
+          [
+            1,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            -2.9000000000000004,
+            -1
+          ],
+          [
+            5,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            1,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "neutralHit": {
+          "signed": 1.0942571187249763,
+          "status": "outside_face",
+          "address": 1.6583712007893097,
+          "segment": 0,
+          "parameter": 0.9596860707086176,
+          "point": [
+            5.444444444444444,
+            1.63,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            1.111111111111111,
+            1.1325
+          ]
+        },
+        "savedTwo": {
+          "signed": 1.7280350850198274,
+          "status": "inside",
+          "address": 1.7280350850198267,
+          "segment": 0,
+          "parameter": 0.9999999999999999,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ]
+        },
+        "through_along": null,
+        "localSquares": 4,
+        "inverseResidual": 0
+      },
+      "held": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "acquired_gauge": null,
+      "finite_harbor": {
+        "common_forward_light": false,
+        "material_debit": null
+      },
+      "authorized_gallery_return": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "separate_ninth_and_issuing": {
+        "mounted_camera": null,
+        "same_occurrence_seventh": null,
+        "same_occurrence_issuing": null
+      }
+    }
+  ],
+  "ordinary_ft_tf": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "return_and_withdraw": true,
+      "phases": {
+        "acquisition": {
+          "turn": null,
+          "standing": "held",
+          "tail_pinning": null
+        },
+        "readiness": {
+          "receiver": "independent prepared TWO",
+          "turn": 0,
+          "office": "Traversaling Furnishing",
+          "reseating": "unelected"
+        },
+        "furnished": {
+          "turn": 1,
+          "office": "Furnishing Traversaling",
+          "hailing": "received"
+        }
+      },
+      "finite": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "order": {
+        "order": [
+          "A.Eye",
+          "A.Light",
+          "B.Light",
+          "B.Eye"
+        ],
+        "same_forward_address": false
+      },
+      "perpendicular": 0.01742359336475996,
+      "eyes": {
+        "A": {
+          "chart": "A",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            3,
+            0,
+            -3
+          ],
+          "table_pivot": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.3210368735204261,
+                -0.2691058017993422,
+                0.9080294011088863
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        },
+        "B": {
+          "chart": "B",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "table_pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        }
+      },
+      "offered_inverse_max": {
+        "forward_residual": 3.972054645195637e-15,
+        "reverse_residual": 3.580361673049448e-15
+      },
+      "decline_and_replace": true,
+      "received_then_returned": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "return_and_withdraw": true,
+      "phases": {
+        "acquisition": {
+          "turn": null,
+          "standing": "held",
+          "tail_pinning": null
+        },
+        "readiness": {
+          "receiver": "independent prepared TWO",
+          "turn": 0,
+          "office": "Traversaling Furnishing",
+          "reseating": "unelected"
+        },
+        "furnished": {
+          "turn": 1,
+          "office": "Furnishing Traversaling",
+          "hailing": "received"
+        }
+      },
+      "finite": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "order": {
+        "order": [
+          "A.Eye",
+          "A.Light",
+          "B.Light",
+          "B.Eye"
+        ],
+        "same_forward_address": false
+      },
+      "perpendicular": 0.01742359336475996,
+      "eyes": {
+        "A": {
+          "chart": "A",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            3,
+            0,
+            -3
+          ],
+          "table_pivot": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.3210368735204261,
+                -0.2691058017993422,
+                0.9080294011088863
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        },
+        "B": {
+          "chart": "B",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "table_pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        }
+      },
+      "offered_inverse_max": {
+        "forward_residual": 3.972054645195637e-15,
+        "reverse_residual": 3.580361673049448e-15
+      },
+      "decline_and_replace": true,
+      "received_then_returned": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "return_and_withdraw": true,
+      "phases": {
+        "acquisition": {
+          "turn": null,
+          "standing": "held",
+          "tail_pinning": null
+        },
+        "readiness": {
+          "receiver": "independent prepared TWO",
+          "turn": 0,
+          "office": "Traversaling Furnishing",
+          "reseating": "unelected"
+        },
+        "furnished": {
+          "turn": 1,
+          "office": "Furnishing Traversaling",
+          "hailing": "received"
+        }
+      },
+      "finite": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "order": {
+        "order": [
+          "A.Eye",
+          "A.Light",
+          "B.Light",
+          "B.Eye"
+        ],
+        "same_forward_address": false
+      },
+      "perpendicular": 0.01742359336475996,
+      "eyes": {
+        "A": {
+          "chart": "A",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            3,
+            0,
+            -3
+          ],
+          "table_pivot": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.3210368735204261,
+                -0.2691058017993422,
+                0.9080294011088863
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        },
+        "B": {
+          "chart": "B",
+          "door": "ROOMING/01",
+          "fixed_groundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "table_pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "literal_near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "hits": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "native_depth": -1.034,
+            "signed_ray_span": null
+          },
+          "readings": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "inverse_residual": 0,
+              "front": {
+                "signed": 1,
+                "forward": false,
+                "t": 2,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "rear": {
+                "signed": 1,
+                "forward": false,
+                "t": 2.12,
+                "departure": false,
+                "inside": false,
+                "uv": [
+                  0.03529411764705886,
+                  -2.5810810810810803
+                ]
+              },
+              "through_ninth_clearance": false
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "front": {
+                "signed": 0.9080294011088863,
+                "forward": false,
+                "t": 0,
+                "departure": true,
+                "inside": true,
+                "uv": [
+                  0.03529411764705886,
+                  0.12162162162162139
+                ]
+              },
+              "rear": {
+                "signed": 0.9080294011088863,
+                "forward": true,
+                "t": 0.13215431114174925,
+                "departure": false,
+                "inside": true,
+                "uv": [
+                  0.01033740772282792,
+                  0.07356284883643203
+                ]
+              },
+              "through_ninth_clearance": false
+            }
+          }
+        }
+      },
+      "offered_inverse_max": {
+        "forward_residual": 3.972054645195637e-15,
+        "reverse_residual": 3.580361673049448e-15
+      },
+      "decline_and_replace": true,
+      "received_then_returned": true
+    }
+  ],
+  "independent_own_file_b": {
+    "b_turns": [
+      0,
+      1
+    ],
+    "a_turn": 1,
+    "independent_file": true,
+    "a_unchanged": true,
+    "prior_hailing_rejected_after_change": true,
+    "wrong_face_refused": true,
+    "duplicate_sweep_refused": true,
+    "needle_relinquishment": {
+      "occasion": 9,
+      "operation": "surface_open",
+      "reference": "eighteenth:configuration/here/0",
+      "source": {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    }
+  },
+  "recovered_peer_returns": {
+    "same_janusite": "8cea37940953eb4b36655fef31ba35818da00f02",
+    "bill_receiving": "5a772c79b1b4cedf57ee3eadfdb39fd13769d4ad",
+    "earline_predecessor_replay": "52d04be5368fd6854092e90084764344b6219269",
+    "earline_receiving": "15203d5df28556cfddf0318b23dafa3a61e5773b",
+    "exact_candidate_independent_replay": "due"
+  },
+  "standing": {
+    "at_rest": "yellow",
+    "human_furnishing": "suspended"
+  }
+}
