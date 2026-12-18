@@ -477,3 +477,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · RE-ANNEALING · Independent Interim Return](earline-re-annealing-source-sounding.md)
 - [Earline · RE-ANNEALING · Verified Return for the first native Sounding round](earline-re-annealing-native-witness.md)
 - [Earline · Wider Aperture · Receiving and First Independent Return](earline-wider-aperture-ninth.md)
+- [Earline · Finite Window, THERE First and Second Witness · Receiving and First Independent Return](earline-finite-window-second-witness.md)
