@@ -534,3 +534,7 @@ The ordinary read recovers the filed J06 Road and receiving Screen apart from th
 ### Gobbs · SIXTH TO and SEVENTH Resolutioning Receiving
 
 The individual delivery carries the exact J06 seal and appoints two SIXTH standing references and their separate TOWARD course. The native source and occurrence-level fits enter Constructioning. AT REST YELLOW. [Receiving Return](gobbs-sixth-to/receiving.md) · [Invariants Receiving seal](../../architecture/constitutional-invariants/rounds/gobbs-sixth-to-receiving/return.json)
+
+### Gobbs · SIXTH reference and recorded SEVENTH Interim Return
+
+The ordinary NINTH read carries YT TO XT, the Wall’s two appointed faces, and the scoped native signed comparisons. The appointed Wall fit is held. The authentic TURN and separately elected half-interpolation recover ordered TOWARD, carried SEVENTH and the distinct positive material extents at one COB address. The later straight-reference correction governs the held XT TO YT native placement. AT REST YELLOW. [Interim Return](gobbs-sixth-to/README.md) · [Signed evidence](gobbs-sixth-to/verification.json) · [Hallway Return](returns/gobbs-sixth-to.json) · [Invariants seal](../../architecture/constitutional-invariants/rounds/gobbs-sixth-to/return.json)
