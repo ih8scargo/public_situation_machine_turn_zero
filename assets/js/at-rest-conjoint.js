@@ -25,6 +25,7 @@ export class AtRestConjoint {
     this.inscriptionsOverlay.setAttribute("aria-hidden", "true")
     if (!this.inscriptionsOverlay.isConnected) appliance.aperture.append(this.inscriptionsOverlay)
     this.inscriptionLabels = []
+    this.cameraProbe = new Raycaster()
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     this.facingStatus = panel.querySelector("[data-conjoint-facing]")
@@ -1132,6 +1133,7 @@ export class AtRestConjoint {
   }
 
   placeInscriptionLabels() {
+    this.readThereHereCamera()
     if (!this.inscriptionLabels.length) return
     const {camera} = this.appliance
     const {clientWidth: width, clientHeight: height} = this.inscriptionsOverlay
@@ -1173,6 +1175,56 @@ export class AtRestConjoint {
       leader.style.width = `${Math.hypot(dx, dy)}px`
       leader.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`
     }
+  }
+
+  readThereHereCamera() {
+    if (!this.thereHereCamera?.isConnected || !this.panel.open) return
+    const {camera, opaqueParts} = this.appliance
+    const {camera_chart: chart, points, eye} = this.thereHereLocality
+    const position = camera.position
+    const toward = camera.getWorldDirection(new Vector3())
+    const available = {
+      vertical: camera.getEffectiveFOV(),
+      horizontal: Math.atan(Math.tan(camera.getEffectiveFOV() * Math.PI / 360) * camera.aspect) * 360 / Math.PI,
+      near: camera.near, far: camera.far
+    }
+
+    const coordinate = (value, origin) => {
+      const result = new Vector3(...origin)
+      chart.basis.forEach((axis, index) => result.addScaledVector(new Vector3(...axis), value.getComponent(index)))
+      return result.toArray()
+    }
+    const stock = opaqueParts.filter(part => !part.isLineSegments2 && part.visible && part.parent.visible)
+    const obstruction = (direction, distance) => {
+      this.cameraProbe.set(position, direction)
+      this.cameraProbe.near = camera.near
+      this.cameraProbe.far = distance
+      const hit = this.cameraProbe.intersectObjects(stock, false)[0]
+      return hit ? {source: hit.object.userData.id, distance: hit.distance} : null
+    }
+    const read = points.map(({id, native}) => {
+      const point = new Vector3(...native)
+      const ndc = point.clone().project(camera)
+      const projected = Math.max(Math.abs(ndc.x), Math.abs(ndc.y), Math.abs(ndc.z)) < 1
+      const ray = point.sub(position)
+      const blocked = projected ? obstruction(ray.clone().normalize(), ray.length() - 1e-6) : null
+      return {id, projected, visible: projected && !blocked, obstruction: blocked}
+    })
+    const report = {
+      chart: this.chart,
+      position: coordinate(position, chart.origin),
+      direction: coordinate(toward, [0, 0, 0]),
+      field: available,
+      first_obstruction: obstruction(toward, camera.far),
+      points: read,
+      situated_eye: eye
+    }
+    const site = values => values.map(value => value.toFixed(6)).join(", ")
+    this.thereHereCamera.dataset.reading = JSON.stringify(report)
+    this.thereHereCamera.textContent = `Camera View ${this.chart} · [${site(report.position)}] → [${site(report.direction)}] · ` +
+      `${available.horizontal.toFixed(1)}° × ${available.vertical.toFixed(1)}° · ` +
+      `${read.filter(point => point.visible).length} visible registered points · ` +
+      `${report.first_obstruction ? "first axial obstruction " + report.first_obstruction.source : "axial path clear in available scene"}`
   }
 
   draw(reading) {
@@ -1329,7 +1381,14 @@ export class AtRestConjoint {
       description.textContent = locality
       return [term, description]
     }))
-    this.offices.replaceChildren(...officeRows, ...sixthRows, ...placedRows)
+    this.thereHereLocality = reading.placed_inscriptions.there_here
+    this.thereHereCamera = document.createElement("li")
+    this.thereHereCamera.dataset.thereHereCamera = ""
+    const opening = this.thereHereLocality.opening
+    const relation = document.createElement("li")
+    relation.dataset.thereHereOpening = ""
+    relation.textContent = `THE PUBLIC · ${opening.developed.toFixed(6)} u · ${opening.offices.join(" · ")} · mounted E held`
+    this.offices.replaceChildren(...officeRows, ...sixthRows, this.thereHereCamera, relation, ...placedRows)
     this.held.replaceChildren(...heldRows)
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [

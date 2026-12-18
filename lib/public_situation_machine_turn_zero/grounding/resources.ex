@@ -98,6 +98,23 @@ defmodule PublicSituationMachineTurnZero.Grounding.Resources do
 
   def read(_foreign, _turn), do: {:error, :source}
 
+  @doc "An exact registered File that can be checked against an explicitly chosen local copy."
+  def ordinary_file(%{"id" => id, "folder" => folder} = file)
+      when id in ~w(garden-notes garden-log work-instructions work-ledger) do
+    expected = identity(id)
+
+    if Map.take(file, Map.keys(expected)) == expected do
+      %{
+        id: id,
+        name: Path.basename(expected["source"]),
+        revision: expected["revision"],
+        folder: folder
+      }
+    end
+  end
+
+  def ordinary_file(_), do: nil
+
   defp identity(id) do
     {scope, kind, label, source, bytes, _} = descriptor(id)
 

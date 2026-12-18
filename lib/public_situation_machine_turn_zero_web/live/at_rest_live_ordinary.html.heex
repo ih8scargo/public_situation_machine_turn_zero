@@ -916,11 +916,18 @@
                 <button id="at-rest-groundward-return" type="button">Return</button>
               </header>
               <p id="at-rest-groundward-origin"></p>
+              <p id="at-rest-groundward-opening"></p>
               <ul id="at-rest-groundward-entries"></ul>
               <div id="at-rest-groundward-file" hidden>
                 <h3 id="at-rest-groundward-title" tabindex="-1"></h3>
                 <p id="at-rest-groundward-source"></p>
                 <pre id="at-rest-groundward-preview"></pre>
+                <section id="at-rest-groundward-local" aria-label="Local Folder and File" hidden>
+                  <button id="at-rest-groundward-local-folder" type="button">Choose local folder</button>
+                  <button id="at-rest-groundward-local-file" type="button" disabled>Check local file</button>
+                  <button id="at-rest-groundward-local-clear" type="button" hidden>Forget local folder</button>
+                  <p id="at-rest-groundward-local-status" role="status"></p>
+                </section>
                 <p :if={@two_zero_localities} id="at-rest-groundward-pointer" hidden></p>
                 <button id="at-rest-groundward-use" type="button" hidden>Use File for Stringing</button>
                 <details id="at-rest-groundward-filing" hidden>

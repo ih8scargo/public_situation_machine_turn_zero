@@ -85,8 +85,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
       near: aperture(near, here, eye, target),
       physical_monitor_stock: face_center(visible.seams && visible.seams.monitor_stock_near),
       projected_four: face_center(visible.seams && visible.seams.projected_four),
+      upper_seam:
+        if(visible.seams,
+          do: %{
+            source: visible.seams.projected_two.source,
+            center: mean(visible.seams.projected_two.seam)
+          }
+        ),
       gallery: gallery(chart),
-      rays: visible.rays
+      rays: visible.rays,
+      own_archways: (visible.seams && visible.seams.archways) || []
     }
   end
 

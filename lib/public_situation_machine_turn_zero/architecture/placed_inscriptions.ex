@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     SameMaterialSource,
     SensoryRegarding,
     TheatreMotor,
+    ThereHereRegard,
     TransverseCircuit,
     TwoArrows
   }
@@ -49,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     caging = RibbonSection.head(crossing.origin, nil)
     nozzle = Enum.find(TransverseCircuit.ordinary(chart, "forward").legs, &(&1.id == "nozzle"))
     elected_lantern = lanterning(cards, chart, contract)
+    locality = ThereHereRegard.read(cards, chart)
     prepared_head = TwoArrows.head(%{}, nil)["precedingPinning"]
     prepared_tail = ProjectioningManifold.prospective_tail(nil)
 
@@ -184,7 +186,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
           material(cards, contract, chart) ++
           List.wrap(elected_lantern && elected_lantern.inscription) ++
           own_screen_row(bow, chart),
-      comparisons: comparison,
+      comparisons: comparison ++ there_here_rows(locality, chart),
+      there_here: locality,
       bow_string: bow,
       reference_bar: ConjointReferenceBar.proposal(),
       coiling: ConjointReferenceBar.coiling(chart),
@@ -244,6 +247,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   end
 
   defp own_screen_row(_, _), do: []
+
+  defp there_here_rows(locality, chart) do
+    points =
+      Enum.map(locality.points, fn mark ->
+        row(mark.id, mark.label, :comparison, mark.source, [mark.point], chart, nil, mark.phase)
+      end)
+
+    points ++
+      [
+        row(
+          "seam-up-two",
+          "Projected FOUR → upper SEAM · TWO",
+          :comparison,
+          locality.two.source,
+          locality.two.up,
+          chart,
+          measure(:chord, locality.two.extent),
+          "Signed UP and reciprocal DOWN"
+        ),
+        row(
+          "near-unit-corner",
+          "Literal NEAR · unit-corner √2",
+          :comparison,
+          locality.near_corner.source,
+          locality.near_corner.points,
+          chart,
+          measure(:chord, locality.near_corner.extent),
+          "Finite plane comparison"
+        )
+      ]
+  end
 
   defp bow_rows(%{triangle: triangle, bow_string: bow, screen: screen}, chart) do
     angle = if(abs(triangle.normalized_dot) < 1.0e-9, do: "90°", else: "Held angle")

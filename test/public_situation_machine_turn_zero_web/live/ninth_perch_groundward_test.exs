@@ -148,6 +148,13 @@ defmodule PublicSituationMachineTurnZeroWeb.NinthPerchGroundwardTest do
                  %{
                    reading: %{
                      step: issued,
+                     local_file: %{
+                       id: "garden-notes",
+                       name: "garden-notes.txt",
+                       folder: "garden",
+                       revision: ^revision
+                     },
+                     opening: %{offices: ["T THERE", "H HERE", "E ENGAGINGMENTING"], mounted: nil},
                      file: %{
                        "scope" => "personal",
                        "source" => "priv/grounding/garden-notes.txt",

@@ -1012,7 +1012,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             step: Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false),
             path: path,
             folder: folder,
-            file: resource
+            file: resource,
+            local_file:
+              PublicSituationMachineTurnZero.Grounding.Resources.ordinary_file(resource),
+            opening: PublicSituationMachineTurnZero.Architecture.ThereHereRegard.opening()
           }
 
           reply = %{reading: next}

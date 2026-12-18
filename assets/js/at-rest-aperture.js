@@ -1,3 +1,4 @@
+import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {AtRestDocenting} from "./at-rest-docenting"
 import {AtRestConjoint} from "./at-rest-conjoint"
@@ -285,6 +286,16 @@ class Aperture {
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
+    this.groundwardLocal = new GroundwardLocalFile(window, ({status, bound, available, supported, busy}) => {
+      this.element("groundward-local").hidden = !available
+      this.element("groundward-local-folder").disabled = !supported || busy
+      this.element("groundward-local-file").disabled = !bound || busy
+      this.element("groundward-local-clear").hidden = !bound
+      this.element("groundward-local-status").textContent = status
+    })
+    this.listen(this.element("groundward-local-folder"), "click", () => this.groundwardLocal.choose())
+    this.listen(this.element("groundward-local-file"), "click", () => this.groundwardLocal.check())
+    this.listen(this.element("groundward-local-clear"), "click", () => this.groundwardLocal.clear())
     this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
     this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
     this.listen(this.element("groundward-use"), "click", () => this.readGroundward("use-for-stringing"))
@@ -505,6 +516,7 @@ class Aperture {
       this.groundwardBrowse = crypto.randomUUID()
     }
     const request = this.groundwardRequest = {}
+    if (action === "file" || action === "folder") this.groundwardLocal.show(null)
     const panel = this.element("groundward")
     const status = this.element("groundward-status")
     panel.setAttribute("aria-busy", "true")
@@ -518,6 +530,7 @@ class Aperture {
       if (reply.context) this.acceptReply({context: reply.context})
       if (reply.refusal) {
         if (!this.groundward) this.closeGroundward()
+        else this.groundwardLocal.show(this.groundward)
         const output = panel.hidden ? this.element("pick-status") : status
         output.textContent = reply.refusal
         return
@@ -550,8 +563,12 @@ class Aperture {
 
   renderGroundward(holding) {
     const {folder, file} = this.groundward
+    this.groundwardLocal.show(this.groundward)
     this.element("groundward-folder").textContent = folder.label
     this.element("groundward-origin").textContent = `FROM ${holding.label}`
+    const opening = this.groundward.opening
+    this.element("groundward-opening").textContent = opening ?
+      `THE PUBLIC · ${opening.developed.toFixed(6)} u · ${opening.offices.join(" · ")} · mounted E held` : ""
     const entries = this.element("groundward-entries")
     entries.replaceChildren()
     const children = folder.children.filter(child =>
@@ -585,6 +602,7 @@ class Aperture {
 
   closeGroundward(restore = true) {
     const prior = this.groundwardPrior
+    this.groundwardLocal.show(null)
     this.groundwardRequest = this.groundward = this.groundwardPrior = this.groundwardBrowse = null
     const panel = this.element("groundward")
     panel.hidden = true
@@ -594,6 +612,7 @@ class Aperture {
     this.element("groundward-preview").textContent = ""
     this.element("groundward-title").textContent = ""
     this.element("groundward-origin").textContent = ""
+    this.element("groundward-opening").textContent = ""
     this.element("groundward-folder").textContent = "Groundward Folder"
     this.element("groundward-status").textContent = ""
     const opener = this.element("groundward-open")
