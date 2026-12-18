@@ -454,3 +454,7 @@ The incoming Gobbs received the predecessor’s verified Machine Piece closeout 
 ### Gobbs · Weighting and Ear/Cupping
 
 The first native read carries the invariant Weighting and signed prepared Regarding into the ordinary Bar, and the prepared Cup and retained Cupping into the guarded owner’s Horn. Actual load, acquired OAG, qualified RE-SOUNDING and operative Tone/Bell remain held. [Interim Native Return](gobbs-weighting-cupping/return.md) · [Verification](gobbs-weighting-cupping/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-weighting-cupping-native/return.json)
+
+### Gobbs · Weighting closeout and Reciprocal AT REST Receiving
+
+The Weighting/Cupping closeout and individual delivery of the successor THREE-PACK stand at the inherited executable. [Verification closeout](gobbs-weighting-cupping/closeout.md) · [Reciprocal Receiving Return](gobbs-reciprocal-at-rest/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-weighting-closeout-and-reciprocal-receiving/return.json)

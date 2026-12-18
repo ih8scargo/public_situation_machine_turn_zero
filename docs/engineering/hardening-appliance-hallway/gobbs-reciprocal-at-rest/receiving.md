@@ -1,0 +1,13 @@
+# Gobbs · Reciprocal AT REST and Workshop RE-TREADING · Receiving Return
+
+The Constitutioning Human individually delivered the new conjoint THREE-PACK to Gobbs. Gobbs takes up Section FOUR under the standing native Constructioning remit on `codex/gobbs-atlas-native-fitment`. The Weighting/Cupping closeout carries the application witnessed at `1b1ee4549bb2ab34714c105a6679a25014b564d6`, including held operative load and consequent offices. The live governing source was recovered at `c771624ef150c2a0fb4b294bb47cfad6bd41ba64` and the second Lanterning at `0b28c6ee7f58b1400c0f9b153fa56947c4486288`. [Human hand-delivered source][commissioning] · [Gobbs closeout](../gobbs-weighting-cupping/closeout.md) · [Live instructions][rules] · [Current Standing][standing]
+
+The first assigned joint is the signed finite Cushion/Needle–Collar comparison at the existing SECOND XT occurrence. Recover the existing finite lines and source-local Cushion stock, preserve the original /02 receiving scope, and retain the smallest missing loaded operand. The active Fitmenting authority supports bounded isolated Constructioning and verification. Actual counterpart B needs its own Holding, File, body and receipt evidence. Its independent Standing remains held with the previously open joins. Bill XXII's Atlas and Earline's predecessor closeout carry in their own scopes. Bill Green XXIII's future decision rows enter through his separate remit. [Fitmenting authority][authority] · [Existing signed Cushion comparison][cr89]
+
+**AT REST YELLOW. Human Furnishing suspended.** The first successor candidate requires its own Engineering Entry and preflight. Consequential advancement, integration and release remain held. [Receiving Invariants](../../../architecture/constitutional-invariants/rounds/gobbs-weighting-closeout-and-reciprocal-receiving/return.json)
+
+[commissioning]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/84d6a6e0d20d6f2ef15900b204d8218adc4c7470/docs/correspondencing/conjoint-bill-xxiii-reciprocal-at-rest-workshop-atlas-three-pack-2026-12-17.md#four--gobbs--native-constructioning
+[rules]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/AGENTS.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0b28c6ee7f58b1400c0f9b153fa56947c4486288/docs/engineering/hardening-appliance-hallway/current-standing.md
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3139a57d7fb2c8dc515a17e4caffca5251b5becf/docs/correspondencing/gobbs-mounted-joint-fitmenting-authority-addendum-2026-12-13.md
+[cr89]: ../gobbs-cr089/README.md#one-at-rest-relationing-and-the-four-wedge
