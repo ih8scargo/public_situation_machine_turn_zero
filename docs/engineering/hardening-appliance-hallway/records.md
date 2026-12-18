@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Miss FOR PRETENDING, Table OAG and Lanterning
 
-[Receiving Return](earline-cob-roundabout/miss-for-pretending-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-miss-for-pretending-receiving/return.json). Concurrent source Inspectioning continues on exact `73a13018`. PRETENDING and measured finite refusal keep their own scope. AT REST YELLOW.
+[Receiving Return](earline-cob-roundabout/miss-for-pretending-receiving.md) · [Independent interim](earline-cob-roundabout/miss-for-pretending-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-miss-for-pretending-exact/return.json). Exact `73a13018` retained non-acquiring PRETEND with exact Return and separate signed Table/machine measures. The same-text File substitution kept the Stationing rule current in the native comparison while UN-BUTTONING refused. Actual mounted OAG, Arc PINNINGs and finite J06 qualification remain held. AT REST YELLOW.
 
 ### Earline · Placed Inscriptionings, FOUR TO/TOWARD and SIX linchpin
 
