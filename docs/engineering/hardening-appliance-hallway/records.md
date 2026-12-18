@@ -654,3 +654,7 @@ The surveyed face-centered comparison reproduces both prepared Pocketing centers
 ### Gobbs · Outside the surveyed ROOMING Floor FOR PRETENDING
 
 The corrective Human appointment identifies the measured noncontainment as favorable for PRETEND. Both native /01 center prospects, READYING-MENTING and exact reciprocal Return passed. Finite address and wrong-Door refusals carry, and material receiving retains its separate lock, support, authority and receipt qualification. **AT REST YELLOW. Human Furnishing suspended.** [Corrective Return](gobbs-pretend-outside-floor/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-pretend-outside-floor-first-reading/return.json)
+
+### Gobbs · Seven Door-local Pocketings · Interim Receiving
+
+Gobbs receives the continuation of /02–/08 and the appointed outside-Floor PRETEND. The exact source boundary between elected Gallery Regarding and lawful material receiving is recovered for the next native round. [Interim Return](gobbs-seven-door-pocketing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-pocketing-interim/return.json)
