@@ -622,3 +622,7 @@ Gobbs receives the continuing native Constructioning Office at the sealed Wharf/
 ### Gobbs · RE-ANNEALING First Reading
 
 Gobbs receives RECEDING and rising Relationings and Finding FROM Looking. The first source Reading traces RE-REFERENCE, gated RE-STEP and bounded Cupping, and records the DLC provenance still due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-re-annealing/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-re-annealing-first-reading/return.json)
+
+### Gobbs · Wider aperture First Reading
+
+Gobbs receives Standing FROM and FOR Regarding FROM UP UPON NINTH. Source readback reproduces signed cancellation and preserves the nonzero chord, native Gallery and SEVENTH paths, and distinct Stringing and Chaining accounts. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-wider-aperture/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-wider-aperture-first-reading/return.json)
