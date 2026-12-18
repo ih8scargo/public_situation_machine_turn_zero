@@ -518,10 +518,12 @@ try {
     acquiredGauge = []
     for (const direction of ["forward", "reverse"]) {
       await press(gauge.locator(`[data-architecture="furnishing-treadmill"][data-value="${direction}"]`))
-      const label = `Acquired TURN 1 · realized ${direction === "forward" ? "+" : "-"}0.00003125 u · Gauge station arrival held`
+      const label = `Acquired TURN 1 · realized ${direction === "forward" ? "+" : "-"}0.00003125 u · Road Point`
       await status.getByText(label, {exact: false}).waitFor()
+      assert.match(await status.textContent(), /Gauge station arrival held/)
       const result = await issuerHook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.furnishing.treadmillReading)
       assert.equal(result.station_arrival, null)
+      assert.equal(result.road_point.on_segment, true)
       assert.equal(result.source.turn, 1)
       near(result.realized.displacement, direction === "forward" ? 0.00003125 : -0.00003125)
       await press(gauge.locator('[data-architecture="furnishing-treadmill"][data-value="return"]'))
