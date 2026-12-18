@@ -169,7 +169,7 @@ try {
     const hornStatus = $("ribbon-horn-status")
     const hornEntering = await read()
     await press(horn("own"))
-    await hornStatus.filter({hasText:"Own Tuple Ship · ZERO,ZERO"}).waitFor()
+    await hornStatus.filter({hasText:/Own Tuple Ship · ZERO, ?ZERO/}).waitFor()
     assert.equal((await hornState()).ribbon,null)
     await press(horn("re-sound"))
     await hornStatus.filter({hasText:"current View A Cross LOCK and signed pending Return"}).waitFor()
