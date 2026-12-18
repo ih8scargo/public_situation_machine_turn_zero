@@ -189,7 +189,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
   def operate(_state, %{"action" => "entry"}),
     do:
       {:error,
-       "Successor entry remains held. The appointed Machine Piece needs a signed, loaded Needle–Collar–receiver relation in this File, TERM and TURN, with installed Screen and forward Ray/Light WIDTH."}
+       "Successor entry remains held. The appointed Machine Piece needs the two phase-specific Cushion footprints and the signed finite Needle–Collar contact in this File, TERM and TURN. Projectioning requires its installed Screen and forward Ray/Light WIDTH."}
 
   def operate(%{reclasp: true}, %{"action" => action})
       when action in ["hold", "shift", "reclasp"],

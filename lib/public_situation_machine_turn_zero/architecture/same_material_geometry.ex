@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
     ClaspedSections,
     CollarRegistration,
     Computatorium,
+    FirstXtLineage,
     NeedleMixingRegarding,
     NinthPerch,
     ProjectioningManifold,
@@ -59,6 +60,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
       bar: Map.take(n.bar, [:source, :seated, :signed_axis, :held, :free, :mounted_joint]),
       tongue_miss: n.cushion.plan_separation,
       phases: fit.support_phases,
+      cushion_phases: FirstXtLineage.cushion_phases(cards),
       central_needle: %{
         center_appointment: "THE NEEDLE STANDS THROUGH THE CENTER",
         trial_spans:

@@ -101,6 +101,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.FirstXtLineage do
     end
   end
 
+  @doc "Read the ordered owner-local Cushion occasions from the signed inaugural history."
+  def cushion_phases(cards) do
+    with %{"holding" => holding, "evidence" => %{"door" => door}}
+         when is_binary(holding) <- cards["inaugural_coming_aboard"],
+         %{"seatOccasion" => first, "confirmation" => confirmed} = origin <-
+           issuing_origin(cards, holding) do
+      %{
+        first_puffing: %{occasion: first, relation: "FROM WITHIN", fitted_footprint: nil},
+        second_xt: rooming_selection(cards, door, first, confirmed, origin)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp rooming_selection(cards, door, first, confirmed, origin) do
+    selection =
+      Enum.find(cards["events"], fn
+        %{"operation" => action, "occasion" => i} when i > first and i < confirmed ->
+          action in ~w(inaugural_rooming inaugural_rooming_close)
+
+        _ ->
+          false
+      end)
+
+    with %{"operation" => "inaugural_rooming", "occasion" => i, "reading" => %{"id" => ^door}} <-
+           selection,
+         ^selection <- event_at(cards, i) do
+      %{
+        occasion: i,
+        relation: "TOWARD ROOMING FROM HERE",
+        door: door,
+        confirmed_occasion: confirmed,
+        pocket: origin["pocket"],
+        address: origin["address"],
+        fitted_footprint: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
   defp signed_pocket?(%{"door" => door, "pocket" => pocket, "address" => address} = lock) do
     approach =
       ResponsiveApproach.restore(%{

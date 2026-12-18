@@ -101,7 +101,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     end
   end
 
-  @doc "Read invariant Weighting beside the elected signed placement. The fitted load is held."
+  @doc "Read PRETEND Weighting beside the elected signed placement."
   def weighting(%{side: side, contact: contact, subject: subject, station: station}) do
     medium = TraversalingPurchase.medium()
     point = &CardRelationings.point(&1, side)
@@ -109,6 +109,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     [collar_axis] = piece["fittings"]["collar"]
 
     %{
+      affordmenting: "PRETEND",
       reference: %{machine_piece: 3, cob: 1, conjoint: 4},
       regarding: %{
         source: medium["source"],
@@ -122,7 +123,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         subject: subject,
         conditioning: medium["standing"]
       },
-      operative: nil
+      oag_re_reference: nil
     }
   end
 

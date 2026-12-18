@@ -59,6 +59,11 @@ async function approach(profile, width, height, input) {
     assert.equal(read.chart,chart)
     assert.equal(read.acquired.turn,2)
     assert.equal(read.mount.mounted,null)
+    const phases = read.mount.cushion_phases
+    assert.ok(phases.first_puffing.occasion < phases.second_xt.occasion)
+    assert.ok(phases.second_xt.occasion < phases.second_xt.confirmed_occasion)
+    assert.equal(phases.first_puffing.fitted_footprint,null)
+    assert.equal(phases.second_xt.fitted_footprint,null)
     const needle = read.mount.central_needle
     assert.equal(needle.center_appointment,"THE NEEDLE STANDS THROUGH THE CENTER")
     assert.equal(needle.fitted_center,null)
@@ -111,6 +116,7 @@ async function approach(profile, width, height, input) {
         const note = await part("course-status").textContent()
         assert.match(note,/Cushion–Pan span 0\/2 Collar lines/)
         assert.match(note,/Needle through the center/)
+        assert.match(note,/FIRST PUFFING FROM WITHIN → SECOND XT TOWARD ROOMING FROM HERE/)
       }
       assert.equal(await button(action).isDisabled(),true)
     }
@@ -137,6 +143,7 @@ async function approach(profile, width, height, input) {
     evidence.push({width,height,input,chart,crossed,turn:course.binding.turn,
       separation:read.mount.collar.separation,nearest:course.terminal.sample_distance,
       comparativeNeedleHalves:needle.trial_spans.map(trial=>trial.half),
+      phases,
       preparedStock:[read.mount.collar.here,read.mount.collar.there].map(line=>({
         cushionParameter:line.prepared_stock.cushion.forward.parameter,
         panParameter:line.prepared_stock.pan_interface.forward.parameter,

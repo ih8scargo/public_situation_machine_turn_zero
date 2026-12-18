@@ -2922,9 +2922,9 @@ class Aperture {
       if (weighting) {
         const {machine_piece, cob, conjoint} = weighting.reference
         const {side, station, conditioning} = weighting.regarding
-        weightOutput.textContent = `Reference Weighting · Machine Piece ${machine_piece} · COB ${cob} · ` +
+        weightOutput.textContent = `${weighting.affordmenting} Weighting · Machine Piece ${machine_piece} · COB ${cob} · ` +
           `Conjoint ${conjoint}. Prepared Regarding · View ${side} · Bar station ${station} · ` +
-          `${conditioning.join(" · ")}. Operative load held.`
+          `${conditioning.join(" · ")}.`
       } else {
         weightOutput.textContent = ""
       }

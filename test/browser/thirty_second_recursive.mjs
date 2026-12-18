@@ -948,7 +948,7 @@ try {
         await fresh.locator('[data-architecture="on-on-step"][data-value="1"]:visible').press("Enter")
         const weight = fresh.locator("#at-rest-on-on-weighting")
         await weight.filter({hasText:"Machine Piece 3 · COB 1 · Conjoint 4"}).waitFor()
-        assert.match(await weight.textContent(),/View A.*Operative load held/)
+        assert.match(await weight.textContent(),/PRETEND Weighting.*View A/)
         await fresh.locator("#at-rest-on-on-reciprocal").press("Enter")
         await weight.filter({hasText:"View B"}).waitFor()
         await fresh.locator("#at-rest-on-on-return").press("Enter")

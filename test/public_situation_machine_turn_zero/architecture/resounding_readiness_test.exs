@@ -33,7 +33,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert there.regarding.subject == here.regarding.subject
     assert here.regarding.station == 1
     assert there.regarding.station == 5
-    assert here.operative == nil and there.operative == nil
+    assert here.affordmenting == "PRETEND" and there.affordmenting == "PRETEND"
+    assert here.oag_re_reference == nil and there.oag_re_reference == nil
+    refute Map.has_key?(here, :operative)
 
     assert {:ok, sound} =
              AtRestOnOn.comparison(%{"ratio" => 0.5, "eligible" => true}, %{hz: 440, level: 0.0})

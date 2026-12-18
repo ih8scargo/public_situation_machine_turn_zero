@@ -9,6 +9,7 @@ defmodule CR089Test do
     SameMaterialGeometry,
     CardMotor,
     FurnishingSurface,
+    FirstXtLineage,
     TheatreStanding
   }
 
@@ -251,6 +252,32 @@ defmodule CR089Test do
   test "independent Ray and Light, ordered support and directed Collar trials retain their own phases" do
     {seated, _, cards} = acquire()
     a = SameMaterialGeometry.mount(seated, "A")
+
+    %{first_puffing: first, second_xt: second} =
+      SameMaterialGeometry.mount(cards, "A").cushion_phases
+
+    assert first.occasion < second.occasion
+    assert second.occasion < second.confirmed_occasion
+    assert second.door == "ROOMING/01"
+    assert first.relation == "FROM WITHIN"
+    assert second.relation == "TOWARD ROOMING FROM HERE"
+    assert first.fitted_footprint == nil and second.fitted_footprint == nil
+
+    for change <- [
+          &Map.put(&1, "operation", "inaugural_rooming_close"),
+          &Map.put(&1, "source", "foreign")
+        ] do
+      changed =
+        update_in(cards["events"], fn events ->
+          Enum.map(events, fn
+            %{"operation" => "inaugural_rooming"} = event -> change.(event)
+            event -> event
+          end)
+        end)
+
+      assert %{first_puffing: ^first, second_xt: nil} = FirstXtLineage.cushion_phases(changed)
+    end
+
     assert a.ray.origin == [3, 1.63, -3] and a.light.origin == [3, 3.63, -1]
     assert a.ray.sacral_line_distance > 0 and a.light.sacral_line_distance > 0
     assert_in_delta a.tongue_miss, 1.310419780, 1.0e-9
