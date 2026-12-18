@@ -144,17 +144,45 @@ try {
     assert.ok(within.approach.terminal.outward>30)
     assert.deepEqual(within.approach.terminal.terminal,full.samples.at(-1))
     assert.equal(await panel.locator("[data-native-door]").count(), 8)
-    await click(panel.locator('[data-native-door="ROOMING/05"]'))
-    await page.locator('#at-rest-aperture[data-selected="ROOMING/05"]').waitFor()
-    const galleryView=await $("aperture").getAttribute("data-view")
-    await use("regard-rooming")
-    await $("native-status").getByText(/ROOMING\/05/).waitFor()
-    await use("back-gallery")
-    await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, galleryView)
-    assert.deepEqual((await read()).approach,within.approach)
+    const comparisons = []
+    for (let ordinal = 1; ordinal <= 8; ordinal++) {
+      const door = `ROOMING/${String(ordinal).padStart(2, "0")}`
+      await click(panel.locator(`[data-native-door="${door}"]`))
+      await page.locator(`#at-rest-aperture[data-selected="${door}"]`).waitFor()
+      const galleryView = await $("aperture").getAttribute("data-view")
+      const galleryStanding = await read()
+      await use("regard-rooming")
+      await $("native-status").getByText(new RegExp(`FROM WITHIN ${door}.*around the fixed Seat`)).waitFor()
+      const compared = await $("hook").evaluate(el =>
+        window.liveSocket.owner(el).getHook(el).appliance.roomingRegard.reading.gallery)
+      assert.deepEqual(compared.pivot, [3, 1, -3])
+      assert.deepEqual(compared.rotated_seat, compared.pivot)
+      assert.deepEqual(compared.signed_axis, [0, 1, 0])
+      assert.equal(compared.degrees + compared.inverse_degrees, 0)
+      assert.ok([compared.first_residual, compared.threshold_residual, compared.outline_residual].every(value => value < 1e-9))
+      assert.equal(compared.mounted, null)
+      assert.deepEqual(compared.pockets.map(row => row.ordinal), [1, 2])
+      for (const row of compared.pockets) {
+        assert.ok(row.inverse_residual < 1e-9)
+        assert.notDeepEqual(row.optics.A.eye.origin, row.optics.A.projection.origin)
+        assert.equal(row.optics.A.directedReceiving, row.optics.B.directedReceiving)
+        assert.equal(row.optics.A.monitorThrough, false)
+      }
+      if (ordinal === 2 || ordinal === 3) assert.equal(compared.pockets[0].optics.A.directedReceiving, false)
+      if (ordinal === 4) assert.ok(compared.pockets[1].shell_margin < 0)
+      await use("back-gallery")
+      await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, galleryView)
+      assert.deepEqual(await read(), galleryStanding)
+      assert.deepEqual(galleryStanding.approach, within.approach)
+      if (ordinal !== 1) {
+        const foreign = await request({action:"door", door, receiver:"rooming:pretend/01/pocketing/01"})
+        assert.match(foreign.refusal, /no directed receiver/)
+        assert.deepEqual(await read(), galleryStanding)
+      }
+      comparisons.push(compared)
+    }
+    assert.equal(new Set(comparisons.map(row => row.degrees)).size, 8)
 
-    await use("door")
-    await $("native-status").getByText(/no directed receiver/).waitFor()
     await click(panel.locator('[data-native-door="ROOMING/01"]'))
     await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
     await use("door")
@@ -208,6 +236,7 @@ try {
       innerRadiusRefused:innerRefusal!=null, staleRefused:true, wrongDoorRefused:true, outsideAddressRefused:true, missingLockRefused:true,
       usedLockRefused:true, materialSweepWithoutLockRefused:true, sameCOB:true,
       roundaboutReturned:true, surveyedDoorCount:seated.gallery.doors, farDoorRegardReturned:true,
+      galleryComparisons:comparisons,
       reopenedSameTrace:true, terminalBearing:confirmed.approach.terminal, electedDoor:confirmed.approach.door, turn:confirmed.turn, locativeConfirmation:true, materialReceipt:null})
     console.log("Connected canonical Approach: " + layout)
     await page.close()

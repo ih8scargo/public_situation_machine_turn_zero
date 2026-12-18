@@ -3516,6 +3516,8 @@ class Aperture {
       const previous = this.roomingRegard
       this.roomingRegard = this.roomingRequest = null
       if (!previous) return
+      previous.drawing.removeFromParent()
+      discard(previous.drawing)
       this.model.view = previous.view
       this.invalidate()
       this.renderNative()
@@ -3584,7 +3586,15 @@ class Aperture {
         this.element("native-status").textContent = refusal
         return
       }
-      this.roomingRegard = {...request, reading}
+      const {pivot, pockets} = reading.gallery
+      const drawing = new THREE.Group()
+      drawing.add(marker(pivot, accent), stroke([pivot, ...pockets.map(row => row.center)], accent, {dashed: true}))
+      for (const row of pockets) {
+        const supported = row.shell_margin >= 0 && row.optics.A.directedReceiving
+        drawing.add(stroke(row.footprint, supported ? 0x82cbbf : 0xf18c79, {closed: true, dashed: true}))
+      }
+      this.scene.add(drawing)
+      this.roomingRegard = {...request, reading, drawing}
       this.viewFrom(reading.eye, reading.toward)
       this.invalidate()
       this.renderNative()
@@ -3656,9 +3666,17 @@ class Aperture {
       : native.successor_pending
         ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.")
         : null
-    this.element("native-status").textContent = regarding ?
-      `FROM WITHIN ${regarding.reading.room.id} · ${regarding.reading.room.floorSource}` :
-      succession ?? notes[native.phase]
+    if (regarding) {
+      const {room, gallery} = regarding.reading
+      const pockets = gallery.pockets.map(row => `Pocketing ${row.ordinal} · ` +
+        (row.shell_margin < 0 ? "outside the finite EIGHT comparison" :
+          row.optics.A.directedReceiving ? "directed comparison" : "wrong-side receiving"))
+      this.element("native-status").textContent =
+        `FROM WITHIN ${room.id} · Gallery ${formatValue(gallery.degrees)}° around the fixed Seat. ` +
+        `${pockets.join(" · ")}. Mounted passage held.`
+    } else {
+      this.element("native-status").textContent = succession ?? notes[native.phase]
+    }
     const standing = this.element("restep-status")
     if (standing) {
       const acquired = restep?.acquired
@@ -4043,6 +4061,7 @@ class Aperture {
 
   destroy() {
     this.conjointRegard?.release(false, false)
+    if (this.roomingRegard) discard(this.roomingRegard.drawing)
     this.roomingFashion?.reset(false)
     this.tamping?.clear()
     this.tablePlane?.destroy()

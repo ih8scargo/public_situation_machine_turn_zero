@@ -1348,6 +1348,8 @@ export class AtRestConjoint {
       const context = document.createElement("details")
       const title = document.createElement("summary")
       title.textContent = "Historical Weather Shapes"
+      const office = document.createElement("p")
+      office.textContent = "Registrationing records the signed TURNs and measurements. These historical comparisons furnish resources for Outreading-Menting. Interpretationing of this Traversaling remains with the Constitutioning Human."
       const sources = document.createElement("ul")
       for (const shape of weatherShapes) {
         const row = document.createElement("li")
@@ -1358,7 +1360,18 @@ export class AtRestConjoint {
         row.append(source, " · ", shape.context)
         sources.append(row)
       }
-      context.append(title, sources)
+      const controls = document.createElement("p")
+      controls.append("Regulationing Wobble-Wobbling appears in both historical paths: ")
+      const archive = "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_bobbin_core/"
+      for (const [name, path] of [["mastery", "ribbon_mastery_path"], ["false recovery", "ribbon_false_recovery_path"]]) {
+        const evidence = document.createElement("a")
+        evidence.href = `${archive}${path}.csv#L11-L13`
+        evidence.textContent = name
+        if (controls.childElementCount) controls.append(" and ")
+        controls.append(evidence)
+      }
+      controls.append(".")
+      context.append(title, office, sources, controls)
       gaugeRow.append(context)
     }
     const heldRows = reading.held.map(({office, required}) => {

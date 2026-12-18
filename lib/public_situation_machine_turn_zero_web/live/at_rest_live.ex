@@ -37,6 +37,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     NativeNeedleLoading,
     BoundedStageOne,
     CardRelationings,
+    CardThreshold,
     SituatedCamera,
     FurnishingSurface,
     HelicalNext,
@@ -804,6 +805,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       reading = %{
         office: "ROOMING Regard FROM WITHIN",
         room: Map.take(room, ~w(id thresholdSource floorSource tableSource)),
+        gallery: CardThreshold.gallery_rotation(selected),
         eye: [(x + entry_x) / 2, level, (z + entry_z) / 2],
         toward: target
       }

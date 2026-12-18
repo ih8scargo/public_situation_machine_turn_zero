@@ -93,6 +93,9 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     await open(weather)
     assert.deepEqual(await weather.locator("[data-weather-shape]").evaluateAll(rows => rows.map(row=>row.dataset.weatherShape)),historic)
     assert.equal(await weather.locator("button").count(),0)
+    assert.match(await weather.textContent(), /Registrationing records the signed TURNs.*Interpretationing of this Traversaling remains with the Constitutioning Human/)
+    assert.match(await weather.getByRole("link", {name: "mastery", exact: true}).getAttribute("href"), /ribbon_mastery_path[.]csv/)
+    assert.match(await weather.getByRole("link", {name: "false recovery", exact: true}).getAttribute("href"), /ribbon_false_recovery_path[.]csv/)
     const nearA = inscriptionsA.there_here.near_corner
     close(nearA.toward_center.extent,Math.hypot(.2,.35))
     nearA.toward_center.points[0].forEach((v,i)=>close(v,nearA.points[1][i]))

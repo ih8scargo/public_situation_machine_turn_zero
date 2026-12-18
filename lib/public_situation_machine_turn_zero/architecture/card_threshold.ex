@@ -1,8 +1,16 @@
 defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   @moduledoc "Signed Twentieth C Regarding and PRETEND references through the existing Cards."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ResponsiveApproach}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
+    CardRelationings,
+    Computatorium,
+    EmbodiedRegarding,
+    ResponsiveApproach
+  }
+
   alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
+  alias PublicSituationMachineTurnZero.Workshop.{MaterialRibbon, RoomRibbon}
 
   @file Path.expand("../../../priv/grounding/twentieth/twentieth-c-relationings.json", __DIR__)
   @external_resource @file
@@ -14,6 +22,100 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardThreshold do
   def questions, do: @source["questions"]
   def operations("A"), do: @common ++ @personal
   def operations(_), do: @common
+
+  @doc "Compare the prepared Gallery plane with the elected Door around the invariant Seat."
+  def gallery_rotation(id) do
+    doors = ResponsiveApproach.source()["doors"]
+    [antecedent | _] = doors
+
+    with %{"bearing" => onward} = door <- Enum.find(doors, &(&1["id"] == id)) do
+      world = Computatorium.native_world()
+      [_, _, seat] = world["fixed"]["zero_one"]
+      [foot, top] = world["fixed"]["post"]
+      normal = MaterialRibbon.unit(MaterialRibbon.sub(top, foot))
+      [%{"signedRay" => from, "sourceEye" => eye} | _] = @source["pockets"]
+      degrees = Bearingings.signed_angle(from, onward, normal)
+      radians = degrees * :math.pi() / 180
+      pivot = &turn_about(&1, seat, normal, radians)
+      inverse = &turn_about(&1, seat, normal, -radians)
+      limit = gallery_limit(eye, onward, world["eight"])
+
+      pockets =
+        Enum.map(@source["pockets"], fn pocket ->
+          center = pivot.(pocket["center"])
+          stock = Enum.map(pocket["footprint"], pivot)
+          basis = Enum.map(pocket["basis"], &RoomRibbon.rotate(&1, normal, radians))
+
+          rotated =
+            Map.merge(pocket, %{"center" => center, "footprint" => stock, "basis" => basis})
+
+          optics =
+            Map.new(~w(A B), fn side ->
+              sight = EmbodiedRegarding.receiving(rotated, [0, 0], 0, side)
+              {side, Map.take(sight, ~w(eye projection directedReceiving monitorThrough target))}
+            end)
+
+          %{
+            ordinal: pocket["ordinal"],
+            antecedent: pocket["key"],
+            center: center,
+            footprint: stock,
+            basis: basis,
+            extent: pocket["distance"],
+            shell_margin: limit - pocket["distance"],
+            inverse_residual:
+              gallery_residual(
+                [center | stock],
+                [pocket["center"] | pocket["footprint"]],
+                inverse
+              ),
+            optics: optics
+          }
+        end)
+
+      %{
+        door: id,
+        door_source: door["source"],
+        threshold: door["threshold"],
+        first: door["first"],
+        bearing: onward,
+        source_bearing: from,
+        pivot: seat,
+        signed_axis: normal,
+        degrees: degrees,
+        inverse_degrees: -degrees,
+        rotated_seat: pivot.(seat),
+        first_residual:
+          MaterialRibbon.norm(MaterialRibbon.sub(hd(pockets).center, door["first"])),
+        threshold_residual:
+          gallery_residual([antecedent["threshold"]], [door["threshold"]], pivot),
+        outline_residual: gallery_residual(antecedent["points"], door["points"], pivot),
+        finite_shell_limit: limit,
+        pockets: pockets,
+        mounted: nil
+      }
+    end
+  end
+
+  defp gallery_residual(from, toward, transform) do
+    Enum.zip_with(from, toward, fn a, b ->
+      MaterialRibbon.norm(MaterialRibbon.sub(transform.(a), b))
+    end)
+    |> Enum.max()
+  end
+
+  defp turn_about(point, pivot, axis, radians) do
+    MaterialRibbon.add(pivot, RoomRibbon.rotate(MaterialRibbon.sub(point, pivot), axis, radians))
+  end
+
+  defp gallery_limit([x, _, z], [u, _, v], [[left, _, back], [right, _, front]]) do
+    Enum.flat_map([{x, u, left, right}, {z, v, back, front}], fn
+      {start, component, _, high} when component > 0 -> [(high - start) / component]
+      {start, component, low, _} when component < 0 -> [(low - start) / component]
+      _ -> []
+    end)
+    |> Enum.min()
+  end
 
   def here_chart(side),
     do: %{
