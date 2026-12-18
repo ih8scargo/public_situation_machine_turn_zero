@@ -6,6 +6,7 @@ const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "u
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const usingDesktop = process.env.PSM_ACTUAL_FOLDER_CHOOSER === "1"
+const expectDenied = usingDesktop && process.env.PSM_EXPECT_LOCAL_FILE_REFUSAL === "1"
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -104,12 +105,17 @@ try {
   }
   console.log("Elect the local folder")
   await localFolder.click()
-  await status.getByText(/Local folder elected/).waitFor({timeout:120000})
-  console.log("Elect the registered local file")
-  await localFile.click()
-  await status.getByText(/Local file matches the exact Groundward revision/).waitFor({timeout:120000})
-  console.log("Local File revision verified")
-  await folder.getByRole("button",{name:"Forget local folder",exact:true}).click()
+  if (expectDenied) {
+    await status.getByText("Local folder access refused.",{exact:true}).waitFor()
+    console.log("Native browser refused local Folder access")
+  } else {
+    await status.getByText(/Local folder elected/).waitFor({timeout:120000})
+    console.log("Elect the registered local file")
+    await localFile.click()
+    await status.getByText(/Local file matches the exact Groundward revision/).waitFor({timeout:120000})
+    console.log("Local File revision verified")
+    await folder.getByRole("button",{name:"Forget local folder",exact:true}).click()
+  }
   assert.ok(await localFile.isDisabled())
   await folder.getByRole("button",{name:"Parent Folder",exact:true}).click()
   await folder.getByRole("heading",{name:"My personal Folder",exact:true}).waitFor()
@@ -120,8 +126,8 @@ try {
   assert.ok(await opener.evaluate(element => element === document.activeElement))
   assert.deepEqual(errors,[])
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, chartA:a, chartB:b, pointsA, pointsB, verifiedLocalFile:true, exactReturn:true,
-    actualNativePicker:usingDesktop
+    build, chartA:a, chartB:b, pointsA, pointsB, verifiedLocalFile:!expectDenied, exactReturn:true,
+    actualNativePicker:usingDesktop, nativePickerRefused:expectDenied
   }), {mode:0o600})
 } finally {
   await browser.close()
