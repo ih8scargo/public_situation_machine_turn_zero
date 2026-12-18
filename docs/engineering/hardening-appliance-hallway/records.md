@@ -528,3 +528,7 @@ Bill returns the executive responsibility register and two owner-local TURN lane
 Bill receives the conjoint appointment in the same Atlas. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-tail-sail-cloth-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-roundabout-tail-sail-cloth/entry.json)
 
 Bill returns the original Tail pull, distinct Cloth and Screen offices, authenticated pre-ROUNDABOUT handoff and each owner’s two reciprocal Arc readings. Signed relinquishment and computational Tail survive. Mounted COB completion, PINNING HERE, Arc attachments and fitted FT/TF remain held. [Return](bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-tail-sail-cloth.md) · [Diagram](bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-two-reciprocal-arcs.svg) · [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/roundabout-tail-sail-cloth-interim.md)
+
+### Bill Green the Twenty-Third · J06 reference incidence and own B SEVENTH elevation
+
+Bill receives the Human’s supplemental comparison under the continuing ROUNDABOUT charge and same JANUSITE Atlas. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/j06-seventh-elevation-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-j06-seventh-elevation/entry.json)
