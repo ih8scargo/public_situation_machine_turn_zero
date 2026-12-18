@@ -570,3 +570,5 @@ The exact ordinary view places the TO and TOWARD offices, Table and Reference me
 ### Gobbs · Upstanding Triangle and Screen-center Bow String
 
 The hand-delivered appointment inherits the placed source scene, the preserved Miss and the existing ordinary Lanterning guards. The .90/.45 Wall, reliable Bow String Return and same-text File control enter the succeeding candidate. [Receiving Return](gobbs-triangle-bow/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-triangle-bow-receiving/return.json)
+
+The TWELVE supplement retains two independently constituted owner-local Screen and File offices. Its exact ordinary Return places the Triangle and Bow comparison, distinguishes the measured SIX from the held conjoint TWELVE, reports finite optical refusals, and carries prepared Coiling with the maximal appointment and exact particular Lanterning guard. [Supplemental Receiving](gobbs-triangle-bow/twelve-receiving.md) · [Constructioning Return](gobbs-triangle-bow/README.md) · [Native evidence](gobbs-triangle-bow/verification.json) · [Hallway Return](returns/gobbs-triangle-bow.json)

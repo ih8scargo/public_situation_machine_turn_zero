@@ -1,0 +1,5957 @@
+{
+  "candidate": "26dee92e502bb9bbe2ea1ed47fc95c2438ad88cf",
+  "complementary_exact_predecessor": {
+    "executable": "a014c9a457cd32176982aad8fa944438ea0d65e7",
+    "bill_twelve": "4bc8dd9ab26bb88b2f322089bf4110c893a2bd49",
+    "earline_twelve": "d85c534dca3638a8ceab0b20e95878ea52527945"
+  },
+  "ordinary": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "shown": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410083333333333,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8498
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 31.8188,
+          "anchor": [
+            0.135545,
+            0.5271
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 16.1373,
+          "anchor": [
+            0.23004375000000002,
+            0.5422041666666666
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.37651166666666663,
+            0.62525
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 25.3315,
+          "anchor": [
+            0.8846208333333333,
+            0.6047833333333333
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 92.0907,
+          "anchor": [
+            0.5473208333333334,
+            0.5162875
+          ]
+        }
+      ]
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "shown": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.3410081967213115,
+            0.7066229508196722
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355136612021856,
+            0.8498005464480874
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 17.2489,
+          "anchor": [
+            0.1355450819672131,
+            0.5271010928961749
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.23004371584699454,
+            0.5422049180327869
+          ]
+        },
+        {
+          "id": "screen-center",
+          "within": true,
+          "menuClear": true,
+          "leader": 40,
+          "anchor": [
+            0.26371857923497266,
+            0.5606584699453552
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.37651092896174865,
+            0.6252486338797815
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 14.2965,
+          "anchor": [
+            0.884620218579235,
+            0.6047841530054645
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.6955245901639344,
+            0.6152267759562842
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.44153825136612024,
+            0.6086748633879782
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.5473224043715846,
+            0.5162896174863387
+          ]
+        },
+        {
+          "id": "four-gauge",
+          "within": true,
+          "menuClear": true,
+          "leader": 96,
+          "anchor": [
+            0.5326092896174863,
+            0.46835245901639344
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 65.0448,
+          "anchor": [
+            0.9830382513661201,
+            0.562
+          ]
+        },
+        {
+          "id": "wall-edge",
+          "within": true,
+          "menuClear": true,
+          "leader": 71.9105,
+          "anchor": [
+            0.1355450819672131,
+            0.5271010928961749
+          ]
+        },
+        {
+          "id": "purchase-there",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.21085300546448088,
+            0.26116775956284155
+          ]
+        }
+      ]
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "shown": [
+        {
+          "id": "xt-to-xt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.341009375,
+            0.7066250000000001
+          ]
+        },
+        {
+          "id": "xt-to-yt",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.19355125,
+            0.8497999999999999
+          ]
+        },
+        {
+          "id": "right-angle",
+          "within": true,
+          "menuClear": true,
+          "leader": 22.1565,
+          "anchor": [
+            0.135545,
+            0.527103125
+          ]
+        },
+        {
+          "id": "triangle-diagonal",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.23004375000000002,
+            0.54220625
+          ]
+        },
+        {
+          "id": "screen-center",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.2637184375,
+            0.560659375
+          ]
+        },
+        {
+          "id": "bow-return",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.37651249999999997,
+            0.6252500000000001
+          ]
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "within": true,
+          "menuClear": true,
+          "leader": 17.7496,
+          "anchor": [
+            0.8846187499999999,
+            0.604784375
+          ]
+        },
+        {
+          "id": "new-material",
+          "within": true,
+          "menuClear": true,
+          "leader": 68,
+          "anchor": [
+            0.6955250000000001,
+            0.615228125
+          ]
+        },
+        {
+          "id": "wall-survey",
+          "within": true,
+          "menuClear": true,
+          "leader": 124,
+          "anchor": [
+            0.4415375,
+            0.6086750000000001
+          ]
+        },
+        {
+          "id": "transverse-one",
+          "within": true,
+          "menuClear": true,
+          "leader": 12,
+          "anchor": [
+            0.547321875,
+            0.5162875
+          ]
+        },
+        {
+          "id": "table-here",
+          "within": true,
+          "menuClear": true,
+          "leader": 53.4367,
+          "anchor": [
+            0.9830375,
+            0.562
+          ]
+        }
+      ]
+    }
+  ],
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "reference_bar": {
+        "reference": {
+          "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+          "here": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "chord": 6,
+          "over_across": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "independent_partial_sources": null
+        },
+        "here": {
+          "phase": "new-aperture",
+          "here": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "turn": 1,
+          "chart": "A",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.9617859808227028,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.928614762678548,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.2,
+                  2.75,
+                  -1.034
+                ]
+              ],
+              "finite": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  3.2,
+                  2.75,
+                  -1.034
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "retained": {
+                "signed": -0.2027420569556045,
+                "parameter": -10.022824006686971,
+                "point": [
+                  3,
+                  1.63,
+                  -13.022824006686971
+                ],
+                "inside": false,
+                "uv": [
+                  3.5807141764900163,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.03204795561973,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "retained": {
+                "signed": -0.4984653854180745,
+                "parameter": -4.890072893399657,
+                "point": [
+                  4.56989371298401,
+                  4.945946986835544,
+                  -5.440329960772489
+                ],
+                "inside": false,
+                "uv": [
+                  1.6448877666201371,
+                  1.328986746708886
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.437532069530939,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 2.03204795561973,
+              "parameter": 1,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            "left_midpoint": [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              3,
+              0.3999999999999999,
+              -1
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              3,
+              2.4,
+              -1.01
+            ]
+          }
+        },
+        "proposal": {
+          "source": "aec777ce233c592400fd166e21e23a73f6764f34 \u00b7 THREE and FOUR",
+          "required": "Independently signed endpoints, straight common junction and finite support.",
+          "junction": null,
+          "mounted": null,
+          "conjoint_extent": 12,
+          "here_extent": 6,
+          "over_across_extent": 6
+        },
+        "over_across": {
+          "phase": "prepared",
+          "here": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "turn": 0,
+          "chart": "B",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              6,
+              3.9859999999999998,
+              -2
+            ],
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.961785980822703,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.9286147626785483,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ]
+              ],
+              "finite": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "retained": {
+                "signed": 0.6332377902572627,
+                "parameter": 5.097666523832047,
+                "point": [
+                  6,
+                  7.117666523832047,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  -0.4863440537560584,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 3.228035085019828,
+                "parameter": 0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000002,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "retained": {
+                "signed": 0.32652969987226965,
+                "parameter": 6.007292767771556,
+                "point": [
+                  4.071437511512753,
+                  9.474798454205352,
+                  -1.6134026630854459
+                ],
+                "inside": false,
+                "uv": [
+                  -1.247733581576145,
+                  0.5958506657713615
+                ]
+              },
+              "toward_purchase": {
+                "signed": 1.9615595045053023,
+                "parameter": 1,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "corners": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 3.228035085019828,
+              "parameter": 0.9999999999999999,
+              "point": [
+                8.498361316135508,
+                4.064113804110869,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5000000000000002,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            "left_midpoint": [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              6,
+              4.02,
+              0
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              6,
+              4.01,
+              -2
+            ]
+          }
+        },
+        "center_relation": {
+          "source": "ReceivedHailing \u00b7 same address, two independently authenticated screens",
+          "direction": null,
+          "chord": 0,
+          "inverse_residual": 0,
+          "bodily_180_degrees": null,
+          "normal_dot": 0.6294999596038308,
+          "transverse_dot": 0.6294999596038308
+        },
+        "provenance_distinct": true
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "reference_bar": {
+        "reference": {
+          "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+          "here": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "chord": 6,
+          "over_across": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "independent_partial_sources": null
+        },
+        "here": {
+          "phase": "new-aperture",
+          "here": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "turn": 1,
+          "chart": "A",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.9617859808227028,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.928614762678548,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.2,
+                  2.75,
+                  -1.034
+                ]
+              ],
+              "finite": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  3.2,
+                  2.75,
+                  -1.034
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "retained": {
+                "signed": -0.2027420569556045,
+                "parameter": -10.022824006686971,
+                "point": [
+                  3,
+                  1.63,
+                  -13.022824006686971
+                ],
+                "inside": false,
+                "uv": [
+                  3.5807141764900163,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.03204795561973,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "retained": {
+                "signed": -0.4984653854180745,
+                "parameter": -4.890072893399657,
+                "point": [
+                  4.56989371298401,
+                  4.945946986835544,
+                  -5.440329960772489
+                ],
+                "inside": false,
+                "uv": [
+                  1.6448877666201371,
+                  1.328986746708886
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.437532069530939,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 2.03204795561973,
+              "parameter": 1,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            "left_midpoint": [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              3,
+              0.3999999999999999,
+              -1
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              3,
+              2.4,
+              -1.01
+            ]
+          }
+        },
+        "proposal": {
+          "source": "aec777ce233c592400fd166e21e23a73f6764f34 \u00b7 THREE and FOUR",
+          "required": "Independently signed endpoints, straight common junction and finite support.",
+          "junction": null,
+          "mounted": null,
+          "conjoint_extent": 12,
+          "here_extent": 6,
+          "over_across_extent": 6
+        },
+        "over_across": {
+          "phase": "prepared",
+          "here": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "turn": 0,
+          "chart": "B",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              6,
+              3.9859999999999998,
+              -2
+            ],
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.961785980822703,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.9286147626785483,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ]
+              ],
+              "finite": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "retained": {
+                "signed": 0.6332377902572627,
+                "parameter": 5.097666523832047,
+                "point": [
+                  6,
+                  7.117666523832047,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  -0.4863440537560584,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 3.228035085019828,
+                "parameter": 0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000002,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "retained": {
+                "signed": 0.32652969987226965,
+                "parameter": 6.007292767771556,
+                "point": [
+                  4.071437511512753,
+                  9.474798454205352,
+                  -1.6134026630854459
+                ],
+                "inside": false,
+                "uv": [
+                  -1.247733581576145,
+                  0.5958506657713615
+                ]
+              },
+              "toward_purchase": {
+                "signed": 1.9615595045053023,
+                "parameter": 1,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "corners": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 3.228035085019828,
+              "parameter": 0.9999999999999999,
+              "point": [
+                8.498361316135508,
+                4.064113804110869,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5000000000000002,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            "left_midpoint": [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              6,
+              4.02,
+              0
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              6,
+              4.01,
+              -2
+            ]
+          }
+        },
+        "center_relation": {
+          "source": "ReceivedHailing \u00b7 same address, two independently authenticated screens",
+          "direction": null,
+          "chord": 0,
+          "inverse_residual": 0,
+          "bodily_180_degrees": null,
+          "normal_dot": 0.6294999596038308,
+          "transverse_dot": 0.6294999596038308
+        },
+        "provenance_distinct": true
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave \u00b7 J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      },
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "reference_bar": {
+        "reference": {
+          "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+          "here": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "chord": 6,
+          "over_across": [
+            [
+              6,
+              2.0199999999999996,
+              -8
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2
+            ]
+          ],
+          "independent_partial_sources": null
+        },
+        "here": {
+          "phase": "new-aperture",
+          "here": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "turn": 1,
+          "chart": "A",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088863,
+                "parameter": -0.03744372149016233,
+                "point": [
+                  3.0120208152801715,
+                  3.6400763226939614,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501073,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.966,
+                "point": [
+                  3,
+                  1.63,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              3,
+              2.4,
+              -1.034
+            ],
+            "corners": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ],
+              [
+                2.2,
+                3.05,
+                -1.034
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                2.2,
+                1.75,
+                -1.034
+              ],
+              [
+                3.8,
+                3.05,
+                -1.034
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.9617859808227028,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.928614762678548,
+              "point": [
+                5.402888888888889,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.2,
+                  2.75,
+                  -1.034
+                ]
+              ],
+              "finite": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  3.2,
+                  2.75,
+                  -1.034
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.966,
+                "parameter": 1,
+                "point": [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                3,
+                1.63,
+                -3
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ],
+              "retained": {
+                "signed": -0.2027420569556045,
+                "parameter": -10.022824006686971,
+                "point": [
+                  3,
+                  1.63,
+                  -13.022824006686971
+                ],
+                "inside": false,
+                "uv": [
+                  3.5807141764900163,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.03204795561973,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ],
+              "retained": {
+                "signed": -0.4984653854180745,
+                "parameter": -4.890072893399657,
+                "point": [
+                  4.56989371298401,
+                  4.945946986835544,
+                  -5.440329960772489
+                ],
+                "inside": false,
+                "uv": [
+                  1.6448877666201371,
+                  1.328986746708886
+                ]
+              },
+              "toward_purchase": {
+                "signed": 2.437532069530939,
+                "parameter": 1,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 2.03204795561973,
+              "parameter": 1,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            "left_midpoint": [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              3,
+              0.3999999999999999,
+              -1
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              3,
+              2.4,
+              -1.01
+            ]
+          }
+        },
+        "proposal": {
+          "source": "aec777ce233c592400fd166e21e23a73f6764f34 \u00b7 THREE and FOUR",
+          "required": "Independently signed endpoints, straight common junction and finite support.",
+          "junction": null,
+          "mounted": null,
+          "conjoint_extent": 12,
+          "here_extent": 6,
+          "over_across_extent": 6
+        },
+        "over_across": {
+          "phase": "prepared",
+          "here": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "turn": 0,
+          "chart": "B",
+          "near": {
+            "width": 1.5999999999999996,
+            "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+            "retained": {
+              "light": {
+                "signed": 0.9080294011088865,
+                "parameter": -0.03744372149016207,
+                "point": [
+                  6.012020815280171,
+                  3.9859999999999998,
+                  -3.2400763226939615
+                ],
+                "inside": false,
+                "uv": [
+                  0.5075130095501069,
+                  1.45390486361074
+                ]
+              },
+              "eye": {
+                "signed": 1,
+                "parameter": 1.9660000000000002,
+                "point": [
+                  6,
+                  3.9859999999999998,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  0.5,
+                  -0.0923076923076924
+                ]
+              }
+            },
+            "center": [
+              6,
+              3.9859999999999998,
+              -2
+            ],
+            "corners": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ],
+              [
+                5.2,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "height": 1.2999999999999998,
+            "diagonal": [
+              [
+                5.2,
+                3.9859999999999998,
+                -1.35
+              ],
+              [
+                6.8,
+                3.9859999999999998,
+                -2.65
+              ]
+            ],
+            "diagonal_extent": 2.06155281280883,
+            "eye_to_other_center": {
+              "signed": 2.0441138041108706,
+              "parameter": 0.961785980822703,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "here_to_other_center": {
+              "signed": 1.0942571187249763,
+              "parameter": 0.9286147626785483,
+              "point": [
+                8.402888888888889,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                2.001805555555556,
+                -0.0923076923076924
+              ]
+            },
+            "unit_corner_comparison": {
+              "line": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ]
+              ],
+              "finite": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  6.2,
+                  3.9859999999999998,
+                  -2.35
+                ],
+                "inside": true,
+                "uv": [
+                  0.6250000000000002,
+                  0.7692307692307694
+                ]
+              },
+              "extent": 1.4142135623730951,
+              "corner_control": {
+                "signed": 1.9660000000000002,
+                "parameter": 1,
+                "point": [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                "inside": false,
+                "uv": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "rays": {
+            "eye": {
+              "origin": [
+                6,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ],
+              "retained": {
+                "signed": 0.6332377902572627,
+                "parameter": 5.097666523832047,
+                "point": [
+                  6,
+                  7.117666523832047,
+                  -1.23
+                ],
+                "inside": false,
+                "uv": [
+                  -0.4863440537560584,
+                  0.5
+                ]
+              },
+              "toward_purchase": {
+                "signed": 3.228035085019828,
+                "parameter": 0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000002,
+                  0.5
+                ]
+              }
+            },
+            "light": {
+              "origin": [
+                6,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ],
+              "retained": {
+                "signed": 0.32652969987226965,
+                "parameter": 6.007292767771556,
+                "point": [
+                  4.071437511512753,
+                  9.474798454205352,
+                  -1.6134026630854459
+                ],
+                "inside": false,
+                "uv": [
+                  -1.247733581576145,
+                  0.5958506657713615
+                ]
+              },
+              "toward_purchase": {
+                "signed": 1.9615595045053023,
+                "parameter": 1,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "screen": {
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "corners": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                0.77
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -3.23
+              ],
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -3.23
+              ]
+            ],
+            "eye_to_other_center": {
+              "signed": 3.228035085019828,
+              "parameter": 0.9999999999999999,
+              "point": [
+                8.498361316135508,
+                4.064113804110869,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5000000000000002,
+                0.5
+              ]
+            },
+            "target_local": [
+              0,
+              0,
+              0
+            ]
+          },
+          "gallery": {
+            "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+            "center": [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            "left_midpoint": [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          },
+          "projected_four": {
+            "source": "ProjectioningManifold.reliable/0#/monitor",
+            "center": [
+              6,
+              4.02,
+              0
+            ]
+          },
+          "physical_monitor_stock": {
+            "source": "Computatorium.native_world/0#/stock/cb:monitor",
+            "center": [
+              6,
+              4.01,
+              -2
+            ]
+          }
+        },
+        "center_relation": {
+          "source": "ReceivedHailing \u00b7 same address, two independently authenticated screens",
+          "direction": null,
+          "chord": 0,
+          "inverse_residual": 0,
+          "bodily_180_degrees": null,
+          "normal_dot": 0.6294999596038308,
+          "transverse_dot": 0.6294999596038308
+        },
+        "provenance_distinct": true
+      }
+    }
+  ],
+  "signed_readings": {
+    "A": {
+      "return": {
+        "triangle": {
+          "base": [
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "upright": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "diagonal": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "mounted": null,
+          "normalized_dot": 0,
+          "full_edge": 0.8999999999999998,
+          "half_edge": 0.4499999999999999,
+          "diagonal_extent": 0.6363961030678927,
+          "edge_midpoint": [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        },
+        "screen": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "center": [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          "corners": [
+            [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.3000000000000003,
+              -1
+            ],
+            [
+              3.45,
+              3.9363961030678927,
+              -0.3636038969321072
+            ],
+            [
+              2.55,
+              3.9363961030678927,
+              -0.3636038969321072
+            ]
+          ],
+          "projected_four": [
+            3,
+            0.3999999999999999,
+            -1
+          ]
+        },
+        "bow_string": {
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "identity": "bow-string",
+          "forward": [
+            [
+              3,
+              1.63,
+              -2.59
+            ],
+            [
+              3.035625,
+              1.63,
+              -2.5437499999999997
+            ],
+            [
+              3.0675000000000003,
+              1.63,
+              -2.4975
+            ],
+            [
+              3.095625,
+              1.63,
+              -2.45125
+            ],
+            [
+              3.12,
+              1.63,
+              -2.405
+            ],
+            [
+              3.140625,
+              1.63,
+              -2.35875
+            ],
+            [
+              3.1575,
+              1.63,
+              -2.3125
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -2.26625
+            ],
+            [
+              3.18,
+              1.63,
+              -2.2199999999999998
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.17375
+            ],
+            [
+              3.1875000000000004,
+              1.63,
+              -2.1275
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.08125
+            ],
+            [
+              3.1799999999999997,
+              1.63,
+              -2.035
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -1.98875
+            ],
+            [
+              3.1575,
+              1.63,
+              -1.9425000000000001
+            ],
+            [
+              3.1406250000000004,
+              1.63,
+              -1.8962500000000002
+            ],
+            [
+              3.12,
+              1.63,
+              -1.85
+            ]
+          ],
+          "chord": 0.7496665925596523,
+          "inverse_residual": 0,
+          "developed": 0.7969971277010066,
+          "finite_passage": null,
+          "mounted": null,
+          "original_return": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3.1406250000000004,
+              1.63,
+              -1.8962500000000002
+            ],
+            [
+              3.1575,
+              1.63,
+              -1.9425000000000001
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -1.98875
+            ],
+            [
+              3.1799999999999997,
+              1.63,
+              -2.035
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.08125
+            ],
+            [
+              3.1875000000000004,
+              1.63,
+              -2.1275
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.17375
+            ],
+            [
+              3.18,
+              1.63,
+              -2.2199999999999998
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -2.26625
+            ],
+            [
+              3.1575,
+              1.63,
+              -2.3125
+            ],
+            [
+              3.140625,
+              1.63,
+              -2.35875
+            ],
+            [
+              3.12,
+              1.63,
+              -2.405
+            ],
+            [
+              3.095625,
+              1.63,
+              -2.45125
+            ],
+            [
+              3.0675000000000003,
+              1.63,
+              -2.4975
+            ],
+            [
+              3.035625,
+              1.63,
+              -2.5437499999999997
+            ],
+            [
+              3,
+              1.63,
+              -2.59
+            ]
+          ],
+          "center_return": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              3,
+              3.6181980515339465,
+              -0.6818019484660536
+            ]
+          ],
+          "original_return_gap": 2.7557487722942615
+        },
+        "own_screen": {
+          "source": "CardMotor \u00b7 same authenticated TURN receiver",
+          "phase": "recorded",
+          "turn": 2,
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              5.910251297906979,
+              -0.3700000000000001,
+              1.0012409443131354
+            ],
+            [
+              5.086471334364037,
+              -0.3700000000000001,
+              -2.913013336091394
+            ],
+            [
+              5.086471334364037,
+              3.63,
+              -2.913013336091394
+            ],
+            [
+              5.910251297906979,
+              3.63,
+              1.0012409443131354
+            ]
+          ],
+          "mounted": null,
+          "bow_comparison": [
+            [
+              3.12,
+              1.63,
+              -1.85
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "center_residual": 0
+        }
+      },
+      "table": {
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+        "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+        "fixed_datum": [
+          6,
+          3,
+          -2
+        ],
+        "road_in_table_basis": {
+          "from": [
+            -3,
+            1,
+            -0.6200000000000001
+          ],
+          "toward": [
+            -0.501638683864492,
+            -1.0441138041108706,
+            -1.3900000000000001
+          ],
+          "displacement": [
+            2.498361316135508,
+            -2.0441138041108706,
+            -0.77
+          ],
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "development": 3.592112571238583
+        },
+        "signed_displacement": {
+          "turn": 2,
+          "out_by": 2.890813464807651,
+          "up_by": -2.814113804110867,
+          "oag": {
+            "required": "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address.",
+            "station": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            },
+            "arrival": null
+          }
+        },
+        "stand_binding": null,
+        "surface_origin": [
+          6,
+          3.02,
+          -2
+        ],
+        "where_within": null
+      },
+      "held_head": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "turn": 2,
+        "displacement": 0.4499999999999999,
+        "wall": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1
+          ],
+          [
+            3.45,
+            3.3000000000000003,
+            -1
+          ],
+          [
+            3.45,
+            3.9363961030678927,
+            -0.3636038969321072
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "corner": [
+          2.55,
+          3.3000000000000003,
+          -1
+        ],
+        "midpoint": [
+          2.55,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "retained_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "boundary_controls": {
+          "corner": {
+            "signed": 0.2333452377915597,
+            "parameter": 1,
+            "point": [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0
+            ]
+          },
+          "midpoint": {
+            "signed": 0.2333452377915597,
+            "parameter": 1,
+            "point": [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660534
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0.5000000000000001
+            ]
+          }
+        },
+        "mounted_head": null,
+        "posed_hits": {
+          "eye": {
+            "signed": 0.7071067811865474,
+            "parameter": 0.3299999999999987,
+            "point": [
+              3,
+              1.63,
+              -2.6700000000000013
+            ],
+            "inside": false,
+            "uv": [
+              0.5,
+              -2.6241518324034114
+            ]
+          },
+          "light": {
+            "signed": 0.8323602843498109,
+            "parameter": 0.28034162871410373,
+            "point": [
+              2.91,
+              3.5545584412271576,
+              -0.7454415587728427
+            ],
+            "inside": true,
+            "uv": [
+              0.4000000000000002,
+              0.4000000000000004
+            ]
+          }
+        },
+        "withdraw_existing_transform": null,
+        "direct_candidates": {
+          "centered": {
+            "monitor": {
+              "signed": 0.2740842474230758,
+              "parameter": 1.160949797464196,
+              "point": [
+                5.9728994728187885,
+                1.3099999262869022,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                1.2432248682046971,
+                0.2725000184282744
+              ]
+            },
+            "from": [
+              2.55,
+              3.6181980515339465,
+              -0.6818019484660536
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "left_corner": {
+            "monitor": {
+              "signed": -0.044113804110870625,
+              "parameter": 0,
+              "point": [
+                2.55,
+                3.3000000000000003,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                0.38749999999999996,
+                -0.2250000000000001
+              ]
+            },
+            "from": [
+              2.55,
+              3.3000000000000003,
+              -1
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          }
+        },
+        "retained_head": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ]
+      },
+      "coiling": {
+        "maximum": {
+          "source": "aec777ce233c592400fd166e21e23a73f6764f34 \u00b7 THREE and FOUR",
+          "elected": null,
+          "extended_measures": {
+            "eight_root_two": 11.313708498984761,
+            "ten_root_two": 14.142135623730951
+          },
+          "lanterning_bugs": 12,
+          "upshift_extents": 8
+        },
+        "next": {
+          "index": 1,
+          "degrees": 45,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ]
+          },
+          "sample": 84
+        },
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "phase": "prepared stations and winding",
+        "from": {
+          "index": 0,
+          "degrees": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ]
+          },
+          "sample": 96
+        },
+        "pitch": [
+          0,
+          1,
+          4.440892098500626e-16
+        ],
+        "winding": {
+          "index": 8,
+          "degrees": 360,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3
+            ],
+            "inverse": [
+              4.5,
+              0,
+              -3
+            ],
+            "regarded": [
+              4.5,
+              0,
+              -3
+            ]
+          },
+          "sample": 96
+        },
+        "acquired_yt_to_yt": null,
+        "down_from_here": -0.12499999999999953,
+        "out_in_radial_plane": [
+          -0.43933982822017903,
+          4.718447854656915e-16,
+          -1.0606601717798214
+        ],
+        "radial_chord": 1.1480502970952695,
+        "reverse_step": [
+          0.43933982822017903,
+          -0.125,
+          1.0606601717798214
+        ],
+        "signed_step": [
+          -0.43933982822017903,
+          0.125,
+          -1.0606601717798214
+        ],
+        "up_from_here": 0.12499999999999953
+      }
+    },
+    "B": {
+      "return": {
+        "triangle": {
+          "base": [
+            [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "edge": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "upright": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "diagonal": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "mounted": null,
+          "normalized_dot": 0,
+          "full_edge": 0.8999999999999998,
+          "half_edge": 0.4499999999999999,
+          "diagonal_extent": 0.6363961030678927,
+          "edge_midpoint": [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        },
+        "screen": {
+          "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+          "center": [
+            6,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          "corners": [
+            [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.02,
+              -2.9000000000000004
+            ],
+            [
+              6.45,
+              4.656396103067893,
+              -3.5363961030678928
+            ],
+            [
+              5.55,
+              4.656396103067893,
+              -3.5363961030678928
+            ]
+          ],
+          "projected_four": [
+            6,
+            4.02,
+            0
+          ]
+        },
+        "bow_string": {
+          "source": {
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "identity": "bow-string",
+          "forward": [
+            [
+              6,
+              2.4299999999999997,
+              -1.23
+            ],
+            [
+              6.035625,
+              2.47625,
+              -1.23
+            ],
+            [
+              6.067500000000001,
+              2.5224999999999995,
+              -1.23
+            ],
+            [
+              6.095625,
+              2.5687499999999996,
+              -1.23
+            ],
+            [
+              6.12,
+              2.6149999999999998,
+              -1.23
+            ],
+            [
+              6.140625,
+              2.6612499999999994,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              2.7074999999999996,
+              -1.23
+            ],
+            [
+              6.170625,
+              2.7537499999999997,
+              -1.23
+            ],
+            [
+              6.18,
+              2.8,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.8462499999999995,
+              -1.23
+            ],
+            [
+              6.1875,
+              2.8924999999999996,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.9387499999999998,
+              -1.23
+            ],
+            [
+              6.18,
+              2.9849999999999994,
+              -1.23
+            ],
+            [
+              6.170625,
+              3.0312499999999996,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              3.0774999999999997,
+              -1.23
+            ],
+            [
+              6.140625,
+              3.1237499999999994,
+              -1.23
+            ],
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ]
+          ],
+          "chord": 0.7496665925596523,
+          "inverse_residual": 2.220446049250313e-16,
+          "developed": 0.7969971277010066,
+          "finite_passage": null,
+          "mounted": null,
+          "original_return": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              6.140625,
+              3.1237499999999994,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              3.0774999999999997,
+              -1.23
+            ],
+            [
+              6.170625,
+              3.0312499999999996,
+              -1.23
+            ],
+            [
+              6.18,
+              2.9849999999999994,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.9387499999999998,
+              -1.23
+            ],
+            [
+              6.1875,
+              2.8924999999999996,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.8462499999999995,
+              -1.23
+            ],
+            [
+              6.18,
+              2.8,
+              -1.23
+            ],
+            [
+              6.170625,
+              2.7537499999999997,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              2.7074999999999996,
+              -1.23
+            ],
+            [
+              6.140625,
+              2.6612499999999994,
+              -1.23
+            ],
+            [
+              6.12,
+              2.6149999999999998,
+              -1.23
+            ],
+            [
+              6.095625,
+              2.5687499999999996,
+              -1.23
+            ],
+            [
+              6.067500000000001,
+              2.5224999999999995,
+              -1.23
+            ],
+            [
+              6.035625,
+              2.47625,
+              -1.23
+            ],
+            [
+              6,
+              2.4299999999999997,
+              -1.23
+            ]
+          ],
+          "center_return": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              6,
+              4.338198051533946,
+              -3.2181980515339466
+            ]
+          ],
+          "original_return_gap": 2.7557487722942615
+        },
+        "own_screen": {
+          "source": "CardMotor \u00b7 same authenticated TURN receiver",
+          "phase": "recorded",
+          "turn": 2,
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "corners": [
+            [
+              8.910251297906978,
+              6.021240944313135,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              0.77
+            ],
+            [
+              8.086471334364038,
+              2.1069866639086055,
+              -3.23
+            ],
+            [
+              8.910251297906978,
+              6.021240944313135,
+              -3.23
+            ]
+          ],
+          "mounted": null,
+          "bow_comparison": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          ],
+          "center_residual": 0
+        }
+      },
+      "table": {
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+        "required": "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address.",
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "basis_source": "A04 \u00b7 Fourteenth Gauge Table plan and elevation",
+        "fixed_datum": [
+          9,
+          3.0199999999999996,
+          -2.6
+        ],
+        "road_in_table_basis": {
+          "from": [
+            -3,
+            1,
+            -0.6200000000000001
+          ],
+          "toward": [
+            -0.501638683864492,
+            -1.0441138041108706,
+            -1.3900000000000001
+          ],
+          "displacement": [
+            2.498361316135508,
+            -2.0441138041108706,
+            -0.77
+          ],
+          "road": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "development": 3.592112571238583
+        },
+        "signed_displacement": {
+          "turn": 2,
+          "out_by": 2.890813464807651,
+          "up_by": -2.814113804110867,
+          "oag": {
+            "required": "Signed Road-to-Gauge transform and elected A04 WHERE WITHIN address.",
+            "station": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            },
+            "arrival": null
+          }
+        },
+        "stand_binding": null,
+        "surface_origin": [
+          9,
+          3.0199999999999996,
+          -2.62
+        ],
+        "where_within": null
+      },
+      "held_head": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "turn": 2,
+        "displacement": 0.4499999999999999,
+        "wall": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.656396103067893,
+            -3.5363961030678928
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "corner": [
+          5.55,
+          4.02,
+          -2.9000000000000004
+        ],
+        "midpoint": [
+          5.55,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "retained_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "boundary_controls": {
+          "corner": {
+            "signed": 0.2333452377915597,
+            "parameter": 1,
+            "point": [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0
+            ]
+          },
+          "midpoint": {
+            "signed": 0.2333452377915597,
+            "parameter": 1,
+            "point": [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            "inside": false,
+            "uv": [
+              0,
+              0.5000000000000001
+            ]
+          }
+        },
+        "mounted_head": null,
+        "posed_hits": {
+          "eye": {
+            "signed": 0.7071067811865474,
+            "parameter": 0.3299999999999987,
+            "point": [
+              6,
+              2.3499999999999983,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              0.5,
+              -2.6241518324034114
+            ]
+          },
+          "light": {
+            "signed": 0.8323602843498109,
+            "parameter": 0.28034162871410373,
+            "point": [
+              5.91,
+              4.274558441227157,
+              -3.1545584412271577
+            ],
+            "inside": true,
+            "uv": [
+              0.4000000000000002,
+              0.4000000000000004
+            ]
+          }
+        },
+        "withdraw_existing_transform": null,
+        "direct_candidates": {
+          "centered": {
+            "monitor": {
+              "signed": 0.2740842474230758,
+              "parameter": 1.160949797464196,
+              "point": [
+                8.972899472818789,
+                4.02,
+                -0.9099999262869023
+              ],
+              "inside": false,
+              "uv": [
+                1.2432248682046971,
+                0.2725000184282744
+              ]
+            },
+            "from": [
+              5.55,
+              4.338198051533946,
+              -3.2181980515339466
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "left_corner": {
+            "monitor": {
+              "signed": -0.044113804110870625,
+              "parameter": 0,
+              "point": [
+                5.55,
+                4.02,
+                -2.9000000000000004
+              ],
+              "inside": false,
+              "uv": [
+                0.38749999999999996,
+                -0.2250000000000001
+              ]
+            },
+            "from": [
+              5.55,
+              4.02,
+              -2.9000000000000004
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          }
+        },
+        "retained_head": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ]
+      },
+      "coiling": {
+        "maximum": {
+          "source": "aec777ce233c592400fd166e21e23a73f6764f34 \u00b7 THREE and FOUR",
+          "elected": null,
+          "extended_measures": {
+            "eight_root_two": 11.313708498984761,
+            "ten_root_two": 14.142135623730951
+          },
+          "lanterning_bugs": 12,
+          "upshift_extents": 8
+        },
+        "next": {
+          "index": 1,
+          "degrees": 45,
+          "point": {
+            "a": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "inverse": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "regarded": [
+              7.060660171779821,
+              0.9593398282201777,
+              1.275
+            ]
+          },
+          "sample": 84
+        },
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "phase": "prepared stations and winding",
+        "from": {
+          "index": 0,
+          "degrees": 0,
+          "point": {
+            "a": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "inverse": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "regarded": [
+              7.5,
+              2.019999999999999,
+              1.4
+            ]
+          },
+          "sample": 96
+        },
+        "pitch": [
+          0,
+          4.440892098500626e-16,
+          -1
+        ],
+        "winding": {
+          "index": 8,
+          "degrees": 360,
+          "point": {
+            "a": [
+              4.5,
+              0,
+              -3
+            ],
+            "inverse": [
+              4.5,
+              0,
+              -3
+            ],
+            "regarded": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "sample": 96
+        },
+        "acquired_yt_to_yt": null,
+        "down_from_here": -0.12499999999999953,
+        "out_in_radial_plane": [
+          -0.43933982822017903,
+          -1.0606601717798214,
+          -4.718447854656915e-16
+        ],
+        "radial_chord": 1.1480502970952695,
+        "reverse_step": [
+          0.43933982822017903,
+          1.0606601717798214,
+          0.125
+        ],
+        "signed_step": [
+          -0.43933982822017903,
+          -1.0606601717798214,
+          -0.125
+        ],
+        "up_from_here": 0.12499999999999953
+      }
+    }
+  },
+  "independent_a": [
+    {
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            3,
+            1.63,
+            -2.59
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.12,
+            1.63,
+            -1.85
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "inverse_residual": 0.0,
+        "chord": 0.7496665925596523,
+        "center_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "mounted": null,
+        "finite_passage": null,
+        "original_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3,
+            1.63,
+            -2.59
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "own_screen": {
+        "source": "CardMotor \u00b7 same authenticated TURN receiver",
+        "phase": "recorded",
+        "turn": 2,
+        "corners": [
+          [
+            5.851540859168708,
+            -0.3700000000000001,
+            1.0126828809742807
+          ],
+          [
+            5.145181773102308,
+            -0.3700000000000001,
+            -2.9244552727525397
+          ],
+          [
+            5.145181773102308,
+            3.63,
+            -2.9244552727525397
+          ],
+          [
+            5.851540859168708,
+            3.63,
+            1.0126828809742807
+          ]
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "bow_comparison": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "center_residual": 0.0,
+        "mounted": null
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "corners": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.9363961030678927,
+            -0.3636038969321072
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "center": [
+          3,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "projected_four": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ]
+      },
+      "triangle": {
+        "base": [
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          2.55,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ]
+      }
+    },
+    {
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            3,
+            1.63,
+            -2.59
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.12,
+            1.63,
+            -1.85
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "inverse_residual": 0.0,
+        "chord": 0.7496665925596523,
+        "center_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "mounted": null,
+        "finite_passage": null,
+        "original_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3,
+            1.63,
+            -2.59
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "own_screen": {
+        "source": "CardMotor \u00b7 same authenticated TURN receiver",
+        "phase": "recorded",
+        "turn": 3,
+        "corners": [
+          [
+            4.231885735620983,
+            -0.3700000000000001,
+            0.5920284025175122
+          ],
+          [
+            6.764836896650033,
+            -0.3700000000000001,
+            -2.503800794295771
+          ],
+          [
+            6.764836896650033,
+            3.63,
+            -2.503800794295771
+          ],
+          [
+            4.231885735620983,
+            3.63,
+            0.5920284025175122
+          ]
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891293
+        ],
+        "bow_comparison": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891293
+          ]
+        ],
+        "center_residual": 1.1102230246251565e-16,
+        "mounted": null
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "corners": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.9363961030678927,
+            -0.3636038969321072
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "center": [
+          3,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "projected_four": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ]
+      },
+      "triangle": {
+        "base": [
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          2.55,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ]
+      }
+    },
+    {
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            3,
+            1.63,
+            -2.59
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.12,
+            1.63,
+            -1.85
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "inverse_residual": 0.0,
+        "chord": 0.7496665925596523,
+        "center_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "mounted": null,
+        "finite_passage": null,
+        "original_return": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            3.1406250000000004,
+            1.63,
+            -1.8962500000000002
+          ],
+          [
+            3.1575,
+            1.63,
+            -1.9425000000000001
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -1.98875
+          ],
+          [
+            3.1799999999999997,
+            1.63,
+            -2.035
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.08125
+          ],
+          [
+            3.1875000000000004,
+            1.63,
+            -2.1275
+          ],
+          [
+            3.185625,
+            1.63,
+            -2.17375
+          ],
+          [
+            3.18,
+            1.63,
+            -2.2199999999999998
+          ],
+          [
+            3.1706250000000002,
+            1.63,
+            -2.26625
+          ],
+          [
+            3.1575,
+            1.63,
+            -2.3125
+          ],
+          [
+            3.140625,
+            1.63,
+            -2.35875
+          ],
+          [
+            3.12,
+            1.63,
+            -2.405
+          ],
+          [
+            3.095625,
+            1.63,
+            -2.45125
+          ],
+          [
+            3.0675000000000003,
+            1.63,
+            -2.4975
+          ],
+          [
+            3.035625,
+            1.63,
+            -2.5437499999999997
+          ],
+          [
+            3,
+            1.63,
+            -2.59
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "own_screen": {
+        "source": "CardMotor \u00b7 same authenticated TURN receiver",
+        "phase": "recorded",
+        "turn": 4,
+        "corners": [
+          [
+            4.231885735620983,
+            -0.3700000000000001,
+            0.5920284025175122
+          ],
+          [
+            6.764836896650033,
+            -0.3700000000000001,
+            -2.503800794295771
+          ],
+          [
+            6.764836896650033,
+            3.63,
+            -2.503800794295771
+          ],
+          [
+            4.231885735620983,
+            3.63,
+            0.5920284025175122
+          ]
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891293
+        ],
+        "bow_comparison": [
+          [
+            3.12,
+            1.63,
+            -1.85
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891293
+          ]
+        ],
+        "center_residual": 1.1102230246251565e-16,
+        "mounted": null
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "corners": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3.45,
+            3.9363961030678927,
+            -0.3636038969321072
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "center": [
+          3,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "projected_four": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ]
+      },
+      "triangle": {
+        "base": [
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.9363961030678927,
+            -0.3636038969321072
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            3,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          2.55,
+          3.6181980515339465,
+          -0.6818019484660536
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            2.55,
+            3.3000000000000003,
+            -1.0
+          ],
+          [
+            2.55,
+            3.6181980515339465,
+            -0.6818019484660536
+          ]
+        ]
+      }
+    }
+  ],
+  "independent_b": [
+    {
+      "own_screen": {
+        "source": "AtRestOpening.receiver \u00b7 saved TWO",
+        "phase": "prepared",
+        "turn": 0,
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "center_residual": 0.0,
+        "corners": [
+          [
+            7.231885735620983,
+            5.612028402517512,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            -3.23
+          ],
+          [
+            7.231885735620983,
+            5.612028402517512,
+            -3.23
+          ]
+        ],
+        "mounted": null,
+        "bow_comparison": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ]
+      },
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "chord": 0.7496665925596523,
+        "inverse_residual": 2.220446049250313e-16,
+        "mounted": null,
+        "center_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "finite_passage": null,
+        "original_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "triangle": {
+        "base": [
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          5.55,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ]
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "center": [
+          6.0,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "corners": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.656396103067893,
+            -3.5363961030678928
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "projected_four": [
+          6.0,
+          4.02,
+          0.0
+        ]
+      }
+    },
+    {
+      "own_screen": {
+        "source": "CardMotor \u00b7 same authenticated TURN receiver",
+        "phase": "recorded",
+        "turn": 1,
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "center_residual": 0.0,
+        "corners": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "mounted": null,
+        "bow_comparison": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ]
+      },
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "chord": 0.7496665925596523,
+        "inverse_residual": 2.220446049250313e-16,
+        "mounted": null,
+        "center_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "finite_passage": null,
+        "original_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "triangle": {
+        "base": [
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          5.55,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ]
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "center": [
+          6.0,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "corners": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.656396103067893,
+            -3.5363961030678928
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "projected_four": [
+          6.0,
+          4.02,
+          0.0
+        ]
+      }
+    },
+    {
+      "own_screen": {
+        "source": "CardMotor \u00b7 same authenticated TURN receiver",
+        "phase": "recorded",
+        "turn": 2,
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "center_residual": 0.0,
+        "corners": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "mounted": null,
+        "bow_comparison": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ]
+      },
+      "bow_string": {
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "identity": "bow-string",
+        "forward": [
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ]
+        ],
+        "developed": 0.7969971277010066,
+        "chord": 0.7496665925596523,
+        "inverse_residual": 2.220446049250313e-16,
+        "mounted": null,
+        "center_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "finite_passage": null,
+        "original_return": [
+          [
+            6.12,
+            3.1699999999999995,
+            -1.23
+          ],
+          [
+            6.140625,
+            3.1237499999999994,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            3.0774999999999997,
+            -1.23
+          ],
+          [
+            6.170625,
+            3.0312499999999996,
+            -1.23
+          ],
+          [
+            6.18,
+            2.9849999999999994,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.9387499999999998,
+            -1.23
+          ],
+          [
+            6.1875,
+            2.8924999999999996,
+            -1.23
+          ],
+          [
+            6.185625,
+            2.8462499999999995,
+            -1.23
+          ],
+          [
+            6.18,
+            2.8,
+            -1.23
+          ],
+          [
+            6.170625,
+            2.7537499999999997,
+            -1.23
+          ],
+          [
+            6.157500000000001,
+            2.7074999999999996,
+            -1.23
+          ],
+          [
+            6.140625,
+            2.6612499999999994,
+            -1.23
+          ],
+          [
+            6.12,
+            2.6149999999999998,
+            -1.23
+          ],
+          [
+            6.095625,
+            2.5687499999999996,
+            -1.23
+          ],
+          [
+            6.067500000000001,
+            2.5224999999999995,
+            -1.23
+          ],
+          [
+            6.035625,
+            2.47625,
+            -1.23
+          ],
+          [
+            6.0,
+            2.4299999999999997,
+            -1.23
+          ]
+        ],
+        "original_return_gap": 2.7557487722942615
+      },
+      "triangle": {
+        "base": [
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "edge": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "mounted": null,
+        "diagonal": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.0,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ],
+        "diagonal_extent": 0.6363961030678927,
+        "edge_midpoint": [
+          5.55,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "full_edge": 0.8999999999999998,
+        "half_edge": 0.4499999999999999,
+        "normalized_dot": 0.0,
+        "upright": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            5.55,
+            4.338198051533946,
+            -3.2181980515339466
+          ]
+        ]
+      },
+      "screen": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/route/longhouse",
+        "center": [
+          6.0,
+          4.338198051533946,
+          -3.2181980515339466
+        ],
+        "corners": [
+          [
+            5.55,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.02,
+            -2.9000000000000004
+          ],
+          [
+            6.45,
+            4.656396103067893,
+            -3.5363961030678928
+          ],
+          [
+            5.55,
+            4.656396103067893,
+            -3.5363961030678928
+          ]
+        ],
+        "projected_four": [
+          6.0,
+          4.02,
+          0.0
+        ]
+      }
+    }
+  ],
+  "independent_b_refusals": {
+    "wrong_face_refused": true,
+    "duplicate_sweep_refused": true,
+    "prior_hailing_rejected_after_change": true,
+    "a_unchanged": true,
+    "independent_file": true
+  }
+}
