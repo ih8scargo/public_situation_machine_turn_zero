@@ -502,3 +502,7 @@ The exact historical teacher–student lesson was recovered and replayed. The or
 ### Gobbs · Workshop-first Recommissioning Receiving
 
 The individually delivered charge carries the exact FT/TF predecessor and corrects Needle relinquishment to the lawful elected RE-STEP. Existing receiver qualification and signed custody carry. [Receiving Return](gobbs-workshop-first/receiving.md) · [Invariants Receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-workshop-first-receiving/return.json)
+
+### Gobbs · Workshop-first native Registrationing Interim Return
+
+The lawful elected RE-STEP now supplies Needle relinquishment from its signed Card event. The ordinary reads carry the current Road Point, ZEROETH guide, NINTH Return endpoints and signed SEVENTH Bar measure. The measured folded FIFTH, mounted Crossing, actual B center placement, finite FT/TF acquisition and elected Gauge station remain held. AT REST YELLOW. [Interim Return](gobbs-workshop-first/README.md) · [Verification](gobbs-workshop-first/verification.json) · [Native readiness audit](gobbs-workshop-first/readiness-audit.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-workshop-first-registration/return.json)

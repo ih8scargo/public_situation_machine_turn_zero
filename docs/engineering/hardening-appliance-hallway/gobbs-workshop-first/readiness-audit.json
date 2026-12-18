@@ -1,0 +1,680 @@
+{
+  "candidate": "554f4eb3d0fcc97c072ac3763e589e37db7ada98",
+  "atomicRegister": {
+    "commit": "ca2d2417ac4cb4d39621ec9bd3b9de6c2b47c23f",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "scope": "Native producer and consumer checks for the already common Workshop-first atomic register"
+  },
+  "scope": "The producer families behind the ordinary authenticated AT REST machine, selected Crossing, signed Road/Gauge, NINTH, current Bar and Card/Tail and cross-owner course. Conditional nil includes phase, return, refusal and read projection. The literal inventory supports tracing and does not count runtime defects.",
+  "acceptedScope": "Bounded working registration and exact measured refusals. Structural readiness and elected actual results retain the classifications below.",
+  "groups": [
+    {
+      "joint": "ordinary_acquisition",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumer": "Existing NINTH acquired Tail, ordinary Harbor and ROOMING",
+      "workshop": "Card Motor version/event and signed acquired Tail, Quilling Workshop and the individually delivered correction",
+      "fields": [
+        "human_aperture.relinquish",
+        "human_aperture.take_up",
+        "re_zippering",
+        "firstMaterialOpening",
+        "secondMaterialConfirmation",
+        "actualPinning"
+      ],
+      "evidence": "Recovered lawful relinquishment from the existing event. Take-up, physical COB completion and pre-election material receipt and PINNING can be absent until their own occurrence. Keep the completed COB receipt and time transfer held at their exact occurrence.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "road_and_gauge",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seam_contacts.ex"
+      ],
+      "consumer": "Ordinary Gauge current-packet and Treadmill",
+      "workshop": "Fourteenth Gauge Workshop, A04 signed samples and filed /02 Road with Card, File, TERM, Road and receiver revisions",
+      "fields": [
+        "station_binding",
+        "station_arrival",
+        "qualified_same_occasion_meeting",
+        "mounted_gauge",
+        "road_point"
+      ],
+      "evidence": "Recovered ordered signed Road Point, original and reciprocal coordinates and current TURN. For this elected Bearing there is no authenticated signed registration from that point to the existing Gauge section and receiver. Finite visible seat-back adverse remains.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "projection_and_zeroeth",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/bearingings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/zeroeth_issuing.ex"
+      ],
+      "consumer": "Native FOUR Crossing ordinary event and assigned ZEROTH issuing reader",
+      "workshop": "Zeroeth woven TURN Workshop, historical ordered FOUR-through-SIXTEEN, same authored ZEROTH File and source Board",
+      "fields": [
+        "mounted_registration",
+        "fitted_opening",
+        "finite_issuing"
+      ],
+      "evidence": "Recovered signed ZEROETH guide beside the elected corner, inverse and native common Regard. Before selection the corner itself is unelected. Existing four boundary entries remain finite refusals. The aligned supported Cage/receiver mount from the exact elected object, issuer and actual receiving direction remains required.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "2 · particular legitimately unelected",
+        "4 · required readiness unqualified at the exact scope"
+      ]
+    },
+    {
+      "joint": "centered_return_reference",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_passage.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex"
+      ],
+      "consumer": "Ordinary NINTH and held Bar Return",
+      "workshop": "Snail ZEROETH Workshop, dependable centered SIX, native S-E-A-M–Seat tongue and nominal A04 benchmark",
+      "fields": [
+        "return_endpoints",
+        "engagement",
+        "registered_endpoints",
+        "oag_re_reference"
+      ],
+      "evidence": "Recovered both signed tongue endpoints and preserved centered SIX in the observable PRETEND comparison. Fitted straight centered SIX requires the owner-elected tangent from YT and the appropriate Camera/Bearing. The current experimental ratio proposal remains intentionally unelected, with Stringing and Chaining retained separately.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "2 · particular legitimately unelected",
+        "4 · required readiness unqualified at the exact scope"
+      ]
+    },
+    {
+      "joint": "bar_and_n_m",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex"
+      ],
+      "consumer": "Existing native SEVENTH state and RE-SOUNDING read",
+      "workshop": "WHAT-FOR upon WHAT-FOR Bar source and native signed staged Bar, ordered N18/M19 Cage and supported Rail Recovery Workshop",
+      "fields": [
+        "ordered_signed_measure",
+        "signed_open_faces",
+        "clear_forward_line",
+        "receiving_assent",
+        "mounting",
+        "signed_cage_mount",
+        "operative_tone",
+        "observationing_bell"
+      ],
+      "evidence": "Recovered the exact elected Bar endpoints, direction and measured FOUR at station −3, preserved a deliberately absent filed stage before acquisition. The authored 26-to-25 metric and finite mounted two-face entry cannot be inferred from the normalized .72 boundary. The closed Light and Seat-back adverse persist. Signed assent and tone receipt arise only at their own event.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "moving_axis_and_normal",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumer": "Ordinary Sounding, RE-SOUNDING and finite section reader",
+      "workshop": "Twenty-Fifth Horn/Tail and Cupping Workshop, Groundward lifted pivot, signed carried Head and both midpoint witnesses",
+      "fields": [
+        "moving_axis",
+        "intermediate_normal",
+        "signed_intermediate_handoff",
+        "supported_cup",
+        "qualified_resounding",
+        "fitted_originating_axis",
+        "fitted_opening_slice"
+      ],
+      "evidence": "Recovered carried Head center, +Y and reciprocal −Z axes and exact opposite midpoint comparisons. Actual B local Camera Eye, elected hand and supported facing need a same-occasion signed carry through NINTH, followed by the finite opened passage and same Letter. Authored RE-SOUNDING is an event of its own.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "central_pose",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumer": "Existing B prepared Hailing receiver and own NINTH",
+      "workshop": "Groundward 180 reference, fixed native post, Bill’s exact reciprocal formula, EIGHT unequal Camera bearings and independent B prior readiness",
+      "fields": [
+        "mounted_camera",
+        "same_occurrence_seventh",
+        "required_supported_b_pose"
+      ],
+      "evidence": "Recovered exact PRETEND fixed-post half-turn and inverse. The actual independently saved B HERE is displaced from that canonical axis. Need the signed translation-free local pose correspondence at the same elected centre and supported Camera, Hips/Seat and FOUR/FIFTH with B’s own reference. Camera remains independently owned and seated.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope"
+      ]
+    },
+    {
+      "joint": "fifth_purchasing",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+        "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex"
+      ],
+      "consumer": "Situated Camera ordinary TAMPING, NINTH and Tail",
+      "workshop": "Retained FIFTH opening RECEIPT, two signed ZERO–ONE references and structural Table +45° Guide construction",
+      "fields": [
+        "fifthPoint",
+        "issued_cut",
+        "second_yt_contact",
+        "materialTailReceipt"
+      ],
+      "evidence": "Recovered structural point and inverse unchanged. Its trace is outside both NINTH aperture faces and meets the retained receiver behind the origin. The actual folded ZERO–ONE/HALF–HALF cut and fitted FIFTH through the particular signed opening, Collar and SEVENTH needs the positive same-occurrence join, not the structural point.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "furnished_and_independent_receiving",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/reciprocal_optics.ex",
+        "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumer": "Signed two-row Harbor, Cabinet and exact Return",
+      "workshop": "Historical teacher–student Workshop, B’s authentic ROOMING and inherited FT/TF synthetic pair",
+      "fields": [
+        "acquisition",
+        "tail_pinning",
+        "mounted_width"
+      ],
+      "evidence": "Ready B and authored A are native and independently witnessed. Phase-0 Tail confirmation and material assent can stand empty. The selected J06 gap, independent Ray misses and held WIDTH block the tested path until the actual same-occasion supported receiving. B’s separate signed own-File RE-STEP has no acquisition of A’s offer.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "2 · particular legitimately unelected",
+        "3 · legitimate absent event, receipt or refusal",
+        "4 · required readiness unqualified at the exact scope"
+      ]
+    },
+    {
+      "joint": "finite_aperture_and_cage",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wedging_needle.ex",
+        "lib/public_situation_machine_turn_zero/architecture/common_pittoning.ex"
+      ],
+      "consumer": "Ordinary signed Closure and finite issuing entry",
+      "workshop": "Protected true finite Cage mouths, Monitor S-E-A-M at TWO, contemporary signed NEAR/FAR and earlier O₁ finite adverse",
+      "fields": [
+        "signed_loaded_purchase",
+        "installed_screen",
+        "mounted_ray_light_width",
+        "same_occurrence_joint",
+        "installed_support",
+        "occupied_passage",
+        "supported_pivot"
+      ],
+      "evidence": "The exact held Light and Eye refuse the NEAR pair; the separate forward control supplies its own +.4 measure. The selected O₁ loaded Needle–CAGE remains to be joined under the exact shape, issuing bounds, support and authorized Ray/Light and receiver for actual WIDTH. Mounted width cannot follow from outline dimension.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    },
+    {
+      "joint": "physical_body_and_footings",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex"
+      ],
+      "consumer": "Native Steering/Needle and Groundward readiness",
+      "workshop": "Native central Needle, both Little ROUNDING Footing histories, five Footing bearings and exact Hip–Sacral THREE through VII",
+      "fields": [
+        "loaded_center",
+        "signed_loaded_axis",
+        "loaded_deformation",
+        "fitted_footprint",
+        "mounted_opening",
+        "mounted_joint",
+        "fitted_originating_axis",
+        "actual_loaded_contact"
+      ],
+      "evidence": "Registered body landmarks and successive Footing comparisons. Same-occurrence loaded Footing, supported Cushion/Collar, actual pivot and carried THIRD to VII bind only with the active elected body phase. This appliance does not infer physical Ground contact from B’s seated Groundward reference.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope"
+      ]
+    },
+    {
+      "joint": "grounding_retention",
+      "producerPaths": [
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex"
+      ],
+      "consumer": "Groundward File, qualified native reception and both Folders",
+      "workshop": "Existing signed Groundward File trace, distinct Folders, published Side–Side VII and acquired Road return",
+      "fields": [
+        "fittedSegmentPinning",
+        "fitted_segment_pinning",
+        "exact_file_wall_crossing"
+      ],
+      "evidence": "Retain descriptor and TERM/sequence. Actual fitted authorship crossing and the TURN-specific pin to each appointed Folder await exact native receiver correspondence and inverse.",
+      "dispositions": [
+        "1 · existing signed registration recovered",
+        "4 · required readiness unqualified at the exact scope",
+        "3 · legitimate absent event, receipt or refusal"
+      ]
+    }
+  ],
+  "producerScan": {
+    "files": 50,
+    "literalMapFieldsByProducer": {
+      "acquired_tail.ex": [
+        "do",
+        "prior",
+        "re_zippering",
+        "take_up"
+      ],
+      "anchored_projectioning.ex": [
+        "engagement"
+      ],
+      "at_rest_bodily_section.ex": [
+        "contact"
+      ],
+      "at_rest_closure.ex": [
+        "arrangement",
+        "do",
+        "facet_direction",
+        "installed_screen",
+        "installed_standing_clear",
+        "installed_support",
+        "mounted",
+        "mounted_ray_light_width",
+        "occupied_passage",
+        "pose",
+        "receipt",
+        "release",
+        "selected",
+        "signed_loaded_purchase"
+      ],
+      "at_rest_conjoint.ex": [
+        "camera_join",
+        "collar",
+        "do",
+        "entry",
+        "exit",
+        "fifth",
+        "fitted_pinning",
+        "four_three_four_installed",
+        "roller_feet_and_line",
+        "support",
+        "terminal_four"
+      ],
+      "at_rest_docenting.ex": [
+        "acquired",
+        "do",
+        "interim_head_reappointment",
+        "internal_resounding",
+        "mounted_transfer",
+        "qualified_session"
+      ],
+      "at_rest_footings.ex": [],
+      "at_rest_on_on.ex": [
+        "closure",
+        "contact",
+        "do",
+        "materialReceipt",
+        "mount",
+        "oag_re_reference",
+        "receipt",
+        "regarding_side",
+        "secure",
+        "side",
+        "successor"
+      ],
+      "at_rest_receiving_course.ex": [
+        "acquired",
+        "bound_intervals",
+        "developed",
+        "directed_yt_toward_xt",
+        "do",
+        "fitted_opening",
+        "installed_disk",
+        "mounted_camera",
+        "realized_arrival",
+        "registered_endpoints",
+        "same_occurrence_joint",
+        "same_occurrence_seventh"
+      ],
+      "at_rest_restep.ex": [
+        "balance",
+        "do",
+        "fitted_room"
+      ],
+      "at_rest_table_gauge.ex": [
+        "do",
+        "mounted_gauge",
+        "qualified_same_occasion_meeting",
+        "receipt",
+        "station_arrival",
+        "station_binding"
+      ],
+      "at_rest_wedging_needle.ex": [],
+      "bearingings.ex": [
+        "calibratedPhysicalFit"
+      ],
+      "card_motor.ex": [
+        "do",
+        "else",
+        "filing",
+        "fittedContact",
+        "focus",
+        "head",
+        "held",
+        "history",
+        "interpolation",
+        "joint",
+        "piece",
+        "pocket",
+        "pocket_reference",
+        "pose",
+        "ready_threshold",
+        "reference_return",
+        "rooming",
+        "slice",
+        "terminalPin"
+      ],
+      "card_relationings.ex": [],
+      "card_threshold.ex": [
+        "interpolation",
+        "pocket"
+      ],
+      "clasped_passage.ex": [
+        "aperture",
+        "confirmation",
+        "finiteSecuring",
+        "interimInterimTail",
+        "receipt",
+        "receivingPurchase"
+      ],
+      "common_pittoning.ex": [
+        "do",
+        "mounted",
+        "supported_pivot"
+      ],
+      "computatorium.ex": [
+        "fitted_mount"
+      ],
+      "conjoint_zero.ex": [
+        "actual_contact",
+        "installed_transverse_section",
+        "materialConfirmation",
+        "materialTailAngle",
+        "materialTailReceipt",
+        "material_head_confirmation",
+        "material_permission",
+        "material_release",
+        "material_tail_pinning",
+        "mounted_common_pittoning",
+        "mounted_lanterning",
+        "mounted_opening",
+        "mounted_ray_origin",
+        "mounted_transfer",
+        "originating_pinning",
+        "pressure_law"
+      ],
+      "directed_harbor.ex": [
+        "do",
+        "second_pocket_contact"
+      ],
+      "embodied_regarding.ex": [
+        "cross",
+        "do",
+        "parameters"
+      ],
+      "first_xt_lineage.ex": [
+        "do",
+        "fitted_footprint",
+        "fold"
+      ],
+      "furnishing_surface.ex": [
+        "authoredMarks",
+        "clasp",
+        "do",
+        "draftRegion",
+        "draftSource",
+        "fourElection",
+        "image",
+        "interpolation",
+        "mounted",
+        "mountedFace",
+        "prospect",
+        "sourceMaterial"
+      ],
+      "groundward_upstanding.ex": [
+        "do",
+        "exact_file_wall_crossing",
+        "fittedSegmentPinning",
+        "fitted_opening_slice",
+        "fitted_originating_axis",
+        "fitted_segment_pinning",
+        "shell"
+      ],
+      "harbor_mouthing.ex": [
+        "activation",
+        "bellReceipt",
+        "contact",
+        "do",
+        "lanterning",
+        "netting",
+        "participation",
+        "receipt",
+        "sounding"
+      ],
+      "inscription_resolution.ex": [
+        "angle",
+        "handedness"
+      ],
+      "needle_mixing_regarding.ex": [
+        "continuation_through_five",
+        "fitted_contact",
+        "fitted_support",
+        "installed_needle_increment",
+        "locality",
+        "mounted",
+        "mounted_joint",
+        "permitted_loaded_sweep"
+      ],
+      "ninth_perch.ex": [],
+      "ordinary_framing.ex": [
+        "do",
+        "receipt"
+      ],
+      "projectioning_law.ex": [
+        "assent",
+        "clear_forward_line",
+        "intermediate_normal",
+        "mount",
+        "moving_axis",
+        "ordered_signed_measure",
+        "physical_face",
+        "receiving_assent",
+        "signed_cage_mount",
+        "signed_open_faces",
+        "signed_ribbon_to_column"
+      ],
+      "projectioning_manifold.ex": [
+        "actualPinning",
+        "do",
+        "mounted_registration"
+      ],
+      "received_hailing.ex": [
+        "carried",
+        "do",
+        "mounted",
+        "mounted_width",
+        "tail_pinning",
+        "turn"
+      ],
+      "reciprocal_optics.ex": [
+        "do"
+      ],
+      "resounding_readiness.ex": [
+        "collar",
+        "do",
+        "fitted_support",
+        "mounting",
+        "oag",
+        "observationing_bell",
+        "opened_yt_toward_yt",
+        "operative_tone",
+        "qualified_resounding",
+        "signed_intermediate_handoff",
+        "supported_cup"
+      ],
+      "retained_fifth.ex": [
+        "do",
+        "fifthPoint"
+      ],
+      "rooming_fashion.ex": [
+        "constituted",
+        "firstMaterialOpening",
+        "fittedLocality",
+        "materialConfirmation",
+        "mountedPin",
+        "secondMaterialConfirmation"
+      ],
+      "same_material_source.ex": [
+        "do"
+      ],
+      "same_needle_assembly.ex": [
+        "directed_yt_toward_xt",
+        "do",
+        "fitted_ft_tf",
+        "folded_face",
+        "installed_common_opening",
+        "material_four",
+        "qualified_lanterning",
+        "second_yt",
+        "signed_stitch",
+        "tip_patch",
+        "traversaling_subarc"
+      ],
+      "seam_contacts.ex": [],
+      "seventh_staging.ex": [
+        "do",
+        "seventh_staging"
+      ],
+      "situated_camera.ex": [
+        "do",
+        "issued_cut",
+        "joint",
+        "second_yt_contact"
+      ],
+      "terminal_bearinging.ex": [
+        "do",
+        "landing_receipt",
+        "mounted_terminal"
+      ],
+      "theatre_motor.ex": [
+        "result"
+      ],
+      "theatre_standing.ex": [
+        "actual_pressure",
+        "do",
+        "installed_support"
+      ],
+      "transverse_regarding.ex": [
+        "do",
+        "evaluatedTerm",
+        "mountedReceiver",
+        "seatedCeiling"
+      ],
+      "two_zero_localities.ex": [
+        "actual_issuing_basis",
+        "actual_issuing_point",
+        "actual_pupil",
+        "aperture",
+        "basis",
+        "do",
+        "elected_column_cross_five_receiver",
+        "embodied_to_axial",
+        "installed_receiver",
+        "issue_basis",
+        "issue_point",
+        "point",
+        "pupil"
+      ],
+      "upstanding_regarding.ex": [
+        "active",
+        "do",
+        "fittedSupport",
+        "interpolation",
+        "refusal",
+        "support",
+        "value"
+      ],
+      "workshop_needle_collar.ex": [
+        "actual_loaded_contact",
+        "do",
+        "elected",
+        "first_bump",
+        "installed",
+        "loaded_center",
+        "loaded_deformation",
+        "material_pressure",
+        "mounted",
+        "mounted_face",
+        "mounted_joint",
+        "qualified_candidate",
+        "signed_loaded_axis",
+        "supported_receiver",
+        "terminal_wall_camera"
+      ],
+      "zeroeth_issuing.ex": []
+    }
+  }
+}
