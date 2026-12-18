@@ -1,0 +1,8 @@
+# Bill Green XXIII · E₃, inherited Glass receiver and ordered Purchasing Angles · Receiving
+
+**AT REST YELLOW. Human Furnishing suspended.** Received the Human confirmation of E₃ curvature FOR the Living Eye through the intervening extent of the Glass Pair. The same JANUSITE Atlas and joint Needle crosswalk carry the existing THERE-HERE, FIVE/NEAR, Sounding Rod and historical Weather readings. Latest checked executable c9c3ca09 under Gobbs’s a65c74a4 seal. Earline’s independent 08cce5f7 Return retains scoped 180° and finite refusals on that same executable. The pre-round Invariants gate passed. [Human PRINT][print] · [Prior THERE-HERE Return](there-here-return.md) · [Weather and Purchasing Angle Return](sounding-weather-return.md) · [Gobbs seal][gobbs]
+
+The source retread will keep E₃, the opposed faces of the Projectioning Crossing, the one inherited Glass Pair, current native Glass datum, archived Key, owner and boundary scope separately addressable. The Door-of-origin and ordered actual TURN/Purchase connection remain subject to the signed read and exact source. This Receiving records the appointment and preflight only. [Invariants Entry](../../../../architecture/constitutional-invariants/rounds/bill-xxiii-e3-glass-ordered-purchases/entry.json)
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0ac2c9a5b3034c2349cb9ba9bdbfe8a048bf355b/docs/correspondencing/conjoint-e3-engagingmenting-inherited-glass-receiver-ordered-purchasing-angles-2026-12-18.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a65c74a4f4c71feb69323a6a721a30047abee0c6/docs/engineering/hardening-appliance-hallway/gobbs-there-here/README.md
