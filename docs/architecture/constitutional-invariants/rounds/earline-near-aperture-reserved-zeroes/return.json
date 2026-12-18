@@ -1,0 +1,264 @@
+{
+  "entry": {
+    "commit": "f326a875b1e8902eca0f29985987425936db4c6a",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-near-aperture-reserved-zeroes/entry.json"
+  },
+  "candidate": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-near-aperture-reserved-zeroes/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/near-aperture-reserved-zeros.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "7dad40dadc3e32863851b7d9d625ef448a6eea0b",
+    "profile": "Documentary independent record with exact peer executable 7f41802d6935b2dfab4d54c13359e57aeec89579, sealed at ab7cec6bf2125430b7e9d6581c325259c3253ad8, and baseline comparison to 29813049c1ef443017b5a762a02e11209e312f31. Fresh supplement implementation remains a separate candidate."
+  },
+  "register": {
+    "commit": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Maintained native CUBICAL census and the emergency stand-down on additional storage."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Verified exact ordinary Return and retained the centered SIX reference."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Distinguished the ordinary finite reference comparison and actual signed pane incidence. Elected mounted Ray and Light remain held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Reliable FOUR receives its own signed plane and existing finite boundary."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The authored THREE seam retains its distinct Throughing office alongside the Human correction at TWO."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Retained source bodily footing and central Needle without claiming fitted support."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Reused both native lawful Footing controls and exact Turn identities."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Preserved distinct retained Side–Side and source-local Folder offices. No elected stationary UP and OUT filing was supplied."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Compared stock, panes, and the reliable reference under their own dimensions and scopes."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Reproduced the signed ordered OAG tick. The elected station and its arrival remain unbound."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Preserved source-elected SEVENTH PINNING and the prohibition on creating a retained station from a comparison."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Reproduced exact ordinary Return and inherited centered SIX under the bounded command-rate comparisons."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Verified distinct pane/stock incidences and reserved origins. Finite elected WIDTH and material confirmation retain their own gates."
+    },
+    "CI-145": {
+      "standing": "held",
+      "account": "Read back the inherited command rates and signed OAG behavior. The appointed local Stringing-to-Chaining effort mapping remains due."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the exact pushed seal and Hallway and issue readback after this local seal."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed scoped authority and dependency preflight, candidate byte parity, and the bounded 14-module scan.",
+      "evidence": {
+        "commit": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/near-aperture-reserved-zeros.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Calculated signed finite pane incidences, cross-checked the ordinary shifted reference, and independently read both reserved synthetic references.",
+      "evidence": {
+        "commit": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/near-aperture-reserved-zeros.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Replayed native synthetic Rooming and the connected ordinary signed Gauge at three TURNs with exact Return and held station. Distinct typed ordinary reserved staging and mounted WIDTH remain held.",
+      "evidence": {
+        "commit": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/near-aperture-reserved-zeros.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Retained signed Camera and Sounding adverse evidence, centered SIX, both Footings, scope refusals and existing material holds.",
+      "evidence": {
+        "commit": "4ff49266484b03f2ab0665fd2bcb6e09a1197a96",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/near-aperture-reserved-zeros.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Finite issuing, elected Ray/Light WIDTH, mounted support, real assent, authorized station arrival and actual confirmation retain their signed qualification gates.",
+    "Both reserved ZERO offices preserve distinct identities. Interim standing alone confers no acquisition.",
+    "No additional Projectioning storage, release, deployment or Human acceptance."
+  ]
+}
