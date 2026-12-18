@@ -476,3 +476,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Sounding Bar FROM HERE · Recommissioning Receiving Return](earline-recommissioning-2026-12-18-receiving.md)
 - [Earline · RE-ANNEALING · Independent Interim Return](earline-re-annealing-source-sounding.md)
 - [Earline · RE-ANNEALING · Verified Return for the first native Sounding round](earline-re-annealing-native-witness.md)
+- [Earline · Wider Aperture · Receiving and First Independent Return](earline-wider-aperture-ninth.md)
