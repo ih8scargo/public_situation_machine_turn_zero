@@ -20,6 +20,83 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
 
   def bearing_axis, do: @up
 
+  @doc "Compare the held Eye and Light against the distinct registered transverse faces."
+  def aperture_widths(eye, light, chart) when chart in ~w(A B) do
+    paths = CardThreshold.source()["paths"]
+
+    [slate, near, far] =
+      Enum.map(~w(c-slate c-pane-near c-pane-far), &(paths[&1] |> hd() |> Enum.take(4)))
+
+    stock = "Computatorium.native_world/0#/stock/cb:monitor"
+
+    [[left, low, near_z], [right, high, far_z]] =
+      Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+
+    monitor_face = fn z ->
+      [[left, low, z], [right, low, z], [right, high, z], [left, high, z]]
+    end
+
+    point = &CardRelationings.point(&1, chart)
+
+    rays =
+      Map.new([eye: eye, light: light], fn {name, ray} ->
+        origin = point.(ray.origin)
+
+        {name,
+         %{
+           source: ray.source,
+           origin: origin,
+           direction: sub(point.(add(ray.origin, ray.direction)), origin)
+         }}
+      end)
+
+    faces =
+      Map.new(
+        [
+          {:slate, "twentieth-c-relationings.json#/paths/c-slate", slate},
+          {:near, "twentieth-c-relationings.json#/paths/c-pane-near", near},
+          {:far, "twentieth-c-relationings.json#/paths/c-pane-far", far},
+          {:monitor_near, stock, monitor_face.(near_z)},
+          {:monitor_far, stock, monitor_face.(far_z)},
+          {:reliable_four, "ProjectioningManifold.reliable/0#/monitor",
+           reliable()["monitor"]["corners"]}
+        ],
+        fn {name, source, corners} ->
+          [a, b, _, d] = signed = Enum.map(corners, point)
+
+          hits =
+            Map.new(rays, fn {office, ray} ->
+              {office, incidence(signed, ray.origin, ray.direction)}
+            end)
+
+          {name,
+           %{
+             source: source,
+             native_depth: List.last(hd(corners)),
+             corners: signed,
+             width: norm(sub(b, a)),
+             height: norm(sub(d, a)),
+             hits: hits,
+             signed_ray_span: finite_ray_span(hits, unit(sub(b, a)))
+           }}
+        end
+      )
+
+    %{chart: chart, standing: "registered finite comparison", rays: rays, faces: faces}
+  end
+
+  defp finite_ray_span(
+         %{
+           eye: %{point: eye, inside: true, parameter: t},
+           light: %{point: light, inside: true, parameter: s}
+         },
+         across
+       )
+       when t > 0 and s > 0,
+       do: dot(sub(light, eye), across)
+
+  defp finite_ray_span(_, _), do: nil
+
   def reliable do
     source = CardThreshold.source()
     [middle | _] = hd(source["seam"]["halfSections"])["path"]

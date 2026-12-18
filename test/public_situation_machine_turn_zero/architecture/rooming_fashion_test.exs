@@ -33,8 +33,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
 
   test "the one Groundward writer saves both localities, keeps distinct correspondence and refuses material Confirmationing" do
     owner = seat()
+    empty = read(owner)
+    zeros = get_in(empty, ~w(projectioning reservedZeros))
+    assert zeros["head"]["standing"] == "reserved"
+    assert zeros["head"]["replacement"] == nil
+    assert zeros["tail"]["standing"] == "reserved"
+    assert zeros["tail"]["reference"]["actualPinning"] == nil
+    refute zeros["head"]["identity"] == zeros["tail"]["identity"]
+    assert zeros["head"]["scope"]["identity"] == empty["frame"]["identity"]
+    assert zeros["tail"]["scope"] == zeros["head"]["scope"]
+    other = get_in(read(seat()), ~w(projectioning reservedZeros))
+    refute other["head"]["identity"] == zeros["head"]["identity"]
+    refute other["tail"]["identity"] == zeros["tail"]["identity"]
     one = draft(owner, ["garden"], "garden-notes", "First authorized String")
     initial = read(owner)
+    assert get_in(initial, ~w(projectioning reservedZeros)) == zeros
     assert initial["frame"]["one"]["constituted"] == nil
     assert initial["frame"]["two"]["constituted"] == nil
     refute initial["frame"]["offsetA"] == [0, 0, 0]
@@ -153,6 +166,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     refute head["comparisonReceipt"] == tail["comparisonReceipt"]
     assert read(owner)["record"]["pending"]["headComputation"] == head
     assert read(owner)["record"]["election"]["tailComputation"] == tail
+    assert get_in(read(owner), ~w(projectioning reservedZeros)) == zeros
 
     command = %{
       "election" => election["id"],

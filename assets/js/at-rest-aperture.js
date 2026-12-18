@@ -3100,6 +3100,10 @@ class Aperture {
     const passage = boundary.passage
     const stock = passage.support.stock_candidates[0]
     const piece = boundary.support.machine_piece
+    const {near, far, monitor_near: monitor, reliable_four: four} = piece.aperture_widths.faces
+    const nearSpan = near.signed_ray_span
+    const spanReading = nearSpan === null ? "paired forward NEAR span held" :
+      `signed NEAR ray span ${nearSpan.toFixed(4)} u`
     const chart = closure.side.toLowerCase()
     const ceiling = boundary.shared.ceiling.receiving_normal[chart]
     const flooring = boundary.shared.flooring.receiving_normal[chart]
@@ -3117,6 +3121,8 @@ class Aperture {
       `Nearest named stock ${closure.fit.nearest_stock.id} · bounds separation ${formatValue(closure.fit.nearest_stock.bound_separation)}. ` +
       `Surveyed threshold to inlet rise ${formatValue(passage.survey.inlet_rise)}. ` +
       `Nearby Collar stock ${stock.id} · bound separation ${formatValue(stock.bound_separation)}. ` +
+      `Registered widths · NEAR ${near.width.toFixed(2)} u · FAR ${far.width.toFixed(2)} u · ` +
+      `Monitor stock at S-E-A-M at TWO ${monitor.width.toFixed(2)} u · reliable FOUR ${four.width.toFixed(2)} u · ${spanReading}. ` +
       `${piece.appointment} · signed loaded Needle–Collar–receiver purchase and successor receipt remain open.`
   }
 

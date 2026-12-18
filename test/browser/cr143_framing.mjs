@@ -68,6 +68,11 @@ try {
     if(piece.appointment!=="Constitutioning Human Machine Piece" || piece.signed_loaded_purchase!==null ||
       piece.installed_screen!==null || piece.mounted_ray_light_width!==null || support.receipt!==null)
       throw Error("Machine Piece standing")
+    const aperture = piece.aperture_widths.faces
+    const widths = [aperture.near.width, aperture.far.width, aperture.monitor_near.width, aperture.reliable_four.width]
+    if(widths.some((width,i)=>Math.abs(width-[1.6,1.6,2.4,4][i])>1e-9) ||
+      aperture.near.native_depth>=aperture.far.native_depth || aperture.far.native_depth>=aperture.monitor_near.native_depth)
+      throw Error("NEAR, FAR, Monitor stock and reliable FOUR must read their own faces")
     if(shared.separation!==0 || shared.ceiling.receiving_normal.a[1]!==-1 ||
       shared.flooring.receiving_normal.a[1]!==1) throw Error("opposite boundary facings")
     const variants=[]
@@ -93,7 +98,7 @@ try {
     const back=await send({operation:"return",token:state.token})
     return {variants,turn:app.context.standing.turn,unchanged:before===snapshot(),returned:back.returned,stale:!!stale.refusal,
       floor:first.floor, ceiling:shared.ceiling.a, approachingFloor:shared.flooring.a,
-      piece:{appointment:piece.appointment,purchase:piece.signed_loaded_purchase}}
+      piece:{appointment:piece.appointment,purchase:piece.signed_loaded_purchase,aperture:piece.aperture_widths}}
   },bar)
   assert.equal(result.turn,0)
   assert.ok(result.stale&&result.returned&&result.unchanged)

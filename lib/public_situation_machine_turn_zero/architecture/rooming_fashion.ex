@@ -2,10 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
   @moduledoc "Persistent authored Fashioning in a signed ROOMING, with a separately elected and held material receiver."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestNativeIII,
     AtRestRestep,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     ConjointZero,
     FurnishingSurface,
     InauguralComingAboard,
@@ -40,6 +42,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
       {:ok,
        %{
          "identity" => key([owner_scope, holding, anchor, antecedent]),
+         "reservationScope" => key([owner_scope, holding, anchor]),
          "holding" => holding,
          "anchor" => anchor,
          "antecedent" => antecedent,
@@ -87,6 +90,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           |> Enum.map(&Map.drop(&1, ["grant"]))
       },
       "projectioning" => %{
+        "reservedZeros" => reserved_zeros(frame, cards, head, ribbon),
         "head" => %{
           "office" => "Head of String UP FROM HERE",
           "reference" => Map.take(head, ~w(needle cageSource civicSource frame))
@@ -107,6 +111,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         "helical" => "RoundaboutRegarding · native placed course"
       }
     }
+  end
+
+  defp reserved_zeros(frame, cards, head, tail) do
+    scope = Map.take(frame, ~w(identity holding anchor antecedent))
+    replacement = adopted_head(cards, frame)
+    edge = tail["edge"]
+    %{"origin" => origin, "basis" => basis} = head["frame"]
+    guide = ProjectioningManifold.reliable()["guide"]
+
+    %{
+      "head" => %{
+        "identity" => key([frame["reservationScope"], "interim-head-zero"]),
+        "office" => "FIRST ZERO · Interim Head of String",
+        "standing" => if(replacement, do: "authored Head adopted", else: "reserved"),
+        "scope" => scope,
+        "reference" =>
+          Map.take(head, ~w(cageSource voiceSource civicSource frame needle))
+          |> Map.put("frameB", %{
+            "origin" => CardRelationings.point(origin, "B"),
+            "basis" => Enum.map(basis, &ClaspedSections.vector(&1, "B"))
+          }),
+        "replacement" => replacement
+      },
+      "tail" => %{
+        "identity" => key([frame["reservationScope"], "interim-tail-zero"]),
+        "office" => "SECOND ZERO · Interim Tail of String PINNING",
+        "standing" => "reserved",
+        "scope" => scope,
+        "reference" =>
+          Map.take(tail, ~w(source center edge actualPinning))
+          |> Map.put("edgeB", Enum.map(edge, &CardRelationings.point(&1, "B")))
+          |> Map.put("guide", %{
+            "source" => "ProjectioningManifold.reliable/0#/guide",
+            "axisA" => guide["axis"],
+            "axisB" => ClaspedSections.vector(guide["axis"], "B")
+          })
+      }
+    }
+  end
+
+  defp adopted_head(cards, %{"holding" => holding, "antecedent" => antecedent}) do
+    with %{"ship" => ^holding} = turn <- TheatreStanding.current_turn(cards),
+         true <- AcquiredTail.valid?(cards, turn),
+         ^antecedent <- get_in(turn, ~w(reciprocalSuccession headTail result)) do
+      Map.put(antecedent, "prior", get_in(turn, ~w(reciprocalSuccession predecessor)))
+    else
+      _ -> nil
+    end
   end
 
   def interpolation_read(frame, cards, %{"frame" => identity, "digest" => digest} = request) do

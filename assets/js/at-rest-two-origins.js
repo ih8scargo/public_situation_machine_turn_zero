@@ -188,7 +188,7 @@ export class TwoOriginsRegarding {
     this.reading.textContent = seat
       ? `${signed.office}. ${signed.occupied ? "Seat taken" : "Seat available"}. Axial ZERO, ZERO and the horizontal Hip and sacral readings retain their own localities. ${signed.half_offices.map(({office, direction}) =>
         `${office} · (${direction.signed.join(", ")})`).join(". ")}. ${signed.required}`
-      : `${signed.human_originating_from}. ${signed.fourth_office}. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.`
+      : `${signed.human_originating_from}. ${signed.fourth_office}. ${signed.aperture_outline_office}. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.`
     aperture.invalidate()
   }
 

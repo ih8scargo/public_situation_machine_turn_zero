@@ -166,10 +166,12 @@ export class AtRestRoomingFashion {
   }
 
   render() {
-    const {frame, record, road, standing, regarding} = this.reading
+    const {frame, record, road, standing, regarding, projectioning} = this.reading
+    const zeros = Object.values(projectioning.reservedZeros)
     this.road.textContent = road.text
     this.road.title = road.placement
-    this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}.`
+    this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
+      zeros.map(zero => `${zero.office} · ${zero.standing}.`).join(" ")
     this.within.textContent = this.locality === "two" && record.two ?
       `FROM WITHIN · my saved TWO toward ${frame.two.address.join(", ")} · TURN ${frame.antecedent.turn} · Exact Return restores the entering Regard.` : ""
     this.pending.textContent = record.election?.tailComputation ?

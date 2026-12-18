@@ -15,7 +15,9 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
     FurnishingSurface,
     InauguralComingAboard,
     OrdinaryFraming,
+    ProjectioningManifold,
     ResponsiveApproach,
+    RoomingFashion,
     TheatreStanding
   }
 
@@ -147,6 +149,63 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
 
   defp replace(cards, wrapper),
     do: update_in(cards, ["traversaling_purchase", "turns", Access.at(-1)], wrapper)
+
+  test "a lawful authored Head retains its material predecessor and the reserved Tail", s do
+    command = fn cards, operation, attrs ->
+      assert {:ok, next} =
+               CardMotor.command(cards, :ft, operation, Map.put(attrs, "holding", "test"))
+
+      next
+    end
+
+    door = InauguralComingAboard.prepared()
+    [first | _] = InauguralComingAboard.pockets(door)
+
+    {:ok, lock} =
+      InauguralComingAboard.prospect(door, first["key"], [0, 0], ResponsiveApproach.initial())
+
+    seated =
+      CardMotor.initial()
+      |> command.("inaugural_seat", %{})
+      |> command.("inaugural_within", %{"direction" => 1})
+      |> command.("inaugural_rooming", %{"door" => door})
+      |> command.("inaugural_confirm", %{"lock" => lock})
+      |> command.("ordinary_aboard", %{})
+
+    {:ok, entrance} = RoomingFashion.frame(seated, "test", "synthetic-owner")
+    original = get_in(RoomingFashion.read(entrance, %{}, seated), ~w(projectioning reservedZeros))
+    binding = InauguralComingAboard.successor_candidate(seated)
+
+    {:ok, successor} =
+      InauguralComingAboard.successor_prospect(
+        seated,
+        Map.merge(binding, %{"address" => [0, 0], "placement" => "from-within"})
+      )
+
+    staged =
+      seated
+      |> command.("inaugural_successor", %{
+        "lock" => successor,
+        "face" => "A",
+        "expected_sequence" => seated["sequence"]
+      })
+      |> s.draft.("Signed synthetic replacement", 0)
+
+    proposed = FurnishingSurface.ordinary_proposal(staged)
+
+    acquired =
+      command.(staged, "surface_open", %{"token" => FurnishingSurface.token(staged, proposed)})
+
+    assert {:ok, frame} = RoomingFashion.frame(acquired, "test", "synthetic-owner")
+    zeros = get_in(RoomingFashion.read(frame, %{}, acquired), ~w(projectioning reservedZeros))
+    assert zeros["head"]["standing"] == "authored Head adopted"
+    assert zeros["head"]["identity"] == original["head"]["identity"]
+    assert zeros["head"]["replacement"]["turn"] == 1
+    assert zeros["head"]["replacement"]["revision"] == proposed["draftDigest"]
+    assert zeros["tail"]["identity"] == original["tail"]["identity"]
+    assert zeros["tail"]["standing"] == "reserved"
+    assert zeros["tail"]["reference"]["actualPinning"] == nil
+  end
 
   test "only the elected whole event advances the signed Floor", s do
     for h <- ~w(A B) do
@@ -431,6 +490,38 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
     assert piece.signed_loaded_purchase == nil
     assert piece.installed_screen == nil
     assert piece.mounted_ray_light_width == nil
+    faces = piece.aperture_widths.faces
+    assert_in_delta faces.near.width, 1.6, 1.0e-12
+    assert_in_delta faces.far.width, 1.6, 1.0e-12
+    assert_in_delta faces.monitor_near.width, 2.4, 1.0e-12
+    assert_in_delta faces.reliable_four.width, 4.0, 1.0e-12
+    assert faces.near.native_depth < faces.far.native_depth
+    assert faces.far.native_depth < faces.monitor_near.native_depth
+    assert faces.near.source != faces.far.source
+
+    inverse =
+      ProjectioningManifold.aperture_widths(
+        initial.encompassing.eye,
+        initial.encompassing.light,
+        "B"
+      )
+
+    for office <- Map.keys(faces), ray <- [:eye, :light] do
+      assert_in_delta inverse.faces[office].width, faces[office].width, 1.0e-12
+
+      case faces[office].hits[ray] do
+        nil ->
+          assert inverse.faces[office].hits[ray] == nil
+
+        hit ->
+          assert reciprocal = inverse.faces[office].hits[ray]
+          assert_in_delta reciprocal.parameter, hit.parameter, 1.0e-12
+          assert reciprocal.inside == hit.inside
+
+          assert norm(sub(CardRelationings.native_point(reciprocal.point, "B"), hit.point)) <
+                   1.0e-12
+      end
+    end
 
     for relation <- ~w(within alongside), which <- ~w(first second) do
       {:ok, chosen, _} = call.(opened, "arrange", relation)

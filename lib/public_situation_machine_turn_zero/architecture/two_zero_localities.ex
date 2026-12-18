@@ -239,6 +239,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
       voicing: point(mouth, chart, "CardThreshold.source/0#/paths/c-voice/0"),
       reliable_aperture_center:
         point(center, chart, "ProjectioningManifold.reliable/0#/monitor/center"),
+      aperture_outline_office: "Reliable FOUR projectioning comparison",
       fourth_issuing_seam_reference:
         point(seam_center, chart, "ProjectioningManifold.reliable/0#/seam"),
       represented_eye: point(body["eye"], chart, "TraversalingPurchase.medium/0#/eye/origin"),

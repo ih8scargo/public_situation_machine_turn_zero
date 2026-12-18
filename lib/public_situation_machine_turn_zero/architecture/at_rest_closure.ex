@@ -235,6 +235,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
         end),
       ribbon_cap: Enum.map(subject.section, point),
       prepared_receiver: Enum.map(subject.receiver["corners"] || [], point),
+      aperture_widths:
+        ProjectioningManifold.aperture_widths(
+          election.instrument.eye,
+          election.instrument.light,
+          election.regarding_side
+        ),
       projection:
         if(held.source["roadRegistration"] == encompassing.road["registration"],
           do: encompassing.projection
