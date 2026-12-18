@@ -576,3 +576,7 @@ The TWELVE supplement retains two independently constituted owner-local Screen a
 ### Gobbs · THERE-HERE reciprocal POINTS and ordinary Groundward Filing
 
 The exact ordinary NINTH places the signed POINTS and reads the live Camera and THE–PUBLIC opening. An explicit local Folder/File comparison carries the signed Groundward File and exact Return. Managed Chromium denied actual local folder access. The two independent receiving offices and finite J06 and Purchase controls retained their safeguards. [Receiving](gobbs-there-here/receiving.md) · [Return](gobbs-there-here/README.md) · [Verification](gobbs-there-here/verification.json) · [Hallway Return](returns/gobbs-there-here.json)
+
+### Gobbs · Sounding Rod, Weather Shapes and OAG
+
+[Hand-delivery Receiving](gobbs-sounding-rod/receiving.md) · [Invariants Receiving](../../architecture/constitutional-invariants/rounds/gobbs-sounding-rod-receiving/return.json). The exact THERE-HERE seal carries into the supplemental charge.
