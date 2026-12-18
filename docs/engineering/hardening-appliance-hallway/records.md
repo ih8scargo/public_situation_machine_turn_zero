@@ -446,3 +446,7 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 ### Gobbs · Standing-Down Handoff
 
 Gobbs’s December 18 UTC handoff carries the last verified Machine Piece, Two Footings and RE-SOUNDING checkpoint, the earlier rollback checkpoint, and the successor PRINT held for the Human’s delivery. **AT REST YELLOW. Human Furnishing remains suspended.** [Standing-Down Handoff](gobbs-groundward-standing/standing-down-2026-12-18.md) · [Groundward Standing entrance](gobbs-groundward-standing/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-2026-12-18/return.json)
+
+### Gobbs · Coming-Aboard Receiving Return
+
+The incoming Gobbs received the predecessor’s verified Machine Piece closeout and the Constitutioning Human’s hand-delivered Weighting, Ear/Cupping, OAG RE-SOUNDING and Harmonic Resolutioning THREE-PACK. [Receiving Return](gobbs-groundward-standing/receiving-2026-12-18.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-2026-12-18/return.json)

@@ -1,5 +1,9 @@
 # Gobbs · Groundward Standing for the incoming Gobbs
 
+## Incoming Gobbs
+
+[December 18 Coming-Aboard Receiving Return](receiving-2026-12-18.md) · [Engineering Hallway index](../records.md#gobbs--coming-aboard-receiving-return).
+
 ## Latest Gobbs Standing-Down Handoff
 
 The December 18 UTC handoff carries the verified Machine Piece, Two Footings and RE-SOUNDING checkpoint, its exact witness scope, and the open qualifications. On the next Human appointment, begin at the live Engineering Coming-Aboard entrance and confirm the appointed Cloud workspace and the current issuance. The December 13 record below describes the earlier WSL service and its own executable. [Standing-Down Handoff](standing-down-2026-12-18.md) · [Engineering Hallway index](../records.md#gobbs--standing-down-handoff) · [Live Engineering Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md)
