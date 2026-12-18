@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="12520pt" viewBox="0 0 950.4 12520" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="12951pt" viewBox="0 0 950.4 12951" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -4038,5 +4038,50 @@ L 689.370728 969.743158
 <text x="490.00" y="332.00" font-size="11" font-weight="400" fill="#9b3941">Both miss finite TWO. B’s emission election remains open.</text>
 <text x="26.00" y="378.00" font-size="12" font-weight="400" fill="#172f3d">HAILING received at B TURN 0 · no Tail PINNING or mounted forward passage in the receipt</text>
 <text x="26.00" y="398.00" font-size="12" font-weight="400" fill="#172f3d">Favorable PRETEND OVER ACROSS retained · RE-SOUNDING PENDING UN-BUTTONING</text>
+</g>
+<g id="harbor-seam-and-pointer-binding" transform="translate(0 12520)" role="img" aria-labelledby="harbor-seam-binding-title" font-family="DejaVu Sans,sans-serif" fill="#172f3d">
+  <title id="harbor-seam-binding-title">Signed wider Harbor separation and B’s retained Forward Light</title>
+  <rect width="950.4" height="431" fill="#eef3f5"/>
+  <text x="25" y="41" font-size="25" font-weight="700">Wider Harbor SEAM and B’s PINNING</text>
+  <text x="26" y="65" font-size="13">Bill Green XXIV · signed separation and retained Forward Light · AT REST YELLOW</text>
+  <rect x="25" y="86" width="438" height="272" rx="8" fill="#fff" stroke="#a9b9c3"/>
+  <rect x="483" y="86" width="442" height="272" rx="8" fill="#fff" stroke="#a9b9c3"/>
+  <text x="41" y="114" font-size="15" font-weight="700">Signed depth across B’s saved TWO</text>
+  <text x="41" y="137" font-size="11">Prepared R59 and reliable SEAM are on opposite sides.</text>
+  <path d="M58 220H431 M341 156V267" fill="none" stroke="#728b9b"/>
+  <text x="305" y="174" font-size="11">B TWO · 0</text>
+  <path d="M89 208H311" fill="none" stroke="#285675" stroke-width="5"/>
+  <circle cx="89" cy="208" r="4" fill="#285675"/>
+  <circle cx="311" cy="208" r="4" fill="#285675"/>
+  <path d="M343 232H423" fill="none" stroke="#916528" stroke-width="5"/>
+  <circle cx="343" cy="232" r="4" fill="#916528"/>
+  <circle cx="423" cy="232" r="4" fill="#916528"/>
+  <text x="83" y="195" font-size="11" fill="#285675">SEAM −3.509474 to −.413645 u</text>
+  <text x="222" y="254" font-size="11" fill="#916528">R59 +.028338 to +1.140764 u</text>
+  <text x="41" y="292" font-size="11">The finite SEAM has no contact with saved TWO.</text>
+  <text x="41" y="317" font-size="11" fill="#9b3941">Mounted wider Harbor corner and SEAM join remain unbound.</text>
+  <text x="499" y="114" font-size="15" font-weight="700">B’s Forward Light · directed cuts</text>
+  <text x="499" y="135" font-size="11">Schematic sequence · row parameters shown at the cuts</text>
+  <path d="M526 177H893" fill="none" stroke="#226b55" stroke-width="2"/>
+  <circle cx="526" cy="177" r="4" fill="#226b55"/>
+  <circle cx="675" cy="177" r="4" fill="#226b55"/>
+  <circle cx="875" cy="177" r="4" fill="#9b3941"/>
+  <text x="510" y="163" font-size="11" fill="#226b55">Retained Light</text>
+  <text x="504" y="198" font-size="11">Near t=0</text>
+  <text x="627" y="198" font-size="11">Far t=.132154</text>
+  <text x="793" y="198" font-size="11" fill="#9b3941">TWO outside</text>
+  <path d="M526 235H616" fill="none" stroke="#916528" stroke-width="2"/>
+  <path d="M616 235H875" fill="none" stroke="#916528" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="526" cy="235" r="4" fill="#916528"/>
+  <circle cx="616" cy="235" r="4" fill="#9b3941"/>
+  <circle cx="875" cy="235" r="4" fill="#916528"/>
+  <text x="510" y="222" font-size="11" fill="#916528">Center aim</text>
+  <text x="504" y="256" font-size="11">Near t=0</text>
+  <text x="593" y="256" font-size="11" fill="#9b3941">Monitor t=.165</text>
+  <text x="791" y="256" font-size="11">Center aim t=1</text>
+  <text x="499" y="292" font-size="11">Recorded HAILING carries the offered Ray and section.</text>
+  <text x="499" y="317" font-size="11" fill="#9b3941">Received Pointer PINNING and B’s emission remain open.</text>
+  <text x="25" y="384" font-size="12">Filed A Tail returned in both charts · live Tail readback fails after valid election</text>
+  <text x="25" y="406" font-size="12">Favorable PRETEND OVER ACROSS preserved · RE-SOUNDING remains PENDING UN-BUTTONING</text>
 </g>
 </svg>
