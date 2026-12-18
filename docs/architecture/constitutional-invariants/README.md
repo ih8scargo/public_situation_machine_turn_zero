@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[Conjoint SIXTH XT TO YT / YT TO XT · Human appointmenting](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/15488e85e69800a01570f8d29a753466cce55392/docs/architecture/constitutional-invariants/sixth-xt-to-yt-yt-to-xt-human-appointmenting-2026-12-17.md) — December 17, 2026. Human-adopted SIXTH curved Doll Stand and straight RE-STEPPING Wall TO references, discrete TOWARD Quadrangling Menting and SEVENTH variance; CI-007/078/127/129 supplement, existing identities preserved; executable verification pending.
+
 [December 13 Human reaffirmation — Slate, Keyboard and Tamping](slate-tamping-human-reaffirmation-2026-12-13.md) protects embodied RE-Referencing, CUBICAL particularization and inherited elevation offices; existing CI identities retained.
 
 [Seventeenth D Inspectioning](round-seventeen-d.md) records the discrete TURN, common frozen poses, HERE lip and reciprocal UPSTANDING inquiry. [24 dispositions](seventeenth-d-protection-register.json)
