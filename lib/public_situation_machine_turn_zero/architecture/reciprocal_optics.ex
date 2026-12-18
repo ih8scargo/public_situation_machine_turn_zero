@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRegarding,
     CardRelationings,
+    CollarRegistration,
     EmbodiedRegarding,
     FurnishingSurface,
     NinthPerch,
@@ -88,6 +89,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
       projected_two: %{
         source: "ProjectioningManifold.reliable/0 · Monitor S-E-A-M",
         seam: Enum.map(ProjectioningManifold.reliable()["seam"], sign)
+      },
+      sail_cloth: %{
+        stock: CollarRegistration.sail_cloth(side.chart),
+        regarding_from_ninth: %{
+          source: ninth.source,
+          corners: Enum.map(ninth.readable.corners, sign),
+          normal: sub(sign.(ninth.readable.normal), sign.([0, 0, 0])),
+          light_origin: readings["light"].origin
+        },
+        reciprocal_mount: nil
       },
       readings: readings
     }

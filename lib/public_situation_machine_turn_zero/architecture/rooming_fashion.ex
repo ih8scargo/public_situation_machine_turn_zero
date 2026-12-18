@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     AcquiredTail,
     AtRestNativeIII,
     AtRestRestep,
+    Bearingings,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -16,6 +17,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     RibbonSection,
     TheatreStanding
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, dot: 2, norm: 1, sub: 2]
 
   @road "THIS ONE LONGHOUSE GALLERY ROAD STANDING UP FROM HERE BY WAY OF STANDING OUT FROM HERE UP UPON THIS ONE ROOMING FROM HERE STANDING UP POCKETINGS TOWARD HERE FROM HERE FOR HERE."
   @poof "THIS ONE LITTLE POCKETING POOFING NEEDLE THING"
@@ -118,6 +122,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     replacement = adopted_head(cards, frame)
     edge = tail["edge"]
     %{"origin" => origin, "basis" => basis} = head["frame"]
+    %{"point" => head_point, "toward" => target} = head["needle"]
     guide = ProjectioningManifold.reliable()["guide"]
 
     %{
@@ -125,6 +130,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         "identity" => key([frame["reservationScope"], "interim-head-zero"]),
         "office" => "FIRST ZERO · Interim Head of String",
         "arc" => %{"office" => "Reference Arc", "circle" => "XT", "fittedLocality" => nil},
+        "directions" => two_directions(head["cageSource"], [head_point, target]),
         "standing" => if(replacement, do: "authored Head adopted", else: "reserved"),
         "scope" => scope,
         "reference" =>
@@ -143,6 +149,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "circle" => "right-hand YT",
           "fittedLocality" => nil
         },
+        "directions" => two_directions(tail["source"], edge),
         "standing" => "reserved",
         "scope" => scope,
         "reference" =>
@@ -154,6 +161,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
             "axisB" => ClaspedSections.vector(guide["axis"], "B")
           })
       }
+    }
+  end
+
+  defp two_directions(source, [first, last] = points) do
+    %{
+      "source" => source,
+      "standing" => "signed source segment",
+      "charts" =>
+        Map.new(~w(A B), fn chart ->
+          [from, toward] = signed = Enum.map(points, &CardRelationings.point(&1, chart))
+          axis = ClaspedSections.vector(ProjectioningManifold.bearing_axis(), chart)
+          guide = Bearingings.zeroeth(chart)["axis"]
+          across = cross(axis, guide)
+
+          read = fn start, finish ->
+            direction = sub(finish, start)
+            along = dot(direction, guide)
+            side = dot(direction, across)
+
+            %{
+              "from" => start,
+              "toward" => finish,
+              "direction" => direction,
+              "signedBearing" =>
+                if(abs(along) + abs(side) > 1.0e-9,
+                  do: :math.atan2(side, along) * 180 / :math.pi()
+                )
+            }
+          end
+
+          {chart,
+           %{
+             "forward" => read.(from, toward),
+             "reciprocal" => read.(toward, from),
+             "bearingGuide" => guide,
+             "bearingAxis" => axis,
+             "inverseResidual" =>
+               [first, last]
+               |> Enum.zip_with(signed, &norm(sub(&1, CardRelationings.native_point(&2, chart))))
+               |> Enum.max()
+           }}
+        end)
     }
   end
 

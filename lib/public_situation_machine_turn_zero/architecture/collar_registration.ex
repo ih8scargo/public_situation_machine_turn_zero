@@ -134,12 +134,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
     }
   end
 
+  def sail_cloth(face) when face in ~w(A B) do
+    [a, b, _, d] = purchases = sail_purchases()
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    project = &CardRelationings.point(&1, face)
+
+    %{
+      source: "/piece/fittings/sail/0/0–3",
+      purchases: Enum.map(purchases, project),
+      normal: sub(project.(normal), project.(@zero)),
+      mounted_screen: nil
+    }
+  end
+
+  defp sail_purchases do
+    [outline] = get_in(TraversalingPurchase.medium(), ~w(machinePiece fittings sail))
+    Enum.take(outline, 4)
+  end
+
   defp register(plane, pin, terminal, face) do
     medium = TraversalingPurchase.medium()
     fittings = medium["machinePiece"]["fittings"]
     [[collar, collar_end]] = fittings["collar"]
-    [[a, b, c, d | _]] = fittings["sail"]
-    purchases = [a, b, c, d]
+    purchases = sail_purchases()
     cup = medium["soundCup"]
 
     native = plane["pocket"]

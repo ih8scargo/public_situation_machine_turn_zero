@@ -254,6 +254,12 @@ export class DirectedHarbor {
           part("source").textContent+=" · PINNING from TURN "+c.previous.turn+" Tail · "+
             c.previous.extent+" → "+c.current.extent+" CUBICAL · Road from reliable HERE"
         }
+        const roundabout = h.continuity?.roundabout
+        if (roundabout) {
+          const coordinate = point => point.map(value => Number(value.toFixed(6))).join(", ")
+          part("source").textContent += " · Filed Return ["+coordinate(roundabout.filed_return)+
+            "] · computational PINNING ["+coordinate(roundabout.computational_pin)+"]"
+        }
         const clock = h.continuity?.time?.operator_clock
         if (clock) part("source").textContent += " · Operator Clock · " + clock.pending + " " + clock.standing
         if (h.selected) {

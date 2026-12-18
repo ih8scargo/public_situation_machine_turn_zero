@@ -537,7 +537,8 @@ export class AtRestConjoint {
         rows.push(
           ["Projected S-E-A-M at TWO", `${interval(local.projected_two.seam)} · Regard from NINTH`],
           ["ONE near aperture", `Eye ${near(local.near_aperture.hits.eye)} · Light ${near(local.near_aperture.hits.light)}`],
-          ["NINTH clearance", `Eye ${finite(local.readings.eye)} · Light ${finite(local.readings.light)}`]
+          ["NINTH clearance", `Eye ${finite(local.readings.eye)} · Light ${finite(local.readings.light)}`],
+          ["Sail Cloth", `${local.sail_cloth.stock.purchases.length} registered stock purchases · NINTH facing [${point(local.sail_cloth.regarding_from_ninth.normal)}] · reciprocal mount held`]
         )
       }
     }

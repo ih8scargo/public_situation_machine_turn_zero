@@ -171,7 +171,12 @@ export class AtRestRoomingFashion {
     this.road.textContent = road.text
     this.road.title = road.placement
     this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}. ` +
-      zeros.map(({office, standing, arc}) => `${office} · ${standing}. ${arc.circle} · ${arc.office} THROUGH SIX.`).join(" ")
+      zeros.map(({office, standing, arc, directions}) => {
+        const reference = directions?.charts[this.appliance.aperture.dataset.view] ?? directions?.charts.A
+        const bearing = direction => direction?.signedBearing == null ? "unavailable" : `${Number(direction.signedBearing.toFixed(6))}°`
+        const signed = reference ? ` Source bearing ${bearing(reference.forward)} · reciprocal ${bearing(reference.reciprocal)}.` : ""
+        return `${office} · ${standing}. ${arc.circle} · ${arc.office} THROUGH SIX.${signed}`
+      }).join(" ")
     this.within.textContent = this.locality === "two" && record.two ?
       `FROM WITHIN · my saved TWO toward ${frame.two.address.join(", ")} · TURN ${frame.antecedent.turn} · Exact Return restores the entering Regard.` : ""
     this.pending.textContent = record.election?.tailComputation ?

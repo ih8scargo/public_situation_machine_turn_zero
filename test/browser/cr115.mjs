@@ -87,6 +87,27 @@ const preview=/Only these particulars/
 const resume=!!process.env.PSM_RESUME
 const retained=process.env.PSM_CR115_PRIVATE
 const evidence={build,resume,layouts:[]}
+async function arcRead(actor) {
+  const panel = actor.page.locator("#at-rest-rooming-fashion")
+  const scope = panel.locator("[data-rooming-fashion-scope]")
+  const before = await actor.snapshot()
+  await actor.open(panel)
+  await scope.getByText(/Source bearing .* reciprocal/).waitFor()
+  const readings = await actor.hook.evaluate(el =>
+    window.liveSocket.owner(el).getHook(el).appliance.roomingFashion.reading.projectioning.reservedZeros)
+  for (const {arc, directions} of Object.values(readings)) {
+    assert.equal(arc.fittedLocality,null)
+    for (const row of Object.values(directions.charts)) {
+      assert.deepEqual(row.forward.from,row.reciprocal.toward)
+      assert.deepEqual(row.forward.toward,row.reciprocal.from)
+      assert.ok(Math.abs(Math.abs(row.forward.signedBearing-row.reciprocal.signedBearing)-180)<1e-9)
+      assert.ok(row.inverseResidual<1e-9)
+    }
+  }
+  await actor.button(panel.locator('[data-rooming-fashion="return"]'))
+  assert.deepEqual(await actor.snapshot(),before)
+  return readings
+}
 async function undertaking(actor,existing) {
   const {part,control,button,page}=actor
   const click=async key=>button(control(key))
@@ -168,6 +189,8 @@ try {
     const first=!resume && layout===layouts[0]
     const last=layout===layouts[2]
     const before=await a.snapshot(),landing=await b.snapshot()
+    const arcs={A:await arcRead(a),B:await arcRead(b)}
+    for (const key of ["head","tail"]) assert.notEqual(arcs.A[key].identity,arcs.B[key].identity)
     await undertaking(b,!first)
     const comparison=await tone(b,!first)
     await a.enter()
@@ -274,6 +297,10 @@ try {
       const {eye, light}=seams.readings
       assert.ok(seams.door.startsWith("ROOMING/"))
       assert.equal(seams.ninth_clearance.faces.length,2)
+      assert.equal(seams.sail_cloth.stock.purchases.length,4)
+      assert.equal(seams.sail_cloth.regarding_from_ninth.corners.length,4)
+      assert.notDeepEqual(seams.sail_cloth.stock.purchases,seams.sail_cloth.regarding_from_ninth.corners)
+      assert.equal(seams.sail_cloth.reciprocal_mount,null)
       assert.equal(seams.near_aperture.source,"twentieth-c-relationings.json#/paths/c-pane-near")
       assert.equal(seams.near_aperture.hits.eye.inside,false)
       assert.equal(seams.near_aperture.hits.light.inside,false)
@@ -327,7 +354,7 @@ try {
     assert.deepEqual(await a.snapshot(),before)
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
-    evidence.layouts.push({layout,comparison,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
+    evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
       standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
       order:receipt.optical_course, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,

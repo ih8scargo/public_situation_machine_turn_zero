@@ -133,6 +133,13 @@ async function approach(profile, width, height, input) {
       assert.equal(c.time.human_aperture.take_up,null)
       assert.equal(c.time.human_aperture.relinquish.operation,"surface_open")
       assert.ok(c.time.human_aperture.relinquish.occasion>0)
+      assert.deepEqual(c.roundabout.occurrence,c.time.human_aperture.relinquish)
+      assert.deepEqual(c.roundabout.computational_pin,c.pin)
+      assert.equal(c.roundabout.roundabout_reference.predecessor,1)
+      assert.ok(c.roundabout.return_inverse_residual<1e-9)
+      assert.equal(c.roundabout.tail_closure.fitted_end,null)
+      assert.equal(c.roundabout.supported_return,null)
+      assert.deepEqual(b.purchase.continuity.roundabout.occurrence,c.roundabout.occurrence)
       assert.deepEqual(c.time.human_aperture,b.purchase.continuity.time.human_aperture)
       const clock=c.time.operator_clock
       assert.deepEqual(clock,b.purchase.continuity.time.operator_clock)

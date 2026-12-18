@@ -129,6 +129,13 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
     assert occasion == cards["piece"]["occasion"]
     assert a.time.human_aperture == b.time.human_aperture
     assert a.time.operator_clock.pending == "COB completion with qualified Return"
+    assert a.roundabout.occurrence == event
+    assert a.roundabout.computational_pin == a.pin
+    assert a.roundabout.roundabout_reference.predecessor == 1
+    assert a.roundabout.return_inverse_residual < 1.0e-9
+    assert a.roundabout.tail_closure.fitted_end == nil
+    assert a.roundabout.supported_return == nil
+    assert a.roundabout.seventh == a.current.phase
 
     replaced =
       update_in(cards["events"], fn events ->
@@ -138,6 +145,7 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
       end)
 
     refute get_in(AcquiredTail.read(replaced, "A"), [:time, :human_aperture, :relinquish])
+    refute get_in(AcquiredTail.read(replaced, "A"), [:roundabout])
     assert a.time.operator_clock == b.time.operator_clock
     assert a.time.operator_clock.occurrence.turn == 2
 

@@ -53,6 +53,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
            }
 
     refute zeros["head"]["identity"] == zeros["tail"]["identity"]
+
+    for key <- ~w(head tail), chart <- ~w(A B) do
+      source = zeros[key]["directions"]
+      assert source["source"]
+
+      assert %{"forward" => forward, "reciprocal" => reciprocal, "inverseResidual" => residual} =
+               source["charts"][chart]
+
+      assert forward["from"] == reciprocal["toward"]
+      assert forward["toward"] == reciprocal["from"]
+      assert is_number(forward["signedBearing"]) and is_number(reciprocal["signedBearing"])
+      assert_in_delta abs(forward["signedBearing"] - reciprocal["signedBearing"]), 180, 1.0e-9
+      assert residual < 1.0e-9
+    end
+
     assert zeros["head"]["scope"]["identity"] == empty["frame"]["identity"]
     assert zeros["tail"]["scope"] == zeros["head"]["scope"]
     other = get_in(read(seat()), ~w(projectioning reservedZeros))

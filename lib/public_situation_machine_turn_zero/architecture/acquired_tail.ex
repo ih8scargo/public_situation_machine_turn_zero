@@ -7,13 +7,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
     AtRestStorybooking,
     Bearingings,
     CardRelationings,
+    CollarRegistration,
     ConstitutionalAlignment,
     DirectedHarbor,
     OrdinaryFraming,
     ProjectioningManifold,
     SameMaterialSource,
-    TheatreStanding
+    SeventhStaging,
+    TheatreStanding,
+    TwoArrows
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   # Only acquisition fields. Subsequent Regarding and the live pose are not
   # part of the recorded occurrence. Normalize native and stored JSON keys.
@@ -156,6 +161,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
         },
         previous: predecessor,
         pin: CardRelationings.point(r["pinning"], chart),
+        roundabout: roundabout(cards, t, prior, current, relinquish, chart),
         purchase_from: if(predecessor, do: predecessor.tail),
         same_path:
           if(prior, do: prior["reciprocalSuccession"]["road"]["path"] == r["road"]["path"]),
@@ -170,6 +176,63 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
   end
 
   def course(_, _, _), do: nil
+
+  defp roundabout(_cards, _turn, _prior, _current, nil, _chart), do: nil
+
+  defp roundabout(cards, turn, prior, current, occurrence, chart) do
+    held = TwoArrows.held(prior)
+    closure = TwoArrows.closing_read(%{"plane" => turn["plane"]}, held)
+    bar = SeventhStaging.observation(cards, turn["ship"])
+    sign = &CardRelationings.point(&1, chart)
+    receipt = turn["reciprocalSuccession"]
+
+    %{
+      occurrence: occurrence,
+      material: Map.take(receipt, ~w(turn revision)),
+      here: current.here,
+      computational_pin: sign.(receipt["pinning"]),
+      filed_return: sign.(turn["return"]),
+      return_inverse_residual:
+        norm(sub(CardRelationings.native_point(sign.(turn["return"]), chart), turn["return"])),
+      roundabout_reference: %{
+        source: held["source"],
+        from: if(held["origin"], do: sign.(held["origin"])),
+        toward: current.here,
+        predecessor: prior && prior["index"]
+      },
+      tail_presentation: %{
+        office: "PRETEND YT TOWARD YT Tail OUT OF the Monitor",
+        source: %{
+          revision: "c771624ef150c2a0fb4b294bb47cfad6bd41ba64",
+          path: "docs/architecture/geometry/yt-ground-field-reservation-2026-11-16.md"
+        },
+        authored_road: receipt["road"]["registration"],
+        terminal: current.tail
+      },
+      tail_closure: %{
+        source: get_in(closure, ["line", "source"]),
+        endpoints: if(line = closure["line"], do: Enum.map([line["from"], line["toward"]], sign)),
+        comparison: get_in(closure, ["comparison", chart]),
+        fitted_end: closure["end"],
+        refusal: closure["refusal"]
+      },
+      seventh: current.phase,
+      filed_bar: if(bar && bar.filed, do: Map.take(bar.filed, [:occasion, :station, :fraction])),
+      sail_cloth_transfer:
+        case CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], turn, chart) do
+          %{"openedAt" => opened, "cupToCollar" => transfer} ->
+            Map.take(
+              transfer,
+              ~w(sailclothSource purchases transported collarBasis inverseResidual)
+            )
+            |> Map.put("openedAt", opened)
+
+          _ ->
+            nil
+        end,
+      supported_return: nil
+    }
+  end
 
   defp previous(_, nil, %{"index" => 1} = t, _) do
     if t["succession"]["pin"] == ProjectioningManifold.reliable()["here"]["center"],
