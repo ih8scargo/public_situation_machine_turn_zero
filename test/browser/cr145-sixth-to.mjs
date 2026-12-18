@@ -287,7 +287,10 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       if (ownScreen) {
         assert.deepEqual(ownScreen.bow_comparison.at(-1), ownScreen.center)
         assert.ok(ownScreen.center_residual < 1e-9)
+        assert.equal(ownScreen.turn, electedTurn)
+        assert.equal(ownScreen.phase, electedTurn > 0 ? "recorded" : "prepared")
       }
+      if (electedTurn > 0) assert.ok(ownScreen)
       const tableMotion = reading.table_regarding.road_in_table_basis
       if (electedTurn === 0) assert.equal(tableMotion, null)
       else {

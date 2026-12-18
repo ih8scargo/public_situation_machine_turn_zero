@@ -60,7 +60,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
     }
   end
 
-  def with_local(reading, %{receiver: %{corners: corners, origin: origin}, reference: source}) do
+  def with_local(reading, %{receiver: %{corners: corners, origin: origin}, turn: index}) do
+    owner_screen(
+      reading,
+      corners,
+      origin,
+      "AtRestOpening.receiver · saved TWO",
+      index,
+      "prepared"
+    )
+  end
+
+  def with_local(reading, _), do: reading
+
+  def with_recorded(reading, %{"plane" => plane, "index" => index}, chart) do
+    owner_screen(
+      reading,
+      signed(plane["corners"], chart),
+      point(plane["center"], chart),
+      "CardMotor · same authenticated TURN receiver",
+      index,
+      "recorded"
+    )
+  end
+
+  defp owner_screen(reading, corners, origin, source, index, phase) do
     center = corners |> Enum.reduce([0, 0, 0], &add/2) |> scale(0.25)
     start = hd(reading.bow_string.center_return)
 
@@ -68,6 +92,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
       reading
       | own_screen: %{
           source: source,
+          turn: index,
+          phase: phase,
           center: center,
           corners: corners,
           center_residual: norm(sub(center, origin)),
@@ -76,8 +102,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.BowStringRegard do
         }
     }
   end
-
-  def with_local(reading, _), do: reading
 
   defp midpoint(a, b), do: scale(add(a, b), 0.5)
   defp point(native, chart), do: CardRelationings.point(native, chart)

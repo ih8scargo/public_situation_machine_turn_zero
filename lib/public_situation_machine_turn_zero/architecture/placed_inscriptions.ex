@@ -32,6 +32,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     stand = sixth.diagonals.b
     %{source: wall_source, face: wall_face} = longhouse = TransverseCircuit.longhouse_wall()
     bow = BowStringRegard.read(longhouse, chart)
+
+    bow =
+      with %{turn: index} <- contract,
+           %{turn: %{"index" => ^index} = turn} <- SameMaterialSource.read(cards) do
+        BowStringRegard.with_recorded(bow, turn, chart)
+      else
+        _ -> bow
+      end
+
     [lower_left, _, _, upper_left] = wall_face["corners"]
     left_edge = signed([lower_left, upper_left], chart)
     midpoint = average(lower_left, upper_left)
@@ -172,7 +181,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
       particular:
         directed(crossing, sixth.turn, chart) ++
           material(cards, contract, chart) ++
-          List.wrap(elected_lantern && elected_lantern.inscription),
+          List.wrap(elected_lantern && elected_lantern.inscription) ++
+          own_screen_row(bow, chart),
       comparisons: comparison,
       bow_string: bow,
       table_regarding: table_regarding(turn_regard, chart),
@@ -205,10 +215,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
 
     bow = BowStringRegard.with_local(inscriptions.bow_string, local)
 
-    %{inscriptions | fixed: fixed ++ pinning_rows(zeroes, inscriptions.chart), bow_string: bow}
+    %{
+      inscriptions
+      | fixed: fixed ++ pinning_rows(zeroes, inscriptions.chart),
+        particular: inscriptions.particular ++ own_screen_row(bow, inscriptions.chart),
+        bow_string: bow
+    }
   end
 
   def with_local(inscriptions, _), do: inscriptions
+
+  defp own_screen_row(%{own_screen: %{center: center, source: source, phase: phase}}, chart) do
+    [
+      row(
+        "own-screen-center",
+        "Own Screen center",
+        :comparison,
+        source,
+        [center],
+        chart,
+        nil,
+        phase
+      )
+    ]
+  end
+
+  defp own_screen_row(_, _), do: []
 
   defp bow_rows(%{triangle: triangle, bow_string: bow, screen: screen}, chart) do
     angle = if(abs(triangle.normalized_dot) < 1.0e-9, do: "90°", else: "Held angle")
