@@ -1,0 +1,328 @@
+{
+  "route": "/machine/at-rest",
+  "profile": "isolated synthetic authenticated constitutional succession",
+  "nativeExecutable": "21e6ae754316c497dd255c82b907aebe255bafe9",
+  "servedTree": "3084826cc8c7ff6bcdf4655b57f3b792b7e0e98d",
+  "exUnit": {
+    "passed": 41,
+    "failed": 0
+  },
+  "connected": {
+    "ownerChecks": [
+      {
+        "owner": "B",
+        "turn": 0,
+        "returned": true
+      },
+      {
+        "owner": "A",
+        "turn": 0,
+        "returned": true
+      }
+    ],
+    "distinctTerms": true,
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    },
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ]
+  },
+  "hailing": {
+    "first": {
+      "bounds": [
+        2,
+        10
+      ],
+      "issuingGap": {
+        "depth": 0.8365384615384619,
+        "distance": 1.163461538461538,
+        "side": "before"
+      },
+      "receivingGap": {
+        "depth": 1.9460505128322954,
+        "distance": 0.05394948716770464,
+        "side": "before"
+      },
+      "purchaseKind": "line",
+      "purchaseArea": 0,
+      "exactReturn": true,
+      "unchangedTurns": [
+        1,
+        0
+      ],
+      "materialReceipts": 0,
+      "ownSourceRetained": true
+    },
+    "controls": {
+      "unanswered": true,
+      "withdrawn": true,
+      "declined": true,
+      "stale": true,
+      "altered": true,
+      "replay": true,
+      "wrongActor": true,
+      "wrongPurpose": true
+    },
+    "reentry": {
+      "bounds": [
+        2,
+        10
+      ],
+      "issuingGap": {
+        "depth": 0.8365384615384619,
+        "distance": 1.163461538461538,
+        "side": "before"
+      },
+      "receivingGap": {
+        "depth": 1.9460505128322954,
+        "distance": 0.05394948716770464,
+        "side": "before"
+      },
+      "purchaseKind": "line",
+      "purchaseArea": 0,
+      "exactReturn": true,
+      "unchangedTurns": [
+        1,
+        0
+      ],
+      "materialReceipts": 0,
+      "ownSourceRetained": true
+    },
+    "recipientReturnedAndIssuerReadSeparateOutcome": true
+  },
+  "nativeReadback": {
+    "distinctAuthenticatedOwners": true,
+    "distinctRoomingFrames": true,
+    "fixedBodilyReferenceInChartA": {
+      "eye": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      },
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "origin": [
+          3,
+          3.63,
+          -1
+        ]
+      },
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "fixedWorldZeroFootSeatA": [
+      [
+        3,
+        0,
+        -2
+      ],
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "fixedWorldZeroFootSeatB": [
+      [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    ],
+    "preparedSquareFold": {
+      "foldAxle": [
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "foldDegrees": 90,
+      "foldInverseResidual": 0.0
+    },
+    "owners": [
+      {
+        "office": "B",
+        "turn": 1,
+        "picked_door": "ROOMING/01",
+        "retained_cupping_turns": [
+          1
+        ],
+        "cup_applied": false,
+        "supported_cup": null,
+        "succession": {
+          "refusal": "TerminalBearinging.read/1 requires two consecutive authored receipts on the same signed material and Holding."
+        },
+        "absent_file_lock_refused": true
+      },
+      {
+        "office": "A",
+        "turn": 1,
+        "picked_door": "ROOMING/01",
+        "retained_cupping_turns": [
+          1
+        ],
+        "cup_applied": false,
+        "supported_cup": null,
+        "succession": {
+          "refusal": "TerminalBearinging.read/1 requires two consecutive authored receipts on the same signed material and Holding."
+        },
+        "absent_file_lock_refused": true
+      }
+    ]
+  }
+}

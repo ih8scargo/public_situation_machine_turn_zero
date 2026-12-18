@@ -698,3 +698,7 @@ The sixteen native B corner readbacks, one-unit COB rise, separate Caging and pe
 ### Gobbs · Reciprocal CLAMSHELL from B · Interim Receiving
 
 Gobbs receives B’s independently constituted HERE and the authenticated capability comparison through the existing ordinary LiveView. The prior signed Crossing, PRETEND and material holds carry. [Interim Return](gobbs-reciprocal-clamshell-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-clamshell-interim/return.json)
+
+### Gobbs · Reciprocal CLAMSHELL from B · Final Qualification Return
+
+Independent authenticated fixture Standings in both directions preserve their own Standing and TERM through chart change, local request, paired offers and exact Return. The signed visiting NINTH mounting, common forward Light and operative Cupping succession remain held. [Qualification Return](gobbs-reciprocal-clamshell-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-clamshell-final/return.json)
