@@ -421,7 +421,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
 
   defp lanterning(cards, chart, %{turn: index, road: road}) do
     rule = TheatreMotor.stationary_rule(cards)
-    fields = ~w(station source count if branch then status revision antecedent fileBinding)
+    fields = ~w(station source count if branch then status revision antecedent)
 
     with %{"station" => "projectioning-cross", "antecedent" => ^index, "status" => status} <-
            rule,

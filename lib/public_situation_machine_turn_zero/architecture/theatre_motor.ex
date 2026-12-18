@@ -186,14 +186,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
       }
 
       reading = station_reading(cards, rule)
+      standing = cards["theatre_standing"] || %{}
+      previous = standing["ordinary_rule"] || %{}
+      attention = standing["sensory_attention"]
 
-      next =
-        Map.put(
-          cards,
-          "theatre_standing",
-          Map.put(cards["theatre_standing"] || %{}, "ordinary_rule", reading)
-        )
+      standing =
+        if is_map(attention) and Map.take(previous, Map.keys(rule)) != rule do
+          Map.put(standing, "sensory_attention", Map.delete(attention, "selected"))
+        else
+          standing
+        end
 
+      next = Map.put(cards, "theatre_standing", Map.put(standing, "ordinary_rule", reading))
       {:ok, next, "Ordinary Stationing · prospective IF–THEN", reading}
     else
       {:error,
@@ -207,12 +211,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TheatreMotor do
   def stationary_rule(cards) do
     rule = get_in(cards, ["theatre_standing", "ordinary_rule"])
 
-    if rule do
+    if rule && rule["fileBinding"] == station_file_binding(cards) do
       proposal = FurnishingSurface.ordinary_proposal(cards)
 
-      if rule["revision"] == proposal["draftDigest"] &&
-           rule["fileBinding"] == station_file_binding(cards) &&
-           rule["antecedent"] == proposal["from"] do
+      if rule["revision"] == proposal["draftDigest"] && rule["antecedent"] == proposal["from"] do
         station_reading(cards, rule)
       else
         rule

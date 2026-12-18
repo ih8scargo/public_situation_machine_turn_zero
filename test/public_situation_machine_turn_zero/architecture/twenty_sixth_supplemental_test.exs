@@ -84,8 +84,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
 
     assert FurnishingSurface.ordinary_proposal(changed)["draftDigest"] == digest
 
-    assert %{"result" => nil, "status" => "preceding STAGING", "fileBinding" => ^binding} =
-             TheatreMotor.stationary_rule(changed)
+    assert is_nil(TheatreMotor.stationary_rule(changed))
 
     assert {:error, _} =
              CardMotor.command(changed, :ft, "ordinary_unbutton", %{
@@ -96,9 +95,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthSupplementalTes
     assert {:error, _} =
              SensoryRegarding.attention(changed, %{"target" => "staged", "revision" => digest})
 
-    assert {:ok, _, _, %{"result" => "unbutton", "fileBinding" => refreshed}} =
+    retained = %{"selected" => %{"target" => "first"}, "targets" => %{"first" => %{}}}
+    changed = put_in(changed, ["theatre_standing", "sensory_attention"], retained)
+
+    assert {:ok, renewed, _, %{"result" => "unbutton", "fileBinding" => refreshed}} =
              TheatreMotor.appoint_station(changed, rule)
 
     refute refreshed == binding
+
+    assert get_in(renewed, ["theatre_standing", "sensory_attention"]) ==
+             Map.delete(retained, "selected")
   end
 end
