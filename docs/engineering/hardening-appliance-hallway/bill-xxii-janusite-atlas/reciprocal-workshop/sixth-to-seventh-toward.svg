@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1640" viewBox="0 0 1200 1640" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2020" viewBox="0 0 1200 2020" role="img" aria-labelledby="title desc">
 <title id="title">Corrected SIXTH references. Diagonal A ascends and Diagonal B descends.</title>
 <desc id="desc">Historic elevation and exact native FOUR signed corner order share A ascending and B descending with no relabeling. The signed plates retain the original SIXTH survey and add the FOUR directed legs, invariant Table arc, reciprocal elevation and Gallery Head controls.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26665b"/></marker>
 <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a45428"/></marker>
 <style>text{font-family:system-ui,sans-serif;fill:#1b3530}.title{font-size:31px;font-weight:700}.sub{font-size:16px;fill:#455f54}.head{font-size:19px;font-weight:700}.txt{font-size:15px}.small{font-size:13px;fill:#455f54}.aText{font-size:15px;font-weight:700;fill:#26665b}.bText{font-size:15px;font-weight:700;fill:#a45428}.panel{fill:#fffefa;stroke:#91a99d}.shape{fill:#edf5ed;stroke:#a3b8ab}.edge{stroke:#749286;stroke-width:1.5;fill:none}.a{stroke:#26665b;stroke-width:3;fill:none;marker-end:url(#a)}.b{stroke:#a45428;stroke-width:3;fill:none;marker-end:url(#b)}.l{stroke:#59796e;stroke-width:2;fill:none}.dash{stroke:#a45428;stroke-dasharray:5 5;stroke-width:2;fill:none}</style>
-</defs><rect width="1200" height="1640" fill="#f6f6ec"/>
+</defs><rect width="1200" height="2020" fill="#f6f6ec"/>
 <text x="32" y="49" class="title">SIXTH straight references · A ascends, B descends</text>
 <text x="33" y="79" class="sub">Richard’s retained orientation · historical elevation, native corner chart and signed sections</text>
 <rect x="32" y="106" width="555" height="324" rx="12" class="panel"/>
@@ -171,6 +171,13 @@
 <text x="64" y="1491" class="small" text-anchor="start">.45 u</text>
 <text x="329" y="1471" class="small" text-anchor="start">Both translated caps miss the finite rim.</text>
 <text x="329" y="1495" class="small" text-anchor="start">Exact Cage Head stays on its source opening.</text>
+<path d="M100 1549L100 1462L187 1462Z" class="a"/>
+<path d="M100 1476L114 1476L114 1462" class="edge"/>
+<circle cx="187" cy="1462" r="4" fill="#26665b"/>
+<text x="117" y="1445" class="small">.45 u in +X</text>
+<text x="111" y="1482" class="small">90°</text>
+<text x="195" y="1450" class="small">Full center</text>
+<text x="163" y="1509" class="small">.45√2 u</text>
 <text x="54" y="1582" class="small" text-anchor="start">Gallery surface is an independent candidate. The current Head transform is retained.</text>
 <text x="633" y="1313" class="head" text-anchor="start">Head Needle and Tail Guide · A plan</text>
 <text x="634" y="1336" class="small" text-anchor="start">A X / −Z · signed source segments for the two Arc offices</text>
@@ -193,4 +200,46 @@
 <text x="639" y="1558" class="small" text-anchor="start">Dotted mouth → Cage-center comparison 1.666192 u.</text>
 <text x="639" y="1582" class="small" text-anchor="start">Actual ONE, linchpin √2 and both mounted PINNINGs held.</text>
 <text x="34" y="1625" class="small" text-anchor="start">Atlas Inspectioning placement · exact source geometry and labelled holds · native implementation remains a separate office.</text>
+
+<text class="title" x="34" y="1667">Bow String and Screen-center Return · signed comparison</text>
+<text class="sub" x="34" y="1695">Source centers are distinct marks. Current native returns retain their actual endpoint addresses.</text>
+<rect x="32" y="1715" width="555" height="270" rx="12" class="panel"/>
+<rect x="612" y="1715" width="555" height="270" rx="12" class="panel"/>
+<text class="head" x="54" y="1744">A elevation · Z / Y</text>
+<text class="head" x="634" y="1744">Reciprocal B · +Y / −Z</text>
+<text class="small" x="54" y="1766">Z/Y projection; each finite face retains its source extent.</text>
+<text class="small" x="634" y="1766">B Y = A Z + 5.02; vertical −Z is native UP.</text>
+<polyline class="a" points="152.00,1894.00 154.86,1894.15 161.57,1894.32 168.28,1894.29 174.99,1894.06 181.67,1893.64 188.30,1893.02 190.00,1892.81 194.88,1892.20 201.38,1891.20 207.79,1890.01 214.09,1888.62 220.28,1887.06 225.98,1885.42 226.33,1885.32 232.22,1883.40 237.96,1881.31 243.51,1879.06 248.87,1876.64 254.03,1874.08 257.14,1872.37 258.97,1871.36 263.68,1868.50 268.15,1865.51 272.37,1862.39 276.33,1859.15 280.02,1855.80 281.09,1854.71 283.42,1852.34 286.54,1848.79 289.37,1845.15 291.89,1841.43 294.10,1837.65 296.00,1833.80"/>
+<polyline class="dash" points="181.52,1866.91 184.85,1866.91 188.18,1866.91 191.51,1866.91 194.84,1866.91 198.17,1866.91 201.50,1866.91 204.83,1866.91 208.16,1866.91 211.49,1866.91 214.82,1866.91 218.15,1866.91 221.48,1866.91 224.81,1866.91 228.14,1866.91 231.47,1866.91 234.80,1866.91"/>
+<circle cx="296.00" cy="1919.80" r="4" fill="#26665b"/>
+<circle cx="295.28" cy="1833.80" r="4" fill="#a45428"/>
+<circle cx="318.91" cy="1781.42" r="4" fill="#3c7686"/>
+<circle cx="296.00" cy="1833.80" r="4" fill="#26665b"/>
+<polyline class="edge" points="296.00,1833.80 335.00,1808.00"/>
+<text class="small" x="340" y="1812">SIX Return meets SEAM</text>
+<polyline class="edge" points="318.91,1781.42 360.00,1789.00"/>
+<text class="small" x="365" y="1793">Gallery full center</text>
+<polyline class="edge" points="296.00,1919.80 343.00,1930.00"/>
+<text class="small" x="348" y="1934">Nominal FOUR full center</text>
+<polyline class="edge" points="234.80,1866.91 314.00,1894.00"/>
+<text class="small" x="319" y="1898">Card 8 Bow terminal</text>
+<text class="small" x="55" y="1955">Solid · source SIX path TOWARD upper SEAM     Dashed · archived Bow samples</text>
+<text class="small" x="55" y="1975">Physical Monitor front center lies .01 u from the SEAM datum.</text>
+<polyline class="a" points="731.00,1894.00 733.86,1894.15 740.57,1894.32 747.28,1894.29 753.99,1894.06 760.67,1893.64 767.30,1893.02 769.00,1892.81 773.88,1892.20 780.38,1891.20 786.79,1890.01 793.09,1888.62 799.28,1887.06 804.98,1885.42 805.33,1885.32 811.22,1883.40 816.96,1881.31 822.51,1879.06 827.87,1876.64 833.03,1874.08 836.14,1872.37 837.97,1871.36 842.68,1868.50 847.15,1865.51 851.37,1862.39 855.33,1859.15 859.02,1855.80 860.09,1854.71 862.42,1852.34 865.54,1848.79 868.37,1845.15 870.89,1841.43 873.10,1837.65 875.00,1833.80"/>
+<polyline class="dash" points="760.52,1866.91 763.85,1866.91 767.18,1866.91 770.51,1866.91 773.84,1866.91 777.17,1866.91 780.50,1866.91 783.83,1866.91 787.16,1866.91 790.49,1866.91 793.82,1866.91 797.15,1866.91 800.48,1866.91 803.81,1866.91 807.14,1866.91 810.47,1866.91 813.80,1866.91"/>
+<circle cx="875.00" cy="1919.80" r="4" fill="#26665b"/>
+<circle cx="874.28" cy="1833.80" r="4" fill="#a45428"/>
+<circle cx="897.91" cy="1781.42" r="4" fill="#3c7686"/>
+<circle cx="875.00" cy="1833.80" r="4" fill="#26665b"/>
+<polyline class="edge" points="875.00,1833.80 919.00,1808.00"/>
+<text class="small" x="924" y="1812">SIX Return meets SEAM</text>
+<polyline class="edge" points="897.91,1781.42 926.00,1789.00"/>
+<text class="small" x="931" y="1793">Gallery full center</text>
+<polyline class="edge" points="875.00,1919.80 923.00,1930.00"/>
+<text class="small" x="928" y="1934">Nominal FOUR full center</text>
+<polyline class="edge" points="813.80,1866.91 903.00,1894.00"/>
+<text class="small" x="908" y="1898">Card 8 Bow terminal</text>
+<text class="small" x="635" y="1955">Solid · source SIX path TOWARD upper SEAM     Dashed · archived Bow samples</text>
+<text class="small" x="635" y="1975">Physical Monitor front center lies .01 u from the SEAM datum.</text>
+<text class="small" x="35" y="2004">Owner-local centered material Return and Bow PINNINGs await the same signed face, phase and support.</text>
 </svg>

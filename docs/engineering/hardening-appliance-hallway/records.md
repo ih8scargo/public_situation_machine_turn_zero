@@ -560,3 +560,7 @@ Bill receives the concurrent charge on exact Gobbs 73a13018 and returns the sign
 ### Bill Green the Twenty-Third · the Miss FOR PRETENDING, OAG and Lanterning
 
 Bill returns the appointed departure alongside the independent signed Table and Road decompositions, exact finite J06 refusal and native guarded Lanterning comparison. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/miss-pretending-witness.json)
+
+### Bill Green the Twenty-Third · Upstanding Triangle and Bow String
+
+Bill returns the signed Gallery triangle, clearly differentiated Screen centers, fixed SIX and Card 8 Bow endpoints, exact optical adverse and the same-text File control on both verified executables. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return.md) · [Placed Atlas plate](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg) · [Signed witness](bill-xxii-janusite-atlas/reciprocal-workshop/bow-return-witness.json)
