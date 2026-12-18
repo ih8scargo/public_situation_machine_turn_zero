@@ -2,6 +2,8 @@
 
 The retained ONE stands UP FOR the CUBICAL Letter Caging for this Stewardly Co-Captain COB. The COB stands OUT BY ONE and ZERO–ONE stands THROUGH the ONE FROM OVER ACROSS. The existing source gives a Cage address edge, a prepared Road return at its chosen end, and ordinary directed Gauge ticks. The elected station correspondence and an authorized Weighting dependency remain distinct open joins. [Human commissioning][print] · [Receiving](zero-one-weighting-receiving.md) · [Gobbs preceding Return][gobbs]
 
+The current commissioning continues through the NEAR Aperture and S-E-A-M at TWO supplements. The continuation records the candidate’s wired ordered Gauge tick, the two reserved Head/Tail offices and the FOUR-through-SIXTEEN source correspondence still needed at the elected station. [Supplemental Return](near-aperture-nil-retreading.md)
+
 ## ZERO–ONE and the signed Road Point
 
 | Relation in A | Recorded operands in model units |
