@@ -616,3 +616,7 @@ Received the Human’s RE-ANNEALING PRINT. The interim recovers the DLC uncertai
 ### Bill Green XXIV · Wider Aperture · Interim Return
 
 Received the wider-aperture appointment. The first Atlas Return identifies the fixed Seat pivot and Diorama receiving constraint, records plan/elevation/section coordinates and the prepared NINTH visibility adverse, and recovers the native Chaining and Stringing account boundaries and their commensurability conditions. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-wider-aperture.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-wider-aperture/return.json)
+
+### Bill Green XXIV · Finite Window and Second Witness · Interim Return
+
+Received THERE standing first, the FOUR + FOUR measuring appointment, the retained originating FROM, and Returning Hailings through FIVE. The Atlas Return recovers the finite Glass sections and separates scalar placed OUT from OAG basis coordinates and center, height, course and arrival. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-finite-window-second-witness.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-finite-window-second-witness/return.json)
