@@ -662,3 +662,7 @@ Gobbs receives the continuation of /02–/08 and the appointed outside-Floor PRE
 ### Gobbs · Seven Door-local PRETEND Pocketings · Final Return
 
 Fourteen surveyed /02–/08 registrations now read through the existing Gallery Regarding with exact signed inverse and ordinary Return. The appointed outside-Floor relation carries. Independent receiver, fitted support, passage and material receipt remain held. [Final Return](gobbs-seven-door-pocketing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-pocketing-final/return.json)
+
+### Gobbs · Seven Door actual receiving · Interim Receiving
+
+Gobbs receives the separate qualification of each independent receiver, fitted support and signed passage for ROOMING/02–/08. The prior outside-Floor PRETEND registration and current material holds carry into the native and historical review. [Interim Return](gobbs-seven-door-actual-receiving-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-actual-receiving-interim/return.json)
