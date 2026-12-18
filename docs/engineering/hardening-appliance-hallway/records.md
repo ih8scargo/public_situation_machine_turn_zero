@@ -468,3 +468,7 @@ The ordinary Helmet carries both signed Collar readings and the historical finit
 ### Bill Green the Twenty-Third · Central Needle, TWO ZERO–ZEROs and PIVOTING
 
 Bill receives the Human's supplemental correction within the existing Reciprocal AT REST charge. The Atlas records the center and differentiated ZERO–ZEROs as appointed, calculates the three historical signed HALF spans, and traces the existing OAG tick and whole-framing guard to their exact fitment limits. **AT REST YELLOW.** [Atlas continuation](bill-xxii-janusite-atlas/reciprocal-workshop/central-needle-pivoting.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-central-needle-pivoting/return.json)
+
+### Bill Green the Twenty-Third · Weightless COB and reciprocal Projectioning RE-TREADING
+
+Bill receives the Human's correction and revises XXIII-01 through XXIII-06. FIRST PUFFING and SECOND XT carry successive finite Cushion footprints. The retained issuing controls and elected Projectioning WIDTH have separate witness scopes. The centered SIX Return remains independent of PRETEND Weighting. **AT REST YELLOW.** [Atlas continuation](bill-xxii-janusite-atlas/reciprocal-workshop/weightless-cob-retreading.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-weightless-cob-retreading/return.json)
