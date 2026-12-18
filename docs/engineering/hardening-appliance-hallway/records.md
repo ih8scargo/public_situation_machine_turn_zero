@@ -460,3 +460,7 @@ The handoff banks the verified Plates 15–17 and 37-row register, Gobbs’s bou
 ### Bill Green the Twenty-Third · Coming-Aboard Receiving Return
 
 Bill XXIII receives the Human-delivered Reciprocal AT REST Workshop Atlas charge on the inherited Forward Engineering line. Plates 15–17 and the 37-entry register carry forward from the verified handoff. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/bill-xxiii-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-coming-aboard/return.json)
+
+### Bill Green the Twenty-Third · Reciprocal Workshop and Storybooking first interim
+
+The ordinary Helmet carries both signed Collar readings and the historical finite Cushion miss. Six atomic register rows record the appointed pivot, the remaining carried support and each separate contact, the retained /02 material section and the independent B Cushion source. **AT REST YELLOW.** [First interim](bill-xxii-janusite-atlas/reciprocal-workshop/first-interim.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-workshop-first-interim/return.json)
