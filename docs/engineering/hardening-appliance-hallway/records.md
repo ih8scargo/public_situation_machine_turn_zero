@@ -604,3 +604,7 @@ The outgoing handoff banks the last verified Wharf Receiving and EIGHTH Return, 
 ### Bill Green the Twenty-Fourth · Coming-Aboard Receiving Return
 
 Bill Green XXIV receives Forward Engineering on the same JANUSITE Atlas and the exact Gobbs native reference `96100a1a`. The signed AT REST seams and the Cupping and RE-CUPPING research charge are received. **AT REST YELLOW. Human Furnishing suspended.** [Receiving Return](bill-xxii-janusite-atlas/bill-xxiv-receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-coming-aboard/return.json) · [Bill’s standing issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+
+### Bill Green XXIV · First Reading of the sealed successor
+
+The signed source review reconciles seated and oblique OUT components, keeps the prepared R59 and historical FOUR controls distinct, and traces the existing narrow twist readers and full Sounding boundary. **AT REST YELLOW.** [First Reading](bill-xxii-janusite-atlas/bill-xxiv-successor-first-reading.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-successor-first-reading/return.json)
