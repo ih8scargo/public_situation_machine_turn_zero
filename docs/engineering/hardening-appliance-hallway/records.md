@@ -750,3 +750,7 @@ The one-link charge carries the signed geometry and opens native conditional res
 ### Gobbs · TENTH, SIX–SIX, OAG and lexical Calibrationing · Final Return
 
 The existing conditional evaluator, owner-local result registration, signed Stationing and separate lexical/Cupping reads were verified. Their authorized FOUR A result and receiver-local lexical Calibrationing joins remain held. [Final Return](gobbs-oag-lexical-calibration-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-oag-lexical-calibration-final/return.json)
+
+### Gobbs · OUT BY and Traversaling Arc · Interim Receiving Return
+
+The pinned §FIVE qualification examines the signed midway hypothesis, independent arc PINNINGs, FIFTH purchase, B-local 180° election and exact Return. The predecessor, live CR-002 and .534454429, .273857317 and independent .016 u controls carry. Executable `7d4fea3667892860f54c802d18dea7133b83a4c1`. [Interim Receiving Return](gobbs-out-by-traversaling-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-out-by-traversaling-interim/return.json)
