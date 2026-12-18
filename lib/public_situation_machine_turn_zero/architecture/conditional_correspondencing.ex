@@ -91,6 +91,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
        head: prepared.head,
        tail: prepared.tail,
        cupping: own(story, restep, lock, cards),
+       ear: ResoundingReadiness.cupping(cards, turn),
        direction: "Sail Cloth FROM BEHIND standing TOWARD",
        horn: HornTunneling.read(cards, "A")["staged"],
        lanterning: lanterning,

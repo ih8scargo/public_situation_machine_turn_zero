@@ -168,6 +168,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert reading.file["revision"] == "revision"
     assert reading.cupping.requested
     assert reading.cupping.twist.applied == false
+    assert reading.ear.prepared.cup == [3, 1.81, -3.69]
+    assert reading.ear.retained == []
+    assert reading.ear.oag == nil
+    assert reading.ear.qualified_resounding == nil
+    assert reading.ear.operative_tone == nil
+    assert reading.ear.observationing_bell == nil
     assert reading.direction == "Sail Cloth FROM BEHIND standing TOWARD"
     assert reading.released == false
     assert reading.out_reading == nil

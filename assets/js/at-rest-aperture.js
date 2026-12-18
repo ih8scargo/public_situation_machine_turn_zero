@@ -2916,6 +2916,18 @@ class Aperture {
       this.element("on-on-sound").disabled = !reading.readback || Boolean(reading.closure)
       this.element("on-on-tone").disabled = this.element("on-on-sound").disabled
       if (!reading.readback) this.element("on-on-sound-reading").textContent = ""
+      const weighting = reading.readback?.weighting
+      const weightOutput = this.element("on-on-weighting")
+      weightOutput.hidden = !weighting
+      if (weighting) {
+        const {machine_piece, cob, conjoint} = weighting.reference
+        const {side, station, conditioning} = weighting.regarding
+        weightOutput.textContent = `Reference Weighting · Machine Piece ${machine_piece} · COB ${cob} · ` +
+          `Conjoint ${conjoint}. Prepared Regarding · View ${side} · Bar station ${station} · ` +
+          `${conditioning.join(" · ")}. Operative load held.`
+      } else {
+        weightOutput.textContent = ""
+      }
       this.element("on-on-scan-reading").hidden = !reading.scan
       this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
       if (reading.section === "on-on") {

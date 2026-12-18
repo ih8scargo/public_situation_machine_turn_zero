@@ -23,7 +23,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     SensoryRegarding,
     SeventhStaging,
     TheatreStanding,
-    TransverseRegarding
+    TransverseRegarding,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -98,6 +99,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         {:error,
          "Fashion a signed String with a finite section and directed Tail in this Holding and Pocketing."}
     end
+  end
+
+  @doc "Read invariant Weighting beside the elected signed placement. The fitted load is held."
+  def weighting(%{side: side, contact: contact, subject: subject, station: station}) do
+    medium = TraversalingPurchase.medium()
+    point = &CardRelationings.point(&1, side)
+    piece = medium["machinePiece"]
+    [collar_axis] = piece["fittings"]["collar"]
+
+    %{
+      reference: %{machine_piece: 3, cob: 1, conjoint: 4},
+      regarding: %{
+        source: medium["source"],
+        side: side,
+        machine_piece: piece["id"],
+        collar_axis: Enum.map(collar_axis, point),
+        seat: point.(medium["seat"]),
+        sacral: point.(medium["sacral"]),
+        bar_contact: point.(contact),
+        station: station,
+        subject: subject,
+        conditioning: medium["standing"]
+      },
+      operative: nil
+    }
   end
 
   defp eligible(cards, holding) do
@@ -226,6 +252,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
        "hz" => hz,
        "level" => level,
        "endpoint" => hz * ratio,
+       "standing" => "prospective",
        "secure" => nil
      })}
   end

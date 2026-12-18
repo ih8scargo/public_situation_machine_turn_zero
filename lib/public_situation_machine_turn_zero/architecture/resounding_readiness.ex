@@ -89,6 +89,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
     }
   end
 
+  @doc "Read the Cup and successive retained Cupping registrations at the current Horn occurrence."
+  def cupping(cards, preceding) do
+    course = TraversalingPurchase.course(cards) || %{}
+    turns = course["turns"] || []
+    medium = TraversalingPurchase.medium()
+
+    retained =
+      with %{"index" => ^preceding, "ship" => holding} <- List.last(turns),
+           true <- is_binary(holding) and holding == course["ship"] do
+        for %{"ship" => ^holding, "index" => index} = turn <- Enum.take(turns, -2),
+            %{"cupToCollar" => cloth, "openedAt" => opening} <-
+              [CollarRegistration.acquired(turns, turn, "A")] do
+          %{
+            turn: index,
+            opened_at: opening,
+            sail_cloth: cloth["sailclothSource"],
+            bearing: cloth["signedDegrees"],
+            projected_footing:
+              Map.take(turn["footingCorrespondence"] || %{}, ~w(section index receiving))
+          }
+        end
+      else
+        _ -> []
+      end
+
+    %{
+      prepared: %{cup: medium["soundCup"], source: medium["source"]},
+      retained: retained,
+      oag: nil,
+      qualified_resounding: nil,
+      operative_tone: nil,
+      observationing_bell: nil
+    }
+  end
+
   defp cloth_disposition(nil, nil), do: "filed source comparison"
   defp cloth_disposition(nil, _), do: "prepared comparison"
   defp cloth_disposition(_, _), do: "retained signed comparison"

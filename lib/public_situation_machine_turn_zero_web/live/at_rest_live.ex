@@ -1235,8 +1235,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     result =
       case result do
-        {:ok, next, %{reading: _} = reply} ->
-          {:ok, next, Map.merge(reply, on_on_info(socket, cards, next))}
+        {:ok, next, %{reading: reading} = reply} ->
+          info = on_on_info(socket, cards, next)
+
+          reading =
+            if Map.has_key?(info, :score) and
+                 AtRestOnOn.check_subject(cards, holding, next.subject) == :ok do
+              Map.put(reading, :weighting, AtRestOnOn.weighting(reading))
+            else
+              reading
+            end
+
+          {:ok, next, Map.merge(%{reply | reading: reading}, info)}
 
         other ->
           other
@@ -2772,7 +2782,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     with true <- params["guard"] == tone.guard,
          {:ok, next, %{sound: measurement}} <- AtRestOnOn.sound(state, revision, params),
-         true <- state.subject.revision == measurement["revision"] do
+         :ok <- AtRestOnOn.check_subject(cards, holding, next.subject),
+         true <- next.subject.revision == measurement["revision"] do
       if params["operation"] == "tone" do
         with true <- socket.assigns.identity == :recognized and socket.assigns.succession == true,
              {:ok, saved} <-

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestOnOn,
     CardMotor,
     ProjectioningLaw,
     CardRelationings,
@@ -9,6 +10,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     ResoundingReceiver,
     ResoundingReadiness
   }
+
+  test "Weighting stands across reciprocal charts independently of placement and Sounding" do
+    reference = %{
+      side: "A",
+      contact: [1, 2, 3],
+      subject: %{source: "signed-section", revision: "term"},
+      station: 1
+    }
+
+    here = AtRestOnOn.weighting(reference)
+    there = AtRestOnOn.weighting(%{reference | side: "B", station: 5})
+
+    assert here.reference == %{machine_piece: 3, cob: 1, conjoint: 4}
+    assert there.reference == here.reference
+    assert there.regarding.bar_contact == CardRelationings.point(here.regarding.bar_contact, "B")
+    assert there.regarding.seat == CardRelationings.point(here.regarding.seat, "B")
+
+    assert there.regarding.collar_axis ==
+             Enum.map(here.regarding.collar_axis, &CardRelationings.point(&1, "B"))
+
+    assert there.regarding.subject == here.regarding.subject
+    assert here.regarding.station == 1
+    assert there.regarding.station == 5
+    assert here.operative == nil and there.operative == nil
+
+    assert {:ok, sound} =
+             AtRestOnOn.comparison(%{"ratio" => 0.5, "eligible" => true}, %{hz: 440, level: 0.0})
+
+    assert sound["endpoint"] == 220
+    assert sound["level"] == 0
+    assert sound["standing"] == "prospective"
+    assert sound["secure"] == nil
+  end
 
   test "the filed reference remains available before ordered cards exist" do
     reading = ResoundingReadiness.read(%{})

@@ -289,6 +289,7 @@ try {
     await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
       .dataset.architectureReading).refused?.includes("Holding"))
     assert.equal((await read()).readback,null)
+    assert.ok(await page.locator("#at-rest-on-on-weighting").isHidden())
     await press("return")
     await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, original)
 
