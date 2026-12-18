@@ -1,0 +1,818 @@
+{
+  "candidate": "2352e2e62776c71bc6b6df34f8ab275a3ae60b8b",
+  "historical_sources": {
+    "exact_revisions": {
+      "antique_engineering_hallway": "290a196eb4d859ec8d5707d6b8cc80d26c575ec3",
+      "experimental_continuity_lab": "12cd2d6b2ab8bfbd653ed41ae4d7b5d3a6ccf5d4",
+      "antique_main": "c0c3a47e7228aeaf1eba39abd2783dffa13aabf9"
+    },
+    "identical_family_csv_sha256": "0da342b9571129f0faab70e347f127b0fb210966b9449b61a527603588cce35f",
+    "identical_shape_csv_sha256": "dc848db3a5bb602ba08ef4a98ddd282cf93b432921d6321dfc6f1b86fdc7dad4",
+    "families": [
+      {
+        "shape_id": "shape_stable_wobble",
+        "default_family_hint": "stable_wobble",
+        "balance_class": "centered",
+        "intensity_class": "low",
+        "wobble_class": "stable_wobble",
+        "drift_bias": "neutral",
+        "notes": "Diagnostic baseline. The situation is moving lightly enough to be measured."
+      },
+      {
+        "shape_id": "shape_wobble_wobble",
+        "default_family_hint": "wobble_wobble",
+        "balance_class": "centered",
+        "intensity_class": "medium",
+        "wobble_class": "wobble_wobble",
+        "drift_bias": "alternating",
+        "notes": "Attention is brought to bear. The learner becomes aware that the situation is moving."
+      },
+      {
+        "shape_id": "shape_directional_escalation",
+        "default_family_hint": "directional_escalation",
+        "balance_class": "skewed",
+        "intensity_class": "high",
+        "wobble_class": "wobble_wobble",
+        "drift_bias": "directional",
+        "notes": "One side of the traversal begins to overweight the other."
+      },
+      {
+        "shape_id": "shape_repair_rebalancing",
+        "default_family_hint": "repair_rebalancing",
+        "balance_class": "centered",
+        "intensity_class": "medium",
+        "wobble_class": "wobble_wobble",
+        "drift_bias": "recovering",
+        "notes": "The learner recruits support, perspective, or adjustment to rebalance the traversal."
+      },
+      {
+        "shape_id": "shape_regulated_wobble",
+        "default_family_hint": "regulated_wobble",
+        "balance_class": "centered",
+        "intensity_class": "high",
+        "wobble_class": "stable_wobble",
+        "drift_bias": "regulated",
+        "notes": "XT and YT are successfully balanced so output can be sustained."
+      }
+    ],
+    "verified_canonical_display_ids": {
+      "shape_stable_wobble": "shape_stable_wobble_wobbling",
+      "shape_wobble_wobble": "shape_free_wobble_wobbling",
+      "shape_directional_escalation": "shape_directionally_escalationing_excursioning",
+      "shape_repair_rebalancing": "shape_repairing_rebalancing_through_recursioning_directioning_able_escalationing_excursioning",
+      "shape_regulated_wobble": "shape_regulationing_wobble_wobbling"
+    },
+    "canonical_SL5_round_trip": "SL5:shape_regulationing_wobble_wobbling",
+    "historical_pull_operands": [
+      {
+        "shape_id": "shape_stable_wobble",
+        "xt_pull": "52",
+        "yt_pull": "52"
+      },
+      {
+        "shape_id": "shape_wobble_wobble",
+        "xt_pull": "64",
+        "yt_pull": "64"
+      },
+      {
+        "shape_id": "shape_directional_escalation",
+        "xt_pull": "78",
+        "yt_pull": "34"
+      },
+      {
+        "shape_id": "shape_repair_rebalancing",
+        "xt_pull": "56",
+        "yt_pull": "56"
+      },
+      {
+        "shape_id": "shape_regulated_wobble",
+        "xt_pull": "62",
+        "yt_pull": "60"
+      }
+    ],
+    "historical_example_differences": {
+      "stable_wobble": [
+        -4,
+        0,
+        2
+      ],
+      "wobble_wobble": [
+        0,
+        12,
+        -12,
+        18
+      ],
+      "directional_escalation": [
+        2,
+        20,
+        38,
+        50
+      ],
+      "repair_rebalancing": [
+        42,
+        18,
+        4,
+        -2
+      ],
+      "regulated_wobble": [
+        2,
+        12,
+        -9,
+        4
+      ]
+    },
+    "archive_only": {
+      "mastery": [
+        {
+          "index": 1,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble is available for diagnosis."
+        },
+        {
+          "index": 2,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble emerges under continuation demand."
+        },
+        {
+          "index": 3,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 4,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble becomes active."
+        },
+        {
+          "index": 5,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble reappears under renewed continuation pressure."
+        },
+        {
+          "index": 6,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 7,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 8,
+          "shape": "shape_wobble_wobble",
+          "observation": "Localized instability reappears under continuation load."
+        },
+        {
+          "index": 9,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 10,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing restores bounded regulation."
+        },
+        {
+          "index": 11,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 12,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        }
+      ],
+      "temporary_recovery": [
+        {
+          "index": 1,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble is available for diagnosis."
+        },
+        {
+          "index": 2,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble is active."
+        },
+        {
+          "index": 3,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble appears under continuation load."
+        },
+        {
+          "index": 4,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 5,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble reappears."
+        },
+        {
+          "index": 6,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble reappears under renewed continuation pressure."
+        },
+        {
+          "index": 7,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 8,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble is active."
+        },
+        {
+          "index": 9,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble reappears."
+        },
+        {
+          "index": 10,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 11,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble is active."
+        },
+        {
+          "index": 12,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        }
+      ],
+      "oscillation_trap": [
+        {
+          "index": 1,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble is available for diagnosis."
+        },
+        {
+          "index": 2,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble appears under continuation pressure."
+        },
+        {
+          "index": 3,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 4,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble reappears under renewed continuation demand."
+        },
+        {
+          "index": 5,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 6,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 7,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 8,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 9,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 10,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 11,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 12,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        }
+      ],
+      "collapse": [
+        {
+          "index": 1,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble is available for diagnosis."
+        },
+        {
+          "index": 2,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble appears under continuation load."
+        },
+        {
+          "index": 3,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation is active."
+        },
+        {
+          "index": 4,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation remains active."
+        },
+        {
+          "index": 5,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 6,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation resumes locally."
+        },
+        {
+          "index": 7,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation remains active."
+        },
+        {
+          "index": 8,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 9,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation reappears locally."
+        },
+        {
+          "index": 10,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation remains active."
+        },
+        {
+          "index": 11,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble remains active."
+        },
+        {
+          "index": 12,
+          "shape": "shape_directional_escalation",
+          "observation": "Directional escalation remains active."
+        }
+      ],
+      "repair_success": [
+        {
+          "index": 1,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble is available for diagnosis."
+        },
+        {
+          "index": 2,
+          "shape": "shape_wobble_wobble",
+          "observation": "Wobble-wobble appears under continuation pressure."
+        },
+        {
+          "index": 3,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing becomes active."
+        },
+        {
+          "index": 4,
+          "shape": "shape_wobble_wobble",
+          "observation": "Residual instability remains active."
+        },
+        {
+          "index": 5,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing remains active."
+        },
+        {
+          "index": 6,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble becomes active."
+        },
+        {
+          "index": 7,
+          "shape": "shape_repair_rebalancing",
+          "observation": "Repair rebalancing restores bounded regulation."
+        },
+        {
+          "index": 8,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 9,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 10,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble returns locally."
+        },
+        {
+          "index": 11,
+          "shape": "shape_regulated_wobble",
+          "observation": "Regulated wobble remains active."
+        },
+        {
+          "index": 12,
+          "shape": "shape_stable_wobble",
+          "observation": "Stable wobble remains present."
+        }
+      ],
+      "antique_main_row_count": 381
+    }
+  },
+  "contextual_weather_inscriptionings": [
+    {
+      "id": "stable_wobble",
+      "label": "Stable Wobble-Wobbling",
+      "context": "Diagnostic baseline with light movement",
+      "source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv#L2",
+      "display_source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L10"
+    },
+    {
+      "id": "wobble_wobble",
+      "label": "Free Wobble-Wobbling",
+      "context": "Alternating movement brought into regard",
+      "source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv#L3",
+      "display_source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L12"
+    },
+    {
+      "id": "directional_escalation",
+      "label": "Directionally Escalationing Excursioning",
+      "context": "One side increasingly outweighs the other",
+      "source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv#L4",
+      "display_source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L11"
+    },
+    {
+      "id": "repair_rebalancing",
+      "label": "Repairing-Rebalancing through Recursioning Directioning-able Escalationing Excursioning",
+      "context": "Corrective support or adjustment",
+      "source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv#L5",
+      "display_source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L13-L14"
+    },
+    {
+      "id": "regulated_wobble",
+      "label": "Regulationing Wobble-Wobbling",
+      "context": "Balanced XT and YT sustain output in the historical register",
+      "source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv#L6",
+      "display_source": "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex#L15"
+    }
+  ],
+  "ordinary": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "signed_in_at_desktop_viewport": false,
+      "acquired": {
+        "phase": "acquired",
+        "turn": 2,
+        "oag_station": {
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "thing": "gauge",
+          "station": "toy-box/rail/gauge/gauge",
+          "purpose": "read-prepared-gauge"
+        },
+        "oag_arrival": null,
+        "up_by": -2.814113804110867,
+        "out_by": 2.890813464807651,
+        "successive_turns": [
+          {
+            "turn": 1,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 3.592112571238583,
+            "reference_chord": 3.318600685547896
+          },
+          {
+            "turn": 2,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 0,
+            "reference_chord": 0
+          }
+        ]
+      },
+      "prepared": {
+        "phase": "prepared",
+        "successive_turns": []
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "signed_in_at_desktop_viewport": true,
+      "acquired": {
+        "phase": "acquired",
+        "turn": 2,
+        "oag_station": {
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "thing": "gauge",
+          "station": "toy-box/rail/gauge/gauge",
+          "purpose": "read-prepared-gauge"
+        },
+        "oag_arrival": null,
+        "up_by": -2.814113804110867,
+        "out_by": 2.890813464807651,
+        "successive_turns": [
+          {
+            "turn": 1,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 3.592112571238583,
+            "reference_chord": 3.318600685547896
+          },
+          {
+            "turn": 2,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 0,
+            "reference_chord": 0
+          }
+        ]
+      },
+      "prepared": {
+        "phase": "prepared",
+        "successive_turns": []
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "signed_in_at_desktop_viewport": true,
+      "acquired": {
+        "phase": "acquired",
+        "turn": 2,
+        "oag_station": {
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "thing": "gauge",
+          "station": "toy-box/rail/gauge/gauge",
+          "purpose": "read-prepared-gauge"
+        },
+        "oag_arrival": null,
+        "up_by": -2.814113804110867,
+        "out_by": 2.890813464807651,
+        "successive_turns": [
+          {
+            "turn": 1,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 3.592112571238583,
+            "reference_chord": 3.318600685547896
+          },
+          {
+            "turn": 2,
+            "up_by": -2.814113804110867,
+            "out_by": 2.890813464807651,
+            "measured": 0,
+            "reference_chord": 0
+          }
+        ]
+      },
+      "prepared": {
+        "phase": "prepared",
+        "successive_turns": []
+      }
+    }
+  ],
+  "sounding": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "readback": "Prepared Lanterning locality · Cross (3, 2.4, -1) · separate Eye and Light passages. · Lanterning awaits the signed IF–THEN appointment for the current File. · THE OBSERVATIONING CLASS BELL IS IN SESSIONING · Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion. · A signed Hailing and eligible Bell occasion with the appointed receiver are required. · PITTONING BAR · What-FOR upon What-FOUR · 25 Letter addresses and 26 Bar extents · middle U13 · pivot (3, 1.1, -1) · mounted measure YELLOW. · Valve → Collar → Sail Cloth · retained signed comparison · four source purchases at /piece/fittings/sail/0/0–3. Supported Cup receives only with the signed Cloth, opened Horn and receiver. · Seat Pan control · signed closure margin -0.15. · Furnish UP OVER the Observationing Harbor · XT TO XT Regarding · 180° appointed material roll · Read the elected approaching presentation · YT TOWARD YT TOWARD HERE · XT TOWARD YT FROM LEFT TO RIGHT. Native mounting and signed handoff held. · Horn through the Steering Column · docs/architecture/inspectioning/machine-atlas/third/standing-witness.json · mount YELLOW. · Unchanged historical stock, centered and perpendicular · 0.12 × 0.02. Lower THREE occupied 0.20. 32-sided Table clearance +0.257631487 · Horn interference 0.020827625. 8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json · RE-SOUNDING Cup UP OVER the Horn FROM HERE · FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE · FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE. Filed rear Cup (3, 1.81, -3.69). · AT FIVE (7.30575, 3.59629, -1.56475) · THROUGHBY SEVEN historical candidate (6, 4.1, -1) · directed Projectioning awaits signed receipt. · SEVENTH toward AT FIVE · finite FOUR refusal at UV (-0.02046, 0.44849). · SEVENTH toward AT FIVE · finite Glass refusal. · Appointed /02 Gauge · awaits the matching retained receipt. · PENDING UN-BUTTONING · RE-SOUNDING affords this presentation. Buttoning keeps its existing election. · Internal RE-SOUNDING HELD."
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "readback": "Prepared Lanterning locality · Cross (3, 2.4, -1) · separate Eye and Light passages. · Lanterning awaits the signed IF–THEN appointment for the current File. · THE OBSERVATIONING CLASS BELL IS IN SESSIONING · Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion. · A signed Hailing and eligible Bell occasion with the appointed receiver are required. · PITTONING BAR · What-FOR upon What-FOUR · 25 Letter addresses and 26 Bar extents · middle U13 · pivot (3, 1.1, -1) · mounted measure YELLOW. · Valve → Collar → Sail Cloth · retained signed comparison · four source purchases at /piece/fittings/sail/0/0–3. Supported Cup receives only with the signed Cloth, opened Horn and receiver. · Seat Pan control · signed closure margin -0.15. · Furnish UP OVER the Observationing Harbor · XT TO XT Regarding · 180° appointed material roll · Read the elected approaching presentation · YT TOWARD YT TOWARD HERE · XT TOWARD YT FROM LEFT TO RIGHT. Native mounting and signed handoff held. · Horn through the Steering Column · docs/architecture/inspectioning/machine-atlas/third/standing-witness.json · mount YELLOW. · Unchanged historical stock, centered and perpendicular · 0.12 × 0.02. Lower THREE occupied 0.20. 32-sided Table clearance +0.257631487 · Horn interference 0.020827625. 8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json · RE-SOUNDING Cup UP OVER the Horn FROM HERE · FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE · FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE. Filed rear Cup (3, 1.81, -3.69). · AT FIVE (7.30575, 3.59629, -1.56475) · THROUGHBY SEVEN historical candidate (6, 4.1, -1) · directed Projectioning awaits signed receipt. · SEVENTH toward AT FIVE · finite FOUR refusal at UV (-0.02046, 0.44849). · SEVENTH toward AT FIVE · finite Glass refusal. · Appointed /02 Gauge · awaits the matching retained receipt. · PENDING UN-BUTTONING · RE-SOUNDING affords this presentation. Buttoning keeps its existing election. · Internal RE-SOUNDING HELD."
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "readback": "Prepared Lanterning locality · Cross (3, 2.4, -1) · separate Eye and Light passages. · Lanterning awaits the signed IF–THEN appointment for the current File. · THE OBSERVATIONING CLASS BELL IS IN SESSIONING · Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion. · A signed Hailing and eligible Bell occasion with the appointed receiver are required. · PITTONING BAR · What-FOR upon What-FOUR · 25 Letter addresses and 26 Bar extents · middle U13 · pivot (3, 1.1, -1) · mounted measure YELLOW. · Valve → Collar → Sail Cloth · retained signed comparison · four source purchases at /piece/fittings/sail/0/0–3. Supported Cup receives only with the signed Cloth, opened Horn and receiver. · Seat Pan control · signed closure margin -0.15. · Furnish UP OVER the Observationing Harbor · XT TO XT Regarding · 180° appointed material roll · Read the elected approaching presentation · YT TOWARD YT TOWARD HERE · XT TOWARD YT FROM LEFT TO RIGHT. Native mounting and signed handoff held. · Horn through the Steering Column · docs/architecture/inspectioning/machine-atlas/third/standing-witness.json · mount YELLOW. · Unchanged historical stock, centered and perpendicular · 0.12 × 0.02. Lower THREE occupied 0.20. 32-sided Table clearance +0.257631487 · Horn interference 0.020827625. 8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json · RE-SOUNDING Cup UP OVER the Horn FROM HERE · FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE · FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE. Filed rear Cup (3, 1.81, -3.69). · AT FIVE (7.30575, 3.59629, -1.56475) · THROUGHBY SEVEN historical candidate (6, 4.1, -1) · directed Projectioning awaits signed receipt. · SEVENTH toward AT FIVE · finite FOUR refusal at UV (-0.02046, 0.44849). · SEVENTH toward AT FIVE · finite Glass refusal. · Appointed /02 Gauge · awaits the matching retained receipt. · PENDING UN-BUTTONING · RE-SOUNDING affords this presentation. Buttoning keeps its existing election. · Internal RE-SOUNDING HELD."
+    }
+  ],
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true,
+      "turns": [
+        1,
+        0
+      ],
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      },
+      "departure": {
+        "unit": "J06 source depth",
+        "source": "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        "turn": 1,
+        "office": "Preserve the filed departure FOR PRETENDING",
+        "actual_finite_passage": false,
+        "depth_interval": [
+          2,
+          10
+        ],
+        "detached_early_gap": 0.02685136009693756,
+        "measured_out_by": null,
+        "original_early_gap": 0.053949487167704646
+      }
+    }
+  ],
+  "signed_near": {
+    "A": {
+      "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+      "extent": 1.4142135623730951,
+      "points": [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.2,
+          2.75,
+          -1.034
+        ]
+      ],
+      "toward_center": {
+        "extent": 0.4031128874149277,
+        "points": [
+          [
+            3.2,
+            2.75,
+            -1.034
+          ],
+          [
+            3,
+            2.4,
+            -1.034
+          ]
+        ],
+        "mounted": null
+      }
+    },
+    "B": {
+      "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+      "extent": 1.4142135623730951,
+      "points": [
+        [
+          5.2,
+          3.9859999999999998,
+          -1.35
+        ],
+        [
+          6.2,
+          3.9859999999999998,
+          -2.35
+        ]
+      ],
+      "toward_center": {
+        "extent": 0.4031128874149277,
+        "points": [
+          [
+            6.2,
+            3.9859999999999998,
+            -2.35
+          ],
+          [
+            6,
+            3.9859999999999998,
+            -2
+          ]
+        ],
+        "mounted": null
+      }
+    }
+  },
+  "groundward": {
+    "comparison_with_test_handles": true,
+    "exact_return": true,
+    "managed_native_picker_refusal_carried_from": "c9c3ca091d17077f67c9f4708b7c01034c9d0209"
+  },
+  "complementary_sources": {
+    "bill": "406c856e4f4c832ad1feb5531fe8ab7a490d30e8",
+    "earline": "08cce5f7185022ac1690f4ad041e8a4e65e4f2e6",
+    "exact_operating_executable": "c9c3ca091d17077f67c9f4708b7c01034c9d0209"
+  }
+}

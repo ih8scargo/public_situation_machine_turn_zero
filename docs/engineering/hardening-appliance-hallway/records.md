@@ -580,3 +580,5 @@ The exact ordinary NINTH places the signed POINTS and reads the live Camera and 
 ### Gobbs · Sounding Rod, Weather Shapes and OAG
 
 [Hand-delivery Receiving](gobbs-sounding-rod/receiving.md) · [Invariants Receiving](../../architecture/constitutional-invariants/rounds/gobbs-sounding-rod-receiving/return.json). The exact THERE-HERE seal carries into the supplemental charge.
+
+The Sounding Rod Return carries the exact Antique Weather Shape names alongside the standing OAG, the native appointed material roll and held finite support, and the distinct signed NEAR center comparison. The ordinary NINTH, Sounding and Harbor presentations retain exact Return and their existing material guards. [Sounding Rod Return](gobbs-sounding-rod/README.md) · [Verification](gobbs-sounding-rod/verification.json) · [Hallway Return](returns/gobbs-sounding-rod.json)
