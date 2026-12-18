@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="10153pt" viewBox="0 0 950.4 10153" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="10593pt" viewBox="0 0 950.4 10593" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -3728,5 +3728,40 @@ L 689.370728 969.743158
   <text x="507" y="371" font-size="12">Glass 1.60 × 1.30 × .009 u</text>
   <text x="507" y="398" font-size="12">EIGHT enclosure and SIX framing retain separate bounds.</text>
   <text x="507" y="422" font-size="11">World placement gives separate faces and no common mount.</text>
+ </g>
+ <g id="visiting-ninth-pivots" role="img" aria-labelledby="visiting-ninth-pivots-title" font-family="DejaVu Sans, sans-serif" fill="#17323e" transform="translate(0,10153)">
+  <title id="visiting-ninth-pivots-title">Distinct material and particular presentation pivot comparisons</title>
+  <rect width="950.4" height="440" fill="#f0f5f6"/>
+  <text x="25" y="41" font-size="25" font-weight="700">Material and particular Screen pivots</text>
+  <text x="27" y="65" font-size="13">Bill Green XXIV · visiting NINTH source held · exact native seal 96100a1a · AT REST YELLOW</text>
+  <rect x="25" y="87" width="430" height="310" rx="8" fill="white" stroke="#a6b7c0"/>
+  <rect x="474" y="87" width="451" height="310" rx="8" fill="white" stroke="#a6b7c0"/>
+  <text x="41" y="115" font-size="16" font-weight="700">Historical material terminal · Y/Z cut</text>
+  <text x="490" y="115" font-size="16" font-weight="700">Particular upper FOUR · Y/Z cut</text>
+  <g font-size="12">
+   <path d="M93 230 H385" stroke="#8a6525" stroke-width="3"/>
+   <text x="310" y="251" fill="#8a6525">Table top Y=3.02</text>
+   <circle cx="219" cy="211" r="4" fill="#17323e"/>
+   <circle cx="190" cy="187" r="28" fill="none" stroke="#16634c" stroke-width="2"/>
+   <circle cx="248" cy="235" r="28" fill="none" stroke="#ae4149" stroke-width="2"/>
+   <text x="78" y="179" fill="#16634c">Upright +.008</text>
+   <text x="279" y="220" fill="#ae4149">Turned −.016</text>
+   <text x="93" y="303">+180° about +X through (6.9,3.03,−2)</text>
+   <text x="42" y="337">The historical lifted comparator retains its own scope.</text>
+   <text x="42" y="366">No lift applied in the three comparisons.</text>
+   <path d="M596 270 V150 M596 270 L683 183" fill="none" stroke="#185d7b" stroke-width="3"/>
+   <path d="M596 190 H735" stroke="#607988" stroke-width="2" stroke-dasharray="4 3"/>
+   <circle cx="596" cy="270" r="4" fill="#185d7b"/>
+   <circle cx="607.5" cy="258.5" r="4" fill="#16634c"/>
+   <circle cx="656" cy="210" r="4" fill="#ae4149"/>
+   <text x="510" y="161">0° face</text>
+   <text x="693" y="184">+45° equivalent face</text>
+   <text x="741" y="194">Native NINTH remains fixed</text>
+   <text x="669" y="225" fill="#ae4149">Light · interior</text>
+   <text x="617" y="263" fill="#16634c">Eye · different address</text>
+   <text x="489" y="296">Working hinge (3,1.1,−1) · +X</text>
+   <text x="489" y="337">Eye encounters fixed Monitor stock before this face.</text>
+   <text x="489" y="366">Common forward address and installed visiting pivot remain open.</text>
+  </g>
  </g>
 </svg>

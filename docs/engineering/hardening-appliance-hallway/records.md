@@ -660,3 +660,7 @@ The signed Atlas locates the NINTH plate’s modeled sill contact and distinguis
 ### Bill Green XXIV · FOUR Glass CUBICAL and signed ROUNDABOUT
 
 The Atlas retains the World FOUR volume and distinct invariant pane and follows the single historical Ribbon through its ordered outward and return cuts. The Return also carries the newer prepared seven-Door registrations in their exact Gobbs scope. [Return](bill-xxii-janusite-atlas/bill-xxiv-four-glass-roundabout.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#four-glass-roundabout) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-four-glass-roundabout/return.json)
+
+### Bill Green XXIV · Material and visiting NINTH Screen PIVOTING
+
+The Atlas records the distinct historical material axis, native particular presentation rotation, retained Monitor obstruction and the unchanged receiving conditions in three scoped controls. [Return](bill-xxii-janusite-atlas/bill-xxiv-visiting-ninth-pivots.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#visiting-ninth-pivots) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-visiting-ninth-pivots/return.json)
