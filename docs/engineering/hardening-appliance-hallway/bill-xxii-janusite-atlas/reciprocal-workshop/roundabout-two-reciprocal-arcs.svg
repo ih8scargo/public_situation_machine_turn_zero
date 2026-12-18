@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 1200 825" role="img" aria-labelledby="title desc">
+<title id="title">ROUNDABOUT and two reciprocal Arcs in each owner's local frame</title>
+<desc id="desc">Independent A and B lanes show signed local XT and YT forward and reciprocal readings. Prepared directions are ordered; fitted endpoints are held. Separate correspondence and actual qualified COB completion preserve the local clocks.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#346560" d="M0 0L10 5L0 10Z"/></marker>
+<style>text{font-family:system-ui,sans-serif;fill:#18322d}.major{font-size:31px;font-weight:700}.sub{font-size:16px;fill:#466059}.owner{font-size:22px;font-weight:700}.heading{font-size:17px;font-weight:700}.body{font-size:14px}.small{font-size:13px;fill:#466059}.lane{fill:#eaf2ed;stroke:#9ab4a9}.card{fill:#fff;stroke:#aabdb4}.held{fill:#fbefcf;stroke:#b89650}.link{stroke:#346560;stroke-width:2;marker-end:url(#arrow);fill:none}.dash{stroke:#997447;stroke-width:2;stroke-dasharray:5 5;fill:none}</style></defs>
+<rect width="1200" height="825" fill="#faf8ef"/>
+<text x="32" y="50" class="major">ROUNDABOUT Return and both reciprocal Arcs</text>
+<text x="33" y="79" class="sub">Signed owner-local directions and phases · ordered schematic · fitted geometry held</text>
+<rect x="32" y="107" width="468" height="554" rx="12" class="lane"/>
+<text x="50" y="141" class="owner">Owner A · one local TURN chain</text>
+<rect x="46" y="155" width="440" height="101" rx="12" class="card"/>
+<text x="60" y="179" class="heading">XT Reference Arc</text>
+<text x="60" y="200" class="body">FIRST ZERO · Head Needle and reserved local frame</text>
+<text x="63" y="227" class="body">s₀</text>
+<path d="M85 223L140 223" class="link"/>
+<text x="147" y="227" class="body">s₁ · forward</text>
+<text x="271" y="227" class="body">s₁</text>
+<path d="M293 223L348 223" class="link"/>
+<text x="355" y="227" class="body">s₀ · reciprocal</text>
+<text x="60" y="247" class="small">Elected bearing, fitted attachment and inverse held</text>
+<rect x="46" y="267" width="440" height="101" rx="12" class="card"/>
+<text x="60" y="291" class="heading">YT Traversaling Arc</text>
+<text x="60" y="312" class="body">SECOND ZERO · Tail edge and signed Guide</text>
+<text x="63" y="339" class="body">s₀</text>
+<path d="M85 335L140 335" class="link"/>
+<text x="147" y="339" class="body">s₁ · forward</text>
+<text x="271" y="339" class="body">s₁</text>
+<path d="M293 335L348 335" class="link"/>
+<text x="355" y="339" class="body">s₀ · reciprocal</text>
+<text x="60" y="359" class="small">Elected bearing, fitted attachment and inverse held</text>
+<rect x="46" y="378" width="440" height="74" rx="12" class="card"/>
+<text x="60" y="401" class="body">One local NEAR aperture · NINTH mediates Ray and Light</text>
+<text x="60" y="421" class="body">Archway I · XT → YT → OVER ACROSS THERE</text>
+<text x="60" y="441" class="body">Archway II · YT → YT → HERE</text>
+<rect x="46" y="464" width="440" height="75" rx="12" class="card"/>
+<text x="60" y="487" class="heading">Human RE-STEP · signed surface_open</text>
+<text x="60" y="509" class="body">One owner, exact material and Needle relinquishment</text>
+<text x="60" y="528" class="small">Native computational pin retains prior terminal lineage</text>
+<path d="M267 540L267 556" class="link"/>
+<rect x="46" y="558" width="440" height="85" rx="12" class="held"/>
+<text x="60" y="581" class="heading">COB ONE · THERE → ROUNDABOUT → HERE</text>
+<text x="60" y="603" class="body">Actual SEVENTH / Bar, feet, support and PIN HERE held</text>
+<text x="60" y="625" class="body">Qualified Return precedes optional Human TWO</text>
+<rect x="700" y="107" width="468" height="554" rx="12" class="lane"/>
+<text x="718" y="141" class="owner">Owner B · independent local TURN chain</text>
+<rect x="714" y="155" width="440" height="101" rx="12" class="card"/>
+<text x="728" y="179" class="heading">XT Reference Arc</text>
+<text x="728" y="200" class="body">FIRST ZERO · Head Needle and reserved local frame</text>
+<text x="731" y="227" class="body">s₀</text>
+<path d="M753 223L808 223" class="link"/>
+<text x="815" y="227" class="body">s₁ · forward</text>
+<text x="939" y="227" class="body">s₁</text>
+<path d="M961 223L1016 223" class="link"/>
+<text x="1023" y="227" class="body">s₀ · reciprocal</text>
+<text x="728" y="247" class="small">Elected bearing, fitted attachment and inverse held</text>
+<rect x="714" y="267" width="440" height="101" rx="12" class="card"/>
+<text x="728" y="291" class="heading">YT Traversaling Arc</text>
+<text x="728" y="312" class="body">SECOND ZERO · Tail edge and signed Guide</text>
+<text x="731" y="339" class="body">s₀</text>
+<path d="M753 335L808 335" class="link"/>
+<text x="815" y="339" class="body">s₁ · forward</text>
+<text x="939" y="339" class="body">s₁</text>
+<path d="M961 335L1016 335" class="link"/>
+<text x="1023" y="339" class="body">s₀ · reciprocal</text>
+<text x="728" y="359" class="small">Elected bearing, fitted attachment and inverse held</text>
+<rect x="714" y="378" width="440" height="74" rx="12" class="card"/>
+<text x="728" y="401" class="body">One local NEAR aperture · NINTH mediates Ray and Light</text>
+<text x="728" y="421" class="body">Archway I · XT → YT → OVER ACROSS THERE</text>
+<text x="728" y="441" class="body">Archway II · YT → YT → HERE</text>
+<rect x="714" y="464" width="440" height="75" rx="12" class="card"/>
+<text x="728" y="487" class="heading">Human RE-STEP · signed surface_open</text>
+<text x="728" y="509" class="body">One owner, exact material and Needle relinquishment</text>
+<text x="728" y="528" class="small">Native computational pin retains prior terminal lineage</text>
+<path d="M935 540L935 556" class="link"/>
+<rect x="714" y="558" width="440" height="85" rx="12" class="held"/>
+<text x="728" y="581" class="heading">COB ONE · THERE → ROUNDABOUT → HERE</text>
+<text x="728" y="603" class="body">Actual SEVENTH / Bar, feet, support and PIN HERE held</text>
+<text x="728" y="625" class="body">Qualified Return precedes optional Human TWO</text>
+<path d="M508 405H692M508 441H692" class="dash"/>
+<text x="518" y="374" class="heading">FT → / ← TF</text>
+<text x="518" y="395" class="small">Signed offer / response</text>
+<text x="518" y="427" class="small">Independent owners</text>
+<text x="516" y="468" class="small">No material TURN crosses</text>
+<rect x="32" y="680" width="1136" height="99" rx="12" class="card"/>
+<text x="49" y="706" class="heading">Signed references carried through the local readings</text>
+<text x="49" y="729" class="body">Fixed SIX chart axis +Y → −Z. Native acquired Tail direction is unit(HERE − THERE).</text>
+<text x="49" y="751" class="body">Rear Cloth at Z = −3.49 · literal NEAR at Z = −1.034 · Screen-as-Sail-Cloth is reciprocal presentation.</text>
+<text x="34" y="807" class="small">s₀ and s₁ indicate source order. Each owner keeps their signed Camera, U center, finite support and separate Way of Return.</text>
+</svg>
