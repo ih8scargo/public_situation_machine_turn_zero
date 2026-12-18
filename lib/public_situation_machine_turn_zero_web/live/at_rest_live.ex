@@ -2663,6 +2663,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       socket.assigns
 
     with true <- identity == :recognized and socket.assigns.succession == true,
+         false <- socket.assigns.docent_pose,
          false <- params["already_rolled"] == true,
          %{token: ^lock, pending_buttoning: %{}} = restep <- context.restep,
          true <- AtRestRestep.current_buttoning?(owner, holding, cards, restep),
