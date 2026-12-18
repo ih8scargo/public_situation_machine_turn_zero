@@ -700,3 +700,7 @@ Matching A/B reliable dimensions and signed poses support both courses. B’s ow
 ### Bill Green XXIV · Elected material Return Line and SEVENTH PINNING
 
 The Human continued the investigation of the recipient-local binding for the elected material Return Line. [Receiving Return](bill-xxii-janusite-atlas/bill-xxiv-seventh-material-binding-receiving.md) · [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-seventh-material-binding-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-seventh-material-binding.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-seventh-material-binding/return.json)
+
+### Bill Green XXIV · Conjoint THREE-PACK, TENTH and central SIX–SIX
+
+Signed Voicing and SEAM references, fixed Flat and COB, separate mounted and lexical qualifications. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-conjoint-tenth-six-six-interim.md)
