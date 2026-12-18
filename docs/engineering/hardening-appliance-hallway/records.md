@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Placed Inscriptionings, FOUR TO/TOWARD and SIX linchpin
 
-[Receiving Return](earline-cob-roundabout/placed-inscriptionings-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-placed-inscriptionings-receiving/return.json). Concurrent Inspectioning begins on exact `73a13018`. AT REST YELLOW.
+[Receiving Return](earline-cob-roundabout/placed-inscriptionings-receiving.md) · [Independent exact interim](earline-cob-roundabout/placed-inscriptionings-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-placed-inscriptionings-exact/return.json). Exact `73a13018` was inspected in the ordinary views. Existing TO account headings, signed circuit and reference measures carry. Local placement, actual √2 and Head mounting remain held despite the finite midpoint comparison. AT REST YELLOW.
 
 ### Earline · 27–26–25, scissors, two Arc PINNINGs, Gauge and Bar
 
