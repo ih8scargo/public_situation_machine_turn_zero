@@ -642,3 +642,7 @@ Gobbs receives the common Monitor Plane and reliable HERE wedge lock. The first 
 ### Gobbs · Recursive Pocketings, independent Landingings and Common Screen
 
 The first native Reading recovers the signed /01 offset and full SIX framing measure. The fourteen wrong-Door cases refuse, and the independent Landingings, retained TURN references, authorized Pathway and Jacket antecedents are filed with their remaining qualifications. [Interim Return](gobbs-recursive-pocketing/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-recursive-pocketing-first-reading/return.json)
+
+### Gobbs · Monitor center SEAM and helical Regarding
+
+The first native Reading distinguishes working and reliable center references, checks finite forward Helix ray incidence in both charts, and confirms exact ordinary Regarding Return. The incoming RED inscription, elected outgoing registration and material qualification remain due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-monitor-center-helical/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/return.json)
