@@ -1,0 +1,294 @@
+{
+  "entry": {
+    "commit": "6d08276a5d91015ba3536688c016d814cf0f9eaf",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-j06-seventh-elevation-receiving/entry.json"
+  },
+  "candidate": "39340a7fad40eb2d6cbc205ee05861b352e4c446",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-j06-seventh-elevation-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/j06-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "e70a99be5c5f485ee536eb4e428b80d147bf8125",
+    "profile": "Earline verification record. Exact ROUNDABOUT candidate 9fd9566ff7662de2d9bde4c9004165afcd590a91 sealed at 6ac6c235f837352c73837941053725a15d14eb3f; prior signed Archways control aee5d97ee8a4917f098ad2a93e7d58b611a5805c."
+  },
+  "register": {
+    "commit": "39340a7fad40eb2d6cbc205ee05861b352e4c446",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Retained bounded AT REST census and the explicit prohibition on additional Projectioning storage."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Confirmed prepared NINTH tongue endpoints and exact chart inverses through the ordinary connected read. Mounted SIX endpoints still require their actual elected source."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Retained eight signed comparison Bearings, separate owner-local B and actual issued face scopes. The fitted same-occurrence Camera and receiving WIDTH remain held."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "Reproduced the four signed ZEROETH Crossing corner reads in each chart, strict boundary refusal, and exact Return. Mounted elected corner remains unregistered."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Verified differentiated local RE-STEP, A offer and B receipt. The selected shared forward Light and finite directed receiving interval remain unqualified."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Traced the exact authored discrete Road and prospect while preserving independent FT/TF carriage and same-source YT ownership."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Both chart reads of authenticated B TURN 1 now return its existing surface_open occasion 9 as Needle relinquishment. Removal of the event and an occurrence under the other owner refused."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Reproduced owner-local reserved Head and Tail and B's separate exact future authorization."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Verified deliberate own-File acquisition and duplicate rejection. Actual COB completion and securing of the selected FT/TF joint retain their gates."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Connected NINTH returned the prepared S-E-A-M-to-Seat tongue in both charts and restored the entering Regard. Same-occurrence fitted NINTH facing and RE-SOUNDING remain qualified."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "AcquiredTail consumes exact signed RE-STEP within the owner’s existing authority. Missing material versions, substituted owner, wrong face and duplicate use refused; completion stayed NIL."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Replayed separate authenticated drafted sources, informational receiving and B's independently authorized actual local TURN while preserving A."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Retained voluntary Hailing, refusal and exact Return scopes and tested single-use accepted advancement and wrong face in the B control."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Independently reproduced owner-local B signed forward and reverse Road points and ordered UP BY/OUT BY. Ordinary pointer Gauge also retained exact Return. Elected station binding and arrival remain absent."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Replayed the signed four-unit staged SEVENTH Bar through both charts and released on the same TURN; wrong owner refused. Ordered fitted 26-to-25 and opened receiving support are held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Verified the centered SIX reference and preserved available signed UP/OUT and owner-local effort comparisons."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Retained prepared signed origin and the exact finite selected adverse. Physical source issuance and elected downstream WIDTH each require their own positive evidence."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Replayed authenticated native scope, separate statuses and the legitimate absence of cross-owner operative receipt."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Preserved exact existing signed Card Motor succession without a competing selector, writer or authority event."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Read prepared chart inverses; appointed PRETEND half-turn and actual seated B mounting retain their separate scope. The acquired FIFTH forward adverse is preserved."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Recomputed all eight surveyed reference yaws and independently read native Eye/Light. Signed elected receiver and centered SIX endpoints need their actual join."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Preserved the existing deterministic exercise and kept eventual PRETEND effort law intentionally open."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Read exact Human addendum, original elevation election, live authority and 138-dependency preflight.",
+      "evidence": {
+        "commit": "39340a7fad40eb2d6cbc205ee05861b352e4c446",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/j06-receiving.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Reconciled published J06 adverse and the distinct exact ROUNDABOUT candidate and Atlas.",
+      "evidence": {
+        "commit": "39340a7fad40eb2d6cbc205ee05861b352e4c446",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/j06-receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Supplemental Receiving document. Exact native and ordinary replay belongs to the scoped witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Retained prepared and operative elevation scope, exact inherited signed adverse and centered SIX.",
+      "evidence": {
+        "commit": "39340a7fad40eb2d6cbc205ee05861b352e4c446",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/j06-receiving.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify the exact public Receipt, index, hosted Invariants and issue pointer after publication."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Lawful elected RE-STEP itself relinquishes the Needle. Existing early, stale, wrong-owner and duplicate refusals and one-use authority stand.",
+    "Retain mounted fit, same-owner exact station and receiving requirements. Leave unelected actual acquisition, assent and Tail PINNING purposefully absent until authorized.",
+    "PRETEND effort law is open to Human election. Weightless COB, centered SIX and no additional storage remain protected.",
+    "Preserve projected SECOND and qualified actual SEVENTH, one near aperture for each owner, both Table-relative halves, and exact signed FIFTH and J06 adverses.",
+    "PRETEND Tail drawing, same-occurrence COB ONE and qualified ROUNDABOUT Return/PINNING, and each owner-local Arc bearing retain their independent source, authorization and proof.",
+    "Preserve the selected J06 adverse and the appointed prepared and actual SEVENTH elevations in their separate source and phase. Require B’s elected same-source owner-local receiving geometry for any qualification."
+  ]
+}
