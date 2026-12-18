@@ -1,0 +1,330 @@
+{
+  "candidate": "079962b0bbb0dc8fcd2b8b98cfb9dd59dadb75f9",
+  "entry": "15d3ed83f192c20f198448357809f56bc9338f48",
+  "witness": "test/browser/cr089.mjs",
+  "comparison": "Original prepared Cushion and Pan interfaces against both retained SECOND XT Collar segments on /02",
+  "evidence": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            2.220446049250313e-16,
+            4.440892098500626e-16
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "comparativeNeedleHalves": [
+        0.10653637876331253,
+        0.1270088579588054,
+        0.13621886254258883
+      ],
+      "preparedStock": [
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        },
+        {
+          "cushionParameter": -0.05833333333333331,
+          "panParameter": -0.0883333333333333,
+          "inverse": [
+            6.661338147750939e-16,
+            0
+          ],
+          "interval": null
+        }
+      ],
+      "returned": true
+    }
+  ],
+  "focusedNative": {
+    "tests": 14,
+    "failures": 0
+  },
+  "localInvariantsAndHallway": "passed",
+  "bill23Interim": "7e1cdab75407a847ddc4e2fd56ac94d105914656",
+  "preparedControlsFor": [
+    "XXIII-03",
+    "XXIII-04"
+  ],
+  "physicalFit": {
+    "actualLoadedSection": null,
+    "samePhaseFootprints": null,
+    "sameOccurrenceMountedIngressAndEgress": null,
+    "independentBQualification": null
+  },
+  "supplementalHumanDelivery": {
+    "commit": "8b08a76b307dd9b6daca8a97a72151ee08c522a4",
+    "sha256": "4fedc41d7ecc4c81dc57de6a8848f6f0cc2457fb3901bf50a692638cf960c4f3",
+    "centerAppointed": true,
+    "signedTrialHalves": "Existing signed axes and original endpoints retained. Reciprocal signed opposites checked to numerical tolerance.",
+    "actualFittedCenter": null,
+    "jointZeroRegistration": null
+  },
+  "oagPivotingSourceTrace": {
+    "producer": "AtRestTableGauge.treadmill_course/3 and treadmill_tick/2",
+    "dispatch": "AtRestLive.gauge_treadmill/5",
+    "consumer": "AtRestAperture.gaugeTreadmill",
+    "physicalStationArrival": null,
+    "sameOccurrenceFootingTransform": null
+  },
+  "inheritedPostflight": {
+    "result": "passed",
+    "atCushionCollarSource": "7a2991ba8dd3f6af9246e88a83112a22865a2266"
+  },
+  "exactFullMix": {
+    "tests": 695,
+    "failures": 0,
+    "skipped": 1,
+    "maxCases": 4,
+    "timeoutMilliseconds": 180000
+  }
+}

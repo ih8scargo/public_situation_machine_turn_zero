@@ -458,3 +458,7 @@ The first native read carries the invariant Weighting and signed prepared Regard
 ### Gobbs · Weighting closeout and Reciprocal AT REST Receiving
 
 The Weighting/Cupping closeout and individual delivery of the successor THREE-PACK stand at the inherited executable. [Verification closeout](gobbs-weighting-cupping/closeout.md) · [Reciprocal Receiving Return](gobbs-reciprocal-at-rest/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-weighting-closeout-and-reciprocal-receiving/return.json)
+
+### Gobbs · Reciprocal AT REST Cushion and Collar
+
+The owner-local /02 read traces both signed SECOND XT Collar lines against the two prepared Cushion stock boundaries. Both finite segments refuse and exact reciprocal Regard returns. The Human-delivered Central Needle addendum carries the signed comparative HALFs and the traced Gauge tick. The two corresponding same-phase Cushion footprints, loaded section and OAG-to-PIVOTING transform remain held. [Interim Return](gobbs-reciprocal-at-rest/return.md) · [Connected evidence](gobbs-reciprocal-at-rest/verification.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-cushion-collar-native/return.json)
