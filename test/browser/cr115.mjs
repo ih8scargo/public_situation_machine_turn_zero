@@ -284,6 +284,12 @@ try {
     assert.deepEqual(incidence.owner_local.B.seventh.corners,receiving.section)
     assert.equal(incidence.owner_local.B.phase.office,"prepared")
     assert.equal(incidence.mounted_seventh,null)
+    const departure = receipt.pretending_departure
+    assert.equal(departure.actual_finite_passage, false)
+    assert.equal(departure.measured_out_by, null)
+    assert.deepEqual(departure.depth_interval, [2, 10])
+    assert.ok(Math.abs(departure.original_early_gap - .05394948716770464) < 1e-9)
+    assert.ok(Math.abs(departure.detached_early_gap - .02685136009693756) < 1e-9)
     const opticalApproach = receipt.optical_approach
     assert.deepEqual(opticalApproach.order, ["furnishing Ray", "approaching Ray", "approaching Light"])
     assert.deepEqual(opticalApproach.furnishing.ray, issuing.rays.eye)
@@ -407,7 +413,7 @@ try {
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},referenceIncidence:incidence,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
       standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
-      order:receipt.optical_course, opticalApproach, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
+      order:receipt.optical_course, opticalApproach, departure, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,
       perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,
       incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})

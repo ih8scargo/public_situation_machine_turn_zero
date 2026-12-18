@@ -1226,6 +1226,7 @@ export class AtRestConjoint {
     const {xt_to_xt: transverse, xt_to_yt: stand, yt_to_xt: wall, diagonals, tunneling, toward_table: table, turn} = reading.sixth_to
     const passage = reading.caging_passage
     const {projectioning_reference: projectioningReference, gauge, purchases, scissors, succession} = reading.turn_regard
+    const regardPlane = reading.placed_inscriptions.table_regarding
     const nines = passage.authored?.three_nines
     const bridges = nines?.bridges.map(bridge => bridge.addresses.join(" → ")).join(" and ")
     const fixed = gauge.a04
@@ -1246,6 +1247,7 @@ export class AtRestConjoint {
       ["Projectioning reference", `${range.positions.length} historical positions · ${range.intervals.length} intervals`],
       ["Two .01 purchases", `${purchases.map(({locality, amount}) => `${amount} ${locality}`).join(" and ")} · ${scissors.required}`],
       [gauge.office, `${fixed.addresses.length} A04 addresses · ${gauge.fixed}`],
+      ["Table and Stand Regarding", `View ${reading.chart} · Table surface (${regardPlane.surface_origin.join(", ")}). ${regardPlane.required}`],
       ...(succession ? [
         ["TURN and Road", `TURN ${succession.turn} · UP BY ${succession.up_by.toFixed(6)} · OUT BY ${succession.out_by.toFixed(6)}. ${succession.oag.required}`],
         ...(nativeDeltas.first_delta == null ? [] : [["Anchored Traversaling change",

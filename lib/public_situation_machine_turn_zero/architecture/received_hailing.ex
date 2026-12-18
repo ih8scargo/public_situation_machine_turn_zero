@@ -379,6 +379,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       receiving = presentation(b, converted, r.purchase)
       optics = ReciprocalOptics.interface(issuing.seams, receiving.seams)
       receiving_gap = depth_gap(receiving.traces, a.section.bounds)
+      reference = J06ReferenceIncidence.read(r, issuing, receiving, a.section.bounds, converted)
 
       reading = %{
         standing: standing(r, "received"),
@@ -406,14 +407,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         issuing: issuing,
         optical_course: optics,
         optical_approach: optical_approach(a, b, issuing, receiving),
-        reference_incidence:
-          J06ReferenceIncidence.read(
-            r,
-            issuing,
-            receiving,
-            a.section.bounds,
-            converted
-          ),
+        reference_incidence: reference,
+        pretending_departure: pretending_departure(reference, a.section.bounds, optics),
         issuing_tail_in_b: if(a[:tail], do: CardRelationings.point(a.tail, "B")),
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
@@ -434,6 +429,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       end
     end
   end
+
+  defp pretending_departure(
+         %{filed_reference: %{source: source, turn: turn}, eighth_turn: %{split: %{} = split}},
+         [2, 10] = depth_interval,
+         %{same_forward_address: false}
+       ) do
+    %{
+      office: "Preserve the filed departure FOR PRETENDING",
+      source: source,
+      turn: turn,
+      depth_interval: depth_interval,
+      original_early_gap: split.original,
+      detached_early_gap: split.trial,
+      unit: "J06 source depth",
+      measured_out_by: nil,
+      actual_finite_passage: false
+    }
+  end
+
+  defp pretending_departure(_, _, _), do: nil
 
   defp optical_approach(a, b, issuing, receiving) do
     {from, toward} = ray_endpoints(a.rays["eye"])

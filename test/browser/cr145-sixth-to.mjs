@@ -239,8 +239,8 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     }))
     assert.ok(seen.length >= 3 && seen.every(row => row.within && row.leader > 0))
     for (const {id, anchor} of seen) {
-      close(anchor[0], (shown[id][0] + 1) / 2)
-      close(anchor[1], (1 - shown[id][1]) / 2)
+      assert.ok(Math.abs(anchor[0] - (shown[id][0] + 1) / 2) < .001)
+      assert.ok(Math.abs(anchor[1] - (1 - shown[id][1]) / 2) < .001)
     }
     const flags = {
       references: ["XT TO XT", "XT TO YT", "YT TO YT", "YT TO XT"],
@@ -264,6 +264,11 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       assert.equal(reading.head_trial.mounted_head, null)
       assert.equal(reading.head_trial.withdraw_existing_transform, null)
       close(reading.head_trial.displacement, .45)
+      assert.equal(reading.head_trial.boundary_controls.corner.inside, false)
+      assert.equal(reading.head_trial.boundary_controls.midpoint.inside, false)
+      assert.equal(reading.table_regarding.where_within, null)
+      assert.equal(reading.table_regarding.stand_binding, null)
+      assert.equal(reading.lanterning, null)
       assert.equal(reading.linchpin.fitted_cage_endpoint, null)
       assert.equal(reading.linchpin.measured_extent, null)
       close(reading.linchpin.nozzle_comparison.chord, Math.SQRT2)

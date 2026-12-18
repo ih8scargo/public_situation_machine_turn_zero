@@ -6,12 +6,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     AtRestGlass,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     Computatorium,
     ProjectioningManifold,
     RetainedFifth,
+    ReciprocalOptics,
+    ResponsiveApproach,
     RibbonSection,
     SameMaterialSource,
+    SensoryRegarding,
+    TheatreMotor,
     TransverseCircuit,
     TwoArrows
   }
@@ -31,6 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     [voice | _] = hd(CardThreshold.source()["paths"]["c-voice"])
     caging = RibbonSection.head(crossing.origin, nil)
     nozzle = Enum.find(TransverseCircuit.ordinary(chart, "forward").legs, &(&1.id == "nozzle"))
+    elected_lantern = lanterning(cards, chart, contract)
     prepared_head = TwoArrows.head(%{}, nil)["precedingPinning"]
     prepared_tail = ProjectioningManifold.prospective_tail(nil)
 
@@ -161,8 +167,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
       chart: chart,
       scope: "Owner-local NINTH Regard",
       fixed: fixed ++ table_dimensions(chart) ++ holding,
-      particular: directed(crossing, sixth.turn, chart) ++ material(cards, contract, chart),
+      particular:
+        directed(crossing, sixth.turn, chart) ++
+          material(cards, contract, chart) ++
+          List.wrap(elected_lantern && elected_lantern.inscription),
       comparisons: comparison,
+      table_regarding: table_regarding(turn_regard, chart),
+      lanterning: elected_lantern,
       head_trial: head_trial(cards, contract, wall_source, wall_face, midpoint, chart),
       linchpin: %{
         appointment: "YT TOWARD XT FROM HERE is SIX · YT TOWARD XT is √2",
@@ -257,6 +268,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
       )
     ]
   end
+
+  defp table_regarding(turn_regard, chart) do
+    table = Computatorium.registration().optics
+    succession = turn_regard.succession
+
+    %{
+      source: table.source,
+      fixed_datum: point(table.structural_table, chart),
+      surface_origin: point(table.finished_table, chart),
+      basis: Enum.map([[1, 0, 0], [0, 0, -1], [0, 1, 0]], &ClaspedSections.vector(&1, chart)),
+      basis_source: "A04 · Fourteenth Gauge Table plan and elevation",
+      signed_displacement:
+        if(succession, do: Map.take(succession, [:turn, :up_by, :out_by, :oag])),
+      where_within: nil,
+      stand_binding: nil,
+      required: "Same-TURN Stand-to-Table transform and elected WHERE WITHIN Gauge address."
+    }
+  end
+
+  defp lanterning(cards, chart, %{turn: index, road: road}) do
+    rule = TheatreMotor.stationary_rule(cards)
+    fields = ~w(station source count if branch then status revision antecedent)
+
+    with %{"station" => "projectioning-cross", "antecedent" => ^index} <- rule,
+         %{"appointment" => appointment, "target" => target} <-
+           get_in(cards, ~w(theatre_standing sensory_attention selected)),
+         true <-
+           Map.drop(appointment, ["status"]) == Map.drop(Map.take(rule, fields), ["status"]),
+         %{binding: %{term: term, material: material}, turn: turn} <-
+           SameMaterialSource.read(cards),
+         %{"turn" => ^index, "revision" => ^term, "material" => ^material} <- target,
+         fields <- Map.keys(target),
+         stitch when is_map(stitch) <-
+           Enum.find(SensoryRegarding.stitches(cards), &(Map.take(&1, fields) == target)),
+         %{purchase: %{"pointingable" => pointingable}} <- RetainedFifth.read(cards, turn, chart) do
+      cross = point(CivicInstrument.source()["cross"]["point"], chart)
+
+      label =
+        row(
+          "lanterning",
+          "Lanterning Bug · elected",
+          :comparison,
+          rule["source"],
+          [cross],
+          chart,
+          nil,
+          "Human Attentioning · signed Jacket stitch · extent binding held"
+        )
+
+      %{
+        inscription: label,
+        station: rule["station"],
+        predicate: rule["if"],
+        disposition: rule["status"],
+        turn: index,
+        road: road.registration,
+        signed_needle: signed(stitch["path"], chart),
+        pointingable: Map.take(pointingable, ~w(source origin)),
+        material_extent: nil,
+        oag_binding: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp lanterning(_, _, _), do: nil
 
   defp directed(_crossing, %{standing: "recorded", quadrangling: course, index: index}, chart),
     do: corner_rows(course, chart, index)
@@ -381,16 +459,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
   defp head_trial(cards, contract, source, wall, midpoint, chart) do
     [corner | _] = wall["corners"]
 
-    prepared =
-      %{
-        source: source,
-        wall: signed(wall["corners"], chart),
-        corner: point(corner, chart),
-        midpoint: point(midpoint, chart),
-        displacement: norm(sub(midpoint, corner)),
-        mounted_head: nil,
-        withdraw_existing_transform: nil
-      }
+    [lower, _, _, upper] = wall["corners"]
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    rays = ReciprocalOptics.posed_rays(pose)
+
+    posed_hits =
+      Map.new(rays, fn {key, %{"origin" => from, "direction" => direction}} ->
+        {key, signed_hit(wall["corners"], from, direction, chart)}
+      end)
+
+    boundary_controls =
+      Map.new([{"corner", lower}, {"midpoint", midpoint}], fn {key, point} ->
+        from = rays["eye"]["origin"]
+        {key, signed_hit(wall["corners"], from, sub(point, from), chart)}
+      end)
+
+    prepared = %{
+      source: source,
+      wall: signed(wall["corners"], chart),
+      corner: point(corner, chart),
+      midpoint: point(midpoint, chart),
+      edge: signed([lower, upper], chart),
+      displacement: norm(sub(midpoint, corner)),
+      mounted_head: nil,
+      withdraw_existing_transform: nil,
+      posed_hits: posed_hits,
+      boundary_controls: boundary_controls
+    }
 
     with %{turn: index} <- contract,
          %{turn: %{"index" => ^index, "plane" => plane} = turn} <- SameMaterialSource.read(cards) do
@@ -403,13 +498,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
         for {office, from} <- [left_corner: corner, centered: midpoint],
             into: %{} do
           direction = sub(receiver, from)
-          hit = ProjectioningManifold.incidence(monitor, from, direction)
 
           {office,
            %{
              from: point(from, chart),
              toward: point(receiver, chart),
-             monitor: hit && Map.update!(hit, :point, &point(&1, chart))
+             monitor: signed_hit(monitor, from, direction, chart)
            }}
         end
 
@@ -422,6 +516,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
     else
       _ -> prepared
     end
+  end
+
+  defp signed_hit(face, from, direction, chart) do
+    if hit = ProjectioningManifold.incidence(face, from, direction),
+      do: Map.update!(hit, :point, &point(&1, chart))
   end
 
   defp row(id, inscription, office, source, points, chart, measured \\ nil, standing \\ nil) do
