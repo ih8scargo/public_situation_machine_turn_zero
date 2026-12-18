@@ -22,9 +22,10 @@ const legs = ["XT TOWARD XT", "XT TOWARD YT", "YT TOWARD YT", "YT TOWARD XT"]
 const evidence = {build, layouts: []}
 
 async function owner(profile, electedTurn, [width, height, mode]) {
-  const viewport = mode === "keyboard" ? {width: 1280, height: 920} : {width, height}
+  const viewport = {width: 1280, height: 920}
   const context = await browser.newContext({viewport, hasTouch: mode === "touch", reducedMotion: "reduce"})
   const page = await context.newPage()
+  page.setDefaultTimeout(60000)
   const errors = []
   page.on("pageerror", error => errors.push(error.message))
   const act = locator => mode === "touch" ? locator.tap() : mode === "keyboard" ? locator.press("Enter") : locator.click()
@@ -40,9 +41,10 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const form = page.locator("#steward-credentials")
     await form.locator("#profile_name").fill(profile)
     await form.locator("#profile_password").fill("synthetic-private-passphrase")
-    await form.locator('[name="profile[action]"][value="return"]').click()
+    await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}),
+      form.locator('[name="profile[action]"][value="return"]').click()])
     await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
-    if (mode === "keyboard") await page.setViewportSize({width, height})
+    await page.setViewportSize({width, height})
     assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
     await open(page.locator("#at-rest-things"))
     await act(page.locator("#at-rest-choice-ninth-perch"))
@@ -95,6 +97,38 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     close(nearA.toward_center.extent,Math.hypot(.2,.35))
     nearA.toward_center.points[0].forEach((v,i)=>close(v,nearA.points[1][i]))
     assert.equal(nearA.toward_center.mounted,null)
+    const {opening, engagingmenting: glassA} = inscriptionsA.there_here
+    assert.deepEqual(opening.e.addresses, [3])
+    close(opening.e.developed, .2792471422510687)
+    close(opening.developed, 2.5132242802596187)
+    const {archive, current} = glassA
+    const {between, beyond, outside, reverse} = archive.through
+    close(archive.near.width, .40)
+    close(archive.near.height, .28)
+    close(archive.far.width, .66)
+    close(archive.far.height, .462)
+    close(archive.intervening, .65)
+    close(between.near.parameter, .7547169811320755)
+    close(between.far.parameter, 1.2452830188679245)
+    assert.ok(between.near.forward && between.far.forward)
+    close(beyond.near.parameter, .5405405405405406)
+    close(beyond.far.parameter, .8918918918918919)
+    assert.ok(beyond.near.forward && beyond.far.forward)
+    close(outside.near.uv[0], -.12264150943396238)
+    assert.equal(outside.near.inside || outside.far.inside, false)
+    close(reverse.near.parameter, -5)
+    close(reverse.far.parameter, -8.25)
+    assert.ok(reverse.near.inside && reverse.far.inside)
+    assert.equal(reverse.near.forward || reverse.far.forward, false)
+    assert.deepEqual(current.zero, [3, 2.4, -1.025])
+    close(current.stock_depth, .009)
+    assert.notDeepEqual(current.eye.origin, current.light.origin)
+    assert.deepEqual(current.samples.map(row => row.finite_computation), [true, true, false])
+    assert.ok(current.samples.every(row => row.stock && !row.material_passage && row.inverse_residual < 1e-9))
+    close(current.samples[2].receiver.uv[0], 7 / 6)
+    assert.equal(glassA.mounted_e3_transform, null)
+    assert.equal(glassA.mounted_independent_receiver, null)
+    assert.match(await panel.locator("[data-glass-pair]").textContent(), /Archived Glass Pair.*Current Glass E zero.*stock obstruction/)
 
     const caging = await hook.evaluate(element =>
       window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.caging_passage)
@@ -130,6 +164,13 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const {sixth: B, conjoint: conjointB, inscriptions: inscriptionsB} = await read()
     assert.deepEqual(conjointA.weather_shapes,conjointB.weather_shapes)
     reciprocal(nearA.toward_center.points,inscriptionsB.there_here.near_corner.toward_center.points)
+    const glassB = inscriptionsB.there_here.engagingmenting
+    assert.deepEqual(glassB.archive, archive)
+    for (const face of ["front", "back", "receiver"]) reciprocal(current[face], glassB.current[face])
+    reciprocal([current.zero, current.eye.origin, current.light.origin],
+      [glassB.current.zero, glassB.current.eye.origin, glassB.current.light.origin])
+    assert.equal(glassB.mounted_e3_transform, null)
+    assert.equal(glassB.mounted_independent_receiver, null)
 
     assert.equal(A.chart, "A")
     assert.equal(B.chart, "B")
@@ -209,7 +250,10 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       assert.ok(purchases.every(row => row.source === "AtRestFitment.reservations/0"))
       assert.deepEqual(purchases.map(row => [row.locality, row.amount]), [["HERE", .01], ["OVER ACROSS", .01]])
       assert.equal(scissors.bridge_binding, null)
-      if (electedTurn === 0) assert.equal(succession, null)
+      if (electedTurn === 0) {
+        assert.equal(succession, null)
+        assert.equal(await panel.locator("[data-purchasing-turn]").count(), 0)
+      }
       else {
         assert.equal(succession.turn, caging.authored.turn)
         assert.equal(succession.road.registration, caging.authored.road)
@@ -218,6 +262,14 @@ async function owner(profile, electedTurn, [width, height, mode]) {
         assert.equal(succession.oag.arrival, null)
         assert.equal(succession.light_toward_here.measured, null)
         assert.ok(Number.isFinite(succession.up_by) && Number.isFinite(succession.out_by))
+        assert.deepEqual(succession.door_sequence.map(row => [row.preceding, row.turn]), [[0, 1], [1, 2]])
+        for (const row of succession.door_sequence) {
+          assert.ok(row.door && row.aperture && Array.isArray(row.address))
+          assert.ok(Number.isFinite(row.bearing))
+          assert.equal(row.purchase, null)
+          assert.match(await panel.locator(`[data-purchasing-turn="${row.turn}"]`).textContent(),
+            /no registered Purchase Angle/)
+        }
         const {history, first_delta, successive_delta} = succession.anchored_traversaling
         assert.deepEqual(history.map(row => row.turn), [1, 2])
         close(first_delta, history[1].delta - history[0].delta)

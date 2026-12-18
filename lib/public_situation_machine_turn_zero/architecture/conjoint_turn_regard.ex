@@ -142,6 +142,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
       %{
         turn: turn["index"],
         occurrence: occurrence,
+        door_sequence: door_sequence(cards, chart),
         revision: binding.term,
         road: current.road,
         oag: %{
@@ -173,6 +174,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
     else
       _ -> nil
     end
+  end
+
+  defp door_sequence(cards, chart) do
+    Enum.flat_map(cards["traversaling_purchase"]["turns"], fn turn ->
+      List.wrap(OrdinaryFraming.receiving_origin(cards, turn, chart))
+    end)
   end
 
   defp registered_turn(cards, turn, chart) do

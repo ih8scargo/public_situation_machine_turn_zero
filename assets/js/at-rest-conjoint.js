@@ -1407,7 +1407,34 @@ export class AtRestConjoint {
     const relation = document.createElement("li")
     relation.dataset.thereHereOpening = ""
     relation.textContent = `THE PUBLIC · ${opening.developed.toFixed(6)} u · ${opening.offices.join(" · ")} · mounted E held`
-    this.offices.replaceChildren(...officeRows, ...sixthRows, this.thereHereCamera, relation, ...placedRows)
+
+    const {archive, current} = this.thereHereLocality.engagingmenting
+    const glass = document.createElement("li")
+    glass.dataset.glassPair = ""
+    const between = archive.through.between
+    const center = current.samples[0]
+    const outside = current.samples[2]
+    glass.textContent = `E₃ · Letter ${opening.e.developed.toFixed(6)} u in its source frame. ` +
+      `Archived Glass Pair · ${archive.intervening.toFixed(2)} u between faces · ` +
+      `between-plane Eye t ${between.near.parameter.toFixed(6)} / ${between.far.parameter.toFixed(6)}. ` +
+      `Current Glass E zero (${current.zero.map(value => value.toFixed(6)).join(", ")}) · ` +
+      `center ${center.stock ? "stock obstruction" : "stock comparison clear"} · ` +
+      `offset ${outside.finite_computation ? "finite comparison" : "finite refusal"} · mounting held.`
+
+    const doorRows = (succession?.door_sequence || []).map(step => {
+      const row = document.createElement("li")
+      row.dataset.purchasingTurn = step.turn
+      const origin = step.inaugural?.door ? `FROM inaugural ${step.inaugural.door}` +
+        (step.inaugural.bearing == null ? "" : ` at ${step.inaugural.bearing}°`) : "Inaugural Door not filed"
+      const from = step.preceding == null ? "" : ` · preceding TURN ${step.preceding}`
+      const purchase = step.purchase?.signed
+      const angle = purchase ?
+        ` · Purchase FROM TURN ${step.purchase.preceding} ${purchase.signedDegrees.toFixed(6)}° · ${step.purchase.scope}` :
+        " · no registered Purchase Angle for this TURN"
+      row.textContent = `${origin} · TURN ${step.turn}${from} · ${step.door || "Door unavailable"} · Bearing ${step.bearing}°${angle}`
+      return row
+    })
+    this.offices.replaceChildren(...officeRows, ...sixthRows, this.thereHereCamera, relation, glass, ...doorRows, ...placedRows)
     this.held.replaceChildren(...heldRows)
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [

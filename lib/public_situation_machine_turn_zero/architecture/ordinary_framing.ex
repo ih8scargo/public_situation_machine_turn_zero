@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryFraming do
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     CardMotor,
+    ClaspedPassage,
     ClosingFraming,
     ConjointDiorama,
     ConstitutionalAlignment,
@@ -286,6 +287,63 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryFraming do
     case occurrence(cards, turn) do
       {_, opening} -> Map.take(opening, ~w(occasion operation source reference))
       _ -> nil
+    end
+  end
+
+  @doc "Read the Gallery Door and the Purchase record for this authenticated receiving TURN."
+  def receiving_origin(cards, turn, chart) when chart in ~w(A B) do
+    with {%{"ordinaryTable" => table}, event} <- occurrence(cards, turn) do
+      index = turn["index"]
+
+      inaugural =
+        case cards["inaugural_coming_aboard"] do
+          %{"phase" => "confirmed", "evidence" => proof} ->
+            Map.take(proof, ~w(door bearing pocket address))
+
+          _ ->
+            nil
+        end
+
+      %{
+        turn: index,
+        preceding: turn["preceding"],
+        door: table["door"],
+        bearing: turn["bearing"],
+        aperture: turn["aperture"],
+        address: turn["address"],
+        inaugural: inaugural,
+        occurrence: event["occasion"],
+        purchase: receiving_angle(cards, turn, chart)
+      }
+    end
+  end
+
+  defp receiving_angle(cards, %{"index" => index} = turn, chart) do
+    capture =
+      case {turn["claspedPurchaseFrom"], ClaspedPassage.active(cards)} do
+        {%{} = filed, _} ->
+          %{scope: "carried through the guarded RE-STEP", record: filed}
+
+        {nil, %{"aperture" => %{"index" => ^index}, "receivingPurchase" => %{} = local} = stage} ->
+          %{scope: "prepared on the current TURN", record: local, elected: stage["purchaseTaken"]}
+
+        _ ->
+          nil
+      end
+
+    if capture do
+      record = capture.record
+
+      capture
+      |> Map.drop([:record])
+      |> Map.merge(%{
+        preceding: record["preceding"],
+        bearing: record["precedingBearing"],
+        contact: record["contact"],
+        departure: record["departure"],
+        through_fit: record["throughFit"],
+        signed: get_in(record, ["charts", chart])
+      })
     end
   end
 

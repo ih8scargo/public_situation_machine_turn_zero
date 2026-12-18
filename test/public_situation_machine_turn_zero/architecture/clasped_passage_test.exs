@@ -89,8 +89,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedPassageTest do
     adopted = command(puffed, "take_receiving_purchase", %{"id" => id})
     purchase = ClaspedPassage.active(adopted)["receivingPurchase"]
     assert purchase["preceding"] == 3
+    assert purchase["precedingBearing"] == 0
     assert purchase["throughFit"] == nil
-    assert abs(get_in(purchase, ["charts", "A", "signedDegrees"])) > 1
+
+    assert_in_delta get_in(purchase, ["charts", "A", "signedDegrees"]),
+                    -50.710593137,
+                    1.0e-9
+
+    assert get_in(purchase, ["charts", "A", "axis"]) == [0, 1, 0]
+    assert get_in(purchase, ["charts", "B", "axis"]) == [0, 0, -1]
 
     assert_in_delta get_in(purchase, ["charts", "A", "signedDegrees"]),
                     get_in(purchase, ["charts", "B", "signedDegrees"]),

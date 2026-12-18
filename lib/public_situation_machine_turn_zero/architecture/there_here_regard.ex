@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
   @moduledoc "Signed local points and the retained THERE–HERE opening in its own source frame."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestGlass,
     CardRelationings,
     EmbodiedRegarding,
     InscriptionResolution,
@@ -41,6 +42,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
     corner = add(add(lower, unit(sub(right, lower))), unit(sub(upper, lower)))
     near_center = center(near.corners)
     fifth = fifth(cards)
+    engagingmenting = AtRestGlass.engagingmenting(cards, chart)
 
     points =
       [
@@ -62,6 +64,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
         ),
         mark("literal-near", "Literal NEAR center", near.source, center(near.corners), chart),
         mark("seat", "Seated Standing", @body, body["seat"], chart),
+        glass_mark(
+          "glass-e-zero",
+          "Glass E zero",
+          engagingmenting.current.zero,
+          engagingmenting.current.source,
+          chart
+        ),
+        glass_mark(
+          "glass-front",
+          "Glass front center",
+          center(engagingmenting.current.front),
+          engagingmenting.current.source,
+          chart
+        ),
+        glass_mark(
+          "glass-back",
+          "Glass back center",
+          center(engagingmenting.current.back),
+          engagingmenting.current.source,
+          chart
+        ),
         mark("sacral-point", "Sacral PITTONING", @body, body["sacral"], chart),
         mark("left-hip", "Left hip", @body, body["hips"]["left"], chart),
         mark("right-hip", "Right hip", @body, body["hips"]["right"], chart),
@@ -106,12 +129,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.ThereHereRegard do
       eye: ray(eye, chart),
       light: ray(light, chart),
       opening: opening(),
+      engagingmenting: engagingmenting,
       safety: %{shared_e_receiver: nil, installed_fold: nil, joined_five_incidence: nil},
       camera_chart: %{
         origin: CardRelationings.point([0, 0, 0], chart),
         basis: Enum.map([[1, 0, 0], [0, 1, 0], [0, 0, 1]], fn axis -> vector(axis, chart) end)
       }
     }
+  end
+
+  defp glass_mark(id, label, signed_point, source, chart) do
+    mark(id, label, source, CardRelationings.native_point(signed_point, chart), chart)
   end
 
   defp fifth(cards) do

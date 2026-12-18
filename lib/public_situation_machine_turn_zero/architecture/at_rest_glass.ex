@@ -21,6 +21,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
+  alias PublicSituationMachineTurnZero.Workshop.SnailBody
+
+  @historical_receiver "32b01dabbc1d4bdde645db126100f35fa2313646 · Bill XV Receiving and Regarding"
+  @historical_glass (
+                      body = SnailBody.model(SnailBody.new())
+                      near = Enum.find(body.surfaces, &(&1.id == "inner-aperture"))
+                      far = Enum.find(body.surfaces, &(&1.id == "ordinary-flat-monitor"))
+                      [eye | _] = Enum.find(body.lines, &(&1.id == "projection-ray-0")).points
+                      %{eye: eye, near: near, far: far}
+                    )
+
   @source "af3e49c5d8dace7fe781a0bd90dc013ab8966f00"
   @framing_authority "ed12a5fc67972742296f0a01d6c3a3d42bd41214"
   @framing_inscription "This regarding framing stands up from here for your regarding from there, by way of standing up, up from here, here from up upon this one regarding framing plating, standing up here, over across from there for your regarding, up here over across toward there."
@@ -299,6 +310,107 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
         )
     }
   end
+
+  @doc "Read the inherited Glass Pair and the native finite receiver in their separate frames."
+  def engagingmenting(cards, chart) when chart in ~w(A B) do
+    local = read(cards)
+    native = &CardRelationings.point(&1, chart)
+    [[_, _, low], [_, _, high]] = local.glass.bounds
+    [_, _, normal] = local.glass.basis
+
+    %{
+      archive: historical_glass(),
+      current: %{
+        source: "AtRestGlass.read/1 · cb:glass and native TWO receiver",
+        zero: native.(local.glass.head),
+        front: Enum.map(face_at(local.glass.bounds, high), native),
+        back: Enum.map(face_at(local.glass.bounds, low), native),
+        normal: signed_vector(normal, chart),
+        stock_depth: high - low,
+        receiver: Enum.map(local.receiver, native),
+        monitor: native_hit(local.eye.monitor, native),
+        eye: %{
+          origin: native.(local.eye.from),
+          direction: signed_vector(local.eye.direction, chart)
+        },
+        light: %{
+          origin: native.(local.light["origin"]),
+          direction: signed_vector(local.light["direction"], chart)
+        },
+        samples:
+          Enum.map(Enum.take(local.addresses, 3), fn sample ->
+            %{
+              address: sample.address,
+              receiver: native_hit(sample.receiving, native),
+              reverse: native_hit(sample.reverse, native),
+              stock: if(sample.stock_hit, do: native.(sample.stock_hit)),
+              finite_computation: sample.computational,
+              material_passage: sample.physical,
+              inverse_residual: max(sample.source_error, sample.reciprocal_error)
+            }
+          end)
+      },
+      mounted_e3_transform: nil,
+      mounted_independent_receiver: nil
+    }
+  end
+
+  defp historical_glass do
+    %{eye: eye, near: near, far: far} = @historical_glass
+    near_origin = layer_origin(near)
+    far_origin = layer_origin(far)
+    interval = sub(far_origin, near_origin)
+    axis = unit(interval)
+    between = scale(add(near_origin, far_origin), 0.5)
+
+    %{
+      source: @historical_receiver,
+      geometry: "SnailBody.model/1 · archived Eye chart",
+      eye: eye,
+      near: signed_layer(near, near_origin),
+      far: signed_layer(far, far_origin),
+      intervening: norm(interval),
+      through: %{
+        between: trace_layers(near, far, eye, between),
+        beyond: trace_layers(near, far, eye, add(far_origin, scale(axis, 0.20))),
+        outside: trace_layers(near, far, eye, add(between, [0.33, 0, 0])),
+        reverse: trace_layers(near, far, eye, sub(eye, scale(axis, 0.20)))
+      },
+      mounted: nil
+    }
+  end
+
+  defp trace_layers(near, far, eye, target) do
+    direction = sub(target, eye)
+
+    %{
+      toward: target,
+      near: optical_hit(near, eye, direction),
+      far: optical_hit(far, eye, direction)
+    }
+  end
+
+  defp optical_hit(layer, eye, direction) do
+    hit = ProjectioningManifold.incidence(layer.points, eye, direction)
+    Map.put(hit, :forward, hit.inside and hit.parameter > 0)
+  end
+
+  defp signed_layer(%{id: id, points: [first, second, _, last] = points}, origin) do
+    %{
+      id: id,
+      corners: points,
+      origin: origin,
+      width: norm(sub(first, second)),
+      height: norm(sub(first, last))
+    }
+  end
+
+  defp layer_origin(%{points: points}), do: scale(Enum.reduce(points, &add/2), 0.25)
+  defp native_hit(nil, _), do: nil
+  defp native_hit(hit, point), do: Map.update!(hit, :point, point)
+
+  defp signed_vector(vector, chart),
+    do: sub(CardRelationings.point(vector, chart), CardRelationings.point([0, 0, 0], chart))
 
   defp face_at([[low_x, low_y, _], [high_x, high_y, _]], z) do
     [[low_x, low_y, z], [high_x, low_y, z], [high_x, high_y, z], [low_x, high_y, z]]
