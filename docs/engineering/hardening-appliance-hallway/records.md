@@ -608,3 +608,7 @@ Bill Green XXIV receives Forward Engineering on the same JANUSITE Atlas and the 
 ### Bill Green XXIV · First Reading of the sealed successor
 
 The signed source review reconciles seated and oblique OUT components, keeps the prepared R59 and historical FOUR controls distinct, and traces the existing narrow twist readers and full Sounding boundary. **AT REST YELLOW.** [First Reading](bill-xxii-janusite-atlas/bill-xxiv-successor-first-reading.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-successor-first-reading/return.json)
+
+### Bill Green XXIV · RE-ANNEALING · Interim Return
+
+Received the Human’s RE-ANNEALING PRINT. The interim recovers the DLC uncertainty-conditioning clarification and Finding FROM Looking, recomputes reciprocal signed direction controls, and bounds a source-exact computational comparison at the existing Cupping and receipt paths. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-re-annealing-source-recovery.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-re-annealing-source-recovery/return.json)
