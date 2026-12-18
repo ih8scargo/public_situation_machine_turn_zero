@@ -1,0 +1,283 @@
+{
+  "entry": {
+    "commit": "79b019b9e22cd00563484217e657613f766d6463",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-zero-one-weighted-traversaling/entry.json"
+  },
+  "candidate": "71c0b87e55914cc0f6187a248536acfc929d8043",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-source-and-detached-traversaling-comparison"
+  },
+  "register": {
+    "commit": "71c0b87e55914cc0f6187a248536acfc929d8043",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-zero-one-weighted-traversaling/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/zero-one-weighted-traversaling.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/zero-one-weighting-receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/zero-one-weighting-witness.mjs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Head and Interim Tail succession are source-recovered. Actual same-occurrence fitted PINNING remains open."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Prepared opposite directions are exact in their charts. The distinct endpoints of forward and reverse ticks remain separate."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The inherited census remains at its scoped inventory. No additional face allocation or storage results from this return."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Matched SIX radius and centered SIX Return geometry are retained, including the fixed signed line in the detached comparison."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The signed centered Return remains independent of the candidate drive settings."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The detached response trial carries no newly elected station, actual material acquisition or consequential RE-STEP."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Prepared and acquired course sources and each exact endpoint sample stay at their own TURN and phase."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The same-occurrence authorized File and the separate two Folder offices remain required for ordered account retention."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The authorized Stringing and Chaining custody remain separate records. No new operative account was written."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Local Cage geometry does not establish another owner’s Cage, actual issue, or physical COB motion."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "The oblique ordered coefficients now have exact prepared arithmetic witnesses, while their elected owner-local station registration remains open."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Retained TURN-specific UP and OUT through the same SEVENTH and exact PINNING still require the elected station and inverse."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The COB and Machine Piece keep their appointed geometry, separate from PRETEND drive response."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The ordered local Cage edge is recovered. Actual finite Ribbon issuance and elected Width retain their separate remaining qualification."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The elected ZERO–ONE and Ray/Light station relation remains unresolved. Preserve exact fixture distinctions."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "No authorized deterministic budget-to-response input or elected station arrived. The tested ratio law remains detached."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The existing Motor and gated exact Return remain untouched. Baseline parity and detached scalar-stop controls passed."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "B has independently qualified prepared optical readback. Owner-local elected ZERO–ONE, OAG and changed-Weighting connected replay remain due."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recomputed local Cage edge and mouth, oblique A/B coefficients and inverse, tested the pinned native detached reducer against a bounded candidate in both directions, verified deterministic repeat and ran eight companion JavaScript tests.",
+      "evidence": {
+        "commit": "71c0b87e55914cc0f6187a248536acfc929d8043",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/zero-one-weighted-traversaling.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No installed or connected replay of PRETEND Weighted Traversaling ran. Existing native owner/refusal and exact Return evidence remains scoped to Gobbs’s signed preceding Return."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable Receiving, interim, register, Hallway index and role pointer readback follow local validation."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Bill XVI’s matching signed Workshop frame and Gobbs’s precise preceding executable evidence. This is an independent arithmetic source comparison, with no claim of Earline’s connected inspection.",
+      "evidence": {
+        "commit": "71c0b87e55914cc0f6187a248536acfc929d8043",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/zero-one-weighted-traversaling.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed fresh preflight passed. Receipt and range are checked after sealing.",
+      "evidence": {
+        "commit": "79b019b9e22cd00563484217e657613f766d6463",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-zero-one-weighted-traversaling/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
