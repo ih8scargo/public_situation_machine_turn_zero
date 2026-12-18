@@ -670,3 +670,7 @@ Gobbs receives the separate qualification of each independent receiver, fitted s
 ### Gobbs · Seven Door actual receiving · Final Qualification
 
 ROOMING/02–/08 each retain a surveyed Opening and a distinct material refusal. No installed receiver or fitted support is registered, and the filed R58 comparison contacts none of the seven finite faces. Bill’s latest /01 Return leaves the contact and Light evidence open. The outside-Floor PRETEND Relationing carries. [Final Return](gobbs-seven-door-actual-receiving-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-actual-receiving-final/return.json)
+
+### Gobbs · FOUR Glass and ROUNDABOUT · Interim Receiving
+
+Gobbs receives the signed Glass and paired Aperture recovery, Plump Croissant Pair Regard and the separately addressed historical YT outward and XT return in the existing Gallery and Diorama. [Interim Return](gobbs-four-glass-roundabout-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-four-glass-roundabout-interim/return.json)
