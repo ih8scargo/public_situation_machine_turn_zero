@@ -447,3 +447,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · E₃ ENGAGINGMENTING and paired Glass Receiving](earline-cob-roundabout/e3-glass-receiving.md)
 
 - [Earline · E₃ ENGAGINGMENTING and paired Glass · Independent Interim](earline-cob-roundabout/e3-glass-independent.md)
+
+- [Earline · E₃ ENGAGINGMENTING · Sounding/OAG successor replay](earline-cob-roundabout/e3-sounding-successor.md)
