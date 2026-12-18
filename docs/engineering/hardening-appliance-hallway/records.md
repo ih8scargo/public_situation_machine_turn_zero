@@ -479,3 +479,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Wider Aperture · Receiving and First Independent Return](earline-wider-aperture-ninth.md)
 - [Earline · Finite Window, THERE First and Second Witness · Receiving and First Independent Return](earline-finite-window-second-witness.md)
 - [Earline · READYING-MENTING FROM HERE · Receiving and First Independent Return](earline-readying-menting-convenience.md)
+- [Earline · Final SEAMs, HERE Square and Common Plane · Receiving and First Independent Return](earline-final-seams-here-square.md)
