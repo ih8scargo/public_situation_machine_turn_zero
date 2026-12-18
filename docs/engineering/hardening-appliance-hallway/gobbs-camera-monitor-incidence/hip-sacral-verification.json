@@ -1,0 +1,294 @@
+{
+  "authority": {
+    "commit": "3d6fb4e5626687e883b0189a161918ca784814de",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-hip-sacral-three-through-seventh-appointmenting-2026-12-17.md",
+    "section": "TWO — Current Office direction",
+    "sha256": "fbc3d37324efcc68d07c5e2232b179758590c37cccab9692df0034210e558cd8"
+  },
+  "application": "6c2b6a11f74138dbf0ce066cc25b078969bc31a7",
+  "priorReturn": "78647a4825222a5d7dbc73e204915eeb1190127f",
+  "scope": "Read-only verification of existing application behavior",
+  "local": {
+    "preflight": "passed",
+    "hallwayEntry": "passed",
+    "executableSourceIdentity": "passed",
+    "focusedElixir": {
+      "tests": 17,
+      "failures": 0,
+      "checks": [
+        "test/cr089_test.exs",
+        "test/cr091_test.exs",
+        "test/public_situation_machine_turn_zero/architecture/groundward_upstanding_test.exs",
+        "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs",
+        "test/public_situation_machine_turn_zero/architecture/upstanding_regarding_test.exs"
+      ]
+    },
+    "acquiredFixture": "Ordinary signed /02 File setup from CR089. Traced native receiver charts, two consecutive terminal frames, and exact scoped Upstanding Return."
+  },
+  "acquired": {
+    "scope": "Synthetic signed /02 File with two acquired TURNs. B values express A's occurrence.",
+    "binding": {
+      "file": {
+        "id": "synthetic",
+        "revision": "synthetic-file-revision"
+      },
+      "term": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+      "address": [
+        0,
+        0
+      ],
+      "holding": "test",
+      "turn": 2,
+      "bearing": 49.460593137499636,
+      "pocketing": "rooming:pretend/01/pocketing/02",
+      "road": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11"
+    },
+    "terminal": {
+      "current": 2,
+      "preceding": 1,
+      "bearing_before": 50.710593137499636,
+      "bearing_after": 49.460593137499636,
+      "displacement_degrees": -1.250000000000009,
+      "mounted": null
+    },
+    "inverse": {
+      "section_chart": 4.440892098500626e-16,
+      "hip_section_chart": 4.440892098500626e-16,
+      "positioned_hip_A": 1.6011864169946884e-15,
+      "positioned_hip_B": 1.2560739669470201e-15,
+      "acquired_seventh": 9.930136612989092e-16,
+      "terminal_A": 9.930136612989092e-16,
+      "terminal_B": 4.440892098500626e-16
+    },
+    "upstanding": {
+      "available": 0.2735118856906871,
+      "selected_seven_preview": true,
+      "preview_entered_extent": null,
+      "synthetic_entered_extent": 0.13675594284534354,
+      "actual_needle_mount": null,
+      "exact_return": true
+    },
+    "appointed_source_read": {
+      "ordered_left_sacral_right": [
+        [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      ],
+      "area": 0.02042708067737528,
+      "signed_comparison_normal_sacral_left_right": [
+        0.1190123310194605,
+        -0.7281999926928023,
+        0.6749524692209941
+      ],
+      "hip_section_count": 3,
+      "receiver_local": [
+        {
+          "source": "/registration/hips · third/0",
+          "receiver": [
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ],
+            [
+              2.5399019818295443,
+              -0.44999999999999996,
+              -1.8924803559129462
+            ],
+            [
+              2.5402505537931206,
+              -0.44999999999999996,
+              -2.00914650185382
+            ],
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ]
+          ]
+        },
+        {
+          "source": "/registration/hips · third/1",
+          "receiver": [
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ],
+            [
+              2.5402505537931206,
+              -0.44999999999999996,
+              -2.00914650185382
+            ],
+            [
+              2.5405991257566978,
+              -0.44999999999999996,
+              -2.125812647794694
+            ],
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ]
+          ]
+        },
+        {
+          "source": "/registration/hips · third/2",
+          "receiver": [
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ],
+            [
+              2.5405991257566978,
+              -0.44999999999999996,
+              -2.125812647794694
+            ],
+            [
+              2.5409476977202745,
+              -0.44999999999999996,
+              -2.2424787937355677
+            ],
+            [
+              2.6254244603889747,
+              -0.53,
+              -2.067225615250794
+            ]
+          ]
+        }
+      ]
+    },
+    "seventh": {
+      "fraction": 0,
+      "source_corners": [
+        [
+          2.5,
+          -0.9000000000000001,
+          -2.0900000000000003
+        ],
+        [
+          6.5,
+          -0.9000000000000001,
+          -2.0900000000000003
+        ],
+        [
+          6.5,
+          3.0999999999999996,
+          -2.0900000000000003
+        ],
+        [
+          2.5,
+          3.0999999999999996,
+          -2.0900000000000003
+        ]
+      ],
+      "carried_corners": [
+        [
+          7.541286237625805,
+          0.6039117953136977,
+          0.7095268944153457
+        ],
+        [
+          6.8349271515594054,
+          0.6039117953136977,
+          -3.2276112593114745
+        ],
+        [
+          3.4554363946452114,
+          2.656088204686302,
+          -2.6212992861936044
+        ],
+        [
+          4.161795480711611,
+          2.656088204686302,
+          1.3158388675332158
+        ]
+      ],
+      "eye_section_position": "endpoint",
+      "light_section_position": "endpoint",
+      "eye_comparative_section_hit": {
+        "signed": 1.076432619758988,
+        "parameter": 1.0000000000000002,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891289
+        ],
+        "inside": true,
+        "uv": [
+          0.4999999999999998,
+          0.49999999999999994
+        ]
+      },
+      "light_comparative_section_hit": {
+        "signed": -0.45909519492166256,
+        "parameter": 0.9999999999999996,
+        "point": [
+          5.498361316135507,
+          1.6300000000000008,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.49999999999999994,
+          0.5000000000000002
+        ]
+      }
+    },
+    "refusals": [
+      "foreign Holding",
+      "stale TERM",
+      "stale grip token",
+      "reversed section corner order",
+      "wrong interpolation phase",
+      "wrong cross angle",
+      "extent beyond available Road variance"
+    ],
+    "doll_housing": {
+      "source": "Workshop.CoBuilding.model/1 · doll-source",
+      "bounds": [
+        [
+          5.3,
+          2.65,
+          -1.15
+        ],
+        [
+          5.55,
+          2.9,
+          -0.9
+        ]
+      ]
+    },
+    "absent": {
+      "signed_doll_pose": null,
+      "signed_hip_sacral_to_doll_transport": null,
+      "mounted_camera_with_eye": null,
+      "camera_monitor_incidence": null,
+      "pivot_axis_and_sign_at_incidence": null,
+      "independent_b": null
+    }
+  },
+  "priorControls": {
+    "preparedMonitor": {
+      "commit": "78647a4825222a5d7dbc73e204915eeb1190127f",
+      "path": "source-verification.json"
+    },
+    "ordinaryCamera": {
+      "commit": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+      "path": "../gobbs-yt-issuing-monitor-camera/closeout.md"
+    }
+  }
+}
