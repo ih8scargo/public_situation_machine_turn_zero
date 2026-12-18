@@ -746,3 +746,7 @@ The native Medium Case, owner-local Table and recipient-owned reciprocal Regard 
 ### Gobbs · TENTH, SIX–SIX, OAG and lexical Calibrationing · Interim Receiving
 
 The one-link charge carries the signed geometry and opens native conditional result and lexical custody qualification. [Interim Return](gobbs-oag-lexical-calibration-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-oag-lexical-calibration-interim/return.json)
+
+### Gobbs · TENTH, SIX–SIX, OAG and lexical Calibrationing · Final Return
+
+The existing conditional evaluator, owner-local result registration, signed Stationing and separate lexical/Cupping reads were verified. Their authorized FOUR A result and receiver-local lexical Calibrationing joins remain held. [Final Return](gobbs-oag-lexical-calibration-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-oag-lexical-calibration-final/return.json)
