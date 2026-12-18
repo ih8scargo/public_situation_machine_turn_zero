@@ -614,3 +614,7 @@ The ordinary Sounding Return reads the signed Cup, local Cylinder and E₃ sourc
 The hand-delivered correction appoints the existing RE-STEPPING office for common Wharf receiving and carries the distinct FOUR, EIGHTH, NINTH and reciprocal Cupping scopes into the signed read. [Receiving Return](gobbs-wharf-eighth/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-wharf-eighth-receiving/return.json)
 
 The sealed ordinary Return carries the appointed RE-STEPPING office, signed EIGHTH reference and NINTH descent, and the finite FOUR and Harbor refusals. Pointer, touch and keyboard kept exact Return. [Wharf Receiving Return](gobbs-wharf-eighth/README.md) · [Verification](gobbs-wharf-eighth/verification.json) · [Hallway Return](returns/gobbs-wharf-eighth.json)
+
+### Gobbs · Conjoint recommissioning Receiving
+
+Gobbs receives the continuing native Constructioning Office at the sealed Wharf/EIGHTH baseline. The scope is branch, source, runtime inventory and published custody. **AT REST YELLOW. Human Furnishing suspended.** [Receiving Return](gobbs-conjoint-recommissioning/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-conjoint-recommissioning-receiving/return.json)
