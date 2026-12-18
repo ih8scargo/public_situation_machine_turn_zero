@@ -588,3 +588,7 @@ The Sounding Rod Return carries the exact Antique Weather Shape names alongside 
 [Hand-delivery Receiving](gobbs-e3-glass/receiving.md) · [Invariants Receiving](../../architecture/constitutional-invariants/rounds/gobbs-e3-glass-receiving/return.json). The exact Sounding Rod executable carries into the new supplemental charge.
 
 The ordinary NINTH places the signed Glass E zero and the front and back centers, reads the archived E₃ and both finite optical faces, and preserves the ordered authenticated Gallery Door and TURN Bearings. The native prepared Purchase, finite J06 refusal, Groundward File and Exact Return retain their original authority. [E₃ Return](gobbs-e3-glass/README.md) · [Verification](gobbs-e3-glass/verification.json) · [Hallway Return](returns/gobbs-e3-glass.json)
+
+### Gobbs · rotating ROUNDABOUT Gallery and OAG for Human Interpretationing
+
+The hand-delivered addendum inherits the sealed E₃ and ordered Purchasing read. The invariant Traversaling Seat, registered Door-specific figures and OAG’s service to Human Interpretationing enter the supplemental round. [Receiving Return](gobbs-roundabout-gallery/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-roundabout-gallery-receiving/return.json)
