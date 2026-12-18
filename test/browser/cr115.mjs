@@ -92,6 +92,7 @@ async function arcRead(actor) {
   const scope = panel.locator("[data-rooming-fashion-scope]")
   const before = await actor.snapshot()
   await actor.open(panel)
+  await actor.open(scope.locator(".."))
   await scope.getByText(/Source bearing .* reciprocal/).waitFor()
   const readings = await actor.hook.evaluate(el =>
     window.liveSocket.owner(el).getHook(el).appliance.roomingFashion.reading.projectioning.reservedZeros)
