@@ -178,6 +178,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
                "digest" => "term"
              })
 
+    earlier_rule =
+      put_in(cards, ["theatre_standing"], %{
+        "ordinary_rule" => %{"revision" => "earlier", "antecedent" => 1, "count" => 2}
+      })
+
+    assert {:ok, %{lanterning: nil}} =
+             ConditionalCorrespondencing.pending_return(story, lock, "lock", earlier_rule)
+
     for {corrupt_story, corrupt_lock, token} <- [
           {story, lock, "old"},
           {%{story | chart: "B"}, lock, "lock"},

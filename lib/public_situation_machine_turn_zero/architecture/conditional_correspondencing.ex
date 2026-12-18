@@ -68,7 +68,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
         cards
       )
       when is_binary(lock) and is_binary(id) and is_binary(revision) do
-    rule = TheatreMotor.stationary_rule(cards)
+    lanterning =
+      case TheatreMotor.stationary_rule(cards) do
+        %{"revision" => ^term, "antecedent" => ^turn} = rule ->
+          Map.take(
+            rule,
+            ~w(station source count branch if then revision antecedent status result presence ground throughby entry materialCourse)
+          )
+
+        _ ->
+          nil
+      end
 
     {:ok,
      %{
@@ -83,8 +93,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
        cupping: own(story, restep, lock, cards),
        direction: "Sail Cloth FROM BEHIND standing TOWARD",
        horn: HornTunneling.read(cards, "A")["staged"],
-       lanterning:
-         rule && Map.take(rule, ~w(bugs branch if then status result entry materialCourse)),
+       lanterning: lanterning,
        released: false,
        out_reading: nil
      }}
