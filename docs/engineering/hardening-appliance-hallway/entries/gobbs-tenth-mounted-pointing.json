@@ -1,0 +1,39 @@
+{
+  "office": "Repair the native signed Tail RE-PINNING readback inside the existing Harbor appliance. Verify B-local mounting and election boundaries.",
+  "authority": {
+    "commit": "a1381a5a2f7ca90e3afcf9714a0bd5bbe52a094b",
+    "path": "docs/correspondencing/conjoint-observationing-harbor-tenth-forward-light-sacral-pittoning-2026-12-18.md"
+  },
+  "antecedent": "21e6ae754316c497dd255c82b907aebe255bafe9",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero_web/components/shellhouse_view.ex"
+      ],
+      "affordmenting": "The existing election reads its exact local Tail, occasion and signed chart without granting new mounting or receiving custody.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/grounding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Readback and Return preserve the observing owner’s source and the current TURN while foreign or stale reads refuse.",
+      "plan": "carry"
+    }
+  ]
+}
