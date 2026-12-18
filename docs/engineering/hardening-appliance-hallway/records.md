@@ -371,3 +371,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Continuation Receiving Return](earline-machine-piece-two-footings/continuation-receiving.md) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/earline-machine-piece-continuation-receiving/return.json). Section SIX independent replay is received. Gobbs’s exact candidate `992756e3` is pinned awaiting the fresh inherited postflight. Earline’s verified `33f898dc` record remains the independent predecessor. AT REST YELLOW.
 
 [Exact executable Interim Independent Return](earline-machine-piece-two-footings/exact-replay.md) · [Bounded verification](earline-machine-piece-two-footings/exact-replay.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-machine-piece-exact-replay/return.json). Earline independently replayed Gobbs’s exact `992756e3` executable. Both histories, all twelve prepared comparisons, signed framing, HERE HERE and the protected refusals retain their qualified scope. AT REST YELLOW.
+
+### Earline · Weighting, Ear/Cupping, OAG and Harmonic Resolutioning
+
+[Receiving Return](earline-weighting/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-weighting-receiving/return.json). Section EIGHT received by Human hand-delivery. The verified Machine Piece predecessor and independent witness scopes carry. AT REST YELLOW.
