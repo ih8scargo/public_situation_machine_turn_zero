@@ -640,3 +640,7 @@ The signed Atlas fixes the two source-dependent center-SEAM spans, retains the e
 ### Bill Green XXIV · Elected Gallery Opening and reciprocal RE-SOUNDING
 
 The signed Atlas recovers one directed Opening frame for all eight Doors, preserves the invariant Seat and distinguishes the whole Gallery perimeter from the Door-specific Rooming and Table outlines. The Return carries the independent issuing and receiving frames, the behind-seat Cup, the historical E₃ and Wharf and the open supported receiver binding. [Return](bill-xxii-janusite-atlas/bill-xxiv-gallery-opening.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#gallery-opening) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-gallery-opening/return.json)
+
+### Bill Green XXIV · PRETEND Pocketings OVER ACROSS the surveyed ROOMING Floor
+
+The Human appoints the signed outside-Floor reading as favorable FOR PRETENDING. The corrected labels retain the Opening clearance, directed offset, separate actual receiving qualification and all earlier numerical comparisons. [Corrective Return](bill-xxii-janusite-atlas/bill-xxiv-pretend-pocketing.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#recursioning-pocketing) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-pretend-pocketing/return.json)
