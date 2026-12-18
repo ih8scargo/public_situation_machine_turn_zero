@@ -522,3 +522,7 @@ The individually delivered PRINT carries the exact Reciprocal Archways executabl
 ### Gobbs · COB ROUNDABOUT and reciprocal Arc Interim Return
 
 The authenticated ordinary ROUNDABOUT read carries the filed Return, computational Tail PINNING and measured zero-extent closing refusal. A separate staged TURN 3 files the signed Bar and relinquishes the Needle. Both Arc source pairs invert within their own owner-local reservations. The original Sail Cloth purchases and the reciprocal NINTH Screen retain their distinct geometry. COB ONE and the mounted fitments remain held. [Interim Return](gobbs-cob-roundabout/README.md) · [Verification](gobbs-cob-roundabout/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cob-roundabout/return.json)
+
+### Gobbs · J06 reference incidence and SEVENTH elevation Receiving
+
+The individually delivered supplemental PRINT carries the ROUNDABOUT seal, exact selected J06 adverse and the Human’s separate 45° PRETEND and 35.264389683° Resolutioned SEVENTH elevations. [Receiving Return](gobbs-j06-elevation/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-j06-elevation-receiving/return.json)
