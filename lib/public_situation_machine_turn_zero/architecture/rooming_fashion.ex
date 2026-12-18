@@ -136,6 +136,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "fittedLocality" => nil
         },
         "conditioning" => conditioning,
+        "arcPinning" => %{"office" => "Reference Arc PINNING", "mounted" => nil},
         "directions" => two_directions(head["cageSource"], [head_point, target]),
         "standing" => if(replacement, do: "authored Head adopted", else: "reserved"),
         "scope" => scope,
@@ -156,6 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "fittedLocality" => nil
         },
         "conditioning" => conditioning,
+        "arcPinning" => %{"office" => "Traversaling Arc PINNING", "mounted" => nil},
         "directions" => two_directions(tail["source"], edge),
         "standing" => "reserved",
         "scope" => scope,

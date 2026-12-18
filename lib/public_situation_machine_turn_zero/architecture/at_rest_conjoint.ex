@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AtRestBodilySection,
     AtRestNativeIII,
     BoundedStageOne,
+    CagingPassage,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -162,6 +163,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
+      caging_passage: CagingPassage.read(cards, chart),
       sixth_to:
         SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six, %{
           crossing: sources["projectioning-crossing"],

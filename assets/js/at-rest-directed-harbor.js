@@ -76,6 +76,7 @@ export function receiptLines(r) {
   const incidenceRead = r.reference_incidence
   const reference = incidenceRead?.filed_reference
   const elevations = incidenceRead?.receiving_cloth?.trials?.[0]
+  const eighth = incidenceRead?.eighth_turn
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
     ...seamLines(side),
     ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
@@ -89,6 +90,9 @@ export function receiptLines(r) {
     ] : []),
     ...(elevations ? [
       `B’s Cloth · ${elevations.prepared_elevation}° PRETEND · ${elevations.appointed_seventh_elevation}° SEVENTH rail comparisons · mounted receiving held`
+    ] : []),
+    ...(eighth?.split ? [
+      `B’s ${eighth.appointed_turn_degrees}° sacral face comparison · nearest early gap ${eighth.split.trial.toFixed(9)} in source depth · signed Arc PINNINGs held`
     ] : []),
     ...(r.optical_course ? [r.optical_course.order.join(" → ")+
       (r.optical_course.same_forward_address ? " · common forward Light address." :

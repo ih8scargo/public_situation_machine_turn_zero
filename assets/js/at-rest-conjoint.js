@@ -1113,11 +1113,13 @@ export class AtRestConjoint {
       return row
     })
     const {xt_to_xt: transverse, xt_to_yt: stand, yt_to_xt: wall, diagonals, tunneling, toward_table: table, turn} = reading.sixth_to
+    const passage = reading.caging_passage
     const sixthRows = [
       [transverse.inscription, `${transverse.transverse.chord} u through the centered ROOMING reference · local ${transverse.local_unit.chord} u`],
       [stand.inscription, `${stand.appointed} · ${stand.toward}. ${stand.required}`],
       ["Diagonals", `A ${diagonals.a.orientation}, lower left to upper right · B ${diagonals.b.orientation}, upper left to lower right`],
       ["Tunneling Regarding", `NINTH and ${tunneling.corner.corner} XT regard the same Crossing center. ${table.office}.`],
+      ["CUBICAL Letter Caging", `${passage.entrance} → ${passage.exit}. ${passage.stand}. ${passage.required}`],
       [wall.inscription, `${wall.face_offices.join(" / ")} · appointed ${wall.appointed_extent} u · ` +
         `filed Wall ${wall.surveyed.developed.toFixed(6)} u · ${wall.toward}. ${wall.required}`],
       ["SIXTH and SEVENTH", turn.standing === "recorded"

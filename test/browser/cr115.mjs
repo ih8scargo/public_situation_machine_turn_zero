@@ -99,6 +99,8 @@ async function arcRead(actor) {
   assert.deepEqual(readings.head.conditioning, readings.tail.conditioning)
   assert.equal(readings.head.conditioning.phase, "AT REST")
   assert.notEqual(readings.head.identity, readings.tail.identity)
+  assert.deepEqual(readings.head.arcPinning, {office:"Reference Arc PINNING", mounted:null})
+  assert.deepEqual(readings.tail.arcPinning, {office:"Traversaling Arc PINNING", mounted:null})
   for (const {arc, directions} of Object.values(readings)) {
     assert.equal(arc.fittedLocality,null)
     for (const row of Object.values(directions.charts)) {
@@ -280,6 +282,19 @@ try {
     assert.deepEqual(incidence.owner_local.B.seventh.corners,receiving.section)
     assert.equal(incidence.owner_local.B.phase.office,"prepared")
     assert.equal(incidence.mounted_seventh,null)
+    const eighth = incidence.eighth_turn
+    assert.equal(eighth.appointed_turn_degrees,45)
+    assert.deepEqual(eighth.comparison_axis,[0,0,-1])
+    assert.equal(eighth.split.boundary,2)
+    assert.ok(Math.abs(eighth.split.trial-.02685136009693756)<1e-9)
+    assert.ok(Math.abs(eighth.split.each_unsigned_magnitude-.00006169174345738)<1e-9)
+    assert.equal(eighth.split.signed_arc_conversion,null)
+    const sacral = eighth.trials.sacral
+    assert.deepEqual(sacral.traces.map(row=>row.hit.inside),[false,true,true,false])
+    assert.ok(sacral.depths.every(depth=>depth<2))
+    assert.ok(!sacral.through_selected_span && !sacral.forward_light_on_trial)
+    assert.ok(!eighth.trials["sacral-opposite"].traces.some(row=>row.hit.inside))
+    for(const trial of Object.values(eighth.trials)) assert.ok(trial.inverse_residual<1e-9)
     assert.equal(incidence.receiving_cloth.trials.length,2)
     for(const trial of incidence.receiving_cloth.trials) {
       assert.equal(trial.prepared_elevation,45)

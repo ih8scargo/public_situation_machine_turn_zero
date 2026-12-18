@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.J06ReferenceIncidence do
     CardRelationings,
     ClaspedSections,
     DirectedSleeve,
+    EighthTurnComparison,
     ProjectioningManifold,
     WorkshopNeedleCollar
   }
@@ -25,6 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.J06ReferenceIncidence do
           Map.put(local(receiving, purchase), :bearing, registration.prepared_receiver.bearing)
       },
       receiving_cloth: cloth_comparison(registration.prepared_cloth, pairs, receiving, bounds),
+      eighth_turn: EighthTurnComparison.read(receiving, bounds, registration.prepared_receiver),
       mounted_seventh: nil
     }
   end

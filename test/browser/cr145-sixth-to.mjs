@@ -67,6 +67,28 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     await panel.getByText(/XT TO YT · Straight Doll Upstanding Stand reference/).waitFor()
     await panel.getByText(/YT TO XT · Situationing Stage Floor \/ ROUNDABOUT Gallery Ceiling/).waitFor()
     const A = await read()
+    const caging = await hook.evaluate(element =>
+      window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.caging_passage)
+    assert.equal(caging.stand, "Separate straight Doll Upstanding Stand")
+    assert.equal(caging.entrance, "XT TO XT RAIL LINE FROM HERE")
+    assert.equal(caging.exit, "XT TO YT issuing point FROM HERE")
+    assert.equal(caging.workshop.matched_cob_source, true)
+    for (const letter of caging.workshop.letters) {
+      assert.deepEqual(letter.toes.map(toe => toe.office), ["leading", "trailing"])
+      assert.equal(letter.overhead_guide_specimen.stitch, false)
+    }
+    if (electedTurn === 0) assert.equal(caging.authored, null)
+    else {
+      const authored = caging.authored
+      assert.equal(authored.turn, electedTurn)
+      assert.equal(authored.count, 27)
+      assert.equal(authored.adjacency.length, authored.count - 1)
+      authored.adjacency.forEach((pair, i) => {
+        assert.equal(pair.trailing, authored.toe_order[i].mark_identity)
+        assert.equal(pair.leading, authored.toe_order[i+1].mark_identity)
+      })
+      assert.equal(authored.mounted_stitches, null)
+    }
     await act(control("B"))
     await panel.and(page.locator('[data-chart="B"]')).waitFor()
     const B = await read()
@@ -138,7 +160,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     assert.equal(await panel.getAttribute("open"), null)
     assert.deepEqual(await snapshot(), before)
     assert.deepEqual(errors, [])
-    return {A, B, exactReturn: true}
+    return {A, B, caging, exactReturn: true}
   } finally {
     await context.close()
   }
