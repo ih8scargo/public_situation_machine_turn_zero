@@ -451,3 +451,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · E₃ ENGAGINGMENTING · Sounding/OAG successor replay](earline-cob-roundabout/e3-sounding-successor.md)
 
 - [Earline · ROUNDABOUT Gallery and OAG FOR Human Interpretationing Receiving](earline-cob-roundabout/rotating-gallery-receiving.md)
+
+- [Earline · ROUNDABOUT Gallery and OAG FOR Human Interpretationing · Independent Interim](earline-cob-roundabout/rotating-gallery-independent.md)
