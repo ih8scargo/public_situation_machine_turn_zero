@@ -542,3 +542,7 @@ The ordinary NINTH read carries YT TO XT, the Wall’s two appointed faces, and 
 ### Gobbs · Straight SIXTH corrective Receiving
 
 Richard hand-delivered the correction and confirmed A ascending and B descending in their inherited R05/R20 order. [Receiving Return](gobbs-sixth-straight/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-sixth-straight-receiving/return.json)
+
+### Gobbs · Straight SIXTH and the registered diagonals
+
+The ordinary read carries A ascending and B descending from the existing identities, the straight Stand source, the transverse FOUR alongside independent ONE, and centered and lower-left Regarding. Shared AT REST Arc conditioning preserves separate records. Mounted fits remain held. [Return](gobbs-sixth-straight/README.md) · [Evidence](gobbs-sixth-straight/verification.json) · [Hallway](returns/gobbs-sixth-straight.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-sixth-straight/return.json)
