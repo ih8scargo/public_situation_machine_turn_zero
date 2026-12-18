@@ -1,0 +1,1043 @@
+{
+  "candidate": "b0a228fc5e0ce6d88af07d4b905d6c0fb535d400",
+  "baseline": "a3cf64ccb9b21b111d0ae8bd1ddcfeca6c56ba7d",
+  "scope": "Authorized isolated synthetic operators, local exact candidate and authenticated owner-local routes.",
+  "local": {
+    "precommit": {
+      "elixirTests": 698,
+      "failures": 0,
+      "skipped": 1,
+      "protectedEighteenth": true
+    },
+    "formatAndAssets": "passed"
+  },
+  "historicalTeacherStudent": {
+    "exactBillSource": "84e015890d4187ec0aa6d8e3bffb51c844ae91a6",
+    "ordinary": {
+      "turns": [
+        0,
+        0
+      ],
+      "separateFileAndFrame": true,
+      "selected": {
+        "offeredMarks": [
+          1,
+          39
+        ],
+        "surface": "ordinary NINTH LiveView",
+        "receiverOwnChart": "B",
+        "unauthorisedOwnerRefused": true,
+        "sectionRefused": true,
+        "stalePreviewRefused": true,
+        "recipientReturn": true,
+        "noReceipt": true
+      }
+    },
+    "native": {
+      "offered": [
+        1,
+        39
+      ],
+      "independentStudentReply": [
+        1,
+        20
+      ],
+      "checks": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true
+      }
+    }
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "check": "test/browser/cr115.mjs",
+    "layouts": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "turns": [
+          1,
+          0
+        ],
+        "noMaterial": true,
+        "standing": {
+          "acquisition": {
+            "turn": null,
+            "standing": "held",
+            "tail_pinning": null
+          },
+          "readiness": {
+            "receiver": "independent prepared TWO",
+            "turn": 0,
+            "office": "Traversaling Furnishing",
+            "reseating": "unelected"
+          },
+          "furnished": {
+            "turn": 1,
+            "office": "Furnishing Traversaling",
+            "hailing": "received"
+          }
+        },
+        "finiteReceiving": {
+          "gap": {
+            "depth": 1.9460505128322954,
+            "distance": 0.05394948716770464,
+            "side": "before"
+          },
+          "mounted_width": null,
+          "common_forward_light": false,
+          "through_selected_span": false
+        },
+        "rangeAndCamera": {
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          }
+        },
+        "nativeOpticalOrder": {
+          "order": [
+            "A.Eye",
+            "A.Light",
+            "B.Light",
+            "B.Eye"
+          ],
+          "same_forward_address": false
+        },
+        "receiptRecoveredWhileUnreturned": true,
+        "returnedAndWithdrawn": true,
+        "declineAndReplace": true,
+        "independentlyElectedNEXT": true
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "turns": [
+          1,
+          0
+        ],
+        "noMaterial": true,
+        "standing": {
+          "acquisition": {
+            "turn": null,
+            "standing": "held",
+            "tail_pinning": null
+          },
+          "readiness": {
+            "receiver": "independent prepared TWO",
+            "turn": 0,
+            "office": "Traversaling Furnishing",
+            "reseating": "unelected"
+          },
+          "furnished": {
+            "turn": 1,
+            "office": "Furnishing Traversaling",
+            "hailing": "received"
+          }
+        },
+        "finiteReceiving": {
+          "gap": {
+            "depth": 1.9460505128322954,
+            "distance": 0.05394948716770464,
+            "side": "before"
+          },
+          "mounted_width": null,
+          "common_forward_light": false,
+          "through_selected_span": false
+        },
+        "rangeAndCamera": {
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          }
+        },
+        "nativeOpticalOrder": {
+          "order": [
+            "A.Eye",
+            "A.Light",
+            "B.Light",
+            "B.Eye"
+          ],
+          "same_forward_address": false
+        },
+        "receiptRecoveredWhileUnreturned": true,
+        "returnedAndWithdrawn": true,
+        "declineAndReplace": true,
+        "independentlyElectedNEXT": true
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "turns": [
+          1,
+          0
+        ],
+        "noMaterial": true,
+        "standing": {
+          "acquisition": {
+            "turn": null,
+            "standing": "held",
+            "tail_pinning": null
+          },
+          "readiness": {
+            "receiver": "independent prepared TWO",
+            "turn": 0,
+            "office": "Traversaling Furnishing",
+            "reseating": "unelected"
+          },
+          "furnished": {
+            "turn": 1,
+            "office": "Furnishing Traversaling",
+            "hailing": "received"
+          }
+        },
+        "finiteReceiving": {
+          "gap": {
+            "depth": 1.9460505128322954,
+            "distance": 0.05394948716770464,
+            "side": "before"
+          },
+          "mounted_width": null,
+          "common_forward_light": false,
+          "through_selected_span": false
+        },
+        "rangeAndCamera": {
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          }
+        },
+        "nativeOpticalOrder": {
+          "order": [
+            "A.Eye",
+            "A.Light",
+            "B.Light",
+            "B.Eye"
+          ],
+          "same_forward_address": false
+        },
+        "receiptRecoveredWhileUnreturned": true,
+        "returnedAndWithdrawn": false,
+        "declineAndReplace": true,
+        "independentlyElectedNEXT": true
+      }
+    ],
+    "freshKeyboardRecovery": {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exactReturn": true,
+      "turns": [
+        1,
+        0
+      ],
+      "noMaterial": true,
+      "standing": {
+        "acquisition": {
+          "turn": null,
+          "standing": "held",
+          "tail_pinning": null
+        },
+        "readiness": {
+          "receiver": "independent prepared TWO",
+          "turn": 0,
+          "office": "Traversaling Furnishing",
+          "reseating": "unelected"
+        },
+        "furnished": {
+          "turn": 1,
+          "office": "Furnishing Traversaling",
+          "hailing": "received"
+        }
+      },
+      "finiteReceiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "mounted_width": null,
+        "common_forward_light": false,
+        "through_selected_span": false
+      },
+      "rangeAndCamera": {
+        "perpendicular": 0.01742359336475996,
+        "depth": 0.05394948716770464,
+        "frames": {
+          "degrees": -50.98675990920441,
+          "residual": 2.9893669801409083e-16
+        }
+      },
+      "nativeOpticalOrder": {
+        "order": [
+          "A.Eye",
+          "A.Light",
+          "B.Light",
+          "B.Eye"
+        ],
+        "same_forward_address": false
+      },
+      "receiptRecoveredWhileUnreturned": true,
+      "returnedAndWithdrawn": true,
+      "declineAndReplace": false,
+      "independentlyElectedNEXT": true
+    }
+  },
+  "independentReadiness": {
+    "reservedBeforeAuthorship": true,
+    "wrongOwnerRefused": true,
+    "noPreparedReceiverRefused": true,
+    "staleGuardRefused": true,
+    "receiverRevisionBound": true,
+    "freshPreparedReread": true,
+    "receiver": {
+      "here": {
+        "source": "rooming:pretend/01/pocketing/01",
+        "point": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "receiver": {
+        "origin": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "corners": [
+          [
+            7.231885735620983,
+            5.612028402517512,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            0.77
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            -3.23
+          ],
+          [
+            7.231885735620983,
+            5.612028402517512,
+            -3.23
+          ]
+        ],
+        "basis": [
+          [
+            0.6332377902572626,
+            -0.773957299203321,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0.773957299203321,
+            0.6332377902572626,
+            0
+          ]
+        ]
+      },
+      "chart": "B",
+      "bearing": {
+        "normal": [
+          0.773957299203321,
+          0.6332377902572626,
+          0
+        ],
+        "source": "native view",
+        "degrees": 0
+      },
+      "first_monitor": {
+        "source": "ProjectioningManifold.reliable/0 · seam",
+        "light": [
+          6,
+          4.02,
+          -3.23
+        ],
+        "eye": [
+          6,
+          2.0199999999999996,
+          -1.23
+        ],
+        "seam": [
+          [
+            4,
+            4.02,
+            -2
+          ],
+          [
+            8,
+            4.02,
+            -2
+          ]
+        ]
+      },
+      "second_table": {
+        "path": [
+          [
+            8.250766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          [
+            8.221943970929782,
+            5.294930629976889,
+            -0.625
+          ],
+          [
+            8.136585349091867,
+            5.576320295500331,
+            -0.625
+          ],
+          [
+            7.997970468778755,
+            5.835650496482099,
+            -0.625
+          ],
+          [
+            7.811426222104759,
+            6.062955318732518,
+            -0.625
+          ],
+          [
+            7.584121399854341,
+            6.249499565406515,
+            -0.625
+          ],
+          [
+            7.324791198872572,
+            6.388114445719626,
+            -0.625
+          ],
+          [
+            7.04340153334913,
+            6.473473067557542,
+            -0.625
+          ],
+          [
+            6.750766050324938,
+            6.502295146952696,
+            -0.625
+          ],
+          [
+            6.458130567300746,
+            6.473473067557542,
+            -0.625
+          ],
+          [
+            6.176740901777303,
+            6.388114445719626,
+            -0.625
+          ],
+          [
+            5.917410700795535,
+            6.249499565406515,
+            -0.625
+          ],
+          [
+            5.690105878545117,
+            6.062955318732518,
+            -0.625
+          ],
+          [
+            5.503561631871119,
+            5.835650496482099,
+            -0.625
+          ],
+          [
+            5.364946751558008,
+            5.576320295500331,
+            -0.625
+          ],
+          [
+            5.279588129720092,
+            5.294930629976889,
+            -0.625
+          ],
+          [
+            5.250766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          [
+            5.279588129720092,
+            4.709659663928504,
+            -0.625
+          ],
+          [
+            5.364946751558008,
+            4.428269998405062,
+            -0.625
+          ],
+          [
+            5.503561631871119,
+            4.168939797423294,
+            -0.625
+          ],
+          [
+            5.690105878545117,
+            3.9416349751728754,
+            -0.625
+          ],
+          [
+            5.917410700795534,
+            3.755090728498879,
+            -0.625
+          ],
+          [
+            6.176740901777302,
+            3.6164758481857664,
+            -0.625
+          ],
+          [
+            6.458130567300745,
+            3.5311172263478507,
+            -0.625
+          ],
+          [
+            6.750766050324938,
+            3.5022951469526964,
+            -0.625
+          ],
+          [
+            7.04340153334913,
+            3.5311172263478507,
+            -0.625
+          ],
+          [
+            7.324791198872573,
+            3.6164758481857664,
+            -0.625
+          ],
+          [
+            7.58412139985434,
+            3.755090728498878,
+            -0.625
+          ],
+          [
+            7.811426222104759,
+            3.9416349751728754,
+            -0.625
+          ],
+          [
+            7.997970468778755,
+            4.168939797423294,
+            -0.625
+          ],
+          [
+            8.136585349091867,
+            4.428269998405061,
+            -0.625
+          ],
+          [
+            8.221943970929782,
+            4.7096596639285035,
+            -0.625
+          ],
+          [
+            8.250766050324938,
+            5.002295146952696,
+            -0.625
+          ]
+        ],
+        "source": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "pivot": [
+          6.750766050324938,
+          5.002295146952696,
+          -0.625
+        ],
+        "door": "ROOMING/01"
+      }
+    },
+    "nativeGovernedReplay": {
+      "turnsBefore": [
+        1,
+        0
+      ],
+      "turnsAfter": [
+        2,
+        0
+      ],
+      "foreignFileRefused": true,
+      "oldTokenRefused": true
+    },
+    "ownBPositiveControl": {
+      "course": "B's own voluntary synthetic RE-STEP from B's distinct File; selected A Hailing gives no transfer",
+      "b_turns": [
+        0,
+        1
+      ],
+      "a_turn": 1,
+      "independent_file": true,
+      "independent_signed_occurrence": true,
+      "prior_hailing_rejected_after_change": true,
+      "wrong_face_refused": true,
+      "duplicate_sweep_refused": true,
+      "a_unchanged": true,
+      "pinned_read": {
+        "pin": [
+          6,
+          2.0199999999999996,
+          -2
+        ],
+        "current": {
+          "length": 3.592112571238583,
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "here": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "turn": 1,
+          "extent": 35
+        }
+      }
+    }
+  },
+  "exactIndependentSignedOptics": {
+    "finite_receiving": {
+      "gap": {
+        "depth": 1.9460505128322954,
+        "distance": 0.05394948716770464,
+        "side": "before"
+      },
+      "common_forward_light": false,
+      "through_selected_span": false,
+      "mounted_width": null
+    },
+    "measurement_scope": "Separate near face comparison on the two already-bound Hailing instruments",
+    "distinct_direction_and_authority": true,
+    "actual_selection": {
+      "bounds": [
+        2,
+        10
+      ],
+      "direction_order": [
+        "A.Eye",
+        "A.Light",
+        "B.Light",
+        "B.Eye"
+      ]
+    },
+    "optics": {
+      "receiving": {
+        "scope": {},
+        "turn": 0,
+        "chart": "B",
+        "near_comparison": {
+          "width": 1.5999999999999996,
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "corners": [
+            [
+              5.2,
+              3.9859999999999998,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9859999999999998,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9859999999999998,
+              -2.65
+            ],
+            [
+              5.2,
+              3.9859999999999998,
+              -2.65
+            ]
+          ],
+          "height": 1.2999999999999998,
+          "hits": {
+            "light": {
+              "signed": 0.9080294011088865,
+              "parameter": -0.03744372149016207,
+              "point": [
+                6.012020815280171,
+                3.9859999999999998,
+                -3.2400763226939615
+              ],
+              "inside": false,
+              "uv": [
+                0.5075130095501069,
+                1.45390486361074
+              ]
+            },
+            "eye": {
+              "signed": 1,
+              "parameter": 1.9660000000000002,
+              "point": [
+                6,
+                3.9859999999999998,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            }
+          },
+          "native_depth": -1.034,
+          "signed_ray_span": null
+        },
+        "supported_pivot": null,
+        "finite_forward_purchase_ray": {
+          "signed": 1.9615595045053023,
+          "parameter": 1,
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "issuing": {
+        "scope": {},
+        "turn": 1,
+        "chart": "A",
+        "near_comparison": {
+          "width": 1.5999999999999996,
+          "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              1.75,
+              -1.034
+            ],
+            [
+              3.8,
+              3.05,
+              -1.034
+            ],
+            [
+              2.2,
+              3.05,
+              -1.034
+            ]
+          ],
+          "height": 1.2999999999999998,
+          "hits": {
+            "light": {
+              "signed": 0.9080294011088863,
+              "parameter": -0.03744372149016233,
+              "point": [
+                3.0120208152801715,
+                3.6400763226939614,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5075130095501073,
+                1.45390486361074
+              ]
+            },
+            "eye": {
+              "signed": 1,
+              "parameter": 1.966,
+              "point": [
+                3,
+                1.63,
+                -1.034
+              ],
+              "inside": false,
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ]
+            }
+          },
+          "native_depth": -1.034,
+          "signed_ray_span": null
+        },
+        "supported_pivot": null,
+        "finite_forward_purchase_ray": {
+          "signed": 2.437532069530939,
+          "parameter": 1,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "reciprocal": {
+      "shared_boundary": [
+        {
+          "receiving": [
+            0,
+            2,
+            0
+          ],
+          "forward_residual": 0,
+          "reverse_residual": 0,
+          "issuing": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "receiving": [
+            0,
+            -2,
+            0
+          ],
+          "forward_residual": 0,
+          "reverse_residual": 0,
+          "issuing": [
+            0,
+            -2,
+            0
+          ]
+        }
+      ],
+      "offered_endpoints": [
+        {
+          "receiving": [
+            1.239251050904017,
+            -0.5,
+            1.6475001768841444
+          ],
+          "forward_residual": 9.42055475210265e-16,
+          "reverse_residual": 1.1102230246251565e-16,
+          "issuing": [
+            -0.4999999999999997,
+            -0.5,
+            1.9999999999999991
+          ]
+        },
+        {
+          "receiving": [
+            1.8687510105078484,
+            -0.5,
+            0.8704996615311787
+          ],
+          "forward_residual": 0,
+          "reverse_residual": 0,
+          "issuing": [
+            0.4999999999999999,
+            -0.5,
+            2
+          ]
+        },
+        {
+          "receiving": [
+            1.8687510105078484,
+            0.5,
+            0.8704996615311787
+          ],
+          "forward_residual": 0,
+          "reverse_residual": 0,
+          "issuing": [
+            0.4999999999999999,
+            0.5,
+            2
+          ]
+        },
+        {
+          "receiving": [
+            1.239251050904017,
+            0.5,
+            1.6475001768841444
+          ],
+          "forward_residual": 9.42055475210265e-16,
+          "reverse_residual": 1.1102230246251565e-16,
+          "issuing": [
+            -0.4999999999999997,
+            0.5,
+            1.9999999999999991
+          ]
+        },
+        {
+          "receiving": [
+            7.455255173727748,
+            -0.5,
+            6.683499853714791
+          ],
+          "forward_residual": 3.972054645195637e-15,
+          "reverse_residual": 3.580361673049448e-15,
+          "issuing": [
+            -0.5,
+            -0.5,
+            9.999999999999996
+          ]
+        },
+        {
+          "receiving": [
+            8.084755133331578,
+            -0.5,
+            5.906499338361825
+          ],
+          "forward_residual": 1.9860273225978185e-15,
+          "reverse_residual": 1.831026719408895e-15,
+          "issuing": [
+            0.4999999999999998,
+            -0.5,
+            9.999999999999998
+          ]
+        },
+        {
+          "receiving": [
+            8.084755133331578,
+            0.5,
+            5.906499338361825
+          ],
+          "forward_residual": 1.9860273225978185e-15,
+          "reverse_residual": 1.831026719408895e-15,
+          "issuing": [
+            0.4999999999999998,
+            0.5,
+            9.999999999999998
+          ]
+        },
+        {
+          "receiving": [
+            7.455255173727748,
+            0.5,
+            6.683499853714791
+          ],
+          "forward_residual": 3.972054645195637e-15,
+          "reverse_residual": 3.580361673049448e-15,
+          "issuing": [
+            -0.5,
+            0.5,
+            9.999999999999996
+          ]
+        }
+      ]
+    },
+    "prepared_read": {
+      "readiness": {
+        "receiver": "independent prepared TWO",
+        "turn": 0,
+        "office": "Traversaling Furnishing",
+        "reseating": "unelected"
+      },
+      "furnished": {
+        "turn": 1,
+        "hailing": "awaiting election",
+        "office": "Furnishing Traversaling"
+      },
+      "acquisition": {
+        "standing": "held",
+        "turn": null,
+        "tail_pinning": null
+      }
+    },
+    "received_read": {
+      "readiness": {
+        "receiver": "independent prepared TWO",
+        "turn": 0,
+        "office": "Traversaling Furnishing",
+        "reseating": "unelected"
+      },
+      "furnished": {
+        "turn": 1,
+        "hailing": "received",
+        "office": "Furnishing Traversaling"
+      },
+      "acquisition": {
+        "standing": "held",
+        "turn": null,
+        "tail_pinning": null
+      }
+    },
+    "readonly_hailing": true
+  },
+  "inheritedPositiveNearControl": {
+    "span": 0.4,
+    "scope": "Paired forward finite comparison in the earlier separate control",
+    "source": "0fe5f699ef85f92e5d444915848d3e7f4c6d0245"
+  },
+  "stillHeld": {
+    "source": "Actual authorized same-mark O₁ loaded Needle-to-CAGE section and support.",
+    "interface": "Elected independent B receiver and common forward Light with signed inverse at the same Holding, File revision, TERM, TURN, receiver and Camera Bearing.",
+    "finite": "Supported finite entry, through and exit under B’s own election. Signed mounted Projectioning WIDTH and actual cross-owner material receipt and PINNING.",
+    "station": "Elected Road Point and Camera/Bearing correspondence to existing OAG with inverse."
+  },
+  "sources": {
+    "liveCR002": {
+      "commit": "39b4f5ffbac06b3c8d5d8cbcbb5a0ca73246f404",
+      "blob": "29c586eac5257d6364a9ae109f15454dce3d9774"
+    },
+    "bill": {
+      "commit": "4d680744b0c06db881ba9966eea9b4429c1fc294",
+      "scope": "Historical teacher–student Return and atomic FT/TF correspondence"
+    },
+    "earline": {
+      "commit": "ba9e09dd5f3c9fd7ee80c129a1370b34eb88fa78",
+      "scope": "Separate 47-mark informational GRANT and exact predecessor NEAR replay"
+    }
+  }
+}

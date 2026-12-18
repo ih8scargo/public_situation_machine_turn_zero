@@ -494,3 +494,7 @@ Both supplemental PRINTS were individually received. The ordinary read now retur
 ### Gobbs · Operator Clock, ONE–TWO and XT/YT arcs THROUGH SIX
 
 The signed acquired-Tail read carries COB ONE and the two optional Human TURN offices at the same native occurrence. Owner-local ROOMING carries its XT Reference Arc and right-hand YT Traversaling Arc identities. Constitutional Needle relinquishment, one actual COB completion and qualified Return, and the elected signed arc-to-Gauge correspondence retain their individual qualifications. [Return](gobbs-operator-clock-arcs/README.md) · [Verification](gobbs-operator-clock-arcs/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-operator-clock-arcs/return.json)
+
+### Gobbs · FT/TF, independent DEFORMATIONING and signed readiness
+
+The exact historical teacher–student lesson was recovered and replayed. The ordinary Harbor now reads B’s own AT REST preparation, A’s bounded authored provision and the distinct held cross-owner material acquisition. B’s separate synthetic own-File RE-STEP passed. The actual selected receiving span and common forward Light, supported finite passage, installed WIDTH and elected OAG station remain held. [Return](gobbs-ft-tf-independent-readiness/README.md) · [Verification](gobbs-ft-tf-independent-readiness/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-ft-tf-independent-readiness/return.json)
