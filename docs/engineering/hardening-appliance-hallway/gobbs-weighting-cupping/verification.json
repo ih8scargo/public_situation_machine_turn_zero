@@ -1,0 +1,137 @@
+{
+  "candidate": "a8dca2b646a083acd8768a65a0f36fc955e439da",
+  "predecessor": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+  "preflightDependencies": 138,
+  "focusedExUnit": {
+    "passed": 21,
+    "failures": 0
+  },
+  "javascript": {
+    "passed": 305,
+    "failures": 0
+  },
+  "compileWarningsAsErrors": "passed",
+  "formatCheck": "passed",
+  "localInvariantsAndHallway": "passed",
+  "fullMixInitial": {
+    "tests": 695,
+    "failures": 1,
+    "skips": 1,
+    "failure": "The existing OpeningSliceProjection appointment test exceeded the 60-second ExUnit timeout during concurrent verification.",
+    "isolatedReplay": {
+      "passed": true,
+      "timeoutMilliseconds": 240000,
+      "durationSeconds": 13.0
+    }
+  },
+  "weighting": [
+    {
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "signedViews": [
+        "A",
+        "B"
+      ],
+      "heldLoad": null,
+      "staleRefused": true,
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "signedViews": [
+        "A",
+        "B"
+      ],
+      "heldLoad": null,
+      "staleRefused": true,
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "signedViews": [
+        "A",
+        "B"
+      ],
+      "heldLoad": null,
+      "staleRefused": true,
+      "exactReturn": true
+    }
+  ],
+  "explicitSoundingAndMute": [
+    {
+      "width": 1280,
+      "height": 920,
+      "touch": false,
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "signedViews": [
+        "A",
+        "B"
+      ],
+      "heldLoad": null,
+      "staleRefused": true,
+      "exactReturn": true,
+      "explicitAudioEnable": true,
+      "mutePreservesComparison": true
+    }
+  ],
+  "ordinaryHorn": {
+    "check": "test/browser/appliance_integrated_roundabout.mjs",
+    "viewports": [
+      [
+        1280,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "result": "passed",
+    "scope": "Ordinary ROUNDABOUT, early own-Horn refusal, signed approaching refusals and exact Return. The new authorized pending Ear packet is also covered by the focused ProjectioningLaw test."
+  },
+  "broaderBrowserFixture": {
+    "check": "test/browser/thirty_second_recursive.mjs",
+    "result": "held",
+    "scope": "In the constitutional-succession profile the existing TEST STRING step targets the closed NINTH editor, before subsequent assertions. The separate exact signed Weighting and audio browser runs used the current NINTH editor and passed."
+  },
+  "weightingBrowserSetup": "Use the live constitutional-succession fixture. Confirm the native Seat, Swirl, Door and Pocketing. Open Garden Notes in the NINTH editor and save a synthetic signed draft. Appoint a synthetic profile, elect the ON-ON Bar, request View B and Return. Compare the branches before and after, reject a previously used token and check nil load. On desktop repeat the same native Sounding with browser audio off, enabled and muted.",
+  "inheritedPrivate39Of20": {
+    "result": "carried",
+    "verifiedAt": "9bf98ca70ccea0b5ac491561725a9ee31ac15930",
+    "freshExactReplay": "unexecuted"
+  },
+  "operativeLoad": null,
+  "actualOAG": null,
+  "qualifiedResounding": null,
+  "operativeTone": null,
+  "observationingBell": null,
+  "inheritedEighteenthPostflight": "passed"
+}

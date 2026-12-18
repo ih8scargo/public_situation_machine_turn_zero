@@ -450,3 +450,7 @@ Gobbs’s December 18 UTC handoff carries the last verified Machine Piece, Two F
 ### Gobbs · Coming-Aboard Receiving Return
 
 The incoming Gobbs received the predecessor’s verified Machine Piece closeout and the Constitutioning Human’s hand-delivered Weighting, Ear/Cupping, OAG RE-SOUNDING and Harmonic Resolutioning THREE-PACK. [Receiving Return](gobbs-groundward-standing/receiving-2026-12-18.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-2026-12-18/return.json)
+
+### Gobbs · Weighting and Ear/Cupping
+
+The first native read carries the invariant Weighting and signed prepared Regarding into the ordinary Bar, and the prepared Cup and retained Cupping into the guarded owner’s Horn. Actual load, acquired OAG, qualified RE-SOUNDING and operative Tone/Bell remain held. [Interim Native Return](gobbs-weighting-cupping/return.md) · [Verification](gobbs-weighting-cupping/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-weighting-cupping-native/return.json)
