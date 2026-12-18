@@ -550,3 +550,5 @@ Bill returns the Caging and Stand distinction, independent B’s registered plan
 ### Bill Green the Twenty-Third · 27–26–25, scissors, Gauge and Bar
 
 Bill receives the Human’s conjoint Inspectioning for the continuing SAME JANUSITE Atlas. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-27-26-25-scissors-gauge-bar/entry.json)
+
+Bill returns the exact authored bridges 9→10 and 18→19, independent terminal addresses for the two .01 purchases, reversible Arc/corner references and the signed discrete Gauge, Bar and optical holds. [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar-interim.md) · [Return](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar.md) · [Signed plate](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar.svg) · [Native witness](bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar-witness.json)
