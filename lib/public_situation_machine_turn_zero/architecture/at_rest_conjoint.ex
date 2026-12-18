@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     HelicalNext,
     NinthPerch,
     NeedleMixingRegarding,
+    PlacedInscriptions,
     ProjectioningLaw,
     ProjectioningManifold,
     RoundaboutRegarding,
@@ -158,6 +159,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     needle = NeedleMixingRegarding.read(cards, chart, filing)
     string = string_regarding(cards, reference, medium, groundward, signed_collar, chart)
 
+    crossing = sources["projectioning-crossing"]
+
+    sixth =
+      SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six, %{
+        crossing: crossing,
+        perch: perch,
+        table: table
+      })
+
+    turn_regard = ConjointTurnRegard.read(cards, chart, @workshop_readback.offset, law.catalogue)
+
     %{
       authority: @authority,
       chart: chart,
@@ -166,14 +178,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       groundward: groundward,
       reliable_six: reliable_six,
       caging_passage: CagingPassage.read(cards, chart),
-      turn_regard:
-        ConjointTurnRegard.read(cards, chart, @workshop_readback.offset, law.catalogue),
-      sixth_to:
-        SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six, %{
-          crossing: sources["projectioning-crossing"],
-          perch: perch,
-          table: table
-        }),
+      turn_regard: turn_regard,
+      sixth_to: sixth,
+      placed_inscriptions: PlacedInscriptions.read(cards, chart, sixth, turn_regard, crossing),
       needle_mixing: needle,
       workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
       conjoint_zero: ConjointZero.regard(medium, basis, perch, groundward, signed_collar, chart),
@@ -287,6 +294,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       ])
 
     %{reading | sections: reading.sections ++ [opening | local_table_sections(local)]}
+    |> Map.update!(:placed_inscriptions, &PlacedInscriptions.with_local(&1, local))
     |> Map.put(:local_opening, local)
   end
 

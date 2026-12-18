@@ -912,6 +912,7 @@ class Aperture {
     this.place(this.element("directed-from"), directed, directed?.registration.from)
     this.place(this.element("directed-toward"), directed, directed?.registration.toward)
     this.placeStanding()
+    this.conjointRegard?.placeInscriptionLabels()
   }
 
   placeStanding() {

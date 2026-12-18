@@ -55,9 +55,9 @@ async function owner(profile, electedTurn, [width, height, mode]) {
         view: app.aperture.dataset.view, source: app.context.selected.source}
     })
     const read = () => hook.evaluate(element => {
-      const {sixth_to, turn_regard} = window.liveSocket.owner(element).getHook(element)
+      const {sixth_to, turn_regard, placed_inscriptions} = window.liveSocket.owner(element).getHook(element)
         .appliance.conjointRegard.measurement
-      return {sixth: sixth_to, conjoint: turn_regard}
+      return {sixth: sixth_to, conjoint: turn_regard, inscriptions: placed_inscriptions}
     })
 
     await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
@@ -74,7 +74,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       const {center, yaw, elevation, range, zoom} = entry.view
       return {center: center.toArray(), yaw, elevation, range, zoom}
     })
-    const {sixth: A, conjoint: conjointA} = await read()
+    const {sixth: A, conjoint: conjointA, inscriptions: inscriptionsA} = await read()
     const caging = await hook.evaluate(element =>
       window.liveSocket.owner(element).getHook(element).appliance.conjointRegard.measurement.caging_passage)
     assert.equal(caging.stand, "Separate straight Doll Upstanding Stand")
@@ -106,7 +106,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     }
     await act(control("B"))
     await panel.and(page.locator('[data-chart="B"]')).waitFor()
-    const {sixth: B, conjoint: conjointB} = await read()
+    const {sixth: B, conjoint: conjointB, inscriptions: inscriptionsB} = await read()
     assert.equal(A.chart, "A")
     assert.equal(B.chart, "B")
     for (const reading of [A, B]) {
@@ -219,6 +219,86 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       reciprocal(A.turn.seventh.carried.signed, B.turn.seventh.carried.signed)
     }
 
+    const inscriptionRows = own => [...own.fixed, ...own.particular, ...own.comparisons]
+    const labels = aperture.locator("[data-placed-inscription]:visible")
+    await labels.first().waitFor()
+    const seen = await labels.evaluateAll(elements => elements.map(element => {
+      const label = element.getBoundingClientRect()
+      const view = element.parentElement.getBoundingClientRect()
+      return {id: element.dataset.placedInscription,
+        within: label.top >= view.top && label.bottom <= view.bottom &&
+          label.left >= view.left && label.right <= view.right,
+        leader: Number.parseFloat(element.previousElementSibling.style.width)}
+    }))
+    assert.ok(seen.length >= 3 && seen.every(row => row.within && row.leader > 0))
+    const flags = {
+      references: ["XT TO XT", "XT TO YT", "YT TO YT", "YT TO XT"],
+      directed: ["XT TOWARD XT", "XT TOWARD YT", "YT TOWARD YT", "YT TOWARD XT"]
+    }
+    for (const reading of [inscriptionsA, inscriptionsB]) {
+      const fixed = new Map(reading.fixed.map(row => [row.id, row]))
+      const ordered = reading.particular.filter(row => row.id.endsWith("-leg"))
+      assert.deepEqual(reading.fixed.slice(0, 4).map(row => row.inscription), flags.references)
+      assert.deepEqual(ordered.map(row => row.inscription), flags.directed)
+      assert.deepEqual(fixed.get("yt-to-yt").points, fixed.get("yt-to-xt").points)
+      assert.deepEqual(fixed.get("yt-to-yt").source, fixed.get("yt-to-xt").source)
+      close(fixed.get("yt-to-xt").measure.value, 6)
+      close(fixed.get("wall-survey").measure.value, 4 * Math.SQRT2)
+      close(fixed.get("table-here").measure.value, 1.5)
+      close(fixed.get("table-across").measure.value, 1.5)
+      assert.equal(fixed.get("reference-pinning").office, "held")
+      assert.equal(fixed.get("traversaling-pinning").office, "held")
+      assert.deepEqual(ordered[0].from, ordered.at(-1).toward)
+      ordered.slice(1).forEach((row, i) => assert.deepEqual(ordered[i].toward, row.from))
+      assert.equal(reading.head_trial.mounted_head, null)
+      assert.equal(reading.head_trial.withdraw_existing_transform, null)
+      close(reading.head_trial.displacement, .45)
+      assert.equal(reading.linchpin.fitted_cage_endpoint, null)
+      assert.equal(reading.linchpin.measured_extent, null)
+      close(reading.linchpin.nozzle_comparison.chord, Math.SQRT2)
+      if (electedTurn === 0) assert.equal(reading.head_trial.direct_candidates, undefined)
+      else {
+        assert.equal(reading.head_trial.turn, electedTurn)
+        assert.ok(reading.particular.some(row => row.id === "new-material"))
+        assert.ok(reading.particular.some(row => row.id === "nozzle"))
+      }
+    }
+    const right = new Map(inscriptionRows(inscriptionsB).map(row => [row.id, row]))
+    for (const row of inscriptionRows(inscriptionsA)) {
+      const reflected = right.get(row.id)
+      assert.equal(row.source, reflected.source)
+      reciprocal(row.points, reflected.points)
+      row.native.forEach((point, i) => point.forEach((ordinate, j) => close(ordinate, reflected.native[i][j])))
+      assert.equal(await panel.locator(`[data-placed-source="${row.id}"]`).count(), 1)
+    }
+    reciprocal(inscriptionsA.head_trial.wall, inscriptionsB.head_trial.wall)
+    reciprocal([inscriptionsA.head_trial.midpoint], [inscriptionsB.head_trial.midpoint])
+
+    if (mode === "pointer" && electedTurn > 0 && process.env.PSM_INSCRIPTION_IMAGES) {
+      const canvas = aperture.locator("canvas")
+      const frames = () => page.evaluate(() =>
+        new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      const view = () => hook.evaluate(element => window.liveSocket.owner(element)
+        .getHook(element).appliance.model.view.elevation)
+      async function orbit(key, accept) {
+        for (let step = 0; step < 30 && !accept(await view()); step++) {
+          await canvas.press(key)
+          await frames()
+        }
+      }
+      // Two positions of the same ordinary camera. Both are reached through its existing controls.
+      const original = await view()
+      await orbit("ArrowUp", angle => angle > 1.25)
+      if (await view() === original) await orbit("ArrowDown", angle => angle > 1.25)
+      assert.ok(await view() > 1.2)
+      await labels.first().waitFor()
+      await aperture.screenshot({path: `${process.env.PSM_INSCRIPTION_IMAGES}/regard-plan.png`})
+      await orbit("ArrowDown", angle => angle < .12)
+      assert.ok(Math.abs(await view()) < .17)
+      await labels.first().waitFor()
+      await aperture.screenshot({path: `${process.env.PSM_INSCRIPTION_IMAGES}/regard-elevation.png`})
+    }
+
     await act(control("return"))
     assert.equal(await panel.getAttribute("open"), null)
     const afterPose = await hook.evaluate(element => {
@@ -230,8 +310,10 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const {view: _afterView, ...after} = await snapshot()
     const {view: _beforeView, ...antecedent} = before
     assert.deepEqual(after, antecedent)
+    assert.equal(await aperture.locator("[data-placed-inscription]").count(), 0)
     assert.deepEqual(errors, [])
-    return {A, B, caging, conjoint: {A: conjointA, B: conjointB}, exactReturn: true}
+    return {A, B, caging, conjoint: {A: conjointA, B: conjointB},
+      inscriptions: {A: inscriptionsA, B: inscriptionsB}, seen, exactReturn: true}
   } finally {
     await context.close()
   }
@@ -245,6 +327,13 @@ try {
       ({xt_to_yt, yt_to_xt, screen, return_reference})
     assert.deepEqual(pick(acquired.A), pick(atRest.A))
     assert.deepEqual(pick(acquired.B), pick(atRest.B))
+    const stable = ({id, source, points, measure}) => ({id, source, points, measure})
+    for (const chart of ["A", "B"]) {
+      const fixed = x => x.inscriptions[chart].fixed
+        .filter(row => !row.id.endsWith("-pinning"))
+        .map(stable)
+      assert.deepEqual(fixed(acquired), fixed(atRest))
+    }
     evidence.layouts.push({layout, acquired, atRest})
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(evidence), {mode: 0o600})
     console.log("Completed", layout)

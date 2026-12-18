@@ -1,7 +1,8 @@
-import {Raycaster, BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
+import {ArrowHelper, Raycaster, BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
+const inscriptionsInk = {reference: 0xaedfff, directed: 0xffd18b, dimension: 0xa4e4cf, comparison: 0xdbbbff, held: 0xf1b2ab}
 const copyView = view => ({...view, center: view.center.clone()})
 const sameView = (a, b) => a.center.equals(b.center) &&
   ["yaw", "elevation", "range", "zoom"].every(axis => a[axis] === b[axis])
@@ -14,7 +15,14 @@ export class AtRestConjoint {
     this.panel = panel
     this.group = new Group()
     this.geometry = new Group()
-    this.group.add(this.geometry)
+    this.inscriptionsGeometry = new Group()
+    this.group.add(this.geometry, this.inscriptionsGeometry)
+    this.inscriptionsOverlay = appliance.aperture.querySelector(".at-rest-native-inscriptions") ??
+      document.createElement("div")
+    this.inscriptionsOverlay.className = "at-rest-native-inscriptions"
+    this.inscriptionsOverlay.setAttribute("aria-hidden", "true")
+    if (!this.inscriptionsOverlay.isConnected) appliance.aperture.append(this.inscriptionsOverlay)
+    this.inscriptionLabels = []
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     this.facingStatus = panel.querySelector("[data-conjoint-facing]")
@@ -1069,6 +1077,94 @@ export class AtRestConjoint {
     this.appliance.invalidate()
   }
 
+  drawInscriptions(inscriptions) {
+    const rows = [...inscriptions.fixed, ...inscriptions.particular, ...inscriptions.comparisons]
+    const key = JSON.stringify(rows)
+    if (this.inscriptionsKey === key) return rows
+    this.inscriptionsKey = key
+    discard(this.inscriptionsGeometry)
+    this.inscriptionsOverlay.replaceChildren()
+    this.inscriptionLabels = []
+
+    for (const row of rows) {
+      // YT TO YT and YT TO XT have two offices on the very same Reference.
+      if (row.id === "yt-to-yt") continue
+      const points = row.native.map(point => new Vector3(...point))
+      const anchor = points[Math.floor((points.length - 1) / 2)].clone()
+        .lerp(points[Math.ceil((points.length - 1) / 2)], 0.5)
+      const color = inscriptionsInk[row.office]
+      if (points.length > 1) {
+        this.inscriptionsGeometry.add(stroke(row.native, color, {dashed: row.office === "held" || row.office === "comparison"}))
+        const tip = points.at(-1)
+        const last = points.slice(0, -1).reverse().find(point => point.distanceToSquared(tip) > 1e-12)
+        if (row.office === "directed" && last) {
+          const axis = tip.clone().sub(last)
+          const length = Math.min(axis.length() * .28, .24)
+          const direction = axis.normalize()
+          const head = new ArrowHelper(direction, tip.clone().addScaledVector(direction, -length), length,
+            color, length * .68, length * .44)
+          head.userData.inscription = row.id
+          this.inscriptionsGeometry.add(head)
+        }
+      } else {
+        this.inscriptionsGeometry.add(marker(row.native[0], color, .026))
+      }
+
+      const label = document.createElement("span")
+      label.className = "at-rest-placed-inscription"
+      label.dataset.placedInscription = row.id
+      label.dataset.office = row.office
+      label.title = row.source
+      label.hidden = true
+      label.textContent = row.id === "yt-to-xt" ? "YT TO XT / YT TO YT · SIX" : row.inscription
+      const leader = document.createElement("i")
+      leader.className = "at-rest-inscription-leader"
+      leader.hidden = true
+      this.inscriptionsOverlay.append(leader, label)
+      this.inscriptionLabels.push({anchor, label, leader})
+    }
+
+    return rows
+  }
+
+  placeInscriptionLabels() {
+    if (!this.inscriptionLabels.length) return
+    const {camera} = this.appliance
+    const {clientWidth: width, clientHeight: height} = this.inscriptionsOverlay
+    if (!width || !height) return
+    const occupied = []
+
+    for (const {anchor, label, leader} of this.inscriptionLabels) {
+      const point = anchor.clone().project(camera)
+      const inView = Math.max(Math.abs(point.x), Math.abs(point.y), Math.abs(point.z)) < .98
+      label.hidden = leader.hidden = !inView
+      if (!inView) continue
+
+      const x = (point.x + 1) * width / 2
+      const y = (1 - point.y) * height / 2
+      const w = label.offsetWidth, h = label.offsetHeight
+      const clamp = (n, limit) => Math.max(4, Math.min(n, limit - 4))
+      const left = clamp(x - w / 2, width - w)
+      const offsets = [12, -h - 12, 40, -h - 40, 68, -h - 68, 96, -h - 96, 124, -h - 124]
+      const top = offsets.map(offset => clamp(y + offset, height - h)).find(t =>
+        !occupied.some(b => left < b.right + 3 && left + w + 3 > b.left &&
+          t < b.bottom + 4 && t + h + 4 > b.top))
+      if (top == null) {
+        label.hidden = leader.hidden = true
+        continue
+      }
+      occupied.push({left, right: left + w, top, bottom: top + h})
+      label.style.left = `${left}px`
+      label.style.top = `${top}px`
+      const dx = left + w / 2 - x
+      const dy = (top > y ? top : top + h) - y
+      leader.style.left = `${x}px`
+      leader.style.top = `${y}px`
+      leader.style.width = `${Math.hypot(dx, dy)}px`
+      leader.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`
+    }
+  }
+
   draw(reading) {
     this.needleReading = reading.needle_mixing
     this.showWall(reading.local_opening)
@@ -1111,6 +1207,19 @@ export class AtRestConjoint {
       row.textContent = name
       row.title = source
       return row
+    })
+    const placedRows = this.drawInscriptions(reading.placed_inscriptions).map(row => {
+      const item = document.createElement("li")
+      item.dataset.placedSource = row.id
+      const name = document.createElement("strong")
+      name.textContent = row.inscription
+      const from = row.from.map(value => Number(value.toFixed(4))).join(", ")
+      const toward = row.toward.map(value => Number(value.toFixed(4))).join(", ")
+      const direction = row.points.length > 1 ? `(${from}) → (${toward})` : `(${from})`
+      const measure = row.measure && `${Number(row.measure.value.toFixed(6))} ${row.measure.unit} ${row.measure.kind}`
+      item.append(name, " · ", [row.over_across, row.standing, measure, `View ${row.chart} ${direction}`, row.source]
+        .filter(Boolean).join(" · "))
+      return item
     })
     const {xt_to_xt: transverse, xt_to_yt: stand, yt_to_xt: wall, diagonals, tunneling, toward_table: table, turn} = reading.sixth_to
     const passage = reading.caging_passage
@@ -1198,7 +1307,7 @@ export class AtRestConjoint {
       description.textContent = locality
       return [term, description]
     }))
-    this.offices.replaceChildren(...officeRows, ...sixthRows)
+    this.offices.replaceChildren(...officeRows, ...sixthRows, ...placedRows)
     this.held.replaceChildren(...heldRows)
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [
@@ -1681,8 +1790,10 @@ export class AtRestConjoint {
     this.group.removeFromParent()
     discard(this.group)
     this.geometry.clear()
-    this.group.add(this.geometry)
-    this.geometryKey = this.measurement = null
+    this.group.add(this.geometry, this.inscriptionsGeometry)
+    this.inscriptionsOverlay.replaceChildren()
+    this.inscriptionLabels = []
+    this.geometryKey = this.inscriptionsKey = this.measurement = null
     this.showWall(null)
     this.references.clear()
     this.agentDrafts.replaceChildren()

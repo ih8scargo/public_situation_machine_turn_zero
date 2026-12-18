@@ -245,6 +245,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseCircuit do
     }
   end
 
+  def longhouse_wall do
+    center = @route["longhouse"]
+    out = unit([0, 1, 1])
+    basis = [[1, 0, 0], out, cross([1, 0, 0], out)]
+
+    %{
+      source: @operating <> "#/route/longhouse",
+      face: ProjectioningManifold.square(center, basis, 0.90)
+    }
+  end
+
   defp leg("tunnel", _proposal, collar, _neutral) do
     a = historical("diagonal-A")
 
@@ -311,15 +322,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseCircuit do
   end
 
   defp leg("wall", _proposal, collar, _neutral) do
-    center = @route["longhouse"]
-    out = unit([0, 1, 1])
-    basis = [[1, 0, 0], out, cross([1, 0, 0], out)]
-    face = ProjectioningManifold.square(center, basis, 0.90)
+    %{source: source, face: face} = longhouse_wall()
 
     {"CollarRegistration.prospective/3 · YT TOWARD YT", collar["ytTowardYt"],
      %{
        wall: face,
-       wall_source: @operating <> "#/route/longhouse",
+       wall_source: source,
        wall_signed: %{a: plane(face, "A"), b: plane(face, "B")},
        gap: sub(hd(collar["ytTowardYt"]), List.last(collar["xtTowardYt"])),
        one_overrun: 1 - face["extent"]

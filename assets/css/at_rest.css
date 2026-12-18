@@ -637,3 +637,34 @@
 .at-rest-conjoint :is([data-conjoint-computering], [data-conjoint-filing]) dd {
   margin: 0 0 .35rem;
 }
+
+.at-rest-native-inscriptions {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.at-rest-placed-inscription {
+  position: absolute;
+  max-inline-size: 10.5rem;
+  padding: 0.12rem 0.3rem;
+  border: 1px solid currentColor;
+  border-radius: 0.2rem;
+  background: #101c26f2;
+  color: #aedfff;
+  font-size: 0.72rem;
+  line-height: 1.2;
+}
+
+.at-rest-placed-inscription[data-office="directed"] { color: #ffd18b; }
+.at-rest-placed-inscription[data-office="dimension"] { color: #a4e4cf; }
+.at-rest-placed-inscription[data-office="comparison"] { color: #dbbbff; }
+.at-rest-placed-inscription[data-office="held"] { color: #f1b2ab; }
+
+.at-rest-inscription-leader {
+  position: absolute;
+  block-size: 1px;
+  background: #dce9efbf;
+  transform-origin: left center;
+}
