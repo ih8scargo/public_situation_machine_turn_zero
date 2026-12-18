@@ -534,3 +534,7 @@ Bill returns the original Tail pull, distinct Cloth and Screen offices, authenti
 Bill receives the Human’s supplemental comparison under the continuing ROUNDABOUT charge and same JANUSITE Atlas. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/j06-seventh-elevation-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-j06-seventh-elevation/entry.json)
 
 Bill returns the exact J06 signed depth and UV comparison for A carried and independent prepared B, the separate NEAR/Monitor and NINTH tests, and the signed detached Cloth elevation. The actual elected B SEVENTH join and its resulting depth change remain held. [Return](bill-xxii-janusite-atlas/reciprocal-workshop/j06-seventh-elevation.md) · [Signed plate](bill-xxii-janusite-atlas/reciprocal-workshop/j06-seventh-elevation.svg) · [Interim](bill-xxii-janusite-atlas/reciprocal-workshop/j06-seventh-elevation-interim.md)
+
+### Bill Green the Twenty-Third · SIXTH reference Inscriptionings and SEVENTH Resolutioning
+
+Bill receives the Human constitutional supplement into the SAME JANUSITE Atlas and the four existing CI identities. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-sixth-to-seventh-toward/entry.json)
