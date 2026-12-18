@@ -1,0 +1,63 @@
+{
+  "entry": {
+    "commit": "f19689cde3de18dd2993910e82aef8376356d7be",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-four-glass-roundabout.json"
+  },
+  "candidate": "21e6ae754316c497dd255c82b907aebe255bafe9",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "The existing ordinary ROUNDABOUT retains signed A/B readings, independent aperture references, exact view Return and the current native guard."
+    },
+    {
+      "id": "AC-13",
+      "disposition": "continuing",
+      "account": "The prepared outward and return retain separately addressed finite source readings through the same historical Door, with actual support and receipt held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "21e6ae754316c497dd255c82b907aebe255bafe9",
+      "result": "passed",
+      "covers": [
+        "AC-02",
+        "AC-13"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_integrated_roundabout.mjs",
+      "evidence": {
+        "commit": "ae883f6262e0743df239b5c39b75237aba5d647f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-four-glass-roundabout-final/README.md"
+      },
+      "account": "Exact native basis, separate prepared passage and Glass Pair, opposite charts, three viewport/input classes and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "21e6ae754316c497dd255c82b907aebe255bafe9",
+      "result": "passed",
+      "covers": [
+        "AC-02",
+        "AC-13"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_conjoint_diorama.mjs",
+      "evidence": {
+        "commit": "ae883f6262e0743df239b5c39b75237aba5d647f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-four-glass-roundabout-final/README.md"
+      },
+      "account": "The ordinary conjoint Diorama passed three viewport classes, with prepared workshop layer and exact Return."
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW and Human Furnishing suspended.",
+    "Owner-local installed Glass and ordered placement, joined fitted material path and verified support, lawful mounted passage and receipt.",
+    "Standing Appliance switch, release and Human acceptance."
+  ]
+}
