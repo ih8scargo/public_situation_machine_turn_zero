@@ -367,3 +367,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Earline · Machine Piece, two Footings and approaching Landinging
 
 [Receiving Return](earline-machine-piece-two-footings/receiving.md) · [Interim Return](earline-machine-piece-two-footings/interim.md) · [Independent Return](earline-machine-piece-two-footings/README.md) · [Verification](earline-machine-piece-two-footings/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json)
+
+[Continuation Receiving Return](earline-machine-piece-two-footings/continuation-receiving.md) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/earline-machine-piece-continuation-receiving/return.json). Section SIX independent replay is received. Gobbs’s exact candidate `992756e3` is pinned awaiting the fresh inherited postflight. Earline’s verified `33f898dc` record remains the independent predecessor. AT REST YELLOW.
