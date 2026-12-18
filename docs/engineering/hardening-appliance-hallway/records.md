@@ -758,3 +758,7 @@ The pinned §FIVE qualification examines the signed midway hypothesis, independe
 ### Gobbs · OUT BY and Traversaling Arc · Final Return
 
 The filed SEAM reproduces the independent √2 intersection and both directional remainders. The paired arcs, prepared FOUR Wall center/miss and both ordinary recipient elections return in their own scopes. The signed halfway mount, supported FIFTH, attached arc PINNINGs and B-owned material/Screen half-turn are held. Native executable `7d4fea3667892860f54c802d18dea7133b83a4c1`; 47 focused ExUnit and 10 JS passed, with fresh ordinary first and resumed witnesses and exact evidence. [Final Return](gobbs-out-by-traversaling-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-out-by-traversaling-final/return.json)
+
+### Gobbs · Originating Return Line · Interim Receiving Return
+
+Receives native Groundward Filing, each owner’s PINNING and computation, directed protected result Regard and AT REST readiness. Independent election, all adverse witnesses and signed mounting holds carry. Executable `7d4fea3667892860f54c802d18dea7133b83a4c1`. [Interim Receiving Return](gobbs-originating-return-line-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-originating-return-line-interim/return.json)
