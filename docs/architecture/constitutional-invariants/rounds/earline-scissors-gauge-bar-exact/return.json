@@ -1,0 +1,237 @@
+{
+  "entry": {
+    "commit": "b1328513ca2112e58e5b31b9614a062db0c75869",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-scissors-gauge-bar-exact/entry.json"
+  },
+  "candidate": "d21311e1672a82118c4dff07d25704efb854a9e4",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-scissors-gauge-bar-exact/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/scissors-independent.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "74db8ffee588f15fc540816c2c140be9dec165f0",
+    "profile": "Earline documentary record. Peer exact EIGHTH TURN executable ad93c98dbd7409342c3483f4eca5a32ae6849230, sealed at 887b69d5a9b6c38d2f3ae39bafc1befe3cb0db12."
+  },
+  "register": {
+    "commit": "d21311e1672a82118c4dff07d25704efb854a9e4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Preserved the signed FOUR corner circuit and exact connected Return."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Fixed SIX and distinct signed A04 values preserved. Actual elected station and loaded support remain held."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact authorized B TURN and refusal scopes remain distinct from informational Hailing."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Native 27 graphemes, 26 ordered adjacency records, two Toe offices and the non-stitch guide recovered. Caging physical support remains held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Both native Arc histories and owner authorizations carry. Paired .01 kept distinct from detached geometry."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Separate positive authored extent at one computational COB address and zero-length refusal preserved. Actual closure remains held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Straight SIXTH, 25 ordered historical curvature positions and their finite source controls retained."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Signed Bar preparation, wrong station refusal and exact same TURN release verified. Mounted 26-to-25, Arc PINNING and progressive material/Light remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify exact artifact, index, gate and issue."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact seal parity. 50 Elixir and 13 JS checks passed, with an isolated Gauge database restart.",
+      "evidence": {
+        "commit": "d21311e1672a82118c4dff07d25704efb854a9e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/scissors-independent.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Replayed exact material/caging and own-File B source, four negative boundary controls, all 75 sampled Gauge radial values and signed staged Bar.",
+      "evidence": {
+        "commit": "d21311e1672a82118c4dff07d25704efb854a9e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/scissors-independent.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact Prepared/acquired SIXTH and informational Harbor passed all three connected layouts, including fresh keyboard Return and withdrawal.",
+      "evidence": {
+        "commit": "d21311e1672a82118c4dff07d25704efb854a9e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/scissors-independent.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved separate authored owner histories and prepared/actual scope, historical 25 order and signed adverse, mounted holds and centered SIX.",
+      "evidence": {
+        "commit": "d21311e1672a82118c4dff07d25704efb854a9e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-cob-roundabout/scissors-independent.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Retain the existing Diagonal A ascending and B descending signed historical identities, the straight SIXTH references, inherited J06 and actual mounted COB holds. Require a signed NINTH chart witness before making orientation claims for that viewpoint.",
+    "Preserve separate Caging and Stand, two authored Toe stitches and separate overhead guide, both Arc offices, owner-local Screens, legitimate NIL and signed J06 adverse."
+  ]
+}
