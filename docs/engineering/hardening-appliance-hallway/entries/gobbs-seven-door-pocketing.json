@@ -1,0 +1,51 @@
+{
+  "office": "Gobbs · Seven Door-local PRETEND Pocketing registrations",
+  "authority": {
+    "commit": "a2c450b8a60eaa4d1bb319ce1161088a7694d485",
+    "path": "docs/correspondencing/conjoint-pretend-pocketing-outside-rooming-floor-qualification-2026-12-18.md"
+  },
+  "antecedent": "86e2754adfbf574895095ab76591bdc260fae5f3",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Register the two bounded source-derived Door-local references at the selected existing Gallery Opening.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Use the elected surveyed Door and its finite Opening in the existing Gallery Regarding and exact view Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Register each prepared Pocketing reference independently of operational receivers, LOCK and Confirmation.",
+      "plan": "carry"
+    }
+  ]
+}
