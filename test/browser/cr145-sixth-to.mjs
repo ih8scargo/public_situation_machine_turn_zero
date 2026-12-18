@@ -230,14 +230,17 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const seen = await labels.evaluateAll(elements => elements.map(element => {
       const label = element.getBoundingClientRect()
       const view = element.parentElement.getBoundingClientRect()
+      const menu = element.closest("#at-rest-aperture").querySelector("#at-rest-things > summary").getBoundingClientRect()
       return {id: element.dataset.placedInscription,
         within: label.top >= view.top && label.bottom <= view.bottom &&
           label.left >= view.left && label.right <= view.right,
+        menuClear: label.left >= menu.right || label.right <= menu.left ||
+          label.top >= menu.bottom || label.bottom <= menu.top,
         leader: Number.parseFloat(element.previousElementSibling.style.width),
         anchor: [Number.parseFloat(element.previousElementSibling.style.left) / view.width,
           Number.parseFloat(element.previousElementSibling.style.top) / view.height]}
     }))
-    assert.ok(seen.length >= 3 && seen.every(row => row.within && row.leader > 0))
+    assert.ok(seen.length >= 3 && seen.every(row => row.within && row.menuClear && row.leader > 0))
     for (const {id, anchor} of seen) {
       assert.ok(Math.abs(anchor[0] - (shown[id][0] + 1) / 2) < .001)
       assert.ok(Math.abs(anchor[1] - (1 - shown[id][1]) / 2) < .001)

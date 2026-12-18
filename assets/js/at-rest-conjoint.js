@@ -1136,7 +1136,13 @@ export class AtRestConjoint {
     const {camera} = this.appliance
     const {clientWidth: width, clientHeight: height} = this.inscriptionsOverlay
     if (!width || !height) return
-    const occupied = []
+    const viewport = this.inscriptionsOverlay.getBoundingClientRect()
+    const occupied = Array.from(this.appliance.aperture.querySelectorAll(
+      "#at-rest-things > summary, #at-rest-caption, .at-rest-readback:not([hidden])"), element => {
+      const bounds = element.getBoundingClientRect()
+      return {left: bounds.left - viewport.left, right: bounds.right - viewport.left,
+        top: bounds.top - viewport.top, bottom: bounds.bottom - viewport.top}
+    })
 
     for (const {anchor, label, leader} of this.inscriptionLabels) {
       const point = anchor.clone().project(camera)
