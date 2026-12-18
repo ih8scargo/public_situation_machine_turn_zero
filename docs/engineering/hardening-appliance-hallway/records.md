@@ -471,3 +471,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Common Wharf Receiving and reciprocal RE-CUPPING · Receiving](earline-cob-roundabout/wharf-recupping-receiving.md)
 
 - [Earline · Common Wharf Receiving, OUTING AMONG WITH and reciprocal RE-CUPPING · Independent Return](earline-cob-roundabout/wharf-recupping-independent.md)
+
+- [Earline · Standing-Down Handoff · December 18, 2026](earline-standing-down-2026-12-18.md)
