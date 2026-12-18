@@ -1,13 +1,18 @@
 defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
 
+  import Phoenix.LiveViewTest, only: [render_component: 2]
+
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
+  alias PublicSituationMachineTurnZeroWeb.ShellhouseView
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     CardRelationings,
     CardThreshold,
+    ConstitutionalAlignment,
     FurnishingSurface,
+    HarborMouthing,
     RibbonSection,
     TheatreStanding
   }
@@ -193,6 +198,105 @@ defmodule PublicSituationMachineTurnZero.Grounding.CabinetTest do
 
     assert Repo.get!(Standing, owner) == start
     assert {:ok, %{files: []}} = Grounding.cabinet(owner, :tf)
+  end
+
+  test "the live Harbor Tail reads the filed event in both charts without advancing its TURN" do
+    owner = Ecto.UUID.generate()
+    assert {:ok, _} = ground(owner, "personal", 0)
+
+    for {operation, params} <- [
+          {"ordinary_aboard", %{}},
+          {"ordinary_text", %{"text" => "Synthetic Harbor Tail", "turn" => "0"}},
+          {"ordinary_square", %{"index" => 3}}
+        ] do
+      assert {:ok, _} = Grounding.card_event(owner, :ft, operation, params, CardMotor.initial())
+    end
+
+    cards = Grounding.diorama_standing(owner).cards
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+    token = FurnishingSurface.token(cards, proposal)
+
+    assert {:ok, acquired} =
+             Grounding.card_event(owner, :ft, "surface_open", %{"token" => token}, cards)
+
+    material = acquired["piece"]["id"]
+
+    assert {:ok, appointed} =
+             Grounding.card_event(
+               owner,
+               :ft,
+               "appoint_harbor_mouthing",
+               %{"material" => material},
+               acquired
+             )
+
+    for face <- ~w(A B), do: assert(HarborMouthing.read(appointed, face)["tailPinning"] == nil)
+
+    assert {:ok, %{files: [%{entry: file}]}} = Grounding.cabinet(owner, :ft)
+    operation = "reappoint_harbor_tail"
+    candidate = HarborMouthing.candidate(appointed, operation)
+    data = Map.take(candidate, ~w(holding material))
+
+    assert {:error, _} =
+             CardMotor.command(appointed, :tf, operation, Map.put(data, "degrees", "9"))
+
+    signed_tails =
+      for degrees <- ["9", "-9"], into: %{} do
+        assert {:ok, pinned} =
+                 Grounding.card_event(
+                   owner,
+                   :ft,
+                   operation,
+                   Map.put(data, "degrees", degrees),
+                   appointed
+                 )
+
+        turn = TheatreStanding.current_turn(pinned)
+        assert turn["index"] == file["turn"]
+        assert pinned["piece"]["id"] == material
+        file_event = HarborMouthing.filed_event(pinned, file)
+        tail_event = Enum.find(pinned["events"], &(&1["operation"] == operation))
+        before = Repo.get!(Standing, owner)
+
+        for face <- ~w(A B) do
+          live = HarborMouthing.read(pinned, face)
+          assert {:ok, filed} = HarborMouthing.observation(pinned, file, file_event, face)
+          tail = live["tailPinning"]
+          assert tail == filed["tailPinning"]
+          assert tail["occasion"] == tail_event["occasion"]
+          assert tail["degrees"] == String.to_integer(degrees)
+          assert tail["regardedTail"] == Enum.map(tail["tail"], &CardRelationings.point(&1, face))
+
+          assert tail["regardedDirection"] ==
+                   sub(
+                     CardRelationings.point(tail["appointedDirection"], face),
+                     CardRelationings.point([0, 0, 0], face)
+                   )
+
+          assert live["appointment"]["receipt"] == nil
+          assert filed["secondYT"]["contact"] == nil
+          assert filed["outerCourse"]["bellReceipt"] == nil
+
+          html =
+            render_component(&ShellhouseView.ordinary_waist/1,
+              state: pinned,
+              proposal: proposal,
+              working: true,
+              primary: face == "A",
+              regarding: false,
+              alignment: ConstitutionalAlignment.read(pinned, face)
+            )
+
+          assert html =~ ~s(id="harbor-tail-pinning")
+          assert html =~ ~s(id="harbor-tail-form") == (face == "A")
+        end
+
+        assert Repo.get!(Standing, owner) == before
+        {degrees, HarborMouthing.read(pinned, "A")["tailPinning"]}
+      end
+
+    assert signed_tails["9"]["regardedTail"] == signed_tails["-9"]["regardedTail"]
+    refute signed_tails["9"]["regardedDirection"] == signed_tails["-9"]["regardedDirection"]
   end
 
   defp ground(owner, scope, revision),
