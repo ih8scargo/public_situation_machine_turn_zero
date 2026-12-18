@@ -467,3 +467,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · RE-SOUNDING and the ENCOUNTERINGMENTING Wharf · Independent Interim](earline-cob-roundabout/wharf-independent.md)
 
 - [Earline · RE-SOUNDING and the ENCOUNTERINGMENTING Wharf · Verified Independent Return](earline-cob-roundabout/wharf-harbor-replay.md)
+
+- [Earline · Common Wharf Receiving and reciprocal RE-CUPPING · Receiving](earline-cob-roundabout/wharf-recupping-receiving.md)
