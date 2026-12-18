@@ -27,9 +27,12 @@ def save(fig,name,caption):
 def support(w):
     fig=figure("12","The Machine Piece as mounted support",
                "Prepared AT REST · retained seated Eye and Camera · signed native stock and actual same-occurrence support kept distinct")
-    vol=fig.add_axes([.052,.122,.62,.68],projection="3d",facecolor=PAPER)
-    section=fig.add_axes([.700,.455,.257,.30])
-    authority=fig.add_axes([.700,.117,.265,.25])
+    fig.set_size_inches(16,12,forward=True)
+    vol=fig.add_axes([.052,.343,.62,.478],projection="3d",facecolor=PAPER)
+    section=fig.add_axes([.700,.555,.257,.255])
+    authority=fig.add_axes([.700,.343,.265,.143])
+    cupping=fig.add_axes([.075,.113,.405,.151])
+    returning=fig.add_axes([.570,.100,.387,.164])
     record=w["Machine_Piece_support"]
     stock=record["prepared"]
     open_read=w["older_retained_02_adverse"]
@@ -86,13 +89,28 @@ def support(w):
 
     axes(authority,"The appointed support")
     note(authority,.94,"Constitutioning Human Machine Piece",
-         "Fixed seated body, sacral and hips carry the support office. Registered Ribbon and Projectioning keep distinct native frames.",39)
-    note(authority,.55,"First loaded joint",
-         "Bind the same File’s signed support face, Needle and Collar, borne Ribbon edges and Sleeve to structural FIVE in the selected pair.",39)
-    note(authority,.17,"Earlier /02 remains a control",
-         "Parallel and coplanar readings retain their original occurrence.",39)
+         "Fixed seated body, sacral and hips carry the support office. Bind the same File’s support face, Needle, Collar and borne Ribbon edges to FIVE in the selected paired Framing.",52)
+
+    horn=w["resounding_pending_return"]
+    received=horn["replayed_prepared"]["cloth"]["receiving"]
+    axes(cupping,"FROM BEHIND standing TOWARD · Cup and Sail Cloth","Native A Z (u)","Native A Y (u)")
+    line(cupping,close(received["purchases"]),(2,1),TEAL,"Filed Sail Cloth purchases")
+    line(cupping,close(received["transported"]),(2,1),BLUE,"Transported comparison")
+    line(cupping,[received["cup"],received["collar"]],(2,1),GOLD,"Cup → Collar relation",style="--",arrow=True)
+    point(cupping,received["cup"],(2,1),TEAL,"Cup",(4,-12))
+    point(cupping,received["collar"],(2,1),BLUE,"Collar",(3,-12))
+    cupping.set(xlim=(-3.91,-.83),ylim=(1.13,2.16))
+    legend(cupping,"upper right")
+
+    axes(returning,"Return through the elected Pocketing")
+    note(returning,.96,"Existing Horn · Human request",
+         "PENDING UN-BUTTONING binds the same File, TERM, TURN, Pocketing and phase.",70)
+    note(returning,.61,"Guarded release · qualified Return",
+         "Same-source Lanterning OUT-Reading-Menting follows qualification. Recipient assent, actual receipt and a lawful whole RE-STEP each have their own guard.",70)
+    note(returning,.19,"Signed comparison",
+         "Cup → Collar +101.421186°. Native Needle line A +Y / B −Z. Loaded hand and applied turn held.",70)
     save(fig,"12-machine-piece-support.png",
-         "The Machine Piece is the appointed support. The mounted same-occurrence attachment, loaded FIVE and original Screen are held.")
+         "Prepared signed comparison. Mounted attachment, loaded FIVE, original Screen, guarded release and actual Return remain held.")
 
 
 def pair(w):

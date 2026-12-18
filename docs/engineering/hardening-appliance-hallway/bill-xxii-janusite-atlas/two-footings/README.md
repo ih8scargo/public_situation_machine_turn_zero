@@ -16,6 +16,14 @@ The earlier retained /02 keeps XT parallel at **−2.032047956 u**, YT coplanar 
 
 The native Bearingings inscription is **SEVENTH SEGMENTATIONING · ABSORPTIONING ENABLEMENTING · STANDING TOWARD VARIANCE FROM THE REFERENCE ARC**. It provides the signed comparison as the Human Particularizationalizes the prepared next Footing. The calibrated physical fit remains nil. [Native Bearingings][bearing]
 
+### Cup, Sail Cloth and Return through the elected Pocketing
+
+The Human appoints the existing **RE-SOUNDING Horn** for **PENDING UN-BUTTONING**. While Fashioning ALONG THROUGH the Road, the Human may elect the particular Pocketing FOR Correspondencing. RE-Cupping and lawful RE-STEPPING OVER the Cup give the Sail Cloth its curvature **FROM BEHIND standing TOWARD**. The File supplies Projectioning Framing FOR THIS ONE discrete TURN. The request retains that Pocketing and its owner, File, TERM, TURN, phase and paired Footing Framing. Qualified UN-BUTTONING furnishes the Return THROUGHBY Lanterning OUT-Reading-Menting in the same-source course. The recipient’s assent, actual material receipt and any subsequently elected whole RE-STEP each require their own qualification. [Human appointment][horn-print] · [Native PENDING and Return conditions][pending] · [File and Lanterning][file-framing]
+
+The signed prepared comparison places the Cup at A **(3, 1.81, −3.69)** and the Collar at A **(2.25, 1.275, −1.425)**. The registered comparison rotates the four Sail Cloth purchases **+101.421186275°**, with inverse residual **4.44 × 10⁻¹⁶ u**. The PINNING line runs for SIX from A **(5.498361316, 1.63, −.955886196)** in **A +Y / B −Z**. Native THROUGH reaches the Valve at signed parameter **+.27 u** with unit incidence. The same trace is parallel to the Collar plane, with no intersection, and the Seat Pan margin is **−.15 u**. The labeled arrow between Cup and Collar shows their directed relation. The mounted Needle hand, applied rotation and supported Cup are held. Bind them to the same eligible ordered pair from Plate 13 and the actual supported opening before qualifying the Return. [Native signed readiness][horn-native] · [Signed observations](witness.json)
+
+The earlier SECOND XT retained /02 comparison has its own Head and Tail, Collar zero and asymmetric registered Letter. It retains **−.32 u** receiver depth at +90° and **+.32 u** at −90° for the same recorded point. Its ±180° terminal points agree, while the intermediate signed witnesses differ. The current prepared replay and the earlier signed comparison each keep their own source. The inspected executable’s local RE-SOUNDING request runs a preview. Its existing ordinary UN-BUTTONING requires the matching Lanterning result, revision and antecedent TURN. The newly appointed Horn-to-release path and signed fitted release were outside this Atlas verification. [Earlier SECOND XT record][horn-old] · [Existing preview dispatch][horn-preview] · [Existing native release guards][horn-guard]
+
 ![Both lawful original Pocketing courses, shared ordered boundary and native prepared margins](13-two-footings.png)
 
 ## 13 · TWO Footings in the COB’s own Framing
@@ -41,8 +49,13 @@ The archived same-tunnel synthetic replay binds different original materials **c
 
 The corrected construction order is to retain the two distinct authorized Pocketings and their original Footings first. Bind actual Machine Piece support, Needle/Collar and the finite common opening to that paired occurrence. Read the separate Ceiling closure and approaching Landinging guards and prepare the next Ceiling before a voluntary qualified whole election. Preserve actual Tail PINNING, acquired Footings, YT/OAG, reciprocal EIGHTH, authorized Lanterning and operative Tone at their existing qualification. [Integrated A–D register](../needle/crosswalk.csv)
 
+
+## Verification
+
+Preflight read 139 dependencies. Fresh local and same-executable browser postflight each passed all 11 final Eighteenth cases. Twenty focused native tests passed. All four prepared carrier orders and both historical Pocketing courses were checked. The A–D register preserves the inherited 24 rows and now contains 29 rows. The fresh isolated 39/20 lesson returned both owners to their exact saved Files and frames at TURN ZERO, with eight zero-residual Crossing reads per owner. Foreign owner, stale preview and unauthorized section refused. Recipient Return yielded nil actual receipt. The signed Cup and Collar comparison verified within its prepared scope. Loaded support, newly appointed Horn dispatch and actual Return await exact same-occurrence qualification. [Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7825822168) · [Invariants Return](../../../../architecture/constitutional-invariants/rounds/bill-xxii-two-footings/return.json)
+
 [charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f6f575e18fe359f234330de357eca2e692365d8/docs/correspondencing/conjoint-machine-piece-mounted-support-two-footings-closure-opening-three-pack-2026-12-17.md
-[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01a9e2036fbf29042923efce0647a95913908f63/docs/engineering/hardening-appliance-hallway/current-standing.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c17e7ffd0dd5de247491a802b89877e61a86a74/docs/engineering/hardening-appliance-hallway/current-standing.md
 [gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d1ae0fba5d4d792ead4805cb30a04280b4ff40f4/docs/engineering/hardening-appliance-hallway/gobbs-fitted-assembly-closureing/closeout.md
 [gobbs-receipt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/be978760501d74f0d5ae733be821344018e570da
 [earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2c24e4999658b737512554cf8f659092d4deae6e/docs/engineering/hardening-appliance-hallway/earline-fitted-assembly-closureing/README.md
@@ -61,3 +74,10 @@ The corrected construction order is to retain the two distinct authorized Pocket
 [closing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/lib/public_situation_machine_turn_zero/architecture/closing_framing.ex#L17-L61
 [successor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex#L45-L71
 [filed]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/priv/grounding/twenty-fifth/closing-framing.json
+[horn-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a4ff967841db4c30abafd2d92c863c9f0b71ae5/docs/engineering/hardening-appliance-hallway/addenda/conjoint-resounding-pending-unbuttoning-return-cupping-2026-12-17.md
+[horn-old]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6167f51d339917d943bf7f4957f1006118cec5b9/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.json
+[horn-native]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L41-L88
+[horn-preview]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/assets/js/at-rest-en-furnishing.js#L92-L105
+[horn-guard]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/33f898dcc1f670cf6d67b1cf9c49b4609e092242/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L285-L309
+[pending]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/docs/architecture/geometry/pending-return-conditions.md
+[file-framing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/565f60b4a6798b83f80e850b72b20d90002ee7be/docs/engineering/hardening-appliance-hallway/addenda/conjoint-first-second-xt-file-projectioning-framing-lanterning-2026-12-17.md
