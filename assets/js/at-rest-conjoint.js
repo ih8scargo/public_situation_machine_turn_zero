@@ -1086,7 +1086,9 @@ export class AtRestConjoint {
     this.inscriptionsOverlay.replaceChildren()
     this.inscriptionLabels = []
 
-    for (const row of rows) {
+    const priority = row => row.office === "directed" || row.measure?.value === 6 ||
+      ["xt-to-xt", "xt-to-yt"].includes(row.id) ? 0 : 1
+    for (const row of [...rows].sort((a, b) => priority(a) - priority(b))) {
       // YT TO YT and YT TO XT have two offices on the very same Reference.
       if (row.id === "yt-to-yt") continue
       const points = row.native.map(point => new Vector3(...point))
@@ -1136,7 +1138,7 @@ export class AtRestConjoint {
 
     for (const {anchor, label, leader} of this.inscriptionLabels) {
       const point = anchor.clone().project(camera)
-      const inView = Math.max(Math.abs(point.x), Math.abs(point.y), Math.abs(point.z)) < .98
+      const inView = Math.max(Math.abs(point.x), Math.abs(point.y)) < .98 && Math.abs(point.z) < 1
       label.hidden = leader.hidden = !inView
       if (!inView) continue
 

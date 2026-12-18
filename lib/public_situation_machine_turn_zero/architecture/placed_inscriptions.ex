@@ -242,7 +242,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
         "Table · HERE 1.5 u",
         :dimension,
         source,
-        signed([table.center, from], chart),
+        signed([from, table.center], chart),
         chart,
         measure(:chord, half)
       ),

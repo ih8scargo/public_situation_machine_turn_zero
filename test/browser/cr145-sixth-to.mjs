@@ -222,15 +222,26 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const inscriptionRows = own => [...own.fixed, ...own.particular, ...own.comparisons]
     const labels = aperture.locator("[data-placed-inscription]:visible")
     await labels.first().waitFor()
+    const shown = await hook.evaluate(element => {
+      const app = window.liveSocket.owner(element).getHook(element).appliance
+      return Object.fromEntries(app.conjointRegard.inscriptionLabels
+        .map(({label, anchor}) => [label.dataset.placedInscription, anchor.clone().project(app.camera).toArray()]))
+    })
     const seen = await labels.evaluateAll(elements => elements.map(element => {
       const label = element.getBoundingClientRect()
       const view = element.parentElement.getBoundingClientRect()
       return {id: element.dataset.placedInscription,
         within: label.top >= view.top && label.bottom <= view.bottom &&
           label.left >= view.left && label.right <= view.right,
-        leader: Number.parseFloat(element.previousElementSibling.style.width)}
+        leader: Number.parseFloat(element.previousElementSibling.style.width),
+        anchor: [Number.parseFloat(element.previousElementSibling.style.left) / view.width,
+          Number.parseFloat(element.previousElementSibling.style.top) / view.height]}
     }))
     assert.ok(seen.length >= 3 && seen.every(row => row.within && row.leader > 0))
+    for (const {id, anchor} of seen) {
+      close(anchor[0], (shown[id][0] + 1) / 2)
+      close(anchor[1], (1 - shown[id][1]) / 2)
+    }
     const flags = {
       references: ["XT TO XT", "XT TO YT", "YT TO YT", "YT TO XT"],
       directed: ["XT TOWARD XT", "XT TOWARD YT", "YT TOWARD YT", "YT TOWARD XT"]
