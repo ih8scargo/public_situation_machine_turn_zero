@@ -1,0 +1,8 @@
+# Bill Green XXIII · Sounding Rod and Weather Shapes · Receiving
+
+**AT REST YELLOW. Human Furnishing suspended.** Received the Sounding Rod, Weather Shapes and OAG charge on the same JANUSITE Atlas and joint Needle register. The preceding THERE–HERE Return carries independent owner records and the physical reciprocal hold. Gobbs’s newer seal a65c74a4 identifies executable c9c3ca09, including actual managed-chooser refusal and exact Return. Earline’s pinned 713ebd48 successor and the newly indexed b3576b32 THERE–HERE interim supply complementary inspection sources. The Human’s 180° appointment stands. Material roll, local E election, camera chart and fitted reciprocal bodily registration each retain their own source. [Human PRINT][print] · [There–Here Return](there-here-return.md) · [New Gobbs seal][seal]
+
+The Invariants preflight passed. Inspectioning will retread the historical directions and shape names, document the finite opposed-witness scope, and inscribe contextual Weather Shape readings alongside the same Gauge. Consequential mounting, OAG receipt and ordinary Human Folder election remain held. This Receiving claims source custody and preflight. Engineering witness follows.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6608e4b8e6799760b067c912d525b84559ef5e29/docs/correspondencing/conjoint-earline-sounding-rod-weather-shape-families-oag-2026-12-18.md
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a65c74a4f4c71feb69323a6a721a30047abee0c6/docs/engineering/hardening-appliance-hallway/gobbs-there-here/README.md
