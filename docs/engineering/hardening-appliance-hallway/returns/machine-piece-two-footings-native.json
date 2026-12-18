@@ -1,0 +1,57 @@
+{
+  "office": "Gobbs · Machine Piece, Two Footings and Approaching Landinging",
+  "entry": {
+    "commit": "6d297d85fcff2f891cf5126172132f6dd9ba779a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/machine-piece-two-footings-native.json"
+  },
+  "candidate": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-03",
+      "disposition": "continuing",
+      "account": "Both prepared Pocketing courses retain the signed held source and live refusals."
+    },
+    {
+      "id": "AC-16",
+      "disposition": "restored",
+      "account": "The native Closure and approaching Floor summaries agree with their distinct directed office records and current frame."
+    },
+    {
+      "id": "AC-48",
+      "disposition": "continuing",
+      "account": "Three layouts preserve signed Approach, exact Return and a stationary centered COB."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "The appointed owner-local Machine Piece retains its prepared source. The fitted load and qualifying Return remain held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Twelve connected preparations, both signed facings, unchanged TURN and exact Return passed. An authenticated Horn request reached the same-occurrence PENDING guard, retained two appointed Lanterning Bugs and produced no release or OUT-Reading.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "992756e3beba9a031df46ed29cac11e5d7ba35c0",
+      "check": "test/browser/cr143_framing.mjs",
+      "covers": [
+        "AC-03",
+        "AC-16",
+        "AC-48",
+        "AC-54"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "74d72206283f237bf54e5528ba3876b810b90a72",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
