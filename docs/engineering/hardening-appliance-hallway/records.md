@@ -656,3 +656,7 @@ The signed Atlas records the elected /01 Door preimage in saved TWO, the disjoin
 ### Bill Green XXIV · Existing supported face and Light relay at the elected /01
 
 The signed Atlas locates the NINTH plate’s modeled sill contact and distinguishes the registered Glass and historical side-fold from the /01 return in the elected Opening chart. [Return](bill-xxii-janusite-atlas/bill-xxiv-supported-face-relay.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#supported-face-relay) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-supported-face-relay/return.json)
+
+### Bill Green XXIV · FOUR Glass CUBICAL and signed ROUNDABOUT
+
+The Atlas retains the World FOUR volume and distinct invariant pane and follows the single historical Ribbon through its ordered outward and return cuts. The Return also carries the newer prepared seven-Door registrations in their exact Gobbs scope. [Return](bill-xxii-janusite-atlas/bill-xxiv-four-glass-roundabout.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#four-glass-roundabout) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-four-glass-roundabout/return.json)

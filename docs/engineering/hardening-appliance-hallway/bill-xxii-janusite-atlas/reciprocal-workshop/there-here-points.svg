@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="9667pt" viewBox="0 0 950.4 9667" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="10153pt" viewBox="0 0 950.4 10153" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -3703,5 +3703,30 @@ L 689.370728 969.743158
    <text x="481" y="287">The inward segment clears the six filed stock boxes.</text>
    <text x="481" y="312">A lawful exterior return or boundary handoff remains open.</text>
   </g>
+ </g>
+
+ <g id="four-glass-roundabout" role="img" aria-labelledby="four-glass-roundabout-title" font-family="DejaVu Sans, sans-serif" fill="#17323e" transform="translate(0,9667)">
+  <title id="four-glass-roundabout-title">FOUR Glass Cubical boundaries and the historic ROUNDABOUT Ribbon course</title>
+  <rect width="950.4" height="486" fill="#f0f5f6"/>
+  <text x="26" y="41" font-size="25" font-weight="700">FOUR Glass and the same Ribbon ROUNDABOUT</text>
+  <text x="28" y="65" font-size="13">Bill Green XXIV · signed native and historical source comparisons · AT REST YELLOW</text>
+  <rect x="26" y="88" width="447" height="358" rx="8" fill="white" stroke="#a8b9c3"/>
+  <rect x="491" y="88" width="432" height="358" rx="8" fill="white" stroke="#a8b9c3"/>
+  <text x="42" y="114" font-size="16" font-weight="700">Historical plan X / Z · one source Ribbon</text>
+  <polyline fill="none" stroke="#597681" stroke-width="2" points="198.55,199.72 198.55,178.65 241.25,178.65 363.25,241.00 354.10,241.00 401.10,228.52 250.40,228.10 165.00,238.85 173.36,239.24 181.58,240.39 189.51,242.29 197.02,244.90 203.99,248.18 210.29,252.07 215.81,256.51 220.47,261.42 224.17,266.72 226.87,272.31 228.50,278.11 229.05,284.00 228.50,289.89 226.87,295.69 224.17,301.28 220.47,306.57 215.81,311.49 210.29,315.93 203.99,319.82 197.02,323.10 189.51,325.71 181.58,327.61 173.36,328.76 165.00,329.15 156.64,328.76 148.42,327.61 140.49,325.71 132.98,323.10 126.01,319.82 119.71,315.93 114.19,311.49 109.53,306.58 105.83,301.28 103.13,295.69 101.50,289.89 100.95,284.00 101.50,278.11 103.13,272.31 105.83,266.72 109.53,261.42 114.19,256.51 119.71,252.07 126.01,248.18 132.97,244.90 140.49,242.29 148.42,240.39 156.64,239.24 165.00,238.85 119.25,266.80 119.25,284.00 165.00,284.00 210.75,284.00 262.60,178.65 198.55,178.65 198.55,228.10 210.75,318.40 207.70,318.40 204.65,318.40 201.60,318.40 198.55,318.40 195.50,318.40 192.45,318.40 189.40,318.40 186.35,318.40 183.30,318.40 180.25,318.40 177.20,318.40 174.15,318.40 171.10,318.40 168.05,318.40 165.00,318.40 161.95,318.40 158.90,318.40 155.85,318.40 152.80,318.40 149.75,318.40 146.70,318.40 143.65,318.40 140.60,318.40 137.55,318.40 137.55,316.25 113.15,333.45"/><polyline fill="none" stroke="#1a627d" stroke-width="3" points="198.55,199.72 198.55,178.65 241.25,178.65 363.25,241.00 354.10,241.00 401.10,228.52 250.40,228.10 165.00,238.85"/><polyline fill="none" stroke="#a2404a" stroke-width="3" points="165.00,284.00 210.75,284.00 262.60,178.65 198.55,178.65 198.55,228.10 210.75,318.40"/><circle cx="198.54999999999998" cy="199.72" r="4" fill="#1a627d"/><text x="151.54999999999998" y="214.72" font-size="10" fill="#1a627d">YT issue</text><circle cx="165" cy="284" r="4" fill="#1e5449"/><text x="137" y="300" font-size="10" fill="#1e5449">UNDER</text><circle cx="198.54999999999998" cy="178.65" r="4" fill="#a2404a"/><text x="130.54999999999998" y="169.65" font-size="10" fill="#a2404a">XT return</text><circle cx="363.25" cy="241" r="4" fill="#1a627d"/><text x="334.25" y="232" font-size="10" fill="#1a627d">Stage / Table</text><circle cx="210.75" cy="318.4" r="4" fill="#a2404a"/><text x="213.75" y="335.4" font-size="10" fill="#a2404a">Groundward turn</text>
+  <path d="M110,199.505 H220" stroke="#a18042" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="232" y="203" font-size="10">historical Slate Z=−1.035</text>
+  <text x="42" y="400" font-size="11">YT /00–01 → outward +Z · XT /61–62 → return −Z</text>
+  <text x="42" y="422" font-size="11">The whole sampled Ribbon stays inboard of surveyed /01.</text>
+  <text x="507" y="114" font-size="16" font-weight="700">Native Glass and FOUR · depth comparison</text>
+  <path d="M540 198 H834 M540 188 V215 M687 188 V215 M834 188 V215" stroke="#165a7c" stroke-width="2"/>
+  <text x="525" y="233" font-size="11">−4.5</text><text x="673" y="233" font-size="11">−2.5</text><text x="824" y="233" font-size="11">−.5</text>
+  <text x="588" y="184" font-size="12">TWO HERE</text><text x="714" y="184" font-size="12">TWO THERE</text>
+  <path d="M795 255 V286" stroke="#a2404a" stroke-width="3"/><text x="579" y="280" font-size="12">Finite Glass center Z=−1.0295</text>
+  <path d="M795 307 H834" stroke="#a2404a" stroke-width="2"/>
+  <text x="573" y="313" font-size="11">FAR Glass to FOUR face · .525 u</text>
+  <text x="507" y="371" font-size="12">Glass 1.60 × 1.30 × .009 u</text>
+  <text x="507" y="398" font-size="12">EIGHT enclosure and SIX framing retain separate bounds.</text>
+  <text x="507" y="422" font-size="11">World placement gives separate faces and no common mount.</text>
  </g>
 </svg>
