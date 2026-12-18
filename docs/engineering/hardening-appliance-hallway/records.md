@@ -375,3 +375,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Earline · Weighting, Ear/Cupping, OAG and Harmonic Resolutioning
 
 [Receiving Return](earline-weighting/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-weighting-receiving/return.json) · [Exact inspection interim](earline-weighting/interim.md) · [Independent Return](earline-weighting/README.md) · [Bounded verification](earline-weighting/verification.json) · [Exact Invariants Return](../../architecture/constitutional-invariants/rounds/earline-weighting-exact/return.json). Exact `a8dca2b6` replay preserved owner-local THREE/ONE/FOUR, centered SIX, both Footing courses, Cupping and signed Sounding comparison. The Human’s COB Weighting PRETEND correction governs. AT REST YELLOW.
+
+### Earline · Camera–Monitor Incidence, Sacral THREE through SEVENTH, and Reservationing
+
+[Receiving Return](earline-camera-monitor-incidence/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-camera-monitor-incidence-receiving/return.json). Human hand-delivered Section EIGHT after the Weighting replay. Existing Reservationing stands. The signed incidence derivation, elected extent and owner-local candidate qualification remain open. AT REST YELLOW.
