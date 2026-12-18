@@ -135,6 +135,14 @@ acquire = fn profile ->
   %{cards: next, term: material.term, token: material.token, turn: turn, a: a, b: b}
 end
 
+{:ok, unstarted} = Grounding.rooming_fashion(approaching.token, holding, "read", nil)
+%{"head" => first_zero, "tail" => second_zero} = unstarted["projectioning"]["reservedZeros"]
+"reserved" = first_zero["standing"]
+"reserved" = second_zero["standing"]
+true = first_zero["identity"] != second_zero["identity"]
+nil = second_zero["reference"]["actualPinning"]
+nil = unstarted["record"]["two"]
+
 {:ok, _} = author.(issuer, "A repeated A · same File")
 {:ok, _} = author.(approaching, "B distinct File B")
 one = acquire.(issuer)
@@ -182,8 +190,17 @@ offer =
 {:ok, %{guard: grant_guard, preview: preview}} = exchange.(issuer, "prepare", offer)
 {:ok, %{invitation: invitation}} = exchange.(issuer, "hail", Map.put(offer, "guard", grant_guard))
 
-{:ok, %{metadata: ^preview, visitor: %{chart: "B"}, order: ["light", "eye"]}} =
+{:ok, %{metadata: ^preview, visitor: %{chart: "B"}, order: ["light", "eye"]} = unsolicited} =
   exchange.(approaching, "metadata", %{"invitation" => invitation})
+
+nil = unsolicited.review
+
+{:error, _} =
+  exchange.(approaching, "respond", %{
+    "answer" => "receive-hailing",
+    "invitation" => invitation,
+    "guard" => unsolicited.guard
+  })
 
 nil = TheatreStanding.current_turn(cards.(approaching))
 
@@ -199,6 +216,18 @@ end
 
 {:ok, reply} = exchange.(p, "metadata", %{"invitation" => invitation})
 true = reply.includesSection
+%{review: %{standing: prepared_standing}, receipt: nil, hailingReceived: false} = reply
+%{readiness: %{turn: 0}, furnished: %{turn: 1, hailing: "awaiting election"}} = prepared_standing
+%{standing: "held", turn: nil, tail_pinning: nil} = prepared_standing.acquisition
+
+{:error, _} =
+  exchange.(p, "respond", %{
+    "answer" => "receive-hailing",
+    "invitation" => invitation,
+    "guard" => unsolicited.guard
+  })
+
+b_ready = cards.(p)
 
 if output = System.get_env("PSM_B_PREPARATION_EVIDENCE") do
   %{review: %{prepared_receiver: prepared}, receipt: nil, hailingReceived: false} = reply
@@ -245,6 +274,9 @@ if output = System.get_env("PSM_B_PREPARATION_EVIDENCE") do
       exact_preparation_reread: true,
       prior_turn: 0,
       elected_receipt: nil,
+      reserved_before_authorship: true,
+      no_receiver_refused: true,
+      stale_receiver_guard_refused: true,
       before_entry_controls: before_entry,
       before_entry_gap: gap
     })
@@ -258,6 +290,24 @@ end
     "guard" => reply.guard
   })
 
+%{readiness: readiness, furnished: %{hailing: "received"}, acquisition: acquisition} =
+  receipt.standing
+
+^readiness = prepared_standing.readiness
+^acquisition = prepared_standing.acquisition
+
+%{common_forward_light: false, through_selected_span: false, mounted_width: nil} =
+  receipt.finite_receiving
+
+true =
+  Enum.all?(
+    receipt.correspondence.shared_boundary ++ receipt.correspondence.offered_endpoints,
+    &(&1.forward_residual < 1.0e-9 and &1.reverse_residual < 1.0e-9)
+  )
+
+8 = length(receipt.correspondence.offered_endpoints)
+true = Enum.any?(receipt.correspondence.offered_endpoints, &(&1.issuing != &1.receiving))
+
 {:ok, %{receipt: ^receipt}} = exchange.(p, "metadata", %{"invitation" => invitation})
 
 {:error, _} =
@@ -270,6 +320,7 @@ end
 {:ok, %{receipts: []}} = Grounding.situation_pathway(p.token, holding, expected.(p), "read", %{})
 
 b_before = cards.(p)
+^b_ready = b_before
 
 # Optional inspection of this exact pair while the original grant is current.
 verify_cr135 =

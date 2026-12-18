@@ -225,6 +225,9 @@ try {
       assert.ok((await a.send({action:"outcome",outgoing:ref,holding:"other"})).refusal)
       await b.field("invitation").fill(invitation)
       await b.act("metadata",/Private Regard/)
+      assert.match(await b.field("choice").textContent(),
+        /Traversaling Furnishing · independent prepared TWO · Hailing awaiting election/)
+      assert.match(await b.field("choice").textContent(),/B material acquisition and Tail PINNING held/)
       await b.act("receive-hailing",/Receipt of Hailing/)
       assert.equal(await check("unreturned",true),ref)
       if(last) await writeFile(retained,JSON.stringify({invitation,ref}),{mode:0o600})
@@ -254,6 +257,18 @@ try {
     assert.match(panel,/No acquired Tail/)
     assert.ok(distance(across(issuing.acquired_tail),receipt.issuing_tail_in_b)<1e-9)
     assert.equal(receiving.acquired_tail,null)
+    assert.equal(receipt.standing.readiness.turn,0)
+    assert.equal(receipt.standing.readiness.office,"Traversaling Furnishing")
+    assert.deepEqual(receipt.standing.furnished,{office:"Furnishing Traversaling",turn:1,hailing:"received"})
+    assert.deepEqual(receipt.standing.acquisition,{standing:"held",turn:null,tail_pinning:null})
+    assert.equal(receipt.finite_receiving.common_forward_light,false)
+    assert.equal(receipt.finite_receiving.through_selected_span,false)
+    assert.equal(receipt.finite_receiving.mounted_width,null)
+    assert.match(panel,/B material acquisition and Tail PINNING held/)
+    const {shared_boundary:boundary,offered_endpoints:endpoints}=receipt.correspondence
+    assert.equal(endpoints.length,8)
+    assert.ok([...boundary,...endpoints].every(p=>p.forward_residual<1e-9 && p.reverse_residual<1e-9))
+    assert.ok(endpoints.some(p=>distance(p.issuing,p.receiving)>1e-9))
     assert.ok(distance(receipt.issuing_tail_in_b,receiving.seams.groundward)>1)
     for(const {seams} of [issuing,receiving]) {
       const {eye, light}=seams.readings
@@ -302,6 +317,7 @@ try {
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
+      standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
       order:receipt.optical_course, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,
       perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,

@@ -318,6 +318,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       frame: b.frame,
       elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
       prepared_receiver: r[:prepared_receiver],
+      standing: standing(r, "awaiting election"),
       signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
     }
   end
@@ -360,8 +361,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       issuing = presentation(a, pairs, r.purchase)
       receiving = presentation(b, converted, r.purchase)
       optics = ReciprocalOptics.interface(issuing.seams, receiving.seams)
+      receiving_gap = depth_gap(receiving.traces, a.section.bounds)
 
       reading = %{
+        standing: standing(r, "received"),
+        correspondence: %{
+          shared_boundary: reciprocal_coordinates(r.purchase.boundary, a.plane, b.plane),
+          offered_endpoints:
+            reciprocal_coordinates(a.section.near ++ a.section.far, a.plane, b.plane)
+        },
+        finite_receiving: %{
+          common_forward_light: optics && optics.same_forward_address,
+          through_selected_span:
+            length(receiving.traces) == 4 and
+              Enum.all?(receiving.traces, &(&1.position == "through")),
+          gap: receiving_gap,
+          mounted_width: nil
+        },
         registration: r.id,
         particular: r.particular,
         bounds: a.section.bounds,
@@ -375,7 +391,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         issuing_tail_in_b: if(a[:tail], do: CardRelationings.point(a.tail, "B")),
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
-        receiving_gap: depth_gap(receiving.traces, a.section.bounds),
+        receiving_gap: receiving_gap,
         receiving_native: b.seventh,
         frame_comparison: CommonPittoning.compare(issuing.incidence, receiving.incidence),
         issuing_in_b: cut(a, r.purchase, "B"),
@@ -391,6 +407,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         reading
       end
     end
+  end
+
+  defp standing(r, hailing) do
+    %{
+      readiness: %{
+        office: "Traversaling Furnishing",
+        turn: r.receiving.turn,
+        receiver: "independent prepared TWO",
+        reseating: if(r[:reseating], do: "elected for Regarding", else: "unelected")
+      },
+      furnished: %{
+        office: "Furnishing Traversaling",
+        turn: r.issuing.turn,
+        hailing: hailing
+      },
+      acquisition: %{standing: "held", turn: nil, tail_pinning: nil}
+    }
+  end
+
+  # Read the same registered points in each owner's own receiver basis.
+  # The receiving representation does not move the issuing points.
+  defp reciprocal_coordinates(points, issuing, receiving) do
+    Enum.map(points, fn point ->
+      left = CardThreshold.chart(point, issuing["center"], issuing["basis"])
+      right = CardThreshold.chart(point, receiving["center"], receiving["basis"])
+
+      from_left = CardThreshold.resolve(left, issuing["center"], issuing["basis"])
+      from_right = CardThreshold.resolve(right, receiving["center"], receiving["basis"])
+
+      %{
+        issuing: left,
+        receiving: right,
+        forward_residual:
+          norm(
+            sub(CardThreshold.chart(from_left, receiving["center"], receiving["basis"]), right)
+          ),
+        reverse_residual:
+          norm(sub(CardThreshold.chart(from_right, issuing["center"], issuing["basis"]), left))
+      }
+    end)
   end
 
   # Report a separation only when every finite hit lies strictly on the

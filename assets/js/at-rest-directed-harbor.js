@@ -80,6 +80,17 @@ export function receiptLines(r) {
     ...(r.optical_course ? [r.optical_course.order.join(" → ")+
       (r.optical_course.same_forward_address ? " · common forward Light address." :
         " · no common forward Light address.")] : []),
+    ...(r.standing ? [
+      r.standing.furnished.office + " · Hailing " + r.standing.furnished.hailing,
+      r.standing.readiness.office + " · " + r.standing.readiness.receiver +
+        " · RE-SEATING " + r.standing.readiness.reseating,
+      "B material acquisition and Tail PINNING " + r.standing.acquisition.standing
+    ] : []),
+    ...(r.finite_receiving ? [
+      (r.finite_receiving.through_selected_span ? "The comparison reaches the selected span." :
+        "The comparison does not pass through the selected span.") +
+        (r.finite_receiving.mounted_width == null ? " Mounted WIDTH held." : "")
+    ] : []),
     ...rows("A · issued",r.issuing,r.issuing_gap),
     incidence("A · retained",r.issuing.incidence),
     incidence("Same A in chart B",r.issuing_in_b),
@@ -310,6 +321,9 @@ export class DirectedHarbor {
           part("choice").textContent="Receipt of Hailing · use my saved TWO at TURN "+b.turn+
             " · "+b.pocket+" · address "+b.address.join(", ")+" · prepared SEVENTH "+b.phase.prepared+
             " · revision "+b.term+". Record this one receipt and compare the finite sections. No return Hailing, material receipt or rights transfer."
+          if (b.standing) part("choice").textContent += " " + b.standing.readiness.office +
+            " · " + b.standing.readiness.receiver + " · Hailing " + b.standing.furnished.hailing +
+            ". B material acquisition and Tail PINNING " + b.standing.acquisition.standing + "."
           control("receive-hailing").hidden=false
         } else if (!preview && reply.includesSection) {
           part("choice").textContent="Receipt unavailable. Recover the current authored and saved TWO at TURN 0 on the same signed Pocketing and address."
