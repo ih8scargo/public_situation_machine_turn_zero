@@ -474,3 +474,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [Earline · Standing-Down Handoff · December 18, 2026](earline-standing-down-2026-12-18.md)
 - [Earline · Sounding Bar FROM HERE · Recommissioning Receiving Return](earline-recommissioning-2026-12-18-receiving.md)
+- [Earline · RE-ANNEALING · Independent Interim Return](earline-re-annealing-source-sounding.md)
