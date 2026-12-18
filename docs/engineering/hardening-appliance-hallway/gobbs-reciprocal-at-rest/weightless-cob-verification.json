@@ -1,0 +1,603 @@
+{
+  "authority": {
+    "commit": "9167ef1ce25a39946f0dee5ae2b884a34f10b1b3",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-weightless-cob-pretend-weighting-two-puffings-reciprocal-projectioning-2026-12-17.md",
+    "section": "FIVE — Conjoint Engineering laboring",
+    "sha256": "e1a3734fef5e1a5a5b6ad53704b12a314748642020689f3c4ec3164ecb3de17f"
+  },
+  "candidate": "6c2b6a11f74138dbf0ce066cc25b078969bc31a7",
+  "local": {
+    "compilationWithWarningsAsErrors": "passed",
+    "formatter": "passed",
+    "mix": {
+      "tests": 695,
+      "failures": 0,
+      "skipped": 1
+    },
+    "focused": {
+      "tests": 15,
+      "failures": 0
+    },
+    "javascript": {
+      "tests": 305,
+      "failures": 0
+    },
+    "invariantGate": "passed",
+    "hallwayEntry": "passed"
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "synthetic": true,
+    "sameMaterial": {
+      "check": "test/browser/cr089.mjs",
+      "readings": [
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "input": "touch",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "input": "touch",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "input": "keyboard",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "input": "keyboard",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/02",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "A",
+          "crossed": true,
+          "turn": 2,
+          "separation": 1.728035085019827,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                2.220446049250313e-16,
+                4.440892098500626e-16
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": null,
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "B",
+          "crossed": true,
+          "turn": 2,
+          "separation": 1.728035085019827,
+          "nearest": 1.8984706022024114,
+          "comparativeNeedleHalves": [
+            0.10653637876331253,
+            0.1270088579588054,
+            0.13621886254258883
+          ],
+          "phases": {
+            "second_xt": {
+              "address": [
+                0,
+                0
+              ],
+              "relation": "TOWARD ROOMING FROM HERE",
+              "occasion": 3,
+              "pocket": "rooming:pretend/01/pocketing/01",
+              "door": "ROOMING/01",
+              "fitted_footprint": null,
+              "confirmed_occasion": 4
+            },
+            "first_puffing": {
+              "relation": "FROM WITHIN",
+              "occasion": 1,
+              "fitted_footprint": null
+            }
+          },
+          "preparedStock": [
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            },
+            {
+              "cushionParameter": -0.05833333333333331,
+              "panParameter": -0.0883333333333333,
+              "inverse": [
+                6.661338147750939e-16,
+                0
+              ],
+              "interval": null
+            }
+          ],
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304e-16,
+          "gauge": null,
+          "returned": true
+        }
+      ]
+    },
+    "bar": {
+      "check": "Scoped browser replay of native Holding, signed Stringing, named Return and ordinary ON-ON controls",
+      "readings": [
+        {
+          "width": 1280,
+          "height": 920,
+          "touch": false,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "touch": true,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "touch": true,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        }
+      ]
+    }
+  },
+  "pending": {
+    "firstPuffingFootprint": null,
+    "secondXtFootprint": null,
+    "finiteNeedleCollarContact": null,
+    "oagStationArrival": null,
+    "oagStringingChainingReReference": null,
+    "signedCageToSelectedProjectioningWidth": null,
+    "independentBForwardReverseFit": null
+  },
+  "protectedScope": {
+    "candidate": "Local constitutional conformity through Eighteenth",
+    "priorHostedBrowserPostflight": "7a2991ba8dd3f6af9246e88a83112a22865a2266"
+  }
+}

@@ -462,3 +462,7 @@ The Weighting/Cupping closeout and individual delivery of the successor THREE-PA
 ### Gobbs · Reciprocal AT REST Cushion and Collar
 
 The owner-local /02 read traces both signed SECOND XT Collar lines against the two prepared Cushion stock boundaries. Both finite segments refuse and exact reciprocal Regard returns. The Human-delivered Central Needle addendum carries the signed comparative HALFs and the traced Gauge tick. The two corresponding same-phase Cushion footprints, loaded section and OAG-to-PIVOTING transform remain held. [Interim Return](gobbs-reciprocal-at-rest/return.md) · [Connected evidence](gobbs-reciprocal-at-rest/verification.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-cushion-collar-native/return.json)
+
+### Gobbs · Weightless COB and Successive Cushions
+
+The ordinary Bar reads PRETEND Weighting and the signed same-material SEAT distinguishes FIRST PUFFING FROM WITHIN from SECOND XT TOWARD ROOMING FROM HERE. Both finite footprints, the Needle–Collar contact, the OAG RE-REFERENCE and the elected reciprocal Projectioning fits remain held. AT REST YELLOW. [Return](gobbs-reciprocal-at-rest/weightless-cob-return.md) · [Verification](gobbs-reciprocal-at-rest/weightless-cob-verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-pretend-weighting-successive-cushions/return.json)
