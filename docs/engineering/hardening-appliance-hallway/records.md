@@ -453,3 +453,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · ROUNDABOUT Gallery and OAG FOR Human Interpretationing Receiving](earline-cob-roundabout/rotating-gallery-receiving.md)
 
 - [Earline · ROUNDABOUT Gallery and OAG FOR Human Interpretationing · Independent Interim](earline-cob-roundabout/rotating-gallery-independent.md)
+
+- [Earline · ROUNDABOUT Gallery · Independent readback on the verified E₃ seal](earline-cob-roundabout/rotating-gallery-e3-seal.md)
