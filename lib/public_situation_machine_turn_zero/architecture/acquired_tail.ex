@@ -127,6 +127,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
         time: %{
           turn: t["index"],
           ordered_revisions: get_in(r, ["authoredMarks", "termOrder", "count"]),
+          operator_clock: %{
+            occurrence: %{
+              turn: current.turn,
+              term: r["revision"],
+              road: r["road"]["registration"]
+            },
+            cob: %{turns: 1, office: "RE-ZIPPERING and qualified Return"},
+            human: [
+              %{office: "PIVOTING FOR Regarding", optional: true},
+              %{office: "STAGING FOR STANDING", optional: true}
+            ],
+            standing: "held",
+            pending: "Signed Needle relinquishment and COB completion with qualified Return"
+          },
           human_aperture: %{take_up: nil, relinquish: nil},
           cob: %{
             re_zippering: nil,
@@ -258,7 +272,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
 
   def describe(nil), do: "No verified Tail link for this occurrence."
 
-  def describe(%{current: current, previous: previous}) do
+  def describe(%{current: current, previous: previous, time: %{operator_clock: clock}}) do
     prefix =
       if previous do
         "TURN #{previous.turn} Tail = PINNING and purchase FROM [#{point(previous.tail)}]. #{previous.extent} → #{current.extent} CUBICAL."
@@ -272,7 +286,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
         _ -> "reliable HERE [#{point(current.here)}]"
       end
 
-    prefix <> " Road starts at #{departure} · developed #{decimal(current.length)}."
+    prefix <>
+      " Road starts at #{departure} · developed #{decimal(current.length)}. " <>
+      "Operator Clock · COB ONE, Human TWO by choice · #{clock.pending} #{clock.standing}."
   end
 
   defp point(p), do: Enum.map_join(p, ", ", &decimal/1)

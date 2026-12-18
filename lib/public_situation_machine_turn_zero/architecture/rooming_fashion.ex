@@ -124,6 +124,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
       "head" => %{
         "identity" => key([frame["reservationScope"], "interim-head-zero"]),
         "office" => "FIRST ZERO · Interim Head of String",
+        "arc" => %{"office" => "Reference Arc", "circle" => "XT", "fittedLocality" => nil},
         "standing" => if(replacement, do: "authored Head adopted", else: "reserved"),
         "scope" => scope,
         "reference" =>
@@ -137,6 +138,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
       "tail" => %{
         "identity" => key([frame["reservationScope"], "interim-tail-zero"]),
         "office" => "SECOND ZERO · Interim Tail of String PINNING",
+        "arc" => %{
+          "office" => "Traversaling Arc",
+          "circle" => "right-hand YT",
+          "fittedLocality" => nil
+        },
         "standing" => "reserved",
         "scope" => scope,
         "reference" =>

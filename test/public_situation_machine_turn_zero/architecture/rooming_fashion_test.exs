@@ -39,6 +39,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert zeros["head"]["replacement"] == nil
     assert zeros["tail"]["standing"] == "reserved"
     assert zeros["tail"]["reference"]["actualPinning"] == nil
+
+    assert zeros["head"]["arc"] == %{
+             "office" => "Reference Arc",
+             "circle" => "XT",
+             "fittedLocality" => nil
+           }
+
+    assert zeros["tail"]["arc"] == %{
+             "office" => "Traversaling Arc",
+             "circle" => "right-hand YT",
+             "fittedLocality" => nil
+           }
+
     refute zeros["head"]["identity"] == zeros["tail"]["identity"]
     assert zeros["head"]["scope"]["identity"] == empty["frame"]["identity"]
     assert zeros["tail"]["scope"] == zeros["head"]["scope"]

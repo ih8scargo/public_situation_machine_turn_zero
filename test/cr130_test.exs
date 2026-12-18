@@ -125,6 +125,20 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
     assert a.same_path and not a.same_registration
     assert a.time.cob == %{standing: "held", re_zippering: nil}
     assert a.time.human_aperture == %{take_up: nil, relinquish: nil}
+    assert a.time.operator_clock == b.time.operator_clock
+    assert a.time.operator_clock.occurrence.turn == 2
+
+    assert a.time.operator_clock.occurrence.term ==
+             TheatreStanding.current_turn(cards)["reciprocalSuccession"]["revision"]
+
+    assert a.time.operator_clock.cob == %{turns: 1, office: "RE-ZIPPERING and qualified Return"}
+
+    assert a.time.operator_clock.human == [
+             %{office: "PIVOTING FOR Regarding", optional: true},
+             %{office: "STAGING FOR STANDING", optional: true}
+           ]
+
+    assert a.time.operator_clock.standing == "held"
     assert a == AcquiredTail.read(Jason.decode!(Jason.encode!(cards)), "A")
     assert a == AcquiredTail.read(command.(cards, "regard", %{"delta" => 24}), "A")
     refute AcquiredTail.read(cards, "foreign")

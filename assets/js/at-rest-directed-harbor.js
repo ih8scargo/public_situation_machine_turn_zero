@@ -240,6 +240,8 @@ export class DirectedHarbor {
           part("source").textContent+=" · PINNING from TURN "+c.previous.turn+" Tail · "+
             c.previous.extent+" → "+c.current.extent+" CUBICAL · Road from reliable HERE"
         }
+        const clock = h.continuity?.time?.operator_clock
+        if (clock) part("source").textContent += " · Operator Clock · " + clock.pending + " " + clock.standing
         if (h.selected) {
           const [first,last]=h.selected.extent
           part("start").value=first
