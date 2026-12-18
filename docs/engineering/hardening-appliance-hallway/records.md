@@ -390,4 +390,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Workshop-first Recovery and AT REST NIL closure
 
-[Receiving Return](earline-workshop-first/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-workshop-first-receiving/return.json). Received the lawful RE-STEP Needle correction and intentionally open PRETEND effort election. Independent replay will distinguish recovered registration, purposefully absent events and held required fit on the exact operative source.
+[Receiving Return](earline-workshop-first/receiving.md) · [Independent baseline Return](earline-workshop-first/baseline.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-workshop-first-receiving/return.json). Received the lawful RE-STEP Needle correction and intentionally open PRETEND effort election. Independent replay will distinguish recovered registration, purposefully absent events and held required fit on the exact operative source.
