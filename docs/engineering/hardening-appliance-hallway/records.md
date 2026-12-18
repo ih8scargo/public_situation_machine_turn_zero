@@ -518,3 +518,7 @@ The ordinary reads carry the canonical first and other Archways, one signed near
 ### Gobbs · COB ROUNDABOUT and TWO Arcs Receiving
 
 The individually delivered PRINT carries the exact Reciprocal Archways executable and Bill’s executive-control registration. Historical Tail PRETEND and Sail Cloth, same-occurrence COB Return and PINNING, and both reciprocal Arc offices enter continuing custody. [Receiving Return](gobbs-cob-roundabout/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cob-roundabout-receiving/return.json)
+
+### Gobbs · COB ROUNDABOUT and reciprocal Arc Interim Return
+
+The authenticated ordinary ROUNDABOUT read carries the filed Return, computational Tail PINNING and measured zero-extent closing refusal. A separate staged TURN 3 files the signed Bar and relinquishes the Needle. Both Arc source pairs invert within their own owner-local reservations. The original Sail Cloth purchases and the reciprocal NINTH Screen retain their distinct geometry. COB ONE and the mounted fitments remain held. [Interim Return](gobbs-cob-roundabout/README.md) · [Verification](gobbs-cob-roundabout/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cob-roundabout/return.json)
