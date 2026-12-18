@@ -489,3 +489,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Downstream support and receiver-side contact under load · Independent Return](earline-downstream-support-under-load.md)
 - [Earline · FOUR Glass CUBICAL and ROUNDABOUT PRETENDING · Independent Return](earline-four-glass-cubical-roundabout.md)
 - [Earline · Visiting NINTH, reciprocal Glass Pair and common forward Light · Independent Return](earline-visiting-ninth-glass-forward-light.md)
+- [Earline · COB UPSTANDING, SIXTEEN and Invitationing · Independent Return](earline-cob-upstanding-sixteen-invitationing.md)
