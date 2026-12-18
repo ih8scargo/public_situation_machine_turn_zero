@@ -1706,6 +1706,50 @@
     "sameOccurrenceLanterning": 2,
     "unchanged": true
   },
+  "connectedHorn": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "exactReturn": true,
+      "sameScopeRefusals": [
+        "The same Letter refuses a duplicate roll.",
+        "The Horn refuses the wrong receiving locality.",
+        "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+        "Recover the current signed steering-column scope and View A."
+      ],
+      "earlyOwnRequestRefused": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactReturn": true,
+      "sameScopeRefusals": [
+        "The same Letter refuses a duplicate roll.",
+        "The Horn refuses the wrong receiving locality.",
+        "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+        "Recover the current signed steering-column scope and View A."
+      ],
+      "earlyOwnRequestRefused": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactReturn": true,
+      "sameScopeRefusals": [
+        "The same Letter refuses a duplicate roll.",
+        "The Horn refuses the wrong receiving locality.",
+        "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+        "Recover the current signed steering-column scope and View A."
+      ],
+      "earlyOwnRequestRefused": true
+    }
+  ],
   "signedFromAndTowardWithExactReturn": [
     "touch",
     "keyboard"
@@ -1761,6 +1805,39 @@
       "independent_progress_requires_b_election": true,
       "private_contents_excluded": true,
       "independent_sources_and_receivers_unchanged": true
+    }
+  },
+  "fullMix": {
+    "tests": 694,
+    "failures": 0,
+    "skipped": 1
+  },
+  "closeout": {
+    "nativeSeal": "42c8ca9adcaac54850cfe68ce711cd68959fa89c",
+    "focusedNativeTests": 13,
+    "historicPocketingTests": 2,
+    "inheritedPostflight": "passed through Eighteenth",
+    "hostedRangeVerification": {
+      "nativeSeal": "42c8ca9adcaac54850cfe68ce711cd68959fa89c",
+      "workflowRun": 50196247553,
+      "jobId": 154805898465,
+      "jobName": "Mandatory Engineering Invariants readback",
+      "jobUrl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50196247553/job/154805898465",
+      "conclusion": "success"
+    },
+    "lastLiveStandingReadback": "d85688629f113367c0c6c4bd394ffaa54c7b57bd",
+    "nextCommissionStanding": "Held pending individual Human hand-delivery.",
+    "pointerContinuity": {
+      "sameApplicationAsExecutable": true,
+      "served": "42c8ca9adcaac54850cfe68ce711cd68959fa89c",
+      "threeHumanReadings": true,
+      "independentToward": true,
+      "exactReturn": true
+    },
+    "recursiveReplay": {
+      "served": "4785f99605aaa98b76fa62c2a73487342878d9d9",
+      "mode": "inherited JANUSITE",
+      "passedOnRetry": true
     }
   }
 }

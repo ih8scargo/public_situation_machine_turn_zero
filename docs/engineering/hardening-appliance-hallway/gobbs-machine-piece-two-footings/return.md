@@ -37,3 +37,7 @@ The fitted common opening, axle FT/TF, functional HALF/WEDGE and Stitch, disk th
 [earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7825802985
 [prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d1ae0fba5d4d792ead4805cb30a04280b4ff40f4/docs/engineering/hardening-appliance-hallway/gobbs-fitted-assembly-closureing/closeout.md
 [standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6fc9ceab8fa952a5191a2012fea0730da8f59e0/docs/engineering/hardening-appliance-hallway/current-standing.md
+
+## Verification closeout
+
+A fresh inherited postflight passed through Eighteenth. The exact native suite recorded 694 tests, zero failures and 1 skip. 13 focused native cases and both historical parent/neighbour replays passed. The exact executable passed all twelve prepared carrier comparisons and the connected Horn witness. The authenticated Horn request carried the two same-occurrence Lanterning Bugs and received the original particular-Pocketing refusal with source, TURN and release unchanged. The ordinary synthetic Teacher–Student replay retained independently authored material, deferred Evaluationing and the private 39/20. [Signed verification ledger](verification.json) · [Hosted Invariants check](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50196247553/job/154805898465)
