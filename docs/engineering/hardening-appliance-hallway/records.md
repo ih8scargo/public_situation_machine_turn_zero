@@ -366,4 +366,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Machine Piece, two Footings and approaching Landinging
 
-[Receiving Return](earline-machine-piece-two-footings/receiving.md) · [Interim Return](earline-machine-piece-two-footings/interim.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json)
+[Receiving Return](earline-machine-piece-two-footings/receiving.md) · [Interim Return](earline-machine-piece-two-footings/interim.md) · [Independent Return](earline-machine-piece-two-footings/README.md) · [Verification](earline-machine-piece-two-footings/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-machine-piece-two-footings/entry.json)
