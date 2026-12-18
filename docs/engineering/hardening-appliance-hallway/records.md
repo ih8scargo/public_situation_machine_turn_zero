@@ -650,3 +650,7 @@ The first native Reading distinguishes working and reliable center references, c
 ### Gobbs · Elected Gallery Opening and reciprocal RE-SOUNDING
 
 The surveyed face-centered comparison reproduces both prepared Pocketing centers for all eight signed Door frames, with exact inverse to source precision. Every surveyed ROOMING Floor still refuses projected containment. The reciprocal source and native guards carry, and selected receiving support and connected receipt remain due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-gallery-opening/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-gallery-opening-first-reading/return.json)
+
+### Gobbs · Outside the surveyed ROOMING Floor FOR PRETENDING
+
+The corrective Human appointment identifies the measured noncontainment as favorable for PRETEND. Both native /01 center prospects, READYING-MENTING and exact reciprocal Return passed. Finite address and wrong-Door refusals carry, and material receiving retains its separate lock, support, authority and receipt qualification. **AT REST YELLOW. Human Furnishing suspended.** [Corrective Return](gobbs-pretend-outside-floor/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-pretend-outside-floor-first-reading/return.json)
