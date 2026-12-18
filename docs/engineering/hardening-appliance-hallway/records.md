@@ -457,3 +457,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · ROUNDABOUT Gallery · Independent readback on the verified E₃ seal](earline-cob-roundabout/rotating-gallery-e3-seal.md)
 
 - [Earline · Final SEAMs of the Machine AT REST · Receiving](earline-cob-roundabout/final-seams-receiving.md)
+
+- [Earline · Final SEAMs of the Machine AT REST · Independent Interim](earline-cob-roundabout/final-seams-independent.md)
