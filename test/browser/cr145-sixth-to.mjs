@@ -77,8 +77,14 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const {sixth: A, conjoint: conjointA, inscriptions: inscriptionsA} = await read()
     const historic = ["stable_wobble","wobble_wobble","directional_escalation","repair_rebalancing","regulated_wobble"]
     assert.deepEqual(conjointA.weather_shapes.map(shape => shape.id),historic)
+    assert.deepEqual(conjointA.weather_shapes.map(shape => shape.label),[
+      "Stable Wobble-Wobbling", "Free Wobble-Wobbling", "Directionally Escalationing Excursioning",
+      "Repairing-Rebalancing through Recursioning Directioning-able Escalationing Excursioning",
+      "Regulationing Wobble-Wobbling"
+    ])
     conjointA.weather_shapes.forEach((shape,i) => {
       assert.match(shape.source,new RegExp("situation_families[.]csv#L" + (i + 2) + "$"))
+      assert.match(shape.display_source,/situation_shape_display[.]ex#L/)
       assert.equal(Object.hasOwn(shape,"current"),false)
     })
     const weather = panel.getByText("Historical Weather Shapes",{exact:true}).locator("..")

@@ -385,7 +385,7 @@ export class AtRestDocenting {
             "Appointed /02 Gauge · awaits the matching retained receipt.",
           out?.out.within_native_one && out.up.parallel &&
             `CR-046 · OUT crosses both midpoint planes at ${coordinate(out.out.a)} with opposite signed incidence. Table UP is parallel and offset. Bump-to-hand Fitmenting YELLOW.`,
-          `PENDING UN-BUTTONING · ${reading.readiness.pending_unbuttoning}.`,
+          `PENDING UN-BUTTONING · ${reading.readiness.pending_unbuttoning}`,
           `Internal RE-SOUNDING ${reading.internal_resounding}.`
         ].filter(Boolean).join(" · ")
       }

@@ -1353,7 +1353,7 @@ export class AtRestConjoint {
         const row = document.createElement("li")
         row.dataset.weatherShape = shape.id
         const source = document.createElement("a")
-        source.href = shape.source
+        source.href = shape.display_source
         source.textContent = shape.label
         row.append(source, " · ", shape.context)
         sources.append(row)

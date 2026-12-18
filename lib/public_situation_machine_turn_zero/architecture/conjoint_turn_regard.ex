@@ -20,13 +20,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
 
   @gauges Enum.map(~w(FOUR SIX EIGHT), &CubicalConstruction.gauge/1)
   @weather_source "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/priv/geometry/situation_families.csv"
+  @weather_display_source "https://github.com/ih8scargo/esm-situation-monitor/blob/290a196eb4d859ec8d5707d6b8cc80d26c575ec3/lib/portal_esm/situational_staging/situation_shape_display.ex"
   @weather_shapes [
-    {"stable_wobble", "Stable Wobble", 2, "Diagnostic baseline with light movement"},
-    {"wobble_wobble", "Wobble-Wobble", 3, "Alternating movement brought into regard"},
-    {"directional_escalation", "Directional Escalation", 4,
+    {"stable_wobble", "Stable Wobble-Wobbling", 2, "#L10",
+     "Diagnostic baseline with light movement"},
+    {"wobble_wobble", "Free Wobble-Wobbling", 3, "#L12",
+     "Alternating movement brought into regard"},
+    {"directional_escalation", "Directionally Escalationing Excursioning", 4, "#L11",
      "One side increasingly outweighs the other"},
-    {"repair_rebalancing", "Repair Rebalancing", 5, "Corrective support or adjustment"},
-    {"regulated_wobble", "Regulated Wobble", 6,
+    {"repair_rebalancing",
+     "Repairing-Rebalancing through Recursioning Directioning-able Escalationing Excursioning", 5,
+     "#L13-L14", "Corrective support or adjustment"},
+    {"regulated_wobble", "Regulationing Wobble-Wobbling", 6, "#L15",
      "Balanced XT and YT sustain output in the historical register"}
   ]
 
@@ -59,8 +64,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
   end
 
   defp weather_shapes do
-    Enum.map(@weather_shapes, fn {id, label, line, context} ->
-      %{id: id, label: label, source: @weather_source <> "#L#{line}", context: context}
+    Enum.map(@weather_shapes, fn {id, label, line, display_lines, context} ->
+      %{
+        id: id,
+        label: label,
+        source: @weather_source <> "#L#{line}",
+        display_source: @weather_display_source <> display_lines,
+        context: context
+      }
     end)
   end
 
