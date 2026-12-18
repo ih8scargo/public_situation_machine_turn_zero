@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="2770pt" viewBox="0 0 950.4 2770" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="3658pt" viewBox="0 0 950.4 3658" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -3121,4 +3121,122 @@ L 689.370728 969.743158
 <text x="51" y="2651" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#183b37" font-weight="normal">Sweeps close at −360°. /01 has two native prepared Pocketings with signed footprints; /02–08 lack native addresses.</text>
 <text x="51" y="2677" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#183b37" font-weight="normal">Table placement resolves on its elected floor. Rotating the /01 Table leaves 1.423570597 u error at Door /04.</text>
 <text x="51" y="2700" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#183b37" font-weight="normal">The same plane comparison fixes the Seat axis. Mount, occupied transfer and acquired Tail retain separate evidence.</text>
+
+<g id="final-seams" transform="translate(0 2770)" font-family="DejaVu Sans, sans-serif">
+<title>Final AT REST seams and the appointed Human Regarding carrier</title>
+<rect x="0" y="0" width="950.4" height="888" rx="0" fill="#f6f9fc" stroke="#f6f9fc"/>
+<text x="36" y="42" fill="#172944" font-size="27" font-weight="700">Final seams at rest</text>
+<text x="37" y="67" fill="#435c71" font-size="13" font-weight="400">JANUSITE Atlas · Bill Green XXIII · Human PIVOTING carries Regarding toward one elected Door</text>
+<rect x="34" y="87" width="432" height="353" rx="12" fill="#ffffff" stroke="#d9e3eb"/>
+<rect x="484" y="87" width="432" height="353" rx="12" fill="#ffffff" stroke="#d9e3eb"/>
+<text x="52" y="116" fill="#172944" font-size="16" font-weight="700">Gallery plan · one surveyed Seat axis</text>
+<text x="52" y="137" fill="#435c71" font-size="11" font-weight="400">A chart X/Z, looking down +Y · signed native bearings</text>
+<circle cx="246" cy="278" r="111" fill="none" stroke="#e0e8ee" stroke-dasharray="3 4"/>
+<path d="M 246 278 L 331.9092602115686 207.71060528144386" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 331.9092602115686 207.71060528144386 L 325.0296 209.0033" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 331.9092602115686 207.71060528144386 L 329.2799 214.198" stroke="#13736d" stroke-width="1.8" fill="none" />
+<circle cx="288.9546301057843" cy="242.85530264072193" r="2.2" fill="#13736d"/>
+<path d="M 322.411 196.101 L 341.408 219.32" stroke="#13736d" stroke-width="3" fill="none" />
+<text x="337.84" y="199.312" fill="#13736d" font-size="9.1" font-weight="600">01 +50.71°</text>
+<path d="M 246 278 L 281.101282027869 172.69615391639297" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="263.5506410139345" cy="225.3480769581965" r="2.2" fill="#205b83"/>
+<path d="M 266.871 167.953 L 295.332 177.44" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="278.793" y="158.62" fill="#205b83" font-size="9.1" font-weight="600">02 +18.43°</text>
+<path d="M 246 278 L 192.09363463917185 180.96854235050932" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="219.04681731958593" cy="229.48427117525466" r="2.2" fill="#205b83"/>
+<path d="M 178.981 188.253 L 205.206 173.684" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="117.352" y="168.234" fill="#205b83" font-size="9.1" font-weight="600">03 -29.05°</text>
+<path d="M 246 278 L 137.15554499830785 256.23110899966156" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="191.57777249915392" cy="267.1155544998308" r="2.2" fill="#205b83"/>
+<path d="M 134.214 270.94 L 140.097 241.522" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="53.505" y="255.701" fill="#205b83" font-size="9.1" font-weight="600">04 -78.69°</text>
+<path d="M 246 278 L 181.4825604971803 368.3244153039476" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="213.74128024859016" cy="323.1622076519738" r="2.2" fill="#205b83"/>
+<path d="M 193.689 377.043 L 169.277 359.606" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="105.02" y="385.972" fill="#205b83" font-size="9.1" font-weight="600">05 -144.46°</text>
+<path d="M 246 278 L 289.72504214228763 380.0250983320044" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="267.8625210711438" cy="329.0125491660022" r="2.2" fill="#205b83"/>
+<path d="M 303.512 374.116 L 275.938 385.934" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="288.816" y="399.57" fill="#205b83" font-size="9.1" font-weight="600">06 +156.80°</text>
+<path d="M 246 278 L 339.6464251382639 337.5931796334407" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="292.82321256913195" cy="307.7965898167203" r="2.2" fill="#205b83"/>
+<path d="M 347.7 324.938 L 331.593 350.248" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="346.832" y="350.257" fill="#205b83" font-size="9.1" font-weight="600">07 +122.47°</text>
+<path d="M 246 278 L 356.5441459179151 267.95053218928047" stroke="#d4e1ec" stroke-width="0.9" fill="none" />
+<circle cx="301.27207295895755" cy="272.97526609464023" r="2.2" fill="#205b83"/>
+<path d="M 355.186 253.012 L 357.902 282.889" stroke="#205b83" stroke-width="3" fill="none" />
+<text x="366.47" y="269.321" fill="#205b83" font-size="9.1" font-weight="600">08 +84.81°</text>
+<circle cx="246" cy="278" r="5" fill="#172944"/>
+<text x="254" y="291" fill="#172944" font-size="10" font-weight="700">Seat / Eye axis</text>
+<text x="52" y="416" fill="#435c71" font-size="11" font-weight="400">One proper yaw per election · exact inverse Return</text>
+<text x="502" y="116" fill="#172944" font-size="15" font-weight="700">Elevation · Seat, Eye and following Light</text>
+<text x="502" y="137" fill="#435c71" font-size="11" font-weight="400">A chart Z/Y · registered origins and directional sections</text>
+<path d="M 514 363 L 889 363" stroke="#a8bdcd" stroke-width="1.3" fill="none" />
+<path d="M 724 363 L 724 179" stroke="#adc3d4" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<circle cx="724" cy="319" r="3.5" fill="#172944"/>
+<circle cx="716.3" cy="314.6" r="3.5" fill="#925718"/>
+<circle cx="718.6460900282303" cy="311.08" r="3.5" fill="#925718"/>
+<circle cx="721.320271964301" cy="311.08" r="3.5" fill="#925718"/>
+<text x="579" y="340" fill="#925718" font-size="10" font-weight="600">Seat / sacral + two hips</text>
+<circle cx="724.0" cy="291.28" r="4.0" fill="#205b83"/>
+<path d="M 724.0 291.28 L 831.8 291.28" stroke="#205b83" stroke-width="1.8" fill="none" />
+<path d="M 831.8 291.28 L 825.6569 287.924" stroke="#205b83" stroke-width="1.8" fill="none" />
+<path d="M 831.8 291.28 L 825.6569 294.636" stroke="#205b83" stroke-width="1.8" fill="none" />
+<circle cx="812" cy="203.28" r="4.0" fill="#13736d"/>
+<path d="M 812 203.28 L 873.927605155626 221.63301568271515" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 873.927605155626 221.63301568271515 L 868.9913 216.6698" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 873.927605155626 221.63301568271515 L 867.0841 223.1051" stroke="#13736d" stroke-width="1.8" fill="none" />
+<text x="740" y="280" fill="#205b83" font-size="11" font-weight="700">Eye / Ray</text>
+<text x="745" y="195" fill="#13736d" font-size="11" font-weight="700">Following Light</text>
+<text x="502" y="387" fill="#435c71" font-size="10" font-weight="400">Camera travels WITH the Eye · Light follows ALONGSIDE WITH the Ray</text>
+<text x="502" y="405" fill="#925718" font-size="10" font-weight="600">Separate sources, finite hits and obstructions · joint forward path held</text>
+<text x="502" y="422" fill="#925718" font-size="10" font-weight="600">Independent B · physical 180° axis and receiver held</text>
+<rect x="34" y="456" width="432" height="239" rx="12" fill="#ffffff" stroke="#d9e3eb"/>
+<rect x="484" y="456" width="432" height="239" rx="12" fill="#ffffff" stroke="#d9e3eb"/>
+<text x="52" y="484" fill="#172944" font-size="15" font-weight="700">FOUR · one Crossing through four offices</text>
+<text x="52" y="503" fill="#435c71" font-size="10.6" font-weight="400">Reference geometry · prepared inclination signed in the witness</text>
+<path d="M 78 650 L 78 538" stroke="#205b83" stroke-width="2" fill="none" />
+<path d="M 78 538 L 190 538" stroke="#205b83" stroke-width="2" fill="none" />
+<path d="M 190 538 L 190 650" stroke="#205b83" stroke-width="2" fill="none" />
+<path d="M 190 650 L 78 650" stroke="#205b83" stroke-width="2" fill="none" />
+<path d="M 78 650 L 190 538" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 190 538 L 183.2832 539.9708" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 190 538 L 188.0292 544.7168" stroke="#13736d" stroke-width="1.8" fill="none" />
+<path d="M 78 538 L 190 650" stroke="#925718" stroke-width="1.8" fill="none" />
+<path d="M 190 650 L 188.0292 643.2832" stroke="#925718" stroke-width="1.8" fill="none" />
+<path d="M 190 650 L 183.2832 648.0292" stroke="#925718" stroke-width="1.8" fill="none" />
+<circle cx="134" cy="594" r="4" fill="#172944"/>
+<text x="62" y="533" fill="#435c71" font-size="9" font-weight="700">UL</text>
+<text x="185" y="533" fill="#435c71" font-size="9" font-weight="700">UR</text>
+<text x="61" y="665" fill="#435c71" font-size="9" font-weight="700">LL</text>
+<text x="185" y="665" fill="#435c71" font-size="9" font-weight="700">LR</text>
+<text x="217" y="541" fill="#172944" font-size="12" font-weight="700">A ascending · B descending</text>
+<text x="217" y="564" fill="#205b83" font-size="11" font-weight="400">FROM HERE · ON and UPON</text>
+<text x="217" y="583" fill="#205b83" font-size="11" font-weight="400">FOR OVER ACROSS · ON and UPON</text>
+<text x="217" y="605" fill="#435c71" font-size="9.9" font-weight="400">HALF FOR HERE / HALF FOR OVER ACROSS</text>
+<text x="217" y="626" fill="#435c71" font-size="10.5" font-weight="400">4 u sides · 4√2 diagonal · 2√2 each half</text>
+<text x="217" y="649" fill="#925718" font-size="9.7" font-weight="600">Mounted pairing and Arc PINNINGs held</text>
+<text x="502" y="484" fill="#172944" font-size="15" font-weight="700">THREE points · TWELVE bar · bounded joins</text>
+<text x="502" y="509" fill="#435c71" font-size="11" font-weight="400">Each ready ROOMING reads the sacral and both hip localities.</text>
+<text x="502" y="530" fill="#172944" font-size="11" font-weight="650">Two directed unilateral Lines and three straight mutual Lines</text>
+<text x="502" y="549" fill="#925718" font-size="11" font-weight="600">require original endpoint roles and signed finite passage.</text>
+<text x="511" y="579" fill="#205b83" font-size="11" font-weight="700">SIX HERE</text>
+<text x="749" y="579" fill="#13736d" font-size="11" font-weight="700">SIX OVER ACROSS</text>
+<path d="M 511 595 L 654 595" stroke="#205b83" stroke-width="3" fill="none" />
+<path d="M 746 595 L 889 595" stroke="#13736d" stroke-width="3" fill="none" />
+<circle cx="700" cy="595" r="7" fill="none" stroke="#925718" stroke-width="2"/>
+<text x="511" y="626" fill="#925718" font-size="10.5" font-weight="600">Extent allocation only · shared junction and physical halves held</text>
+<text x="511" y="649" fill="#435c71" font-size="10.1" font-weight="400">Two local SIXs overlap in comparison · 3.228035085 u off filed TO</text>
+<text x="511" y="667" fill="#435c71" font-size="10.1" font-weight="400">Both signed physical endpoints and their common inverse are due</text>
+<rect x="34" y="711" width="882" height="147" rx="12" fill="#edf4f8" stroke="#d9e3eb"/>
+<text x="52" y="738" fill="#172944" font-size="15" font-weight="700">AT REST readiness precedes authored and occupied standing</text>
+<text x="52" y="762" fill="#205b83" font-size="11" font-weight="700">Regarding / Return</text>
+<text x="262" y="762" fill="#13736d" font-size="11" font-weight="700">Human-elected Fashioning</text>
+<text x="512" y="762" fill="#925718" font-size="11" font-weight="700">Guarded acquisition</text>
+<text x="52" y="781" fill="#435c71" font-size="10.5" font-weight="400">Choose one native bearing.</text>
+<text x="262" y="781" fill="#435c71" font-size="10.5" font-weight="400">Bind antecedent, source, TERM and TURN.</text>
+<text x="512" y="781" fill="#435c71" font-size="10.5" font-weight="400">Require own address, grants and finite passage.</text>
+<text x="52" y="810" fill="#172944" font-size="11" font-weight="650">Verified ready in both ROOMINGs · Head and Tail reserved · ordinary TURN and occupied Tail NIL</text>
+<text x="52" y="834" fill="#925718" font-size="10.5" font-weight="700">AT REST YELLOW · seven own Pocketing pairs, mounted fits and common Screen remain held</text>
+</g>
 </svg>
