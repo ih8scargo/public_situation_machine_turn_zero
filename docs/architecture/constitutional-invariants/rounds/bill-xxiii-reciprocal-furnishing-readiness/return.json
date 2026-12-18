@@ -1,0 +1,281 @@
+{
+  "entry": {
+    "commit": "0c9b8ee6771f32c7da80780b779495f435bf5cad",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-furnishing-readiness/entry.json"
+  },
+  "candidate": "124562ebfd7e9a1334c62375139181bd9bd85944",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-reciprocal-furnishing-and-acquisition-source-recovery"
+  },
+  "register": {
+    "commit": "124562ebfd7e9a1334c62375139181bd9bd85944",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-furnishing-readiness/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/operator-clock-two-arcs.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Separate ownership of the reserved Head and Tail is recovered. The authorized source-held Tail and B actual selected Tail PINNING retain separate conditions."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The signed reciprocal chart returns both original prepared records. A projected center is displaced from B own saved TWO in the comparison."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The authoritative inventory and emergency storage and face restrictions carry through the differentiated nested framing."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The centered SIX reference stands invariant. The detached Table pivot preserves the matched comparison arc radius, developed length and source coordinates."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The centered SIX Return remains separate from the authored material, pulse, score and signed displacement."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The synthetic lesson exercised local preparation and scope only. Acquired material, physical support, assent and lawful forward RE-STEP remain held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Both historical participants remain at TURN zero. Source authorship and receiver assent retain independent revision and ownership."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "Groundward and Side–Side PINNING need the independently registered B course and exact receive occurrence. Both Folder offices remain distinct."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The elected source mark interval and separately volunteered progress have independent scoped grants and independent authorship."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human’s new PRETEND exploration and exact conditional operational scope are received. Numerical trial ratios remain a candidate."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The one-unit Letter CUBICAL and finite material Cage issue are separate. The finite Needle refusal remains a measured adverse."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "Current signed Gauge samples preserve UP and OUT. The owner-local elected station and pin have no actual qualifying binding in the teaching trial."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The actual same-TURN SEVENTH, Side–Side and Groundward PINNING are due before carrying station reads to both Folder offices."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The COB and Machine Piece keep their appointed geometry, separate from PRETEND drive response."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Mounted WIDTH and exact finite source-to-receiver passage need actual supported same-mark issue and the elected receiving interval."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The paired-forward span control and local NEAR refusal retain their own scope. The distinct lesson FT and TF ray pair requires the exact same-occurrence elected source and receiver relation."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The adopted directed motion course needs its authorized positive PRETEND effort ratio. No load law or gravity is inferred from the held arc."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The ordinary Card Motor, material writer, signed release gates and exact Return retain their scope. The found Operator Clock reports timing and observes receipts."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "B has a separately authenticated File, signed Frame and prepared receiver. Its finite mount, signed elective correspondence and actual qualified Tail acquisition remain held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Checked the signed center substitution and inverse, exact historical scope and grant guards, held material fields, 75 atomic rows and pinned report links.",
+      "evidence": {
+        "commit": "124562ebfd7e9a1334c62375139181bd9bd85944",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Read back exact historical authenticated owners, ordinary excerpts, phase-zero refusals and Return. No new connected fitted teacher–student acquisition was exercised."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Immutable hosted readback follows this seal."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recovered the exact Bill and Gobbs teacher–student records and independent scoped controls, and carried the latest named Gobbs Clock/Tail candidate at its reported scope.",
+      "evidence": {
+        "commit": "124562ebfd7e9a1334c62375139181bd9bd85944",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed Entry preflight passed. Receipt and range follow the seal.",
+      "evidence": {
+        "commit": "0c9b8ee6771f32c7da80780b779495f435bf5cad",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-furnishing-readiness/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
