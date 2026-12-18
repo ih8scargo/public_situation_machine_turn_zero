@@ -445,3 +445,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Sounding Rod, 180° RE-SOUNDING and Weather Shape Families · Independent Interim](earline-cob-roundabout/sounding-rod-independent.md)
 
 - [Earline · E₃ ENGAGINGMENTING and paired Glass Receiving](earline-cob-roundabout/e3-glass-receiving.md)
+
+- [Earline · E₃ ENGAGINGMENTING and paired Glass · Independent Interim](earline-cob-roundabout/e3-glass-independent.md)
