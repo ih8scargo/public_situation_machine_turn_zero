@@ -710,3 +710,7 @@ Gobbs receives the wider Harbor and the appointed independent B Forward Light an
 ### Gobbs · TENTH and inherited Forward Light · Final Qualification Return
 
 B’s inherited Forward Light and Pointing appointment, ordinary signed Harbor receipt scope and spatial overlap comparator have distinct evidence. The owner-local mounted TENTH and elected Pointing-to-emission binding remain held. [Qualification Return](gobbs-tenth-forward-light-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-forward-light-final/return.json)
+
+### Gobbs · Signed TENTH, SEAM and B’s Forward Light · Interim Receiving
+
+Gobbs receives the native signed Tail readback defect and the owner-local Pointing continuation. The mounted corner, SEAM and independently elected emission remain held. [Interim Return](gobbs-tenth-mounted-pointing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-mounted-pointing-interim/return.json)
