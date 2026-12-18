@@ -618,3 +618,7 @@ The sealed ordinary Return carries the appointed RE-STEPPING office, signed EIGH
 ### Gobbs · Conjoint recommissioning Receiving
 
 Gobbs receives the continuing native Constructioning Office at the sealed Wharf/EIGHTH baseline. The scope is branch, source, runtime inventory and published custody. **AT REST YELLOW. Human Furnishing suspended.** [Receiving Return](gobbs-conjoint-recommissioning/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-conjoint-recommissioning-receiving/return.json)
+
+### Gobbs · RE-ANNEALING First Reading
+
+Gobbs receives RECEDING and rising Relationings and Finding FROM Looking. The first source Reading traces RE-REFERENCE, gated RE-STEP and bounded Cupping, and records the DLC provenance still due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-re-annealing/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-re-annealing-first-reading/return.json)
