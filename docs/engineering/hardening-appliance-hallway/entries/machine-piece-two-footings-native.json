@@ -1,0 +1,63 @@
+{
+  "office": "Gobbs · Machine Piece, Two Footings and Approaching Landinging",
+  "authority": {
+    "commit": "0f6f575e18fe359f234330de357eca2e692365d8",
+    "path": "docs/correspondencing/conjoint-machine-piece-mounted-support-two-footings-closure-opening-three-pack-2026-12-17.md"
+  },
+  "antecedent": "be978760501d74f0d5ae733be821344018e570da",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Read both elected owner-local Pocketing courses and keep signed refusal.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/closing_framing.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read live signed Closing and opening boundaries with independent scopes.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-48",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex"
+      ],
+      "consumers": [
+        "test/browser/cr143_framing.mjs"
+      ],
+      "affordmenting": "Retain the exact held course and distinguish Regarding from authorized progression.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex"
+      ],
+      "consumers": [
+        "test/cr143_framing_test.exs"
+      ],
+      "affordmenting": "Bind the Human-appointed support to the native subject and preserve the fitted and actual holds.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. The Human appointment of the Machine Piece stands. Same-occurrence signed loaded support through Needle, Collar and receiver remains due, together with fitted FT/TF, functional HALF/WEDGE and Stitch, disk through ZERO, installed signed Screen and mounted Ray/Light WIDTH.",
+    "No actual Tail PINNING, Footings, OAG, reciprocal EIGHTH, material reconciliation or receipt, operative Tone, occupancy, consequence, advancement, capture, integration, deployment, release or Human acceptance inferred. Preserve differentiated stewardship, original signed source, one owner-local succession, existing writers and motors."
+  ]
+}
