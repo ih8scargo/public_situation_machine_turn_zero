@@ -1,0 +1,17 @@
+# Gobbs · Camera–Monitor incidence Receiving Return
+
+Richard Hines individually delivered the Camera–Monitor Incidence, Sacral THREE through SEVENTH, and Taking Up Existing Reservationing THREE-PACK. Gobbs took up Section SEVEN after the Weightless COB and Successive Cushion Return was filed and its hosted Invariants readback passed. The inherited executable is `6c2b6a11f74138dbf0ce066cc25b078969bc31a7`. The prior supported claims and the two phase-specific footprint holds carry at their verified scope. [Human hand-delivery][authority] · [Predecessor Return][predecessor] · [Issue #35 receipt][issue] · [Hosted readback][workflow]
+
+The Human identifies sacral PITTONING and both hip points carried through SEVENTH in Doll Upstanding as the candidate source for the Camera–Monitor incidence. Gobbs received that recovery for test against exact signed source, owner, phase, locality, plane normal, possible axis and forward/reverse Bearing. The Camera WITH Eye, its standing UP FROM UPON NINTH and the stationary Monitor reference have distinct offices. The Reservationing already stands. Its available extent, the Human’s elected Standing, and finite Ribbon issuing each have their own registration. [Human charge][authority] · [Prior upper Monitor and Camera witness](../gobbs-yt-issuing-monitor-camera/closeout.md)
+
+CR-002 was revisited from the live Conjoined Regarding Locality and the current role pointers. Bill’s Weightless RE-TREADING retains the open XXIII-03 through XXIII-06, XXIII-13 and XXIII-14 qualifications. Earline’s filed Weighting interim carries prepared Cupping and the pending OAG and RE-SOUNDING qualifications in its own lane. The ordinary checks and protected postflight already on record retain their pinned sources. This receiving round records custody and source identity. [CR-002 locality][locality] · [Bill #36][bill] · [Earline #37][earline]
+
+**AT REST YELLOW. Human Furnishing remains suspended.** The prior physical holds carry, including phase-specific Cushion and Needle–Collar fits, finite Cage issuing and elected WIDTH, OAG RE-REFERENCE and true B’s independent forward/reverse fit. Exact sacral THREE → SEVENTH → Camera–Monitor incidence and elected extent are due under their own phase and owner. [Invariants Receiving Return](../../../architecture/constitutional-invariants/rounds/gobbs-camera-monitor-incidence-receiving/return.json)
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e341c3feeb6d79ed9b649d01adf3135512369e3c/docs/correspondencing/conjoint-camera-monitor-incidence-sacral-three-seventh-reservationing-three-pack-2026-12-17.md
+[predecessor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/18b9b28abf435432f5ff8ed0d8c4c58845a7875f/docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-at-rest/weightless-cob-return.md
+[issue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7827988051
+[workflow]: https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50208775179
+[locality]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/565e39c710e58f889e35212d664967e0ad9f33f2/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7827878868
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7827734628

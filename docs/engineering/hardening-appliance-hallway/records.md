@@ -466,3 +466,7 @@ The owner-local /02 read traces both signed SECOND XT Collar lines against the t
 ### Gobbs · Weightless COB and Successive Cushions
 
 The ordinary Bar reads PRETEND Weighting and the signed same-material SEAT distinguishes FIRST PUFFING FROM WITHIN from SECOND XT TOWARD ROOMING FROM HERE. Both finite footprints, the Needle–Collar contact, the OAG RE-REFERENCE and the elected reciprocal Projectioning fits remain held. AT REST YELLOW. [Return](gobbs-reciprocal-at-rest/weightless-cob-return.md) · [Verification](gobbs-reciprocal-at-rest/weightless-cob-verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-pretend-weighting-successive-cushions/return.json)
+
+### Gobbs · Camera–Monitor Incidence Receiving
+
+The Human’s Camera–Monitor THREE-PACK was taken up after the filed and hosted-verified Weightless COB Return. The prior executable, two successive Cushion phases and adverse finite controls carry at their exact scope. [Receiving Return](gobbs-camera-monitor-incidence/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-camera-monitor-incidence-receiving/return.json)
