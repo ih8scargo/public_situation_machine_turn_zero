@@ -1,0 +1,1008 @@
+{
+  "executable": "a8dca2b646a083acd8768a65a0f36fc955e439da",
+  "gobbsCloseout": "718fcb990964e3c94902de94204bb63798c6d8a5",
+  "billAtlas": "a8640bdcba222f176aa4202b1758052b549801cc",
+  "verification": {
+    "liveAgents": "c771624ef150c2a0fb4b294bb47cfad6bd41ba64",
+    "preflightDependencies": 138,
+    "inheritedLocal": "passed after archived Git object recovery",
+    "nativeMix": {
+      "tests": 695,
+      "failures": 0,
+      "skipped": 1,
+      "timeoutMilliseconds": 240000
+    },
+    "signedFramingCompanion": {
+      "tests": 7,
+      "failures": 0
+    },
+    "interimHosted": {
+      "run": 50206833478,
+      "result": "missing the round Return on the interim range"
+    }
+  },
+  "humanSupplements": {
+    "centralNeedle": "8b08a76b307dd9b6daca8a97a72151ee08c522a4",
+    "weightlessCobAndTwoPuffings": "9167ef1ce25a39946f0dee5ae2b884a34f10b1b3",
+    "cobWeighting": "PRETEND reference",
+    "centeredSixReturnInvariant": true
+  },
+  "connectedWeighting": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "station": 1,
+      "charts": [
+        "A",
+        "B"
+      ],
+      "sourceAndTermAndTurnConserved": true,
+      "anonymousRefused": true,
+      "staleRefused": true,
+      "operativeLoad": null,
+      "exactReturn": true,
+      "seat": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      ],
+      "audio": {
+        "explicitEnabled": true,
+        "pointerIntercepted": true,
+        "mutedSameComparison": true,
+        "ratio": 0.9837837347781673,
+        "hz": 440,
+        "endpoint": 432.864843
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "station": 1,
+      "charts": [
+        "A",
+        "B"
+      ],
+      "sourceAndTermAndTurnConserved": true,
+      "anonymousRefused": true,
+      "staleRefused": true,
+      "operativeLoad": null,
+      "exactReturn": true,
+      "seat": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "reference": {
+        "cob": 1,
+        "conjoint": 4,
+        "machine_piece": 3
+      },
+      "station": 1,
+      "charts": [
+        "A",
+        "B"
+      ],
+      "sourceAndTermAndTurnConserved": true,
+      "anonymousRefused": true,
+      "staleRefused": true,
+      "operativeLoad": null,
+      "exactReturn": true,
+      "seat": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      ]
+    }
+  ],
+  "ownerHorn": {
+    "currentFileChecked": true,
+    "pendingTurn": 0,
+    "pocketing": "rooming:pretend/01/pocketing/02",
+    "nativeRefusal": "UN-BUTTONING is premature before the particular Pocketing Confirmationing.",
+    "released": false,
+    "outReading": null,
+    "sameOccurrenceLanterning": 2,
+    "preparedCup": [
+      3,
+      1.81,
+      -3.69
+    ],
+    "retainedCupping": [],
+    "heldOag": null,
+    "scopeUnchanged": true,
+    "exactReturn": true
+  },
+  "nativeCuppingAndHarmonic": {
+    "guards": {
+      "wrong_preceding": true,
+      "wrong_course_holding": true,
+      "wrong_current_owner": true,
+      "filters_prior_owner": true
+    },
+    "ear": {
+      "prepared": {
+        "source": "THIS ONE CONSTITUTIONING HUMAN",
+        "cup": [
+          3,
+          1.81,
+          -3.69
+        ]
+      },
+      "retained": [
+        {
+          "turn": 1,
+          "bearing": 50.71059313749964,
+          "opened_at": 1,
+          "sail_cloth": "/piece/fittings/sail/0/0–3",
+          "projected_footing": {
+            "index": 1,
+            "receiving": [
+              4.9716893431938,
+              -0.3299999999999992,
+              -3.041064129978217
+            ],
+            "section": "snail:coil/12"
+          }
+        },
+        {
+          "turn": 2,
+          "bearing": 49.46059313749965,
+          "opened_at": 2,
+          "sail_cloth": "/piece/fittings/sail/0/0–3",
+          "projected_footing": {
+            "index": 1,
+            "receiving": [
+              4.993113229506585,
+              -0.3299999999999992,
+              -3.0231418255682336
+            ],
+            "section": "snail:coil/12"
+          }
+        }
+      ],
+      "oag": null,
+      "qualified_resounding": null,
+      "operative_tone": null,
+      "observationing_bell": null
+    },
+    "harmonic": {
+      "operative_tone": null,
+      "chord": 3.318600686,
+      "developed": 3.592112571,
+      "ratio": 0.9604220469250473,
+      "entered": 0.1367559425,
+      "endpoint": 422.5857006470208,
+      "maximum_ratio": 0.9238576521214485,
+      "zero_refused": true,
+      "outside_refused": true,
+      "floor_hz_refused": true,
+      "zero_level_same_endpoint": true
+    }
+  },
+  "preparedFootings": [
+    {
+      "input": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "arrangements": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "input": [
+        390,
+        844,
+        "touch"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "arrangements": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "input": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "staleRefused": true,
+      "arrangements": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true,
+          "footings": {
+            "footing": 3,
+            "framing": 6,
+            "alternatives": [
+              3,
+              12
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "computationalFraming": {
+    "canonicalOffices": [
+      {
+        "key": "floor",
+        "a": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            3,
+            0,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              6.0,
+              0.0,
+              1.0
+            ],
+            [
+              6.0,
+              0.0,
+              -5.0
+            ],
+            [
+              0.0,
+              0.0,
+              -5.0
+            ]
+          ]
+        },
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "corners": [
+            [
+              3.0,
+              6.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              6.02,
+              0.3999999999999999
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ],
+            [
+              3.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ]
+          ]
+        }
+      },
+      {
+        "key": "acquiredCeiling",
+        "a": {
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            3,
+            6,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              6.0,
+              -5.0
+            ],
+            [
+              6.0,
+              6.0,
+              -5.0
+            ],
+            [
+              6.0,
+              6.0,
+              1.0
+            ],
+            [
+              0.0,
+              6.0,
+              1.0
+            ]
+          ]
+        },
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "corners": [
+            [
+              3.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              9.0,
+              6.02,
+              -5.6
+            ],
+            [
+              3.0,
+              6.02,
+              -5.6
+            ]
+          ]
+        }
+      },
+      {
+        "key": "approachingFloor",
+        "a": {
+          "normal": [
+            0,
+            1,
+            0
+          ],
+          "center": [
+            3,
+            6,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              6.0,
+              1.0
+            ],
+            [
+              6.0,
+              6.0,
+              -5.0
+            ],
+            [
+              0.0,
+              6.0,
+              -5.0
+            ]
+          ]
+        },
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "corners": [
+            [
+              3.0,
+              6.02,
+              -5.6
+            ],
+            [
+              9.0,
+              6.02,
+              -5.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -5.6
+            ],
+            [
+              3.0,
+              0.019999999999999574,
+              -5.6
+            ]
+          ]
+        }
+      },
+      {
+        "key": "nextApproachingCeiling",
+        "a": {
+          "normal": [
+            0,
+            -1,
+            0
+          ],
+          "center": [
+            3,
+            12,
+            -2
+          ],
+          "corners": [
+            [
+              0.0,
+              12.0,
+              -5.0
+            ],
+            [
+              6.0,
+              12.0,
+              -5.0
+            ],
+            [
+              6.0,
+              12.0,
+              1.0
+            ],
+            [
+              0.0,
+              12.0,
+              1.0
+            ]
+          ]
+        },
+        "b": {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "center": [
+            6.0,
+            3.0199999999999996,
+            -11.6
+          ],
+          "corners": [
+            [
+              3.0,
+              0.019999999999999574,
+              -11.6
+            ],
+            [
+              9.0,
+              0.019999999999999574,
+              -11.6
+            ],
+            [
+              9.0,
+              6.02,
+              -11.6
+            ],
+            [
+              3.0,
+              6.02,
+              -11.6
+            ]
+          ]
+        }
+      }
+    ],
+    "ordinary": {
+      "floor": [
+        3,
+        0,
+        -2
+      ],
+      "completed": [],
+      "ceiling": [
+        3,
+        6,
+        -2
+      ],
+      "approaching_floor": [
+        3,
+        6,
+        -2
+      ],
+      "approaching_ceiling": [
+        3,
+        12,
+        -2
+      ]
+    },
+    "whole": {
+      "floor": [
+        3,
+        6,
+        -2
+      ],
+      "completed": [
+        {
+          "turn": 3,
+          "point": [
+            3,
+            6,
+            -2
+          ]
+        }
+      ],
+      "ceiling": [
+        3,
+        12,
+        -2
+      ],
+      "approaching_floor": [
+        3,
+        12,
+        -2
+      ],
+      "approaching_ceiling": [
+        3,
+        18,
+        -2
+      ]
+    },
+    "qualification": {
+      "actualAcquired": false,
+      "receipt": null,
+      "standing": "acquired"
+    },
+    "sameRetainedTunnel": true,
+    "distinctOriginalMaterials": true,
+    "prematureEntryRefused": true,
+    "duplicateFootingRefused": true,
+    "insufficientFootingsRefused": true
+  },
+  "machinePieceSignedRim": {
+    "a": -0.9007679402153339,
+    "b": -0.9007679402153341,
+    "supportPivot": null,
+    "mounted": null
+  },
+  "ordinary": {
+    "hereHere": {
+      "allThreeFromReadings": true,
+      "exactSourceReturn": true,
+      "independentToward": true,
+      "unchangedMaterial": true,
+      "nativeMediumComparison": true
+    },
+    "guardedApproach": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "constitutionalSuccession": [
+      [
+        1280,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "cameraControls": [
+      {
+        "layout": "pointer",
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "sameCOB": true
+      },
+      {
+        "layout": "touch",
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "sameCOB": true
+      },
+      {
+        "layout": "keyboard",
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "sameCOB": true
+      }
+    ],
+    "roundabout": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "exactReturnA": true,
+        "exactReturnB": true
+      }
+    ],
+    "private39Of20": {
+      "offeredMarks": 39,
+      "teacherTurn": 0,
+      "studentTurn": 0,
+      "verifiedChecks": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true,
+        "unelected_prepare_and_hail_refused": true,
+        "forged_consequence_evaluation_and_memo_refused": true
+      },
+      "receipt": null
+    }
+  },
+  "adverse": {
+    "pointerSoundingEnable": "At 1280×920 the open Weighting paragraph intercepted the Enable SOUNDING pointer. Keyboard enable and mute passed.",
+    "priorLandscape": "The earlier 844×390 Camera Return mismatch remains scoped to its predecessor run. A fresh exact three-viewport replay passed.",
+    "peerBroaderRecursive": "Gobbs recorded the existing closed NINTH editor in its broader recursive fixture."
+  },
+  "holds": {
+    "standing": "AT REST YELLOW",
+    "humanFurnishing": "suspended",
+    "installedWidth": null,
+    "installedScreen": null,
+    "fittedPivot": null,
+    "qualifiedResounding": null,
+    "acquiredOag": null,
+    "operativeTone": null,
+    "observationingBell": null,
+    "actualReceipt": null
+  }
+}
