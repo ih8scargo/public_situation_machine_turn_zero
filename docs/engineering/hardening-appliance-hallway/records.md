@@ -718,3 +718,7 @@ Gobbs receives the native signed Tail readback defect and the owner-local Pointi
 ### Gobbs · Signed TENTH, SEAM and B’s Forward Light · Final Return
 
 The live Harbor Tail projector recovers the signed event in both charts. B’s informational receipt preserves its own Standing and the finite candidates miss the registered SEAM. B’s mounted PINNING and emitted optical successor remain held. [Final Return](gobbs-tenth-mounted-pointing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-mounted-pointing-final/return.json)
+
+### Gobbs · NINTH Flat and B’s AT REST Files and Folders · Interim Receiving
+
+Gobbs receives the B-first readiness inventory and the directed wider-to-near aperture Relationing. [Interim Return](gobbs-b-at-rest-files-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-b-at-rest-files-interim/return.json)
