@@ -602,3 +602,7 @@ Richard’s hand-delivered consolidation inherits the verified Gallery executabl
 The supplemental appointment identifies Human PIVOTING of Regarding as the Gallery carrier for Door Selectioning. [Carrier Receiving](gobbs-final-seams/carrier-receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-gallery-carrier-receiving/return.json)
 
 The ordinary Door view follows the signed Human Regarding ray through the existing elected Door and restores the entering machine state. The prepared Crossing reads four source squares, two signed halves of each diagonal and the original bodily points. The two authenticated ready localities retain their own TURN and source. [Final Seams Return](gobbs-final-seams/README.md) · [Verification](gobbs-final-seams/verification.json) · [Hallway Return](returns/gobbs-final-seams.json)
+
+### Gobbs · RE-SOUNDING, ENCOUNTERINGMENTING Wharf and authored curvature
+
+The hand-delivered charge inherits the sealed Final Seams and Human Gallery carrier. It continues the existing Horn, OAG, owner-local phrase and Pocketing source, Harbor receipt and exact Return. [Receiving Return](gobbs-resounding-wharf/receiving.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-resounding-wharf-receiving/return.json)
