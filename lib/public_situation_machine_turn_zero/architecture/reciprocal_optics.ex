@@ -47,7 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
         %{source: "EmbodiedRegarding.read/4 · #{name}", origin: origin, direction: direction}
       end)
 
-    near = ProjectioningManifold.aperture_widths(eye, light, side.chart).faces.near
+    aperture_faces = ProjectioningManifold.aperture_widths(eye, light, side.chart).faces
 
     readings =
       for {name, ray} <- side.rays, into: %{} do
@@ -81,7 +81,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
       table_pivot: sign.(projection.pivot),
       door: projection[:door],
       archways: TerminalBearinging.offices(),
-      near_aperture: near,
+      near_aperture: aperture_faces.near,
+      monitor_stock_near: aperture_faces.monitor_near,
+      projected_four: aperture_faces.reliable_four,
       ninth_clearance: %{
         source: ninth.source,
         faces: Enum.map([front, rear], fn corners -> Enum.map(corners, sign) end)

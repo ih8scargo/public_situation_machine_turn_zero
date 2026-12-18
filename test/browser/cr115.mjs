@@ -268,6 +268,23 @@ try {
     assert.match(panel,/Visiting YT TOWARD YT.*Directed bearing unavailable/)
     assert.match(panel,/no microphone, camera or live session/)
     const {issuing,receiving,issuing_in_b}=receipt
+    const incidence = receipt.reference_incidence
+    assert.equal(incidence.filed_reference.turn,1)
+    assert.match(incidence.filed_reference.source,/J05 toward \/ J06 from and toward/)
+    assert.equal(incidence.filed_reference.literal_near.source,"twentieth-c-relationings.json#/paths/c-pane-near")
+    assert.equal(incidence.filed_reference.monitor_stock.source,"Computatorium.native_world/0#/stock/cb:monitor")
+    assert.equal(incidence.owner_local.B.turn,0)
+    assert.deepEqual(incidence.owner_local.B.seventh.corners,receiving.section)
+    assert.equal(incidence.owner_local.B.phase.office,"prepared")
+    assert.equal(incidence.mounted_seventh,null)
+    assert.equal(incidence.receiving_cloth.trials.length,2)
+    for(const trial of incidence.receiving_cloth.trials) {
+      assert.equal(trial.prepared_elevation,45)
+      assert.ok(Math.abs(trial.appointed_seventh_elevation-35.264389683)<1e-9)
+      assert.ok(trial.inverse_residual<1e-9)
+      assert.equal(trial.loaded_deformation,null)
+      assert.equal(trial.comparison.traces.length,4)
+    }
     const distance=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]))
     const across=([x,y,z])=>[x+3,z+5.02,.4-y]
     assert.match(panel,/Nearest perpendicular gap 0\.017423593/)
@@ -355,7 +372,7 @@ try {
     assert.deepEqual(await a.snapshot(),before)
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
-    evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
+    evidence.layouts.push({layout,comparison,arcs,cloth:{A:issuing.seams.sail_cloth,B:receiving.seams.sail_cloth},referenceIncidence:incidence,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
       standing:receipt.standing,finiteReceiving:receipt.finite_receiving,boundaryCorrespondence:receipt.correspondence,
       order:receipt.optical_course, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
       bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,

@@ -13,9 +13,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     CommonPittoning,
     CardRelationings,
     CardThreshold,
+    CollarRegistration,
+    ConstitutionalAlignment,
     DirectedHarbor,
     DirectedSleeve,
     FurnishingSurface,
+    J06ReferenceIncidence,
     ProjectioningManifold,
     ResponsiveApproach,
     SameMaterialCourse,
@@ -78,7 +81,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
   # A prepared B has its own authenticated authored frame. Use the native
   # projection and SEVENTH transfer without opening or sweeping that TURN.
-  def prepare(a, %{kind: "saved"} = source, frame, cards, grant) do
+  def prepare(a, source, frame, cards, grant, author \\ nil)
+
+  def prepare(a, %{kind: "saved"} = source, frame, cards, grant, author) do
     with true <- __MODULE__.binding(a) == grant["section"] and grant["from"] == a.frame,
          true <- grant["toward"] == frame["identity"],
          %{side: b, proposal: plan} <- local_receiver(source, frame, cards, "B"),
@@ -95,14 +100,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         issuing: a,
         receiving: b,
         purchase: purchase,
-        prepared_receiver: prepared_receiver
+        prepared_receiver: prepared_receiver,
+        j06_reference: j06_reference(a, author),
+        prepared_cloth:
+          CollarRegistration.prospective(plan, ConstitutionalAlignment.read(cards, "A"), "A")[
+            "cupToCollar"
+          ]
       }
     else
       _ -> nil
     end
   end
 
-  def prepare(_, _, _, _, _), do: nil
+  def prepare(_, _, _, _, _, _), do: nil
+
+  defp j06_reference(%{turn: turn, source: source, term: term}, %{
+         id: source,
+         index: turn,
+         term: term,
+         turn: filed
+       }),
+       do: SameMaterialCourse.j06_reference(filed)
+
+  defp j06_reference(_, _), do: nil
 
   @doc "Recover the saved TWO receiver in the current owner's own local chart."
   def local_receiver(%{kind: "saved", index: 0} = source, frame, cards, chart)
@@ -385,6 +405,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         inverse: inverse,
         issuing: issuing,
         optical_course: optics,
+        reference_incidence:
+          J06ReferenceIncidence.read(
+            r,
+            issuing,
+            receiving,
+            a.section.bounds,
+            converted
+          ),
         issuing_tail_in_b: if(a[:tail], do: CardRelationings.point(a.tail, "B")),
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),

@@ -162,27 +162,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   # J06 supplies both frames and their order. Compare a unit source extent
   # in those frames without assigning the Road interval as its length.
   defp crossing(receipt, occurrence, chart) do
-    road = receipt["road"]
-
     with [a, b, _, d] <- receipt["faceA"],
-         [
-           %{"id" => "J05", "toward" => common},
-           %{"id" => "J06", "from" => from, "toward" => toward, "path" => path}
-         ] <- receipt["conJointing"]["weave"],
-         true <- common == from and path == road["path"],
-         true <- toward["address"] == road["receivingAddress"],
-         true <-
-           from["basis"] == road["fromFrame"]["basis"] and
-             from["point"] == road["fromFrame"]["center"],
-         true <-
-           toward["basis"] == road["receivingFrame"]["basis"] and
-             toward["point"] == road["receivingFrame"]["center"],
-         true <-
-           Enum.all?([from, toward], fn %{"basis" => [u, v, w]} ->
-             abs(dot(cross(u, v), w) - 1) < 1.0e-9 and
-               Enum.all?([u, v, w], &(abs(norm(&1) - 1) < 1.0e-9)) and
-               norm(sub(cross(u, v), w)) < 1.0e-9 and abs(dot(u, v)) < 1.0e-9
-           end) do
+         {:ok, from, toward} <- crossing_frames(receipt) do
       # CR-092. Depth is signed along the receipt normal. UV is the
       # projection on the finite Screen, not a sleeve or a contact.
       edges = [sub(b, a), sub(d, a)]
@@ -226,6 +207,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
       }
     else
       _ -> nil
+    end
+  end
+
+  @doc "Read the issuing J06 frame already checked by the selected-face producer."
+  def j06_reference(%{"index" => turn, "reciprocalSuccession" => receipt}) do
+    with [_, _, _, _] = screen <- receipt["faceA"],
+         {:ok, from, toward} <- crossing_frames(receipt) do
+      %{
+        turn: turn,
+        source: "reciprocalSuccession.conJointing.weave · J05 toward / J06 from and toward",
+        road: receipt["road"]["registration"],
+        from: Map.take(from, ~w(point basis address)),
+        toward: Map.take(toward, ~w(point basis address)),
+        screen: screen
+      }
+    end
+  end
+
+  def j06_reference(_), do: nil
+
+  defp crossing_frames(receipt) do
+    road = receipt["road"]
+
+    with [
+           %{"id" => "J05", "toward" => common},
+           %{"id" => "J06", "from" => from, "toward" => toward, "path" => path}
+         ] <- receipt["conJointing"]["weave"],
+         true <- common == from and path == road["path"],
+         true <- toward["address"] == road["receivingAddress"],
+         true <-
+           {from["point"], from["basis"]} ==
+             {road["fromFrame"]["center"], road["fromFrame"]["basis"]},
+         true <-
+           {toward["point"], toward["basis"]} ==
+             {road["receivingFrame"]["center"], road["receivingFrame"]["basis"]},
+         true <-
+           Enum.all?([from, toward], fn %{"basis" => [u, v, w]} ->
+             abs(dot(cross(u, v), w) - 1) < 1.0e-9 and
+               Enum.all?([u, v, w], &(abs(norm(&1) - 1) < 1.0e-9)) and
+               norm(sub(cross(u, v), w)) < 1.0e-9 and abs(dot(u, v)) < 1.0e-9
+           end) do
+      {:ok, from, toward}
     end
   end
 

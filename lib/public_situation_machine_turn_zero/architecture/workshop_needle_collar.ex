@@ -419,7 +419,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
     }
   end
 
-  defp cloth_elevation_trials([first, second, third, fourth] = cloth, point) do
+  @doc "Replay the two existing rigid rail controls in the supplied Cloth frame."
+  def cloth_elevation_trials([first, second, third, fourth] = cloth, point) do
     delta = @resolutioned - @prepared
 
     for {office, from, toward} <- [
@@ -440,6 +441,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
 
       %{
         source: office,
+        prepared_elevation: @prepared,
+        appointed_seventh_elevation: @resolutioned,
         elevation_difference: delta,
         axis_points: Enum.map([from, toward], point),
         corners_before: Enum.map(cloth, point),

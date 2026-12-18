@@ -862,7 +862,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp prepare_receiving(section, {:ok, _, _, frame, saved, cards} = room, grant, author, meta) do
     with %{} = source <- harbor_source(grant["recipient"], room, %{"kind" => "saved"}),
-         %{} = registration <- ReceivedHailing.prepare(section, source, frame, cards, grant) do
+         %{} = registration <-
+           ReceivedHailing.prepare(section, source, frame, cards, grant, author) do
       opening =
         if is_nil(saved["election"]) and is_nil(cards["piece"]) do
           receiving_opening(source, frame, saved, cards, "B")
