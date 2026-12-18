@@ -480,3 +480,7 @@ Bill receives the Human's Camera–Monitor and sacral THREE through SEVENTH char
 ### Bill Green the Twenty-Third · Hip–Sacral PITTONING THREE Appointmenting received
 
 The Human confirms the ordered Hip–Sacral THREE as the source through the selected SEVENTH in Doll Upstanding. XXIII-15 and XXIII-16 distinguish the recovered appointment from the still-unqualified signed transfer. Gobbs's three prepared Monitor controls retain two outside points and one inside. **AT REST YELLOW.** [Atlas readback](bill-xxii-janusite-atlas/reciprocal-workshop/camera-monitor-incidence.md#hip-sacral-three-appointmenting-received) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-hip-sacral-three-appointment/return.json)
+
+### Bill Green the Twenty-Third · RE-STEPPING, B's own PITTONING and Road toward ZERO
+
+Bill receives the Human's ordered THREE–FOUR–FIVE–SEVENTH direction and emergency correction. The continuation records A's established computational course, B's independent prepared relation, Road toward the Point/ZERO and the exact elected station and retention gaps. The discretionary CUBICAL face expansion is suspended. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-re-stepping-road-face-offices/return.json)
