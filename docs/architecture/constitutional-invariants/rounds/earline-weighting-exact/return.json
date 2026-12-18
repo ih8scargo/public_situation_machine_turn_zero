@@ -1,0 +1,244 @@
+{
+  "entry": {
+    "commit": "e73c083e6bddb2ab0e4329d208c684a8be7a3189",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-weighting-exact/entry.json"
+  },
+  "candidate": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-weighting-exact/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-weighting/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-weighting/interim.md",
+    "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "875e813920dcc95b45fa26c40c7770bcd29b5203",
+    "profile": "Documentary round. Peer exact a8dca2b646a083acd8768a65a0f36fc955e439da verified in Gobbs closeout 718fcb990964e3c94902de94204bb63798c6d8a5. Application, test, asset and runtime sources match between them."
+  },
+  "register": {
+    "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The three-view Camera and ROUNDABOUT replay preserved exact Return. The predecessor landscape adverse result remains recorded."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Prepared arrangements and computational TURN maintain source and phase. Actual reciprocal Projectioning and receipt remain held."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The central Needle is appointed. Loaded, mounted directed PIVOTING and the two phase-specific Cushion footprints require finite signed evidence."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The paired Groundward controls and private 39/20 preserved distinct owner-local provenance and recipient election."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The signed finite sections and prepared Cup/Collar reproduce without claiming loaded Pan or physical receiver qualification."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The exact bounded inverse-length comparison preserves the SEVENTH geometry, positive extent and separate browser Sounding election."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "COB PRETEND Weighting and centered SIX Arc Return keep their appointed offices. No unsupported physical load or performance dependency is assigned."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Exact Return preserved initiating View, signed File, TERM, TURN and receiver revision in the verified scopes."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Published interim branch artifact, index and exact role issue pointer were read back. Its hosted range required the round Return, which this seal supplies. The seal’s hosted range is checked independently after publication.",
+      "evidence": {
+        "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact verified peer application and Bill’s signed Atlas were compared. Native Cupping exercised two retained owner-local openings, exact identity and wrong-source guards. Signed harmonic and geometric holds remain separately scoped.",
+      "evidence": {
+        "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "138-dependency preflight, inherited local gate after archived object recovery, exact full native Mix and seven companion cases.",
+      "evidence": {
+        "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact signed A/B Weighting in three viewports, authenticated pending Horn, independent private 39/20, both Footing courses, three HERE HERE readings, explicit Sounding enable and mute, and exact Camera/ROUNDABOUT Return. Desktop pointer occlusion and keyboard continuation are recorded.",
+      "evidence": {
+        "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The centered SIX, distinct native ownership and protected File and TURN, signed adverse comparisons and all remaining physical and consequential holds were preserved.",
+      "evidence": {
+        "commit": "b61a948c5b594298cdcb44e57f15de16884b98ad",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-weighting/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "The Machine Piece is appointed support. Loaded, mounted, actual material and consequence require their own lawful evidence.",
+    "No public capture, persistence, integration, deployment, release or Human acceptance"
+  ]
+}
