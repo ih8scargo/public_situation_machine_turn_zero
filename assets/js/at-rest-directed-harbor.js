@@ -58,8 +58,10 @@ function seamLines(side) {
   }
   const local=name=>{
     const ray=s.readings[name]
+    const near=s.near_aperture?.hits[name]
+    const front=near && {t:near.parameter,forward:near.inside && near.parameter>0}
     return name+" · Monitor FOUR "+parameter(ray.four)+" · TWO Cross "+parameter(ray.two)+
-      " · Table "+parameter(ray.table)+" · near aperture front "+parameter(ray.front)+
+      " · Table "+parameter(ray.table)+" · NEAR "+parameter(front)+" · NINTH front "+parameter(ray.front)+
       " / rear "+parameter(ray.rear)+
       (ray.interface ? " · segment distance "+ray.interface.distance.toFixed(9) : "")
   }

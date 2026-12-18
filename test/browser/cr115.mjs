@@ -273,12 +273,16 @@ try {
     for(const {seams} of [issuing,receiving]) {
       const {eye, light}=seams.readings
       assert.ok(seams.door.startsWith("ROOMING/"))
-      assert.equal(seams.near_aperture.faces.length,2)
+      assert.equal(seams.ninth_clearance.faces.length,2)
+      assert.equal(seams.near_aperture.source,"twentieth-c-relationings.json#/paths/c-pane-near")
+      assert.equal(seams.near_aperture.hits.eye.inside,false)
+      assert.equal(seams.near_aperture.hits.light.inside,false)
+      assert.ok(Math.abs(seams.near_aperture.hits.light.parameter+.0374437215)<1e-9)
       assert.equal(seams.archways.incoming.direction,"XT TOWARD YT TOWARD OVER ACROSS THERE")
       assert.equal(seams.archways.outgoing.direction,"YT TOWARD YT TOWARD HERE")
       assert.notDeepEqual(eye.origin,light.origin)
       assert.ok(eye.inverse_residual<1e-9 && light.inverse_residual<1e-9)
-      assert.equal(light.through_near_aperture,false)
+      assert.equal(light.through_ninth_clearance,false)
       assert.equal(seams.table_degrees,0)
       assert.ok(eye.four.forward && eye.four.t===2)
       assert.ok(light.four.departure && !light.four.forward && !light.two.inside)

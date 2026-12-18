@@ -252,11 +252,19 @@ try {
   assert.match(await coursePanel.textContent(), /TOWARD the material standing OVER ACROSS FROM HERE/)
   assert.match(await coursePanel.textContent(), /ALONGSIDE WITH Ray FOR Regarding/)
   const optics = course.ninth_optics.owner_local
-  assert.equal(optics.near_aperture.faces.length, 2)
+  assert.equal(optics.ninth_clearance.faces.length, 2)
+  assert.equal(optics.near_aperture.source, "twentieth-c-relationings.json#/paths/c-pane-near")
+  near(optics.near_aperture.width, 1.6)
+  near(optics.near_aperture.height, 1.3)
+  near(optics.near_aperture.hits.eye.parameter, 1.966)
+  near(optics.near_aperture.hits.light.parameter, -0.0374437215)
+  assert.equal(optics.near_aperture.hits.eye.inside, false)
+  assert.equal(optics.near_aperture.hits.light.inside, false)
+  assert.equal(optics.near_aperture.signed_ray_span, null)
   assert.equal(optics.archways.incoming.direction, "XT TOWARD YT TOWARD OVER ACROSS THERE")
   assert.equal(optics.archways.outgoing.direction, "YT TOWARD YT TOWARD HERE")
   assert.notDeepEqual(optics.readings.eye.origin, optics.readings.light.origin)
-  assert.equal(optics.readings.light.through_near_aperture, false)
+  assert.equal(optics.readings.light.through_ninth_clearance, false)
   assert.deepEqual(optics.projected_two.seam, course.squares.here.monitor_seam)
   assert.match(await coursePanel.textContent(), /YT TOWARD YT Issuing.*same-occurrence finite joint unavailable/)
 
@@ -315,7 +323,8 @@ try {
     const ray = optics.readings[key]
     const reciprocalRay = reciprocalOptics.readings[key]
     pointNear(reciprocalRay.origin, pointB(ray.origin))
-    assert.equal(reciprocalRay.through_near_aperture, ray.through_near_aperture)
+    assert.equal(reciprocalRay.through_ninth_clearance, ray.through_ninth_clearance)
+    near(reciprocalOptics.near_aperture.hits[key].parameter, optics.near_aperture.hits[key].parameter)
     near(reciprocalRay.inverse_residual, 0)
   }
   pointNear(reciprocalCourse.squares.there.table.center, pointB(table.center))

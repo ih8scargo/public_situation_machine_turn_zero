@@ -531,11 +531,13 @@ export class AtRestConjoint {
         ["SEVENTH · Light FOR Projectioning", `ALONGSIDE WITH Ray FOR Regarding · prepared Light ${interval([light.from, light.toward])} · same-occurrence SEVENTH binding unavailable`]
       )
       if (local) {
-        const finite = ray => ray.through_near_aperture ? "forward through both faces" : "finite passage refused"
+        const finite = ray => ray.through_ninth_clearance ? "forward through both faces" : "finite passage refused"
+        const near = hit => hit?.inside && hit.parameter > 0 ? "forward interior" : "finite incidence refused"
         for (const {inscription, direction} of Object.values(local.archways)) rows.push([inscription, direction])
         rows.push(
           ["Projected S-E-A-M at TWO", `${interval(local.projected_two.seam)} · Regard from NINTH`],
-          ["ONE near aperture", `Eye ${finite(local.readings.eye)} · Light ${finite(local.readings.light)}`]
+          ["ONE near aperture", `Eye ${near(local.near_aperture.hits.eye)} · Light ${near(local.near_aperture.hits.light)}`],
+          ["NINTH clearance", `Eye ${finite(local.readings.eye)} · Light ${finite(local.readings.light)}`]
         )
       }
     }

@@ -40,6 +40,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
     sign = &CardRelationings.point(&1, side.chart)
     unmap = &CardRelationings.native_point(&1, side.chart)
 
+    [eye, light] =
+      Enum.map(~w(eye light), fn name ->
+        %{"origin" => origin, "direction" => direction} = side.rays[name]
+        %{source: "EmbodiedRegarding.read/4 · #{name}", origin: origin, direction: direction}
+      end)
+
+    near = ProjectioningManifold.aperture_widths(eye, light, side.chart).faces.near
+
     readings =
       for {name, ray} <- side.rays, into: %{} do
         origin = ray["origin"]
@@ -58,7 +66,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
                norm(sub(unmap.(sign.(origin)), origin)),
                norm(sub(unmap.(sign.(endpoint)), endpoint))
              ),
-           through_near_aperture: through_near?(hits),
+           through_ninth_clearance: through_ninth_clearance?(hits),
            table: polygon(projection.path, origin, direction),
            interface: nearest(purchase, origin, direction)
          })}
@@ -72,7 +80,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
       table_pivot: sign.(projection.pivot),
       door: projection[:door],
       archways: TerminalBearinging.offices(),
-      near_aperture: %{
+      near_aperture: near,
+      ninth_clearance: %{
         source: ninth.source,
         faces: Enum.map([front, rear], fn corners -> Enum.map(corners, sign) end)
       },
@@ -86,10 +95,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalOptics do
 
   def read(_, _), do: nil
 
-  defp through_near?(%{front: %{forward: true, t: front}, rear: %{forward: true, t: rear}}),
-    do: abs(front - rear) > @epsilon
+  defp through_ninth_clearance?(%{
+         front: %{forward: true, t: front},
+         rear: %{forward: true, t: rear}
+       }),
+       do: abs(front - rear) > @epsilon
 
-  defp through_near?(_), do: false
+  defp through_ninth_clearance?(_), do: false
 
   defp rectangle(face, p, d) do
     if hit = ProjectioningManifold.incidence(face, p, d) do
