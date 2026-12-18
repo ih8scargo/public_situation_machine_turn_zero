@@ -1,0 +1,278 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/entry.json",
+    "commit": "fc907a67f4a1abd2090d90ef6edcdaa0b4acd6a7"
+  },
+  "candidate": "eb6c0b321c2472067453dc3038ff21511adad2e6",
+  "executable": {
+    "commit": "96100a1a4acccbe261c0ad74bfefb573436f1ffc",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "eb6c0b321c2472067453dc3038ff21511adad2e6",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-monitor-center-helical/first-reading.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Signed source readback, finite ray controls and exact ordinary restoration retain the native and owner-local guards."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The exact native geometry probe, 16 ExUnit tests and 18 JavaScript tests passed.",
+      "evidence": {
+        "commit": "eb6c0b321c2472067453dc3038ff21511adad2e6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-monitor-center-helical/first-reading.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Anonymous ordinary keyboard Regarding, A/B exact inverse and Escape Return passed at three viewport sizes, retaining prior source and TURN without acquisition.",
+      "evidence": {
+        "commit": "eb6c0b321c2472067453dc3038ff21511adad2e6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-monitor-center-helical/first-reading.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent exact antecedents linked. New independent elected and mounted witness remains due."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted range verification follows publication."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Current register readback and candidate scope preserve native and archive files.",
+      "evidence": {
+        "commit": "eb6c0b321c2472067453dc3038ff21511adad2e6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-monitor-center-helical/first-reading.md"
+      }
+    }
+  },
+  "holds": [
+    "Preserve AT REST YELLOW and suspended Human Furnishing. Use only the appointed synthetic course, exact single elected RE-STEP and owner-local receiving authority.",
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance.",
+    "Camera–Monitor common incidence, the THROUGHBY SEVENTH transform, actual signed pivot and elected Reservationing-to-Standing remain to be qualified. Maintain Camera WITH Eye, the independent stationary references and owner-local scope.",
+    "The Human has appointed the Hip–Sacral PITTONING THREE as the source carried THROUGHBY SEVENTH in Doll Upstanding. Qualify same-occurrence transport, carried frame, Camera WITH Eye pose, incidence and inverse separately.",
+    "Recover the appointed ordered THREE–FOUR–FIVE through the Purchasing Point toward SEVENTH. Retain A’s established computational RE-STEP and B’s separate native readiness and Human choice.",
+    "Directed Road travel, elected OAG station arrival, same-TURN signed UP BY and OUT BY, Side–Side retention and Folder PINNING require their exact native inputs. No assignment of available CUBICAL faces is authorized.",
+    "Road rotary return resolves toward Point/ZERO. Qualify the elected HERE/THERE Ray/Light extent and native signed station registration. Stand down from additional Projectioning storage and face-allocation work.",
+    "The constitutional ZERO–ONE, registered Cage edge, Road Point and Gauge station have distinct source offices. PRETEND Weighted Traversaling is authorized for bounded comparison. Signed budget-to-effort and elected station/retention require their exact operands. The centered SIX Arc Return and genuine finite issuing bounds carry.",
+    "The two reserved Semantical ZEROs are read as separate furnished offices. Actual Head adoption requires the existing signed succession. Actual Interim Tail PINNING and independently admitted finite Cage issuing, mounted elected WIDTH and consent retain their own qualification.",
+    "Physical Monitor stands at the S-E-A-M at TWO. The authored THREE seam retains its own office. Preserve nested TWO/FOUR/SIX/EIGHT and the established FOUR-through-SIXTEEN circuit at their signed scope. Elected corner-to-Gauge registration remains due.",
+    "Derive Needle relinquishment from the lawful elected RE-STEP in the same signed occurrence. Preserve COB ONE’s separately qualified completion and Return, optional Human PIVOTING/STAGING, renewed holding, and existing LOCK and receipt guards.",
+    "Keep ordinal, event, elapsed pulse and acquired material TURN distinct. XT Head Reference Arc and right-hand YT Tail Traversaling Arc identities carry THROUGH SIX. Elected return line, two fitted arc geometries, Camera and OAG correspondence remain due.",
+    "Retain independently owner-local FT/TF offices, current source and recipient consent, prospective Tail and the intact privacy boundary. Actual fitted finite receiving aperture, selected forward Light and signed WIDTH, same-occurrence support, material RE-STEP and B’s actual Tail PINNING retain separate qualification.",
+    "The ultimate particular PRETEND effort election is open for Human Fashioning. Signed receiver fitness, OAG station binding and all other native required readiness retain qualification.",
+    "Each Tuple Ship keeps two owner-local Archways and ONE near operative aperture. Preserve historical names, eight unequal Camera Bearings, projected TWO mediated by NINTH, actual SEVENTH clearance, the appointed Table halves, and independently elected B RE-SEATING/RE-STEP without common native apparatus or mandatory matching Door numbers.",
+    "The Tail OUT OF Monitor is PRETEND presentation; retain the authored material, prepared and actual held sources separately. Preserve R51, the four rear Sail Cloth purchases and each internal/external office. Two arcs each have a forward and reciprocal reading; mounted fits, COB ONE same-occurrence RETURN and actual PINNING HERE retain their own qualified evidence and no extra trigger.",
+    "Preserve the fixed literal NEAR and Monitor planes, the filed J06 interval and owner-local incidence. The 45° PRETEND and 35.264389683° SEVENTH elevation appointments retain their separate sources and phases. A qualified B mount, support, clearance and signed receipt must carry their own evidence.",
+    "SIXTH TO appoints one curved Stand reference and one straight six-extent Wall with two face offices. Exact native framing and mounted material need signed witnesses. Preserve original registered geometry, the two owner-local charts, ordered TOWARD quadrangling, carried SEVENTH, common COB holdings and legitimate at-rest nil acquisition.",
+    "Richard corrects the earlier curved Stand wording. XT TO YT is straight. The existing R05/R20 identities are A ascending and B descending. Establish signed NINTH correspondence and mounted fits separately.",
+    "Retain the appointed local eighth-turn, distinct Caging and Stand offices, two owner-local Arc PINNINGs, and independent Screen and material custody. The arithmetic comparison carries no signed native attachment or elected consequence.",
+    "Preserve separate occurrence, Toe, curvature, glyph and Gauge sources. Carry the two .01 purchase offices and independently signed Arc PINNINGs. Require one authenticated TURN and Road/OAG approach with finite support before relating Bar, Gauge and Light at a common station.",
+    "Preserve fixed TO References and signed TOWARD offices. Retain A ascending and B descending, the distinct straight Stand and Caging passage, the historical corner and independent owner custody. Physical SIX linchpin endpoints, centered Head mounting and mounted dimensions require their own qualified source.",
+    "Retain the collinear .90 and .45 Gallery edge sources, separate orthogonal wall references, independent owner-local Screen center, and actual Bow String support holds. An authored Lanterning appointment retains its same File source and TURN under the existing release guard.",
+    "Preserve both independent Screen and File standings, distinct shared-rule and particular authority, and prepared Coiling. Reserve conjoint bar end stations and junction, independently qualified bodily 180 degrees, signed acquired YT TOWARD YT offset, mounted Bow passage, and elected maximal Lanterning and upshift.",
+    "The jointly mounted E and TWELVE Bar, signed bodily reciprocity, actual COB fold and Voicing-to-Caging purchase, PENDING UN-BUTTONING passage and Tail-bearing inheritance retain their original guards. Ordinary local readback carries no elected material action or source authority. Preserve private paths and File bytes.",
+    "Preserve the actual conditional RE-SOUNDING and PENDING UN-BUTTONING guards, finite 180-degree receiver and mount, independent bodily receiving, exact authored TURN, and OAG WHERE WITHIN, arrival and occupation. Historical named Weather Shapes carry only as contextual Inscriptionings.",
+    "Preserve the actual conditional RE-SOUNDING and PENDING UN-BUTTONING guards, finite 180-degree receiver and mount, independent bodily receiving, exact authored TURN, and OAG WHERE WITHIN, arrival and occupation. Historical named Weather Shapes are resources for Human Interpretationing. Preserve the original finite receiving, source, TURN, purchase and receiver qualifications at all eight Doors.",
+    "Carry AT REST YELLOW, suspended Human Furnishing, the still-held Gallery and Wharf fit operands, and independent material accrual, integration, deployment, release and Human acceptance gates.",
+    "Keep RECEDING and rising source-bound, recovery voluntary, authored history retained, and all elections and owner scopes independent. No inferred Human prediction, temporal weighting, semantic scoring or automatic acquisition.",
+    "Equalizing-able requires sourced owner-local operands, compatible measures and signed transform. Preserve the actual plane, finite visibility, material acquisition and independent B holds. No budget defaults or automatic Equalizing.",
+    "Preserve finite Glass and authorized source custody, distinct originating FROM and elected successive TURNs, independent owner elections, and separate presented offer, OAG registration and qualified material receipts. No arrival prediction, ranking, forced interpretation, additional controls or receiver.",
+    "Preserve the exact first and second posture inscriptions and the third as a working formulation. Existing native owner/source/election gates and held Human Furnishing carry. No new controller, mandatory gesture or release.",
+    "Keep the appointed reliable HERE wedge Plane, derived Groundward HERE–HERE, common Monitor Plane, differentiated NEAR/Wider apertures and particular SEVENTH registration distinct. No inferred all-phase coincidence, new hinge, physics or material qualification.",
+    "Per-Door native addresses, independent authorized Landingings, exact framing, supported fit and distinct receipt retain their own evidence. Keep COB Tidings provisional and authorized disclosures scoped.",
+    "Incoming Screen, outgoing centered SEAM, helical Regarding and intended PRETEND miss retain separate provenance and guards. No chosen compression, inferred acquisition, new control, optical fitting, threshold or chronology from drawn samples."
+  ]
+}
