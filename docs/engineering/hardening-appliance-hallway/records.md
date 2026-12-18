@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · 27–26–25, scissors, two Arc PINNINGs, Gauge and Bar
 
-[Receiving Return](earline-cob-roundabout/scissors-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-scissors-gauge-bar-receiving/return.json). Exact `ad93c98d` is ready for independent baseline replay. AT REST YELLOW.
+[Receiving Return](earline-cob-roundabout/scissors-receiving.md) · [Independent exact baseline](earline-cob-roundabout/scissors-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-scissors-gauge-bar-exact/return.json). Exact `ad93c98d` retained the 27 authored occurrences, 26 ordered adjacency offices and 25 historical positions. Fixed Gauge and staged Bar were independently measured. Signed bridge-to-.01 correspondence, mounted Arc PINNINGs and the actual ordered Ray and Light course remain held. AT REST YELLOW.
 
 ### Earline · ONE Little ROUNDING Footing, two Arc PINNINGs and Teacher–Student Screen
 
