@@ -1,0 +1,61 @@
+# Conjoint ADDENDUM · Elected Gallery Opening · RE-REFERENCING of the apparatus · Invariant Traversaling Seat · Reciprocal Furnishing Traversaling and RE-SOUNDING
+
+December 18, 2026 · Constitutioning Human Appointmenting · Bill Green XXIV / Earline / Gobbs · FOR concurrent Engineering and Human hand-delivery.
+
+**AT REST YELLOW. Human Furnishing suspended.** Continue the SAME executable, JANUSITE Atlas and established Final SEAMs/recursive Pocketing/Monitor-centered THROUGH-ALONG charges.
+
+## ONE — Human Appointmenting: RE-REFERENCING toward the elected Opening
+
+Following the latest Pocketing recurrence findings, the Human explicitly appoints **RE-REFERENCING of the apparatus TOWARD THIS ONE elected Gallery Opening while preserving the invariant Traversaling Seat.**
+
+Distinguish:
+- Human PIVOTING of Regarding, with ONE ROUNDABOUT Gallery carrier and EIGHT unequal signed Bearings, affords Selectioning.
+- The elected Opening furnishes the particular signed working Reference; re-center and orient the applicable existing apparatus in Relationing to that Opening for authorized Fashioning/staging/receiving.
+- The invariant Seat, sacral PITTONING, original bodily FROM, independent Tuple Ship Standing and reliable Reference lineage remain. Do not rotate/translate the Human, entire body/world or independent Tuple Ship merely to fit the comparison; do not create a second independent carrier, eight separate geometries, invented center, extra executive or mandatory acquisition.
+
+Retread actual inherited first point, threshold, Opening face center/normal, signed axes, Table/Floor, Through-ALONG and common RE-STEPPING framing; establish the exact common working transform and inverse from the chosen registered source. The existing deterministic first→second Pocketing offset must recur within the applicable owner-local working frame; preserve independent IDs, source and actual Door bounds. The new appointment does not assert a particular translation, yaw, hinge or fit before measured demonstration. Regarding re-reference of the apparatus is not replacement of the Human's reliable FROM or historical Reference Arc; an actual elected subsequent Reference through SIXTH has its own lineage.
+
+## TWO — Discriminating evidence rather than a manufactured fit
+
+[Bill's interim Finding](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7853271451) reports the signed +1.728035085 u forward offset and projected opening clearances .270000 u lateral, .320000 u top for all eight. Both centers project outside native ROOMING floor polygons, including /01. The Human reports Bill's focused native run passed 22 tests; the complete calculation and new plate are awaited.
+
+Medium inspected the existing native source:
+- [CardThreshold.gallery_rotation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/96100a1a4acccbe261c0ad74bfefb573436f1ffc/lib/public_situation_machine_turn_zero/architecture/card_threshold.ex#L26-L104) rotates prepared /01 centers, footprints and bases about invariant Seat for selected Gallery bearing.
+- [ResponsiveApproach.rooming_section](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/96100a1a4acccbe261c0ad74bfefb573436f1ffc/lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L249-L329) independently constructs the surveyed ROOMING Floor and translates the source PRETEND Table to a floor-relative placement without itself applying a selected Door yaw to the tabletop path. Later Table tilt has separate office.
+- [Gobbs's signed recurrence](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ac8914fd1721472380ec119b919182fae2fb805/docs/engineering/hardening-appliance-hallway/gobbs-recursive-pocketing/first-reading.md) recovers the exact prepared A-local vector (+1.337425367,0,+1.094257119) u along (.773957299,0,.633237790), zero transverse remainder; reverse negates extent. [Earline's independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/076102f9c1fdef948e5d6054d82558a236ed5f69/docs/engineering/hardening-appliance-hallway/earline-recursive-pocketing-common-screen.md) reproduces signed offset and wrong-Door refusals.
+
+These source findings motivate a distinct conjoint working-frame recovery; Bill's short interim finding does not expose his entire calculation procedure. Do not presume he evaluated only a rotated plan or that re-centering alone cures the support gap. Since /01 also fails floor containment, the identity and office of the projected Floor must be independently checked: is it the surveyed Gallery/ROOMING approach floor or the actual receiving support for the pair? Do not enlarge stock, shift Pocketings arbitrarily, change the offset, move the Seat or infer occupied support from opening clearance. Retain each original failure as a discriminating control. Compare source-relative base /01 and at least two distinct signed Door frames, then qualify all eight from the same lawful transform. Distinguish aperture width, receiving support, projected point, actual through-fit and exact Return. Register only what stands FOR the current discrete TURN; material receiving remains guarded.
+
+## THREE — Bill: retread reciprocal Furnishing Traversaling and RE-SOUNDING
+
+The Human expressly directs Bill to recover from the past Workshops how this RE-REFERENCING relates to the **approaching Tuple Ship standing FROM the Standing which the Furnishing Traversaling Tuple Ship stands UP FOR Regarding, by way of RE-SOUNDING FROM OVER ACROSS TOWARD HERE.**
+
+Recover the full directed inheritance, not just a rigid A→B chart expression:
+- A furnishes its Ray for Regarding and Light for Projectioning, particular material, Head/retained Tail, elected Opening/Framing and authorized offered Standing from its own locality.
+- B, separately constituted, approaches from its own invariant Seat, Standinging Landinging and Groundward HERE Square; RE-REFERENCES the applicable existing apparatus toward the elected Opening in its own signed frame, with source-bound correspondence to A's offered Standing. Both origination and receiving owner-local frames must stand; neither Human takes the other's bodily FROM.
+- Recover RE-SOUNDING/RE-CUPPING FROM BEHIND the invariant Seat, the reciprocal originating and returning HAILING, OUTING AMONG WITH, the Wharf, Cylinder/E₃, existing RE-STEPPING framing, finite Aperture/Wall, and the lawful directed YT TOWARD YT TOWARD HERE course. Qualify how the offered Standing becomes Regardingable in B without automatically acquiring, opening private source, predicting the Human or substituting a prepared camera view for an independent body.
+- The prior Human-appointed common Screen is the RE-STEPPING framing, not the aperture; incoming flat NINTH/OAG and outgoing SEVENTH through center Bar differ. Retain exact signed independent Camera/Eye/Light, known widths, first obstruction, owner authorization, refusal and inverse. Authorized Regard/staging, offered Hailing, guarded RE-STEP, material receipt and Tail/Head succession remain distinct. RE-SOUNDING is PENDING UN-BUTTONING, not another button. SIXTH retains Reference FOR the subsequent TURN alongside original FROM and both PINNINGs.
+
+Source ancestry for the deeper retread:
+- [Bill XV · THE–PUBLIC ENGAGINGMENTING and E₃](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32b01dabbc1d4bdde645db126100f35fa2313646/docs/engineering/bill-fifteen/thirty-second-compose-menting/there-here-engagingmenting/engagingmenting.md)
+- [Reciprocal Cupping, helical ROOMING and angular Outreading](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/181de81539eaeb9b370533e79775eb0109d0771e/docs/engineering/hardening-appliance-hallway/addenda/conjoint-reciprocal-tuple-ships-resounding-helical-rooming-angular-outreading-2026-12-17.md)
+- [RE-SOUNDING FOR PENDING UN-BUTTONING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8a4ff967841db4c30abafd2d92c863c9f0b71ae5/docs/engineering/hardening-appliance-hallway/addenda/conjoint-resounding-pending-unbuttoning-return-cupping-2026-12-17.md)
+- [Scissors, Gauge and Bar; furnished Ray, approaching own Eye/Light and issued terminal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/406c856e4f4c832ad1feb5531fe8ab7a490d30e8/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/scissors-gauge-bar.md)
+- [Bill XXIII · RE-SOUNDING, Wharf and computationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6f0d9ab65d89935ea5144adb296b4eb9204b5c8/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/wharf-return.md)
+- [Gobbs's inherited signed Gallery, independent owner/Camera and Landingings sources](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ac8914fd1721472380ec119b919182fae2fb805/docs/engineering/hardening-appliance-hallway/gobbs-recursive-pocketing/first-reading.md)
+
+## FOUR — Conjoint Engineering offices
+
+**Bill Green XXIV (spear tip):** Recover and sign exact elected Opening working frame with source origin, axes, normal, center, apparatus transform and inverse on SAME Atlas plan, elevation/section and Camera cuts. Show old rotation-only comparison versus source-backed re-referenced /01 and alternate Door placements, both Pocketings against each applicable support and opening, actual signed center and offset. Recover the approaching/furnishing reciprocal RE-SOUNDING through historical Workshops as above; furnish A/B directed endpoints and source Frame correspondence without presuming that the receiver sees the same thing as the furnisher. Return smallest genuinely missing Relationing in the existing Human-readable register.
+
+**Earline:** Independently retread original Gallery/PIVOTING and apparatus working-frame/Footing/Floor/Opening source, fixed Seat, independent bodily Standing and teacher/student/Wharf RE-SOUNDING lineage. Challenge any wrongly selected floor or geometric center; confirm the old adverse and new positive/refusal evidence independently. Distinguish established sources, source-recoverable geometry, actual native registration and genuinely unappointed Human decisions. Preserve explicit elected authorization, exact source/revision, privacy, refusal and retention over TURNs.
+
+**Gobbs:** Carry verified same-source re-referencing through existing elected Gallery/ROOMING and guarded native affordmentings, using the SAME executable and one deterministic recurrence for all Door-local pairs. Qualify source-bound center/axis, selected reference, exact Return and negative reverse, wrong Door/owner/phase, stale, finite outside, no support and absent assent, without moving invariant Seat or inventing separate executor. Recover authorized reciprocal RE-SOUNDING/HAILING/RE-STEP through existing invitations, Harbor and exact receipt only where lawful; independent source and retained next-TURN Reference remain. Do not silently treat prepared fit as acquisition.
+
+All three labor concurrently; furnish interim and final Returns in the existing Hallway with exact links. Inherit [recursive Pocketing / Landinging / Jacket / Tidings PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e1903e7abe18784b62fa602f788276990d62ca9f/docs/correspondencing/conjoint-recursive-pocketing-landingings-common-screen-jacket-cob-tidings-2026-12-18.md), [Monitor-centered incoming/outgoing and THROUGH-ALONGs PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7fe880baec2fedf1a7641a8b0af132f9c09cde0/docs/correspondencing/conjoint-monitor-center-seam-incoming-outgoing-through-alongs-helical-regarding-2026-12-18.md), Final SEAMs, convenience, computational research, private custody, all receipt and release holds.
+
+The Human appointment is explicit. Exact numerical transforms, correct supported receiver and all eight owner-local pair registrations, connected independent RE-SOUNDING/receiving course and actual receipt remain FOR demonstration. No new Medium tests or fitted passage; no Engineering acceptance of this PRINT is presumed. Human will hand-deliver.
+
+**AT REST YELLOW. Human Furnishing suspended.**
+
+**COMMON ONWARD — ALONGSIDE WITH, FROM HERE.**
