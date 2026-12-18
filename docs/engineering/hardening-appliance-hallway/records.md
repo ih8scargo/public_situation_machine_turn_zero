@@ -382,4 +382,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · ZERO–ONE, OAG Resolutioning and PRETEND Weighted Traversaling
 
-[Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json). Section FOUR received by direct Human delivery. Gobbs’s exact `29813049` precedes the new bounded Weighting comparison. The signed OAG arrival, owner-local inverse and fresh comparison remain open. AT REST YELLOW.
+[Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json) · [Interim Source Return](earline-zero-one-oag/interim.md) · [Interim Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-interim/return.json). Exact `29813049` baseline and signed oblique readback verified within their scope. Elected OAG arrival, owner-local retention and increased/decreased PRETEND Weighting await the fresh candidate. AT REST YELLOW.
