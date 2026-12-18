@@ -1,0 +1,303 @@
+{
+  "entry": {
+    "commit": "e2118b01f33d5e5d29f37e82b71a49662375aff2",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-workshop-first-interim/entry.json"
+  },
+  "candidate": "79e316e3338f0bc2651cfb0949df1aa2ba1cd171",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "read-only-signed-source-registration"
+  },
+  "register": {
+    "commit": "79e316e3338f0bc2651cfb0949df1aa2ba1cd171",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-workshop-first-interim/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/first-interim.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-086": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. The N-to-M RETURN interval and inherited half-twist gains no further qualification."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The recorded phase and scope support source readback. No qualified or consequential RE-STEP follows."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The retained comparisons add no operative RE-SOUNDING."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The originating TERM, Needle occasion and succeeding filed TURN retain their distinct scope."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The existing SameMaterialSource binds the authorized owner-local File and revision without borrowing B ownership."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The retained synthetic descriptor, originating revision and successor TERM keep their exact provenance."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "The separate recipient Bell inherits its existing qualification hold."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Recorded inverse paths and held actual return remain at their inherited scope."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The Human pivot and active fitment authorities are recovered at their pinned sources."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. Reciprocal UP ONE THROUGHBY OUT ONE gains no further qualification."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. SIXTH · appointed Landinging holds AT REST material FOR Resolutioning gains no further qualification."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The retained receiving frame and prepared traces give named finite controls. Actual supported SEVENTH transfer remains due."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. Conjoint fixed Table and particular Snail House Camera offices gains no further qualification."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND gains no further qualification."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "The appointed mounted support is recovered. The loaded Cushion and Needle section remains unqualified."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. Geometrical issuing cursor and separate caret gains no further qualification."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Retained /02 XT and YT provide parallel and coplanar controls. Actual ordered Ribbon ingress and egress remain due."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. One registered conjoint PRETEND and accountable Fold gains no further qualification."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The established ordinary Helmet remains the named consumer for the read-only geometry."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The retained frame does not supply the mounted Screen or actual transverse interval."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. THE ENABLING-MENTING LAW gains no further qualification."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. THE LAW OF SUCCESSION THROUGH THE MOTOR gains no further qualification."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "The compared charts retain one source. The independent B owner-local Cushion binding has no qualified counterpart in this readback."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. The continuing authored Diorama gains no further qualification."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "This bounded source pass carries the inherited office at its recorded scope. Conjoint originating String Line and Snail House Camera Eye gains no further qualification."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Read the exact native producer and consumer, the original Workshop and later signed Storybooking controls, and verified the point-map center and preservation of the inherited register rows.",
+      "evidence": {
+        "commit": "79e316e3338f0bc2651cfb0949df1aa2ba1cd171",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/first-interim.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The ordinary consumer was read in source. No fresh native or connected browser replay ran in this source-only pass."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The committed artifact and issue publication are read back independently after local receipt and range validation."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Compared the signed Workshop and independent predecessor records and retained each exact adverse scope. This is a source comparison of prior evidence.",
+      "evidence": {
+        "commit": "79e316e3338f0bc2651cfb0949df1aa2ba1cd171",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/first-interim.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The committed Engineering preflight passed with the current inherited register. The current receipt and range are checked after sealing.",
+      "evidence": {
+        "commit": "e2118b01f33d5e5d29f37e82b71a49662375aff2",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-workshop-first-interim/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing is suspended.",
+    "Preserve independent owner custody and authorized File, TERM and TURN scope.",
+    "Actual fitted load, mounted WIDTH and Screen, FT/TF, HALF/WEDGE/Stitch/disk, Tail PINNING, acquired Footings/OAG/EIGHTH, qualified Lanterning, lock, Tone and Bell, occupancy, receipt and consequent advance remain held.",
+    "Public capture, integration, release, deployment and Human acceptance remain held."
+  ]
+}
