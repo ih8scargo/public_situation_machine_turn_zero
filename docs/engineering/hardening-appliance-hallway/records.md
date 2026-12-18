@@ -480,3 +480,7 @@ The Human’s supplemental Appointmenting confirms the ordered Hip–Sacral PITT
 ### Gobbs · RE-STEPPING and Road return to ZERO
 
 Both Human supplements were received. The additional Projectioning storage and face-allocation inquiry ended under the emergency correction. The inherited Road reader resolves at the retained Point, independent B’s prepared signed receiver returns in both directions, and the native Gauge course now rejects a foreign Holding at its source. Elected station arrival, TURN-specific retention and elected Projectioning remain held. [Return](gobbs-re-stepping-road-oag/README.md) · [Verification](gobbs-re-stepping-road-oag/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-re-stepping-road-oag/return.json)
+
+### Gobbs · ZERO–ONE, OAG and PRETEND Weighted Traversaling Receiving
+
+The individually delivered fresh charge inherits the verified Road ZERO executable, the existing emergency scope and the same-Holding Gauge refusal. [Receiving Return](gobbs-zero-one-weighted-traversaling/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-zero-one-weighted-traversaling-receiving/return.json)

@@ -1,0 +1,16 @@
+# Gobbs · ZERO–ONE, OAG Resolutioning and PRETEND Weighted Traversaling
+
+Richard Hines individually delivered the fresh conjoint commission to Gobbs. The preceding [Road ZERO Return][prior] was already filed and its [hosted Invariants readback][hosted] passed. Constructioning inherits executable 29813049c1ef443017b5a762a02e11209e312f31, including the same-Holding Gauge refusal, signed effective ticks, prepared Point return, B’s own prepared optical inverse and exact Return. The emergency correction continues to hold additional Projectioning storage and face allocation outside the work. [Human hand-delivery][authority] · [Issue #35][issue] · [CR-002 locality][locality]
+
+The newly appointed inquiry distinguishes the constitutional OUT BY ONE from the two measured Cage edges, the Road return Point, the two reserved Head and Interim Tail ZERO offices, and the elected owner-local Gauge station. Bill XVI’s paired oblique axes govern the review of separate UP BY and OUT BY. The new PRETEND Traversaling comparison concerns ease of initiation and of sustaining motion through the existing apparatus. The centered SIX Arc Return and the finite Cage issuing boundary retain their offices. The exact signed station and distinct Stringing and Chaining operands remain to be qualified. [Bill XVI’s Gauge workshop][gauge] · [Prior Bill scope][bill] · [Earline’s independent scope][earline]
+
+**AT REST YELLOW. Human Furnishing remains suspended.** This Receiving records the transition and carries the preceding evidence at its exact scope. [Invariants Return](../../../architecture/constitutional-invariants/rounds/gobbs-zero-one-weighted-traversaling-receiving/return.json)
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca62df26a22356ffd2fcbc0688455c0919a6ad6b/docs/engineering/hardening-appliance-hallway/addenda/conjoint-zero-one-oag-pretend-weighted-traversaling-recommissioning-2026-12-17.md
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f82c25498a046e55b761070ff2bb5eb1f39c30a0/docs/engineering/hardening-appliance-hallway/gobbs-re-stepping-road-oag/README.md
+[issue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7828538333
+[hosted]: https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50212926355
+[locality]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca62df26a22356ffd2fcbc0688455c0919a6ad6b/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure
+[gauge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e9c17c814b545384e4ae55fbd54d45a620de0997/docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa30f33216bbd850d26f1f1783cd11a894f8cc3e/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/re-stepping-road.md
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c080fa440ef5c0d8e6c4b9bdcef3c3e91760ae8f/docs/engineering/hardening-appliance-hallway/earline-camera-monitor-incidence/road-zero-correction.md
