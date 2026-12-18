@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · COB ROUNDABOUT, Sail Cloth and TWO reciprocal Arcs
 
-[Receiving Return](earline-cob-roundabout/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-cob-roundabout-receiving/return.json). Human delivery received. First independent replay is exact Archways executable `aee5d97e`. Same-occurrence COB completion and mounted relations remain held. AT REST YELLOW.
+[Receiving Return](earline-cob-roundabout/receiving.md) · [Independent Archways replay](earline-cob-roundabout/archways-replay.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-cob-roundabout-archways-replay/return.json). Exact `aee5d97e` replay retained both native Archway offices, signed near-aperture adverse, local Table halves, distinct owner Arc reservations and exact RE-STEP relinquishment. Same-occurrence COB completion, Arc fit and mounted receiving remain held. AT REST YELLOW.
 
 ### Earline · Reciprocal BEARINGING ARCHWAYS and near aperture
 
