@@ -34,7 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencin
 
     twist =
       if requested and buttoned do
-        ResoundingReadiness.read(cards).twist
+        ResoundingReadiness.twist(cards)
         |> Map.take([:degrees, :direction, :reciprocal, :applied, :supported_cup])
       end
 

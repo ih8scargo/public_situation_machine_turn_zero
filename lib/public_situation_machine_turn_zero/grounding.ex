@@ -800,8 +800,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                      cards
                    ),
                  true <- ReceivedHailing.binding(section) == grant["section"] do
-              registration = prepare_receiving(section, receiving, grant, source, meta)
               accepted = stored["acceptance"]
+              compare? = incoming == "metadata" and is_nil(accepted)
+
+              {registration, comparison} =
+                prepare_receiving(section, receiving, grant, source, meta, compare?)
+
               guard = {grant["nonce"], registration && registration.id, accepted}
               reseating = get_in(registration, [:reseating, :reference])
               guard = if reseating, do: {guard, reseating}, else: guard
@@ -819,6 +823,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                   {:ok,
                    %{
                      metadata: meta,
+                     comparison: comparison,
                      visitor: DirectedHarbor.visitor(visitor, toward),
                      order: ~w(light eye),
                      guard: guard,
@@ -858,20 +863,38 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end)
   end
 
-  defp prepare_receiving(nil, _, _, _, _), do: nil
+  defp prepare_receiving(
+         section,
+         {:ok, _, _, frame, saved, cards} = room,
+         grant,
+         author,
+         meta,
+         compare?
+       ) do
+    compare? = compare? and map_size(saved["harborLooking"] || %{}) > 0
 
-  defp prepare_receiving(section, {:ok, _, _, frame, saved, cards} = room, grant, author, meta) do
-    with %{} = source <- harbor_source(grant["recipient"], room, %{"kind" => "saved"}),
-         %{} = registration <-
-           ReceivedHailing.prepare(section, source, frame, cards, grant, author) do
-      opening =
-        if is_nil(saved["election"]) and is_nil(cards["piece"]) do
-          receiving_opening(source, frame, saved, cards, "B")
+    if section || compare? do
+      source = harbor_source(grant["recipient"], room, %{"kind" => "saved"})
+      comparison = if compare?, do: DirectedHarbor.literal_comparison(meta, source, saved)
+
+      registration =
+        with %{} <- section,
+             %{} <- source,
+             %{} = registration <-
+               ReceivedHailing.prepare(section, source, frame, cards, grant, author) do
+          opening =
+            if is_nil(saved["election"]) and is_nil(cards["piece"]) do
+              receiving_opening(source, frame, saved, cards, "B")
+            end
+
+          ReceivedHailing.bind_reseating(registration, opening, author, meta)
+        else
+          _ -> nil
         end
 
-      ReceivedHailing.bind_reseating(registration, opening, author, meta)
+      {registration, comparison}
     else
-      _ -> nil
+      {nil, nil}
     end
   end
 

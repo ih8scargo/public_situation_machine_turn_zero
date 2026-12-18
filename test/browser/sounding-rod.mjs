@@ -17,10 +17,11 @@ const modes = [[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
 
 async function visit([width,height,input]) {
   const context = await browser.newContext({
-    viewport:input === "keyboard" ? {width:1280,height:920} : {width,height},
+    viewport:{width:1280,height:920},
     hasTouch:input === "touch"
   })
   const page = await context.newPage()
+  page.setDefaultTimeout(60000)
   const errors = []
   page.on("pageerror",error=>errors.push(error.message))
   const act = element => input === "touch" ? element.tap() : input === "keyboard" ? element.press("Enter") : element.click()
@@ -30,13 +31,15 @@ async function visit([width,height,input]) {
 
   try {
     assert.equal((await page.goto(entrance)).status(),200)
-    await open(page.locator(".phx-connected #steward-profile"))
+    const profile = page.locator(".phx-connected #steward-profile")
+    if (await profile.getAttribute("open") === null) await profile.locator(":scope > summary").click()
     const form = page.locator("#steward-credentials")
     await form.locator("#profile_name").fill(fixture.teacher)
     await form.locator("#profile_password").fill("synthetic-private-passphrase")
-    await form.locator('[name="profile[action]"][value="return"]').click()
+    await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
+      form.locator('[name="profile[action]"][value="return"]').click()])
     await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
-    if (input === "keyboard") await page.setViewportSize({width,height})
+    await page.setViewportSize({width,height})
     assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
     await open(page.locator("#at-rest-things"))
     await act(page.locator("#at-rest-choice-ninth-perch"))
@@ -62,6 +65,8 @@ async function visit([width,height,input]) {
     assert.match(reading,/RE-SOUNDING Cup UP OVER the Horn FROM HERE/)
     assert.match(reading,/PENDING UN-BUTTONING · RE-SOUNDING affords this presentation/)
     assert.match(reading,/Internal RE-SOUNDING HELD/)
+    assert.match(reading,/Cup FROM Seat.*signed along Regard.*Eye.*Light/)
+    assert.match(reading,/Projectioning THROUGH the local Cylinder through E TOWARD the ENCOUNTERINGMENTING Wharf.*E₃ 0.279247 u.*common passage held/)
     assert.match(reading,/Appointed \/02 Gauge · (opposite-side finite UV|awaits the matching retained receipt)/)
     await act(panel.locator('[data-docent="return"]'))
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()

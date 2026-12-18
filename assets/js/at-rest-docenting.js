@@ -350,7 +350,7 @@ export class AtRestDocenting {
       if (refusal) text.textContent = refusal
       else if (reading) {
         const lantern = reading.lanterning
-        const {bar, cloth, twist, continuity, centered_receiver: receiving, steering_column: column} = reading.readiness
+        const {bar, cloth, twist, continuity, wharf, centered_receiver: receiving, steering_column: column} = reading.readiness
         const tail = continuity?.charts.A
         const receiver = continuity?.eye?.A?.incidence
         const glass = continuity?.glass?.incidence
@@ -368,6 +368,10 @@ export class AtRestDocenting {
           `PITTONING BAR · What-FOR upon What-FOUR · ${bar.extents.letter_extents} Letter addresses and ${bar.extents.bar_extents} Bar extents · middle ${bar.middle.glyph}${bar.middle.index} · pivot ${coordinate(bar.pivot)} · mounted measure YELLOW.`,
           `Valve → Collar → Sail Cloth · ${cloth.disposition} · four source purchases${regards ? " at " + regards.sailclothSource : ""}. Supported Cup receives only with the signed Cloth, opened Horn and receiver.`,
           `Seat Pan control · signed closure margin ${cloth.seat_pan_margin.toFixed(2)}.`,
+          `Cup FROM Seat ${coordinate(wharf.seated.from_seat)} · signed along Regard ${wharf.seated.along_regarding.toFixed(6)} u. ` +
+            `Eye ${coordinate(wharf.seated.eye.origin)} · Light ${coordinate(wharf.seated.light.origin)}.`,
+          `${wharf.direction} · local Cylinder threshold ${coordinate(wharf.cylinder.threshold)} · ` +
+            `E₃ ${wharf.e.developed.toFixed(6)} u in its source frame · common passage held.`,
           `${twist.own_ship} · ${twist.degrees}° appointed material roll · ${twist.reciprocal} · ${twist.direction}. ` +
             (twist.applied ? "Roll recorded." : "Native mounting and signed handoff held."),
           `Horn through the Steering Column · ${column.source} · mount YELLOW.`,

@@ -6,17 +6,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
     ClaspedSections,
     CollarRegistration,
     Computatorium,
+    EmbodiedRegarding,
     FurnishingSurface,
     ProjectioningLaw,
     ProjectioningManifold,
     ResoundingReceiver,
+    ResponsiveApproach,
     TerminalBearinging,
     TheatreStanding,
+    ThereHereRegard,
     TraversalingPurchase,
     TwoZeroLocalities
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, norm: 1, sub: 2]
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
@@ -73,20 +76,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
         fitted_support: nil
       },
       steering_column: ProjectioningLaw.steering_column("A"),
-      twist: %{
-        degrees: 180,
-        own_ship: "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
-        reciprocal: "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
-        direction: "XT TOWARD YT FROM LEFT TO RIGHT",
-        recipient_source: @receiving,
-        receiving_axis: carried && axis(carried),
-        midpoint_comparisons: carried && orientations(carried),
-        applied: false,
-        signed_intermediate_handoff: nil,
-        supported_cup: nil
-      },
+      twist: twist_read(carried),
+      wharf: wharf(cards, medium),
       pending_unbuttoning:
         "RE-SOUNDING affords this presentation. Buttoning keeps its existing election."
+    }
+  end
+
+  @doc "Read the existing roll comparison without constructing unrelated Sounding panels."
+  def twist(cards), do: twist_read(TerminalBearinging.read(cards))
+
+  defp twist_read(carried) do
+    %{
+      degrees: 180,
+      own_ship: "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+      reciprocal: "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+      direction: "XT TOWARD YT FROM LEFT TO RIGHT",
+      recipient_source: @receiving,
+      receiving_axis: carried && axis(carried),
+      midpoint_comparisons: carried && orientations(carried),
+      applied: false,
+      signed_intermediate_handoff: nil,
+      supported_cup: nil
+    }
+  end
+
+  defp wharf(cards, medium) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, nil, "A")
+    cup = medium["soundCup"]
+    from_seat = sub(cup, body["seat"])
+    cylinder = ResponsiveApproach.source()["cylinder"]
+
+    %{
+      seated: %{
+        seat: body["seat"],
+        sacral: body["sacral"],
+        eye: body["eye"],
+        light: body["light"],
+        cup: cup,
+        cup_source: medium["source"],
+        from_seat: from_seat,
+        along_regarding: dot(from_seat, body["eye"]["direction"])
+      },
+      cylinder: Map.take(cylinder, ~w(id source threshold)),
+      e: ThereHereRegard.opening().e,
+      direction:
+        "Projectioning THROUGH the local Cylinder through E TOWARD the ENCOUNTERINGMENTING Wharf",
+      installed_crossing: nil
     }
   end
 

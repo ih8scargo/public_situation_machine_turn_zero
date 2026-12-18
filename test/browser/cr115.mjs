@@ -203,6 +203,13 @@ try {
     const comparison=await tone(b,!first)
     await a.enter()
     await b.enter()
+    await b.field("kind").selectOption("saved")
+    const ownSelection = await b.act("own", /No particular|Looking continues/)
+    if(!ownSelection.selected) {
+      await b.field("start").fill("1")
+      await b.field("count").fill("5")
+      await b.act("fashion", /Looking continues/)
+    }
     const current=await a.act("own",/No particular|native square units/)
     if(!current.selected) {
       await a.field("start").fill("3")
@@ -230,6 +237,7 @@ try {
       assert.equal(live.outcome,response)
       assert.equal(live.term,own.inquiry.term)
       assert.equal(live.hailingReceived,received)
+      assert.equal(Object.hasOwn(live,"comparison"),false)
       if(received) {
         assert.equal(live.observation.turn,1)
         assert.equal(live.observation.chart,"A")
@@ -244,7 +252,12 @@ try {
       const firstIssue=await issue()
       const old=await check("unreturned",false)
       await b.field("invitation").fill(firstIssue)
-      await b.act("metadata",/Private Regard/)
+      const review=await b.act("metadata",/Private Regard/)
+      assert.deepEqual(review.comparison.own.extent,[1,5])
+      assert.deepEqual(review.comparison.offered.extent,[3,10])
+      assert.equal(review.comparison.same_text,false)
+      assert.equal(Object.hasOwn(review.comparison.own,"particular"),false)
+      assert.match(await b.field("choice").textContent(),/Literal comparison.*different text/)
       await b.act("declined",/declined/)
       await check("declined",false)
       invitation=await issue()
@@ -431,7 +444,7 @@ try {
       if(resume) await a.act("end",empty)
     }
     await b.field("kind").selectOption("saved")
-    const ownB=await b.act("own",empty)
+    const ownB=await b.act("own",/Looking continues/)
     assert.equal(ownB.inquiry.received_here,0)
     await a.leave()
     await b.leave()

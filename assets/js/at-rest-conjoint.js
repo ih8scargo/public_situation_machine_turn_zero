@@ -1297,6 +1297,7 @@ export class AtRestConjoint {
     const fixed = gauge.a04
     const range = projectioningReference.curvature
     const nativeDeltas = succession?.anchored_traversaling
+    const authored = succession?.authored_course
     const filedBar = succession?.bar?.filed
     const preparedBar = succession?.bar?.prepared
     const sixthRows = [
@@ -1335,6 +1336,9 @@ export class AtRestConjoint {
         ...(succession.issuing ? [["XT TOWARD YT issuing point",
           "Signed directions both ways · " + succession.issuing.required]] : [])
       ] : []),
+      ...(authored ? [["Authored curvature", `TURN ${authored.turn} FROM TURN ${authored.preceding} · ` +
+        `${authored.mark_count} marks at ${authored.pocket} · developed Road ${authored.shape.developed.toFixed(6)} u · ` +
+        `end chord ${authored.shape.end_chord.toFixed(6)} u.`]] : []),
       ["SIXTH and SEVENTH", turn.standing === "recorded"
         ? `TURN ${turn.index} · ${turn.quadrangling.legs.join(" → ")} · signed SEVENTH carried.`
         : turn.required ?? "Standinging Landinging AT REST · acquisition unelected."]

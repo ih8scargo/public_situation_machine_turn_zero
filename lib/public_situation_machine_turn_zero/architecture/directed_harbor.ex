@@ -94,6 +94,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     }
   end
 
+  @doc "Compare the offered range with the recipient's current, explicitly elected range."
+  def literal_comparison(offer, own_source, recipient_room) do
+    with %{} = selection <- current(own_source, recipient_room) do
+      own = metadata(own_source, selection)
+
+      %{
+        basis: "exact authored graphemes in the two elected ranges",
+        offered: Map.take(offer, [:extent, :turn, :reference]),
+        own: Map.take(own, [:extent, :turn, :reference]),
+        same_text: own.particular == offer.particular
+      }
+    end
+  end
+
   # The nonce distinguishes repeated issues for exactly the same selection.
   # Do not expose the nonce, recipient key, profile, invitation or private frame.
   def record(grant) do

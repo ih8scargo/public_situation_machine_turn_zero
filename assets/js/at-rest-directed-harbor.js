@@ -349,7 +349,10 @@ export class DirectedHarbor {
         status.textContent = preview ? "Only these particulars for " + reply.audience + " if eligible. This preview does not confirm a profile exists. File ID, revision, Pocketing and the particular reference are included. Private Regard for up to " +
           reply.lifetime/60 + " minutes. You can withdraw access. No material receipt, onward authority or external send." :
           "Private Regard · independent Light then Ray FOR Regarding. Leave unanswered, decline or return privately. No material receipt, editing, licensing or onward rights."
-        part("result").textContent = JSON.stringify(reply.preview || {metadata:reply.metadata,visitor:reply.visitor,order:reply.order},null,2)
+        part("result").textContent = JSON.stringify(reply.preview || {
+          metadata: reply.metadata, visitor: reply.visitor, order: reply.order,
+          ...(reply.comparison ? {comparison: reply.comparison} : {})
+        }, null, 2)
         if (preview && reply.includesSection) {
           status.textContent += " On acceptance the selected J06 geometry, Squares, section and Ray references will also be available."
         } else if (reply.review) {
@@ -365,6 +368,11 @@ export class DirectedHarbor {
           part("choice").textContent="Receipt unavailable. Recover the current authored and saved TWO at TURN 0 on the same signed Pocketing and address."
         } else if (!preview) {
           part("choice").textContent = "Offered marks FOR Regarding. Use your own NINTH and saved TWO for local RE-SEATING. Traversaling consequence requires your voluntary full RE-STEP."
+        }
+        if (!preview && reply.comparison) {
+          const {own, offered, same_text: same} = reply.comparison
+          part("choice").textContent += ` Literal comparison · own marks ${own.extent.join("–")} ` +
+            `and offered marks ${offered.extent.join("–")} · ${same ? "identical text" : "different text"}.`
         }
         control("hail").hidden = !preview
         part("answer").hidden = preview

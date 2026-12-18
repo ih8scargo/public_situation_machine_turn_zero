@@ -403,7 +403,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
          true <-
            cage["id"] == get_in(t, ~w(reciprocalSuccession stringingCustody sourceLetter cage)),
          true <- cap == signed(hd(cage["native"]["faces"]), chart) do
-      twist = ResoundingReadiness.read(cards).twist
+      twist = ResoundingReadiness.twist(cards)
 
       %{
         rail: rail["id"],

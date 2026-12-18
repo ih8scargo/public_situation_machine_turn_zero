@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestOnOn,
     CardMotor,
+    DirectedHarbor,
     ProjectioningLaw,
     CardRelationings,
     ProjectioningManifold,
@@ -52,6 +53,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.cloth.receiving == nil
     assert reading.continuity == nil
     refute reading.twist.applied
+    assert reading.twist == ResoundingReadiness.twist(%{})
   end
 
   test "AT REST reads the registered pivot, separate extents and four Cloth purchases" do
@@ -77,6 +79,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.continuity == nil
     assert reading.pending_unbuttoning =~ "RE-SOUNDING affords"
     assert reading.twist.degrees == 180
+    assert reading.twist == ResoundingReadiness.twist(CardMotor.initial())
+    assert reading.wharf.seated.seat == [3, 1, -3]
+    assert reading.wharf.seated.along_regarding < 0
+    refute reading.wharf.seated.eye["origin"] == reading.wharf.seated.light["origin"]
+    assert reading.wharf.e.addresses == [3]
+    assert reading.wharf.installed_crossing == nil
     assert reading.twist.receiving_axis == nil
     assert reading.centered_receiver.gauge == nil
     assert reading.centered_receiver.five.a != reading.centered_receiver.seventh.a
@@ -90,6 +98,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.twist.supported_cup == nil
     assert {:error, refusal} = ProjectioningLaw.horn_release(%{}, %{"already_rolled" => true})
     assert refusal =~ "duplicate roll"
+  end
+
+  test "literal comparison requires the recipient's current elected range and shares no phrase" do
+    source = %{id: "own", text: "Cue", extent: 3, file: %{}, pocket: "two", index: 0, phase: nil}
+
+    pick = %{
+      "source" => "own",
+      "occasion" => "elected",
+      "start" => 1,
+      "count" => 3,
+      "bearing" => "need-for-provision"
+    }
+
+    room = %{"harborLooking" => %{"own" => pick}}
+    offer = %{particular: "Cue", extent: [5, 7], turn: 2, reference: "private-grant"}
+
+    assert %{same_text: true, own: %{turn: 0, extent: [1, 3]}, offered: %{turn: 2}} =
+             reading = DirectedHarbor.literal_comparison(offer, source, room)
+
+    refute inspect(reading) =~ "Cue"
+
+    assert %{same_text: false} =
+             DirectedHarbor.literal_comparison(%{offer | particular: "cue"}, source, room)
+
+    assert DirectedHarbor.literal_comparison(offer, %{source | id: "stale"}, room) == nil
+    assert DirectedHarbor.literal_comparison(offer, source, %{}) == nil
   end
 
   test "the appointed Gauge retains both signed sides and rejects other occurrences" do

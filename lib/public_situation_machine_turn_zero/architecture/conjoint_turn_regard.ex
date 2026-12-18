@@ -145,6 +145,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
         door_sequence: door_sequence(cards, chart),
         revision: binding.term,
         road: current.road,
+        authored_course: %{
+          turn: binding.turn,
+          preceding: binding.predecessor,
+          pocket: binding.pocket,
+          address: binding.address,
+          file: binding.file,
+          revision: binding.term,
+          mark_count: binding.reservation.extent,
+          retained_turns:
+            Enum.reject(history, &is_nil/1)
+            |> Enum.map(&Map.take(&1, [:turn, :occurrence, :shape])),
+          shape: current.shape
+        },
         oag: %{
           station: AtRestTableGauge.toy_station(),
           arrival: nil,
@@ -188,6 +201,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
          %{"path" => [from | _] = path} = road <- FurnishingSurface.acquired_road(turn) do
       toward = List.last(path)
       displacement = sub(toward, from)
+      end_chord = norm(displacement)
       %{across: across, up: up, out: out} = Computatorium.axes()
       volume = dot(across, cross(up, out))
       points = Enum.map(path, &CardRelationings.point(&1, chart))
@@ -203,6 +217,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointTurnRegard do
         up_by: dot(displacement, cross(out, across)) / volume,
         out_by: dot(displacement, cross(across, up)) / volume,
         filed_bar: filed_bar(cards, turn),
+        shape: %{
+          developed: road["developed"],
+          end_chord: end_chord,
+          excess: road["developed"] - end_chord
+        },
         road: %{
           registration: road["registration"],
           interval: road["interval"],
