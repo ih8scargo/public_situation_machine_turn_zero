@@ -1,0 +1,361 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-j06-elevation/entry.json",
+    "commit": "cf247224631a520600627e1e3fc856297494703b"
+  },
+  "candidate": "7726af5dbfbd9ec4f3492f2a133f0b7ec050a4d3",
+  "executable": {
+    "commit": "7726af5dbfbd9ec4f3492f2a133f0b7ec050a4d3",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "7726af5dbfbd9ec4f3492f2a133f0b7ec050a4d3",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-directed-harbor.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-j06-elevation/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-j06-elevation.json",
+    "lib/public_situation_machine_turn_zero/architecture/j06_reference_incidence.ex",
+    "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/reciprocal_optics.ex",
+    "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex",
+    "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "test/browser/cr115.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The fixed geometry, native source, independently signed owner frames and occurrence guards carry. The phase-scoped read preserves exact Hailing custody, finite refusals and the separate qualification for actual mount, passage and acquisition."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Full precommit passed 698 tests with zero failures and one inherited skip. Eleven focused native tests and the asset build passed. The separate B own-File replay recovered signed surface_open at occasion 9, carried SEVENTH inverse and wrong-face, duplicate and stale refusals. Both ordered intersections and their inverse were separately recalculated from the captured native operands.",
+      "evidence": {
+        "commit": "8032a9c978c7e8046b837c6f622c8fb9b7b63a96",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-j06-elevation/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The original two-owner Hailing course served the exact candidate in pointer, touch and landscape keyboard. Each layout passed decline and replacement, exact receipt, Return and withdrawal, unchanged A TURN 1 and B TURN 0, and both owners’ reserved Arc readings.",
+      "evidence": {
+        "commit": "8032a9c978c7e8046b837c6f622c8fb9b7b63a96",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-j06-elevation/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s current SAME JANUSITE Return and Earline’s predecessor replay were consulted. This successor has no separately delivered independent replay."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted verification follows the push of this immutable seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Eighteenth conformity passed in precommit.",
+      "evidence": {
+        "commit": "8032a9c978c7e8046b837c6f622c8fb9b7b63a96",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-j06-elevation/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Preserve AT REST YELLOW and suspended Human Furnishing. Use only the appointed synthetic course, exact single elected RE-STEP and owner-local receiving authority.",
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance.",
+    "Camera–Monitor common incidence, the THROUGHBY SEVENTH transform, actual signed pivot and elected Reservationing-to-Standing remain to be qualified. Maintain Camera WITH Eye, the independent stationary references and owner-local scope.",
+    "The Human has appointed the Hip–Sacral PITTONING THREE as the source carried THROUGHBY SEVENTH in Doll Upstanding. Qualify same-occurrence transport, carried frame, Camera WITH Eye pose, incidence and inverse separately.",
+    "Recover the appointed ordered THREE–FOUR–FIVE through the Purchasing Point toward SEVENTH. Retain A’s established computational RE-STEP and B’s separate native readiness and Human choice.",
+    "Directed Road travel, elected OAG station arrival, same-TURN signed UP BY and OUT BY, Side–Side retention and Folder PINNING require their exact native inputs. No assignment of available CUBICAL faces is authorized.",
+    "Road rotary return resolves toward Point/ZERO. Qualify the elected HERE/THERE Ray/Light extent and native signed station registration. Stand down from additional Projectioning storage and face-allocation work.",
+    "The constitutional ZERO–ONE, registered Cage edge, Road Point and Gauge station have distinct source offices. PRETEND Weighted Traversaling is authorized for bounded comparison. Signed budget-to-effort and elected station/retention require their exact operands. The centered SIX Arc Return and genuine finite issuing bounds carry.",
+    "The two reserved Semantical ZEROs are read as separate furnished offices. Actual Head adoption requires the existing signed succession. Actual Interim Tail PINNING and independently admitted finite Cage issuing, mounted elected WIDTH and consent retain their own qualification.",
+    "Physical Monitor stands at the S-E-A-M at TWO. The authored THREE seam retains its own office. Preserve nested TWO/FOUR/SIX/EIGHT and the established FOUR-through-SIXTEEN circuit at their signed scope. Elected corner-to-Gauge registration remains due.",
+    "Derive Needle relinquishment from the lawful elected RE-STEP in the same signed occurrence. Preserve COB ONE’s separately qualified completion and Return, optional Human PIVOTING/STAGING, renewed holding, and existing LOCK and receipt guards.",
+    "Keep ordinal, event, elapsed pulse and acquired material TURN distinct. XT Head Reference Arc and right-hand YT Tail Traversaling Arc identities carry THROUGH SIX. Elected return line, two fitted arc geometries, Camera and OAG correspondence remain due.",
+    "Retain independently owner-local FT/TF offices, current source and recipient consent, prospective Tail and the intact privacy boundary. Actual fitted finite receiving aperture, selected forward Light and signed WIDTH, same-occurrence support, material RE-STEP and B’s actual Tail PINNING retain separate qualification.",
+    "The ultimate particular PRETEND effort election is open for Human Fashioning. Signed receiver fitness, OAG station binding and all other native required readiness retain qualification.",
+    "Each Tuple Ship keeps two owner-local Archways and ONE near operative aperture. Preserve historical names, eight unequal Camera Bearings, projected TWO mediated by NINTH, actual SEVENTH clearance, the appointed Table halves, and independently elected B RE-SEATING/RE-STEP without common native apparatus or mandatory matching Door numbers.",
+    "The Tail OUT OF Monitor is PRETEND presentation; retain the authored material, prepared and actual held sources separately. Preserve R51, the four rear Sail Cloth purchases and each internal/external office. Two arcs each have a forward and reciprocal reading; mounted fits, COB ONE same-occurrence RETURN and actual PINNING HERE retain their own qualified evidence and no extra trigger.",
+    "Preserve the fixed literal NEAR and Monitor planes, the filed J06 interval and owner-local incidence. The 45° PRETEND and 35.264389683° SEVENTH elevation appointments retain their separate sources and phases. A qualified B mount, support, clearance and signed receipt must carry their own evidence."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-j06-elevation.json"
+}
