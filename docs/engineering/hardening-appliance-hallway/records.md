@@ -692,3 +692,7 @@ The signed Atlas distinguishes readable Flat stock, both finite cuts, the projec
 ### Bill Green XXIV · Incoming Correspondencing and reciprocal half-turn
 
 Existing informational paths retain independent B and C source TERMS in A’s own ROOMING. Signed reciprocal chart Return preserves the offered section. Detached 180° trials reverse orientation while all tested finite incoming crossings remain held and both signed SEAM misses stand. [Return](bill-xxii-janusite-atlas/bill-xxiv-incoming-correspondencing-half-turn.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#incoming-correspondencing-half-turn) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-incoming-correspondencing-half-turn/return.json)
+
+### Bill Green XXIV · STEADY PLUS STEADY, two OVER ACROSS Relationings and SEVENTH
+
+Matching A/B reliable dimensions and signed poses support both courses. B’s own Table read and registered Road keep exact chart Return at TURN 0. Separate Pathway controls preserve independent incoming election and refusal. The elected particular material Return Line and receiving SEVENTH remain held. [Return](bill-xxii-janusite-atlas/bill-xxiv-steady-two-over-across-return-line.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#steady-two-over-across-return-line) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-steady-two-over-across-return-line/return.json)

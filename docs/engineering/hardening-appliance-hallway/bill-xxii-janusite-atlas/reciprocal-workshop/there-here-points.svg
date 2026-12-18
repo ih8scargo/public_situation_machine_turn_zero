@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="13868pt" viewBox="0 0 950.4 13868" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="950.4pt" height="14415pt" viewBox="0 0 950.4 14415" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <title>Bill XXIII THERE-HERE signed Atlas plate</title>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -4182,5 +4182,52 @@ L 689.370728 969.743158
   <text x="25" y="377" font-size="12">Finite SEAM controls · B TWO .534454429 u beyond the end · R59 .273857317 u below</text>
   <text x="25" y="399" font-size="12">Signed reorientation remains a detached trial. Mounted incoming presentation is held.</text>
   <text x="25" y="423" font-size="12">Favorable PRETEND OVER ACROSS preserved · RE-SOUNDING remains PENDING UN-BUTTONING</text>
+</g>
+<g id="steady-two-over-across-return-line" transform="translate(0 13882)" font-family="sans-serif" fill="#1f2d34">
+  <title>STEADY PLUS STEADY and the two OVER ACROSS courses</title>
+  <desc>Signed B plan and local file route beside the independent reciprocal recipients. SEVENTH remains prepared at TURN zero.</desc>
+  <rect x="10" y="0" width="930" height="518" rx="9" fill="#fbfaf6" stroke="#a9b4b2"/>
+  <text x="25" y="32" font-size="23" font-weight="700">STEADY PLUS STEADY · TWO OVER ACROSS</text>
+  <text x="25" y="56" font-size="12">Bill Green XXIV · B’s signed plan, registered Return Line and reciprocal Regard</text>
+  <rect x="25" y="73" width="444" height="300" rx="7" fill="#fff" stroke="#c3cccb"/>
+  <rect x="483" y="73" width="442" height="300" rx="7" fill="#fff" stroke="#c3cccb"/>
+  <text x="41" y="100" font-size="15" font-weight="700">Across B’s Table · one owner</text>
+  <text x="41" y="325" font-size="11">NINTH → SEVENTH → FIFTH → TWO · B’s signed X′/Y′ plan</text>
+  <path d="M67 230v-30m0 30h29" fill="none" stroke="#66777f"/>
+  <text x="57" y="195" font-size="10">+Y′</text>
+  <text x="99" y="233" font-size="10">+X′</text>
+  <polyline points="150.841,114.030 209.846,186.148" fill="none" stroke="#778d8c" stroke-width="3"/>
+  <circle cx="120.049" cy="153.053" r="4" fill="#778d8c"/>
+  <text x="68" y="166" font-size="11">Table anchor</text>
+  <text x="199" y="151" font-size="11">Finite rim · 1.455952434 u</text>
+  <polyline points="146.300,283.129 231.895,213.097" fill="none" stroke="#285675" stroke-width="2" stroke-dasharray="5 3"/>
+  <polyline points="189.226,237.634 195.881,233.084 202.535,228.534 208.407,225.446 214.279,222.359 220.151,219.271 226.023,216.184 231.895,213.097" fill="none" stroke="#a95e34" stroke-width="2.5"/>
+  <g fill="#a95e34"><circle cx="189.226" cy="237.634" r="2.3"/><circle cx="195.881" cy="233.084" r="2.3"/><circle cx="202.535" cy="228.534" r="2.3"/><circle cx="208.407" cy="225.446" r="2.3"/><circle cx="214.279" cy="222.359" r="2.3"/><circle cx="220.151" cy="219.271" r="2.3"/><circle cx="226.023" cy="216.184" r="2.3"/><circle cx="231.895" cy="213.097" r="2.3"/></g>
+  <circle cx="146.300" cy="283.129" r="4" fill="#285675"/>
+  <circle cx="231.895" cy="213.097" r="4" fill="#285675"/>
+  <text x="114" y="301" font-size="11">B HERE /01</text>
+  <text x="246" y="218" font-size="11">B TWO /02</text>
+  <path d="M192 239L214 274H241" stroke="#a95e34" fill="none"/>
+  <text x="246" y="275" font-size="11" fill="#884829">M19 → E25 · registered Road</text>
+  <text x="41" y="343" font-size="11">HERE → TWO · 1.728035085 u · stock +Z′ and .04 u deep</text>
+  <text x="41" y="361" font-size="11">TURN 0 · SEVENTH prepared at 0 · no occupancy or material receipt</text>
+  <text x="499" y="100" font-size="15" font-weight="700">Across from HERE · independent owners</text>
+  <text x="499" y="120" font-size="11">Informational Pathway controls · each receiver owns its election</text>
+  <rect x="508" y="156" width="142" height="42" rx="5" fill="#eef3f5" stroke="#a9b9c3"/>
+  <rect x="755" y="156" width="142" height="42" rx="5" fill="#eef3f5" stroke="#a9b9c3"/>
+  <rect x="755" y="237" width="142" height="42" rx="5" fill="#eef3f5" stroke="#a9b9c3"/>
+  <text x="527" y="182" font-size="12">A · own Frame</text>
+  <text x="775" y="182" font-size="12">B · own Frame</text>
+  <text x="775" y="263" font-size="12">C · own Frame</text>
+  <path d="M650 166H755l-7,-4 m7,4l-7,4 M755 188H650l7,-4 m-7,4l7,4 M755 253L650 198l8,1 m-8,-1l6,7" fill="none" stroke="#285675" stroke-width="1.7"/>
+  <text x="666" y="237" font-size="11" fill="#285675">C → A</text>
+  <text x="499" y="310" font-size="11">A and B elect separate receipts · A reads B’s and C’s own TERMS</text>
+  <text x="499" y="332" font-size="11">Wrong recipient and replay refused · zero material TURNs</text>
+  <text x="499" y="353" font-size="11">Authored particular Line and incoming material binding remain held</text>
+  <text x="25" y="400" font-size="12">A/B · Monitor 2.40 × 1.80 · Glass 1.60 × 1.30 · Flat and cuts 1.70 × .74 · wider 3.608490566 × 1.3275 · HERE 4 × 4 u</text>
+  <text x="25" y="425" font-size="12">THROUGH SEVENTH · teacher’s furnished Bearing → recipient’s own Frame, COB, PITTONING and PINNING</text>
+  <text x="25" y="450" font-size="12">Fixed adverse · B TWO .534454429 u beyond · R59 .273857317 u below · historical .016 u material</text>
+  <text x="25" y="475" font-size="12">Favorable PRETEND OVER ACROSS preserved · AT REST YELLOW · Human Furnishing suspended</text>
+  <text x="25" y="500" font-size="11">RE-SOUNDING remains PENDING UN-BUTTONING</text>
 </g>
 </svg>
