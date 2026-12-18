@@ -388,6 +388,10 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 [Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json) · [Interim Source Return](earline-zero-one-oag/interim.md) · [Interim Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-interim/return.json). [NEAR Aperture and Reserved ZEROs Return](earline-zero-one-oag/near-aperture-reserved-zeros.md). [S-E-A-M at TWO and FOUR THROUGH SIXTEEN Return](earline-zero-one-oag/seam-two-sixteen-oag.md). The Workshop and office matrices, all four native corner Regardings in both charts and strict finite boundary refusals were independently verified. Exact `7f41802d` connected OAG reproduced ordered UP/OUT and exact Return. NEAR/FAR, Monitor and reliable FOUR have separate source bounds. Distinct reserved references verified at phase zero. Elected station arrival, fitted WIDTH, ordinary explicit ZERO standings and the PRETEND effort mapping remain open. AT REST YELLOW.
 
+### Earline · 27–26–25, scissors, two Arc PINNINGs, Gauge and Bar
+
+[Receiving Return](earline-cob-roundabout/scissors-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-scissors-gauge-bar-receiving/return.json). Exact `ad93c98d` is ready for independent baseline replay. AT REST YELLOW.
+
 ### Earline · ONE Little ROUNDING Footing, two Arc PINNINGs and Teacher–Student Screen
 
 [Receiving Return](earline-cob-roundabout/eighth-turn-receiving.md) · [Independent exact baseline](earline-cob-roundabout/eighth-turn-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-eighth-turn-exact/return.json). Exact `511ce69f` preserves straight SIXTH, independent owner and Toe records, and ordinary Return across all three layouts. Detached B +45° leaves .026851360 depth units early with two finite UV misses and no common forward Light. Actual local turn, mounted receiver and Arc PINNINGs remain held. AT REST YELLOW.
