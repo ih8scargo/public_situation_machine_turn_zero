@@ -89,7 +89,7 @@ export function receiptLines(r) {
     ...(bar ? [
       "TWELVE Reference Bar · SIX HERE + SIX OVER ACROSS · junction and support held",
       `Local Screen centers · A [${point(bar.here.screen.center)}] · B [${point(bar.over_across.screen.center)}] · directed extent ${bar.center_relation.chord.toFixed(6)}`,
-      ...(bar.here.near ? [`A’s literal NEAR · corner diagonal ${bar.here.near.diagonal_extent.toFixed(6)} extents · center aim ${bar.here.near.eye_to_other_center?.inside ? "within the face" : "finite passage held"}`] : [])
+      ...(bar.here.near ? [`A’s literal NEAR · unit-corner trial ${bar.here.near.unit_corner_comparison.extent.toFixed(6)} extents · center aim ${bar.here.near.eye_to_other_center?.inside ? "within the face" : "finite passage held"}`] : [])
     ] : []),
     ...(reference?.literal_near && reference?.monitor_stock ? [
       "Filed J06 screen · literal NEAR "+(reference.literal_near.coincident ? "coincident" : "separate plane")+

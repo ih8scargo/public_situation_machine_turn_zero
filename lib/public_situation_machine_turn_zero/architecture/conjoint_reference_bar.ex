@@ -11,7 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @epsilon 1.0e-9
   @appointment "aec777ce233c592400fd166e21e23a73f6764f34 · THREE and FOUR"
@@ -73,6 +73,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
       screen: %{
         center: CardRelationings.point(side.plane["center"], chart),
         corners: visible.screen,
+        eye_to_other_center:
+          ProjectioningManifold.incidence(visible.screen, eye.origin, sub(target, eye.origin)),
         target_local:
           CardThreshold.chart(
             CardRelationings.native_point(target, chart),
@@ -88,7 +90,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
     }
   end
 
-  defp aperture(%{corners: [lower, right, upper, _] = corners} = near, here, eye, target) do
+  defp aperture(%{corners: [lower, right, upper, left] = corners} = near, here, eye, target) do
+    trial = add(add(lower, unit(sub(right, lower))), unit(sub(left, lower)))
+
     %{
       source: near.source,
       center: mean(corners),
@@ -97,7 +101,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
       height: near.height,
       diagonal: [lower, upper],
       diagonal_extent: norm(sub(upper, lower)),
-      diagonal_over_width: norm(sub(upper, lower)) / norm(sub(right, lower)),
+      unit_corner_comparison: %{
+        line: [lower, trial],
+        extent: norm(sub(trial, lower)),
+        finite: ProjectioningManifold.incidence(corners, eye.origin, sub(trial, eye.origin)),
+        corner_control:
+          ProjectioningManifold.incidence(corners, eye.origin, sub(lower, eye.origin))
+      },
       here_to_other_center: ProjectioningManifold.incidence(corners, here, sub(target, here)),
       eye_to_other_center:
         ProjectioningManifold.incidence(corners, eye.origin, sub(target, eye.origin)),
@@ -141,6 +151,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointReferenceBar do
       next: Map.take(following, [:index, :sample, :degrees, :point]),
       winding: Map.take(winding, [:index, :sample, :degrees, :point]),
       signed_step: delta,
+      reverse_step: scale(delta, -1),
       pitch: pitch,
       up_from_here: up,
       down_from_here: -up,
