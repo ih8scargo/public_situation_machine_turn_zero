@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2855" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 3170" role="img" aria-labelledby="title desc">
 <title id="title">27–26–25 signed Inspectioning</title>
 <desc id="desc">Two signed projections, three groups of authored occurrences, 25 historical positions and separate Gauge, Bar and optical TURN histories, with an added signed Table section and the original J06 refusal.</desc>
 <style>
 text{font-family:DejaVu Sans,sans-serif;fill:#14253f;font-size:16px}.title{font-size:32px;font-weight:700}.sub{font-size:17px;fill:#455675}.head{font-size:20px;font-weight:700}.small{font-size:14px}.tiny{font-size:12px}.bold{font-weight:700}.muted{fill:#4b5f76}.panel{fill:#fff;stroke:#d7e1ed}.grid{stroke:#e7edf4;stroke-width:1}.axis{stroke:#9aacc1;stroke-width:1}.ref{stroke:#12696b;color:#12696b;stroke-width:3}.tail{stroke:#9c460b;color:#9c460b;stroke-width:4}.four{stroke:#49677d;color:#49677d;stroke-width:1.8}.rail{stroke:#3361a3;color:#3361a3;stroke-width:2.7}.trial{stroke:#a5445c;color:#a5445c;stroke-width:2.5;stroke-dasharray:6 4}.light{stroke:#73549c;color:#73549c;stroke-width:2.5;stroke-dasharray:5 3}.none{fill:none}.fill-ref{fill:#12696b}.fill-tail{fill:#9c460b}.fill-trial{fill:#a5445c}.fill-rail{fill:#3361a3}
 </style>
 <defs><marker id="arrow" viewBox="0 0 9 6" refX="8" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L9 3L0 6z" fill="#12696b"/></marker><marker id="end" viewBox="0 0 9 6" refX="8" refY="3" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L9 3L0 6z" fill="#49677d"/></marker></defs>
-<rect width="1200" height="2855" fill="#f3f7fb"/>
+<rect width="1200" height="3170" fill="#f3f7fb"/>
 <text x="35" y="53" class="title" text-anchor="start">27–26–25 · Scissors, Gauge and Bar</text>
 <text x="36" y="82" class="sub" text-anchor="start">SAME JANUSITE Atlas · Bill Green XXIII · signed source comparisons and discrete TURN register</text>
 <text x="1165" y="53" class="small bold" text-anchor="end">AT REST YELLOW</text>
@@ -467,4 +467,22 @@ text{font-family:DejaVu Sans,sans-serif;fill:#14253f;font-size:16px}.title{font-
 <text x="612" y="2599" class="tiny" text-anchor="start">Aim -0.220643, -0.661930, +0.716355 · 44° × 44°</text>
 <text x="612" y="2768" class="tiny" text-anchor="start">First axial rendered hit: seat · 7.311951 u</text>
 <text x="56" y="2801" class="small" text-anchor="start">Dashed aim is the rendered source direction. Available field, per-point visibility and material fit belong to separate reads.</text>
+
+<rect x="0" y="2855" width="1200" height="315" fill="#f3f7fb"/>
+<rect x="34" y="2874" width="1132" height="260" rx="9" fill="#fbfcf6" stroke="#d0ded4"/>
+<text x="54" y="2910" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#183b37" font-weight="bold">OAG · registered occurrence, possible reading and Human meaning</text>
+<text x="54" y="2954" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#183b37" font-weight="bold">Registrationing</text>
+<text x="54" y="2984" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Own authenticated TURNs</text>
+<text x="54" y="3006" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Signed excursions and Arc PINNINGs</text>
+<text x="54" y="3028" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Measured stock, support and receipt</text>
+<text x="426" y="2954" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#183b37" font-weight="bold">Outreading-Menting</text>
+<text x="426" y="2984" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Historical Weather Shape resources</text>
+<text x="426" y="3006" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Comparable courses and adverse history</text>
+<text x="426" y="3028" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Mastery and false recovery share SL5</text>
+<text x="798" y="2954" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#183b37" font-weight="bold">Interpretationing</text>
+<text x="798" y="2984" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">Particular Constitutioning Human</text>
+<text x="798" y="3006" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">May elect, decline, or revise meaning</text>
+<text x="798" y="3028" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">The registered occurrence stays intact</text>
+<text x="54" y="3084" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">The existing OAG furnishes resources FOR Regarding. Meaning and actual material receipt carry separate authority.</text>
+<text x="54" y="3113" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#183b37" font-weight="normal">No semantic selection is required for ordinary Regarding. The physical wider-arc inquiry remains held.</text>
 </svg>
