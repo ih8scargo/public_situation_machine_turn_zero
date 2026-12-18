@@ -2,6 +2,8 @@
 
 **AT REST YELLOW. Human Furnishing remains suspended.** The Human's Operator Clock PRINT continues the standing ZERO–ONE commissioning. It gives the two reserved Semantical ZEROs their XT and YT circular offices and directs the elected arc correspondence toward the existing Gauge. The latest exact Gobbs executable is `b16e0c96006f7a464392531c4b691c2538850db2`. Its ordinary Closure reads NEAR, FAR, native stock and reliable FOUR separately. Its authenticated ROOMING stands up both owner-local reservations and adopts the authored Head under the retained conditions. Tail PINNING remains held. Those findings advance the prior Atlas read at their reported scope. [Human PRINT][print] · [Preceding Atlas Return](near-aperture-nil-retreading.md) · [Gobbs's verified Return][gobbs]
 
+CR-002 continues under the live Conjoined Regarding locality at the consulted revision. Earline’s independent source and connected OAG controls precede Gobbs’s exact supplemental candidate. They confirm the two SIXTEEN registers, strict finite bounds and exact signed tick Return at their examined scope. They leave the newer reserved-office and fitted WIDTH qualification to that successor’s own evidence. [CR-002][cr002] · [Earline’s signed Return][earline]
+
 ## Time, the native Clock and lawful ONE–TWO
 
 | Office | Exact recovered source and limit |
@@ -85,7 +87,7 @@ Sixteen detached JavaScript controls passed on Gobbs's exact executable. The exi
 [quill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L26
 [cards]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/priv/grounding/eighteenth/configurationings.json
 [quill-doc]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/docs/workshop-snail-body-quilling.md
-[u]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/docs/architecture/inspectioning/constitutional-recovery-working-machine.md#2-medium-configurationing
+[u]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/docs/architecture/inspectioning/constitutional-recovery-working-machine.md#2-steady-plus-steady-the-human-and-the-two-u-references
 [chart]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/priv/grounding/twentieth/lawful-relationings.json
 [three-four]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/docs/architecture/geometry/three-four-offset-v9-2026-11-15.md
 [centered]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b16e0c96006f7a464392531c4b691c2538850db2/docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-at-rest/weightless-cob-return.md
@@ -99,3 +101,5 @@ Sixteen detached JavaScript controls passed on Gobbs's exact executable. The exi
 [print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c1e6a45040cbd4fdaf27f6f31fc9628fdc66c10/docs/engineering/hardening-appliance-hallway/addenda/conjoint-operator-clock-one-two-xt-yt-arcs-through-six-2026-12-17.md
 [gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0fe5f699ef85f92e5d444915848d3e7f4c6d0245/docs/engineering/hardening-appliance-hallway/gobbs-near-aperture-reserved-zeros/README.md
 [candidate]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/b16e0c96006f7a464392531c4b691c2538850db2
+[cr002]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2fe9901256217e8b2c7bc05bc1d6ef94f738da04/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f34132e7344aa2f7975a48a0ef8c652c2b16de83/docs/engineering/hardening-appliance-hallway/earline-zero-one-oag/seam-two-sixteen-oag.md
