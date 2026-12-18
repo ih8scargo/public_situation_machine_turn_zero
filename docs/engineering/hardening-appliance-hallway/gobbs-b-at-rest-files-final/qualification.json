@@ -1,0 +1,444 @@
+{
+  "nativeExecutable": "7d4fea3667892860f54c802d18dea7133b83a4c1",
+  "servedTree": "b5460425503bb36c2e341625d30a9e956d79d64e",
+  "focusedExUnit": 46,
+  "before": {
+    "native": {
+      "missingDraftAndElectionExpected": true,
+      "heldMaterialLock": true
+    },
+    "flat": {
+      "cornersB": [
+        [
+          5.82,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.8800000000000003
+        ],
+        [
+          5.82,
+          4.02,
+          -3.8800000000000003
+        ]
+      ],
+      "opticalCuts": [
+        {
+          "width": 1.7000000000000002,
+          "cornersB": [
+            [
+              5.9399999999999995,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.02,
+              -3.8800000000000003
+            ]
+          ],
+          "height": 0.7400000000000002,
+          "nativeYPrime": 4.02
+        },
+        {
+          "width": 1.7000000000000002,
+          "cornersB": [
+            [
+              5.9399999999999995,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.14,
+              -3.8800000000000003
+            ]
+          ],
+          "height": 0.7400000000000002,
+          "nativeYPrime": 4.14
+        },
+        {
+          "width": 3.6084905660377347,
+          "cornersB": [
+            [
+              5.872641509433962,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -6.855
+            ],
+            [
+              5.872641509433962,
+              6.52,
+              -6.855
+            ]
+          ],
+          "height": 1.3275000000000006,
+          "nativeYPrime": 6.52
+        }
+      ],
+      "hereB": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ]
+      ],
+      "seamB": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eyeThrough": true,
+      "aimedLightThrough": true,
+      "fiveThrough": false,
+      "tenthCorner": null
+    },
+    "stage": "entering",
+    "turn": 0,
+    "waistband": {
+      "fold": 0.0,
+      "sources": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections"
+      },
+      "developed": 1.825054052722123
+    },
+    "ownerFramesDistinct": true,
+    "standingUnchangedByRead": true,
+    "sourceFiles": [
+      {
+        "folder": "garden",
+        "id": "garden-notes",
+        "kind": "text",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      {
+        "folder": "plans",
+        "id": "garden-log",
+        "kind": "structured",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+        "source": "priv/grounding/garden-log.json"
+      }
+    ],
+    "ownDoor": "ROOMING/01",
+    "firstLocativeBound": true,
+    "foreignScopeRefused": true,
+    "staleFileAndStandingRefused": true,
+    "noCabinetMaterialOrIncomingReceipt": true
+  },
+  "after": {
+    "native": {
+      "stopping": "Reached the current Groundward Holding.",
+      "steps": [
+        "Recovering",
+        "Correspondencing",
+        "Recursioning",
+        "Recursioning"
+      ],
+      "independentSavedTwo": true,
+      "preparationAtSavedTwo": {
+        "savedOne": true,
+        "fromTurn": 0,
+        "ownHolding": true,
+        "ownTerm": true,
+        "authoringFrame": true,
+        "pocketMatchesSavedTwo": false,
+        "addressMatchesSavedTwo": true,
+        "preparedPocket": "rooming:pretend/01/pocketing/01",
+        "signedTwoSource": "rooming:pretend/01/pocketing/02"
+      },
+      "ownerLocalOpening": null
+    },
+    "flat": {
+      "cornersB": [
+        [
+          5.82,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.8800000000000003
+        ],
+        [
+          5.82,
+          4.02,
+          -3.8800000000000003
+        ]
+      ],
+      "opticalCuts": [
+        {
+          "width": 1.7000000000000002,
+          "cornersB": [
+            [
+              5.9399999999999995,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.14
+            ],
+            [
+              7.64,
+              4.02,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.02,
+              -3.8800000000000003
+            ]
+          ],
+          "height": 0.7400000000000002,
+          "nativeYPrime": 4.02
+        },
+        {
+          "width": 1.7000000000000002,
+          "cornersB": [
+            [
+              5.9399999999999995,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.14
+            ],
+            [
+              7.64,
+              4.14,
+              -3.8800000000000003
+            ],
+            [
+              5.9399999999999995,
+              4.14,
+              -3.8800000000000003
+            ]
+          ],
+          "height": 0.7400000000000002,
+          "nativeYPrime": 4.14
+        },
+        {
+          "width": 3.6084905660377347,
+          "cornersB": [
+            [
+              5.872641509433962,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -5.5275
+            ],
+            [
+              9.481132075471697,
+              6.52,
+              -6.855
+            ],
+            [
+              5.872641509433962,
+              6.52,
+              -6.855
+            ]
+          ],
+          "height": 1.3275000000000006,
+          "nativeYPrime": 6.52
+        }
+      ],
+      "hereB": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ]
+      ],
+      "seamB": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ]
+      ],
+      "eyeThrough": true,
+      "aimedLightThrough": true,
+      "fiveThrough": false,
+      "tenthCorner": null
+    },
+    "stage": "after-authoring",
+    "turn": 0,
+    "waistband": {
+      "fold": 0.0,
+      "sources": {
+        "fold": "continuing-relationings.json#/pivot/upper/step",
+        "sections": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+        "seam": "twentieth-c-relationings.json#/seam/halfSections"
+      },
+      "developed": 1.825054052722123
+    },
+    "ownerFramesDistinct": true,
+    "standingUnchangedByRead": true,
+    "sourceFiles": [
+      {
+        "folder": "garden",
+        "id": "garden-notes",
+        "kind": "text",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      {
+        "folder": "plans",
+        "id": "garden-log",
+        "kind": "structured",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+        "source": "priv/grounding/garden-log.json"
+      }
+    ],
+    "ownDoor": "ROOMING/01",
+    "firstLocativeBound": true,
+    "foreignScopeRefused": true,
+    "staleFileAndStandingRefused": true,
+    "noCabinetMaterialOrIncomingReceipt": true
+  },
+  "bootstrappedFiling": {
+    "phase": "Owner-local PENDING UN-BUTTONING preparation",
+    "turn": 0,
+    "preparationRefusedForMissingLanterningQualification": true,
+    "parentCatalogueUnchanged": true,
+    "otherCatalogueUnchanged": true,
+    "acquiredMaterial": null
+  },
+  "connected": {
+    "relinquishment": true,
+    "supersededRefusal": true,
+    "courses": [
+      {
+        "turn": 0,
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer"
+      },
+      {
+        "turn": 0,
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch"
+      },
+      {
+        "turn": 0,
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard"
+      }
+    ]
+  },
+  "laterDistinctFixture": {
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "receiverUnchanged": true
+  }
+}

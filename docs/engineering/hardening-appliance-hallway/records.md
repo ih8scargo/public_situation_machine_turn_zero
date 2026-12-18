@@ -722,3 +722,7 @@ The live Harbor Tail projector recovers the signed event in both charts. B’s i
 ### Gobbs · NINTH Flat and B’s AT REST Files and Folders · Interim Receiving
 
 Gobbs receives the B-first readiness inventory and the directed wider-to-near aperture Relationing. [Interim Return](gobbs-b-at-rest-files-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-b-at-rest-files-interim/return.json)
+
+### Gobbs · B’s AT REST Files and Folders and the NINTH Flat · Final Return
+
+The ordinary File-backed undertaking and the later filing, receipt and material gates have distinct evidence. [Final Return](gobbs-b-at-rest-files-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-b-at-rest-files-final/return.json)
