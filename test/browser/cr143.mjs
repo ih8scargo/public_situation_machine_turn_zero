@@ -329,6 +329,13 @@ async function checkGaugeTicks(hook) {
     assert.equal(tick.realized.previous, course.drive.distance)
     assert.ok(Math.abs(tick.realized.current - drive.distance) < 1e-10)
     assert.equal(Math.sign(tick.realized.displacement), direction === "forward" ? 1 : -1)
+    const components = tick.displacement_components
+    const [x, y, z] = tick.realized_pose.origin.map((value, i) => value - tick.road_pose.origin[i])
+    assert.ok(Math.abs(components.ordered.across - x) < 1e-12)
+    assert.ok(Math.abs(components.ordered.up_by - (y - z)) < 1e-12)
+    assert.ok(Math.abs(components.ordered.out_by - Math.SQRT2 * z) < 1e-12)
+    assert.ok(Math.abs(components.dot_products.up - y) < 1e-12)
+    assert.ok(Math.abs(components.dot_products.out - (y + z) / Math.SQRT2) < 1e-12)
     assert.deepEqual((await ask("read", {ticket})).tick, tick)
     assert.ok((await ask("step", {ticket, drive})).refusal)
     assert.equal((await ask("return", {ticket})).returned, true)
@@ -337,7 +344,7 @@ async function checkGaugeTicks(hook) {
     assert.ok(tick.geometry_revision && tick.receiver_revision && tick.source.road_revision)
     evidence.push({direction, phase: tick.phase, station: tick.station, source: tick.source,
       geometryRevision: tick.geometry_revision, receiverRevision: tick.receiver_revision,
-      realized: tick.realized, roadPose: tick.road_pose,
+      realized: tick.realized, displacementComponents: components, roadPose: tick.road_pose,
       realizedPose: tick.realized_pose, roadSegment: tick.road_segment,
       gaugePose: tick.gauge_pose, seatBackBounds: tick.gauge_pose.seat_back.bounds,
       stationArrival: tick.station_arrival})

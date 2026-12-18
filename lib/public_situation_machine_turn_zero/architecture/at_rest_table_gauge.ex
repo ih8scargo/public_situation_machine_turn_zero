@@ -124,7 +124,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
 
     if displacement != 0 and abs(distance - expected_distance) < @tick_tolerance and
          abs(velocity - expected_velocity) < @tick_tolerance do
-      position = add(scope.road_pose.origin, scale(scope.road_pose.tangent, displacement))
+      movement = scale(scope.road_pose.tangent, displacement)
+      position = add(scope.road_pose.origin, movement)
 
       Map.merge(scope, %{
         realized: %{
@@ -139,6 +140,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
           scope.road_pose
           | origin: position
         },
+        displacement_components: displacement_components(movement),
         realized_seat_back:
           seat_back_hits(scope.gauge_pose.seat_back, [scope.road_pose.origin, position]),
         station_arrival: nil,
@@ -149,6 +151,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   end
 
   def treadmill_tick(_, _), do: nil
+
+  defp displacement_components(movement) do
+    %{across: across, up: up, out: out} = frame = Computatorium.axes()
+    # UP and OUT are oblique. The reciprocal basis resolves coefficients;
+    # the ordinary axis dot products serve a separate comparison.
+    across_dual = cross(up, out)
+    volume = dot(across, across_dual)
+
+    %{
+      frame: frame,
+      world: movement,
+      ordered: %{
+        across: dot(movement, across_dual) / volume,
+        up_by: dot(movement, cross(out, across)) / volume,
+        out_by: dot(movement, cross(across, up)) / volume
+      },
+      dot_products: %{
+        across: dot(movement, across),
+        up: dot(movement, up),
+        out: dot(movement, out)
+      }
+    }
+  end
 
   defp seat_back_hits(%{"bounds" => [[left, low, near], [right, high, far]]}, [from, toward]) do
     direction = sub(toward, from)

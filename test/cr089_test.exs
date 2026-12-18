@@ -104,6 +104,32 @@ defmodule CR089Test do
     assert is_nil(AtRestTableGauge.treadmill_course(seated, "test", "forward"))
   end
 
+  test "effective Gauge travel resolves in the oblique UP and OUT frame" do
+    {_, _, cards} = acquire()
+
+    for {direction, sign} <- [{"forward", 1}, {"reverse", -1}] do
+      course = AtRestTableGauge.treadmill_course(cards, "test", direction)
+      t = course.tick_seconds
+      acceleration = sign * course.settings.working
+
+      assert %{displacement_components: reading, station_arrival: nil} =
+               AtRestTableGauge.treadmill_tick(course, %{
+                 "distance" => course.drive.distance + acceleration * t * t / 2,
+                 "velocity" => acceleration * t,
+                 "reverse" => course.drive.reverse
+               })
+
+      %{world: [x, y, z], ordered: ordered, dot_products: diagnostics} = reading
+      assert_in_delta ordered.across, x, 1.0e-12
+      assert_in_delta ordered.up_by, y - z, 1.0e-12
+      assert_in_delta ordered.out_by, :math.sqrt(2) * z, 1.0e-12
+      assert_in_delta diagnostics.up, y, 1.0e-12
+      assert_in_delta diagnostics.out, (y + z) / :math.sqrt(2), 1.0e-12
+      assert sign * ordered.out_by > 0
+      assert sign * ordered.up_by < 0
+    end
+  end
+
   test "one CUBICAL per ordered File occurrence, including equal marks, apart from the Road" do
     {seated, _, cards} = acquire()
     refute SameMaterialSource.read(seated)
