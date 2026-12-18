@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="845" viewBox="0 0 1200 845" role="img" aria-labelledby="title desc">
+<title id="title">Corrected SIXTH references. Diagonal A ascends and Diagonal B descends.</title>
+<desc id="desc">Historic elevation and exact native FOUR signed corner order share A ascending and B descending with no relabeling. The strip shows centered FOUR, local ONE, straight SIX and the fixed chest-to-plane distances.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26665b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a45428"/></marker>
+<style>text{font-family:system-ui,sans-serif;fill:#1b3530}.title{font-size:31px;font-weight:700}.sub{font-size:16px;fill:#455f54}.head{font-size:19px;font-weight:700}.txt{font-size:15px}.small{font-size:13px;fill:#455f54}.aText{font-size:15px;font-weight:700;fill:#26665b}.bText{font-size:15px;font-weight:700;fill:#a45428}.panel{fill:#fffefa;stroke:#91a99d}.shape{fill:#edf5ed;stroke:#a3b8ab}.edge{stroke:#749286;stroke-width:1.5;fill:none}.a{stroke:#26665b;stroke-width:3;fill:none;marker-end:url(#a)}.b{stroke:#a45428;stroke-width:3;fill:none;marker-end:url(#b)}.l{stroke:#59796e;stroke-width:2;fill:none}.dash{stroke:#a45428;stroke-dasharray:5 5;stroke-width:2;fill:none}</style>
+</defs><rect width="1200" height="845" fill="#f6f6ec"/>
+<text x="32" y="49" class="title">SIXTH straight references · A ascends, B descends</text>
+<text x="33" y="79" class="sub">Richard’s retained orientation · historical elevation, native corner chart and signed sections</text>
+<rect x="32" y="106" width="555" height="324" rx="12" class="panel"/>
+<text x="50" y="136" class="head">Historic R05/R20 elevation</text>
+<rect x="71" y="183" width="166" height="166" rx="12" class="shape"/>
+<path d="M71 349L237 183" class="a"/>
+<path d="M71 183L237 349" class="b"/>
+<circle cx="154" cy="266" r="4" fill="#254b42"/>
+<text x="66" y="367" class="small">LL</text>
+<text x="232" y="367" class="small">LR</text>
+<text x="66" y="175" class="small">UL</text>
+<text x="232" y="175" class="small">UR</text>
+<text x="266" y="192" class="aText">A · lower-left to upper-right</text>
+<text x="266" y="222" class="bText">B · upper-left to lower-right</text>
+<text x="266" y="253" class="txt">Each diagonal 6√2 · 8.485281374</text>
+<text x="266" y="282" class="small">A (0,0,0) → (6,6,0)</text>
+<text x="266" y="307" class="small">Common center (3,3,0)</text>
+<text x="53" y="398" class="small">Source orientation retained. Actual historical-to-NINTH fit remains held.</text>
+<rect x="611" y="106" width="557" height="324" rx="12" class="panel"/>
+<text x="629" y="136" class="head">Native FOUR corner chart · local U/V</text>
+<rect x="650" y="183" width="166" height="166" rx="12" class="shape"/>
+<path d="M650 349L816 183" class="a"/>
+<path d="M650 183L816 349" class="b"/>
+<circle cx="733" cy="266" r="4" fill="#254b42"/>
+<text x="645" y="367" class="small">LL</text>
+<text x="811" y="367" class="small">LR</text>
+<text x="645" y="175" class="small">UL</text>
+<text x="811" y="175" class="small">UR</text>
+<text x="845" y="192" class="aText">A · lower-left to upper-right</text>
+<text x="845" y="222" class="bText">B · upper-left to lower-right</text>
+<text x="845" y="253" class="txt">Each diagonal 4√2 · 5.656854249</text>
+<text x="845" y="282" class="small">Rises ±4 in local V · signs preserved in B chart</text>
+<text x="845" y="307" class="small">A center (3,1.75,−2.0875) · B (6,2.9325,−1.35)</text>
+<text x="632" y="398" class="small">Source orientation retained. Actual historical-to-NINTH fit remains held.</text>
+<rect x="32" y="452" width="555" height="342" rx="12" class="panel"/>
+<text x="50" y="485" class="head">Centered XT TO XT and straight SIX closure</text>
+<path d="M70 545L316 545" class="l"/>
+<circle cx="193" cy="545" r="4" fill="#254b42"/>
+<text x="68" y="523" class="txt">FOUR transverse · +X in A and B</text>
+<text x="71" y="571" class="small">A seam center (3,2.4,−1)</text>
+<text x="71" y="593" class="small">Independent local ZERO→ONE kept.</text>
+<path d="M406 692L406 523" class="a"/>
+<circle cx="406" cy="692" r="4" fill="#254b42"/>
+<text x="426" y="555" class="head">SIX</text>
+<text x="426" y="579" class="small">+Y / −Z</text>
+<path d="M70 656L315 656" class="l"/>
+<path d="M127 652L127 615" class="a"/>
+<path d="M254 660L254 698" class="b"/>
+<text x="67" y="717" class="small">Stage Floor ↑ / ROUNDABOUT Gallery Ceiling ↓</text>
+<text x="67" y="746" class="small">One face center · opposite normals · mounted identity held.</text>
+<text x="67" y="774" class="small">Historical candidate R62 Wall short by .343145751 u.</text>
+<rect x="611" y="452" width="557" height="342" rx="12" class="panel"/>
+<text x="628" y="485" class="head">Signed Voicing/Chest source section</text>
+<text x="627" y="515" class="small">A +Z toward the three fixed reference planes; B +Y.</text>
+<circle cx="650" cy="602" r="4" fill="#254b42"/>
+<text x="629" y="581" class="txt">Chest</text>
+<path d="M660 602L1035 602" class="a"/>
+<path d="M993 554L993 650" class="dash"/>
+<path d="M1023 554L1023 650" class="edge"/>
+<path d="M1035 554L1035 650" class="l"/>
+<text x="630" y="669" class="txt">Literal NEAR 1.926 u · physical Monitor 1.950 u</text>
+<text x="630" y="695" class="txt">Reliable Monitor 1.960 u · pane-to-reliable .034 u</text>
+<text x="630" y="721" class="small">Chest-to-SEAM oblique 2.186893 u; mouth is distinct.</text>
+<text x="630" y="748" class="small">Plane spacing enlarged here. Chest orthogonal projection</text>
+<text x="630" y="768" class="small">is below finite NEAR. Actual issuing mount remains held.</text>
+<text x="32" y="821" class="small">LL/LR = lower-left/right. UL/UR = upper-left/right. Diagonal IDs are independent of owner/chart letters.</text>
+</svg>

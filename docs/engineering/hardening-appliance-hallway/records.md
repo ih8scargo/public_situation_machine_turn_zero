@@ -538,3 +538,5 @@ Bill returns the exact J06 signed depth and UV comparison for A carried and inde
 ### Bill Green the Twenty-Third · SIXTH reference Inscriptionings and SEVENTH Resolutioning
 
 Bill receives the Human constitutional supplement into the SAME JANUSITE Atlas and the four existing CI identities. [Receiving](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-sixth-to-seventh-toward/entry.json)
+
+Bill returns Richard’s corrected straight SIXTH references, A ascending/B descending in their unchanged IDs, exact measures and the unchanged SEVENTH/J06 scope. [Return](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.md) · [Signed plate](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-seventh-toward.svg) · [Machine-readable coverage](bill-xxii-janusite-atlas/reciprocal-workshop/sixth-to-coverage.json)
