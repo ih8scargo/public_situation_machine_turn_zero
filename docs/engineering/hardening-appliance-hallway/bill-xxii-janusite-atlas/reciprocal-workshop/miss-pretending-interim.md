@@ -1,0 +1,12 @@
+# Bill Green XXIII · Miss FOR PRETENDING, Table and Lanterning · Interim Return
+
+**AT REST YELLOW. Human Furnishing suspended.** The Human’s supplementary charge is received from sealed Gobbs **73a13018**. The appointed PRETENDING departure stands as a Human WHAT FOR. The preserved native and detached J06 closest gaps are .05394948716770464 and .02685136009693756 source-depth units. All four depths remain early, UV boundaries 1 and 4 are outside in the detached trial, and retained Eye and Light both refuse. The two .01 purchase sources and the separate depth split retain their identities. [Human PRINT][print] · [Exact J06 witness](eighth-turn-j06-witness.json)
+
+THREE Table surface A (6,3.02,−2), U=+X, V=−Z, N=+Y gives the existing plane FOR a signed reference read. In that plane the exact TURN 2 Road endpoints have normal offsets **−.62 and −1.39 u**, so normal change is **−.77 u**. The same Road’s own authenticated ordered UP and OUT components are **−2.814113804** and **+2.890813465 u**. These are different decompositions. The fixed Gauge A04 reference is available, with no joined Road arrival or elected WHERE WITHIN. [Signed Gobbs TURN 2][peer] · [Table and Gauge placement](sixth-inscriptionings.md)
+
+TheatreMotor’s existing ordinary Lanterning station records a Human choice at the Projectioning Cross, guarded by draft revision and antecedent TURN. CardMotor’s UN-BUTTONING requires qualified matching result, current digest and the appointed TURN. The exact joined Bug placement for this particular off-reference extent still lacks a same-owner/material/station receipt. The semantic authorization is the Human’s election. [Native station producer][station] · [UN-BUTTONING guard][motor]
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32684228c5989cb19ef2be3a8450a99578f5fd8f/docs/correspondencing/conjoint-miss-for-pretending-oag-lanterning-arc-pinnings-2026-12-18.md
+[peer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3980751e27590f3706551d75cad7d0e3f84522f9/docs/engineering/hardening-appliance-hallway/gobbs-27-26-25/verification.json
+[station]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73a13018f5702e15f93447452d16ea090801e980/lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex
+[motor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73a13018f5702e15f93447452d16ea090801e980/lib/public_situation_machine_turn_zero/architecture/card_motor.ex
