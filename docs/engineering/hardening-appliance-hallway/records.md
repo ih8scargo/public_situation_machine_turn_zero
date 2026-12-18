@@ -707,4 +707,4 @@ Signed Voicing and SEAM references, fixed Flat and COB, separate mounted and lex
 
 ### Bill Green XXIV · OUT BY, HALF-WAY and reciprocal Arc RE-REFERENCING
 
-The inherited sampled SEAM reproduces the √2 interpolation. The transverse SEAM, scalar midpoint and actual mounting retain separate source and qualification. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-out-by-reference-traversaling-interim.md)
+The inherited sampled SEAM reproduces the √2 interpolation. The transverse SEAM, scalar midpoint and actual mounting retain separate source and qualification. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-out-by-reference-traversaling-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-out-by-reference-traversaling.md) · [Signed plates](bill-xxii-janusite-atlas/reciprocal-workshop/out-by-reference-traversaling.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-out-by-reference-traversaling/return.json)
