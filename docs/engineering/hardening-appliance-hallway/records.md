@@ -476,3 +476,7 @@ The Camera–Monitor source round measured three signed prepared Eye incidences 
 ### Gobbs · Appointed Hip–Sacral THREE THROUGHBY SEVENTH
 
 The Human’s supplemental Appointmenting confirms the ordered Hip–Sacral PITTONING THREE. The acquired /02 synthetic File recovered the same signed SEVENTH through the receiver and Upstanding readers with exact inverse and guarded Return. The Doll pose and its signed carry to the mounted Camera WITH Eye and Monitor remain due. [Return](gobbs-camera-monitor-incidence/hip-sacral-return.md) · [Verification](gobbs-camera-monitor-incidence/hip-sacral-verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-hip-sacral-three-seventh/return.json)
+
+### Gobbs · RE-STEPPING and Road return to ZERO
+
+Both Human supplements were received. The additional Projectioning storage and face-allocation inquiry ended under the emergency correction. The inherited Road reader resolves at the retained Point, independent B’s prepared signed receiver returns in both directions, and the native Gauge course now rejects a foreign Holding at its source. Elected station arrival, TURN-specific retention and elected Projectioning remain held. [Return](gobbs-re-stepping-road-oag/README.md) · [Verification](gobbs-re-stepping-road-oag/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-re-stepping-road-oag/return.json)

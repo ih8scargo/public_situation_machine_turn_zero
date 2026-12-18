@@ -1,0 +1,1181 @@
+{
+  "authority": {
+    "commit": "90f2083021475c14ad5df2fdf02e7a9eb2098dd4",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/emergency-conjoint-projectioning-no-additional-storage-road-zero-2026-12-17.md",
+    "section": "THREE — Immediate Office direction",
+    "sha256": "f1d6ee3ccdd774bea1e5a9843d89a7ae630493ba6d1803be54f08b6d9cad22bc"
+  },
+  "precedingSupplement": {
+    "commit": "4fe76e237b8946c23e6dbc0ba184ba924ea5de39",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-re-stepping-three-four-five-seventh-reciprocal-road-oag-cubical-faces-2026-12-17.md",
+    "section": "FIVE — Conjoint continuation, existing custody",
+    "sha256": "b696f9261e9444c82941ef89ca736fd85de0cd896d43e6555d524f6791a96ca9"
+  },
+  "candidate": "29813049c1ef443017b5a762a02e11209e312f31",
+  "local": {
+    "fullElixir": {
+      "tests": 696,
+      "failures": 0,
+      "skipped": 1
+    },
+    "javascript": {
+      "tests": 10,
+      "failures": 0,
+      "checks": [
+        "test/js/cr143_framing.mjs",
+        "test/js/cob_alongside_test.mjs"
+      ]
+    },
+    "compilationWithWarningsAsErrors": "passed",
+    "formatCheck": "passed",
+    "entryPreflight": "passed",
+    "gaugeHoldingRefusal": "Synthetic exact signed Road passed. Foreign Holding and unacquired source refused."
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "check": "test/browser/cr143.mjs",
+    "synthetic": true,
+    "readings": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 2,
+        "exactReturn": true,
+        "materialUnchanged": true,
+        "chartInverse": true,
+        "gaugeTicks": [
+          {
+            "direction": "forward",
+            "turn": 2,
+            "roadRevision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+            "receiverRevisionPresent": true,
+            "realized": {
+              "current": 0.00003125,
+              "displacement": 0.00003125,
+              "previous": 0,
+              "velocity": 0.0075,
+              "first_stop": 3.592112571238583,
+              "stop_reached": false
+            },
+            "roadPose": {
+              "up": [
+                -0.1995504279463778,
+                0.9545212272488043,
+                -0.2215149056787248
+              ],
+              "origin": [
+                3,
+                2.4,
+                -3
+              ],
+              "tangent": [
+                0.6388717583508503,
+                0.2981429635786108,
+                0.7091922515441466
+              ],
+              "side": [
+                0.7429821687551529,
+                0,
+                -0.6693112108069682
+              ]
+            },
+            "gaugePose": {
+              "up": [
+                -0.07496828991145185,
+                0.9831068927024476,
+                0.1669748275300518
+              ],
+              "origin": [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "tangent": [
+                -0.4026711482107206,
+                -0.1830323400957821,
+                0.8968584664693319
+              ],
+              "section": [
+                [
+                  3.22,
+                  1.73,
+                  -3.49
+                ],
+                [
+                  3,
+                  1.63,
+                  -3
+                ]
+              ],
+              "seat_back": {
+                "bounds": [
+                  [
+                    2.65,
+                    1.1,
+                    -3.4
+                  ],
+                  [
+                    3.35,
+                    1.75,
+                    -3.34
+                  ]
+                ],
+                "id": "cb:seat-back",
+                "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+              },
+              "side": [
+                0.9122695335844623,
+                0,
+                0.40959040283384035
+              ]
+            },
+            "stationArrival": null
+          },
+          {
+            "direction": "reverse",
+            "turn": 2,
+            "roadRevision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+            "receiverRevisionPresent": true,
+            "realized": {
+              "current": 3.5920813212385827,
+              "displacement": -0.000031250000000149214,
+              "previous": 3.592112571238583,
+              "velocity": -0.0075,
+              "first_stop": 0,
+              "stop_reached": false
+            },
+            "roadPose": {
+              "up": [
+                0.6129307043052342,
+                0.7214317137737429,
+                0.3222611271645552
+              ],
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "tangent": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "side": [
+                0.4653687169481757,
+                0,
+                -0.8851169172973753
+              ]
+            },
+            "gaugePose": {
+              "up": [
+                -0.07496828991145185,
+                0.9831068927024476,
+                0.1669748275300518
+              ],
+              "origin": [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "tangent": [
+                -0.4026711482107206,
+                -0.1830323400957821,
+                0.8968584664693319
+              ],
+              "section": [
+                [
+                  3.22,
+                  1.73,
+                  -3.49
+                ],
+                [
+                  3,
+                  1.63,
+                  -3
+                ]
+              ],
+              "seat_back": {
+                "bounds": [
+                  [
+                    2.65,
+                    1.1,
+                    -3.4
+                  ],
+                  [
+                    3.35,
+                    1.75,
+                    -3.34
+                  ]
+                ],
+                "id": "cb:seat-back",
+                "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+              },
+              "side": [
+                0.9122695335844623,
+                0,
+                0.40959040283384035
+              ]
+            },
+            "stationArrival": null
+          }
+        ]
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 2,
+        "exactReturn": true,
+        "materialUnchanged": true,
+        "chartInverse": true,
+        "gaugeTicks": []
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 2,
+        "exactReturn": true,
+        "materialUnchanged": true,
+        "chartInverse": true,
+        "gaugeTicks": []
+      }
+    ]
+  },
+  "independentPreparedB": {
+    "source": "Isolated ordinary Grounding and prepared Hailing. Camera/Table and receiver are owner-local. No B RE-STEP was issued.",
+    "evidence": {
+      "receiver": {
+        "here": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        },
+        "receiver": {
+          "origin": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "basis": [
+            [
+              0.6332377902572626,
+              -0.773957299203321,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.773957299203321,
+              0.6332377902572626,
+              0
+            ]
+          ],
+          "corners": [
+            [
+              7.231885735620983,
+              5.612028402517512,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              0.77
+            ],
+            [
+              9.764836896650033,
+              2.516199205704228,
+              -3.23
+            ],
+            [
+              7.231885735620983,
+              5.612028402517512,
+              -3.23
+            ]
+          ]
+        },
+        "chart": "B",
+        "bearing": {
+          "normal": [
+            0.773957299203321,
+            0.6332377902572626,
+            0
+          ],
+          "source": "native view",
+          "degrees": 0
+        },
+        "first_monitor": {
+          "source": "ProjectioningManifold.reliable/0 · seam",
+          "light": [
+            6,
+            4.02,
+            -3.23
+          ],
+          "eye": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "seam": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ]
+          ]
+        },
+        "second_table": {
+          "path": [
+            [
+              8.250766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            [
+              8.221943970929782,
+              5.294930629976889,
+              -0.625
+            ],
+            [
+              8.136585349091867,
+              5.576320295500331,
+              -0.625
+            ],
+            [
+              7.997970468778755,
+              5.835650496482099,
+              -0.625
+            ],
+            [
+              7.811426222104759,
+              6.062955318732518,
+              -0.625
+            ],
+            [
+              7.584121399854341,
+              6.249499565406515,
+              -0.625
+            ],
+            [
+              7.324791198872572,
+              6.388114445719626,
+              -0.625
+            ],
+            [
+              7.04340153334913,
+              6.473473067557542,
+              -0.625
+            ],
+            [
+              6.750766050324938,
+              6.502295146952696,
+              -0.625
+            ],
+            [
+              6.458130567300746,
+              6.473473067557542,
+              -0.625
+            ],
+            [
+              6.176740901777303,
+              6.388114445719626,
+              -0.625
+            ],
+            [
+              5.917410700795535,
+              6.249499565406515,
+              -0.625
+            ],
+            [
+              5.690105878545117,
+              6.062955318732518,
+              -0.625
+            ],
+            [
+              5.503561631871119,
+              5.835650496482099,
+              -0.625
+            ],
+            [
+              5.364946751558008,
+              5.576320295500331,
+              -0.625
+            ],
+            [
+              5.279588129720092,
+              5.294930629976889,
+              -0.625
+            ],
+            [
+              5.250766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            [
+              5.279588129720092,
+              4.709659663928504,
+              -0.625
+            ],
+            [
+              5.364946751558008,
+              4.428269998405062,
+              -0.625
+            ],
+            [
+              5.503561631871119,
+              4.168939797423294,
+              -0.625
+            ],
+            [
+              5.690105878545117,
+              3.9416349751728754,
+              -0.625
+            ],
+            [
+              5.917410700795534,
+              3.755090728498879,
+              -0.625
+            ],
+            [
+              6.176740901777302,
+              3.6164758481857664,
+              -0.625
+            ],
+            [
+              6.458130567300745,
+              3.5311172263478507,
+              -0.625
+            ],
+            [
+              6.750766050324938,
+              3.5022951469526964,
+              -0.625
+            ],
+            [
+              7.04340153334913,
+              3.5311172263478507,
+              -0.625
+            ],
+            [
+              7.324791198872573,
+              3.6164758481857664,
+              -0.625
+            ],
+            [
+              7.58412139985434,
+              3.755090728498878,
+              -0.625
+            ],
+            [
+              7.811426222104759,
+              3.9416349751728754,
+              -0.625
+            ],
+            [
+              7.997970468778755,
+              4.168939797423294,
+              -0.625
+            ],
+            [
+              8.136585349091867,
+              4.428269998405061,
+              -0.625
+            ],
+            [
+              8.221943970929782,
+              4.7096596639285035,
+              -0.625
+            ],
+            [
+              8.250766050324938,
+              5.002295146952696,
+              -0.625
+            ]
+          ],
+          "source": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "door": "ROOMING/01"
+        }
+      },
+      "independent_frame": true,
+      "receiver_revision_bound": true,
+      "grant_bound": true,
+      "foreign_profile_refused": true,
+      "exact_preparation_reread": true,
+      "prior_turn": 0,
+      "elected_receipt": null,
+      "exact_read_return": true,
+      "own_file_term_matches": true,
+      "rejected_stale_term": true,
+      "signed_bearing": {
+        "forward": {
+          "signed": 3.228035085019828,
+          "parameter": 0.9999999999999999,
+          "point": [
+            8.498361316135508,
+            4.064113804110869,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000002,
+            0.5
+          ]
+        },
+        "inverse": 0,
+        "phase": "prepared",
+        "chart": "B",
+        "axes": {
+          "xt": [
+            0.6332377902572626,
+            -0.773957299203321,
+            0
+          ],
+          "receipt_normal": [
+            0.773957299203321,
+            0.6332377902572626,
+            0
+          ],
+          "yt": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "backward": {
+          "signed": -3.228035085019828,
+          "parameter": -0.9999999999999999,
+          "point": [
+            8.498361316135508,
+            4.064113804110869,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000002,
+            0.5
+          ]
+        }
+      },
+      "before_entry_controls": [
+        -0.161032916,
+        -0.006743686,
+        -0.338967084,
+        -0.493256314
+      ],
+      "before_entry_gap": {
+        "depth": 1.946050512,
+        "distance": 0.053949488,
+        "side": "before"
+      }
+    },
+    "sourceIdenticalTo": "1891a23c804b673ad681044457f2bfb20df68b56"
+  },
+  "road": {
+    "references": {
+      "guide_zero": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "A",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          4,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "selected_turn": 2,
+      "prepared_local_up_out_read": {
+        "from": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "bearing": 50.710593137499636,
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "up_by": 0,
+        "out_by": 0,
+        "developed": 0,
+        "motor_extent": 1
+      },
+      "prepared_optical_relation": {
+        "FROM": [
+          3,
+          1.63,
+          -3
+        ],
+        "THROUGHBY": "finite signed Pocketing · CON-Jointing-Menting J06",
+        "TOWARD": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "companionBearing": [
+          0.7805947914691204,
+          -0.624885429043188,
+          0.013783036704274271
+        ],
+        "companionEntry": {
+          "inside": true,
+          "parameter": 1,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": -1.9615595045053034,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "disposition": "prospective",
+        "entry": {
+          "inside": true,
+          "parameter": 1,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": -3.2280350850198274,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "exit": null,
+        "incoming": [
+          0.773957299203321,
+          0,
+          0.6332377902572628
+        ],
+        "material": "card-pretend/10",
+        "receivingFrame": [
+          [
+            -0.6332377902572627,
+            0,
+            0.773957299203321
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -0.773957299203321,
+            0,
+            -0.6332377902572627
+          ]
+        ],
+        "reciprocal": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "revision": "296c88c0c5b09315d05b658b581bcba2f967fd025c1118f5291c3971e54284e1",
+        "sourceFrame": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "turn": 2
+      }
+    },
+    "treadmill": [
+      {
+        "source": {
+          "holding": "test",
+          "turn": 2,
+          "road_revision": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+          "authored_revision": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e"
+        },
+        "direction": "forward",
+        "refusal": "The ordinary tick is registered. Its common signed Road-to-Gauge transform is held.",
+        "realized": {
+          "current": 0.00003125,
+          "displacement": 0.00003125,
+          "first_stop": 3.592112571238583,
+          "stop_reached": false,
+          "velocity": 0.0075,
+          "previous": 0
+        },
+        "station_arrival": null,
+        "first_stop": 3.592112571238583,
+        "road_pose": {
+          "up": [
+            -0.1995504279463778,
+            0.9545212272488043,
+            -0.2215149056787248
+          ],
+          "origin": [
+            3,
+            2.4,
+            -3
+          ],
+          "side": [
+            0.7429821687551529,
+            0,
+            -0.6693112108069682
+          ],
+          "tangent": [
+            0.6388717583508503,
+            0.2981429635786108,
+            0.7091922515441466
+          ]
+        },
+        "gauge_pose": {
+          "up": [
+            -0.07496828991145185,
+            0.9831068927024476,
+            0.1669748275300518
+          ],
+          "origin": [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "side": [
+            0.9122695335844623,
+            0,
+            0.40959040283384035
+          ],
+          "tangent": [
+            -0.4026711482107206,
+            -0.1830323400957821,
+            0.8968584664693319
+          ],
+          "seat_back": {
+            "bounds": [
+              [
+                2.65,
+                1.1,
+                -3.4
+              ],
+              [
+                3.35,
+                1.75,
+                -3.34
+              ]
+            ],
+            "id": "cb:seat-back",
+            "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+          }
+        },
+        "section_contacts": 0,
+        "section_nearest": {
+          "address": "/stations/0→1",
+          "parameter": 0,
+          "from": [
+            3,
+            2.4,
+            -3
+          ],
+          "toward": [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          "point": [
+            3,
+            2.4,
+            -3
+          ],
+          "residual": 0.7569923073808847,
+          "closest": [
+            3.056750418760469,
+            1.6557956448911222,
+            -3.1263986599664992
+          ]
+        },
+        "realized_seat_back_crossing": false,
+        "effective_displacement_components": {
+          "up_by": 0.000009316967611638916,
+          "out_by": 0.00002225917379812659
+        },
+        "detached_scalar_stop": {
+          "station_arrival": null,
+          "first_stop_reached": true
+        }
+      },
+      {
+        "source": {
+          "holding": "test",
+          "turn": 2,
+          "road_revision": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+          "authored_revision": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e"
+        },
+        "direction": "reverse",
+        "refusal": "The ordinary tick is registered. Its common signed Road-to-Gauge transform is held.",
+        "realized": {
+          "current": 3.5920813212385827,
+          "displacement": -0.000031250000000149214,
+          "first_stop": 0,
+          "stop_reached": false,
+          "velocity": -0.0075,
+          "previous": 3.592112571238583
+        },
+        "station_arrival": null,
+        "first_stop": 0,
+        "road_pose": {
+          "up": [
+            0.6129307043052342,
+            0.7214317137737429,
+            0.3222611271645552
+          ],
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "side": [
+            0.4653687169481757,
+            0,
+            -0.8851169172973753
+          ],
+          "tangent": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ]
+        },
+        "gauge_pose": {
+          "up": [
+            -0.07496828991145185,
+            0.9831068927024476,
+            0.1669748275300518
+          ],
+          "origin": [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "side": [
+            0.9122695335844623,
+            0,
+            0.40959040283384035
+          ],
+          "tangent": [
+            -0.4026711482107206,
+            -0.1830323400957821,
+            0.8968584664693319
+          ],
+          "seat_back": {
+            "bounds": [
+              [
+                2.65,
+                1.1,
+                -3.4
+              ],
+              [
+                3.35,
+                1.75,
+                -3.34
+              ]
+            ],
+            "id": "cb:seat-back",
+            "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+          }
+        },
+        "section_contacts": 0,
+        "section_nearest": {
+          "address": "/stations/0→1",
+          "parameter": 0,
+          "from": [
+            3,
+            2.4,
+            -3
+          ],
+          "toward": [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          "point": [
+            3,
+            2.4,
+            -3
+          ],
+          "residual": 0.7569923073808847,
+          "closest": [
+            3.056750418760469,
+            1.6557956448911222,
+            -3.1263986599664992
+          ]
+        },
+        "realized_seat_back_crossing": false,
+        "effective_displacement_components": {
+          "up_by": 0.00002164017446215638,
+          "out_by": 0.000007883220427082615
+        },
+        "detached_scalar_stop": {
+          "station_arrival": null,
+          "first_stop_reached": true
+        }
+      }
+    ],
+    "rolling": [
+      {
+        "lock": "from",
+        "chart": "A",
+        "degrees": -45,
+        "station": -5,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          3,
+          2.4,
+          -3
+        ],
+        "issued": 1.825054052722123,
+        "rolled": 0,
+        "retained_path_points": 6,
+        "directional_inverse": true
+      },
+      {
+        "lock": "from",
+        "chart": "A",
+        "degrees": -18,
+        "station": -2,
+        "source_length": 1.8250540527221233,
+        "retained_point": [
+          3,
+          2.4,
+          -3
+        ],
+        "issued": 0.7300216210888494,
+        "rolled": 1.0950324316332738,
+        "retained_path_points": 4,
+        "directional_inverse": true
+      },
+      {
+        "lock": "from",
+        "chart": "A",
+        "degrees": 0,
+        "station": 0,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          3,
+          2.4,
+          -3
+        ],
+        "issued": 0,
+        "rolled": 1.825054052722123,
+        "retained_path_points": 1,
+        "directional_inverse": true
+      },
+      {
+        "lock": "from",
+        "chart": "A",
+        "degrees": 18,
+        "station": 2,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          3,
+          2.4,
+          -3
+        ],
+        "issued": 0.7300216210888493,
+        "rolled": 1.0950324316332738,
+        "retained_path_points": 4,
+        "directional_inverse": true
+      },
+      {
+        "lock": "from",
+        "chart": "A",
+        "degrees": 45,
+        "station": 5,
+        "source_length": 1.8250540527221228,
+        "retained_point": [
+          3,
+          2.4,
+          -3
+        ],
+        "issued": 1.8250540527221228,
+        "rolled": 0,
+        "retained_path_points": 6,
+        "directional_inverse": true
+      },
+      {
+        "lock": "toward",
+        "chart": "A",
+        "degrees": -45,
+        "station": -5,
+        "source_length": 1.8250540527221235,
+        "retained_point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "issued": 1.8250540527221235,
+        "rolled": 0,
+        "retained_path_points": 6,
+        "directional_inverse": true
+      },
+      {
+        "lock": "toward",
+        "chart": "A",
+        "degrees": -18,
+        "station": -2,
+        "source_length": 1.8250540527221233,
+        "retained_point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "issued": 0.7300216210888494,
+        "rolled": 1.0950324316332738,
+        "retained_path_points": 4,
+        "directional_inverse": true
+      },
+      {
+        "lock": "toward",
+        "chart": "A",
+        "degrees": 0,
+        "station": 0,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "issued": 0,
+        "rolled": 1.825054052722123,
+        "retained_path_points": 1,
+        "directional_inverse": true
+      },
+      {
+        "lock": "toward",
+        "chart": "A",
+        "degrees": 18,
+        "station": 2,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "issued": 0.7300216210888493,
+        "rolled": 1.0950324316332738,
+        "retained_path_points": 4,
+        "directional_inverse": true
+      },
+      {
+        "lock": "toward",
+        "chart": "A",
+        "degrees": 45,
+        "station": 5,
+        "source_length": 1.825054052722123,
+        "retained_point": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "issued": 1.825054052722123,
+        "rolled": 0,
+        "retained_path_points": 6,
+        "directional_inverse": true
+      }
+    ],
+    "fixture": "Existing signed /02 File and acquired TURN 2 in a synthetic Holding",
+    "projectioning_law": {
+      "remaining": [
+        "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+        "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+        "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+        "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+      ],
+      "signed_open_faces": null,
+      "clear_forward_line": null
+    }
+  },
+  "crossOffice": {
+    "bill": "fa30f33216bbd850d26f1f1783cd11a894f8cc3e",
+    "earline": "c080fa440ef5c0d8e6c4b9bdcef3c3e91760ae8f"
+  },
+  "held": {
+    "additionalProjectioningStorage": "stood down by Human correction",
+    "stationArrival": null,
+    "signedTurnSpecificUpOutRetention": null,
+    "bOwnDollAndCameraMountedIncidence": null,
+    "electedProjectioningWidth": null
+  }
+}
