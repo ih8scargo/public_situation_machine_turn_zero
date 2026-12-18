@@ -484,3 +484,5 @@ Both Human supplements were received. The additional Projectioning storage and f
 ### Gobbs · ZERO–ONE, OAG and PRETEND Weighted Traversaling Receiving
 
 The individually delivered fresh charge inherits the verified Road ZERO executable, the existing emergency scope and the same-Holding Gauge refusal. [Receiving Return](gobbs-zero-one-weighted-traversaling/receiving.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-zero-one-weighted-traversaling-receiving/return.json)
+
+The authorized Gauge tick now reads signed ordered UP BY and OUT BY alongside the diagnostic dots. ZERO–ONE has its measured local Cage span. The bounded PRETEND comparison reused existing command rates and returned one missing owner-local effort mapping. The signed station binding and installed Weighting law remain held. [Native Return](gobbs-zero-one-weighted-traversaling/return.md) · [Verification](gobbs-zero-one-weighted-traversaling/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-zero-one-weighted-traversaling/return.json)

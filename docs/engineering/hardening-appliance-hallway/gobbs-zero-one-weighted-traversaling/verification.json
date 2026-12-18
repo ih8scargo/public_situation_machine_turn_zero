@@ -1,0 +1,719 @@
+{
+  "authority": {
+    "commit": "ca62df26a22356ffd2fcbc0688455c0919a6ad6b",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-zero-one-oag-pretend-weighted-traversaling-recommissioning-2026-12-17.md",
+    "section": "FOUR — Conjoint offices, fresh round",
+    "sha256": "59c9f5d954bee0cd832d150b25efbe732fca44f4134418e910a46afc59193ce2"
+  },
+  "candidate": "7f41802d6935b2dfab4d54c13359e57aeec89579",
+  "predecessor": "f82c25498a046e55b761070ff2bb5eb1f39c30a0",
+  "receiving": "3c777145162bf41919edce45c708c1908fed4911",
+  "local": {
+    "preflight": "passed",
+    "precommit": {
+      "tests": 697,
+      "failures": 0,
+      "skipped": 1
+    },
+    "focusedGaugeAndFile": {
+      "tests": 8,
+      "failures": 0
+    },
+    "format": "passed"
+  },
+  "source": {
+    "tick_evidence": [
+      {
+        "direction": "forward",
+        "components": {
+          "ordered": {
+            "across": 0.00001996474244846407,
+            "up_by": -0.000012845290248922959,
+            "out_by": 0.000031342165639488846
+          },
+          "frame": {
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "across": [
+              1,
+              0,
+              0
+            ]
+          },
+          "world": [
+            0.00001996474244846407,
+            0.000009316967611831588,
+            0.00002216225786075458
+          ],
+          "dot_products": {
+            "out": 0.000022259173798165988,
+            "up": 0.000009316967611831588,
+            "across": 0.00001996474244846407
+          }
+        },
+        "station_arrival": null,
+        "effective_travel": 0.00003125,
+        "check_a": 0,
+        "check_b": 2.6600623916510777e-16,
+        "reversed_same_vector_check": 0,
+        "road_origin": [
+          3,
+          2.4,
+          -3
+        ],
+        "gauge_section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "station_bind": null
+      },
+      {
+        "direction": "reverse",
+        "components": {
+          "ordered": {
+            "across": -0.000019954731704344584,
+            "up_by": 0.00003213179168099747,
+            "out_by": -0.000014837387362257925
+          },
+          "frame": {
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "across": [
+              1,
+              0,
+              0
+            ]
+          },
+          "world": [
+            -0.000019954731704344584,
+            0.000021640174462053327,
+            -0.000010491617218944167
+          ],
+          "dot_products": {
+            "out": 0.00000788322042704887,
+            "up": 0.000021640174462053327,
+            "across": -0.000019954731704344584
+          }
+        },
+        "station_arrival": null,
+        "effective_travel": -0.000031250000000149214,
+        "check_a": 6.776263578034403e-21,
+        "check_b": 5.1000127946211e-16,
+        "reversed_same_vector_check": 6.776263578034403e-21,
+        "road_origin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "gauge_section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "station_bind": null
+      }
+    ],
+    "prior_reference": {
+      "guide_zero": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "A",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          4,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "centered_six_native": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ]
+    },
+    "cage": {
+      "zero": {
+        "a": [
+          4.466389638664956,
+          0.4118100821035249,
+          -2.9095421793076968
+        ],
+        "b": [
+          7.466389638664956,
+          2.110457820692303,
+          -0.011810082103524966
+        ],
+        "id": "c-cage/0/0"
+      },
+      "candidate_one": {
+        "a": [
+          4.276676691691278,
+          0.4118100821035249,
+          -3.1419405393504523
+        ],
+        "b": [
+          7.276676691691278,
+          1.8780594606495473,
+          -0.011810082103524966
+        ],
+        "id": "c-cage/0/1"
+      },
+      "mouth_center": {
+        "a": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "b": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "id": "mouth-centre"
+      },
+      "local_edge": 0.29999999999999977,
+      "one_to_mouth": 0.21213203435596378,
+      "signed_a_b": true,
+      "prospective_optical_meeting": null,
+      "antecedent": {
+        "terminal": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "turn": 2
+      },
+      "recovered_i_cage_count": 2
+    },
+    "budgeting": {
+      "turn": 2,
+      "stringing": {
+        "extent": 1.5,
+        "occasion": "newly appointed Pocketing",
+        "physicalGather": null,
+        "physicalIssue": null,
+        "scope": "Human apparatus · taking on, reserving and holding extent"
+      },
+      "chaining": {
+        "disposition": "retained computational reservation",
+        "physicalSecuring": null,
+        "road": {
+          "developed": 3.592112571238583,
+          "identity": "ribbon-source-25",
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "receivingAddress": [
+            "rooming:pretend/01/pocketing/02",
+            [
+              0,
+              0
+            ]
+          ],
+          "registration": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11"
+        }
+      },
+      "signed_same_road": true,
+      "referenced_term": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+      "appointed_effort_function": null
+    },
+    "authorized_tail_successor": {
+      "preceding_turn": 1,
+      "next_turn": 2,
+      "established_prior_tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "next_pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current_tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    }
+  },
+  "inheritedGauge": {
+    "workshop": "e9c17c814b545384e4ae55fbd54d45a620de0997",
+    "arcs": [
+      {
+        "office": 4,
+        "radius": 1,
+        "variance": -0.5,
+        "matchedAngularAddress": 12,
+        "point": {
+          "A": [
+            6.707106781186548,
+            3.02,
+            -2.7071067811865475
+          ],
+          "B": [
+            9.707106781186548,
+            2.312893218813452,
+            -2.62
+          ]
+        }
+      },
+      {
+        "office": 6,
+        "radius": 1.5,
+        "variance": 0,
+        "matchedAngularAddress": 12,
+        "point": {
+          "A": [
+            7.060660171779821,
+            3.02,
+            -3.060660171779821
+          ],
+          "B": [
+            10.060660171779821,
+            1.9593398282201786,
+            -2.62
+          ]
+        }
+      },
+      {
+        "office": 8,
+        "radius": 2,
+        "variance": 0.5,
+        "matchedAngularAddress": 12,
+        "point": {
+          "A": [
+            7.414213562373096,
+            3.02,
+            -3.414213562373095
+          ],
+          "B": [
+            10.414213562373096,
+            1.6057864376269047,
+            -2.62
+          ]
+        }
+      }
+    ],
+    "radiusAndProjectionDistanceHaveSeparateSources": true
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "check": "test/browser/cr143.mjs",
+    "synthetic": true,
+    "layouts": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "turn": 2,
+        "exactReturn": true,
+        "chartInverse": true,
+        "heldStandingUnchanged": true,
+        "ticks": [
+          {
+            "direction": "forward",
+            "source": {
+              "turn": 2,
+              "roadRevision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+              "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38"
+            },
+            "effectiveTravel": 0.00003125,
+            "stationArrival": null,
+            "geometryRevisionPresent": true,
+            "receiverRevisionPresent": true,
+            "components": {
+              "ordered": {
+                "across": 0.00001996474244846407,
+                "up_by": -0.000012845290248922959,
+                "out_by": 0.000031342165639488846
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                0.00001996474244846407,
+                0.000009316967611831588,
+                0.00002216225786075458
+              ],
+              "dot_products": {
+                "out": 0.000022259173798165988,
+                "up": 0.000009316967611831588,
+                "across": 0.00001996474244846407
+              }
+            }
+          },
+          {
+            "direction": "reverse",
+            "source": {
+              "turn": 2,
+              "roadRevision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+              "term": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38"
+            },
+            "effectiveTravel": -0.000031250000000149214,
+            "stationArrival": null,
+            "geometryRevisionPresent": true,
+            "receiverRevisionPresent": true,
+            "components": {
+              "ordered": {
+                "across": -0.000019954731704344584,
+                "up_by": 0.00003213179168099747,
+                "out_by": -0.000014837387362257925
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                -0.000019954731704344584,
+                0.000021640174462053327,
+                -0.000010491617218944167
+              ],
+              "dot_products": {
+                "out": 0.00000788322042704887,
+                "up": 0.000021640174462053327,
+                "across": -0.000019954731704344584
+              }
+            }
+          }
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "turn": 2,
+        "exactReturn": true,
+        "chartInverse": true,
+        "heldStandingUnchanged": true,
+        "ticks": []
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard",
+        "turn": 2,
+        "exactReturn": true,
+        "chartInverse": true,
+        "heldStandingUnchanged": true,
+        "ticks": []
+      }
+    ],
+    "bar": {
+      "check": "Existing scoped Weighting and centered SIX browser controls",
+      "readings": [
+        {
+          "width": 1280,
+          "height": 920,
+          "touch": false,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "touch": true,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "touch": true,
+          "reference": {
+            "cob": 1,
+            "conjoint": 4,
+            "machine_piece": 3
+          },
+          "signedViews": [
+            "A",
+            "B"
+          ],
+          "affordmenting": "PRETEND",
+          "oagReReference": null,
+          "sixReferenceUnchanged": true,
+          "staleRefused": true,
+          "exactReturn": true
+        }
+      ]
+    }
+  },
+  "independentB": {
+    "scope": "Prepared optical inverse only. Acquired OAG course still held.",
+    "return": "f82c25498a046e55b761070ff2bb5eb1f39c30a0"
+  },
+  "detachedEffort": {
+    "scope": "Detached existing Workshop drive-rate comparison, with the exact acquired Road bounds and no Weighting appointment",
+    "sourceRoadRevision": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+    "course": {
+      "length": 3.592112571238583,
+      "stations": [
+        0,
+        3.592112571238583
+      ]
+    },
+    "tick": 0.008333333333333333,
+    "unchangedControls": [
+      "brake",
+      "coast",
+      "speed cap",
+      "directed stops"
+    ],
+    "comparisons": [
+      [
+        {
+          "rate": "gentle",
+          "acceleration": 0.45,
+          "direction": "forward",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": 0.000015625,
+            "velocity": 0.00375
+          },
+          "oneSecond": {
+            "signedTravel": 0.22499999999999984,
+            "velocity": 0.4499999999999989
+          },
+          "afterRestTick": 0.44766666666666555,
+          "afterReversalTick": 0.4462499999999989,
+          "timeToNativeReferenceSpeed": 2,
+          "finalStop": {
+            "distance": 3.592112571238583,
+            "velocity": 0,
+            "reverse": false
+          },
+          "enteringAddress": 0
+        },
+        {
+          "rate": "working",
+          "acceleration": 0.9,
+          "direction": "forward",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": 0.00003125,
+            "velocity": 0.0075
+          },
+          "oneSecond": {
+            "signedTravel": 0.4499999999999997,
+            "velocity": 0.8999999999999978
+          },
+          "afterRestTick": 0.8976666666666645,
+          "afterReversalTick": 0.8924999999999979,
+          "timeToNativeReferenceSpeed": 1,
+          "finalStop": {
+            "distance": 3.592112571238583,
+            "velocity": 0,
+            "reverse": false
+          },
+          "enteringAddress": 0
+        },
+        {
+          "rate": "strong",
+          "acceleration": 1.5,
+          "direction": "forward",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": 0.00005208333333333334,
+            "velocity": 0.0125
+          },
+          "oneSecond": {
+            "signedTravel": 0.749999999999999,
+            "velocity": 1.4999999999999967
+          },
+          "afterRestTick": 1.4976666666666634,
+          "afterReversalTick": 1.4874999999999967,
+          "timeToNativeReferenceSpeed": 0.6,
+          "finalStop": {
+            "distance": 3.592112571238583,
+            "velocity": 0,
+            "reverse": false
+          },
+          "enteringAddress": 0
+        }
+      ],
+      [
+        {
+          "rate": "gentle",
+          "acceleration": 0.45,
+          "direction": "reverse",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": -0.000015625000000074607,
+            "velocity": -0.00375
+          },
+          "oneSecond": {
+            "signedTravel": -0.22499999999999964,
+            "velocity": -0.4499999999999989
+          },
+          "afterRestTick": -0.44766666666666555,
+          "afterReversalTick": -0.4462499999999989,
+          "timeToNativeReferenceSpeed": 2,
+          "finalStop": {
+            "distance": 0,
+            "velocity": 0,
+            "reverse": true
+          },
+          "enteringAddress": 3.592112571238583
+        },
+        {
+          "rate": "working",
+          "acceleration": 0.9,
+          "direction": "reverse",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": -0.000031250000000149214,
+            "velocity": -0.0075
+          },
+          "oneSecond": {
+            "signedTravel": -0.44999999999999973,
+            "velocity": -0.8999999999999978
+          },
+          "afterRestTick": -0.8976666666666645,
+          "afterReversalTick": -0.8924999999999979,
+          "timeToNativeReferenceSpeed": 1,
+          "finalStop": {
+            "distance": 0,
+            "velocity": 0,
+            "reverse": true
+          },
+          "enteringAddress": 3.592112571238583
+        },
+        {
+          "rate": "strong",
+          "acceleration": 1.5,
+          "direction": "reverse",
+          "first": {
+            "time": 0.008333333333333333,
+            "signedTravel": -0.000052083333333285964,
+            "velocity": -0.0125
+          },
+          "oneSecond": {
+            "signedTravel": -0.7499999999999991,
+            "velocity": -1.4999999999999967
+          },
+          "afterRestTick": -1.4976666666666634,
+          "afterReversalTick": -1.4874999999999967,
+          "timeToNativeReferenceSpeed": 0.6,
+          "finalStop": {
+            "distance": 0,
+            "velocity": 0,
+            "reverse": true
+          },
+          "enteringAddress": 3.592112571238583
+        }
+      ]
+    ]
+  },
+  "proposedMissingOperand": {
+    "name": "Positive owner-local PRETEND effort ratio",
+    "scope": "From distinct signed Stringing, Chaining and elected OAG scope",
+    "proposal": "Normalize existing drive to one and divide the directed command by the ratio. Keep braking, coast, cap, directed stops and geometry.",
+    "appointedMapping": null,
+    "installed": false
+  }
+}
