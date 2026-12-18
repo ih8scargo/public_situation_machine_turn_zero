@@ -1,0 +1,930 @@
+{
+  "candidate": "96100a1a4acccbe261c0ad74bfefb573436f1ffc",
+  "authority": "c3c4e06021f6078fbf9db06bc40a6abd8a849f6d",
+  "receiving_office": {
+    "locality": "ENCOUNTERINGMENTING Wharf",
+    "office": "RE-STEPPING",
+    "invitation": "RE-SOUNDING",
+    "offered_return": "HAILING"
+  },
+  "directed_regard": {
+    "A": {
+      "wharf": {
+        "chart": "A",
+        "down_from_ninth": {
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "from": [
+            4.5,
+            8,
+            0
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": false,
+          "rise": -1.5
+        },
+        "outing": {
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "office": "OUTING AMONG WITH",
+          "eighth": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "outgoing_course": null,
+          "tuple_position": 5,
+          "tuple_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface"
+        },
+        "through_four": {
+          "from": [
+            3,
+            1.63,
+            -3
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "face": "CardThreshold.source/0 · historical HERE frame",
+          "incidence": {
+            "signed": -1.8715256879513915,
+            "parameter": -0.19510780747535464,
+            "point": [
+              2.707338288786968,
+              0.6798249775950228,
+              -3.877985133639096
+            ],
+            "inside": false,
+            "uv": [
+              0.42683457219674203,
+              -0.021482957077824036
+            ]
+          },
+          "finite_forward": false
+        }
+      },
+      "rows": [
+        {
+          "id": "xt-to-xt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "toward": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 2.8284271247461876,
+            "up_by": 4,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.910251297906979,
+            3.63,
+            1.0012409443131354
+          ],
+          "toward": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": -2.767795744962515,
+            "up_by": 0,
+            "across_by": -0.8237799635429415,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            3.63,
+            -2.913013336091394
+          ],
+          "toward": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": -2.8284271247461876,
+            "up_by": -4,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            5.086471334364037,
+            -0.3700000000000001,
+            -2.913013336091394
+          ],
+          "toward": [
+            5.910251297906979,
+            -0.3700000000000001,
+            1.0012409443131354
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 2.767795744962515,
+            "up_by": 0,
+            "across_by": 0.8237799635429415,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "regarding-through-four",
+          "source": "CardThreshold.source/0 · historical HERE frame",
+          "from": [
+            3,
+            1.63,
+            -3
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 6.625590539717949,
+            "up_by": 4.87,
+            "across_by": 1.5,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "regarding-down-from-ninth",
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "from": [
+            4.5,
+            8,
+            0
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0.7071067811865469,
+                0.707106781186548
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 1.7763568394002505e-15,
+            "up_by": -1.5,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        }
+      ]
+    },
+    "B": {
+      "wharf": {
+        "chart": "B",
+        "down_from_ninth": {
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "from": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "toward": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "through": false,
+          "rise": -1.5
+        },
+        "outing": {
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "office": "OUTING AMONG WITH",
+          "eighth": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "outgoing_course": null,
+          "tuple_position": 5,
+          "tuple_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface"
+        },
+        "through_four": {
+          "from": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "toward": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "face": "CardThreshold.source/0 · historical HERE frame",
+          "incidence": {
+            "signed": -1.8715256879513915,
+            "parameter": -0.19510780747535464,
+            "point": [
+              5.707338288786968,
+              1.1420148663609035,
+              -0.2798249775950228
+            ],
+            "inside": false,
+            "uv": [
+              0.42683457219674203,
+              -0.021482957077824036
+            ]
+          },
+          "finite_forward": false
+        }
+      },
+      "rows": [
+        {
+          "id": "xt-to-xt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          "toward": [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 2.8284271247461876,
+            "up_by": 4,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "xt-to-yt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.910251297906978,
+            6.021240944313135,
+            -3.23
+          ],
+          "toward": [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": -2.767795744962515,
+            "up_by": 0,
+            "across_by": -0.8237799635429397,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "yt-to-yt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.086471334364038,
+            2.1069866639086055,
+            -3.23
+          ],
+          "toward": [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": -2.8284271247461876,
+            "up_by": -4,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "yt-to-xt-leg",
+          "source": "CardMotor · filed reciprocalSuccession",
+          "from": [
+            8.086471334364038,
+            2.1069866639086055,
+            0.77
+          ],
+          "toward": [
+            8.910251297906978,
+            6.021240944313135,
+            0.77
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 2.767795744962515,
+            "up_by": 0,
+            "across_by": 0.8237799635429397,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "regarding-through-four",
+          "source": "CardThreshold.source/0 · historical HERE frame",
+          "from": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "toward": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 6.625590539717949,
+            "up_by": 4.87,
+            "across_by": 1.5,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        },
+        {
+          "id": "regarding-down-from-ninth",
+          "source": "perch-plates/measurements.json#/perchTrial",
+          "from": [
+            7.5,
+            5.02,
+            -7.6
+          ],
+          "toward": [
+            7.5,
+            6.52,
+            -6.1
+          ],
+          "directed": {
+            "unit": "u",
+            "axes": [
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                0.7071067811865479,
+                -0.707106781186547
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "out_by": 1.7763568394002505e-15,
+            "up_by": -1.5,
+            "across_by": 0,
+            "basis_source": "CardThreshold.source/0 · UP and OUT, with their signed transverse normal"
+          }
+        }
+      ]
+    }
+  },
+  "projection_scope": "One native geometry in A and B chart expressions. UP and OUT are oblique; these are scalar projections.",
+  "ordinary": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "acquired_turn": 2,
+      "independent_prepared_turn": 0,
+      "exact_return": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "acquired_turn": 2,
+      "independent_prepared_turn": 0,
+      "exact_return": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "acquired_turn": 2,
+      "independent_prepared_turn": 0,
+      "exact_return": true
+    }
+  ],
+  "sounding": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "exact_return": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "exact_return": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exact_return": true
+    }
+  ],
+  "local_geometry": {
+    "cup_signed_along_regard": -0.69,
+    "cylinder_threshold": [
+      3,
+      0.5215,
+      -2.60879
+    ],
+    "e3_developed_in_source_frame": 0.2792471422510687,
+    "installed_crossing": null
+  },
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "independent_owner_turns": [
+        1,
+        0
+      ],
+      "hailing_received": true,
+      "receiving_material": {
+        "turn": null,
+        "standing": "held",
+        "tail_pinning": null
+      },
+      "exact_return_and_withdrawal": true,
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      }
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "independent_owner_turns": [
+        1,
+        0
+      ],
+      "hailing_received": true,
+      "receiving_material": {
+        "turn": null,
+        "standing": "held",
+        "tail_pinning": null
+      },
+      "exact_return_and_withdrawal": true,
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      }
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "independent_owner_turns": [
+        1,
+        0
+      ],
+      "hailing_received": true,
+      "receiving_material": {
+        "turn": null,
+        "standing": "held",
+        "tail_pinning": null
+      },
+      "exact_return_and_withdrawal": true,
+      "finite_receiving": {
+        "gap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "common_forward_light": false,
+        "mounted_width": null,
+        "through_selected_span": false
+      }
+    }
+  ],
+  "harbor_replay": "The connected test uses the ordinary Harbor after desktop login with bounded retries. Keyboard withdrawal resumes the retained receipt.",
+  "twist_measurement": {
+    "scope": "Pure native calls on copied signed synthetic cards. No application, SQL, lock, LiveView, network or browser timing.",
+    "reference": "full native Sounding read on the same candidate",
+    "states": {
+      "prepared": {
+        "serial": {
+          "baseline": {
+            "reductions": {
+              "median": 201986,
+              "p95": 202249
+            },
+            "process_memory_delta_bytes": {
+              "median": 19056,
+              "p95": 33800
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 1471,
+              "p95": 7444
+            }
+          },
+          "candidate": {
+            "reductions": {
+              "median": 30,
+              "p95": 30
+            },
+            "process_memory_delta_bytes": {
+              "median": 0,
+              "p95": 0
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 1,
+              "p95": 1
+            }
+          }
+        },
+        "four_workers": {
+          "baseline": {
+            "reductions": {
+              "median": 204829,
+              "p95": 204829
+            },
+            "process_memory_delta_bytes": {
+              "median": 293192,
+              "p95": 293192
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 5146,
+              "p95": 32402
+            }
+          },
+          "candidate": {
+            "reductions": {
+              "median": 30,
+              "p95": 30
+            },
+            "process_memory_delta_bytes": {
+              "median": 0,
+              "p95": 0
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 1,
+              "p95": 2
+            }
+          }
+        },
+        "exact_twist_equal": true,
+        "returned_twist_json_bytes": 437
+      },
+      "one_acquired": {
+        "serial": {
+          "baseline": {
+            "reductions": {
+              "median": 173770,
+              "p95": 174015
+            },
+            "process_memory_delta_bytes": {
+              "median": 6416,
+              "p95": 16968
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 1079,
+              "p95": 2835
+            }
+          },
+          "candidate": {
+            "reductions": {
+              "median": 37,
+              "p95": 37
+            },
+            "process_memory_delta_bytes": {
+              "median": 0,
+              "p95": 0
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 1,
+              "p95": 1
+            }
+          }
+        },
+        "four_workers": {
+          "baseline": {
+            "reductions": {
+              "median": 173443,
+              "p95": 173443
+            },
+            "process_memory_delta_bytes": {
+              "median": 1215128,
+              "p95": 1215128
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 4034,
+              "p95": 11537
+            }
+          },
+          "candidate": {
+            "reductions": {
+              "median": 37,
+              "p95": 37
+            },
+            "process_memory_delta_bytes": {
+              "median": 0,
+              "p95": 0
+            },
+            "caller_queue_delta": {
+              "median": 0,
+              "p95": 0
+            },
+            "elapsed_microseconds": {
+              "median": 3,
+              "p95": 14
+            }
+          }
+        },
+        "exact_twist_equal": true,
+        "returned_twist_json_bytes": 437
+      }
+    },
+    "candidate": "96100a1a4acccbe261c0ad74bfefb573436f1ffc",
+    "environment": {
+      "otp": "27",
+      "schedulers": 4,
+      "elixir": "1.18.3"
+    },
+    "samples": {
+      "serial": 64,
+      "pooled": 24,
+      "worker_limit": 4
+    }
+  },
+  "independent_predecessor_returns": {
+    "bill_signed_atlas": "d6a255fd366488313b982ba6c9ad7b3cc216fe53",
+    "earline_independent": "142edb80aa4cee1bdea64c8ecc24cd4b6886e95b",
+    "examined_candidate": "8241be4528d65e106f1d1589a632fc0b7dbd123c"
+  }
+}
