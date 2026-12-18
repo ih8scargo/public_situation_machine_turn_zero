@@ -505,6 +505,9 @@ export class AtRestDocenting {
     const string = offices?.material
     this.element("stand-string-offices").textContent = reading ? [
       reading.framing.succeeding && "Prepared SEVENTH receiving frame · View B Reservationing",
+      reading.reliable_six && "Registered SIX Return · " +
+        reading.reliable_six.return_endpoints.charts[reading.view].endpoints.map(point =>
+          "[" + point.map(value => value.toFixed(6)).join(", ") + "]").join(" → "),
       reading.view === "A" && "FROM STANDING · reliable reference",
       string?.phase === "STAGING FOR STANDING" && "FOR INTERPOLATIONING · prepared particularization before confirmation",
       string?.phase === "STAGING FOR STANDING" && !acquired && "Acquired material receipt awaits confirmationing",

@@ -124,7 +124,20 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
     assert_in_delta a.current.length, 3.592112571, 1.0e-9
     assert a.same_path and not a.same_registration
     assert a.time.cob == %{standing: "held", re_zippering: nil}
-    assert a.time.human_aperture == %{take_up: nil, relinquish: nil}
+    assert %{take_up: nil, relinquish: event} = a.time.human_aperture
+    assert %{"operation" => "surface_open", "occasion" => occasion, "source" => _} = event
+    assert occasion == cards["piece"]["occasion"]
+    assert a.time.human_aperture == b.time.human_aperture
+    assert a.time.operator_clock.pending == "COB completion with qualified Return"
+
+    replaced =
+      update_in(cards["events"], fn events ->
+        Enum.map(events, fn row ->
+          if row["occasion"] == occasion, do: %{row | "operation" => "regard"}, else: row
+        end)
+      end)
+
+    refute get_in(AcquiredTail.read(replaced, "A"), [:time, :human_aperture, :relinquish])
     assert a.time.operator_clock == b.time.operator_clock
     assert a.time.operator_clock.occurrence.turn == 2
 

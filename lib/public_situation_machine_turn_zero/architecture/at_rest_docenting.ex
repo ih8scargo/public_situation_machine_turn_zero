@@ -14,7 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     TheatreMotor
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @stands [
     {9, "ninth-perch", "FROM UP UPON NINTH · SIX RE-STEPPING Framing"},
@@ -75,11 +75,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   end
 
   defp reliable_six(native) do
+    framing = AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+    [from | _] = path = framing["path"]
+    endpoints = [from, List.last(path)]
+
+    registered =
+      Map.new(~w(A B), fn chart ->
+        signed = Enum.map(endpoints, &CardRelationings.point(&1, chart))
+
+        residual =
+          Enum.zip_with(endpoints, signed, fn original, regarded ->
+            norm(sub(original, CardRelationings.native_point(regarded, chart)))
+          end)
+          |> Enum.max()
+
+        {chart, %{endpoints: signed, inverse_residual: residual}}
+      end)
+
     %{
       source: native.source,
       regard: "FROM UP UPON NINTH",
       chart: "A",
-      framing: AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+      framing: framing,
+      return_endpoints: %{
+        source: "AnchoredProjectioning.tongue/2 · S-E-A-M toward the registered Seat",
+        charts: registered
+      }
     }
   end
 

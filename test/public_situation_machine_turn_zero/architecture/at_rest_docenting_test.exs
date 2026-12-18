@@ -65,6 +65,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
     assert a.reliable_six == b.reliable_six
     assert a.reliable_six.source == sources["six"].source
     assert a.reliable_six.framing == AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+
+    endpoints = a.reliable_six.return_endpoints.charts
+
+    assert [first, last] = endpoints["A"].endpoints
+    assert first == hd(a.reliable_six.framing["path"])
+
+    for {coordinate, seat} <- Enum.zip(last, a.reliable_six.framing["seat"]) do
+      assert_in_delta coordinate, seat, 1.0e-12
+    end
+
+    assert endpoints["B"].endpoints ==
+             Enum.map(endpoints["A"].endpoints, &CardRelationings.point(&1, "B"))
+
+    assert endpoints["B"].inverse_residual < 1.0e-9
     assert {:error, _} = AtRestDocenting.read(sources, state, helix, "six", "A", 1)
     assert a.station.point.a == b.station.point.a
     assert b.station.point.inverse == a.station.point.inverse

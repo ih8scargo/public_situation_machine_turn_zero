@@ -97,9 +97,16 @@ try {
     assert.ok(rows[0].diagonals.b.current_turn)
     assert.equal(rows[0].local_registrations.length, 4)
     assert.equal(rows[0].mounted_registration, null)
+    assert.deepEqual(rows[0].zeroeth.axis,[1,0,0])
+    assert.equal(rows[0].zeroeth.width,0)
+    assert.equal(new Set(rows.map(row=>JSON.stringify(row.zeroeth))).size,1)
     cornerReadings[chart] = rows
   }
   assert.notDeepEqual(cornerReadings.A[0].regard.target, cornerReadings.B[0].regard.target)
+  for (const key of ["from","toward"]) {
+    const [x,y,z]=cornerReadings.A[0].zeroeth[key]
+    assert.deepEqual(cornerReadings.B[0].zeroeth[key],[x+3,z+5.02,.4-y])
+  }
   const refusals = await page.locator("#at-rest-hook").evaluate(async el => {
     const app = window.liveSocket.owner(el).getHook(el).appliance
     const {scope, geometry_revision, receiver_revision, selected} = app.context

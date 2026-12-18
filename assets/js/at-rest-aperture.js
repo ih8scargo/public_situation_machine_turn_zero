@@ -2576,7 +2576,7 @@ class Aperture {
         const movement = tick?.realized
         const displacement = movement ? `${movement.displacement > 0 ? "+" : ""}${movement.displacement.toFixed(8)}` : ""
         this.element("gauge-treadmill-status").textContent = movement ?
-          `Acquired TURN ${tick.source.turn} · realized ${displacement} u · ${tick.station_arrival == null ? "Gauge station arrival held" : "Gauge station arrival recorded"}. ${tick.refusal || ""}` :
+          `Acquired TURN ${tick.source.turn} · realized ${displacement} u · Road Point ${formatValue(tick.road_point.a)} · ${tick.station_arrival == null ? "Gauge station arrival held" : "Gauge station arrival recorded"}. ${tick.refusal || ""}` :
           stepRefusal || ""
       })
     })
@@ -3374,7 +3374,8 @@ class Aperture {
         }
         this.viewFrom(reading.selected.from, reading.regard.target)
         output.dataset.reading = JSON.stringify(reading)
-        output.textContent = reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office
+        output.textContent = reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office +
+          " · ZEROETH " + formatValue(reading.zeroeth.from) + " → " + formatValue(reading.zeroeth.toward)
         this.invalidate()
       })
     }
@@ -3651,6 +3652,8 @@ class Aperture {
         const phases = [
           prepared && `Prepared SEVENTH fraction ${prepared.fraction}`,
           filed && `Filed Bar fraction ${filed.fraction}`,
+          (prepared ?? filed)?.charts?.A &&
+            `Signed Bar extent ${(prepared ?? filed).charts.A.extent.toFixed(6)} u`,
           `Carried SEVENTH fraction ${carried}`
         ].filter(Boolean)
         standing.textContent = [standing.textContent, ...phases].filter(Boolean).join(" · ")

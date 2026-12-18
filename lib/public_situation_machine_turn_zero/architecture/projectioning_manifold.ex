@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @moduledoc "Reliable medium registration and particular, non-consequential Projectionings."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Bearingings,
     CardRelationings,
     CardThreshold,
     Computatorium
@@ -196,6 +197,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
       },
       regard: %{office: "OVER ACROSS BEARINGING", target: target, basis: signed_basis},
       local_registrations: local_registrations,
+      zeroeth:
+        Map.put(Bearingings.zeroeth(chart), "source", "ProjectioningManifold.reliable/0#/guide"),
       mounted_registration: nil
     }
   end

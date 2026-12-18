@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
+    CardMotor,
     CardRelationings,
     CardThreshold,
     Computatorium,
@@ -64,6 +65,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
       tangent = unit(sub(toward, from))
       origin = if reverse, do: toward, else: from
       gauge = gauge()
+      motor_card = CardMotor.face(cards["ordinal"], "A")
+      segment = [from, toward]
       [gauge_from, gauge_toward] = gauge.section
 
       %{
@@ -73,7 +76,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
           holding: holding,
           turn: binding.turn,
           authored_revision: binding.term,
-          road_revision: revision
+          file: binding.file,
+          road_revision: revision,
+          motor_card: Map.take(motor_card, ~w(id ordinal source))
         },
         tick_seconds: @tick,
         settings: %{working: @working_acceleration, maxSpeed: @max_speed},
@@ -81,7 +86,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         course: %{length: length, stations: [0, length]},
         first_stop: first_stop,
         road_pose: ordered_pose(origin, tangent),
-        road_segment: [from, toward],
+        road_segment: segment,
+        road_point: signed_road_point(origin, segment),
         filed_section_comparison: SeamContacts.finite_course(gauge.section, path, "A"),
         seat_back_comparison: %{
           stock: gauge.stock,
@@ -140,6 +146,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
           scope.road_pose
           | origin: position
         },
+        road_point: signed_road_point(position, scope.road_segment),
         displacement_components: displacement_components(movement),
         realized_seat_back:
           seat_back_hits(scope.gauge_pose.seat_back, [scope.road_pose.origin, position]),
@@ -151,6 +158,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   end
 
   def treadmill_tick(_, _), do: nil
+
+  defp signed_road_point(point, [from, toward]) do
+    segment = sub(toward, from)
+    parameter = dot(sub(point, from), segment) / dot(segment, segment)
+    reciprocal = CardRelationings.point(point, "B")
+    inverse = CardRelationings.native_point(reciprocal, "B")
+    residual = norm(sub(point, add(from, scale(segment, parameter))))
+
+    %{
+      a: point,
+      b: reciprocal,
+      segment_parameter: parameter,
+      on_segment:
+        parameter >= -@tick_tolerance and parameter <= 1 + @tick_tolerance and
+          residual < @tick_tolerance,
+      segment_residual: residual,
+      inverse_residual: norm(sub(point, inverse))
+    }
+  end
 
   defp displacement_components(movement) do
     %{across: across, up: up, out: out} = frame = Computatorium.axes()

@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
     CardRelationings,
     ConstitutionalAlignment,
     DirectedHarbor,
+    OrdinaryFraming,
     ProjectioningManifold,
     SameMaterialSource,
     TheatreStanding
@@ -122,6 +123,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
          %{} = current <- record(cards, t, chart),
          {:ok, predecessor} <- previous(cards, prior, t, chart),
          true <- r["pinning"] == t["succession"]["pin"] do
+      relinquish = OrdinaryFraming.restep_event(cards, t)
+
       %{
         current: current,
         time: %{
@@ -139,9 +142,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
               %{office: "STAGING FOR STANDING", optional: true}
             ],
             standing: "held",
-            pending: "Signed Needle relinquishment and COB completion with qualified Return"
+            pending:
+              if(relinquish,
+                do: "COB completion with qualified Return",
+                else: "Authenticated RE-STEP and COB completion with qualified Return"
+              )
           },
-          human_aperture: %{take_up: nil, relinquish: nil},
+          human_aperture: %{take_up: nil, relinquish: relinquish},
           cob: %{
             re_zippering: nil,
             standing: get_in(r, ["twoArrows", "tail", "reZippering", "standing"])
@@ -272,7 +279,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
 
   def describe(nil), do: "No verified Tail link for this occurrence."
 
-  def describe(%{current: current, previous: previous, time: %{operator_clock: clock}}) do
+  def describe(%{
+        current: current,
+        previous: previous,
+        time: %{operator_clock: clock, human_aperture: aperture}
+      }) do
     prefix =
       if previous do
         "TURN #{previous.turn} Tail = PINNING and purchase FROM [#{point(previous.tail)}]. #{previous.extent} → #{current.extent} CUBICAL."
@@ -286,8 +297,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
         _ -> "reliable HERE [#{point(current.here)}]"
       end
 
+    transition =
+      if event = aperture.relinquish do
+        "Needle relinquished through signed RE-STEP · occasion #{event["occasion"]}. "
+      else
+        ""
+      end
+
     prefix <>
       " Road starts at #{departure} · developed #{decimal(current.length)}. " <>
+      transition <>
       "Operator Clock · COB ONE, Human TWO by choice · #{clock.pending} #{clock.standing}."
   end
 

@@ -18,6 +18,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
     TraversalingPurchase
   }
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
   def token(
         cards,
         %{yaw: yaw, bar_scan: station, human_pivot: pivot, seated_plane: datum} = responsive
@@ -196,7 +198,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
   defp selected_measure(nil), do: nil
 
   defp selected_measure(stage) do
-    %{occasion: stage["occasion"], station: stage["station"], fraction: stage["fraction"]}
+    %{
+      occasion: stage["occasion"],
+      station: stage["station"],
+      fraction: stage["fraction"],
+      charts:
+        Map.new(~w(A B), fn chart ->
+          seam = get_in(stage, ["readings", chart, "seam"]) || %{}
+
+          {chart,
+           case get_in(seam, ["nativeFold", "bar"]) do
+             [from, toward] ->
+               %{
+                 endpoints: [from, toward],
+                 direction: sub(toward, from),
+                 extent: norm(sub(toward, from)),
+                 nearest: seam["prospectiveNearest"]
+               }
+
+             _ ->
+               nil
+           end}
+        end)
+    }
   end
 
   defp pending(cards, elected) when is_binary(elected) do

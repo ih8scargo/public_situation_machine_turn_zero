@@ -281,6 +281,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryFraming do
 
   defp event(_, _), do: nil
 
+  @doc "Read the existing signed ordinary RE-STEP event for this exact acquired TURN."
+  def restep_event(cards, turn) do
+    case occurrence(cards, turn) do
+      {_, opening} -> Map.take(opening, ~w(occasion operation source reference))
+      _ -> nil
+    end
+  end
+
   defp occurrence(cards, t) do
     with %{
            "index" => n,
@@ -299,6 +307,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryFraming do
          prefix = Enum.take(cards["traversaling_purchase"]["turns"], n),
          true <-
            AcquiredTail.valid?(put_in(cards, ["traversaling_purchase", "turns"], prefix), t),
+         versions when is_list(versions) <- cards["versions"],
          [
            %{
              "text" => text,
@@ -307,7 +316,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OrdinaryFraming do
              "occasion" => at,
              "furnishing" => %{"turn" => ^n, "aperture" => ^pocket, "address" => ^address}
            } = v
-         ] <- Enum.filter(cards["versions"], &(&1["id"] == id)),
+         ] <- Enum.filter(versions, &(&1["id"] == id)),
          true <- is_binary(text) and FurnishingSurface.digest(text) == digest,
          %{"operation" => "surface_open", "reading" => %{"material" => ^id}} = e <-
            event(cards, at),

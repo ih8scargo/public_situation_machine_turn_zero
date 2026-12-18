@@ -95,9 +95,17 @@ defmodule CR089Test do
     {seated, _, cards} = acquire()
     %{binding: binding} = SameMaterialSource.read(cards)
 
-    assert %{source: %{holding: "test", authored_revision: revision, road_revision: road}} =
+    assert %{
+             source: %{
+               holding: "test",
+               file: file,
+               authored_revision: revision,
+               road_revision: road
+             }
+           } =
              AtRestTableGauge.treadmill_course(cards, "test", "forward")
 
+    assert file == binding.file
     assert revision == binding.term
     assert road == binding.road["registration"]
     assert is_nil(AtRestTableGauge.treadmill_course(cards, "foreign", "forward"))
@@ -112,12 +120,23 @@ defmodule CR089Test do
       t = course.tick_seconds
       acceleration = sign * course.settings.working
 
-      assert %{displacement_components: reading, station_arrival: nil} =
+      assert %{
+               displacement_components: reading,
+               road_point: point,
+               realized_pose: pose,
+               station_arrival: nil
+             } =
                AtRestTableGauge.treadmill_tick(course, %{
                  "distance" => course.drive.distance + acceleration * t * t / 2,
                  "velocity" => acceleration * t,
                  "reverse" => course.drive.reverse
                })
+
+      assert point.a == pose.origin
+      assert norm(sub(CardRelationings.native_point(point.b, "B"), point.a)) < 1.0e-9
+      assert point.on_segment and point.inverse_residual < 1.0e-9
+      assert_in_delta course.road_point.segment_parameter, if(sign > 0, do: 0, else: 1), 1.0e-12
+      assert point.segment_parameter > 0 and point.segment_parameter < 1
 
       %{world: [x, y, z], ordered: ordered, dot_products: diagnostics} = reading
       assert_in_delta ordered.across, x, 1.0e-12

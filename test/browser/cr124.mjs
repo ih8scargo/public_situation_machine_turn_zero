@@ -130,7 +130,10 @@ async function approach(profile, width, height, input) {
       assert.equal(c.previous.extent,24)
       assert.equal(c.current.extent,27)
       assert.equal(c.time.cob.re_zippering,null)
-      assert.deepEqual(c.time.human_aperture,{take_up:null,relinquish:null})
+      assert.equal(c.time.human_aperture.take_up,null)
+      assert.equal(c.time.human_aperture.relinquish.operation,"surface_open")
+      assert.ok(c.time.human_aperture.relinquish.occasion>0)
+      assert.deepEqual(c.time.human_aperture,b.purchase.continuity.time.human_aperture)
       const clock=c.time.operator_clock
       assert.deepEqual(clock,b.purchase.continuity.time.operator_clock)
       assert.equal(clock.occurrence.turn,turn)
@@ -139,6 +142,7 @@ async function approach(profile, width, height, input) {
         ["PIVOTING FOR Regarding",true],["STAGING FOR STANDING",true]
       ])
       assert.equal(clock.standing,"held")
+      assert.match(await card("cob").textContent(),/Needle relinquished through signed RE-STEP/)
       assert.match(await card("cob").textContent(),/Operator Clock · COB ONE, Human TWO by choice.*COB completion with qualified Return held/)
       assert.equal(c.current.length,c.previous.length)
       const [x,y,z]=c.pin

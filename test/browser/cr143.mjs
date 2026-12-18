@@ -325,6 +325,11 @@ async function checkGaugeTicks(hook) {
     assert.match(stale.refusal, /current signed Gauge station/)
     const {tick} = await ask("step", {ticket, drive})
     assert.equal(tick.station_arrival, null)
+    assert.ok(tick.source.file.id && tick.source.file.revision && tick.source.motor_card.source)
+    assert.deepEqual(tick.road_point.a,tick.realized_pose.origin)
+    assert.ok(tick.road_point.on_segment && tick.road_point.inverse_residual<1e-9)
+    const [rx,ry,rz]=tick.road_point.a
+    assert.deepEqual(tick.road_point.b,[rx+3,rz+5.02,.4-ry])
     assert.equal(tick.tick_id, course.tick_id)
     assert.equal(tick.realized.previous, course.drive.distance)
     assert.ok(Math.abs(tick.realized.current - drive.distance) < 1e-10)
@@ -345,7 +350,7 @@ async function checkGaugeTicks(hook) {
     evidence.push({direction, phase: tick.phase, station: tick.station, source: tick.source,
       geometryRevision: tick.geometry_revision, receiverRevision: tick.receiver_revision,
       realized: tick.realized, displacementComponents: components, roadPose: tick.road_pose,
-      realizedPose: tick.realized_pose, roadSegment: tick.road_segment,
+      realizedPose: tick.realized_pose, roadSegment: tick.road_segment, roadPoint:tick.road_point,
       gaugePose: tick.gauge_pose, seatBackBounds: tick.gauge_pose.seat_back.bounds,
       stationArrival: tick.station_arrival})
   }
