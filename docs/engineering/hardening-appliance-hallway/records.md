@@ -702,3 +702,7 @@ Gobbs receives B’s independently constituted HERE and the authenticated capabi
 ### Gobbs · Reciprocal CLAMSHELL from B · Final Qualification Return
 
 Independent authenticated fixture Standings in both directions preserve their own Standing and TERM through chart change, local request, paired offers and exact Return. The signed visiting NINTH mounting, common forward Light and operative Cupping succession remain held. [Qualification Return](gobbs-reciprocal-clamshell-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-reciprocal-clamshell-final/return.json)
+
+### Gobbs · TENTH and inherited Forward Light · Interim Receiving
+
+Gobbs receives the wider Harbor and the appointed independent B Forward Light and Pointing. The finite overlap comparator and the fixed station adverse carry. [Interim Return](gobbs-tenth-forward-light-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-forward-light-interim/return.json)
