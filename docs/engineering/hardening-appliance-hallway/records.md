@@ -390,7 +390,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · SIXTH TO and SEVENTH TOWARD
 
-[Receiving and source crosswalk](earline-cob-roundabout/sixth-to-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-sixth-to-appointment-receiving/return.json). Human appointment received. The four existing CI offices and exact native baseline sources are traced. Ordinary signed SIXTH replay awaits the filed scoped executable. AT REST YELLOW.
+[Receiving and source crosswalk](earline-cob-roundabout/sixth-to-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-sixth-to-appointment-receiving/return.json). Human appointment received. [Corrective Receiving](earline-cob-roundabout/sixth-straight-diagonals-receiving.md) governs the straight XT TO YT reference and preserves the registered A ascending and B descending. Ordinary signed replay awaits the corrected executable. AT REST YELLOW.
 
 ### Earline · J06 reference incidence and B SEVENTH elevation
 
