@@ -1,0 +1,54 @@
+{
+  "office": "Gobbs · Camera–Monitor incidence and existing Reservationing source comparison",
+  "authority": {
+    "commit": "e341c3feeb6d79ed9b649d01adf3135512369e3c",
+    "path": "docs/correspondencing/conjoint-camera-monitor-incidence-sacral-three-seventh-reservationing-three-pack-2026-12-17.md"
+  },
+  "antecedent": "b5a7ee4d656c4154de4f258e136ca6f0d242fc22",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the existing NINTH, Camera and bodily references for the candidate incidence.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ],
+      "affordmenting": "Read guarded owner-local signed Camera basis, Bearing changes and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the finite placed Monitor comparison and its adverse controls.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Preserve the weightless COB, its centered SIX Return and the appointed Human Machine Piece. Actual finite Cushion and Needle–Collar geometry is due at its successive phases, together with fitted FT/TF, HALF/WEDGE and Stitch, disk, finite Cage issuing section and signed Projectioning WIDTH.",
+    "Preserve existing owner-local scope, gates and held OAG arrival, independent reciprocal Bearing, material receipt, Tone, Bell, advancement, integration, release, deployment and Human acceptance.",
+    "Camera–Monitor common incidence, the THROUGHBY SEVENTH transform, actual signed pivot and elected Reservationing-to-Standing remain to be qualified. Maintain Camera WITH Eye, the independent stationary references and owner-local scope."
+  ]
+}
