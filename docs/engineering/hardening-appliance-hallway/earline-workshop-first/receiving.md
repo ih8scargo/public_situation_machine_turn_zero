@@ -1,0 +1,20 @@
+# Earline · Workshop-first and AT REST NIL closure · Receiving Return
+
+I receive the exact Human-delivered PRINT and continue the Earline Inspectioning Office on its authorized Cloud workspace and GitHub branch. The incoming checkpoint is Earline’s verified FT/TF Return `ba9e09dd5f3c9fd7ee80c129a1370b34eb88fa78`. Gobbs has since sealed executable `b0a228fc5e0ce6d88af07d4b905d6c0fb535d400` at `5a1d70c3f054048780ac6c7e937e969638cbd7d0`. Bill XXIII’s latest posted Atlas recovers the historical teacher–student Workshop and prepared receiver. The new exact Workshop-first implementation and Atlas witness remain pending at this Receiving. [Human PRINT][human] · [Earline predecessor][earline] · [Gobbs exact Return][gobbs] · [Bill XXIII Atlas][bill]
+
+I read live AGENTS at `c771624ef150c2a0fb4b294bb47cfad6bd41ba64`, blob `349993e449e1d410c4b7db45f07dc30876b183b5`, and came through the Engineering entrance and Current Standing at `cb2ade9bb2184db1dea155c671f6ac80245abe4d`. CR-002 continues and its live register at that ref has blob `29c586eac5257d6364a9ae109f15454dce3d9774`. This exact source and branch custody stand within the shared Engineering stationing. [AGENTS][agents] · [Engineering entrance][entrance] · [Standing][standing] · [CR-002][cr002]
+
+**Correction received. A lawful elected RE-STEP itself relinquishes the Needle.** The prior Operator Clock Return’s outstanding handoff now needs the existing authenticated occurrence to be consumed by AcquiredTail and the Card Motor. It carries no additional Human action. The signed COB completion and qualified Return remain separate observations. The optional Human PIVOTING and STAGING still require election. The Human’s ultimate PRETEND effort law is legitimately open, alongside the inherited weightless COB and centered SIX. [Human correction][human] · [Earlier Operator Clock Return][clock]
+
+I will use the established Atlas and source register to trace native consumers for the Motor/Road station, ZEROETH and mounted FOUR, ordered Bar/SEVENTH, center axis and NINTH normal, reciprocal placement and fixed/elected endpoints, FIFTH and fitted FT/TF WIDTH. I receive the 180° placement as a PRETEND appointment distinct from chart conversion and the eight unequal Camera Bearings. The signed O₁ Needle and selected J06 adverse witnesses retain their own scope. Human-furnished curvature, unelected B assent, actual receipt and actual Tail PINNING retain their legitimate absence before election. This receipt carries the exact scope into independent replay. **AT REST YELLOW. Human Furnishing remains suspended.** [Invariants Entry and Return][gate]
+
+[human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e3d45e86606cc98cb8d5e7ec0016409f93ac6284/docs/correspondencing/conjoint-workshop-first-native-registration-at-rest-nil-closure-2026-12-17.md
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7829633154
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7829679227
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7829573087
+[agents]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/AGENTS.md
+[entrance]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb2ade9bb2184db1dea155c671f6ac80245abe4d/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb2ade9bb2184db1dea155c671f6ac80245abe4d/docs/engineering/hardening-appliance-hallway/current-standing.md
+[cr002]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb2ade9bb2184db1dea155c671f6ac80245abe4d/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure
+[clock]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7829555978
+[gate]: ../../../architecture/constitutional-invariants/rounds/earline-workshop-first-receiving/return.json
