@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="845" viewBox="0 0 1200 845" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1640" viewBox="0 0 1200 1640" role="img" aria-labelledby="title desc">
 <title id="title">Corrected SIXTH references. Diagonal A ascends and Diagonal B descends.</title>
-<desc id="desc">Historic elevation and exact native FOUR signed corner order share A ascending and B descending with no relabeling. The strip shows centered FOUR, local ONE, straight SIX and the fixed chest-to-plane distances.</desc>
+<desc id="desc">Historic elevation and exact native FOUR signed corner order share A ascending and B descending with no relabeling. The signed plates retain the original SIXTH survey and add the FOUR directed legs, invariant Table arc, reciprocal elevation and Gallery Head controls.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26665b"/></marker>
 <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a45428"/></marker>
 <style>text{font-family:system-ui,sans-serif;fill:#1b3530}.title{font-size:31px;font-weight:700}.sub{font-size:16px;fill:#455f54}.head{font-size:19px;font-weight:700}.txt{font-size:15px}.small{font-size:13px;fill:#455f54}.aText{font-size:15px;font-weight:700;fill:#26665b}.bText{font-size:15px;font-weight:700;fill:#a45428}.panel{fill:#fffefa;stroke:#91a99d}.shape{fill:#edf5ed;stroke:#a3b8ab}.edge{stroke:#749286;stroke-width:1.5;fill:none}.a{stroke:#26665b;stroke-width:3;fill:none;marker-end:url(#a)}.b{stroke:#a45428;stroke-width:3;fill:none;marker-end:url(#b)}.l{stroke:#59796e;stroke-width:2;fill:none}.dash{stroke:#a45428;stroke-dasharray:5 5;stroke-width:2;fill:none}</style>
-</defs><rect width="1200" height="845" fill="#f6f6ec"/>
+</defs><rect width="1200" height="1640" fill="#f6f6ec"/>
 <text x="32" y="49" class="title">SIXTH straight references · A ascends, B descends</text>
 <text x="33" y="79" class="sub">Richard’s retained orientation · historical elevation, native corner chart and signed sections</text>
 <rect x="32" y="106" width="555" height="324" rx="12" class="panel"/>
@@ -22,7 +22,7 @@
 <text x="266" y="222" class="bText">B · upper-left to lower-right</text>
 <text x="266" y="253" class="txt">Each diagonal 6√2 · 8.485281374</text>
 <text x="266" y="282" class="small">A (0,0,0) → (6,6,0)</text>
-<text x="266" y="307" class="small">Common center (3,3,0)</text>
+<text x="266" y="307" class="small">Common center (3,3,0)</text><text x="266" y="333" class="small">XT TO YT · straight diagonal reference</text>
 <text x="53" y="398" class="small">Source orientation retained. Actual historical-to-NINTH fit remains held.</text>
 <rect x="611" y="106" width="557" height="324" rx="12" class="panel"/>
 <text x="629" y="136" class="head">Native FOUR corner chart · local U/V</text>
@@ -39,14 +39,20 @@
 <text x="845" y="253" class="txt">Each diagonal 4√2 · 5.656854249</text>
 <text x="845" y="282" class="small">Rises ±4 in local V · signs preserved in B chart</text>
 <text x="845" y="307" class="small">A center (3,1.75,−2.0875) · B (6,2.9325,−1.35)</text>
-<text x="632" y="398" class="small">Source orientation retained. Actual historical-to-NINTH fit remains held.</text>
+<path d="M650 317L650 224" class="a"/><path d="M682 183L782 183" class="a"/>
+<path d="M816 219L816 313" class="a"/><path d="M778 349L685 349" class="a"/>
+<text x="640" y="304" class="small" transform="rotate(-90 640 304)">XT TOWARD XT</text>
+<text x="682" y="170" class="small">XT TOWARD YT</text>
+<text x="829" y="220" class="small" transform="rotate(90 829 220)">YT TOWARD YT</text>
+<text x="684" y="385" class="small">YT TOWARD XT</text>
+<text x="632" y="408" class="small">The ordered sides retain FROM corner, TOWARD corner, and opposite Return.</text>
 <rect x="32" y="452" width="555" height="342" rx="12" class="panel"/>
 <text x="50" y="485" class="head">Centered XT TO XT and straight SIX closure</text>
 <path d="M70 545L316 545" class="l"/>
 <circle cx="193" cy="545" r="4" fill="#254b42"/>
-<text x="68" y="523" class="txt">FOUR transverse · +X in A and B</text>
+<text x="68" y="523" class="txt">XT TO XT · FOUR transverse · +X</text>
 <text x="71" y="571" class="small">A seam center (3,2.4,−1)</text>
-<text x="71" y="593" class="small">Independent local ZERO→ONE kept.</text>
+<text x="71" y="593" class="small">XT TO XT local ZERO→ONE stands separately.</text>
 <path d="M406 692L406 523" class="a"/>
 <circle cx="406" cy="692" r="4" fill="#254b42"/>
 <text x="426" y="555" class="head">SIX</text>
@@ -72,4 +78,119 @@
 <text x="630" y="748" class="small">Plane spacing enlarged here. Chest orthogonal projection</text>
 <text x="630" y="768" class="small">is below finite NEAR. Actual issuing mount remains held.</text>
 <text x="32" y="821" class="small">LL/LR = lower-left/right. UL/UR = upper-left/right. Diagonal IDs are independent of owner/chart letters.</text>
+
+<text x="32" y="874" class="title" text-anchor="start">Placed source readings · Table, SIX and Gallery Head</text>
+<text x="34" y="901" class="sub" text-anchor="start">73a13018 · lengths in source extents u · owner A and its reciprocal B expression</text>
+<rect x="32" y="925" width="555" height="336" rx="12" class="panel"/>
+<rect x="612" y="925" width="555" height="336" rx="12" class="panel"/>
+<rect x="32" y="1282" width="555" height="322" rx="12" class="panel"/>
+<rect x="612" y="1282" width="555" height="322" rx="12" class="panel"/>
+<text x="53" y="955" class="head" text-anchor="start">A Table plan · X / −Z</text>
+<text x="54" y="979" class="small" text-anchor="start">Gauge A04 angular rows · one continuous fixed reference</text>
+<circle cx="166" cy="1125" r="111" class="edge" stroke-dasharray="3 4"/><circle cx="166" cy="1125" r="23.68" class="edge"/>
+<path class="edge" d="M48.00 1125.00L342.00 1125.00"/>
+<path class="edge" d="M166.00 993.00L166.00 1235.00"/>
+<polyline class="edge" points="240.00 1125.00 239.84 1120.16 239.37 1115.34 238.58 1110.56 237.48 1105.85 236.07 1101.21 234.37 1096.68 232.37 1092.27 230.09 1088.00 227.53 1083.89 224.71 1079.95 221.64 1076.21 218.33 1072.67 214.79 1069.36 211.05 1066.29 207.11 1063.47 203.00 1060.91 198.73 1058.63 194.32 1056.63 189.79 1054.93 185.15 1053.52 180.44 1052.42 175.66 1051.63 170.84 1051.16 166.00 1051.00"/>
+<path class="edge" d="M232.37 1092.27L338.00 1102.00"/>
+<text x="344" y="1106" class="small" text-anchor="start">FOUR r 1 u · −.5 u</text>
+<polyline class="l" points="277.00 1125.00 276.76 1117.74 276.05 1110.51 274.87 1103.34 273.22 1096.27 271.11 1089.32 268.55 1082.52 265.55 1075.91 262.13 1069.50 258.29 1063.33 254.06 1057.43 249.45 1051.81 244.49 1046.51 239.19 1041.55 233.57 1036.94 227.67 1032.71 221.50 1028.87 215.09 1025.45 208.48 1022.45 201.68 1019.89 194.73 1017.78 187.66 1016.13 180.49 1014.95 173.26 1014.24 166.00 1014.00"/>
+<circle cx="277.00" cy="1125.00" fill="#26665b" r="1.2"/>
+<circle cx="276.76" cy="1117.74" fill="#26665b" r="1.2"/>
+<circle cx="276.05" cy="1110.51" fill="#26665b" r="1.2"/>
+<circle cx="274.87" cy="1103.34" fill="#26665b" r="1.2"/>
+<circle cx="273.22" cy="1096.27" fill="#26665b" r="1.2"/>
+<circle cx="271.11" cy="1089.32" fill="#26665b" r="1.2"/>
+<circle cx="268.55" cy="1082.52" fill="#26665b" r="1.2"/>
+<circle cx="265.55" cy="1075.91" fill="#26665b" r="1.2"/>
+<circle cx="262.13" cy="1069.50" fill="#26665b" r="1.2"/>
+<circle cx="258.29" cy="1063.33" fill="#26665b" r="1.2"/>
+<circle cx="254.06" cy="1057.43" fill="#26665b" r="1.2"/>
+<circle cx="249.45" cy="1051.81" fill="#26665b" r="1.2"/>
+<circle cx="244.49" cy="1046.51" fill="#26665b" r="1.2"/>
+<circle cx="239.19" cy="1041.55" fill="#26665b" r="1.2"/>
+<circle cx="233.57" cy="1036.94" fill="#26665b" r="1.2"/>
+<circle cx="227.67" cy="1032.71" fill="#26665b" r="1.2"/>
+<circle cx="221.50" cy="1028.87" fill="#26665b" r="1.2"/>
+<circle cx="215.09" cy="1025.45" fill="#26665b" r="1.2"/>
+<circle cx="208.48" cy="1022.45" fill="#26665b" r="1.2"/>
+<circle cx="201.68" cy="1019.89" fill="#26665b" r="1.2"/>
+<circle cx="194.73" cy="1017.78" fill="#26665b" r="1.2"/>
+<circle cx="187.66" cy="1016.13" fill="#26665b" r="1.2"/>
+<circle cx="180.49" cy="1014.95" fill="#26665b" r="1.2"/>
+<circle cx="173.26" cy="1014.24" fill="#26665b" r="1.2"/>
+<circle cx="166.00" cy="1014.00" fill="#26665b" r="1.2"/>
+<circle cx="277.00" cy="1125.00" fill="#26665b" r="3.8"/>
+<circle cx="166.00" cy="1014.00" fill="#26665b" r="3.8"/>
+<path class="edge" d="M249.45 1051.81L338.00 1029.00"/>
+<text x="344" y="1034" class="aText" text-anchor="start">Reference Arc OF SIX</text>
+<text x="344" y="1055" class="small" text-anchor="start">r 1.5 u · A04 addresses 0–24</text>
+<polyline class="dash" points="314.00 1125.00 313.68 1115.32 312.73 1105.68 311.16 1096.13 308.96 1086.69 306.15 1077.43 302.73 1068.36 298.74 1059.54 294.17 1051.00 289.06 1042.78 283.42 1034.90 277.27 1027.42 270.65 1020.35 263.58 1013.73 256.10 1007.58 248.22 1001.94 240.00 996.83 231.46 992.26 222.64 988.27 213.57 984.85 204.31 982.04 194.87 979.84 185.32 978.27 175.68 977.32 166.00 977.00"/>
+<path class="edge" d="M263.58 1013.73L338.00 1000.00"/>
+<text x="344" y="1003" class="small" text-anchor="start">EIGHT r 2 u · +.5 u</text>
+<circle cx="166.00" cy="1125.00" fill="#26665b" r="4"/>
+<path class="edge" d="M166.00 1125.00L328.00 1168.00"/>
+<text x="335" y="1173" class="small" text-anchor="start">THREE fixed datum</text>
+<text x="335" y="1194" class="small" text-anchor="start">A (6,3,−2) · surface Y 3.02</text>
+<text x="335" y="1215" class="small" text-anchor="start">U +X · V −Z</text>
+<text x="54" y="1241" class="small" text-anchor="start">Reference cross-section and finite Table source remain distinct.</text>
+<text x="633" y="955" class="head" text-anchor="start">SIX and THREE · reciprocal elevation</text>
+<text x="634" y="979" class="small" text-anchor="start">B expression of A geometry · +X / −Z (UP)</text>
+<circle cx="671.00" cy="1213.00" fill="#26665b" r="4"/>
+<circle cx="671.00" cy="997.00" fill="#26665b" r="4"/>
+<path class="a" d="M671.00 1213.00L671.00 997.00"/>
+<path class="edge" d="M668.00 1064.00L729.00 1021.00"/>
+<text x="737" y="1025" class="small" text-anchor="start">YT TO XT · straight SIX</text>
+<path class="edge" d="M668.00 1090.00L729.00 1050.00"/>
+<text x="737" y="1055" class="small" text-anchor="start">YT TO YT · same Reference</text>
+<path class="edge" d="M668.00 1140.00L729.00 1090.00"/>
+<text x="737" y="1095" class="aText" text-anchor="start">YT TOWARD XT FROM HERE is SIX</text>
+<text x="737" y="1117" class="small" text-anchor="start">√2 directed fit held at Voicing / actual Cage issue</text>
+<path class="l" d="M1113.00 1213.00L1113.00 1159.00"/>
+<circle cx="1113.00" cy="1213.00" fill="#26665b" r="4"/>
+<circle cx="1113.00" cy="1159.00" fill="#26665b" r="4"/>
+<text x="1050" y="1186.0" class="small" text-anchor="start">1.5 u UP</text>
+<path class="l" d="M1113.00 1159.00L1113.00 1105.00"/>
+<circle cx="1113.00" cy="1159.00" fill="#26665b" r="4"/>
+<circle cx="1113.00" cy="1105.00" fill="#26665b" r="4"/>
+<text x="1050" y="1132.0" class="small" text-anchor="start">1.5 u UP</text>
+<path class="l" d="M1113.00 1105.00L1113.00 1104.28"/>
+<circle cx="1113.00" cy="1105.00" fill="#26665b" r="4"/>
+<circle cx="1113.00" cy="1104.28" fill="#26665b" r="4"/>
+<text x="1048" y="1073" class="small" text-anchor="start">THREE at B Z −2.6</text>
+<text x="634" y="1240" class="small" text-anchor="start">Floor and Ceiling · common comparison center B (6,3.02,−5.6).</text>
+<text x="53" y="1313" class="head" text-anchor="start">Gallery Wall · local signed U/V</text>
+<text x="54" y="1336" class="small" text-anchor="start">Candidate Head comparisons with the original .90 u face</text>
+<polyline class="l" points="100.00 1549.00 274.00 1549.00 274.00 1375.00 100.00 1375.00 100.00 1549.00"/>
+<circle cx="100.00" cy="1549.00" fill="#26665b" r="5"/>
+<path class="edge" d="M100.00 1549.00L330.00 1533.00"/>
+<text x="336" y="1537" class="small" text-anchor="start">Lower-left corner entrance</text>
+<circle cx="100.00" cy="1462.00" fill="#a45428" r="5"/>
+<path class="edge" d="M100.00 1462.00L330.00 1425.00"/>
+<text x="336" y="1429" class="small" text-anchor="start">Proposed Head at left-edge midpoint</text>
+<path class="l" d="M68.68 1549.00L68.68 1462.00"/>
+<text x="64" y="1491" class="small" text-anchor="start">.45 u</text>
+<text x="329" y="1471" class="small" text-anchor="start">Both translated caps miss the finite rim.</text>
+<text x="329" y="1495" class="small" text-anchor="start">Exact Cage Head stays on its source opening.</text>
+<text x="54" y="1582" class="small" text-anchor="start">Gallery surface is an independent candidate. The current Head transform is retained.</text>
+<text x="633" y="1313" class="head" text-anchor="start">Head Needle and Tail Guide · A plan</text>
+<text x="634" y="1336" class="small" text-anchor="start">A X / −Z · signed source segments for the two Arc offices</text>
+<path class="a" d="M775.39 1387.42L879.36 1504.90"/>
+<circle cx="775.39" cy="1387.42" fill="#26665b" r="4"/>
+<circle cx="879.36" cy="1504.90" fill="#26665b" r="4"/>
+<path class="edge" d="M879.36 1504.90L940.00 1412.00"/>
+<text x="949" y="1416" class="small" text-anchor="start">Reference Arc PINNING</text>
+<text x="949" y="1437" class="small" text-anchor="start">Head Needle · 2.597687 u</text>
+<path class="l" d="M661.90 1502.30L672.10 1502.30"/>
+<circle cx="661.90" cy="1502.30" fill="#26665b" r="4"/>
+<circle cx="672.10" cy="1502.30" fill="#26665b" r="4"/>
+<polyline class="edge" points="672.10 1502.30 905.00 1502.30 940.00 1487.00"/>
+<text x="949" y="1491" class="small" text-anchor="start">Traversaling Arc PINNING</text>
+<text x="949" y="1512" class="small" text-anchor="start">Tail Guide · .120 u</text>
+<path class="dash" d="M667.00 1386.84L775.39 1387.42"/>
+<circle cx="667.00" cy="1386.84" fill="#a45428" r="4"/>
+<text x="650" y="1380" class="small" text-anchor="start">Voicing mouth</text>
+<path class="edge" d="M667.00 1386.84L728.00 1377.00"/>
+<text x="639" y="1558" class="small" text-anchor="start">Dotted mouth → Cage-center comparison 1.666192 u.</text>
+<text x="639" y="1582" class="small" text-anchor="start">Actual ONE, linchpin √2 and both mounted PINNINGs held.</text>
+<text x="34" y="1625" class="small" text-anchor="start">Atlas Inspectioning placement · exact source geometry and labelled holds · native implementation remains a separate office.</text>
 </svg>
