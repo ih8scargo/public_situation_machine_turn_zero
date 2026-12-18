@@ -379,3 +379,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Earline · Camera–Monitor Incidence, Sacral THREE through SEVENTH, and Reservationing
 
 [Receiving Return](earline-camera-monitor-incidence/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-camera-monitor-incidence-receiving/return.json) · [Hip–Sacral Appointmenting Return](earline-camera-monitor-incidence/hip-sacral-appointmenting.md) · [RE-STEPPING and Road/OAG Supplemental Return](earline-camera-monitor-incidence/restepping-reciprocal-road.md) · [Emergency Road ZERO scope correction](earline-camera-monitor-incidence/road-zero-correction.md). The Human halted the extra Projectioning storage and related face-allocation search. The checked EIGHT/SIX census, existing signed face offices and exact RE-STEPPING controls carry. B’s own course, the chosen optical incidence, and signed OAG station arrival and Side–Side retention remain open. AT REST YELLOW.
+
+### Earline · ZERO–ONE, OAG Resolutioning and PRETEND Weighted Traversaling
+
+[Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json). Section FOUR received by direct Human delivery. Gobbs’s exact `29813049` precedes the new bounded Weighting comparison. The signed OAG arrival, owner-local inverse and fresh comparison remain open. AT REST YELLOW.
