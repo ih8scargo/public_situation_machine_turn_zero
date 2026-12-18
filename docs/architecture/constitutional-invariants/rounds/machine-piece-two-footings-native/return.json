@@ -235,9 +235,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Focused native whole and Horn refusals plus both historical parent/neighbour replays verified their original scope.",
+      "account": "Full Mix precommit, thirteen focused native cases and the historical parent/neighbour controls passed.",
       "evidence": {
-        "commit": "74d72206283f237bf54e5528ba3876b810b90a72",
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
       }
     },
@@ -245,7 +245,7 @@
       "result": "passed",
       "account": "Twelve connected preparations, both signed facings, unchanged TURN and exact Return passed. An authenticated Horn request reached the same-occurrence PENDING guard, retained two appointed Lanterning Bugs and produced no release or OUT-Reading.",
       "evidence": {
-        "commit": "74d72206283f237bf54e5528ba3876b810b90a72",
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
       }
     },
@@ -253,17 +253,25 @@
       "result": "passed",
       "account": "Read Bill's current Plates 12–14 and Earline's verified predecessor evidence, preserving their stated executable scopes.",
       "evidence": {
-        "commit": "74d72206283f237bf54e5528ba3876b810b90a72",
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
       }
     },
     "hosted": {
-      "result": "unexecuted",
-      "account": "The exact hosted check runs after this Native Return is published."
+      "result": "passed",
+      "account": "The mandatory hosted Engineering Invariants range check passed on the exact Native Return seal.",
+      "evidence": {
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
+      }
     },
     "protected-archive": {
-      "result": "unexecuted",
-      "account": "A fresh inherited postflight starts on this sealed Return."
+      "result": "passed",
+      "account": "Fresh inherited postflight and the Eighteenth readback passed on the exact Native Return seal.",
+      "evidence": {
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
+      }
     }
   },
   "holds": [

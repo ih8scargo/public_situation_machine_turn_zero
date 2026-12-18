@@ -45,7 +45,7 @@
       ],
       "encompassing": true,
       "evidence": {
-        "commit": "74d72206283f237bf54e5528ba3876b810b90a72",
+        "commit": "afaa6f2443828f799ab70c0e25d89a7676fdc843",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-machine-piece-two-footings/verification.json"
       }
     }
