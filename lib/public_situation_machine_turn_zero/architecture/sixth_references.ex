@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
     ClosingFraming,
     ClaspedSections,
     Computatorium,
+    FurnishingSurface,
     GroundwardUpstanding,
     InscriptionResolution,
     OrdinaryFraming,
@@ -21,18 +22,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
-  @appointment "15488e85e69800a01570f8d29a753466cce55392"
+  alias PublicSituationMachineTurnZero.Workshop.GeometryExploration
+
+  @appointment "b88b5ed13b1ec3ddacece1e993d4836f1f05a3fd"
   @epsilon 1.0e-9
 
-  def read(cards, chart, workshop, reliable_six) do
+  def read(cards, chart, workshop, reliable_six, %{crossing: crossing, perch: perch, table: table}) do
+    historical = GeometryExploration.references()
+    diagonals = diagonal_references(historical, chart)
+
     %{
       office: "THIS ONE STANDINGING LANDINGING FROM HERE",
       authority: @appointment,
       chart: chart,
-      xt_to_yt: curved_reference(workshop, chart),
+      xt_to_xt: transverse_reference(historical, chart),
+      xt_to_yt: stand_reference(workshop, diagonals.b.id, chart),
       yt_to_xt: wall_reference(chart),
+      diagonals: diagonals,
+      tunneling: tunneling(crossing, perch, chart),
+      toward_table: %{
+        office: "XT TOWARD YT FROM HERE · UP UPON Table",
+        source: table["tableSource"],
+        center: CardRelationings.point(table["table"], chart)
+      },
       screen: screen_comparison(chart),
       framing: framing_comparisons(chart),
       return_reference:
@@ -44,7 +58,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
     }
   end
 
-  defp curved_reference(workshop, chart) do
+  defp diagonal_references(historical, chart) do
+    measure = GeometryExploration.current_turn_measure()
+
+    Map.new([a: "diagonal-A", b: measure.source_reference], fn {key, id} ->
+      reference = Enum.find(historical, &(&1.id == id))
+      [from, toward] = reference.points
+
+      {key,
+       %{
+         id: id,
+         frame: measure.frame,
+         native: reference.points,
+         orientation:
+           if(Enum.at(toward, 1) > Enum.at(from, 1), do: "ascending", else: "descending"),
+         center: measure.center,
+         course: trace(reference.points, chart)
+       }}
+    end)
+  end
+
+  defp transverse_reference(historical, chart) do
+    reliable = ProjectioningManifold.reliable()
+    unit = Enum.find(historical, &(&1.id == "xt-to-xt-from-here"))
+
+    %{
+      inscription: "XT TO XT FROM HERE",
+      transverse: trace(reliable["seam"], chart),
+      pivot: CardRelationings.point(reliable["guide"]["origin"], chart),
+      source: "ProjectioningManifold.reliable/0 · seam and guide",
+      local_unit: Map.put(trace(unit.points, chart), :id, unit.id),
+      seated_bar: trace(Computatorium.reference().seam, chart),
+      mounted_correspondence: nil
+    }
+  end
+
+  defp stand_reference(workshop, diagonal_id, chart) do
     caging =
       InscriptionResolution.letters()
       |> Enum.slice(2, 2)
@@ -66,8 +115,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
     %{
       inscription: "XT TO YT",
       toward: "XT TOWARD YT OVER ACROSS XT TO YT",
-      appointed: "Doll Upstanding Stand source review",
-      workshop: %{
+      appointed: "Straight Doll Upstanding Stand reference",
+      current_turn_diagonal: diagonal_id,
+      historical_workshop: %{
         source: workshop.source,
         id: workshop.id,
         course: trace(workshop.material, chart),
@@ -78,6 +128,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
       doll_source: GroundwardUpstanding.doll_source(),
       mounted_stand: nil,
       required: "Signed Caging and Screen placement at the Doll Stand remains due."
+    }
+  end
+
+  defp tunneling(crossing, perch, chart) do
+    reading = ProjectioningManifold.corner_regard(crossing, "lower-left", chart)
+    center = reading.regard.target
+    pivot = CardRelationings.point(perch.origin, chart)
+
+    %{
+      source: reading.source,
+      corner: reading.selected,
+      ordered_circuit: reading.circuit,
+      diagonals: reading.diagonals,
+      center: center,
+      ninth_origin: pivot,
+      central_comparison: [pivot, center],
+      corner_comparison: [reading.selected.from, center],
+      ray: trace([perch.optics.eye.from, perch.optics.eye.toward], chart),
+      light: trace([perch.optics.aimed_light.from, perch.optics.aimed_light.toward], chart),
+      historical_to_ninth_mount: nil
     }
   end
 
@@ -123,8 +193,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.SixthReferences do
       diagonal_over_edge: norm(sub(c, a)) / norm(sub(b, a)),
       seam: sign.(seam),
       center_from_seam: sub(sign.(center), sign.(seam)),
+      chest_depths: chest_depths(screen, chart),
       mounted_cob_offset: nil
     }
+  end
+
+  defp chest_depths(screen, chart) do
+    chest = FurnishingSurface.chest_reference()
+    [near | _] = hd(CardThreshold.source()["paths"]["c-pane-near"])
+    [stock | _] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+    direction = [0, 0, 1]
+
+    for {office, point} <- [
+          reliable_monitor: screen["center"],
+          physical_monitor: stock,
+          near: near
+        ],
+        into: %{} do
+      depth = dot(sub(point, chest), direction)
+
+      {office,
+       %{depth: depth, course: trace([chest, add(chest, scale(direction, depth))], chart)}}
+    end
   end
 
   defp framing_comparisons(chart) do

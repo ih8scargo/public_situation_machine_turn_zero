@@ -124,12 +124,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     %{"origin" => origin, "basis" => basis} = head["frame"]
     %{"point" => head_point, "toward" => target} = head["needle"]
     guide = ProjectioningManifold.reliable()["guide"]
+    conditioning = %{"phase" => "AT REST", "source" => "SIXTH · Standinging Landinging"}
 
     %{
       "head" => %{
         "identity" => key([frame["reservationScope"], "interim-head-zero"]),
         "office" => "FIRST ZERO · Interim Head of String",
-        "arc" => %{"office" => "Reference Arc", "circle" => "XT", "fittedLocality" => nil},
+        "arc" => %{
+          "office" => "Reference Arc",
+          "circle" => "XT",
+          "fittedLocality" => nil
+        },
+        "conditioning" => conditioning,
         "directions" => two_directions(head["cageSource"], [head_point, target]),
         "standing" => if(replacement, do: "authored Head adopted", else: "reserved"),
         "scope" => scope,
@@ -149,6 +155,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "circle" => "right-hand YT",
           "fittedLocality" => nil
         },
+        "conditioning" => conditioning,
         "directions" => two_directions(tail["source"], edge),
         "standing" => "reserved",
         "scope" => scope,

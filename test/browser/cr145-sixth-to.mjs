@@ -64,7 +64,7 @@ async function owner(profile, electedTurn, [width, height, mode]) {
     const control = name => panel.locator(`[data-conjoint-action="${name}"]`)
     await open(panel)
     await panel.and(page.locator('[data-chart="A"]')).waitFor()
-    await panel.getByText(/XT TO YT · Doll Upstanding Stand source review/).waitFor()
+    await panel.getByText(/XT TO YT · Straight Doll Upstanding Stand reference/).waitFor()
     await panel.getByText(/YT TO XT · Situationing Stage Floor \/ ROUNDABOUT Gallery Ceiling/).waitFor()
     const A = await read()
     await act(control("B"))
@@ -78,8 +78,25 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       assert.equal(wall.toward, "YT TOWARD XT OVER ACROSS YT TO XT")
       assert.equal(stand.mounted_stand, null)
       assert.equal(wall.mounted_wall, null)
-      assert.equal(stand.workshop.course.signed.length, 25)
-      assert.ok(stand.workshop.course.developed > stand.workshop.course.chord)
+      assert.equal(stand.current_turn_diagonal, "diagonal-B")
+      assert.equal(stand.historical_workshop.course.signed.length, 25)
+      const {a, b} = reading.diagonals
+      assert.deepEqual([a.id, a.orientation, a.native], ["diagonal-A", "ascending", [[0,0,0],[6,6,0]]])
+      assert.deepEqual([b.id, b.orientation, b.native], ["diagonal-B", "descending", [[0,6,0],[6,0,0]]])
+      close(a.course.chord, 6 * Math.SQRT2)
+      close(b.course.chord, 6 * Math.SQRT2)
+      close(reading.xt_to_xt.transverse.chord, 4)
+      close(reading.xt_to_xt.local_unit.chord, 1)
+      const tunnel = reading.tunneling
+      assert.equal(tunnel.corner.corner, "lower-left")
+      assert.deepEqual(tunnel.corner_comparison[0], tunnel.diagonals.a.from)
+      assert.deepEqual(tunnel.central_comparison[1], tunnel.corner_comparison[1])
+      assert.notDeepEqual(tunnel.ray.signed[0], tunnel.light.signed[0])
+      assert.equal(tunnel.historical_to_ninth_mount, null)
+      const depths = reading.screen.chest_depths
+      close(depths.reliable_monitor.depth, 1.96)
+      close(depths.physical_monitor.depth, 1.95)
+      close(depths.near.depth, 1.926)
       assert.deepEqual(wall.face_offices, ["Situationing Stage Floor", "ROUNDABOUT Gallery Ceiling"])
       assert.equal(wall.appointed_extent, 6)
       close(wall.collar.chord, 6)
@@ -107,7 +124,9 @@ async function owner(profile, electedTurn, [width, height, mode]) {
       }
     }
 
-    reciprocal(A.xt_to_yt.workshop.course.signed, B.xt_to_yt.workshop.course.signed)
+    reciprocal(A.diagonals.a.course.signed, B.diagonals.a.course.signed)
+    reciprocal(A.diagonals.b.course.signed, B.diagonals.b.course.signed)
+    reciprocal(A.tunneling.ordered_circuit, B.tunneling.ordered_circuit)
     reciprocal(A.yt_to_xt.surveyed.signed, B.yt_to_xt.surveyed.signed)
     reciprocal(A.yt_to_xt.collar.signed, B.yt_to_xt.collar.signed)
     if (electedTurn > 0) {

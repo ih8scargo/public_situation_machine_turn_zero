@@ -162,7 +162,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
-      sixth_to: SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six),
+      sixth_to:
+        SixthReferences.read(cards, chart, @workshop_readback.offset, reliable_six, %{
+          crossing: sources["projectioning-crossing"],
+          perch: perch,
+          table: table
+        }),
       needle_mixing: needle,
       workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
       conjoint_zero: ConjointZero.regard(medium, basis, perch, groundward, signed_collar, chart),

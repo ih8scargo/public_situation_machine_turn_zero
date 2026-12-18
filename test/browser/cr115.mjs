@@ -96,6 +96,9 @@ async function arcRead(actor) {
   await scope.getByText(/Source bearing .* reciprocal/).waitFor()
   const readings = await actor.hook.evaluate(el =>
     window.liveSocket.owner(el).getHook(el).appliance.roomingFashion.reading.projectioning.reservedZeros)
+  assert.deepEqual(readings.head.conditioning, readings.tail.conditioning)
+  assert.equal(readings.head.conditioning.phase, "AT REST")
+  assert.notEqual(readings.head.identity, readings.tail.identity)
   for (const {arc, directions} of Object.values(readings)) {
     assert.equal(arc.fittedLocality,null)
     for (const row of Object.values(directions.charts)) {
