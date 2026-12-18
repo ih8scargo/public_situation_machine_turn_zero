@@ -678,3 +678,7 @@ Gobbs receives the signed Glass and paired Aperture recovery, Plump Croissant Pa
 ### Gobbs · FOUR Glass and ROUNDABOUT PRETENDING · Final Return
 
 The ordinary ROUNDABOUT and conjoint Diorama readings carry one historical Door, distinct outward and return addresses, the archived Glass Pair, and the current finite pane with signed clear and refusal readings. Actual ordered mounting and a joined owner-local material course remain open. [Final Return](gobbs-four-glass-roundabout-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-four-glass-roundabout-final/return.json)
+
+### Gobbs · Material and Screen PIVOTING at visiting NINTH · Interim Receiving
+
+Gobbs receives the distinct material and Screen PIVOTINGs in the visiting NINTH office, preserving the fixed Seat, independent bodies, actual receiving gates and the existing Glass and ROUNDABOUT registration. [Interim Return](gobbs-material-screen-ninth-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-material-screen-ninth-interim/return.json)
