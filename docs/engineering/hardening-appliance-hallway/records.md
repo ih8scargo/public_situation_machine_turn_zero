@@ -378,4 +378,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Camera–Monitor Incidence, Sacral THREE through SEVENTH, and Reservationing
 
-[Receiving Return](earline-camera-monitor-incidence/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-camera-monitor-incidence-receiving/return.json). Human hand-delivered Section EIGHT after the Weighting replay. Existing Reservationing stands. The signed incidence derivation, elected extent and owner-local candidate qualification remain open. AT REST YELLOW.
+[Receiving Return](earline-camera-monitor-incidence/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-camera-monitor-incidence-receiving/return.json) · [Hip–Sacral Appointmenting Return](earline-camera-monitor-incidence/hip-sacral-appointmenting.md). The Human appointed the Hip–Sacral THREE as the source THROUGHBY SEVENTH in Doll Upstanding. Earline reproduced both prepared Monitor comparisons. The signed owner-local transfer, elected incidence and connected candidate replay remain open. AT REST YELLOW.
