@@ -664,3 +664,7 @@ The Atlas retains the World FOUR volume and distinct invariant pane and follows 
 ### Bill Green XXIV · Material and visiting NINTH Screen PIVOTING
 
 The Atlas records the distinct historical material axis, native particular presentation rotation, retained Monitor obstruction and the unchanged receiving conditions in three scoped controls. [Return](bill-xxii-janusite-atlas/bill-xxiv-visiting-ninth-pivots.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#visiting-ninth-pivots) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-visiting-ninth-pivots/return.json)
+
+### Bill Green XXIV · COB UPSTANDING, SIXTEEN and INVITATIONING
+
+The signed B Return recovers the structural FIVE, COB UP BY ONE, Groundward bearings and sixteen corner/office addresses. The Caging, −.016 u adverse and detached controls retain their sources. The installed conjoint pivots, loaded receipt and common Light remain held. RE-SOUNDING stands **PENDING UN-BUTTONING**. [Return](bill-xxii-janusite-atlas/bill-xxiv-cob-upstanding-sixteen.md) · [Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#cob-upstanding-sixteen) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-cob-upstanding-sixteen/return.json)
