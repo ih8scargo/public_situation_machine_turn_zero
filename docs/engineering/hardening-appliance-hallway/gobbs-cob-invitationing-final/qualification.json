@@ -1,0 +1,453 @@
+{
+  "body": {
+    "table": [
+      6,
+      3,
+      -2
+    ],
+    "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+    "rise_a": [
+      0,
+      1,
+      0
+    ],
+    "cob": [
+      6,
+      4,
+      -2
+    ],
+    "rise_b": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "foot": [
+      3,
+      0,
+      -3
+    ],
+    "feet": [
+      {
+        "contact": null,
+        "obligation": 1
+      },
+      {
+        "contact": null,
+        "obligation": 2
+      },
+      {
+        "contact": null,
+        "obligation": 3
+      },
+      {
+        "contact": null,
+        "obligation": 4
+      }
+    ],
+    "optical_comparison": [
+      [
+        6,
+        4,
+        -2
+      ],
+      [
+        3,
+        2.4,
+        -1
+      ]
+    ],
+    "mounted_comparison_inverse": 0.0
+  },
+  "crossing": {
+    "binding": null,
+    "source": "CardThreshold.source/0 · historical HERE frame",
+    "inverse": 0.0,
+    "edge": 4,
+    "installed": null,
+    "circuit_a": [
+      [
+        1.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        1.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        5.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        5.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        1.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ]
+    ],
+    "circuit_b": [
+      [
+        4.0,
+        1.215775503697917,
+        -0.3239117953136976
+      ],
+      [
+        4.0,
+        4.649224496302082,
+        -2.3760882046863023
+      ],
+      [
+        8.0,
+        4.649224496302082,
+        -2.3760882046863023
+      ],
+      [
+        8.0,
+        1.215775503697917,
+        -0.3239117953136976
+      ],
+      [
+        4.0,
+        1.215775503697917,
+        -0.3239117953136976
+      ]
+    ],
+    "ordered_legs": [
+      "XT TOWARD XT",
+      "XT TOWARD YT",
+      "YT TOWARD YT",
+      "YT TOWARD XT"
+    ],
+    "local_registrations": [
+      {
+        "level": "ON",
+        "reference": "CardThreshold.source/0 · historical HERE frame",
+        "office": "FROM HERE",
+        "extent": 4,
+        "corners": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "center": [
+          2.0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "level": "UPON",
+        "reference": "CardThreshold.source/0 · historical HERE frame",
+        "office": "FROM HERE",
+        "extent": 4,
+        "corners": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "center": [
+          2.0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "level": "ON",
+        "reference": "CardThreshold.source/0 · historical HERE frame",
+        "office": "FOR OVER ACROSS",
+        "extent": 4,
+        "corners": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "center": [
+          2.0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "level": "UPON",
+        "reference": "CardThreshold.source/0 · historical HERE frame",
+        "office": "FOR OVER ACROSS",
+        "extent": 4,
+        "corners": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            3.9999999999999987,
+            2.220446049250313E-16
+          ],
+          [
+            4.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "center": [
+          2.0,
+          2.0,
+          0
+        ]
+      }
+    ],
+    "diagonal_b": 5.65685424949238,
+    "strict_boundary_controls_b": [
+      {
+        "signed": -0.9999999999999999,
+        "parameter": 1.0,
+        "point": [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        "inside": false,
+        "uv": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "signed": -0.9999999999999999,
+        "parameter": 1.0000000000000007,
+        "point": [
+          4.0,
+          4.649224496302082,
+          -2.3760882046863014
+        ],
+        "inside": false,
+        "uv": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "signed": -0.9999999999999999,
+        "parameter": 1.0000000000000007,
+        "point": [
+          8.0,
+          4.649224496302082,
+          -2.3760882046863014
+        ],
+        "inside": false,
+        "uv": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "signed": -0.9999999999999999,
+        "parameter": 1.0,
+        "point": [
+          8.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        "inside": false,
+        "uv": [
+          0.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "executable": "21e6ae754316c497dd255c82b907aebe255bafe9",
+  "caging": [
+    {
+      "id": "inscription-letter-17",
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "inverse": 0.0,
+      "refusal": "Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held.",
+      "anchor_a": [
+        4.1083412111247775,
+        -0.6806158428411218,
+        -3.0368183531621793
+      ],
+      "anchor_b": [
+        7.1083412111247775,
+        1.9831816468378203,
+        1.0806158428411217
+      ]
+    },
+    {
+      "id": "inscription-letter-18",
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "inverse": 2.220446049250313E-16,
+      "refusal": "Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held.",
+      "anchor_a": [
+        4.254639213162191,
+        -1.5073984463954504,
+        -2.643350639019866
+      ],
+      "anchor_b": [
+        7.254639213162191,
+        2.3766493609801334,
+        1.90739844639545
+      ]
+    },
+    {
+      "id": "inscription-letter-19",
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "inverse": 4.440892098500626E-16,
+      "refusal": "Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held.",
+      "anchor_a": [
+        4.2488185763725665,
+        -1.6010550020553138,
+        -2.034733602375338
+      ],
+      "anchor_b": [
+        7.2488185763725665,
+        2.9852663976246614,
+        2.0010550020553133
+      ]
+    }
+  ],
+  "prepared_five_groundward": {
+    "scope": "A straight signed comparison of the two native references. Same-occurrence path and actual fitted receiving remain unqualified.",
+    "from": [
+      7.305752794152563,
+      3.5962937759963376,
+      -1.564749068615812
+    ],
+    "toward": [
+      3,
+      0,
+      -3
+    ],
+    "delta": [
+      -4.305752794152563,
+      -3.5962937759963376,
+      -1.435250931384188
+    ],
+    "from_b": [
+      10.305752794152564,
+      3.4552509313841875,
+      -3.1962937759963377
+    ],
+    "toward_b": [
+      6.0,
+      2.0199999999999996,
+      0.3999999999999999
+    ]
+  },
+  "invitation": {
+    "installed_crossing": null,
+    "request_only": {
+      "source": {
+        "turn": 0
+      },
+      "requested": true,
+      "twist": null,
+      "buttoned": false,
+      "disposition": "Gallery floor mixing to particular Pocketing"
+    },
+    "ticket_only": {
+      "source": {
+        "turn": 0
+      },
+      "requested": false,
+      "twist": null,
+      "buttoned": true,
+      "disposition": "No RE-SOUNDING request"
+    },
+    "wharf": {
+      "office": "RE-STEPPING",
+      "invitation": "RE-SOUNDING",
+      "locality": "ENCOUNTERINGMENTING Wharf",
+      "authority": "c3c4e06021f6078fbf9db06bc40a6abd8a849f6d · ONE",
+      "material_receiving": "qualified RE-STEPPING",
+      "offered_return": "HAILING"
+    },
+    "pending_fixture": {
+      "source": {
+        "turn": 0
+      },
+      "requested": true,
+      "twist": {
+        "direction": "XT TOWARD YT FROM LEFT TO RIGHT",
+        "degrees": 180,
+        "reciprocal": "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+        "applied": false,
+        "supported_cup": null
+      },
+      "buttoned": true,
+      "disposition": "Cupping ALONG THROUGH Tunneling · YT TOWARD YT FROM OVER ACROSS THERE TOWARD HERE · Cup UP OVER Horn"
+    },
+    "stale_refused": true,
+    "visitor_local_request_refused": true,
+    "missing_signed_file_return_refused": true,
+    "material_lock_refusal": "Recover the exact authored File and elected same-Pocketing prospect."
+  }
+}

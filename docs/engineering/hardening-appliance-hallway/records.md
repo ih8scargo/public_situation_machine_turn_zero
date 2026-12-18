@@ -690,3 +690,7 @@ The invariant NINTH baseline, native material-only interference and distinct Scr
 ### Gobbs · COB UPSTANDING and INVITATIONING · Interim Receiving
 
 Gobbs receives the common appointment and the companion native Constructioning charge for SIXTEEN, the signed corner circuit and PENDING UN-BUTTONING RE-SOUNDING. The historical interference and independent receiving qualification carry. [Interim Return](gobbs-cob-invitationing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cob-invitationing-interim/return.json)
+
+### Gobbs · COB UPSTANDING and INVITATIONING · Qualification Return
+
+The sixteen native B corner readbacks, one-unit COB rise, separate Caging and pending RE-SOUNDING/refusal controls reproduce. The joined visiting Screen, receiving fit and material receipt remain held. [Qualification Return](gobbs-cob-invitationing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cob-invitationing-final/return.json)
