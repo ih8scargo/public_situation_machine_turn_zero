@@ -388,6 +388,10 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 [Receiving Return](earline-zero-one-oag/receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-receiving/return.json) · [Interim Source Return](earline-zero-one-oag/interim.md) · [Interim Invariants](../../architecture/constitutional-invariants/rounds/earline-zero-one-oag-interim/return.json). [NEAR Aperture and Reserved ZEROs Return](earline-zero-one-oag/near-aperture-reserved-zeros.md). [S-E-A-M at TWO and FOUR THROUGH SIXTEEN Return](earline-zero-one-oag/seam-two-sixteen-oag.md). The Workshop and office matrices, all four native corner Regardings in both charts and strict finite boundary refusals were independently verified. Exact `7f41802d` connected OAG reproduced ordered UP/OUT and exact Return. NEAR/FAR, Monitor and reliable FOUR have separate source bounds. Distinct reserved references verified at phase zero. Elected station arrival, fitted WIDTH, ordinary explicit ZERO standings and the PRETEND effort mapping remain open. AT REST YELLOW.
 
+### Earline · Miss FOR PRETENDING, Table OAG and Lanterning
+
+[Receiving Return](earline-cob-roundabout/miss-for-pretending-receiving.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/earline-miss-for-pretending-receiving/return.json). Concurrent source Inspectioning continues on exact `73a13018`. PRETENDING and measured finite refusal keep their own scope. AT REST YELLOW.
+
 ### Earline · Placed Inscriptionings, FOUR TO/TOWARD and SIX linchpin
 
 [Receiving Return](earline-cob-roundabout/placed-inscriptionings-receiving.md) · [Independent exact interim](earline-cob-roundabout/placed-inscriptionings-independent.md) · [Replay Invariants](../../architecture/constitutional-invariants/rounds/earline-placed-inscriptionings-exact/return.json). Exact `73a13018` was inspected in the ordinary views. Existing TO account headings, signed circuit and reference measures carry. Local placement, actual √2 and Head mounting remain held despite the finite midpoint comparison. AT REST YELLOW.

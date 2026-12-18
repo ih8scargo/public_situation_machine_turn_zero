@@ -1,0 +1,11 @@
+# Earline · Miss FOR PRETENDING, Table OAG and Lanterning · Receiving
+
+I receive the Human-delivered supplemental PRINT within concurrent placed Inscriptionings. Live AGENTS.md stands at `c771624ef150c2a0fb4b294bb47cfad6bd41ba64` (blob `349993e449e1d410c4b7db45f07dc30876b183b5`). Earline’s independent baseline artifact is `a6751c765f62fbad3eda8ce21cba14281c0364cb` on peer executable **73a13018f5702e15f93447452d16ea090801e980**, sealed at **3980751e27590f3706551d75cad7d0e3f84522f9**. That exact executable remains the common starting point. [Human PRINT][human] · [Live AGENTS][agents] · [Current Standing][standing] · [Earline’s prior independent Return](placed-inscriptionings-independent.md) · [Peer exact Return][gobbs]
+
+The Human-appointed departure FOR PRETENDING, measured signed departure from the reliable Reference, and actual finite optical/material refusal keep their respective evidence. The selected J06 depth values and both retained rays carry, as do the independently measured .01 purchases and distinct Arc histories. I will recover the fixed Table reference and its signed owner-local measures, confirm any non-acquiring Regard and exact Return, and check the existing Human-earned Lanterning and File/TURN authority. Same-occurrence installed OAG, Arc PINNINGs, material extent assignment and qualified acquisition still require their own signed operands. **AT REST YELLOW. Human Furnishing remains suspended.** [Receiving Invariants][gate]
+
+[human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32684228c5989cb19ef2be3a8450a99578f5fd8f/docs/correspondencing/conjoint-miss-for-pretending-oag-lanterning-arc-pinnings-2026-12-18.md
+[agents]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/AGENTS.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/da1ae9f7e79f8ce4af8842472f228a4679703e98/docs/engineering/hardening-appliance-hallway/current-standing.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7846347746
+[gate]: ../../../architecture/constitutional-invariants/rounds/earline-miss-for-pretending-receiving/return.json
