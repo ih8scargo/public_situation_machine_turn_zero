@@ -636,3 +636,7 @@ The signed Atlas binds the eight surveyed Door-local pairs, records the Opening 
 ### Bill Green XXIV · Monitor center-SEAM and separate Regardings
 
 The signed Atlas fixes the two source-dependent center-SEAM spans, retains the earlier working Bar and compares NINTH, EIGHTH, the native coil and Camera. The Return records source-addressed positive and contrary cuts, directed THROUGH-ALONG measures and the remaining live bindings. [Return](bill-xxii-janusite-atlas/bill-xxiv-monitor-center-seam.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#monitor-center-seam) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-monitor-center-seam/return.json)
+
+### Bill Green XXIV · Elected Gallery Opening and reciprocal RE-SOUNDING
+
+The signed Atlas recovers one directed Opening frame for all eight Doors, preserves the invariant Seat and distinguishes the whole Gallery perimeter from the Door-specific Rooming and Table outlines. The Return carries the independent issuing and receiving frames, the behind-seat Cup, the historical E₃ and Wharf and the open supported receiver binding. [Return](bill-xxii-janusite-atlas/bill-xxiv-gallery-opening.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/there-here-points.svg#gallery-opening) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-gallery-opening/return.json)
