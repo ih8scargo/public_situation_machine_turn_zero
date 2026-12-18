@@ -630,3 +630,7 @@ Gobbs receives Standing FROM and FOR Regarding FROM UP UPON NINTH. Source readba
 ### Gobbs · Finite Window First Reading
 
 Gobbs receives THERE standing first, Second Witness and Returning Hailings through FIVE. The source read carries finite Glass and lower Wall refusals, distinct retained FROM and Gauge records, and the recomputed strict NEAR controls. Actual OAG arrival and material receipt remain held. [Interim Return](gobbs-finite-window/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-finite-window-first-reading/return.json)
+
+### Gobbs · Readying-Menting First Reading
+
+Gobbs receives the three-posture Come Aboard charge. Authenticated ordinary pointer, touch and keyboard covered RE-CLASP and WAISTBAND Return. The signed SWIRL and Door-election witness is scoped to pointer and touch, with keyboard reach open and the YELLOW dispositions filed. [Interim Return](gobbs-readying-menting/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-readying-menting-first-reading/return.json)
