@@ -645,7 +645,7 @@ The first native Reading recovers the signed /01 offset and full SIX framing mea
 
 ### Gobbs · Monitor center SEAM and helical Regarding
 
-The first native Reading distinguishes working and reliable center references, checks finite forward Helix ray incidence in both charts, and confirms exact ordinary Regarding Return. The incoming RED inscription, elected outgoing registration and material qualification remain due. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-monitor-center-helical/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/return.json)
+The first native Reading distinguishes working and reliable center references, checks finite forward Helix ray incidence in both charts, and confirms exact ordinary Regarding Return. The elected incoming OAG READing, outgoing registration and material qualification retain their own witnesses. The Human’s subsequent READ correction retires the earlier inscription search. **AT REST YELLOW. Human Furnishing suspended.** [Interim Return](gobbs-monitor-center-helical/first-reading.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-monitor-center-helical-first-reading/return.json)
 
 ### Gobbs · Elected Gallery Opening and reciprocal RE-SOUNDING
 
@@ -658,3 +658,7 @@ The corrective Human appointment identifies the measured noncontainment as favor
 ### Gobbs · Seven Door-local Pocketings · Interim Receiving
 
 Gobbs receives the continuation of /02–/08 and the appointed outside-Floor PRETEND. The exact source boundary between elected Gallery Regarding and lawful material receiving is recovered for the next native round. [Interim Return](gobbs-seven-door-pocketing-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-pocketing-interim/return.json)
+
+### Gobbs · Seven Door-local PRETEND Pocketings · Final Return
+
+Fourteen surveyed /02–/08 registrations now read through the existing Gallery Regarding with exact signed inverse and ordinary Return. The appointed outside-Floor relation carries. Independent receiver, fitted support, passage and material receipt remain held. [Final Return](gobbs-seven-door-pocketing-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-seven-door-pocketing-final/return.json)
