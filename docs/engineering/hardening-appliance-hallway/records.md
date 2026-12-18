@@ -508,3 +508,7 @@ The Human’s Workshop-first PRINT stands received. The current Atlas recovers t
 ### Bill Green the Twenty-Third · Workshop-first Registrationing interim
 
 The Atlas records the corrected lawful RE-STEP relinquishment, measured Motor and ZEROETH operands, signed PITTONING Bar and NINTH axis, PRETEND 180° comparison and structural FIFTH. It carries the actual independent B control and J06 adverse into the expanded AT REST nil readback. Required mounted registration and selected receiver readiness remain held. **AT REST YELLOW.** [Interim Return](bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-registration.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-workshop-first-registration/return.json)
+
+### Bill Green the Twenty-Third · Reciprocal Bearinging Archways
+
+Bill receives the source-bound two Archways, own near aperture and NINTH, reciprocal half-Table and FT/TF qualification. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-archways-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/entry.json)
