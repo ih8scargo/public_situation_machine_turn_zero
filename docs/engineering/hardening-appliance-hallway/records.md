@@ -512,3 +512,7 @@ The Atlas records the corrected lawful RE-STEP relinquishment, measured Motor an
 ### Bill Green the Twenty-Third · Reciprocal Bearinging Archways
 
 Bill receives the source-bound two Archways, own near aperture and NINTH, reciprocal half-Table and FT/TF qualification. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-archways-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/entry.json)
+
+### Bill Green the Twenty-Third · Reciprocal Bearinging Archways Return
+
+The Atlas now carries both canonical directions and a measured owner-local A/B plate. The Return preserves the prepared 1.5-u Table half, the behind-origin FIFTH and early J06 adverse, and the native RE-STEP relinquishment already wired on the exact peer. Fitted reciprocal passage, alternative Door preparation and the elected Gauge station remain held. **AT REST YELLOW.** [Return](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-bearinging-archways.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-bearinging-archways/return.json)
