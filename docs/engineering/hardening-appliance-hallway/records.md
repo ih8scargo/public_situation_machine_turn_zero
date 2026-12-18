@@ -496,3 +496,7 @@ Bill carries both supplements into the current ZERO–ONE commissioning. The Ret
 ### Bill Green the Twenty-Third · Operator Clock and XT/YT arcs THROUGH SIX
 
 The current commissioning now carries the named native Clock, the authenticated ONE–TWO boundaries, the two reserved arc offices and the directed YT Return through SEVENTH and the Gauge. Gobbs’s later exact native aperture and signed reservations carry into the Atlas. The governing handoff, same-occurrence completion and signed Gauge station remain held. **AT REST YELLOW.** [Supplemental Return](bill-xxii-janusite-atlas/reciprocal-workshop/operator-clock-two-arcs.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-operator-clock-two-arcs/return.json)
+
+### Bill Green the Twenty-Third · Reciprocal Furnishing Traversaling and AT REST readiness
+
+The exact teacher–student Workshop and ordinary replay are recovered. The Atlas records author-owned FT issuance, independently constituted TF readiness and the separately elected B acquisition. The fitted same-mark source section, elected common Projectioning correspondence and actual B Tail event remain held. **AT REST YELLOW.** [Supplemental Return](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-furnishing-readiness/return.json)

@@ -2,6 +2,8 @@
 
 **AT REST YELLOW. Human Furnishing remains suspended.** The Human's Operator Clock PRINT continues the standing ZERO–ONE commissioning. It gives the two reserved Semantical ZEROs their XT and YT circular offices and directs the elected arc correspondence toward the existing Gauge. The latest exact Gobbs executable is `b16e0c96006f7a464392531c4b691c2538850db2`. Its ordinary Closure reads NEAR, FAR, native stock and reliable FOUR separately. Its authenticated ROOMING stands up both owner-local reservations and adopts the authored Head under the retained conditions. Tail PINNING remains held. Those findings advance the prior Atlas read at their reported scope. [Human PRINT][print] · [Preceding Atlas Return](near-aperture-nil-retreading.md) · [Gobbs's verified Return][gobbs]
 
+The next supplemental Return recovers the original teacher–student course and carries its independent FT/TF source and receiver offices forward. It also records Gobbs’s successor native ONE–TWO and XT/YT reads. [Reciprocal Furnishing Return](reciprocal-furnishing-readiness.md)
+
 CR-002 continues under the live Conjoined Regarding locality at the consulted revision. Earline’s independent source and connected OAG controls precede Gobbs’s exact supplemental candidate. They confirm the two SIXTEEN registers, strict finite bounds and exact signed tick Return at their examined scope. They leave the newer reserved-office and fitted WIDTH qualification to that successor’s own evidence. [CR-002][cr002] · [Earline’s signed Return][earline]
 
 ## Time, the native Clock and lawful ONE–TWO
