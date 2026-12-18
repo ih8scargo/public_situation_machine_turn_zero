@@ -944,6 +944,15 @@ try {
         await fresh.locator('[data-architecture="framing-panel"][data-value="stringing"]:visible').press("Enter")
         assert.equal(await fresh.locator("#at-rest-native-string").inputValue(),draftText)
         assert.match(await fresh.locator("#at-rest-native-string-source").textContent(),/Garden Notes/)
+        await fresh.locator('[data-architecture="framing-panel"][data-value="on-on"]:visible').press("Enter")
+        await fresh.locator('[data-architecture="on-on-step"][data-value="1"]:visible').press("Enter")
+        const weight = fresh.locator("#at-rest-on-on-weighting")
+        await weight.filter({hasText:"Machine Piece 3 · COB 1 · Conjoint 4"}).waitFor()
+        assert.match(await weight.textContent(),/View A.*Operative load held/)
+        await fresh.locator("#at-rest-on-on-reciprocal").press("Enter")
+        await weight.filter({hasText:"View B"}).waitFor()
+        await fresh.locator("#at-rest-on-on-return").press("Enter")
+        await weight.waitFor({state:"hidden"})
         if (process.env.PSM_CONSOLIDATED_RESTART_DIRECTORY) {
           const directory = process.env.PSM_CONSOLIDATED_RESTART_DIRECTORY
           const snapshot = {build, standing:recovered, draft:draftText,
