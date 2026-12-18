@@ -1,0 +1,650 @@
+{
+  "nativeExecutable": "21e6ae754316c497dd255c82b907aebe255bafe9",
+  "servedTree": "e5d2356e63e8a60dc76c0aac612f03756a3fcfaa",
+  "route": "/machine/at-rest",
+  "profile": "isolated synthetic authenticated constitutional succession",
+  "focusedExUnit": {
+    "passed": 46,
+    "failed": 0
+  },
+  "native": {
+    "prepared": {
+      "cut": [
+        {
+          "index": 0,
+          "t": 0.16174992351732892,
+          "ordinal": 0,
+          "pointB": [
+            7.5,
+            2.019999999999999,
+            1.4
+          ],
+          "uv": [
+            0.5606562213189984,
+            0.23423225393312253
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 1,
+          "t": 0.22736114648811512,
+          "ordinal": 1,
+          "pointB": [
+            7.060660171779821,
+            0.9593398282201777,
+            1.275
+          ],
+          "uv": [
+            0.5602882281725353,
+            0.1639959075625786
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 2,
+          "t": 0.28676584534325134,
+          "ordinal": 2,
+          "pointB": [
+            6.0,
+            0.5199999999999996,
+            1.15
+          ],
+          "uv": [
+            0.5,
+            0.1089504253865384
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 3,
+          "t": 0.2624251853860897,
+          "ordinal": 3,
+          "pointB": [
+            4.939339828220178,
+            0.9593398282201786,
+            1.025
+          ],
+          "uv": [
+            0.4304140144472597,
+            0.15316393376569634
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 4,
+          "t": 0.1997193891317253,
+          "ordinal": 4,
+          "pointB": [
+            4.5,
+            2.0199999999999996,
+            0.8999999999999999
+          ],
+          "uv": [
+            0.425105229075603,
+            0.23423225393312255
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 5,
+          "t": 0.16120087188752968,
+          "ordinal": 5,
+          "pointB": [
+            4.939339828220179,
+            3.080660171779821,
+            0.7749999999999999
+          ],
+          "uv": [
+            0.457255163883179,
+            0.2840303854433278
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 6,
+          "t": 0.15321245239278034,
+          "ordinal": 6,
+          "pointB": [
+            6.0,
+            3.5199999999999996,
+            0.6499999999999999
+          ],
+          "uv": [
+            0.5,
+            0.3011674782758206
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 7,
+          "t": 0.17807024392390494,
+          "ordinal": 7,
+          "pointB": [
+            7.060660171779821,
+            3.0806601717798205,
+            0.5249999999999999
+          ],
+          "uv": [
+            0.5472180038773009,
+            0.28924166747502866
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 8,
+          "t": 0.2609830054298006,
+          "ordinal": 0,
+          "pointB": [
+            7.5,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "uv": [
+            0.5978686270361753,
+            0.23423225393312253
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 9,
+          "t": 0.4883831124569868,
+          "ordinal": 1,
+          "pointB": [
+            7.060660171779821,
+            0.9593398282201786,
+            0.2749999999999999
+          ],
+          "uv": [
+            0.6295021289882479,
+            0.08336106957336949
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 10,
+          "t": 0.8799334284355687,
+          "ordinal": 2,
+          "pointB": [
+            6.0,
+            0.5199999999999996,
+            0.1499999999999999
+          ],
+          "uv": [
+            0.4999999999999999,
+            -0.15019173066559702
+          ],
+          "inside": false,
+          "corner": false
+        },
+        {
+          "index": 11,
+          "t": 0.6849813128139479,
+          "ordinal": 3,
+          "pointB": [
+            4.939339828220178,
+            0.9593398282201786,
+            0.02499999999999991
+          ],
+          "uv": [
+            0.31836690077119756,
+            0.02262800453835961
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 12,
+          "t": 0.37646221137219016,
+          "ordinal": 4,
+          "pointB": [
+            4.5,
+            2.02,
+            -0.10000000000000009
+          ],
+          "uv": [
+            0.3588266707354286,
+            0.23423225393312255
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 13,
+          "t": 0.2595565900833079,
+          "ordinal": 5,
+          "pointB": [
+            4.939339828220179,
+            3.0806601717798214,
+            -0.2250000000000001
+          ],
+          "uv": [
+            0.4311746656439135,
+            0.3144144083840435
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 14,
+          "t": 0.2394539337474121,
+          "ordinal": 6,
+          "pointB": [
+            6.0,
+            3.52,
+            -0.3500000000000001
+          ],
+          "uv": [
+            0.5,
+            0.3388445261395288
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 15,
+          "t": 0.30627445821598376,
+          "ordinal": 7,
+          "pointB": [
+            7.060660171779821,
+            3.0806601717798214,
+            -0.4750000000000001
+          ],
+          "uv": [
+            0.5812132798657842,
+            0.32884648008382067
+          ],
+          "inside": true,
+          "corner": false
+        },
+        {
+          "index": 16,
+          "t": 0.6752417442072617,
+          "ordinal": 0,
+          "pointB": [
+            7.5,
+            2.02,
+            -0.6000000000000001
+          ],
+          "uv": [
+            0.7532156540777231,
+            0.23423225393312266
+          ],
+          "inside": true,
+          "corner": false
+        }
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "stationSource": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "intervalCount": 16,
+      "sameChartIncidence": true,
+      "cobChordB": [
+        [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        [
+          9.0,
+          3.0199999999999996,
+          -3.6
+        ]
+      ],
+      "fourCornerAddresses": 16,
+      "fourBoundSource": "CardThreshold.source/0 \u00b7 historical HERE frame",
+      "terminalPosition": {
+        "index": 16,
+        "t": 0.6752417442072617,
+        "ordinal": 0,
+        "pointB": [
+          7.5,
+          2.02,
+          -0.6000000000000001
+        ],
+        "uv": [
+          0.7532156540777231,
+          0.23423225393312266
+        ],
+        "inside": true,
+        "corner": false
+      },
+      "tenthCorner": null,
+      "tenthMount": null,
+      "harborScreenMount": null,
+      "seamFarA": [
+        3,
+        2.4,
+        -1.025
+      ],
+      "seamThroatA": [
+        3,
+        2.4,
+        -1
+      ],
+      "harborInletB": [
+        6.42,
+        2.8399999999999994,
+        -1.1500000000000001
+      ],
+      "ninthPerchA": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "harborCenter": {
+        "parameter": 0.9999999999999999,
+        "inside": true
+      },
+      "harborExterior": {
+        "parameter": 0.9999999999999999,
+        "uv": [
+          1.0625000000000002,
+          0.5
+        ],
+        "inside": false
+      }
+    },
+    "fixedBBody": {
+      "eye": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "hipSections": [
+        {
+          "id": "hip-section-1",
+          "materialAddress": "/registration/hips \u00b7 third/0",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-2",
+          "materialAddress": "/registration/hips \u00b7 third/1",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.072207214027401,
+              1.9185791819754665,
+              -0.78
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        },
+        {
+          "id": "hip-section-3",
+          "materialAddress": "/registration/hips \u00b7 third/2",
+          "vertices": [
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              5.957312976175977,
+              1.9388381360366083,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        }
+      ],
+      "hips": {
+        "left": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ],
+        "right": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ]
+      },
+      "sacral": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    },
+    "ownerProbe": {
+      "ownDistinctRooming": true,
+      "foreignFileRefused": true,
+      "staleRefused": true,
+      "noSignedFileLockRefused": true,
+      "exactStandingReadback": true,
+      "ownFileObservedTurn": 1,
+      "ownCurrentTurn": 2,
+      "currentSeatEqualizationTaken": false,
+      "fileToSegmentationingPinning": null,
+      "forwardReferences": {
+        "xtToXt": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "toward": [
+            4.811881188118814,
+            -3.8611881188118815,
+            -2.0
+          ],
+          "extent": 5.999999999999999
+        },
+        "xtTowardYt": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "extent": 6.0
+        },
+        "ytToXt": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "extent": 6.0
+        }
+      }
+    }
+  },
+  "ordinaryHarbor": {
+    "foreignReferenceRefused": true,
+    "readings": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true
+      }
+    ]
+  },
+  "reciprocalRegion": {
+    "ownerChecks": [
+      {
+        "owner": "B",
+        "turn": 0,
+        "returned": true
+      },
+      {
+        "owner": "A",
+        "turn": 0,
+        "returned": true
+      }
+    ],
+    "distinctTerms": true,
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "privateHailing": {
+    "first": {
+      "exactReturn": true,
+      "unchangedTurns": [
+        1,
+        0
+      ],
+      "materialReceipts": 0,
+      "ownSourceRetained": true
+    },
+    "controls": {
+      "unanswered": true,
+      "withdrawn": true,
+      "declined": true,
+      "stale": true,
+      "altered": true,
+      "replay": true,
+      "wrongActor": true,
+      "wrongPurpose": true
+    },
+    "returned": {
+      "exactReturn": true,
+      "unchangedTurns": [
+        1,
+        0
+      ],
+      "materialReceipts": 0,
+      "ownSourceRetained": true
+    },
+    "recipientReturnedAndIssuerReadSeparateOutcome": true
+  }
+}

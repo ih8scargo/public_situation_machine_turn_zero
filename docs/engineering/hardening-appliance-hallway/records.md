@@ -706,3 +706,7 @@ Independent authenticated fixture Standings in both directions preserve their ow
 ### Gobbs · TENTH and inherited Forward Light · Interim Receiving
 
 Gobbs receives the wider Harbor and the appointed independent B Forward Light and Pointing. The finite overlap comparator and the fixed station adverse carry. [Interim Return](gobbs-tenth-forward-light-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-forward-light-interim/return.json)
+
+### Gobbs · TENTH and inherited Forward Light · Final Qualification Return
+
+B’s inherited Forward Light and Pointing appointment, ordinary signed Harbor receipt scope and spatial overlap comparator have distinct evidence. The owner-local mounted TENTH and elected Pointing-to-emission binding remain held. [Qualification Return](gobbs-tenth-forward-light-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-tenth-forward-light-final/return.json)
