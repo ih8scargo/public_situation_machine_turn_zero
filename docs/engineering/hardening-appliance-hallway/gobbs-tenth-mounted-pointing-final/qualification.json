@@ -1,0 +1,303 @@
+{
+  "executable": "7d4fea3667892860f54c802d18dea7133b83a4c1",
+  "route": "/machine/at-rest",
+  "profile": "isolated synthetic constitutional succession",
+  "failureBeforeRepair": "FunctionClauseError in HarborMouthing.project_tail/2 after an authorized signed Tail election",
+  "focusedExUnit": {
+    "passed": 47,
+    "failed": 0
+  },
+  "liveHarbor": {
+    "foreignReferenceRefused": true,
+    "checks": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "liveHarborBothCharts": true,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true,
+        "tailPinningDegrees": 9,
+        "tailA": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "tailB": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "liveHarborBothCharts": true,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true,
+        "tailPinningDegrees": 9,
+        "tailA": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "tailB": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard",
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "liveHarborBothCharts": true,
+        "exactStandingAndView": true,
+        "exactFocus": true,
+        "lateReplyDiscarded": true,
+        "tailPinningDegrees": 9,
+        "tailA": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "tailB": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ]
+      }
+    ]
+  },
+  "informationalHailing": {
+    "purposes": "isolated, independently elected informational HAILING",
+    "issuingTurn": 1,
+    "receivingTurn": 0,
+    "exactReread": true,
+    "receiverStandingUnchanged": true,
+    "replayRefused": true,
+    "retainedRecipients": {
+      "eye": {
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "retained": {
+          "signed": 0.6332377902572627,
+          "parameter": 5.097666523832047,
+          "point": [
+            6.0,
+            7.117666523832047,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            -0.4863440537560584,
+            0.5
+          ]
+        }
+      },
+      "light": {
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "retained": {
+          "signed": 0.32652969987226965,
+          "parameter": 6.007292767771556,
+          "point": [
+            4.071437511512753,
+            9.474798454205352,
+            -1.6134026630854459
+          ],
+          "inside": false,
+          "uv": [
+            -1.247733581576145,
+            0.5958506657713615
+          ]
+        }
+      }
+    },
+    "offeredRayReexpressedInB": {
+      "origin": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "source": "Signed issuing Screen-to-approaching Screen transport",
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "inverse_residual": 4.440892098500626e-16
+    },
+    "finiteReceiving": {
+      "gap": {
+        "depth": 1.9460505128322954,
+        "side": "before",
+        "distance": 0.05394948716770464
+      },
+      "common_forward_light": false,
+      "through_selected_span": false,
+      "mounted_width": null
+    },
+    "offeredEndpointInverseMax": 3.580361673049448e-15,
+    "tenthCorner": null,
+    "mountedSeam": null,
+    "mountedTailPinning": null,
+    "finiteFollowing": null,
+    "candidateCutsB": {
+      "finiteSeam": [
+        [
+          4,
+          4.02,
+          -2
+        ],
+        [
+          8,
+          4.02,
+          -2
+        ]
+      ],
+      "preparedHarbor": [
+        [
+          9.964367777746416,
+          4.02,
+          -2.273857317322626
+        ],
+        [
+          9.476769765490616,
+          4.02,
+          -3.341590190875473
+        ]
+      ],
+      "savedTwo": [
+        [
+          8.534454428589857,
+          4.02,
+          0.77
+        ],
+        [
+          8.534454428589857,
+          4.02,
+          -3.23
+        ]
+      ],
+      "wallGapZ": 0.27385731732262597,
+      "twoGapX": 0.5344544285898571,
+      "savedTwoExtendedSeamInverseA": [
+        5.534454428589857,
+        2.4,
+        -1.0
+      ]
+    }
+  },
+  "successorControls": {
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "independentOutboundAndPairedComparison": {
+    "ownerChecks": [
+      {
+        "owner": "B",
+        "turn": 0,
+        "returned": true
+      },
+      {
+        "owner": "A",
+        "turn": 0,
+        "returned": true
+      }
+    ],
+    "distinctTerms": true,
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  }
+}
