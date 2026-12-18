@@ -674,3 +674,7 @@ ROOMING/02–/08 each retain a surveyed Opening and a distinct material refusal.
 ### Gobbs · FOUR Glass and ROUNDABOUT · Interim Receiving
 
 Gobbs receives the signed Glass and paired Aperture recovery, Plump Croissant Pair Regard and the separately addressed historical YT outward and XT return in the existing Gallery and Diorama. [Interim Return](gobbs-four-glass-roundabout-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-four-glass-roundabout-interim/return.json)
+
+### Gobbs · FOUR Glass and ROUNDABOUT PRETENDING · Final Return
+
+The ordinary ROUNDABOUT and conjoint Diorama readings carry one historical Door, distinct outward and return addresses, the archived Glass Pair, and the current finite pane with signed clear and refusal readings. Actual ordered mounting and a joined owner-local material course remain open. [Final Return](gobbs-four-glass-roundabout-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-four-glass-roundabout-final/return.json)

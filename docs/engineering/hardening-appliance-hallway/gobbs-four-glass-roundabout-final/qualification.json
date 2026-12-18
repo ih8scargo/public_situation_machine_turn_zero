@@ -1,0 +1,614 @@
+{
+  "archive": {
+    "source": "32b01dabbc1d4bdde645db126100f35fa2313646 · Bill XV Receiving and Regarding",
+    "near": {
+      "id": "inner-aperture",
+      "origin": [
+        -0.55,
+        -0.65,
+        0.75
+      ],
+      "width": 0.39999999999999997,
+      "height": 0.28
+    },
+    "far": {
+      "id": "ordinary-flat-monitor",
+      "origin": [
+        -0.5499999999999999,
+        -0.65,
+        1.4
+      ],
+      "width": 0.6599999999999999,
+      "height": 0.46199999999999997
+    },
+    "gap": 0.6499999999999999,
+    "tests": {
+      "reverse": {
+        "toward": [
+          -0.55,
+          -0.65,
+          -0.45
+        ],
+        "near": {
+          "signed": -0.2,
+          "forward": false,
+          "parameter": -5.0,
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "point": [
+            -0.55,
+            -0.65,
+            0.75
+          ]
+        },
+        "far": {
+          "signed": -0.2,
+          "forward": false,
+          "parameter": -8.249999999999998,
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "point": [
+            -0.55,
+            -0.65,
+            1.3999999999999997
+          ]
+        }
+      },
+      "between": {
+        "toward": [
+          -0.55,
+          -0.65,
+          1.075
+        ],
+        "near": {
+          "signed": 1.325,
+          "forward": true,
+          "parameter": 0.7547169811320755,
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "point": [
+            -0.55,
+            -0.65,
+            0.75
+          ]
+        },
+        "far": {
+          "signed": 1.325,
+          "forward": true,
+          "parameter": 1.2452830188679245,
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "point": [
+            -0.55,
+            -0.65,
+            1.4
+          ]
+        }
+      },
+      "beyond": {
+        "toward": [
+          -0.5499999999999999,
+          -0.65,
+          1.5999999999999999
+        ],
+        "near": {
+          "signed": 1.8499999999999999,
+          "forward": true,
+          "parameter": 0.5405405405405406,
+          "inside": true,
+          "uv": [
+            0.49999999999999983,
+            0.5
+          ],
+          "point": [
+            -0.5499999999999999,
+            -0.65,
+            0.75
+          ]
+        },
+        "far": {
+          "signed": 1.8499999999999999,
+          "forward": true,
+          "parameter": 0.8918918918918919,
+          "inside": true,
+          "uv": [
+            0.49999999999999994,
+            0.5
+          ],
+          "point": [
+            -0.5499999999999999,
+            -0.65,
+            1.4
+          ]
+        }
+      },
+      "outside": {
+        "toward": [
+          -0.22000000000000003,
+          -0.65,
+          1.075
+        ],
+        "near": {
+          "signed": 1.325,
+          "forward": false,
+          "parameter": 0.7547169811320755,
+          "inside": false,
+          "uv": [
+            -0.12264150943396238,
+            0.5
+          ],
+          "point": [
+            -0.3009433962264151,
+            -0.65,
+            0.75
+          ]
+        },
+        "far": {
+          "signed": 1.325,
+          "forward": false,
+          "parameter": 1.2452830188679245,
+          "inside": false,
+          "uv": [
+            -0.12264150943396224,
+            0.5
+          ],
+          "point": [
+            -0.13905660377358497,
+            -0.65,
+            1.4
+          ]
+        }
+      }
+    }
+  },
+  "light": {
+    "origin": [
+      3,
+      3.63,
+      -1
+    ],
+    "source": "light",
+    "direction": [
+      -0.32103687352042604,
+      -0.2691058017993423,
+      0.9080294011088863
+    ]
+  },
+  "current": {
+    "zero": [
+      3.0,
+      2.4,
+      -1.025
+    ],
+    "stock_depth": 0.009000000000000119,
+    "samples": [
+      {
+        "reverse": {
+          "signed": 1.0251433146141058,
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "point": [
+            3.0,
+            2.4,
+            -1.025
+          ]
+        },
+        "address": [
+          0,
+          0
+        ],
+        "receiver": {
+          "signed": -0.24935536424190718,
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ],
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "stock": [
+          3.0050960794409405,
+          2.3966199847859277,
+          -1.0295
+        ],
+        "inverse_residual": 0.0,
+        "finite_computation": true,
+        "material_passage": false
+      },
+      {
+        "reverse": {
+          "signed": 0.9477475846937737,
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.5625000000000001,
+            0.4615384615384617
+          ],
+          "point": [
+            3.1,
+            2.35,
+            -1.025
+          ]
+        },
+        "address": [
+          0.1,
+          -0.05
+        ],
+        "receiver": {
+          "signed": -0.1719596343215749,
+          "parameter": 1.0000000000000007,
+          "inside": true,
+          "uv": [
+            0.8333333333333294,
+            0.24999999999999667
+          ],
+          "point": [
+            4.097612169779256,
+            1.5799999999999992,
+            -1.9727475846937743
+          ]
+        },
+        "stock": [
+          3.1047367620202984,
+          2.3463439632493293,
+          -1.0295
+        ],
+        "inverse_residual": 2.220446049250313E-16,
+        "finite_computation": true,
+        "material_passage": false
+      },
+      {
+        "reverse": {
+          "signed": 0.8703518547734417,
+          "parameter": 1.0,
+          "inside": true,
+          "uv": [
+            0.6250000000000002,
+            0.5
+          ],
+          "point": [
+            3.2,
+            2.4,
+            -1.025
+          ]
+        },
+        "address": [
+          0.2,
+          0
+        ],
+        "receiver": {
+          "signed": -0.09456390440124274,
+          "parameter": 1.000000000000001,
+          "inside": false,
+          "uv": [
+            1.1666666666666623,
+            0.49999999999999556
+          ],
+          "point": [
+            4.03428839075353,
+            1.629999999999999,
+            -1.8953518547734425
+          ]
+        },
+        "stock": [
+          3.204313540251337,
+          2.3960188514782885,
+          -1.0295
+        ],
+        "inverse_residual": 4.440892098500626E-16,
+        "finite_computation": false,
+        "material_passage": false
+      }
+    ]
+  },
+  "eye": {
+    "origin": [
+      3.0,
+      1.63,
+      -3.0
+    ],
+    "source": "eye",
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "passage": {
+    "clear": true,
+    "source": "DoublePassageStudy.model/0 · v10",
+    "phase": [
+      {
+        "id": "double-outward",
+        "from": [
+          2.45,
+          2.65,
+          -1.7
+        ],
+        "toward": [
+          3.0,
+          3.6,
+          -1.7
+        ],
+        "inside": 4,
+        "outside": 4
+      },
+      {
+        "id": "double-around",
+        "from": [
+          3.0,
+          3.6,
+          -1.7
+        ],
+        "toward": [
+          3.0,
+          3.6,
+          -1.7
+        ],
+        "inside": 0,
+        "outside": 0
+      },
+      {
+        "id": "double-return",
+        "from": [
+          3.0,
+          3.6,
+          -1.7
+        ],
+        "toward": [
+          3.55,
+          1.95,
+          -1.7
+        ],
+        "inside": 4,
+        "outside": 4
+      }
+    ],
+    "course": "yt-double-passage-string:trial-1",
+    "door": "gallery-door:1"
+  },
+  "faces": {
+    "near": {
+      "depth": -1.034,
+      "width": 1.5999999999999996,
+      "source": "twentieth-c-relationings.json#/paths/c-pane-near",
+      "inverse": 2.220446049250313E-16,
+      "light": {
+        "t": -0.03744372149016233,
+        "inside": false,
+        "uv": [
+          0.5075130095501073,
+          1.45390486361074
+        ]
+      },
+      "eye": {
+        "t": 1.966,
+        "inside": false,
+        "uv": [
+          0.5,
+          -0.0923076923076924
+        ]
+      },
+      "height": 1.2999999999999998,
+      "center": [
+        3.0,
+        2.4,
+        -1.034
+      ]
+    },
+    "far": {
+      "depth": -1.025,
+      "width": 1.5999999999999996,
+      "source": "twentieth-c-relationings.json#/paths/c-pane-far",
+      "inverse": 0.0,
+      "light": {
+        "t": -0.027532148154531,
+        "inside": false,
+        "uv": [
+          0.50552427172802,
+          1.4518531236956795
+        ]
+      },
+      "eye": {
+        "t": 1.975,
+        "inside": false,
+        "uv": [
+          0.5,
+          -0.0923076923076924
+        ]
+      },
+      "height": 1.2999999999999998,
+      "center": [
+        3.0,
+        2.4,
+        -1.025
+      ]
+    },
+    "reliable_four": {
+      "depth": -1.0,
+      "width": 4.0,
+      "source": "ProjectioningManifold.reliable/0#/monitor",
+      "inverse": 0.0,
+      "light": {
+        "t": -0.0,
+        "inside": false,
+        "uv": [
+          0.5,
+          -0.3075
+        ]
+      },
+      "eye": {
+        "t": 2.0,
+        "inside": true,
+        "uv": [
+          0.5,
+          0.1925
+        ]
+      },
+      "height": 4.0,
+      "center": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ]
+    },
+    "monitor_far": {
+      "depth": -0.99,
+      "width": 2.4000000000000004,
+      "source": "Computatorium.native_world/0#/stock/cb:monitor",
+      "inverse": 3.1401849173675503E-16,
+      "light": {
+        "t": 0.011012859261812448,
+        "inside": false,
+        "uv": [
+          0.49852686087252795,
+          1.181686875376804
+        ]
+      },
+      "eye": {
+        "t": 2.01,
+        "inside": true,
+        "uv": [
+          0.49999999999999994,
+          0.07222222222222217
+        ]
+      },
+      "height": 1.7999999999999998,
+      "center": [
+        3.0,
+        2.4,
+        -0.99
+      ]
+    },
+    "monitor_near": {
+      "depth": -1.01,
+      "width": 2.4000000000000004,
+      "source": "Computatorium.native_world/0#/stock/cb:monitor",
+      "inverse": 3.1401849173675503E-16,
+      "light": {
+        "t": -0.011012859261812448,
+        "inside": false,
+        "uv": [
+          0.5014731391274718,
+          1.184979791289863
+        ]
+      },
+      "eye": {
+        "t": 1.99,
+        "inside": true,
+        "uv": [
+          0.49999999999999994,
+          0.07222222222222217
+        ]
+      },
+      "height": 1.7999999999999998,
+      "center": [
+        3.0,
+        2.4,
+        -1.01
+      ]
+    },
+    "slate": {
+      "depth": -1.035,
+      "width": 1.7999999999999998,
+      "source": "twentieth-c-relationings.json#/paths/c-slate",
+      "inverse": 4.965068306494546E-16,
+      "light": {
+        "t": -0.038545007416343445,
+        "inside": false,
+        "uv": [
+          0.5068746492615358,
+          1.3269151234174243
+        ]
+      },
+      "eye": {
+        "t": 1.965,
+        "inside": false,
+        "uv": [
+          0.5,
+          -0.013333333333333345
+        ]
+      },
+      "height": 1.5,
+      "center": [
+        3.0,
+        2.4,
+        -1.035
+      ]
+    }
+  },
+  "glass_bounds": [
+    [
+      2.2,
+      1.75,
+      -1.034
+    ],
+    [
+      3.8,
+      3.05,
+      -1.025
+    ]
+  ],
+  "monitor_bounds": [
+    [
+      1.8,
+      1.5,
+      -1.01
+    ],
+    [
+      4.2,
+      3.3,
+      -0.99
+    ]
+  ],
+  "six": [
+    [
+      1.5,
+      0,
+      -5.5
+    ],
+    [
+      7.5,
+      6,
+      0.5
+    ]
+  ],
+  "eight": [
+    [
+      0.5,
+      0,
+      -6.5
+    ],
+    [
+      8.5,
+      8,
+      1.5
+    ]
+  ],
+  "seat": [
+    3,
+    1,
+    -3
+  ]
+}
