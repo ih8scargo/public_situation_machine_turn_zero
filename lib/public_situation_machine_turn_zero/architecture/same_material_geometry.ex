@@ -25,6 +25,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
     trial = fit.conjoint_investigation.support
     faces = List.last(fit.support_sections).faces
     cushion = Enum.find(faces, &(&1.name == :cushion)).native
+    [[_, pan_height, _], _] = fit.retained_cushion
+    # The opposing boundary is the lower face of the same prepared stock.
+    pan = cushion |> Enum.reverse() |> Enum.map(fn [x, _, z] -> [x, pan_height, z] end)
     optics = NinthPerch.read().optics
     wedge = AtRestWedgingNeedle.wedge()
     sacral = List.last(trial.grounding_line)
@@ -62,7 +65,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
       ray: ray(optics.eye, sacral, wedge.monitor, chart),
       light: ray(optics.aimed_light, sacral, wedge.monitor, chart),
       collar:
-        current && collar(TraversalingPurchase.course(cards)["turns"], current, cushion, chart),
+        current &&
+          collar(TraversalingPurchase.course(cards)["turns"], current, {cushion, pan}, chart),
       mounted: n.cushion.fitted_support
     }
   end
@@ -83,45 +87,72 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
     }
   end
 
-  defp collar(turns, turn, cushion, chart) do
+  defp collar(turns, turn, {cushion, pan}, chart) do
     with %{"openedAt" => opening, "xtTowardYt" => first, "ytTowardYt" => last} = lines <-
            CollarRegistration.acquired(turns, turn, chart),
          %{"plane" => %{"basis" => [xt, yt, normal]}} <-
            Enum.find(turns, &(&1["index"] == opening)) do
       axis = ClaspedSections.vector(yt, chart)
       # This is the original local trial only. A chart change is not a second Cushion.
-      face = Enum.map(cushion, &CardRelationings.point(&1, chart))
+      point = &CardRelationings.point(&1, chart)
+      upper = Enum.map(cushion, point)
+      lower = Enum.map(pan, point)
 
       %{
         opening: opening,
         current: turn["index"],
+        pocket: turn["aperture"],
+        address: turn["address"],
         polygon: Enum.map(turn["plane"]["corners"], &CardRelationings.point(&1, chart)),
         xt: lines["xtToXt"],
         axis: axis,
         normal: ClaspedSections.vector(normal, chart),
         across: ClaspedSections.vector(xt, chart),
         separation: norm(sub(hd(last), hd(first))),
-        here: directed(first, axis, face, chart),
-        there: directed(last, axis, face, chart)
+        here: directed(first, axis, upper, lower, chart),
+        there: directed(last, axis, upper, lower, chart)
       }
     end
   end
 
-  defp directed([from, toward] = line, axis, face, chart) do
+  defp directed([from, toward] = line, axis, upper, lower, chart) do
     delta = sub(toward, from)
-    forward = ProjectioningManifold.incidence(face, from, delta)
-    reverse = ProjectioningManifold.incidence(face, toward, scale(delta, -1))
+    cushion = trial(upper, from, toward, delta)
+    pan = trial(lower, from, toward, delta)
+
+    interval =
+      if cushion.segment_hit and pan.segment_hit do
+        Enum.sort([cushion.forward.parameter, pan.forward.parameter])
+      end
 
     %{
       line: line,
       native: Enum.map(line, &CardRelationings.native_point(&1, chart)),
       axis_error: norm(sub(unit(delta), axis)),
-      forward_trial: forward,
-      reverse_trial: reverse,
-      trial_segment_hit:
-        forward != nil and forward.inside and forward.parameter >= 0 and forward.parameter <= 1,
-      inverse_error: if(forward && reverse, do: norm(sub(forward.point, reverse.point))),
+      forward_trial: cushion.forward,
+      reverse_trial: cushion.reverse,
+      trial_segment_hit: cushion.segment_hit,
+      inverse_error: cushion.inverse_error,
+      prepared_stock: %{
+        source: "SeatEqualization.read/1#/airCourse/cushionTrial",
+        cushion: cushion,
+        pan_interface: pan,
+        interval: interval
+      },
       contact: nil
+    }
+  end
+
+  defp trial(face, from, toward, delta) do
+    forward = ProjectioningManifold.incidence(face, from, delta)
+    reverse = ProjectioningManifold.incidence(face, toward, scale(delta, -1))
+
+    %{
+      forward: forward,
+      reverse: reverse,
+      segment_hit:
+        forward != nil and forward.inside and forward.parameter >= 0 and forward.parameter <= 1,
+      inverse_error: if(forward && reverse, do: norm(sub(forward.point, reverse.point)))
     }
   end
 end

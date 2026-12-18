@@ -165,7 +165,9 @@ export class SameMaterial {
       if (p.pointer) fixed.push(p.pointer.native)
       const ends = p.crossing?.faces.map(face => face.map(v => v.native)) ?? []
       this.draw(fixed,[...faces.map(f => f.native),...ends,p.seventh.carried,p.frame.native.corners])
-      note = p.staging.locality + " · SEVENTH retained. No RE-STANDING or RE-STEP."
+      const through = collar ? [collar.here,collar.there].filter(line => line.prepared_stock.interval).length : null
+      const stock = through === null ? "" : ` · Prepared Cushion–Pan span ${through}/2 Collar lines · Loaded fit held.`
+      note = p.staging.locality + " · SEVENTH retained." + stock + " No RE-STANDING or RE-STEP."
     } else if (key === "head") {
       const {presentation:r} = p
       this.draw([p.frame.native.body,...p.frame.native.paths],r.faces.map(face => face.map(v => v.native)))

@@ -279,6 +279,19 @@ defmodule CR089Test do
       for line <- [m.collar.here, m.collar.there] do
         assert line.axis_error < 1.0e-9 and line.inverse_error < 1.0e-9
         refute line.contact || line.trial_segment_hit
+
+        stock = line.prepared_stock
+        assert stock.cushion.forward == line.forward_trial
+        assert stock.cushion.reverse == line.reverse_trial
+        refute stock.interval
+
+        for face <- [stock.cushion, stock.pan_interface] do
+          assert_in_delta face.forward.parameter + face.reverse.parameter, 1.0, 1.0e-9
+          assert face.inverse_error < 1.0e-9
+          refute face.segment_hit
+        end
+
+        refute stock.cushion.forward.parameter == stock.pan_interface.forward.parameter
       end
 
       refute m.mounted
