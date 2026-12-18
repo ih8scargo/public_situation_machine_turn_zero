@@ -500,3 +500,7 @@ The current commissioning now carries the named native Clock, the authenticated 
 ### Bill Green the Twenty-Third · Reciprocal Furnishing Traversaling and AT REST readiness
 
 The exact teacher–student Workshop and ordinary replay are recovered. The Atlas records author-owned FT issuance, independently constituted TF readiness and the separately elected B acquisition. The fitted same-mark source section, elected common Projectioning correspondence and actual B Tail event remain held. **AT REST YELLOW.** [Supplemental Return](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-furnishing-readiness.md) · [A–D register](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiii-reciprocal-furnishing-readiness/return.json)
+
+### Bill Green the Twenty-Third · Workshop-first Registrationing
+
+The Human’s Workshop-first PRINT stands received. The current Atlas recovers the latest signed peer course and carries the corrected lawful RE-STEP boundary, centered reciprocal placement and purposeful NIL scope into forward labor. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/reciprocal-workshop/workshop-first-receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxiii-workshop-first-registration/entry.json)
