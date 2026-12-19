@@ -25,7 +25,11 @@ async function open(name, mode, errors) {
   page.setDefaultTimeout(14000)
   const press = control => mode === "touch" ? control.tap() : mode === "keyboard" ? control.press("Enter") : control.click()
   const details = async element => {
-    if (await element.getAttribute("open") === null) await press(element.locator(":scope > summary"))
+    if (await element.getAttribute("open") === null) {
+      const summary = element.locator(":scope > summary")
+      if (mode === "keyboard") await summary.press("Space")
+      else await press(summary)
+    }
   }
   const part = key => page.locator(`[data-en-${key}]`)
   const control = key => page.locator(`[data-docent="furnishing-${key}"]`)
@@ -59,12 +63,20 @@ async function open(name, mode, errors) {
   await perch()
 
   const cartridge = async () => {
-    if (!await part("four-a-action").isVisible()) {
-      if (!await part("controls").isVisible()) {
-        await press(control("ask"))
-        await press(control("yes"))
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        if (!await part("controls").isVisible()) {
+          if (!await control("yes").isVisible()) await press(control("ask"))
+          await press(control("yes"))
+        }
+        await details(part("invitation").locator("xpath=ancestor::details[1]"))
+        await part("invitation").waitFor({timeout:2200})
+        return
+      } catch (error) {
+        if (error.name !== "TimeoutError" || attempt === 2) throw error
+        await page.reload()
+        await perch()
       }
-      await details(part("invitation").locator("xpath=ancestor::details[1]"))
     }
   }
   const load = async () => {
@@ -180,7 +192,11 @@ try {
     const a = await open(teacher,mode,errors)
     const b = await open(pupil,mode,errors)
     const forward = await circuit(a,b,teacher,pupil,6,4,9,true)
+    process.stdout.write(`${mode} · first result and withdrawal verified\n`)
+    await a.resume()
+    await b.resume()
     const reverse = await circuit(b,a,pupil,teacher,7,3,7,false)
+    process.stdout.write(`${mode} · reciprocal result verified\n`)
     const phases = await Promise.all([a.phase(),b.phase()])
     assert.deepEqual(phases,[{turn:0,material_present:false},{turn:0,material_present:false}])
     assert.deepEqual(errors,[])
@@ -189,6 +205,10 @@ try {
     await b.context.close()
   }
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,reports},null,2)+"\n")
+} catch (error) {
+  const safe = String(error.stack || error).replace(/\b(?:XCP|SFMy)\.[\w.-]+\b/g, "[private invitation]")
+  process.stderr.write(safe+"\n")
+  process.exitCode = 1
 } finally {
   await browser.close()
 }
