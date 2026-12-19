@@ -739,4 +739,4 @@ The two inherited Presentationings carry a before, through and Return comparison
 
 ### Bill Green XXIV · CH Head, folded CUBICAL and reciprocal Scissoring
 
-[Interim Return](bill-xxii-janusite-atlas/bill-xxiv-reciprocal-scissoring-interim.md)
+The Atlas shows the source-bound CH Head and one folded WHOLE in both charts. The native read holds FROM while THROUGH and TOWARD vary independently. The paired .01 purchases retain separate finite Bump comparisons. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-reciprocal-scissoring-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-reciprocal-scissoring.md) · [Signed plates](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-scissoring.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/reciprocal-scissoring-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-reciprocal-scissoring/return.json)
