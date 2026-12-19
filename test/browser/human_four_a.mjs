@@ -23,7 +23,10 @@ async function open(name, mode, errors) {
   const page = await context.newPage()
   page.on("pageerror", error => errors.push(error.message))
   page.setDefaultTimeout(14000)
-  const press = control => mode === "touch" ? control.tap() : mode === "keyboard" ? control.press("Enter") : control.click()
+  const press = async control => {
+    await control.waitFor({state:"visible"})
+    return mode === "touch" ? control.tap() : mode === "keyboard" ? control.press("Enter") : control.click()
+  }
   const details = async element => {
     if (await element.getAttribute("open") === null) {
       const summary = element.locator(":scope > summary")
@@ -176,6 +179,7 @@ async function circuit(origin, visitor, originName, visitorName, threshold, step
     await visitor.part("four-a-origin").fill(originName)
     await visitor.press(visitor.part("four-a-apply"))
     await visitor.check(visitor.part("four-a-status"), /Result access withdrawn/)
+    await origin.resume()
     await origin.load()
     await origin.pick(origin.part("four-a-action"), "four-a-read")
     assert.equal(await origin.choices().count(),0)
