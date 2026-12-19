@@ -1,0 +1,61 @@
+{
+  "executable": "02fe729183276746ff03e4290edc7b26a707e39b",
+  "billSource": "9c022d8bef3861f146abe8b013bf075c23a832bb",
+  "nativeRegression": {
+    "tested": "c3f9570b5c786c8767a2f584f7702eb0e2ed4827",
+    "fullPrecommit": true,
+    "exUnit": 705,
+    "failures": 0,
+    "skipped": 1,
+    "verifiedExUnitSourceUnchanged": true
+  },
+  "focused": {
+    "count": 30,
+    "failures": 0
+  },
+  "ordinary": {
+    "build": "02fe729183276746ff03e4290edc7b26a707e39b",
+    "reports": [
+      {
+        "threshold": 6,
+        "turn": 4,
+        "value": 9,
+        "exactRemoteRead": true,
+        "galleryRead": true,
+        "wrongReaderRefused": true,
+        "repeatAfterReconnect": true,
+        "withdrawn": true
+      },
+      {
+        "threshold": 7,
+        "turn": 3,
+        "value": 7,
+        "exactRemoteRead": true,
+        "galleryRead": true,
+        "wrongReaderRefused": true,
+        "repeatAfterReconnect": true,
+        "withdrawn": false
+      }
+    ],
+    "materialPhases": [
+      {
+        "turn": 0,
+        "material_present": false
+      },
+      {
+        "turn": 0,
+        "material_present": false
+      }
+    ]
+  },
+  "independentAncestors": {
+    "computation": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7857173233",
+    "material": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7857282644"
+  },
+  "holds": {
+    "material": true,
+    "outsideFloor": "FOR PRETENDING",
+    "ordinaryHumanFacingFourA": true,
+    "humanFurnishing": "suspended"
+  }
+}

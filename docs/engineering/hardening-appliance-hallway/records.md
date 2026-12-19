@@ -778,3 +778,7 @@ The two-direction native trace reached the visitor’s exact Harbor result and e
 ### Gobbs · Bounded AT REST closure · Interim Receiving Return
 
 §THREE authorizes native closure of protected FOUR A. Gobbs receives Bill’s exact candidate declaration and Earline’s earlier independent controls, carries the signed adverse and will qualify only the scoped computational change in the native custody branch. [Interim Receiving](gobbs-bounded-closure-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-bounded-closure-interim/return.json)
+
+### Gobbs · Bounded AT REST closure · Protected FOUR A
+
+The native two-way protected computational Return is witnessed at `02fe729183276746ff03e4290edc7b26a707e39b` using Bill’s scoped candidate. The connected event returns 9 and 7 to the named readers, and withdrawal closes future access with retained history. The visible human-facing course and actual finite material receiving retain their distinct qualifications. [Final Return and replay](gobbs-bounded-closure-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-bounded-closure-final/return.json)
