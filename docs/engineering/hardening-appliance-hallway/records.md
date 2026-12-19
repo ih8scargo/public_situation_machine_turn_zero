@@ -715,4 +715,4 @@ The result Regard returns toward the furnishing origin. The visiting Human’s m
 
 ### Bill Green XXIV · B’s elected operation and protected FOUR A result readback
 
-The trace distinguishes B’s independent informational receipt, local PINNING, result record and appointed FOUR A return toward the originating Human. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-result-readback-interim.md)
+The trace distinguishes B’s independent informational receipt, local PINNING, result record and appointed FOUR A return toward the originating Human. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-result-readback-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-result-readback.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-four-a-result-readback/return.json)
