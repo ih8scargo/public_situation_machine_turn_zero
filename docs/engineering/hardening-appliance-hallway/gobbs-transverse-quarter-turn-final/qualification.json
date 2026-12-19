@@ -1,0 +1,324 @@
+{
+  "composition": {
+    "id": "AI:quadrangling",
+    "centerA": [
+      4.5,
+      4,
+      -2.5
+    ],
+    "centerB": [
+      7.5,
+      2.5199999999999996,
+      -3.6
+    ],
+    "boundsA": [
+      [
+        2.5,
+        2,
+        -4.5
+      ],
+      [
+        6.5,
+        6,
+        -0.5
+      ]
+    ],
+    "arrayPositions": 64,
+    "censusIndexRanges": [
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "localFaces": 384,
+    "internalInterfaces": 144,
+    "outerFaces": 96,
+    "fittedOfficeSeamOrStitch": 0,
+    "orderedCornerOrdinateMaxInverseResidual": 0.0,
+    "orderedUnitFaceNormalDotRanges": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.9999999999999996,
+        1.0
+      ]
+    ],
+    "exampleFace": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "basisB": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "corners": [
+        [
+          2.5,
+          3.0,
+          -4.5
+        ],
+        [
+          3.5,
+          3.0,
+          -4.5
+        ],
+        [
+          3.5,
+          2.0,
+          -4.5
+        ],
+        [
+          2.5,
+          2.0,
+          -4.5
+        ]
+      ],
+      "id": "EIGHT/2/2/2/face/Z/-1",
+      "origin": [
+        3.0,
+        2.5,
+        -4.5
+      ],
+      "originB": [
+        6.0,
+        0.5199999999999996,
+        -2.1
+      ]
+    }
+  },
+  "census": {
+    "addresses": 512,
+    "boundaryFaces": 384,
+    "bounds": [
+      [
+        0.5,
+        0,
+        -6.5
+      ],
+      [
+        8.5,
+        8,
+        1.5
+      ]
+    ],
+    "curvedInscriptionPositions": 25,
+    "geometrySource": "source-world.json#/eight \u00b7 Floatationing.Diorama.address/1",
+    "interiorInterfaces": 1344,
+    "localFaces": 3072,
+    "missing": [
+      "signedFaceOfficeAssignment",
+      "interfaceSeamAndStitchRegistration"
+    ],
+    "officeAppointments": [
+      {
+        "office": "First Projectioning \u00b7 FROM HERE",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "Second Projectioning \u00b7 THROUGH Regarding",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "Third Projectioning \u00b7 THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+        "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+      },
+      {
+        "office": "HOLDING THE LINE",
+        "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+      },
+      {
+        "office": "PURCHASING SURFACE \u00b7 Reciprocal Bearing",
+        "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+      },
+      {
+        "office": "RESONANCING THROUGH THE RETURN \u00b7 STANDINGING LANDINGING",
+        "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+      }
+    ],
+    "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+  },
+  "censusFirstCell": {
+    "center": [
+      1.0,
+      0.5,
+      -6.0
+    ],
+    "id": "EIGHT/0/0/0"
+  },
+  "calibration": {
+    "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 \u00b7 Bill\u2019s calibrated station succession",
+    "boundaries": [
+      0.5,
+      2,
+      2.5
+    ],
+    "offices": [
+      "LARGE CURVE \u00b7 XT TOWARD XT",
+      "BUMP \u00b7 XT TOWARD YT / reciprocal YT TOWARD XT",
+      "LITTLE BUMP \u00b7 YT TOWARD YT TOWARD HERE"
+    ],
+    "stations": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  "nativeRestepAtRest": {
+    "prepared": null,
+    "acquired": null,
+    "token": null,
+    "missingLock": "Recover the current signed Cross LOCK on the originating Face."
+  },
+  "sourceOpeningComparison": {
+    "source": "Bill ac98bf96905217a617f489bd594ffb0b321c8159 \u00b7 detached inherited opening",
+    "pivotA": [
+      3,
+      2.4,
+      -3
+    ],
+    "pivotB": [
+      6.0,
+      2.0199999999999996,
+      -2.0
+    ],
+    "pointingA": [
+      4,
+      2.4,
+      -3
+    ],
+    "pointingB": [
+      7.0,
+      2.0199999999999996,
+      -2.0
+    ],
+    "signedDegrees": 90,
+    "departureA": [
+      0,
+      0,
+      -1
+    ],
+    "terminalA": [
+      0.0,
+      1.0,
+      -6.123233995736766e-17
+    ],
+    "machineUpA": [
+      0,
+      1,
+      0
+    ],
+    "rigidlyCarriedUpA": [
+      0.0,
+      6.123233995736766e-17,
+      1.0
+    ],
+    "coRolledFourGroundClearance": {
+      "minimum": -0.13179778023443278,
+      "phaseDegrees": 80.9097230791777,
+      "endpoint90": -0.10000000000000009
+    }
+  },
+  "candidate": "d41d4ba03d94afc535087242956474f4ccfcc17a",
+  "authority": "acc025a447b1c34136b6066fed2b3597e168b530",
+  "regression": {
+    "command": "mix precommit --timeout 120000",
+    "exUnit": {
+      "tests": 705,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 217489,
+      "seconds": 279.3
+    },
+    "reportedNodePassesAcrossInvocations": 102,
+    "isolatedFromBrowserReplay": true
+  },
+  "scoped": {
+    "tests": 46,
+    "failures": 0,
+    "seed": 415767,
+    "architecture": [
+      "at_rest_restep",
+      "at_rest_seam_accounts",
+      "card_relationings",
+      "clasped_passage",
+      "groundward_upstanding",
+      "helical_next",
+      "primitive_registration",
+      "seated_section",
+      "twenty_sixth_aligning"
+    ],
+    "grounding": [
+      "observationing_harbor",
+      "situation_pathway"
+    ]
+  },
+  "independent": {
+    "billWorkshop": {
+      "seal": "ac98bf96905217a617f489bd594ffb0b321c8159",
+      "source": "e03105a63f8f3d09804302cd96c3a1909337936d",
+      "nativeTests": 19,
+      "minimumDetachedXSeparation": 0.241178470237,
+      "throughFiniteAt90Degrees": 0,
+      "inSpanPlaneHitsAt90Degrees": 3,
+      "comment": 7858575239
+    },
+    "earline": {
+      "source": "d41d4ba03d94afc535087242956474f4ccfcc17a",
+      "focusedTests": 50,
+      "bumpComparisonComment": 7858518134,
+      "ordinaryComment": 7858539115,
+      "plateComment": 7858609773,
+      "sweepComment": 7858552156,
+      "matchingPlatePanels": 12,
+      "minimumZeroFixedFaceSeparation": 0.171572875254,
+      "nearestThroughHitToLittle": 1.003279166,
+      "nearestThroughHitToMedium": 4.265024103
+    }
+  },
+  "standing": {
+    "outsideFloor": "FOR PRETENDING",
+    "firstMissingOperand": "Signed existing B-owned joint coupling the pointed Road opening to the transporting Frame with the separately supported and upright RE-STEPPING Contraption.",
+    "acceptedInterval": null,
+    "newOccupancy": 0,
+    "materialReceipt": null,
+    "actualTailPinning": null
+  }
+}
