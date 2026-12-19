@@ -720,3 +720,7 @@ The trace distinguishes B’s independent informational receipt, local PINNING, 
 ### Bill Green XXIV · Bound FOUR A result Return
 
 The candidate joins the originating condition, B’s separately elected operation and local reference, and A’s authorized result scope in one occurrence. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-bound-return-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-bound-return.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-four-a-bound-return/return.json)
+
+### Bill Green XXIV · Bounded finite receiving and geometric closure
+
+The separate geometric qualification traces the first failing finite Hailing join and its signed dependencies. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-bounded-finite-closure-interim.md)
