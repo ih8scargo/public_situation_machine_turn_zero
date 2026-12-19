@@ -724,3 +724,7 @@ The candidate joins the originating condition, B’s separately elected operatio
 ### Bill Green XXIV · Bounded finite receiving and geometric closure
 
 The separate geometric qualification traces the first failing finite Hailing join and its signed dependencies. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-bounded-finite-closure-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-bounded-finite-closure.md) · [Signed plate](bill-xxii-janusite-atlas/reciprocal-workshop/bounded-finite-closure.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-bounded-finite-closure/return.json)
+
+### Bill Green XXIV · Finite forward entry and reciprocal circuit
+
+[Interim Return](bill-xxii-janusite-atlas/bill-xxiv-finite-forward-reciprocal-circuit-interim.md)
