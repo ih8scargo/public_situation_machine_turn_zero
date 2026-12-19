@@ -770,3 +770,7 @@ Directed Folder File FROM and File File TOWARD, independent Groundward PITTONING
 ### Gobbs · Signed FOUR A · Interim Receiving Return
 
 The direct continuation takes up the same authored exercise, visitor election and PINNING, exact result and authorized readback toward the originating Human. Native executable `7d4fea3667892860f54c802d18dea7133b83a4c1`. [Interim Receiving Return](gobbs-signed-four-a-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-signed-four-a-interim/return.json)
+
+### Gobbs · Signed FOUR A · Final Return
+
+The two-direction native trace reached the visitor’s exact Harbor result and established the split between an authored exercise receipt and the local executable condition. The origin has no appointed result Return through the examined writer and readback. The tested native source `7d4fea3667892860f54c802d18dea7133b83a4c1` passed 30 focused ExUnit checks. Outside-Floor remains FOR PRETENDING. [Final Return](gobbs-signed-four-a-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-signed-four-a-final/return.json)

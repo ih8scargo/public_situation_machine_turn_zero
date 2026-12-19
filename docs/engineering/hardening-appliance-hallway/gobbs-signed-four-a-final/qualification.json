@@ -1,0 +1,140 @@
+{
+  "nativeExecutable": "7d4fea3667892860f54c802d18dea7133b83a4c1",
+  "testedHead": "e6be9c685d494ff9d64e6a3cb538e426015809ff",
+  "reciprocal": [
+    {
+      "direction": "A toward B",
+      "threshold": 6,
+      "evaluationValues": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "retainedValues": [
+        7,
+        9
+      ],
+      "exactLocalReadback": 9,
+      "pathReceiptFields": [
+        "digest",
+        "file",
+        "from",
+        "id",
+        "source",
+        "text",
+        "toward"
+      ],
+      "electionFields": [
+        "condition",
+        "dueAt",
+        "fountain",
+        "name",
+        "remaining",
+        "status",
+        "step",
+        "threshold",
+        "trace"
+      ],
+      "resultFields": [
+        "actualAcquisitionDelta",
+        "disposition",
+        "fountain",
+        "id",
+        "input",
+        "output",
+        "resource",
+        "upstaged",
+        "value"
+      ],
+      "fileRevision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "callableRevision": "sha256:8e7846bb85b77f072c04adead41a45dd85c6b2e98cbeb3bb6edd7bfe5aa17428",
+      "authoredDigestChangedWithSameFileRevision": true,
+      "receiptRetainedAfterReauthoringAndReturn": true,
+      "explicitVisitorElection": true,
+      "visitorPointingAddress": [
+        0.18,
+        -0.1
+      ],
+      "sameResultInTraceAndHarbor": true,
+      "authorReadDisposition": "receipt refused",
+      "staleRefused": true,
+      "readSideWriteRefused": true,
+      "cardMotorPreserved": true,
+      "acquisitionDelta": 0
+    },
+    {
+      "direction": "B toward A",
+      "threshold": 4,
+      "evaluationValues": [
+        3,
+        5,
+        7
+      ],
+      "retainedValues": [
+        5,
+        7
+      ],
+      "exactLocalReadback": 7,
+      "pathReceiptFields": [
+        "digest",
+        "file",
+        "from",
+        "id",
+        "source",
+        "text",
+        "toward"
+      ],
+      "electionFields": [
+        "condition",
+        "dueAt",
+        "fountain",
+        "name",
+        "remaining",
+        "status",
+        "step",
+        "threshold",
+        "trace"
+      ],
+      "resultFields": [
+        "actualAcquisitionDelta",
+        "disposition",
+        "fountain",
+        "id",
+        "input",
+        "output",
+        "resource",
+        "upstaged",
+        "value"
+      ],
+      "fileRevision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "callableRevision": "sha256:8e7846bb85b77f072c04adead41a45dd85c6b2e98cbeb3bb6edd7bfe5aa17428",
+      "authoredDigestChangedWithSameFileRevision": true,
+      "receiptRetainedAfterReauthoringAndReturn": true,
+      "explicitVisitorElection": true,
+      "visitorPointingAddress": [
+        0.18,
+        -0.1
+      ],
+      "sameResultInTraceAndHarbor": true,
+      "authorReadDisposition": "own local entry only",
+      "staleRefused": true,
+      "readSideWriteRefused": true,
+      "cardMotorPreserved": true,
+      "acquisitionDelta": 0
+    }
+  ],
+  "conditionControl": {
+    "authoredExerciseThreshold": 6,
+    "locallyElectedThreshold": 0,
+    "furnishedLocally": 3,
+    "originalReceiptPreserved": true,
+    "authorStandingPreserved": true
+  },
+  "verification": {
+    "focusedExUnit": 30,
+    "failures": 0,
+    "process": "isolated existing Grounding commands",
+    "ordinaryConnectedAntecedent": "9d3e841e"
+  }
+}
