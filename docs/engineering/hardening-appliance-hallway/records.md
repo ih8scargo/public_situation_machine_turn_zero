@@ -496,6 +496,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Live Harbor Tail RE-PINNING in A and B · Independent Return](earline-live-harbor-tail-readback.md)
 - [Earline · Ninth Flat, reciprocal HERE and B’s AT REST Files · Independent Return](earline-ninth-flat-b-at-rest-files.md)
 - [Earline · Incoming Correspondencing, differentiated Surfacing and reciprocal 180° · Independent Return](earline-incoming-correspondencing-half-twist.md)
+- [Earline · Forward entry and reciprocal circuit · independent native and connected Return](earline-forward-circuit.md)
 - [Earline · Reciprocal circuit Receiving Return](earline-circuit-receiving.md)
 - [Earline · Combined native readback and addressed withdrawal · Independent Return](earline-combined-readback.md)
 - [Earline · Independent bounded AT REST closure · protected Return and finite receiving](earline-bounded-closure.md)
