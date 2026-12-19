@@ -1,0 +1,107 @@
+{
+  "candidate": "d41d4ba03d94afc535087242956474f4ccfcc17a",
+  "ordinary": [
+    {
+      "mode": "pointer",
+      "forward": {
+        "threshold": 6,
+        "steps": 4,
+        "expected": 9,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": true
+      },
+      "reverse": {
+        "threshold": 7,
+        "steps": 3,
+        "expected": 7,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": false
+      },
+      "phases": [
+        {
+          "turn": 0,
+          "material_present": false
+        },
+        {
+          "turn": 0,
+          "material_present": false
+        }
+      ]
+    },
+    {
+      "mode": "touch",
+      "forward": {
+        "threshold": 6,
+        "steps": 4,
+        "expected": 9,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": true
+      },
+      "reverse": {
+        "threshold": 7,
+        "steps": 3,
+        "expected": 7,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": false
+      },
+      "phases": [
+        {
+          "turn": 0,
+          "material_present": false
+        },
+        {
+          "turn": 0,
+          "material_present": false
+        }
+      ]
+    },
+    {
+      "mode": "keyboard",
+      "forward": {
+        "threshold": 6,
+        "steps": 4,
+        "expected": 9,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": true
+      },
+      "reverse": {
+        "threshold": 7,
+        "steps": 3,
+        "expected": 7,
+        "exactReadAfterReconnect": true,
+        "unaddressedReaderRefused": true,
+        "withdrawn": false
+      },
+      "phases": [
+        {
+          "turn": 0,
+          "material_present": false
+        },
+        {
+          "turn": 0,
+          "material_present": false
+        }
+      ]
+    }
+  ],
+  "actualConnectedSource": "existing visible DOM controls",
+  "focusedExUnit": {
+    "tests": 32,
+    "failures": 0
+  },
+  "precommit": {
+    "tested": "2e7acfa3e7ef1b6880c37f2b49bc89971b7b07df",
+    "tests": 705,
+    "timeouts": 1,
+    "skipped": 1,
+    "isolatedTimeoutRetry": "passed"
+  },
+  "independentScope": "Earline inherited checkpoint and Bill’s finite plate",
+  "material": "TURN 0 · outside-Floor FOR PRETENDING",
+  "offRoomWithdrawal": "explicit refusal, no queue"
+}
