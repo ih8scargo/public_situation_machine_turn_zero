@@ -786,3 +786,7 @@ The native two-way protected computational Return is witnessed at `02fe729183276
 ### Gobbs · Originating Return Line re-delivery · Interim
 
 Reconciles the original PRINT with the protected FOUR A closure and Earline’s independent combined replay. The native AT REST readiness, retained Head/Tail and Cupping distinctions are in scope. [Interim Return](gobbs-return-line-readback-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-readback-interim/return.json)
+
+### Gobbs · Originating Return Line re-delivery · Final
+
+The protected reciprocal computation carries its independent replay and expressly scoped withdrawal. Fresh AT REST signed body, Head/Tail, Cupping and Horn qualification preserved TURN 0 and the separate material holds. Forty-eight focused tests passed. [Final Return](gobbs-return-line-readback-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-readback-final/return.json)

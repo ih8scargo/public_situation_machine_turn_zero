@@ -1,0 +1,94 @@
+{
+  "readiness": {
+    "terminal": null,
+    "body": [
+      {
+        "chart": "A",
+        "issue_point": null,
+        "embodied_to_axial": null,
+        "axial": [
+          3,
+          1,
+          -3
+        ],
+        "landmarks": [
+          [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        ]
+      },
+      {
+        "chart": "B",
+        "issue_point": null,
+        "embodied_to_axial": null,
+        "axial": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "landmarks": [
+          [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ],
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ]
+        ]
+      }
+    ],
+    "cup": {
+      "prepared": {
+        "source": "THIS ONE CONSTITUTIONING HUMAN",
+        "cup": [
+          3,
+          1.81,
+          -3.69
+        ]
+      },
+      "retained": [],
+      "qualified_resounding": null,
+      "oag": null,
+      "observationing_bell": null,
+      "operative_tone": null
+    },
+    "twist": {
+      "degrees": 180,
+      "applied": false,
+      "receiving_axis": null,
+      "signed_intermediate_handoff": null,
+      "supported_cup": null
+    },
+    "native_material_turn": null,
+    "refusals": {
+      "duplicate": "The same Letter refuses a duplicate roll.",
+      "approaching": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+      "foreign": "The Horn refuses the wrong receiving locality."
+    }
+  },
+  "freshFocusedExUnit": 48,
+  "failures": 0,
+  "checkedSource": "02fe729183276746ff03e4290edc7b26a707e39b",
+  "nativeLook": "daea8b02",
+  "independentCombined": "ebbd777bfa6daa2017900ae57d99da5c7bb51695"
+}
