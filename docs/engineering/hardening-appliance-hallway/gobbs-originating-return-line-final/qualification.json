@@ -1,0 +1,589 @@
+{
+  "native": {
+    "protection": {
+      "crossOwnerMissingRefusedBothDirections": true,
+      "sameAddressResolvedOnlyLocalRecord": true,
+      "rawClaimedOwnerRefused": true,
+      "readSideWriteRefused": true,
+      "staleRefused": true,
+      "bothHarborsExact": true,
+      "independentFileAndReferenceExact": true,
+      "successorInvalidatesEarlierPointingWithoutChangingRetainedResults": true
+    },
+    "owners": [
+      {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "values": [
+          3,
+          5,
+          7
+        ],
+        "body": [
+          {
+            "chart": "A",
+            "hipAndSacral": [
+              {
+                "native": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "signed": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "signed": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "signed": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              }
+            ],
+            "axialZero": {
+              "native": [
+                3,
+                1,
+                -3
+              ],
+              "signed": [
+                3,
+                1,
+                -3
+              ],
+              "source": "AtRestAxleSection.read/0 \u00b7 axial comparison at Seat plane",
+              "inverse_residual": 0.0
+            },
+            "issuePoint": null
+          },
+          {
+            "chart": "B",
+            "hipAndSacral": [
+              {
+                "native": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "signed": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "signed": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "signed": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              }
+            ],
+            "axialZero": {
+              "native": [
+                3,
+                1,
+                -3
+              ],
+              "signed": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "source": "AtRestAxleSection.read/0 \u00b7 axial comparison at Seat plane",
+              "inverse_residual": 0.0
+            },
+            "issuePoint": null
+          }
+        ],
+        "holding": {
+          "status": "completed",
+          "threshold": 4
+        },
+        "folder": "garden",
+        "readiness": {
+          "degrees": 180,
+          "applied": false,
+          "signed_intermediate_handoff": null,
+          "supported_cup": null
+        },
+        "fileBearing": "XT TOWARD YT",
+        "pointAddress": [
+          0.18,
+          -0.1
+        ],
+        "independentLocalReference": true,
+        "resultBearing": "ALONG THROUGH",
+        "harbor": [
+          {
+            "actualAcquisitionDelta": 0,
+            "disposition": "retained at Observationing Harbor",
+            "upstaged": false,
+            "value": 5
+          },
+          {
+            "actualAcquisitionDelta": 0,
+            "disposition": "retained at Observationing Harbor",
+            "upstaged": false,
+            "value": 7
+          }
+        ],
+        "cabinetFilesAfterLocalOperation": 0,
+        "retainedCupping": []
+      },
+      {
+        "file": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "values": [
+          3,
+          5,
+          7,
+          9
+        ],
+        "body": [
+          {
+            "chart": "A",
+            "hipAndSacral": [
+              {
+                "native": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "signed": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "signed": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "signed": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              }
+            ],
+            "axialZero": {
+              "native": [
+                3,
+                1,
+                -3
+              ],
+              "signed": [
+                3,
+                1,
+                -3
+              ],
+              "source": "AtRestAxleSection.read/0 \u00b7 axial comparison at Seat plane",
+              "inverse_residual": 0.0
+            },
+            "issuePoint": null
+          },
+          {
+            "chart": "B",
+            "hipAndSacral": [
+              {
+                "native": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "signed": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "signed": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              },
+              {
+                "native": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "signed": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "source": "TraversalingPurchase.medium/0 \u00b7 hips and sacral",
+                "inverse_residual": 0.0
+              }
+            ],
+            "axialZero": {
+              "native": [
+                3,
+                1,
+                -3
+              ],
+              "signed": [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              "source": "AtRestAxleSection.read/0 \u00b7 axial comparison at Seat plane",
+              "inverse_residual": 0.0
+            },
+            "issuePoint": null
+          }
+        ],
+        "holding": {
+          "status": "completed",
+          "threshold": 6
+        },
+        "folder": "garden",
+        "readiness": {
+          "degrees": 180,
+          "applied": false,
+          "signed_intermediate_handoff": null,
+          "supported_cup": null
+        },
+        "fileBearing": "OVER ACROSS",
+        "pointAddress": [
+          0.12,
+          -0.1
+        ],
+        "independentLocalReference": true,
+        "resultBearing": "OVER ACROSS",
+        "harbor": [
+          {
+            "actualAcquisitionDelta": 0,
+            "disposition": "retained at Observationing Harbor",
+            "upstaged": false,
+            "value": 7
+          },
+          {
+            "actualAcquisitionDelta": 0,
+            "disposition": "retained at Observationing Harbor",
+            "upstaged": false,
+            "value": 9
+          }
+        ],
+        "cabinetFilesAfterLocalOperation": 0,
+        "retainedCupping": []
+      }
+    ]
+  },
+  "ordinary": {
+    "build": "9d3e841ee1406c17530f786a42630cea286a3d2e",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "ordinaryResumed": {
+    "build": "9d3e841ee1406c17530f786a42630cea286a3d2e",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "verification": {
+    "focusedExUnit": 48,
+    "precedingPrecommit": {
+      "tests": 703,
+      "failures": 0,
+      "skipped": 1
+    }
+  }
+}
