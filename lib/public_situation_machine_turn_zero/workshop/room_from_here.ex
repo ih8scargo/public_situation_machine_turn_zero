@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
 
   alias PublicSituationMachineTurnZero.Workshop.{
     RoomToyBox,
+    HeadRegard,
     OneCubicalDoorway,
     LetterTransformInspection,
     OpeningSliceProjection,
@@ -43,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
       follow: "seat",
       gear: "YT",
       labels?: false,
+      head_regard: HeadRegard.initial(),
       selection: nil,
       appointment: nil
     })
@@ -54,7 +56,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
         elem(command, 0) in [:letter_inspection, :letter_bearing, :letter_door, :letter_curvature]
 
     s =
-      if inspection?,
+      if inspection? or match?({:head_regard, _, _}, command),
         do: s,
         else: %{s | letter_inspection: %{s.letter_inspection | active: false}}
 
@@ -67,7 +69,8 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
            :select,
            :close,
            :opening,
-           :orbit
+           :orbit,
+           :head_regard
          ]) or command in [:labels, :return]
 
     s =
@@ -107,6 +110,15 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
   end
 
   def change(_, _, _), do: {:error, :stale}
+
+  defp update(s, {:head_regard, side, direction})
+       when s.pivot == "locked" and s.seat_angle == 0 and s.table_angle == 0 do
+    with {:ok, angles} <- HeadRegard.change(s.head_regard, side, direction) do
+      {:ok, %{s | head_regard: angles}, :head_regarding_rehearsal}
+    end
+  end
+
+  defp update(_, {:head_regard, _, _}), do: {:error, :neutral_pivots_required_for_head}
 
   defp update(s, {:slice_projection, command}) do
     if s.pivot == "locked" and s.seat_angle == 0 and s.table_angle == 0 do

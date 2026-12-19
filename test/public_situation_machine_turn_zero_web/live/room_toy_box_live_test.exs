@@ -52,4 +52,40 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxLiveTest do
     {:ok, after_read} = Store.fetch(record.id)
     assert after_read == before
   end
+
+  test "detached Heads pivot independently and leave source and standing held", %{conn: conn} do
+    record = Store.create()
+    {:ok, view, _} = live(conn, "/experiments/architecture?id=#{record.id}")
+    {:ok, before} = Store.fetch(record.id)
+    assert has_element?(view, "#rtb-head-A[data-degrees='0'] svg")
+    assert has_element?(view, "#rtb-head-B[data-degrees='0'] svg")
+
+    view |> element("#rtb-head-A-push") |> render_click()
+    assert has_element?(view, "#rtb-head-A[data-degrees='7.5']")
+    assert has_element?(view, "#rtb-head-B[data-degrees='0']")
+
+    render_click(view, "room-toy-action", %{
+      "action" => "head-regard",
+      "side" => "B",
+      "choice" => "push",
+      "revision" => "0"
+    })
+
+    assert has_element?(view, "#rtb-head-B[data-degrees='0']")
+    assert has_element?(view, "#rtb-notice", "earlier revision")
+
+    view |> element("#rtb-head-B-pull") |> render_click()
+    view |> element("#rtb-head-A-push") |> render_click()
+    view |> element("#rtb-head-A-push") |> render_click()
+    assert has_element?(view, "#rtb-head-A[data-degrees='15.0']")
+    assert has_element?(view, "#rtb-head-B[data-degrees='-7.5']")
+    assert has_element?(view, "#rtb-notice", "bounded to 15°")
+
+    view |> element("#rtb-head-A-return") |> render_click()
+    view |> element("#rtb-head-B-return") |> render_click()
+    assert has_element?(view, "#rtb-head-A[data-degrees='0']")
+    assert has_element?(view, "#rtb-head-B[data-degrees='0']")
+    assert has_element?(view, "#room-toy-box[data-acquired-delta='0']")
+    assert {:ok, ^before} = Store.fetch(record.id)
+  end
 end

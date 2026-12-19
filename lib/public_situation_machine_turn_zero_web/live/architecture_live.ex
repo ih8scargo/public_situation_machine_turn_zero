@@ -102,6 +102,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
             _ -> :unsupported
           end
 
+        "head-regard" ->
+          {:head_regard, params["side"], params["choice"]}
+
         "projection" ->
           :projection
 
@@ -496,6 +499,12 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
 
             {:error, :preceding_hold_required} ->
               "Rehearse the preceding PINNING hold first. No purchase or standing acquired."
+
+            {:error, :neutral_pivots_required_for_head} ->
+              "Return Seat and Table to zero degrees and lock both before this Head rehearsal."
+
+            {:error, :outside_head_regard} ->
+              "The Head rehearsal is bounded to 15° on either side of its archived bearing."
 
             {:error, :stale} ->
               "This inspection used an earlier revision. Try the current control again; source standing unchanged."

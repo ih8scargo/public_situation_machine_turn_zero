@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel do
 
   alias PublicSituationMachineTurnZero.Workshop.{
     RoomFromHere,
+    HeadRegard,
     CoBuilding,
     TupleExcursionInheritance
   }
@@ -120,6 +121,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel do
         >{label}</button>
       </nav>
       <p :if={@state.notice} id="rtb-notice" class="rtb-yellow" role="status">{@state.notice}</p>
+      <.head_regarding angle_state={@state.head_regard} revision={@state.revision} />
       <div class="rtb-workspace">
         <div class="rtb-drawing rfh-aperture">
           <div class="rfh-corner rfh-nw">
@@ -500,4 +502,122 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel do
   end
 
   defp xy(p, c, i), do: T.project(p, c) |> Enum.at(i)
+  attr :angle_state, :map, required: true
+  attr :revision, :integer, required: true
+
+  defp head_regarding(assigns) do
+    assigns = assign(assigns, :reading, HeadRegard.read(assigns.angle_state))
+
+    ~H"""
+    <details id="rtb-head-regarding" class="rtb-head-regarding" open>
+      <summary>CH Head · paired Regarding</summary>
+      <p>
+        FOR PRETENDING. The Neck pivots, lower support and reliable square are shown as source references.
+      </p>
+      <div class="rtb-head-views">
+        <article
+          :for={side <- @reading.sides}
+          id={"rtb-head-" <> side.chart}
+          data-degrees={side.degrees}
+        >
+          <h3>Side {side.chart} · {side.degrees}°</h3>
+          <svg
+            viewBox="0 0 220 220"
+            role="img"
+            aria-label={"Head, Neck and Regard plan for side " <> side.chart}
+          >
+            <line x1="110" y1="15" x2="110" y2="205" stroke="#8ba398" stroke-dasharray="4 4" />
+            <line
+              x1={side.plan.pivot.x}
+              y1={side.plan.pivot.y}
+              x2={side.plan.head.x}
+              y2={side.plan.head.y}
+              stroke="#31594d"
+              stroke-width="3"
+            />
+            <polygon
+              points={
+                Enum.map_join(
+                  [hd(side.plan.ears), side.plan.mouth, List.last(side.plan.ears), side.plan.head],
+                  " ",
+                  &"#{&1.x},#{&1.y}"
+                )
+              }
+              fill="#b9d2c3"
+              stroke="#31594d"
+              stroke-width="2"
+            />
+            <circle cx={side.plan.pivot.x} cy={side.plan.pivot.y} r="4" fill="#8a602e" />
+            <circle cx={side.plan.eye.x} cy={side.plan.eye.y} r="4" fill="#31594d" />
+            <line
+              id={"rtb-head-ray-" <> side.chart}
+              x1={side.plan.eye.x}
+              y1={side.plan.eye.y}
+              x2={side.plan.ray_tip.x}
+              y2={side.plan.ray_tip.y}
+              stroke="#a45038"
+              stroke-width="2"
+            />
+          </svg>
+          <div class="rtb-controls" aria-label={"Head Regarding controls for side " <> side.chart}>
+            <button
+              :for={
+                {action, label} <- [
+                  {"pull", "Pull −7.5°"},
+                  {"push", "Push +7.5°"},
+                  {"return", "Return"}
+                ]
+              }
+              type="button"
+              id={"rtb-head-#{side.chart}-#{action}"}
+              phx-click="room-toy-action"
+              phx-value-action="head-regard"
+              phx-value-side={side.chart}
+              phx-value-choice={action}
+              phx-value-revision={@revision}
+              aria-label={"Side #{side.chart} · #{label}"}
+            >{label}</button>
+          </div>
+          <p>
+            Glass comparison: {case side.incidence do
+              %{forward: true, inside: true} -> "forward finite hit"
+              %{forward: false} -> "plane hit behind the Eye"
+              %{inside: false} -> "outside the finite pane"
+              nil -> "no plane intersection"
+            end}
+          </p>
+          <details>
+            <summary>Signed Head readback</summary>
+            <dl>
+              <dt>Neck pivot and axis</dt><dd>{inspect(side.pivot)} · {inspect(side.axis)}</dd>
+              <dt>Eye and tested direction</dt><dd>
+                {inspect(side.eye)} · {inspect(side.signed_direction)}
+              </dd>
+              <dt>Glass-centered Regard reference</dt><dd>{inspect(side.glass_origin)}</dd>
+              <dt>Held lower proxy</dt><dd>{inspect(side.lower)}</dd>
+            </dl>
+          </details>
+        </article>
+      </div>
+      <p id="rtb-head-angle" role="status">
+        Angle between forward rays: {Float.round(@reading.forward_ray_angle, 3)}°
+      </p>
+      <details>
+        <summary>Fixed sources and receiving boundary</summary>
+        <dl>
+          <dt>HERE square</dt><dd>
+            {inspect(@reading.held.square["center"])} · {inspect(@reading.held.square["corners"])}
+          </dd>
+          <dt>OAG reference</dt><dd>{@reading.held.gauge.fixed}</dd>
+          <dt>Glass center</dt><dd>{inspect(@reading.glass.center)}</dd>
+          <dt>Light FOR Projectioning</dt><dd>
+            {inspect(@reading.light.from)} → {inspect(@reading.light.toward)}
+          </dd>
+          <dt>PRETEND Projectioning Thing</dt><dd>{@reading.pretend_relay.office} · mounting held</dd>
+        </dl>
+        <p>Loaded Bumps, upright coupling and authenticated material receiving remain held.</p>
+      </details>
+    </details>
+    """
+  end
 end
