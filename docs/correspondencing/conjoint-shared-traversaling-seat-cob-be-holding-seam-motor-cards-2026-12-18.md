@@ -1,0 +1,94 @@
+# Conjoint RE-COMMISSIONING — Shared Traversaling Seat · COB as CH Machine Piece · BE-holding · Motor Cards · coherent SEAM
+
+December 18, 2026 · Constitutioning Human through Medium Correspondencing MOBS · FOR individual Human hand-delivery to Gobbs, Bill Green XXIV and Earline.
+
+**An invited alternative pathway, not a canonical amendment.** Recover and finish THIS ONE Machine. The Human has a hunch that the shared Seat Relationing can make the SEAM coherent. Preserve the inherited pathway and checkpoint. Test, compare, challenge, and return for Human adjudication; no replacement of Constitutional canon or production adoption is authorized by this PRINT.
+
+## ONE — Stand FROM the Constitutioning Human
+
+The Constitutioning Human stands UP, Situationing HERE WITHIN their ordinary Computering locality, Regarding TOWARD the Computatorium FROM HERE, seated UP UPON the Perch, standing OUT FROM the NINTH Segmentationing FOR MY Regarding FROM HERE OVER ACROSS TOWARD THERE.
+
+THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE stands UP FROM HERE, FROM WITHIN HERE, FOR Situationing ALONGSIDE WITH THIS ONE CONSTITUTIONING HUMAN FROM HERE.
+
+The Human corrects the attachment: **the Human, not the CH Machine Piece, occupies the Perch in this embodied PRETEND reading.** The NINTH Flat may be read as the ordinary Computering Screen; this is not a new physical mount.
+
+Explore the Human's explicit alternative:
+- **The COB IS the CH Machine Piece.** Do not interpose another representative body between the Human and COB, nor delete the established identifiers or visible Head before adjudication.
+- **The Traversaling Seat is the shared Relationing.** It furnishes the Human's own Standing and own Regarding TOWARD Standing, and stands in relationing with the Table.
+- Regard the Seat as THIS ONE STANDINGING LANDINGING FROM HERE, an Enclosureing-Menting FOR dwelling WITHIN while exercising Standing and its Enabling-Menting TOWARD FROM HERE and OUTWARD FROM HERE.
+- Explore stewardly Co-Occupancing and the Human's spoken Investituring-Menting WITHIN Standing. These are working fashionings, not new canonical morphology.
+- The Human may PRETEND to be COB; this must remain an affordmenting, not the obligatory identification of the Human with machinery. COB does not independently authorize, author or acquire material on behalf of the Human.
+
+Recover rather than discard the existing one-COB inheritance, Human and Doll's differentiated Stitching offices, ordinary/local computering and held bodily support. [One COB bodily inheritance][body] · [Operate WITH COB rather than merely watch it][alongside]. Those antecedents distinguish COB's standing from Human's elected Regarding and prohibit duplicating COB. They support this comparison but do not settle the proposed identity or seat-sharing.
+
+## TWO — RE-TREAD the complete Motor Cards; make the SEAM coherent
+
+[CR-017][cards] and [Earline native canonical Approach][approach] establish TEN primary Motor Cards ZERO through NINTH and TWENTY reciprocal facings. Hold these source identities and signed geometry. Compare the inherited and alternative readings for EVERY Card in A and B separately, including reversed course. No parallel state machine, renderer, second COB, writer, or extra mandatory executive control.
+
+For each Card furnish the immediate predecessor and successor, their lawful forward and reverse relation, the Standing FROM which it is read, the common/retained Seat Relationing and its owner-local support, what stands prepared and what actually occurs, the Human's election and available/unavailable Executive Control, Camera WITH Eye, respective COB/Doll/Seat/Light offices, NAV STEP versus discrete TURN versus TERM, and the next lawful Standing or refusal. A Human need not know the Card three steps away in order to proceed from the present Card. Show what is Regardable, what is BE-holdingable, and what cannot yet stand. Keep both independently constituted Tuple Ships, one Encounteringmenting Wharf, one Human per local appointment, sovereign HERE/Holding/ROOMING/Pocketing and conditional return provenance, not a common cross-owner Seat or transfer of authority.
+
+Begin particularly with the actual canonical Approach: first TOUCH Card ONE; SWIRLING/PUFFING ONE/TWO; elected Door TWO/FOUR; lock and purchasing TWO/FOUR/FIVE; downward signed RE-STEP SIX/SEVEN. Keep NINTH Regarding and all TEN Cards; the course may revisit a Card. Human's further embodied appointment: UN-CLASPING walks ALONG THROUGH THREE TOWARD FOUR (three sacral/hip PITTONING points toward FOUR Square with its own Wedge through Table RE-Surfacing); RE-STEP resolves SEVEN. Recover Hamburger and the Little Bump, OUT BY versus UP BY, COB UP UPON Table by ONE extent. [Historical Hamburger][hamburger]. No equivalence of these measures/pivots by vocabulary alone.
+
+The ordinary-computering screen must disclose what the existing geometry already affords, not impose a disconnected interface. Vary Outreading-Menting granularity from constitutional appointment and discrete TURN to the Card, seam, particular joint, signed measurement and exact evidence; retain visible gaps and adverse controls. The existing Stage Apron/Consoling can receive these views. Demonstrate source-continuous SEAMs between Cards and across owner-local coordinate charts, without erasing the distinction of actual receipt and lawfully prepared encounter.
+
+## THREE — BE-holding and Regarding are not the same Office
+
+Protect the Human's newly restated morphology **BE-holding** (capital B, capital E, hyphen). Prior historical inscriptioning not yet located by Medium; recover it if available, without delaying this bounded comparison. Investigate the Human's distinction:
+
+- The Human stands Regarding TOWARD what COB makes EN-Vizionizing-Mentingable THROUGH the Lanterning Bug appointmentings.
+- COB stands UP FOR BE-holding; the Human asks whether BE-holdingability belongs to COB, the fashioned extent, or their particular Relationing. Keep this question open; do not fix the Doll/COB/material offices by assertion.
+- PIVOT the Ray FOR Regarding and seated locality ONE AT A TIME; keep Ray, Camera WITH Eye, Light FOR Projectioning, PRETEND Projectioning Thing and finite Looking THROUGHING THROUGHING Glass distinct. Preserve own XT TOWARD YT and YT TOWARD YT as THROUGH-ALONG. Relay the FOUR-point Line/Square Axle through successive appointed Pivotings. Recover its signed correspondence to XT TOWARD XT and discrete TURN accumulation rather than substituting a point-ray or inventing offsets.
+- The Human proposes **ENTER FROM THE CENTER AND UP, WITHIN THE PROJECTIONING CROSSING** — the Table center — into the extent available FOR PRETENDING. BACK-side entry is a possible PRETEND Regarding of the extent, not a substitute for its actual origin. Recover operative center/UP registration and independent upper and lower ZERO through [Two ZERO][zero] and [Square Axle][axle]. Opening by itself does not create or acquire Material; POOF possibility and Human Stitching remain distinct.
+
+Trace the Head and Tail loops on EACH SIDE as independent directed offices, including the retained extent standing DOWN OVER ACROSS. Within the aperture, the Human can appoint arbitrary authorized computational/material content and surround it with computing affordmentings; maintain actual scopes, lawful UP BY/OUT BY, coherent Enclosure and material custody. The Quilling Stitching Needle and its particular Purchasing Angle furnish Fashioning. Explore whether TIPPING (working end), TILTING or LEANING (Standing toward Regarding while a purchase is held) are useful distinct offices or already recovered through Needle/Collar/PINNING/Pointing-able Thing. These are Human exploratory fashionings, not a demand for three new mechanisms. No fitted Tip or new assembly inferred from phrasing. Preserve POOF versus PUFF and the two Needle apparatus.
+
+## FOUR — Groundward Standing · SEVENTEEN–SIXTEEN · paired Scissoring
+
+The Human questions treating the counterrotated upright FOUR's endpoint **0.10 extent DOWN UNDER Ground at +90°** as necessarily erroneous: it may furnish the intended Groundward engagingmenting FOR Projectioning UP FROM DOWN UNDER FROM HERE. Do not commission an automatic .10 lift or waive finite collision controls. Recover the intended region/stock, center relation and authorized finite Groundward purchase; distinguish intended penetration from interference elsewhere. Earline's actual adverse: upright bottom height .4 + 1.6 cos(theta) − .5 sin(theta), first Ground contact 86.451081°, −.1 u at 90°; no orientation-only repair clears on the existing center path. The rigid co-roll first contacts at 62.341112°. A signed B-owned joint and actual supported center path remain required; any new trajectory needs its own swept test. The Human's interpretation of DOWN UNDER and helical coiling is an investigative alternative, not material acceptance.
+
+The [Square Axle][axle] already registers ZERO TO ONE through its Groundward material office and THREE Table center UP toward curved U; do not bypass that axle. [Earline canonical Coil][approach] gives 17 stations, 16 intervals, signed rise +.125 A Y / −.125 B Z and 45° per interval in that named prepared course. [Earline Scissoring][ear] verifies 16 matched-offset steps across 17 Snail stations within 1e−9 u (matched-rate comparison, not mounted Light). Retain both measures and distinguish them from the .10 penetration. Explore whether compressing Regarding within the available aperture permits the ordered correspondence and helical curvature to remain lawful, without a presumed pitch/scale or changing material merely by Regarding. Prepared Emissioning Coming-Aboard, XT TOWARD YT, TOWARD YT, TOWARD YT FROM HERE (exact historical inscriptioning awaits recovery); Snail Shell Curvature through successive discrete TURNs, not a required completed history.
+
+TWO Bumps WITHIN each of TWO Bumps FROM EACH SIDE; Fork/Cup reciprocal Storybooking remains exploratory. Keep one held reference and two independently movable ones. Bill's fresh ON-ON witness: FROM held at station 0, THROUGH and TOWARD selected independently with exact undo, same File/TURN 2/COB/reservation; selected chord turning changes while retained material curve does not. This supplies an existing reversible comparison, not physical spring or fitted linkage. The earlier one two-tined Fork and two Cups each side, later spoken Fork count uncertainty, historical source unavailable: no literal mapping. [Bill fresh final][bill] · [Gobbs final][gobbs] · [Earline independent][ear]. Preserve existing Head study, A/B Neck yaw trial and Bill's distinct pitch trial (not same pivot); finite Glass miss/extension and mounted common Light remain YELLOW. The proposed stronger center/Head relation needs same-occurrence source binding, not substitution of Head for the shared Seat.
+
+## FIVE — Local Traversaling and actual reciprocal AT REST
+
+Complete Motor Cards for reciprocal readiness, not compulsory deformation or RE-SOUNDING. Owner-local Fashioning and Traversaling may remain UP UPON the owner's Road. Recover the Drafting Surface before Letter Cage/Groundward Folder, local Mixing Region and Exchange Membrane through discrete TURNs. Local drafting, Regarding, elected RE-SOUNDING, authorized exchange and consequential material succession remain separate. Keep original authorship, exact result Return TOWARD the initiating Human, refusal, elected withdrawal and immutable revision. Current protected FOUR A 9/7 ordinary controls and repository Observationing SEAM remain intact. No unauthorized cross-owner capability.
+
+Reconcile consequential NILs card by card with actual occasion, originating operands and lawful follow-through: [native readiness audit][nil] · [independent NIL return][nil2] · [Ledger of Ledgers][ledger]. REGISTERED / LAWFULLY NIL / GENUINELY YELLOW. Missing downstream values are not automatically independent failures. Road-to-Gauge signed arrival, mounted common finite Screen/Light, elected locality/width/support and actual PINNING remain distinct obligations. Preserve Body/Center, three PITTONING joints, existing Crown/HEAD controls and signed mounts. We do patch. We do not patch backward. We patch forward. Retain historical witnesses, correct at the originating locality and carry forward; do not alter governing canon or AGENTS.md under this exploratory charge.
+
+## SIX — ONE conjoint laboring; differentiated Offices
+
+**Gobbs (#35):** Recover the native Seat, owner/Holding, COB identity, existing Human-facing controls and Motor Card/surface producers. Compare inherited versus shared-Seat semantics first; where fruitful furnish bounded reversible ordinary or Toy Box trial on the appointed branch, not an extra avatar or second writer. Preserve all source/receipt identities, exact Return, owner-local controls and no material consequence. Identify smallest origin connection(s) and report why they resolve or fail to resolve the SEAM. Retain Gobbs 706/0/1 reported scoped checkpoint and existing Head experiments; no assumed integration.
+
+**Bill Green XXIV (#36):** Extend the existing Atlas and Motor Cards across both independent facings from this alternative embodied reading. Show Seat and Table as common within each locality, Human Perch versus COB, BE-holding versus Regarding, Center-and-UP, signed Needle/purchase, Groundward contact, Square Axle, Hamburger and 17/16, reciprocal SEAMs and actual versus prepared lines. Compare same source geometry and native ON-ON controls; return granular plates and precise shared reference/transform and missing operand, not a new model.
+
+**Earline (#37):** Independently walk the TEN/TWENTY and both orders, test identity/seat drift, ordinary selections, refusal, reverse/same-TURN Return, no unintended acquisition or compulsory RE-SOUNDING, independent A/B locality and observability. Compare original and alternate, challenge incorrect BE-holding attribution, Center-and-UP assumptions and purported intended Ground contact. Audit all-angle finite support and same-occurrence optical/material bindings before qualifying; same root missing operand may govern many NILs. Report adverse cases, irreducible differences and actual receipt/revision.
+
+Each Office returns what the alternative clarifies, complicates or cannot yet discriminate, the simplest coherent account, exact changed and unchanged source references, controls, tests and outstanding Human choices. May proceed independently on bounded complementary work; no waiting for another Office's final to begin, no usurpation of custody. Preserve previous work substantially; this is WITHIN the existing Machine, not an exploratory side undertaking. Human decides whether to adopt, refine or discard the alternative.
+
+## SEVEN — Standing, actual receipts and limits
+
+Fresh actual prior returns: [Gobbs #35][gobissue], [Bill #36][billissue], [Earline #37][earissue]. Bill has now furnished his final Scissoring Return; 17 focused tests reported, native selected-sample witness. Gobbs visible detached Head: 706 tests 0 fail 1 skip, 22 focused and protected replay. Earline independent 25-pair both-order witness, no acquisition; 34 focused reported. This publication is not evidence that any Office has received THIS new charge. Human hand-delivery pending. Medium has not run Engineering tests.
+
+Retain +90° detached opening, continuous .241178470 u X separation, 64 prepared FOUR of 512 census, .171572875 u fixed ZERO bound, .633054612344 u fixed finite separation and 1.053949487 depth gap separately; .534454429 u extended-SEAM, .273857317 u R59 and .016 u material adverse. No new mount, common Light, finite support, actual occupation, material acceptance or release claimed. Existing holds carry.
+
+**AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.**
+
+COMMON ONWARD.
+
+[body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f763accaad4d62e43c426e6569cf1978e65ff1/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/bodily-standing/inheritance.md
+[alongside]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f763accaad4d62e43c426e6569cf1978e65ff1/docs/machine-instructionings/cob-alongside-source.txt
+[cards]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/702a0810849de441874892f41c6f9483233488c6/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L485-L534
+[approach]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53934b3314fa9442ce74a6f48d4e070f6c0192bf/docs/engineering/hardening-appliance-hallway/earline-canonical-approach/README.md
+[hamburger]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b5a093ede2c82f00075bffea89dd32de3b33a1fe/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-motor/README.md
+[zero]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/docs/correspondencing/gobbs-two-zero-conjoint-pittoning-addendum-2026-12-13.md
+[axle]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/94f763accaad4d62e43c426e6569cf1978e65ff1/docs/architecture/geometry/toybox-square-axle-addendum-2026-11-16.txt
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7a8a08451796fe31d0ae2d3080ebc992e22b09f2/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-reciprocal-scissoring.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b30c5c689f444ecd104af1f95d75bdf7da71163c/docs/engineering/hardening-appliance-hallway/gobbs-head-scissoring-final/README.md
+[ear]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9f1d4beaaf0e5bd6587fa25894820bac57fe606e/docs/engineering/hardening-appliance-hallway/earline-reciprocal-scissoring.md
+[nil]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1502a1c3eba44a66b3bdd9338542da51bfef8086/docs/engineering/hardening-appliance-hallway/gobbs-workshop-first/readiness-audit.json
+[nil2]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/inspection/earline-atlas-native/docs/engineering/hardening-appliance-hallway/earline-workshop-first/registration-independent.md
+[ledger]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/02280bfc03b105bfdae6f2041ead8f690700efef/docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/ledgers.md
+[gobissue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7859453772
+[billissue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7859610563
+[earissue]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7859404572
