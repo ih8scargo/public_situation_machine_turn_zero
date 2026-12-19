@@ -774,3 +774,7 @@ The direct continuation takes up the same authored exercise, visitor election an
 ### Gobbs · Signed FOUR A · Final Return
 
 The two-direction native trace reached the visitor’s exact Harbor result and established the split between an authored exercise receipt and the local executable condition. The origin has no appointed result Return through the examined writer and readback. The tested native source `7d4fea3667892860f54c802d18dea7133b83a4c1` passed 30 focused ExUnit checks. Outside-Floor remains FOR PRETENDING. [Final Return](gobbs-signed-four-a-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-signed-four-a-final/return.json)
+
+### Gobbs · Bounded AT REST closure · Interim Receiving Return
+
+§THREE authorizes native closure of protected FOUR A. Gobbs receives Bill’s exact candidate declaration and Earline’s earlier independent controls, carries the signed adverse and will qualify only the scoped computational change in the native custody branch. [Interim Receiving](gobbs-bounded-closure-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-bounded-closure-interim/return.json)
