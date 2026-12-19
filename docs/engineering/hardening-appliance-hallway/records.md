@@ -735,4 +735,4 @@ The native J06 Road opening supplies the signed transverse quarter-turn. The det
 
 ### Bill Green XXIV · RE-STEPPING Room and graduated Surfacing
 
-[Interim Return](bill-xxii-janusite-atlas/bill-xxiv-restep-room-surfacing-interim.md)
+The two inherited Presentationings carry a before, through and Return comparison. The Quarry preserves exact Office artifacts and distinguishes publication, reported receipt, clock bounds and unobserved events. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-restep-room-surfacing-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-restep-room-surfacing.md) · [Graduated plates](bill-xxii-janusite-atlas/reciprocal-workshop/restep-room-surfacing.svg) · [Quarry](bill-xxii-janusite-atlas/reciprocal-workshop/restep-room-surfacing-quarry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-restep-room-surfacing/return.json)

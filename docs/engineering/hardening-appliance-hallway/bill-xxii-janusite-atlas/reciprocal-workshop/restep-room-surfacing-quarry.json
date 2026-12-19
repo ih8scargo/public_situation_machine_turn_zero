@@ -1,0 +1,201 @@
+{
+  "undertakings": {
+    "current": {
+      "authority": "Constitutioning Human",
+      "scope": "Repository Observationing WITHIN the RE-STEPPING Room for one discrete TURN",
+      "revision": "274c314baf721814cc1c54c76e894979d175a054",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/274c314baf721814cc1c54c76e894979d175a054/docs/correspondencing/conjoint-re-stepping-room-repository-observationing-surfacing-quarry-2026-12-18.md",
+      "nativeTurn": null
+    },
+    "quarry": {
+      "authority": "Constitutioning Human",
+      "scope": "Transporting Frame quarter-turn and upright RE-STEPPING",
+      "revision": "acc025a447b1c34136b6066fed2b3597e168b530",
+      "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/acc025a447b1c34136b6066fed2b3597e168b530/docs/correspondencing/conjoint-transporting-frame-quarter-turn-transverse-pointing-re-stepping-four-cubicles-2026-12-18.md"
+    }
+  },
+  "localities": [
+    {
+      "name": "Human conversational furnishing",
+      "scope": "Human-carried context, including phone as described in the PRINT",
+      "eventSource": "Human PRINT"
+    },
+    {
+      "name": "Codex Cloud Engineering",
+      "scope": "Bill’s current scoped Engineering observations",
+      "eventSource": "Bill’s native witness below"
+    },
+    {
+      "name": "WSL/Ubuntu",
+      "scope": "Independently standing locality described in the PRINT",
+      "eventSource": null
+    },
+    {
+      "name": "GitHub",
+      "scope": "Revision-addressed source and public Engineering Hallway",
+      "eventSource": "Immutable Git reference and issue comment metadata"
+    }
+  ],
+  "synchronization": "unverified",
+  "publications": [
+    {
+      "office": "Bill Green XXIV",
+      "hallway": 36,
+      "occurrence": "quarter-turn-office-publication",
+      "furnishingRevision": "acc025a447b1c34136b6066fed2b3597e168b530",
+      "artifact": {
+        "revision": "d8a317ff91c30be267fb9c21daad011de4f7f41d",
+        "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8a317ff91c30be267fb9c21daad011de4f7f41d/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-transporting-quarter-turn-interim.md",
+        "blob": "d85e8b2d8c9166c0c042cd903f6c6b33982c6383"
+      },
+      "published": {
+        "at": "2026-12-19T01:35:17Z",
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7858493928",
+        "field": "created_at"
+      },
+      "officeEvidence": {
+        "claim": "interim-published",
+        "note": "The immutable Interim Return acknowledges and begins work under the exact PRINT."
+      },
+      "handDeliveryAt": null,
+      "receiptAt": null,
+      "readbackAt": null,
+      "operationAt": null
+    },
+    {
+      "office": "Gobbs",
+      "hallway": 35,
+      "occurrence": "quarter-turn-office-publication",
+      "furnishingRevision": "acc025a447b1c34136b6066fed2b3597e168b530",
+      "artifact": {
+        "revision": "74745c58b07650b507f224cea16e9c135a300687",
+        "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74745c58b07650b507f224cea16e9c135a300687/docs/engineering/hardening-appliance-hallway/gobbs-transverse-quarter-turn-interim/README.md",
+        "blob": "1079c9ea3ef68ff865db470733d81895f8fc0063"
+      },
+      "published": {
+        "at": "2026-12-19T01:35:42Z",
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7858500266",
+        "field": "created_at"
+      },
+      "officeEvidence": {
+        "claim": "receiving-reported",
+        "note": "The Office’s notice explicitly records Receiving the exact Human PRINT § FOUR."
+      },
+      "handDeliveryAt": null,
+      "receiptAt": null,
+      "readbackAt": null,
+      "operationAt": null
+    },
+    {
+      "office": "Earline",
+      "hallway": 37,
+      "occurrence": "quarter-turn-office-publication",
+      "furnishingRevision": "acc025a447b1c34136b6066fed2b3597e168b530",
+      "artifact": {
+        "revision": "0e9fb39e3463b67c073d20793bed340f14abc44f",
+        "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0e9fb39e3463b67c073d20793bed340f14abc44f/docs/engineering/hardening-appliance-hallway/earline-quarter-receiving.md",
+        "blob": "6092af19ecf6f785c8ca2427c32247241650fa54"
+      },
+      "published": {
+        "at": "2026-12-19T01:36:27Z",
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7858511563",
+        "field": "created_at"
+      },
+      "officeEvidence": {
+        "claim": "receiving-reported",
+        "note": "The Office’s pointer links its Receiving Return and reports a completed pointer replay. Touch and keyboard are described as running at publication."
+      },
+      "handDeliveryAt": null,
+      "receiptAt": null,
+      "readbackAt": null,
+      "operationAt": null
+    },
+    {
+      "office": "Bill Green XXIV",
+      "hallway": 36,
+      "occurrence": "quarter-turn-office-publication",
+      "furnishingRevision": "acc025a447b1c34136b6066fed2b3597e168b530",
+      "artifact": {
+        "revision": "ac98bf96905217a617f489bd594ffb0b321c8159",
+        "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ac98bf96905217a617f489bd594ffb0b321c8159/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-transporting-quarter-turn.md",
+        "blob": "36c327e2b63af1805f2b6410e6a2628055af87bd"
+      },
+      "published": {
+        "at": "2026-12-19T01:39:36Z",
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7858575239",
+        "field": "created_at"
+      },
+      "commentEdited": {
+        "at": "2026-12-19T01:39:46Z",
+        "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7858575239",
+        "field": "updated_at",
+        "scope": "metadata for the issue comment"
+      },
+      "officeEvidence": {
+        "claim": "final-return-published",
+        "note": "The immutable Final Return reports the signed comparison and held upright mounting joint."
+      },
+      "handDeliveryAt": null,
+      "receiptAt": null,
+      "readbackAt": null,
+      "operationAt": null
+    }
+  ],
+  "explicitSupersession": {
+    "scope": "Bill’s quarter-turn artifact in #36",
+    "predecessorRevision": "d8a317ff91c30be267fb9c21daad011de4f7f41d",
+    "successorRevision": "ac98bf96905217a617f489bd594ffb0b321c8159",
+    "earlierArtifact": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8a317ff91c30be267fb9c21daad011de4f7f41d/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-transporting-quarter-turn-interim.md",
+    "laterArtifact": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ac98bf96905217a617f489bd594ffb0b321c8159/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/bill-xxiv-transporting-quarter-turn.md",
+    "commentEditDoesNotDateReceipt": true
+  },
+  "currentNativeWitness": {
+    "office": "Bill Green XXIV",
+    "revision": "d41d4ba03d94afc535087242956474f4ccfcc17a",
+    "request": "mix test test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs test/public_situation_machine_turn_zero/architecture/primitive_registration_test.exs",
+    "timeSource": "UTC wall clock sampled on either side of the command",
+    "humanClick": null,
+    "exactInternalEventTimes": null,
+    "observations": [
+      {
+        "before": "2026-12-19T02:01:28Z",
+        "after": "2026-12-19T02:02:05Z",
+        "processExit": 1,
+        "exunit": {
+          "tests": 10,
+          "failures": 0
+        },
+        "outcome": "process status disagreed with test summary; cause unobserved"
+      },
+      {
+        "before": "2026-12-19T02:02:16Z",
+        "after": "2026-12-19T02:02:22Z",
+        "processExit": 0,
+        "exunit": {
+          "tests": 10,
+          "failures": 0
+        },
+        "outcome": "scoped command completed"
+      }
+    ],
+    "effect": "Evidence for scoped native guarded Pathway and primitive lookup. No physical receipt is asserted."
+  },
+  "reading": {
+    "unobserved": "No admissible witness is available for the event or its time.",
+    "pending": "A source explicitly reports that a named activity awaits a result.",
+    "denied": "Access policy prevents the requested read.",
+    "refused": "The addressed application guard rejected a concrete request.",
+    "unavailable": "The scoped source or event channel could not provide evidence.",
+    "notApplicable": "The field has no role in this kind of occurrence.",
+    "zero": "A verified numerical observation, distinct from every missing state."
+  },
+  "observationGap": {
+    "betweenKnownPublications": [
+      "2026-12-19T01:35:17Z",
+      "2026-12-19T01:36:27Z"
+    ],
+    "left": "Bill interim publication",
+    "right": "Earline Receiving pointer publication",
+    "scope": "Both endpoints are observed publication metadata. Human transfer, exact receipt and readback inside or outside this interval are unobserved."
+  }
+}
