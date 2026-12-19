@@ -790,3 +790,7 @@ Reconciles the original PRINT with the protected FOUR A closure and Earline’s 
 ### Gobbs · Originating Return Line re-delivery · Final
 
 The protected reciprocal computation carries its independent replay and expressly scoped withdrawal. Fresh AT REST signed body, Head/Tail, Cupping and Horn qualification preserved TURN 0 and the separate material holds. Forty-eight focused tests passed. [Final Return](gobbs-return-line-readback-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-return-line-readback-final/return.json)
+
+### Gobbs · Human-facing FOUR A · Interim
+
+Receives the ordinary reciprocal course and directed Withdrawal from the forward-entry PRINT. Existing result authority and both owner-local Frames carry. [Interim Return](gobbs-human-four-a-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-human-four-a-interim/return.json)
