@@ -496,6 +496,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Live Harbor Tail RE-PINNING in A and B · Independent Return](earline-live-harbor-tail-readback.md)
 - [Earline · Ninth Flat, reciprocal HERE and B’s AT REST Files · Independent Return](earline-ninth-flat-b-at-rest-files.md)
 - [Earline · Incoming Correspondencing, differentiated Surfacing and reciprocal 180° · Independent Return](earline-incoming-correspondencing-half-twist.md)
+- [Earline · Approved shared Traversaling Seat Receiving Return](earline-approved-receiving.md)
 - [Earline · Shared Traversaling Seat · independent TEN/TWENTY and Groundward inspection](earline-shared-seat.md)
 - [Earline · Shared Traversaling Seat Receiving Return](earline-seat-receiving.md)
 - [Earline · Reciprocal Scissoring · Head, finite sweep and two TURNs](earline-reciprocal-scissoring.md)
