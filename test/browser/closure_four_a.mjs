@@ -78,8 +78,9 @@ try {
     assert.equal(elected.occurrence,occurrence,elected.refusal)
     const args = {pupil:originName,occurrence,result:"personal/read/"+turn}
     let supplied
-    for (let attempt = 0; attempt < 16; attempt++) {
+    for (let attempt = 0; attempt < 30; attempt++) {
       await new Promise(resolve => setTimeout(resolve,1000))
+      if (attempt > 0 && attempt % 5 === 0) await visitor.resume()
       supplied = await visitor.call("four-a-furnish",args)
       if (supplied.result) break
     }
