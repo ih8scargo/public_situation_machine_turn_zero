@@ -711,4 +711,4 @@ The inherited sampled SEAM reproduces the √2 interpolation. The transverse SEA
 
 ### Bill Green XXIV · Originating Return Line, directed Filing and RE-SOUNDING AT REST
 
-The result Regard returns toward the furnishing origin. The visiting Human’s material receiving, local PINNING and result custody retain their own scopes. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-originating-return-line-interim.md)
+The result Regard returns toward the furnishing origin. The visiting Human’s material receiving, local PINNING and result custody retain their own scopes. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-originating-return-line-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-originating-return-line.md) · [Signed plates](bill-xxii-janusite-atlas/reciprocal-workshop/originating-return-line.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-originating-return-line/return.json)
