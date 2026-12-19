@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 814" role="img" aria-labelledby="title desc">
+<title id="title">Bill Green XXIV bounded finite receiving</title>
+<desc id="desc">B plan, B elevation and reciprocal A plan show the finite offered section and SEVENTH, the backward extended hit and the exact closest rim pair.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto" fill="#9b5530"><path d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect width="1140" height="814" fill="#f9f8f3"/><g fill="#24343b" font-family="sans-serif">
+<text x="24" y="38" font-size="24" font-weight="700" fill="#24343b">BOUNDED AT REST CLOSURE · FIRST FINITE RECEIVING FAILURE</text>
+<text x="24" y="62" font-size="13" font-weight="400" fill="#24343b">Bill Green XXIV · same elected synthetic Hailing · proper reciprocal chart · detached controls retain their own scope</text>
+<rect x="24" y="79" width="539" height="318" rx="8" fill="#fff" stroke="#c7d2cf"/>
+<text x="39" y="107" font-size="15" font-weight="700" fill="#24343b">B PLAN · X′ / Y′</text>
+<polyline points="188.620,142.531 277.273,250.885 184.266,326.981 95.612,218.627 188.620,142.531" fill="none" stroke="#19705c" stroke-width="2" stroke-dasharray=""/>
+<polyline points="292.810,238.907 285.714,273.180 285.714,273.180 292.810,238.907 292.810,238.907" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray=""/>
+<polyline points="498.449,281.483 491.353,315.756 491.353,315.756 498.449,281.483 498.449,281.483" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="292.810,238.907 498.449,281.483" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="285.714,273.180 491.353,315.756" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<polyline points="285.714,273.180 491.353,315.756" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="292.810,238.907 498.449,281.483" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="249.592,265.702 285.714,273.180" fill="none" stroke="#65777c" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="249.592" cy="265.702" r="3.2" fill="#65777c"/>
+<polyline points="289.175,256.462 274.236,253.369" fill="none" stroke="#963942" stroke-width="3" stroke-dasharray=""/>
+<circle cx="289.175" cy="256.462" r="3.5" fill="#963942"/>
+<circle cx="274.236" cy="253.369" r="3.5" fill="#963942"/>
+<circle cx="99.000" cy="306.300" r="3.3" fill="#285675"/>
+<text x="112.0" y="320.3" font-size="10" font-weight="400" fill="#285675">Eye</text>
+<circle cx="99.000" cy="236.300" r="3.3" fill="#285675"/>
+<text x="111.0" y="228.3" font-size="10" font-weight="400" fill="#285675">Light</text>
+<circle cx="204.000" cy="271.300" r="3.3" fill="#285675"/>
+<text x="195.0" y="287.3" font-size="10" font-weight="400" fill="#285675">COB</text>
+<text x="147.5918949411745" y="251.70169990721183" font-size="10" font-weight="400" fill="#65777c">backward hit</text>
+<text x="43" y="370" font-size="11" font-weight="400" fill="#24343b">Geometric scale · 35 px/u · signed coordinates in the Return</text>
+<text x="43" y="386" font-size="11" font-weight="400" fill="#24343b">Rust · offered span  |  Green · receiving SEVENTH  |  Red · closest pair</text>
+<rect x="577" y="79" width="539" height="318" rx="8" fill="#fff" stroke="#c7d2cf"/>
+<text x="592" y="107" font-size="15" font-weight="700" fill="#24343b">B ELEVATION · X′ / UP (−Z′)</text>
+<polyline points="741.620,317.363 830.273,317.363 737.266,245.537 648.612,245.537 741.620,317.363" fill="none" stroke="#19705c" stroke-width="2" stroke-dasharray=""/>
+<polyline points="845.810,298.950 838.714,298.950 838.714,263.950 845.810,263.950 845.810,298.950" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray=""/>
+<polyline points="1051.449,298.950 1044.353,298.950 1044.353,263.950 1051.449,263.950 1051.449,298.950" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="845.810,298.950 1051.449,298.950" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="838.714,298.950 1044.353,298.950" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<polyline points="838.714,263.950 1044.353,263.950" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="845.810,263.950 1051.449,263.950" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="802.592,298.950 838.714,298.950" fill="none" stroke="#65777c" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="802.592" cy="298.950" r="3.2" fill="#65777c"/>
+<polyline points="842.175,298.950 827.236,315.018" fill="none" stroke="#963942" stroke-width="3" stroke-dasharray=""/>
+<circle cx="842.175" cy="298.950" r="3.5" fill="#963942"/>
+<circle cx="827.236" cy="315.018" r="3.5" fill="#963942"/>
+<text x="700.5918949411745" y="284.95" font-size="10" font-weight="400" fill="#65777c">backward hit</text>
+<text x="596" y="370" font-size="11" font-weight="400" fill="#24343b">Geometric scale · 35 px/u · signed coordinates in the Return</text>
+<text x="596" y="386" font-size="11" font-weight="400" fill="#24343b">Rust · offered span  |  Green · receiving SEVENTH  |  Red · closest pair</text>
+<rect x="24" y="412" width="539" height="318" rx="8" fill="#fff" stroke="#c7d2cf"/>
+<text x="39" y="440" font-size="15" font-weight="700" fill="#24343b">A PLAN · X / Z</text>
+<polyline points="188.620,486.731 277.273,595.085 184.266,671.181 95.612,562.827 188.620,486.731" fill="none" stroke="#19705c" stroke-width="2" stroke-dasharray=""/>
+<polyline points="292.810,583.107 285.714,617.380 285.714,617.380 292.810,583.107 292.810,583.107" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray=""/>
+<polyline points="498.449,625.683 491.353,659.956 491.353,659.956 498.449,625.683 498.449,625.683" fill="none" stroke="#9b5530" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="292.810,583.107 498.449,625.683" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="285.714,617.380 491.353,659.956" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<polyline points="285.714,617.380 491.353,659.956" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="292.810,583.107 498.449,625.683" fill="none" stroke="#9b5530" stroke-width="1.4" stroke-dasharray=""/>
+<polyline points="249.592,609.902 285.714,617.380" fill="none" stroke="#65777c" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="249.592" cy="609.902" r="3.2" fill="#65777c"/>
+<polyline points="289.175,600.662 274.236,597.569" fill="none" stroke="#963942" stroke-width="3" stroke-dasharray=""/>
+<circle cx="289.175" cy="600.662" r="3.5" fill="#963942"/>
+<circle cx="274.236" cy="597.569" r="3.5" fill="#963942"/>
+<text x="147.5918949411745" y="595.9016999072119" font-size="10" font-weight="400" fill="#65777c">backward hit</text>
+<text x="43" y="703" font-size="11" font-weight="400" fill="#24343b">Geometric scale · 35 px/u · signed coordinates in the Return</text>
+<text x="43" y="719" font-size="11" font-weight="400" fill="#24343b">Rust · offered span  |  Green · receiving SEVENTH  |  Red · closest pair</text>
+<rect x="577" y="412" width="539" height="318" rx="8" fill="#fff" stroke="#c7d2cf"/>
+<text x="592" y="440" font-size="15" font-weight="700" fill="#24343b">REGARDING · FIRST FAILING JOIN</text>
+<text x="592" y="468" font-size="15" font-weight="700" fill="#963942">Finite rim separation · .633054612344 u</text>
+<text x="592" y="496" font-size="12" font-weight="400" fill="#24343b">Nearest plane crossing · t = −.175658248 on edge 2</text>
+<text x="592" y="519" font-size="12" font-weight="400" fill="#24343b">J06 depth 1.946050513 falls before the offered [3,9] span.</text>
+<text x="592" y="544" font-size="12" font-weight="400" fill="#24343b">B connector · (+.426839357, −.088373617, −.459082138) u</text>
+<text x="592" y="565" font-size="12" font-weight="400" fill="#24343b">A connector · (+.426839357, +.459082138, −.088373617) u</text>
+<text x="592" y="598" font-size="12" font-weight="400" fill="#24343b">Arc WOBBLE, the B Tail half-turn and Screen PIVOTING</text>
+<text x="592" y="618" font-size="12" font-weight="400" fill="#24343b">retain separate axes, source phases and held mounting.</text>
+<text x="592" y="646" font-size="11" font-weight="400" fill="#24343b">Road/Gauge residual · .756992307381 u, distinct source</text>
+<text x="592" y="672" font-size="11" font-weight="400" fill="#24343b">Both accepted SEAM intervals empty · common forward Light false</text>
+<text x="592" y="698" font-size="11" font-weight="400" fill="#285675">Computational FOUR A Return qualified separately · zero occupancy</text>
+<text x="25" y="768" font-size="12" font-weight="700" fill="#24343b">Favorable PRETEND Pocketings OVER ACROSS · fixed COB · AT REST YELLOW</text>
+<text x="25" y="789" font-size="12" font-weight="400" fill="#24343b">Human Furnishing suspended · RE-SOUNDING remains PENDING UN-BUTTONING</text>
+</g></svg>
