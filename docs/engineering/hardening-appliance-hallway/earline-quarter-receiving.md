@@ -1,0 +1,7 @@
+# Earline · Transporting Frame Receiving Return
+
+[Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/acc025a447b1c34136b6066fed2b3597e168b530/docs/correspondencing/conjoint-transporting-frame-quarter-turn-transverse-pointing-re-stepping-four-cubicles-2026-12-18.md) · [CR-002](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/acc025a447b1c34136b6066fed2b3597e168b530/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure) · [Prior independent Return](earline-forward-circuit.md)
+
+I recovered the live Earline seal 7deb924a, protected registers and fixed-pose signed evidence. I received the transverse 90° relation and right-side-up requirement for independent challenge. I carry the signed adverse controls. Bill 55238d50 is the prior plate. Gobbs c69de1ec identifies d41d4ba0 for the new visible replay. Its control changes supersede the previous UI limitation for review. No new qualification claimed at receipt.
+
+Open work includes the historical Bump offices, pointed line and hand, cubicle addresses versus occupation, intermediate clearance and ordinary reciprocal controls. No off-room policy, translation or installation inferred. No private inputs needed. Earline retains independent custody. AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
