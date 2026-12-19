@@ -150,6 +150,221 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     assert {:error, :unauthorized_pathway} = operate(pupil.token, "regard", stale)
   end
 
+  test "FOUR A readback binds one authored condition, visitor election, PINNING and exact result" do
+    teacher = profile("four-a-origin")
+    pupil = profile("four-a-visitor")
+    other = profile("four-a-unrelated")
+    save_source(teacher.token, "Record the Garden Meter when it reaches six.")
+    visitor_cards = cards(pupil.token)
+
+    pin = prepare_four_a_operator(pupil.token)
+
+    request = %{
+      "pupil" => pupil.name,
+      "purpose" => "situation-pathway",
+      "condition" => %{"resource" => "garden-meter", "threshold" => 6}
+    }
+
+    assert {:ok, %{prepared: prepared}} = packet(teacher.token, "preview", request)
+    condition = prepared.condition
+    assert condition["threshold"] == 6
+
+    assert {:ok, %{invitation: token}} =
+             packet(teacher.token, "offer", Map.put(request, "prepared", prepared))
+
+    assert {:ok, %{hailing: %{condition: ^condition}}} = operate(pupil.token, "regard", token)
+    assert {:ok, %{received: received}} = operate(pupil.token, "receive", token)
+    assert received["condition"] == condition
+    occurrence = received["id"]
+    election = %{"occurrence" => occurrence, "steps" => 4}
+    assert {:error, :unauthorized_pathway} = packet(other.token, "four-a-elect", election)
+    assert {:ok, %{occurrence: ^occurrence}} = packet(pupil.token, "four-a-elect", election)
+    assert {:error, :unauthorized_pathway} = packet(pupil.token, "four-a-elect", election)
+    assert {:ok, %{receipts: []}} = packet(teacher.token, "read", %{})
+
+    now = DateTime.utc_now()
+
+    for turn <- 1..4,
+        do: assert(:ok = Grounding.run_due(DateTime.add(now, 4 + 2 * turn, :second)))
+
+    assert {:ok, result_state} = Grounding.read(pupil.token)
+    assert Enum.map(result_state["harbor"], & &1["value"]) == [7, 9]
+    last = List.last(result_state["harbor"])
+    assert last["fourA"]["occurrence"] == occurrence
+    assert last["fourA"]["pinning"] == Map.take(pin, ~w(id revision pittoning))
+    assert last["actualAcquisitionDelta"] == 0
+
+    furnish = %{"pupil" => teacher.name, "occurrence" => occurrence, "result" => last["id"]}
+
+    assert {:error, :unauthorized_pathway} =
+             packet(pupil.token, "four-a-furnish", %{furnish | "pupil" => other.name})
+
+    assert {:ok, %{result: result_id}} = packet(pupil.token, "four-a-furnish", furnish)
+    assert {:error, :unauthorized_pathway} = packet(pupil.token, "four-a-furnish", furnish)
+
+    assert {:error, :unauthorized_pathway} =
+             packet(other.token, "four-a-read", %{"id" => result_id})
+
+    assert {:ok, %{four_a: returned}} = packet(teacher.token, "four-a-read", %{"id" => result_id})
+    assert {:ok, %{four_a_results: [^returned]}} = packet(teacher.token, "read", %{})
+    older = guard(teacher.token)
+    command(teacher.token, "ground", %{"scope" => "personal"})
+
+    assert {:error, :unauthorized_pathway} =
+             Grounding.situation_pathway(teacher.token, "personal", older, "four-a-read", %{
+               "id" => result_id
+             })
+
+    assert {:ok, %{four_a: ^returned}} =
+             packet(teacher.token, "four-a-read", %{"id" => result_id})
+
+    assert returned["occurrence"] == occurrence
+    assert returned["conditionRevision"] == condition["revision"]
+    assert returned["result"]["value"] == 9
+    assert returned["result"]["turn"] == 4
+    refute Map.has_key?(returned, "pinning")
+    refute Map.has_key?(returned, "input")
+    assert {:ok, final_pupil} = Grounding.read(pupil.token)
+    assert final_pupil["cardMotor"] == visitor_cards
+    assert final_pupil["harbor"] == result_state["harbor"]
+    assert final_pupil["particularReference"] == pin
+
+    reverse_request = %{
+      "pupil" => teacher.name,
+      "purpose" => "situation-pathway",
+      "condition" => %{"resource" => "garden-meter", "threshold" => 7}
+    }
+
+    prepare_four_a_operator(teacher.token)
+    save_source(pupil.token, "Return the Garden Meter at threshold seven.")
+    reverse_offer = four_a_offer(pupil.token, reverse_request)
+
+    assert {:ok, %{revoked: true}} = operate(pupil.token, "revoke", reverse_offer)
+    assert {:error, :unauthorized_pathway} = operate(teacher.token, "receive", reverse_offer)
+
+    reverse_offer = four_a_offer(pupil.token, reverse_request)
+    assert {:ok, %{received: reverse}} = operate(teacher.token, "receive", reverse_offer)
+    refute reverse["id"] == occurrence
+    refute reverse["condition"]["revision"] == condition["revision"]
+
+    assert {:ok, _} =
+             packet(teacher.token, "four-a-elect", %{"occurrence" => reverse["id"], "steps" => 3})
+
+    for turn <- 1..3,
+        do: assert(:ok = Grounding.run_due(DateTime.add(now, 20 + 2 * turn, :second)))
+
+    assert {:ok, origin_local} = Grounding.read(teacher.token)
+    assert [%{"id" => same_address, "value" => 7}] = origin_local["harbor"]
+    assert same_address == hd(final_pupil["harbor"])["id"]
+
+    assert {:ok, %{result: return_id}} =
+             packet(teacher.token, "four-a-furnish", %{
+               "pupil" => pupil.name,
+               "occurrence" => reverse["id"],
+               "result" => same_address
+             })
+
+    assert {:ok, %{four_a: %{"result" => %{"value" => 7}, "occurrence" => reverse_occurrence}}} =
+             packet(pupil.token, "four-a-read", %{"id" => return_id})
+
+    assert reverse_occurrence == reverse["id"]
+    refute return_id == result_id
+
+    assert {:ok, %{four_a: ^returned}} =
+             packet(teacher.token, "four-a-read", %{"id" => result_id})
+
+    mismatched = put_in(request, ["condition", "resource"], "garden-bed-a")
+
+    assert {:ok, %{received: rejected}} =
+             operate(pupil.token, "receive", four_a_offer(teacher.token, mismatched))
+
+    assert {:error, :unauthorized_pathway} =
+             packet(pupil.token, "four-a-elect", %{"occurrence" => rejected["id"], "steps" => 1})
+
+    assert {:ok, %{received: pending}} =
+             operate(pupil.token, "receive", four_a_offer(teacher.token, request))
+
+    assert {:ok, _} =
+             packet(pupil.token, "four-a-elect", %{"occurrence" => pending["id"], "steps" => 1})
+
+    command(pupil.token, "navigate", %{"folder" => "garden"})
+    command(pupil.token, "navigate", %{"folder" => "plans"})
+
+    command(pupil.token, "appoint_pittoning", %{
+      "file" => "garden-log",
+      "bearing" => "OVER ACROSS"
+    })
+
+    assert :ok = Grounding.run_due(DateTime.add(now, 60, :second))
+    assert {:ok, after_pin_change} = Grounding.read(pupil.token)
+
+    assert [%{"decision" => "pinning-reappointed", "receipt" => nil}] =
+             after_pin_change["holding"]["trace"]
+
+    assert after_pin_change["harbor"] == final_pupil["harbor"]
+
+    assert {:ok, %{four_a: ^returned}} =
+             packet(teacher.token, "four-a-read", %{"id" => result_id})
+  end
+
+  defp four_a_offer(token, request) do
+    assert {:ok, %{prepared: preview}} = packet(token, "preview", request)
+
+    assert {:ok, %{invitation: invitation}} =
+             packet(token, "offer", Map.put(request, "prepared", preview))
+
+    invitation
+  end
+
+  defp prepare_four_a_operator(token) do
+    command(token, "ground", %{"scope" => "personal"})
+    command(token, "navigate", %{"folder" => "garden"})
+
+    pit =
+      command(token, "appoint_pittoning", %{
+        "file" => "garden-notes",
+        "bearing" => "XT TOWARD YT"
+      })["pittoning"]
+
+    pin =
+      command(token, "appoint_reference", %{
+        "pittoning" => pit["id"],
+        "u" => "0.18",
+        "v" => "-0.10",
+        "operativeFoot" => "right",
+        "lanterning" => "Little ROUNDING Footing /24"
+      })["particularReference"]
+
+    command(token, "navigate", %{"folder" => "plans"})
+
+    command(token, "appoint_fountain", %{
+      "resource" => "garden-meter",
+      "bearing" => "XT TOWARD YT"
+    })
+
+    command(token, "outgoing", %{"open" => true})
+    command(token, "navigate", %{"folder" => "garden"})
+    command(token, "navigate", %{"folder" => "personal"})
+
+    pin
+  end
+
+  defp packet(token, action, fields),
+    do: Grounding.situation_pathway(token, "personal", guard(token), action, fields)
+
+  defp command(token, action, fields) do
+    assert {:ok, before} = Grounding.read(token)
+
+    assert {:ok, after_command} =
+             Grounding.command(
+               token,
+               :ft,
+               Map.merge(fields, %{"expected" => before["revision"], "action" => action})
+             )
+
+    after_command
+  end
+
   defp standing(profile) do
     Repo.get!(Grounding.Standing, profile.owner)
   end
