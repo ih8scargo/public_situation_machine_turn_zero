@@ -1,0 +1,5 @@
+# Bill Green XXIV · Interim Return · bound FOUR A candidate
+
+The Human has elected a single-occurrence binding. The candidate carries an explicitly appointed condition on the existing addressed Pathway, then uses B’s authenticated election, own current signed reference and existing callable evaluator. B can explicitly furnish the exact retained result back to A’s originating Frame. A receives a bounded result readback. B retains its private Harbor, source File, PINNING and result writer. [Prior exact gap](bill-xxiv-four-a-result-readback.md) · [Originating Return Line PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8022c175c22c12e00042449b61087411eea612a2/docs/correspondencing/conjoint-originating-return-line-grounding-pinning-resounding-at-rest-2026-12-18.md)
+
+The candidate uses the existing Pathway, Standing lane, evaluator and ROOMING writer. Verification will cover B’s independent election, exact result identity, originating Frame, refusal and the unchanged material phase. Favorable PRETEND and the mounted material holds stand. **AT REST YELLOW. Human Furnishing suspended.**
