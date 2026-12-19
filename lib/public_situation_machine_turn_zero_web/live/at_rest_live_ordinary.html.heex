@@ -370,6 +370,18 @@
                 Optional Gallery WHAT-FOR · shown only to the invited profile
                 <input data-en-conditioning-gallery maxlength="120" autocomplete="off" />
               </label>
+              <label>
+                Optional FOUR A callable
+                <select data-en-conditioning-callable>
+                  <option value="">Authored String only</option>
+                  <option value="garden-meter">Garden Meter</option>
+                  <option value="work-check">Posted-entry comparison</option>
+                </select>
+              </label>
+              <label data-en-conditioning-threshold-field hidden>
+                Furnish a result at or above
+                <input data-en-conditioning-threshold type="number" min="-100" max="100" step="1" />
+              </label>
               <button type="button" data-docent="furnishing-conditioning-region">
                 Read the current shared region with this profile
               </button>
@@ -397,6 +409,8 @@
                   <dt>Receiving audience and scope</dt><dd data-en-conditioning-audience></dd>
                   <dt>Invitation and withdrawal</dt><dd data-en-conditioning-authority></dd>
                   <dt>Excluded from furnishing</dt><dd data-en-conditioning-excluded></dd>
+                  <dt data-en-conditioning-condition-label hidden>Authored FOUR A condition</dt>
+                  <dd data-en-conditioning-condition hidden></dd>
                 </dl>
                 <div data-en-conditioning-derivative hidden>
                   <p>Authored String included in the proposed Pathway</p>
@@ -634,8 +648,46 @@
                 ></textarea></label>
                 <button type="button" data-docent="furnishing-pathway-receive">Receive in my current ROOMING</button>
                 <button type="button" data-docent="furnishing-pathway-revoke">Withdraw my invitation</button>
-                <button type="button" data-docent="furnishing-pathway-read">Read received Pathways</button>
+                <p>
+                  FROM the originating HERE, BY WAY OF the authored Pathway, TOWARD your own HERE. Furnish the elected result back TOWARD the named origin.
+                </p>
+                <label>
+                  Pathway action in my ROOMING
+                  <select data-en-four-a-action>
+                    <option value="read">Read received Pathways and FOUR A</option>
+                    <option value="four-a-elect">Elect a received condition FROM my HERE</option>
+                    <option value="four-a-furnish">
+                      Furnish my retained result TOWARD the origin
+                    </option>
+                    <option value="four-a-read">Read a result addressed TOWARD my HERE</option>
+                    <option value="four-a-withdraw">
+                      Withdraw my result grant TOWARD the origin
+                    </option>
+                  </select>
+                </label>
+                <label data-en-four-a-choice-field hidden>
+                  Exact exercise, result or grant <select data-en-four-a-choice></select>
+                </label>
+                <label data-en-four-a-steps-field hidden>
+                  Local computation steps
+                  <input
+                    type="number"
+                    data-en-four-a-steps
+                    min="1"
+                    max="6"
+                    step="1"
+                    value="1"
+                    required
+                  />
+                </label>
+                <label data-en-four-a-origin-field hidden>
+                  Named originating profile
+                  <input data-en-four-a-origin autocomplete="off" maxlength="40" />
+                </label>
+                <button type="button" data-docent="furnishing-pathway-read" data-en-four-a-apply>Read received Pathways</button>
                 <p data-en-received role="status"></p>
+                <p data-en-four-a-status role="status"></p>
+                <output data-en-four-a-output></output>
               </details>
               <button type="button" data-docent="furnishing-return">Return from EN-Furnishing</button>
             </div>

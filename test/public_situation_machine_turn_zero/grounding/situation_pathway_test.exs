@@ -176,6 +176,20 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     assert {:ok, %{received: received}} = operate(pupil.token, "receive", token)
     assert received["condition"] == condition
     occurrence = received["id"]
+
+    assert {:ok,
+            %{
+              four_a_controls: %{
+                exercises: [%{id: ^occurrence, condition: ^condition}],
+                results: [],
+                grants: []
+              }
+            }} =
+             packet(pupil.token, "read", %{"four_a_controls" => true})
+
+    assert {:ok, %{four_a_controls: %{exercises: [], results: [], grants: []}}} =
+             packet(other.token, "read", %{"four_a_controls" => true})
+
     election = %{"occurrence" => occurrence, "steps" => 4}
     assert {:error, :unauthorized_pathway} = packet(other.token, "four-a-elect", election)
 
@@ -198,6 +212,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     assert {:ok, result_state} = Grounding.read(pupil.token)
     assert Enum.map(result_state["harbor"], & &1["value"]) == [7, 9]
     last = List.last(result_state["harbor"])
+
+    assert {:ok, %{four_a_controls: %{exercises: [], results: choices, grants: []}}} =
+             packet(pupil.token, "read", %{"four_a_controls" => true})
+
+    assert Enum.map(choices, & &1.result["value"]) == [7, 9]
+    assert Enum.all?(choices, &(Map.keys(&1) |> Enum.sort() == [:id, :occurrence, :result]))
     assert last["fourA"]["occurrence"] == occurrence
     assert last["fourA"]["pinning"] == Map.take(pin, ~w(id revision pittoning))
     assert last["actualAcquisitionDelta"] == 0
@@ -208,6 +228,16 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
              packet(pupil.token, "four-a-furnish", %{furnish | "pupil" => other.name})
 
     assert {:ok, %{result: result_id}} = packet(pupil.token, "four-a-furnish", furnish)
+
+    assert {:ok,
+            %{
+              four_a_controls: %{
+                results: [],
+                grants: [%{id: ^result_id, occurrence: ^occurrence}]
+              }
+            }} =
+             packet(pupil.token, "read", %{"four_a_controls" => true})
+
     assert {:error, :unauthorized_pathway} = packet(pupil.token, "four-a-furnish", furnish)
 
     assert {:error, :unauthorized_pathway} =

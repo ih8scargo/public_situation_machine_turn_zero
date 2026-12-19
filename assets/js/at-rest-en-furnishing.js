@@ -53,9 +53,10 @@ export class AtRestEnFurnishing {
     for (const name of ["reference", "face"]) {
       appliance.listen(this.element(`helmet-${name}`), "input", () => this.clearHelmet())
     }
-    for (const name of ["pupil", "invitation", "acquired", "paired"]) {
+    for (const name of ["pupil", "invitation", "acquired", "paired", "callable", "threshold"]) {
       appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
     }
+    appliance.listen(this.element("four-a-action"), "change", () => this.updateFourAChoice())
   }
 
   element(key) {
@@ -154,7 +155,7 @@ export class AtRestEnFurnishing {
       case "undertaking-cancel": return this.cancelUndertaking(true)
       case "pathway-receive": return this.pathway("receive")
       case "pathway-revoke": return this.pathway("revoke")
-      case "pathway-read": return this.pathway("read")
+      case "pathway-read": return this.readPathwayChoice()
       case "cartridge": return this.select("cartridge")
       case "origin":
         this.element("zero").value = "0"
@@ -806,6 +807,17 @@ export class AtRestEnFurnishing {
       packet.acquired = part("acquired").checked
       packet.paired = part("paired").checked
       packet.gallery = part("gallery").value
+      const callable = part("callable").value
+      if (callable) {
+        const threshold = part("threshold")
+        if (packet.acquired || !threshold.value || !threshold.checkValidity()) {
+          this.conditioningRequest = null
+          status.textContent = "Use a filed authored String and a whole threshold from −100 to 100 for FOUR A."
+          threshold.focus()
+          return
+        }
+        packet.condition = {resource: callable, threshold: threshold.valueAsNumber}
+      }
       if (packet.paired && !packet.acquired) {
         this.conditioningRequest = null
         status.textContent = "Select the acquired /02 String to include a shared region."
@@ -865,6 +877,11 @@ export class AtRestEnFurnishing {
       part("audience").textContent = `${reading.audience || "Your authenticated receiving ROOMING"} · ${reading.scope} · TURN ${reading.receiving.turn}`
       part("authority").textContent = `${reading.permission} ${reading.withdrawal}`
       part("excluded").textContent = reading.excluded.join(", ")
+      const condition = reading.condition
+      part("condition-label").hidden = part("condition").hidden = !condition
+      part("condition").textContent = condition
+        ? `${condition.resource} · value at or above ${condition.threshold} · revision ${condition.revision}`
+        : ""
       part("derivative").hidden = !reading.derivative
       part("string").textContent = reading.derivative?.text || ""
       part("result").textContent = JSON.stringify(reading, null, 2)
@@ -922,22 +939,105 @@ export class AtRestEnFurnishing {
       this.element("conditioning-pupil").value = ""
       this.element("conditioning-gallery").value = ""
       this.element("conditioning-invitation").value = ""
+      this.element("conditioning-callable").value = ""
+      this.element("conditioning-threshold").value = ""
     }
+    this.element("conditioning-threshold-field").hidden = !this.element("conditioning-callable").value
   }
 
-  pathway(action) {
+  readPathwayChoice() {
+    const part = key => this.element(`four-a-${key}`)
+    const action = part("action").value
+    if (action === "read") return this.pathway("read", {four_a_controls: true})
+
+    const choice = this.fourAChoices(action).find(item => item.id === part("choice").value)
+    if (!choice) {
+      part("status").textContent = "Read the current Pathways, then select the exact exercise, result or grant."
+      return part("choice").focus()
+    }
+    if (action === "four-a-read") return this.pathway(action, {id: choice.id})
+    if (action === "four-a-elect") {
+      if (!part("steps").reportValidity()) return
+      return this.pathway(action, {occurrence: choice.id, condition: choice.condition, steps: part("steps").valueAsNumber})
+    }
+
+    const pupil = part("origin").value.trim()
+    if (!pupil) {
+      part("status").textContent = "Name the originating profile TOWARD which you are acting."
+      return part("origin").focus()
+    }
+    const fields = {pupil, occurrence: choice.occurrence}
+    return this.pathway(action, action === "four-a-furnish" ? {...fields, result: choice.id} : {...fields, id: choice.id})
+  }
+
+  fourAChoices(action) {
+    const {exercises = [], results = [], grants = [], incoming = []} = this.fourA || {}
+    return {"four-a-elect": exercises, "four-a-furnish": results, "four-a-read": incoming, "four-a-withdraw": grants}[action] || []
+  }
+
+  updateFourAChoice() {
+    const part = key => this.element(`four-a-${key}`)
+    const action = part("action").value
+    const labels = {
+      read: "Read received Pathways",
+      "four-a-elect": "Elect this local computation",
+      "four-a-furnish": "Furnish this result TOWARD the origin",
+      "four-a-read": "Read this authorized result",
+      "four-a-withdraw": "Withdraw this result grant"
+    }
+    const label = item => {
+      if (item.condition) return `${item.file} · TERM ${item.term.slice(0, 12)} · ${item.condition.resource} ≥ ${item.condition.threshold}`
+      if (item.result && action !== "four-a-read") return `Step ${item.result.turn} · ${item.result.value} ${item.result.unit} · occurrence ${item.occurrence.slice(0, 12)}`
+      return `Occurrence ${item.occurrence.slice(0, 12)} · result ${item.id.slice(0, 12)}`
+    }
+    part("choice").replaceChildren(new Option("Select an exact record", ""),
+      ...this.fourAChoices(action).map(item => new Option(label(item), item.id)))
+    part("choice-field").hidden = action === "read"
+    part("steps-field").hidden = action !== "four-a-elect"
+    part("origin-field").hidden = !["four-a-furnish", "four-a-withdraw"].includes(action)
+    part("apply").textContent = labels[action]
+    part("output").textContent = ""
+  }
+
+  pathway(action, fields = {}) {
     const {source, reading} = this
     if (!reading || this.element("controls").hidden) return
     const invitation = this.element("invitation")
-    const packet = {source, action}
+    const packet = {source, action, ...fields}
     if (action === "receive" || action === "revoke") packet.invitation = invitation.value
     this.appliance.sendPreference("at-rest-situation-pathway", packet, reply => {
       if (reading !== this.reading) return
+      const fourStatus = this.element("four-a-status")
+      if (action.startsWith("four-a-")) {
+        const output = this.element("four-a-output")
+        output.textContent = ""
+        if (reply.refusal) {
+          fourStatus.textContent = action === "four-a-withdraw"
+            ? "Withdrawal refused. The grant remains unchanged. Retry with both Humans in the addressed ROOMINGs."
+            : reply.refusal
+          return
+        }
+        if (reply.four_a) {
+          const {result, term, conditionRevision, sourceRevision} = reply.four_a
+          output.textContent = `Result TOWARD my HERE · ${result.value} ${result.unit} · step ${result.turn} · TERM ${term} · condition ${conditionRevision} · File revision ${sourceRevision}`
+          fourStatus.textContent = "Exact authorized result read."
+        } else if (reply.occurrence) {
+          fourStatus.textContent = "Local computation elected. Read received Pathways again to select the retained result."
+        } else if (reply.result) {
+          fourStatus.textContent = "Result furnished TOWARD the named origin."
+        } else if (reply.withdrawn) {
+          fourStatus.textContent = "Result access withdrawn. The retained result remains in its originating custody."
+        }
+        return
+      }
       if (reply.refusal) return this.status(reply.refusal)
       if (reply.received) this.element("received").textContent =
         "Received in this ROOMING · " + receiptLabel(reply.received)
       if (reply.receipts) {
+        this.fourA = {...reply.four_a_controls, incoming: reply.four_a_results || []}
+        this.updateFourAChoice()
         this.element("received").textContent = reply.receipts.map(receiptLabel).join(" / ")
+        fourStatus.textContent = "Current Pathways and available FOUR A records read."
         return this.status(reply.receipts.length ? "Signed Pathways in this ROOMING." : "This ROOMING has no received Pathways.")
       }
       if (reply.revoked || reply.received) {
@@ -1023,6 +1123,12 @@ export class AtRestEnFurnishing {
     this.element("conditioning").open = false
     this.cancelUndertaking()
     this.request = this.reading = this.entering = this.placementReading = null
+    this.fourA = null
+    this.element("four-a-action").value = "read"
+    this.element("four-a-origin").value = ""
+    this.element("four-a-steps").value = "1"
+    this.element("four-a-status").textContent = ""
+    this.updateFourAChoice()
     this.stopCelestial()
     for (const mesh of this.drawn.values()) {
       this.appliance.scene.remove(mesh)

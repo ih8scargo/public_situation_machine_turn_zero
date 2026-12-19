@@ -1171,11 +1171,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  def situation_pathway(entrance, holding, expected, "read", _) do
+  def situation_pathway(entrance, holding, expected, "read", request) do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
          %Standing{} = row <- Repo.get(Standing, owner, log: false),
-         {:ok, _, _, _, saved, _} <- rooming_state(row, owner, holding),
+         {:ok, _, lane, frame, saved, _} <- rooming_state(row, owner, holding),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
       results =
         saved
@@ -1189,11 +1189,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
       readback = %{receipts: receipts}
 
-      {:ok,
-       if(results == [] or not is_list(expected),
-         do: readback,
-         else: Map.put(readback, :four_a_results, results)
-       )}
+      readback =
+        if results == [] or not is_list(expected),
+          do: readback,
+          else: Map.put(readback, :four_a_results, results)
+
+      if is_list(expected) and match?(%{"four_a_controls" => true}, request) do
+        {:ok, Map.put(readback, :four_a_controls, four_a_controls(lane, frame, saved, receipts))}
+      else
+        {:ok, readback}
+      end
     else
       _ -> {:error, :unauthorized_pathway}
     end
@@ -1352,6 +1357,36 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def situation_pathway(_, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp four_a_controls(lane, frame, saved, receipts) do
+    elected = Map.get(saved, "fourAElections", %{})
+    furnished = Map.get(saved, "fourAReturns", %{})
+    local_frame = frame["identity"]
+
+    exercises =
+      for %{"id" => id, "condition" => %{} = condition} = receipt <- receipts,
+          not Map.has_key?(elected, id) do
+        %{id: id, condition: condition, term: receipt["digest"], file: receipt["file"]["id"]}
+      end
+
+    results =
+      for %{
+            "id" => id,
+            "fourA" => %{"pupil" => ^local_frame, "occurrence" => occurrence} = binding
+          } =
+            result <- lane["harbor"],
+          not Map.has_key?(furnished, occurrence),
+          FourAReturn.current?(binding, lane) do
+        %{id: id, occurrence: occurrence, result: Map.take(result["output"], ~w(value unit turn))}
+      end
+
+    grants =
+      furnished
+      |> Enum.sort()
+      |> Enum.map(fn {occurrence, id} -> %{occurrence: occurrence, id: id} end)
+
+    %{exercises: exercises, results: results, grants: grants}
+  end
 
   defp act_on_pathway(
          "revoke",
