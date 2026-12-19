@@ -1,0 +1,1070 @@
+{
+  "held": {
+    "square": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "extent": 4
+    },
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "gauge": {
+      "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "office": "R35 / A04 \u00b7 FOUR return-inspection",
+      "section": [
+        [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        [
+          3,
+          1.63,
+          -3
+        ]
+      ],
+      "fixed": "THREE \u00b7 invariant Table; SIX \u00b7 Reliable Reference Arc",
+      "stock": {
+        "bounds": [
+          [
+            2.65,
+            1.1,
+            -3.4
+          ],
+          [
+            3.35,
+            1.75,
+            -3.34
+          ]
+        ],
+        "id": "cb:seat-back",
+        "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+      }
+    },
+    "hips": {
+      "left": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "right": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    },
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ]
+  },
+  "checkpoint": [
+    {
+      "sides": [
+        {
+          "lower": [
+            3,
+            1.18,
+            -3.09
+          ],
+          "pivot": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "plan": {
+            "head": {
+              "y": 106.60000000000008,
+              "x": 110.0
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110
+            },
+            "eye": {
+              "y": 91.29999999999995,
+              "x": 110.0
+            },
+            "ears": [
+              {
+                "y": 106.60000000000008,
+                "x": 135.15999999999994
+              },
+              {
+                "y": 106.60000000000008,
+                "x": 84.84000000000006
+              }
+            ],
+            "mouth": {
+              "y": 76.68000000000005,
+              "x": 110.0
+            },
+            "ray_tip": {
+              "y": 26.69999999999996,
+              "x": 110.0
+            }
+          },
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "eye": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "chart": "A",
+          "signed_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis": [
+            0,
+            1.0,
+            0.0
+          ],
+          "degrees": 0,
+          "incidence": {
+            "forward": true,
+            "point": [
+              3.0,
+              1.63,
+              -1.0295
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            3.0,
+            2.4,
+            -1.0295
+          ]
+        },
+        {
+          "lower": [
+            6.0,
+            2.1099999999999994,
+            -0.78
+          ],
+          "pivot": [
+            6.0,
+            2.0749999999999997,
+            -1.1
+          ],
+          "plan": {
+            "head": {
+              "y": 113.39999999999992,
+              "x": 110.0
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110.0
+            },
+            "eye": {
+              "y": 128.70000000000005,
+              "x": 110.0
+            },
+            "ears": [
+              {
+                "y": 113.39999999999992,
+                "x": 84.84000000000006
+              },
+              {
+                "y": 113.39999999999992,
+                "x": 135.15999999999994
+              }
+            ],
+            "mouth": {
+              "y": 143.31999999999994,
+              "x": 110.0
+            },
+            "ray_tip": {
+              "y": 193.30000000000004,
+              "x": 110.0
+            }
+          },
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "chart": "B",
+          "signed_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "degrees": 0,
+          "incidence": {
+            "forward": false,
+            "point": [
+              6.0,
+              3.9904999999999995,
+              -1.23
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            6.0,
+            3.9904999999999995,
+            -2.0
+          ]
+        }
+      ],
+      "forward_ray_angle": 180.0
+    },
+    {
+      "sides": [
+        {
+          "lower": [
+            3,
+            1.18,
+            -3.09
+          ],
+          "pivot": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "plan": {
+            "head": {
+              "y": 106.62908747132911,
+              "x": 110.44378905354824
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110
+            },
+            "eye": {
+              "y": 91.45998109230973,
+              "x": 112.44083979451501
+            },
+            "ears": [
+              {
+                "y": 109.91312646758567,
+                "x": 135.38854176571317
+              },
+              {
+                "y": 103.34504847507256,
+                "x": 85.49903634138317
+              }
+            ],
+            "mouth": {
+              "y": 76.9650572190246,
+              "x": 114.34913272477206
+            },
+            "ray_tip": {
+              "y": 27.412643047561588,
+              "x": 120.87283181193038
+            }
+          },
+          "direction": [
+            0.13052619222005157,
+            0.0,
+            0.9914448613738104
+          ],
+          "eye": [
+            3.007178940572103,
+            1.63,
+            -3.0004705326244405
+          ],
+          "chart": "A",
+          "signed_direction": [
+            0.13052619222005157,
+            0.0,
+            0.9914448613738105
+          ],
+          "axis": [
+            0,
+            1.0,
+            0.0
+          ],
+          "degrees": 7.5,
+          "incidence": {
+            "forward": true,
+            "point": [
+              3.2666621338632704,
+              1.63,
+              -1.0295
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            3.0,
+            2.4,
+            -1.0295
+          ]
+        },
+        {
+          "lower": [
+            6.0,
+            2.1099999999999994,
+            -0.78
+          ],
+          "pivot": [
+            6.0,
+            2.0749999999999997,
+            -1.1
+          ],
+          "plan": {
+            "head": {
+              "y": 113.39999999999992,
+              "x": 110.0
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110.0
+            },
+            "eye": {
+              "y": 128.70000000000005,
+              "x": 110.0
+            },
+            "ears": [
+              {
+                "y": 113.39999999999992,
+                "x": 84.84000000000006
+              },
+              {
+                "y": 113.39999999999992,
+                "x": 135.15999999999994
+              }
+            ],
+            "mouth": {
+              "y": 143.31999999999994,
+              "x": 110.0
+            },
+            "ray_tip": {
+              "y": 193.30000000000004,
+              "x": 110.0
+            }
+          },
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "chart": "B",
+          "signed_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "degrees": 0,
+          "incidence": {
+            "forward": false,
+            "point": [
+              6.0,
+              3.9904999999999995,
+              -1.23
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            6.0,
+            3.9904999999999995,
+            -2.0
+          ]
+        }
+      ],
+      "forward_ray_angle": 172.5
+    },
+    {
+      "sides": [
+        {
+          "lower": [
+            3,
+            1.18,
+            -3.09
+          ],
+          "pivot": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "plan": {
+            "head": {
+              "y": 106.62908747132911,
+              "x": 110.44378905354824
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110
+            },
+            "eye": {
+              "y": 91.45998109230973,
+              "x": 112.44083979451501
+            },
+            "ears": [
+              {
+                "y": 109.91312646758567,
+                "x": 135.38854176571317
+              },
+              {
+                "y": 103.34504847507256,
+                "x": 85.49903634138317
+              }
+            ],
+            "mouth": {
+              "y": 76.9650572190246,
+              "x": 114.34913272477206
+            },
+            "ray_tip": {
+              "y": 27.412643047561588,
+              "x": 120.87283181193038
+            }
+          },
+          "direction": [
+            0.13052619222005157,
+            0.0,
+            0.9914448613738104
+          ],
+          "eye": [
+            3.007178940572103,
+            1.63,
+            -3.0004705326244405
+          ],
+          "chart": "A",
+          "signed_direction": [
+            0.13052619222005157,
+            0.0,
+            0.9914448613738105
+          ],
+          "axis": [
+            0,
+            1.0,
+            0.0
+          ],
+          "degrees": 7.5,
+          "incidence": {
+            "forward": true,
+            "point": [
+              3.2666621338632704,
+              1.63,
+              -1.0295
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            3.0,
+            2.4,
+            -1.0295
+          ]
+        },
+        {
+          "lower": [
+            6.0,
+            2.1099999999999994,
+            -0.78
+          ],
+          "pivot": [
+            6.0,
+            2.0749999999999997,
+            -1.1
+          ],
+          "plan": {
+            "head": {
+              "y": 113.37091252867089,
+              "x": 110.44378905354824
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110.0
+            },
+            "eye": {
+              "y": 128.54001890769027,
+              "x": 112.44083979451501
+            },
+            "ears": [
+              {
+                "y": 116.65495152492744,
+                "x": 85.49903634138317
+              },
+              {
+                "y": 110.08687353241433,
+                "x": 135.38854176571317
+              }
+            ],
+            "mouth": {
+              "y": 143.0349427809754,
+              "x": 114.34913272477206
+            },
+            "ray_tip": {
+              "y": 192.58735695243843,
+              "x": 120.87283181193038
+            }
+          },
+          "direction": [
+            0.13052619222005157,
+            0.0,
+            -0.9914448613738104
+          ],
+          "eye": [
+            6.007178940572103,
+            2.02047053262444,
+            -1.23
+          ],
+          "chart": "B",
+          "signed_direction": [
+            0.13052619222005113,
+            -0.9914448613738105,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "degrees": -7.5,
+          "incidence": {
+            "forward": false,
+            "point": [
+              5.747819640871343,
+              3.9904999999999995,
+              -1.23
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            6.0,
+            3.9904999999999995,
+            -2.0
+          ]
+        }
+      ],
+      "forward_ray_angle": 165.00000000000003
+    },
+    {
+      "sides": [
+        {
+          "lower": [
+            3,
+            1.18,
+            -3.09
+          ],
+          "pivot": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "plan": {
+            "head": {
+              "y": 106.71585219061731,
+              "x": 110.8799847533485
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110
+            },
+            "eye": {
+              "y": 91.93718704839443,
+              "x": 114.83991614341717
+            },
+            "ears": [
+              {
+                "y": 113.22773936539663,
+                "x": 135.18267854278153
+              },
+              {
+                "y": 100.20396501583784,
+                "x": 86.57729096391562
+              }
+            ],
+            "mouth": {
+              "y": 77.81535146804829,
+              "x": 118.623850582816
+            },
+            "ray_tip": {
+              "y": 29.53837867012058,
+              "x": 131.55962645703994
+            }
+          },
+          "direction": [
+            0.25881904510252074,
+            0.0,
+            0.9659258262890683
+          ],
+          "eye": [
+            3.0142350474806388,
+            1.63,
+            -3.0018740795541015
+          ],
+          "chart": "A",
+          "signed_direction": [
+            0.25881904510252074,
+            0.0,
+            0.9659258262890682
+          ],
+          "axis": [
+            0,
+            1.0,
+            0.0
+          ],
+          "degrees": 15.0,
+          "incidence": {
+            "forward": true,
+            "point": [
+              3.542731089269239,
+              1.63,
+              -1.0295
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            3.0,
+            2.4,
+            -1.0295
+          ]
+        },
+        {
+          "lower": [
+            6.0,
+            2.1099999999999994,
+            -0.78
+          ],
+          "pivot": [
+            6.0,
+            2.0749999999999997,
+            -1.1
+          ],
+          "plan": {
+            "head": {
+              "y": 113.37091252867089,
+              "x": 110.44378905354824
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110.0
+            },
+            "eye": {
+              "y": 128.54001890769027,
+              "x": 112.44083979451501
+            },
+            "ears": [
+              {
+                "y": 116.65495152492744,
+                "x": 85.49903634138317
+              },
+              {
+                "y": 110.08687353241433,
+                "x": 135.38854176571317
+              }
+            ],
+            "mouth": {
+              "y": 143.0349427809754,
+              "x": 114.34913272477206
+            },
+            "ray_tip": {
+              "y": 192.58735695243843,
+              "x": 120.87283181193038
+            }
+          },
+          "direction": [
+            0.13052619222005157,
+            0.0,
+            -0.9914448613738104
+          ],
+          "eye": [
+            6.007178940572103,
+            2.02047053262444,
+            -1.23
+          ],
+          "chart": "B",
+          "signed_direction": [
+            0.13052619222005113,
+            -0.9914448613738105,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "degrees": -7.5,
+          "incidence": {
+            "forward": false,
+            "point": [
+              5.747819640871343,
+              3.9904999999999995,
+              -1.23
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            6.0,
+            3.9904999999999995,
+            -2.0
+          ]
+        }
+      ],
+      "forward_ray_angle": 157.5
+    },
+    {
+      "sides": [
+        {
+          "lower": [
+            3,
+            1.18,
+            -3.09
+          ],
+          "pivot": [
+            3,
+            1.5,
+            -3.055
+          ],
+          "plan": {
+            "head": {
+              "y": 106.60000000000008,
+              "x": 110.0
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110
+            },
+            "eye": {
+              "y": 91.29999999999995,
+              "x": 110.0
+            },
+            "ears": [
+              {
+                "y": 106.60000000000008,
+                "x": 135.15999999999994
+              },
+              {
+                "y": 106.60000000000008,
+                "x": 84.84000000000006
+              }
+            ],
+            "mouth": {
+              "y": 76.68000000000005,
+              "x": 110.0
+            },
+            "ray_tip": {
+              "y": 26.69999999999996,
+              "x": 110.0
+            }
+          },
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "eye": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "chart": "A",
+          "signed_direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "axis": [
+            0,
+            1.0,
+            0.0
+          ],
+          "degrees": 0,
+          "incidence": {
+            "forward": true,
+            "point": [
+              3.0,
+              1.63,
+              -1.0295
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            3.0,
+            2.4,
+            -1.0295
+          ]
+        },
+        {
+          "lower": [
+            6.0,
+            2.1099999999999994,
+            -0.78
+          ],
+          "pivot": [
+            6.0,
+            2.0749999999999997,
+            -1.1
+          ],
+          "plan": {
+            "head": {
+              "y": 113.39999999999992,
+              "x": 110.0
+            },
+            "pivot": {
+              "y": 110.0,
+              "x": 110.0
+            },
+            "eye": {
+              "y": 128.70000000000005,
+              "x": 110.0
+            },
+            "ears": [
+              {
+                "y": 113.39999999999992,
+                "x": 84.84000000000006
+              },
+              {
+                "y": 113.39999999999992,
+                "x": 135.15999999999994
+              }
+            ],
+            "mouth": {
+              "y": 143.31999999999994,
+              "x": 110.0
+            },
+            "ray_tip": {
+              "y": 193.30000000000004,
+              "x": 110.0
+            }
+          },
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "chart": "B",
+          "signed_direction": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "degrees": 0,
+          "incidence": {
+            "forward": false,
+            "point": [
+              6.0,
+              3.9904999999999995,
+              -1.23
+            ],
+            "inside": false
+          },
+          "glass_origin": [
+            6.0,
+            3.9904999999999995,
+            -2.0
+          ]
+        }
+      ],
+      "forward_ray_angle": 180.0
+    }
+  ],
+  "optical": {
+    "light": {
+      "from": [
+        3,
+        3.63,
+        -1
+      ],
+      "toward": [
+        2.91,
+        3.5545584412271576,
+        -0.7454415587728429
+      ]
+    },
+    "glass": {
+      "center": [
+        3.0,
+        2.4,
+        -1.0295
+      ],
+      "corners": [
+        [
+          2.2,
+          1.75,
+          -1.0295
+        ],
+        [
+          3.8,
+          1.75,
+          -1.0295
+        ],
+        [
+          3.8,
+          3.05,
+          -1.0295
+        ],
+        [
+          2.2,
+          3.05,
+          -1.0295
+        ]
+      ]
+    },
+    "pretend_relay": {
+      "id": "apparatus:pretend-projection",
+      "name": "Pretend Projectioning Thing",
+      "status": "source_office_registered_current_mount_yellow",
+      "source": "SnailWeaveGeometry.model/6 / projection_relay",
+      "office": "DOWN UNDER relay, bellows and receiver",
+      "toybox_transform": null
+    }
+  },
+  "maximum_signed_direction_inverse_residual": 4.577566798522237e-16,
+  "local_refusals": [
+    "past_trial_bound",
+    "stale_revision",
+    "unknown_side",
+    "nonneutral_support"
+  ],
+  "return_exact": true,
+  "source_retained": true,
+  "acquisition_delta": 0,
+  "authority": "870109c7a11cb77983841f30e145138a6a8a5f2c",
+  "executable": "bfbf11bbf357b82dbb6f71b1ad2d438adad0d769",
+  "rollback": "c85cd43b",
+  "precedingQuarry": "93c99d0f6954a94d0894786785e5a1dde0eaf85c",
+  "browser": {
+    "route": "/experiments/architecture",
+    "pointerAndKeyboard": true,
+    "independentHeads": true,
+    "returnExact": true,
+    "sourceAndStandingRetained": true,
+    "acquisitionDelta": 0,
+    "mobileWidth": 390,
+    "pageErrors": []
+  },
+  "arcs": {
+    "reference": {
+      "source": "motor-witness.json \u00b7 glass-reference",
+      "developed": 1.0193782594274308
+    },
+    "particular": {
+      "source": "motor-witness.json \u00b7 glass-particular",
+      "developed": 1.0254795281634137
+    },
+    "reStepHalves": {
+      "re_step_here": 0.5,
+      "re_step_over_across": 0.5
+    },
+    "reservation": {
+      "here": 0.01,
+      "over_across": 0.01
+    },
+    "chartInverseMax": 2.220446049250313e-16,
+    "officeBinding": null,
+    "disposition": "finite_tip_and_fold_unqualified"
+  },
+  "earline": {
+    "seal": "9f1d4beaaf0e5bd6587fa25894820bac57fe606e",
+    "comment": 7859404572,
+    "focusPassed": 34,
+    "anglePairs": 25,
+    "browser": [
+      "pointer",
+      "keyboard",
+      "B-first touch"
+    ],
+    "minDirectionalSeparation": 150,
+    "maxDirectionalSeparation": 180,
+    "counterrotatedCenterFirstGroundContactDegrees": 86.451081,
+    "counterrotatedFourEndpointMinimumY": -0.1
+  },
+  "firstMissingMountedOperand": "Signed B-owned joint with a supported center path, appointed attachment to the carried Frame and upright RE-STEPPING relation.",
+  "glassRay": "The existing Glass center and tested archived Eye-origin ray retain their own offices. Actual signed owner-local Glass-centered ray and finite common Light require operative registration.",
+  "outsideFloor": "FOR PRETENDING",
+  "tests": {
+    "full": {
+      "command": "mix precommit --timeout 120000",
+      "tests": 706,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 869119,
+      "durationSeconds": 280.6
+    },
+    "reportedNodePassesAcrossInvocations": 102,
+    "focused": {
+      "tests": 22,
+      "failures": 0,
+      "seed": 130736
+    },
+    "quarry": {
+      "tests": 1,
+      "failures": 0,
+      "seed": 712543
+    }
+  },
+  "archivedBodyBlob": "e9e8e9e24aa0cda27cd2ef91c0837f94087c4a24"
+}
