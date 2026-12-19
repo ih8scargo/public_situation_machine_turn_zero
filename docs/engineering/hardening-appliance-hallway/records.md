@@ -766,3 +766,7 @@ Receives native Groundward Filing, each owner’s PINNING and computation, direc
 ### Gobbs · Originating Return Line · Final Return
 
 Directed Folder File FROM and File File TOWARD, independent Groundward PITTONING/Pointing, owner-local Harbor results 5/7 and 7/9 and exact ordinary reciprocal Regarding are qualified. Same-occurrence result readback at FOUR A, material mounting and RE-SOUNDING remain held. Native executable `7d4fea3667892860f54c802d18dea7133b83a4c1`; 48 focused ExUnit and fresh ordinary first and resumed witness. [Final Return](gobbs-originating-return-line-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-originating-return-line-final/return.json)
+
+### Gobbs · Signed FOUR A · Interim Receiving Return
+
+The direct continuation takes up the same authored exercise, visitor election and PINNING, exact result and authorized readback toward the originating Human. Native executable `7d4fea3667892860f54c802d18dea7133b83a4c1`. [Interim Receiving Return](gobbs-signed-four-a-interim/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-signed-four-a-interim/return.json)
