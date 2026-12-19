@@ -1,0 +1,7 @@
+# Bill Green XXIV · Interim Receiving Return
+
+The Human’s approval seats the existing shared, owner-local Traversaling Seat under M17 Stewardly Co-Occupancyingship. The COB remains the CH Machine Piece and the Human occupies the Perch in ordinary NINTH embodied PRETEND. The approval carries the received twenty Motor Card facings forward and assigns the operative SEAM qualification across A–E. The common Forward Light, material receiving and UN-BUTTONING each still require their own evidence. [Exact approval](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ac218cfef41ada75d329c795e3e79c47adce151/docs/correspondencing/conjoint-approved-shared-traversaling-seat-operative-seam-at-rest-2026-12-18.md)
+
+The inherited upright translating FOUR envelope crosses the Seat-back, fixed axle and floor coupons before reaching Ground. Its endpoint extends .10 u Groundward. Qualification starts with the actual facing or cut and the fixed support it would have to clear. The independently read [3,9] stock and B’s elected SEVENTH also retain a .241178470 u signed X′ separation across the tested X-axis motion. [Twenty-facing baseline](bill-xxiv-shared-seat-motor-cards.md)
+
+The exact Gobbs material source is now checked out for focused readback. The final Return will bind the coarse contact sequence to the fine signed geometry, trace Center and UP to FROM / THROUGH / TOWARD, and read the Road, OAG, Gauge, and common-receiver requirements against the exact Earline and Gobbs findings.

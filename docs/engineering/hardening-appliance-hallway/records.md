@@ -744,3 +744,7 @@ The Atlas shows the source-bound CH Head and one folded WHOLE in both charts. Th
 ### Bill Green XXIV · Shared Traversaling Seat, BE-holding and Motor Cards
 
 All twenty inherited Motor Card facings preserve the signed source and current Card Return. The shared Seat supplies an owner-local datum, and the upright envelope identifies contacts before Ground. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-shared-seat-motor-cards-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-shared-seat-motor-cards.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/shared-seat-motor-cards.svg) · [Finite witness](bill-xxii-janusite-atlas/reciprocal-workshop/shared-seat-motor-cards-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-shared-seat-motor-cards/return.json)
+
+### Bill Green XXIV · Approved shared Seat and operative SEAM
+
+The owner-local Seat approval carries the twenty facings forward into signed A–E qualification. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-approved-seat-operative-seam-interim.md)
