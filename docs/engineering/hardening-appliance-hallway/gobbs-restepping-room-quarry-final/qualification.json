@@ -1,0 +1,111 @@
+{
+  "standing": {
+    "scope": "personal",
+    "origin": "Quarry A",
+    "receiver": "Quarry B",
+    "successor": {
+      "file": "garden-notes",
+      "term": "c19d812fff63d4ec20214960d9c8aad3c134437d0bfa6a99e891beb612a0f4cf",
+      "fileRevision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "conditionRevision": "1db5e6e0e5d7d35f228088c393800c59b4e800acf3cefbe1e90c5659ddde0bf5"
+    },
+    "appointment": "Regard the appointed Quarry TURN and elected evidence",
+    "materialTurn": 0,
+    "predecessor": {
+      "file": "garden-notes",
+      "term": "8e74132cc033c0632e584af458e29a13efee442f4647119b4cd088eb27965906",
+      "fileRevision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "conditionRevision": "9eb5df6994d6b5ad85fcba5004e26f513eb24719a567389b6c72d550f7c984d6"
+    },
+    "predecessorReceiptRetained": true,
+    "authorizedReturnLaterWithdrawn": true
+  },
+  "electedDetail": {
+    "regard": {
+      "callFrom": "2026-12-19T02:01:50.623072Z",
+      "responseBy": "2026-12-19T02:01:50.626203Z"
+    },
+    "returned": {
+      "turn": 4,
+      "unit": "marks",
+      "value": 9
+    },
+    "observationClock": "Fixture wall-clock brackets around native calls, UTC",
+    "acceptedReceipt": {
+      "callFrom": "2026-12-19T02:01:50.627347Z",
+      "responseBy": "2026-12-19T02:01:50.638547Z"
+    },
+    "refusedElection": {
+      "callFrom": "2026-12-19T02:01:50.707864Z",
+      "responseBy": "2026-12-19T02:01:50.710390Z"
+    },
+    "electedComputation": {
+      "callFrom": "2026-12-19T02:01:50.710395Z",
+      "responseBy": "2026-12-19T02:01:50.718805Z"
+    },
+    "directedFurnishing": {
+      "callFrom": "2026-12-19T02:01:50.746083Z",
+      "responseBy": "2026-12-19T02:01:50.757216Z"
+    },
+    "authorizedReadback": {
+      "callFrom": "2026-12-19T02:01:50.762739Z",
+      "responseBy": "2026-12-19T02:01:50.767171Z"
+    },
+    "publicationTime": null,
+    "humanClick": null,
+    "hostedToolExecutionTime": null,
+    "materialAcquisitionDelta": 0
+  },
+  "authority": "62a94e9a206e375ed1cd59e5c4501d1b65fdf041",
+  "executable": "d41d4ba03d94afc535087242956474f4ccfcc17a",
+  "tests": {
+    "quarry": {
+      "tests": 1,
+      "failures": 0
+    },
+    "inherited": {
+      "tests": 10,
+      "failures": 0
+    },
+    "previousFull": {
+      "tests": 705,
+      "failures": 0,
+      "skips": 1
+    }
+  },
+  "publicQuarry": {
+    "furnishing": "acc025a447b1c34136b6066fed2b3597e168b530",
+    "source": "GitHub issue comment REST created_at",
+    "appointedOfficeReturns": [
+      {
+        "office": "Bill Green XXIV",
+        "issue": 36,
+        "id": 7858493928,
+        "publishedAt": "2026-12-19T01:35:17Z"
+      },
+      {
+        "office": "Gobbs",
+        "issue": 35,
+        "id": 7858500266,
+        "publishedAt": "2026-12-19T01:35:42Z"
+      },
+      {
+        "office": "Earline",
+        "issue": 37,
+        "id": 7858511563,
+        "publishedAt": "2026-12-19T01:36:27Z"
+      }
+    ],
+    "gobbsToEarlinePublicationSeconds": 45,
+    "actualReadbackTime": null,
+    "hostedToolEffect": null
+  },
+  "independent": {
+    "earlineSeal": "de1d84dd03505500ba72b8bbf4b846986c47090e",
+    "earlineComment": 7858914104,
+    "earlineFocusedPassed": 10,
+    "billReceiving": 7858893095
+  },
+  "firstMissingRelation": "One appointed read-only event source with its exact source revision and authority bound to the elected owner-local Holding and TURN.",
+  "outsideFloor": "FOR PRETENDING"
+}
