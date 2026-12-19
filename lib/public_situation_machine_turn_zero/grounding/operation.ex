@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   alias PublicSituationMachineTurnZero.Architecture.FifteenthContraption
 
   alias PublicSituationMachineTurnZero.Grounding.{
+    FourAReturn,
     Program,
     Resources,
     SeventeenthReference,
@@ -64,6 +65,18 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
   def advance(%{"scope" => scope} = data, command, now) do
     with {:ok, lane} <- change(data["lanes"][scope], scope, command, now) do
       {:ok, put_in(data, ["lanes", scope], lane)}
+    end
+  end
+
+  def elect_four_a(%{"scope" => scope} = data, binding, steps, now) do
+    command = %{
+      "action" => "hold",
+      "steps" => steps,
+      "threshold" => binding["condition"]["threshold"]
+    }
+
+    with {:ok, next} <- advance(data, command, now) do
+      {:ok, put_in(next, ["lanes", scope, "holding", "fourA"], binding)}
     end
   end
 
@@ -316,13 +329,24 @@ defmodule PublicSituationMachineTurnZero.Grounding.Operation do
     {%{"turn" => holding["step"], "decision" => "source-reappointed", "receipt" => nil}, lane}
   end
 
-  defp adjudicate(lane, holding) do
+  defp adjudicate(lane, %{"fourA" => binding} = holding) do
+    if FourAReturn.current?(binding, lane) do
+      evaluate(lane, holding, binding)
+    else
+      {%{"turn" => holding["step"], "decision" => "pinning-reappointed", "receipt" => nil}, lane}
+    end
+  end
+
+  defp adjudicate(lane, holding), do: evaluate(lane, holding, nil)
+
+  defp evaluate(lane, holding, binding) do
     from = holding["fountain"]
     step = holding["step"]
 
     case Resources.read(from["resource"], step) do
       {:ok, result} ->
         decision = decision(result["value"], holding["threshold"], lane["lockings"])
+        result = if binding, do: Map.put(result, "fourA", binding), else: result
         {record, next} = receipt(lane, from, result, decision)
         trail = %{"turn" => step, "decision" => decision, "receipt" => record}
         {trail, if(decision == "furnished", do: harbor(next, record), else: next)}

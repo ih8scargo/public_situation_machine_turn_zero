@@ -30,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     Cabinet,
     Continuity,
     DevelopedCourse,
+    FourAReturn,
     Operation,
     Pocketing,
     Resources,
@@ -980,12 +981,15 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              pupil_frame,
              Map.get(request, "paired", false)
            ),
-         true <- AtRestStorybooking.addressed?(draft, pupil_frame) do
+         true <- AtRestStorybooking.addressed?(draft, pupil_frame),
+         {:ok, condition} <- FourAReturn.condition(request["condition"], draft),
+         true <- is_nil(condition) or not is_nil(expected) do
       gallery = gallery_what_for(request["gallery"])
 
       {:ok,
        %{
-         prepared: prepared_pathway(origin, receiver, frame, pupil_frame, draft, gallery),
+         prepared:
+           prepared_pathway(origin, receiver, frame, pupil_frame, draft, gallery, condition),
          conditioning:
            pathway_conditioning(draft, frame, pupil_frame)
            |> Map.merge(%{
@@ -994,6 +998,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              derivative: pathway_receipt(draft, frame, pupil_frame),
              gallery: gallery
            })
+           |> with_pathway_condition(condition)
        }}
     else
       _ -> {:error, :unauthorized_pathway}
@@ -1036,9 +1041,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                  pupil_frame,
                  prepared[:derivative]["paired"] == true
                ),
+             {:ok, condition} <- FourAReturn.condition(prepared[:condition], draft),
+             true <- is_nil(condition) or not is_nil(expected),
              gallery = prepared[:gallery],
              true <-
-               prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft, gallery) do
+               prepared ==
+                 prepared_pathway(teacher, pupil, frame, pupil_frame, draft, gallery, condition) do
           grant = %{
             "teacher" => owner,
             "recipient" => recipient,
@@ -1051,6 +1059,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           }
 
           grant = if gallery, do: Map.put(grant, "gallery", gallery), else: grant
+          grant = if condition, do: Map.put(grant, "condition", condition), else: grant
 
           next =
             Map.update(
@@ -1168,11 +1177,126 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          %Standing{} = row <- Repo.get(Standing, owner, log: false),
          {:ok, _, _, _, saved, _} <- rooming_state(row, owner, holding),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
+      results = saved |> Map.get("fourAResults", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
+
+      receipts =
+        saved |> Map.get("pathwayReceipts", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
+
+      readback = %{receipts: receipts}
+
       {:ok,
-       %{
-         receipts:
-           saved |> Map.get("pathwayReceipts", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
-       }}
+       if(results == [] or not is_list(expected),
+         do: readback,
+         else: Map.put(readback, :four_a_results, results)
+       )}
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(
+        entrance,
+        holding,
+        expected,
+        "four-a-elect",
+        %{"occurrence" => occurrence, "steps" => steps}
+      )
+      when is_list(expected) and is_binary(occurrence) and byte_size(occurrence) == 64 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance) do
+      Repo.transaction(fn ->
+        with %Standing{} = row <- locked(owner),
+             %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+             true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+             {:ok, scope, lane, frame, saved, _} <- rooming_state(row, owner, holding),
+             %{} = receipt <- get_in(saved, ["pathwayReceipts", occurrence]),
+             nil <- get_in(saved, ["fourAElections", occurrence]),
+             {:ok, binding} <- FourAReturn.election(receipt, frame, lane, row.revision + 1),
+             now = DateTime.utc_now(),
+             {:ok, next} <- Operation.elect_four_a(row.standing, binding, steps, now) do
+          saved =
+            Map.update(
+              saved,
+              "fourAElections",
+              %{occurrence => true},
+              &Map.put(&1, occurrence, true)
+            )
+
+          next = put_in(next, ["lanes", scope, "roomingFashion", frame["identity"]], saved)
+          save(row, owner, next, row.revision + 1, now)
+          %{occurrence: occurrence}
+        else
+          _ -> Repo.rollback(:unauthorized_pathway)
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(
+        entrance,
+        holding,
+        expected,
+        "four-a-furnish",
+        %{"pupil" => name, "occurrence" => occurrence, "result" => result_id}
+      )
+      when is_list(expected) and is_binary(name) and byte_size(name) <= 40 and
+             is_binary(occurrence) and byte_size(occurrence) == 64 and is_binary(result_id) do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %CoStewardingProfile{owner_id: author} <- pathway_recipient(name, owner) do
+      with_pathway_rows(owner, author, fn visitor, origin ->
+        with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+             true <-
+               resource_standing?(
+                 Operation.readback(visitor.standing, visitor.revision),
+                 expected
+               ),
+             {:ok, scope, lane, frame, saved, _} <- rooming_state(visitor, owner, holding),
+             nil <- get_in(saved, ["fourAReturns", occurrence]),
+             {:ok, origin_scope, origin_lane, origin_frame, origin_saved, _} <-
+               current_pathway_room(origin, author),
+             %{"id" => ^result_id, "fourA" => %{"occurrence" => ^occurrence} = binding} = record <-
+               Enum.find(lane["harbor"], &(&1["id"] == result_id)),
+             true <-
+               binding["pupil"] == frame["identity"] and
+                 binding["author"] == origin_frame["identity"],
+             true <- FourAReturn.current?(binding, lane) do
+          returned = FourAReturn.public_result(record, binding)
+          id = returned["id"]
+
+          outgoing =
+            Map.update(saved, "fourAReturns", %{occurrence => id}, &Map.put(&1, occurrence, id))
+
+          incoming =
+            Map.update(
+              origin_saved,
+              "fourAResults",
+              %{id => returned},
+              &Map.put(&1, id, returned)
+            )
+
+          store_pathway_room(visitor, scope, lane, frame, outgoing)
+          store_pathway_room(origin, origin_scope, origin_lane, origin_frame, incoming)
+          {:ok, %{result: id}}
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(entrance, holding, expected, "four-a-read", %{"id" => id})
+      when is_list(expected) and is_binary(id) and byte_size(id) == 64 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, _, _, frame, saved, _} <- rooming_state(row, owner, holding),
+         %{"id" => ^id, "toward" => toward} = returned <- get_in(saved, ["fourAResults", id]),
+         true <- toward == frame["identity"] do
+      {:ok, %{four_a: returned}}
     else
       _ -> {:error, :unauthorized_pathway}
     end
@@ -1211,7 +1335,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              {:ok, scope, lane, frame, saved, cards},
              receiver
            ) do
-      receipt = pathway_receipt(draft, frame, receiving_frame)
+      receipt = draft |> pathway_receipt(frame, receiving_frame) |> FourAReturn.received(grant)
 
       next =
         Map.update(
@@ -1256,6 +1380,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              grant["paired"] == true
            ),
          true <- draft["id"] == grant["draft"],
+         true <- is_nil(grant["condition"]) or not is_nil(expected),
          true <- AtRestStorybooking.addressed?(draft, receiver_frame),
          true <-
            resource_standing?(Operation.readback(receiver.standing, receiver.revision), expected) do
@@ -1263,7 +1388,10 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp prepared_pathway(origin, receiver, origin_frame, receiver_frame, draft, gallery) do
+  defp with_pathway_condition(reading, nil), do: reading
+  defp with_pathway_condition(reading, condition), do: Map.put(reading, :condition, condition)
+
+  defp prepared_pathway(origin, receiver, origin_frame, receiver_frame, draft, gallery, condition) do
     prepared = %{
       purpose: "situation-pathway",
       origin: {origin.id, origin.revision, origin.updated_at, origin_frame},
@@ -1272,7 +1400,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       derivative: pathway_receipt(draft, origin_frame, receiver_frame)
     }
 
-    if gallery, do: Map.put(prepared, :gallery, gallery), else: prepared
+    prepared = if gallery, do: Map.put(prepared, :gallery, gallery), else: prepared
+    if condition, do: Map.put(prepared, :condition, condition), else: prepared
   end
 
   defp gallery_what_for(value) when is_binary(value) and byte_size(value) <= 480 do
@@ -1306,7 +1435,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp regard_pathway("regard", _, draft, origin, receiver) do
+  defp regard_pathway("regard", grant, draft, origin, receiver) do
     {:ok,
      %{
        hailing:
@@ -1318,6 +1447,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            response: "Optional through the existing Situation Cartridge",
            disclosure: "The authored String remains in its originating ROOMING until Receive."
          })
+         |> with_pathway_condition(grant["condition"])
      }}
   end
 
