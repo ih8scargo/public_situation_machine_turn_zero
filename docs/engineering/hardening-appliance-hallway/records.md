@@ -798,3 +798,5 @@ Receives the ordinary reciprocal course and directed Withdrawal from the forward
 ### Gobbs · Human-facing FOUR A · Final
 
 The existing Pathway controls now carry reciprocal authored condition, independent election, exact result furnishing/read and withdrawal at `d41d4ba03d94afc535087242956474f4ccfcc17a`. All three visible input layouts completed both directions. Off-room withdrawal retains refusal and retry. Material forward entry and Outside-Floor retain their separate holds. [Final Return](gobbs-human-four-a-final/README.md) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-human-four-a-final/return.json)
+
+- Gobbs · [Transporting Frame quarter-turn · Interim Receiving Return](gobbs-transverse-quarter-turn-interim/README.md) · [pre-round](../../architecture/constitutional-invariants/rounds/gobbs-transverse-quarter-turn-interim/entry.json) · [return seal](../../architecture/constitutional-invariants/rounds/gobbs-transverse-quarter-turn-interim/return.json).
