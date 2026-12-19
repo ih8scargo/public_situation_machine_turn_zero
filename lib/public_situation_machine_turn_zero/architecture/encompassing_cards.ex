@@ -217,7 +217,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         {:error, :wrong_source}
 
       true ->
-        reading = reading(ordinal, chart, things)
+        reading =
+          ordinal
+          |> reading(chart, things)
+          |> Map.put(:shared_seat, shared_seat(ordinal, chart, current.turn))
 
         if params["comparison_chart"] == chart do
           {:ok, put_in(reading.measuring[:comparison_ref], chart)}
@@ -227,12 +230,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     end
   end
 
+  @doc "Prepared comparison for the elected Card. The shared Seat names a local relation."
+  def shared_seat(ordinal, chart, turn) when ordinal in 0..9 and chart in ["A", "B"] do
+    card = CardMotor.face(ordinal, chart)
+    path = card_path(card, chart)
+    seat = CardRelationings.source()["seat"]
+    table = AtRestTableGauge.table().finished_table
+    sign = &CardRelationings.point(&1, chart)
+    body = TraversalingPurchase.medium()
+
+    %{
+      seat: sign.(seat),
+      table: sign.(table),
+      sacral: sign.(body["sacral"]),
+      hips: Map.new(body["hips"], fn {office, native} -> {office, sign.(native)} end),
+      perch: sign.(CardMotor.native_subject(CardMotor.face(9, chart))["point"]),
+      from: hd(path),
+      toward: List.last(path),
+      signed_up: sub(sign.([0, 1, 0]), sign.([0, 0, 0])),
+      previous: adjacent_card(ordinal - 1, chart, hd(path), :toward),
+      next: adjacent_card(ordinal + 1, chart, List.last(path), :from),
+      turn: turn,
+      material_delta: 0,
+      supported_join: nil
+    }
+  end
+
+  defp adjacent_card(index, chart, anchor, office) when index in 0..9 do
+    card = CardMotor.face(index, chart)
+    path = card_path(card, chart)
+    point = if office == :toward, do: List.last(path), else: hd(path)
+
+    %{
+      id: card["id"],
+      title: card["title"],
+      point: point,
+      endpoint_gap: norm(sub(point, anchor))
+    }
+  end
+
+  defp adjacent_card(_, _, _, _), do: nil
+
+  defp card_path(card, "A"), do: hd(card["paths"])
+  defp card_path(card, "B"), do: hd(card["across"])
+
   defp reading(ordinal, chart, things) do
     face = CardMotor.face(ordinal, chart)
     {id, anchor_id, title} = Enum.at(@things, ordinal)
     story = Enum.at(@story["entries"], ordinal)
     native = Map.get(things, anchor_id)
-    path = hd(if chart == "A", do: face["paths"], else: face["across"])
+    path = card_path(face, chart)
     [from, toward] = [hd(path), List.last(path)]
     native_point = &CardRelationings.native_point(&1, chart)
     plan = plan_chord(from, toward, chart)

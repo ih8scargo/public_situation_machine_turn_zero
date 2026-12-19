@@ -189,4 +189,48 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
     assert {:error, :foreign_receiver} = read.(%{request | "scope" => "elsewhere"})
     assert {:error, :stale_receiver} = read.(%{request | "generation" => 2})
   end
+
+  test "the shared Seat comparison stays inside the elected Card and current owner and TURN" do
+    things = Map.new(AtRestScene.read().things, &{&1.id, &1})
+
+    for owner_scope <- ~w(a b), chart <- ~w(A B), ordinal <- 0..9 do
+      current = %{
+        revision: "build",
+        geometry_revision: 1,
+        scope: "local",
+        owner_scope: owner_scope,
+        turn: 2,
+        draft_digest: "fixture",
+        receiver_revision: [1, 2]
+      }
+
+      request =
+        Map.new(current, fn {key, value} -> {to_string(key), value} end)
+        |> Map.merge(%{
+          "ordinal" => ordinal,
+          "source" => CardMotor.face(ordinal, chart)["id"],
+          "elected" => true,
+          "mode" => "pretending",
+          "chart" => chart
+        })
+
+      assert {:ok, %{card: card, native_return_to: reciprocal, shared_seat: reading}} =
+               EncompassingCards.read(request, current, things)
+
+      assert card == request["source"]
+      assert reciprocal == CardMotor.face(ordinal, chart)["returnTo"]
+      assert reading.turn == 2
+      assert reading.material_delta == 0
+      assert is_nil(reading.supported_join)
+      close(CardRelationings.native_point(reading.seat, chart), CardRelationings.source()["seat"])
+      if ordinal == 0, do: assert(is_nil(reading.previous))
+      if ordinal == 9, do: assert(is_nil(reading.next))
+
+      assert {:error, :foreign_owner} =
+               EncompassingCards.read(%{request | "owner_scope" => "foreign"}, current, things)
+
+      assert {:error, :stale_turn} =
+               EncompassingCards.read(%{request | "turn" => 1}, current, things)
+    end
+  end
 end

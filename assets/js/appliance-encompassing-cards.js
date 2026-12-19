@@ -163,6 +163,7 @@ export class EncompassingCards {
     this.item("conjoint").open = false
     this.bearing = null
     this.item("source").open = false
+    this.item("shared-seat").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
     this.referenceElection = null
     this.clearReading()
@@ -291,6 +292,9 @@ export class EncompassingCards {
     for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")
     this.item("stations").hidden = true
     this.item("reading").hidden = true
+    for (const name of ["shared-turn", "shared-support", "shared-standing", "shared-course"]) {
+      this.item(name).replaceChildren()
+    }
     this.setUnderside(false)
     this.changed()
   }
@@ -391,6 +395,17 @@ export class EncompassingCards {
     this.item("reading").hidden = false
     this.item("office").textContent = reading.office
     this.item("standing").textContent = reading.standing
+    const seat = reading.shared_seat
+    this.item("shared-seat").hidden = !seat
+    if (seat) {
+      const adjacent = (label, card) => card ?
+        `${label}: ${card.title} · ${extent(card.endpoint_gap)} u between registered path endpoints` :
+        `${label}: end of native order`
+      this.item("shared-turn").textContent = `TURN ${seat.turn} · material change from this read: ${seat.material_delta}`
+      this.item("shared-support").textContent = `Seat ${point(seat.seat)} · Table ${point(seat.table)} · UP ${point(seat.signed_up)}`
+      this.item("shared-standing").textContent = `Perch ${point(seat.perch)} · sacral ${point(seat.sacral)} · hips ${Object.values(seat.hips).map(point).join(" / ")}`
+      this.item("shared-course").textContent = [adjacent("Previous", seat.previous), adjacent("Next", seat.next)].join(" · ")
+    }
     this.item("inscription").textContent = reading.story.inscription
     this.item("passage").textContent = reading.story.passage
     const half = reading.motor.half
