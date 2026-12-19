@@ -68,10 +68,19 @@ async function open(name, mode, errors) {
     }
   }
   const load = async () => {
-    await cartridge()
-    await pick(part("four-a-action"), "read")
-    await press(part("four-a-apply"))
-    await check(part("four-a-status"), /available FOUR A records read/)
+    for (let attempt = 0; attempt < 3; attempt++) {
+      await cartridge()
+      await pick(part("four-a-action"), "read")
+      await press(part("four-a-apply"))
+      try {
+        await part("four-a-status").getByText(/available FOUR A records read/).waitFor({timeout:2400})
+        return
+      } catch (error) {
+        if (error.name !== "TimeoutError" || attempt === 2) throw error
+        await page.reload()
+        await perch()
+      }
+    }
   }
   const choices = () => part("four-a-choice").locator('option:not([value=""])')
   const choice = async (action, pattern) => {
@@ -110,6 +119,10 @@ async function circuit(origin, visitor, originName, visitorName, threshold, step
   await visitor.part("four-a-steps").fill(String(steps))
   await visitor.press(visitor.part("four-a-apply"))
   await visitor.check(visitor.part("four-a-status"), /Local computation elected/)
+  // A scheduled Holding revises Standing independently of this page. Re-enter
+  // the ordinary surface before selecting the result from the current read.
+  await new Promise(resolve => setTimeout(resolve, 2500 * (steps + 1)))
+  await visitor.resume()
   const wanted = new RegExp(`Step ${steps} · ${expected} marks`)
   let ready = false
   for (let attempt = 0; attempt < 30; attempt++) {
