@@ -719,4 +719,4 @@ The trace distinguishes B’s independent informational receipt, local PINNING, 
 
 ### Bill Green XXIV · Bound FOUR A result Return
 
-The candidate joins the originating condition, B’s separately elected operation and local reference, and A’s authorized result scope in one occurrence. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-bound-return-interim.md)
+The candidate joins the originating condition, B’s separately elected operation and local reference, and A’s authorized result scope in one occurrence. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-bound-return-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-four-a-bound-return.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-four-a-bound-return/return.json)
