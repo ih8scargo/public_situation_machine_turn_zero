@@ -1,0 +1,3238 @@
+{
+  "inherited_card_course": {
+    "A": [
+      {
+        "id": "eighteenth:configuration/here/0",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/1",
+          "title": "Seated locality",
+          "endpoint_gap": 0.0,
+          "point": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        },
+        "title": "Originating Needle Purchase",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "chart": "A",
+        "ordinal": 0,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/0",
+        "office": "FROM DOWN UNDER through sacral PITTONING",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            3.3169943519173923,
+            1.386788218175523,
+            -2.9156409847948583
+          ],
+          "upon": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        },
+        "comparison_card_sequence": 1,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": null,
+        "toward": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/1",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/2",
+          "title": "Opening to the Projectioning Cross",
+          "endpoint_gap": 0.0,
+          "point": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        },
+        "title": "Seated locality",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "chart": "A",
+        "ordinal": 1,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/1",
+        "office": "ACROSS ONE \u00b7 UP ONE \u00b7 ONE ON ONE",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            3.6973875742182676,
+            1.7309340799861506,
+            -2.6044101665486927
+          ],
+          "upon": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        },
+        "comparison_card_sequence": 2,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/0",
+          "title": "Originating Needle Purchase",
+          "endpoint_gap": 0.0,
+          "point": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        },
+        "toward": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/2",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/3",
+          "title": "SEAM TOWARD Fashioning",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        },
+        "title": "Opening to the Projectioning Cross",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "chart": "A",
+        "ordinal": 2,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/2",
+        "office": "FROM TWO toward the particular Pocketing",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.077780796519138,
+            2.075079941796777,
+            -2.2931793483025222
+          ],
+          "upon": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        },
+        "comparison_card_sequence": 3,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/1",
+          "title": "Seated locality",
+          "endpoint_gap": 0.0,
+          "point": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        },
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/3",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/4",
+          "title": "Intervening reciprocal Relationing",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        },
+        "title": "SEAM TOWARD Fashioning",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "chart": "A",
+        "ordinal": 3,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/3",
+        "office": "FROM TWO TOWARD THREE \u00b7 Table at TWO AND A HALF",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.458174018820014,
+            2.4192258036074037,
+            -1.9819485300563549
+          ],
+          "upon": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        },
+        "comparison_card_sequence": 4,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/2",
+          "title": "Opening to the Projectioning Cross",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        },
+        "toward": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/4",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/5",
+          "title": "Reciprocal Regarding",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        },
+        "title": "Intervening reciprocal Relationing",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "chart": "A",
+        "ordinal": 4,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/4",
+        "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.838567241120882,
+            2.7633716654180343,
+            -1.6707177118101861
+          ],
+          "upon": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        },
+        "comparison_card_sequence": 5,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/3",
+          "title": "SEAM TOWARD Fashioning",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        },
+        "toward": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/5",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/6",
+          "title": "Reliable AT REST",
+          "endpoint_gap": 0.0,
+          "point": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        },
+        "title": "Reciprocal Regarding",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "chart": "A",
+        "ordinal": 5,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/5",
+        "office": "Recover the material fashioned FROM TWO INTO THREE",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.218960463421755,
+            3.107517527228662,
+            -1.3594868935640185
+          ],
+          "upon": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        },
+        "comparison_card_sequence": 6,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/4",
+          "title": "Intervening reciprocal Relationing",
+          "endpoint_gap": 0.0,
+          "point": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        },
+        "toward": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/6",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/7",
+          "title": "Particular Deformationing",
+          "endpoint_gap": 0.0,
+          "point": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        },
+        "title": "Reliable AT REST",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "chart": "A",
+        "ordinal": 6,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/6",
+        "office": "SIX stands throughout the TURN",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.599353685722626,
+            3.4516633890392887,
+            -1.0482560753178463
+          ],
+          "upon": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        },
+        "comparison_card_sequence": 7,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/5",
+          "title": "Reciprocal Regarding",
+          "endpoint_gap": 0.0,
+          "point": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        },
+        "toward": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/7",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/8",
+          "title": "Bow String",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        },
+        "title": "Particular Deformationing",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "chart": "A",
+        "ordinal": 7,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/7",
+        "office": "SEVEN restored THROUGHBY Projectioning",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.979746908023499,
+            3.7958092508499157,
+            -0.7370252570716767
+          ],
+          "upon": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        },
+        "comparison_card_sequence": 8,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/6",
+          "title": "Reliable AT REST",
+          "endpoint_gap": 0.0,
+          "point": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        },
+        "toward": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/8",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": {
+          "id": "eighteenth:configuration/here/9",
+          "title": "NINTH Perch and doorway",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        },
+        "title": "Bow String",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "chart": "A",
+        "ordinal": 8,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/8",
+        "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            6.360140130324373,
+            4.139955112660541,
+            -0.42579443882551044
+          ],
+          "upon": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        },
+        "comparison_card_sequence": 9,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/7",
+          "title": "Particular Deformationing",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        },
+        "toward": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/here/9",
+        "table": [
+          6,
+          3.02,
+          -2
+        ],
+        "next": null,
+        "title": "NINTH Perch and doorway",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "chart": "A",
+        "ordinal": 9,
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/across/9",
+        "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            6.740533352625247,
+            4.484100974471169,
+            -0.11456362057934383
+          ],
+          "upon": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        },
+        "comparison_card_sequence": 10,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "apron",
+          "file"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/here/8",
+          "title": "Bow String",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        },
+        "toward": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ],
+        "turn": 0,
+        "perch": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "B": [
+      {
+        "id": "eighteenth:configuration/across/0",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/1",
+          "title": "Seated bearing",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        },
+        "title": "Groundward ancestry",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        "chart": "B",
+        "ordinal": 0,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/0",
+        "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            3.3169943519173923,
+            1.386788218175523,
+            -2.9156409847948583
+          ],
+          "upon": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        },
+        "comparison_card_sequence": 1,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": null,
+        "toward": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/1",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/2",
+          "title": "Projectioning Cross",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        },
+        "title": "Seated bearing",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "chart": "B",
+        "ordinal": 1,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/1",
+        "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            3.6973875742182676,
+            1.7309340799861506,
+            -2.6044101665486927
+          ],
+          "upon": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        },
+        "comparison_card_sequence": 2,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/0",
+          "title": "Groundward ancestry",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        },
+        "toward": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/2",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/3",
+          "title": "Particular Table readback",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        },
+        "title": "Projectioning Cross",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "chart": "B",
+        "ordinal": 2,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/2",
+        "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.077780796519138,
+            2.075079941796777,
+            -2.2931793483025222
+          ],
+          "upon": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        },
+        "comparison_card_sequence": 3,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/1",
+          "title": "Seated bearing",
+          "endpoint_gap": 0.0,
+          "point": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        },
+        "toward": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/3",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/4",
+          "title": "Transverse reference",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        },
+        "title": "Particular Table readback",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "chart": "B",
+        "ordinal": 3,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/3",
+        "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.458174018820014,
+            2.4192258036074037,
+            -1.9819485300563549
+          ],
+          "upon": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        },
+        "comparison_card_sequence": 4,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/2",
+          "title": "Projectioning Cross",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        },
+        "toward": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/4",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/5",
+          "title": "Return THROUGH FOUR",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        },
+        "title": "Transverse reference",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "chart": "B",
+        "ordinal": 4,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/4",
+        "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            4.838567241120882,
+            2.7633716654180343,
+            -1.6707177118101861
+          ],
+          "upon": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        },
+        "comparison_card_sequence": 5,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/3",
+          "title": "Particular Table readback",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        },
+        "toward": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/5",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/6",
+          "title": "Reliable AT REST",
+          "endpoint_gap": 0.0,
+          "point": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        },
+        "title": "Return THROUGH FOUR",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "chart": "B",
+        "ordinal": 5,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/5",
+        "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.218960463421755,
+            3.107517527228662,
+            -1.3594868935640185
+          ],
+          "upon": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        },
+        "comparison_card_sequence": 6,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/4",
+          "title": "Transverse reference",
+          "endpoint_gap": 0.0,
+          "point": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        },
+        "toward": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/6",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/7",
+          "title": "SEVEN Projectioning",
+          "endpoint_gap": 0.0,
+          "point": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        },
+        "title": "Reliable AT REST",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "chart": "B",
+        "ordinal": 6,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/6",
+        "office": "SIX and invariant Camera persist through this comparison.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.599353685722626,
+            3.4516633890392887,
+            -1.0482560753178463
+          ],
+          "upon": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        },
+        "comparison_card_sequence": 7,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/5",
+          "title": "Return THROUGH FOUR",
+          "endpoint_gap": 0.0,
+          "point": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        },
+        "toward": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/7",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/8",
+          "title": "Bow String inquiry",
+          "endpoint_gap": 0.0,
+          "point": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        },
+        "title": "SEVEN Projectioning",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "chart": "B",
+        "ordinal": 7,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/7",
+        "office": "Same interpolated and rigid corners through the proper Table map.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            5.979746908023499,
+            3.7958092508499157,
+            -0.7370252570716767
+          ],
+          "upon": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        },
+        "comparison_card_sequence": 8,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/6",
+          "title": "Reliable AT REST",
+          "endpoint_gap": 0.0,
+          "point": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        },
+        "toward": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/8",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": {
+          "id": "eighteenth:configuration/across/9",
+          "title": "Perch and resource inquiry",
+          "endpoint_gap": 0.0,
+          "point": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        },
+        "title": "Bow String inquiry",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "chart": "B",
+        "ordinal": 8,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/8",
+        "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            6.360140130324373,
+            4.139955112660541,
+            -0.42579443882551044
+          ],
+          "upon": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        },
+        "comparison_card_sequence": 9,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "next"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/7",
+          "title": "SEVEN Projectioning",
+          "endpoint_gap": 0.0,
+          "point": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        },
+        "toward": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "id": "eighteenth:configuration/across/9",
+        "table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "next": null,
+        "title": "Perch and resource inquiry",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "from": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "chart": "B",
+        "ordinal": 9,
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "material_delta": 0,
+        "supported_join": null,
+        "reciprocal": "eighteenth:configuration/here/9",
+        "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "supported_standing": {
+          "delegated": null,
+          "standing": "Occupied by the Constitutioning Human",
+          "taken": true,
+          "turn": 0
+        },
+        "inherited_eye": [
+          3,
+          1.63,
+          1
+        ],
+        "existing_cob_pointer": {
+          "toward": [
+            6.740533352625247,
+            4.484100974471169,
+            -0.11456362057934383
+          ],
+          "upon": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        },
+        "comparison_card_sequence": 10,
+        "prepared_controls": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "apron"
+        ],
+        "refused_authority": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "return_exact": true,
+        "previous": {
+          "id": "eighteenth:configuration/across/8",
+          "title": "Bow String inquiry",
+          "endpoint_gap": 0.0,
+          "point": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        },
+        "toward": [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ],
+        "turn": 0,
+        "perch": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      }
+    ]
+  },
+  "signed_adjacencies": {
+    "A": [
+      {
+        "from": "eighteenth:configuration/here/0",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/1",
+        "course_deflection": 4.779056499811322e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/1",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/2",
+        "course_deflection": 2.626796919402347e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/2",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/3",
+        "course_deflection": 3.067575291630633e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/3",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/4",
+        "course_deflection": 3.557751261657704e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/4",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/5",
+        "course_deflection": 5.619181357658886e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/5",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/6",
+        "course_deflection": 3.557751261657704e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/6",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/7",
+        "course_deflection": 5.00171126175774e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/7",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/8",
+        "course_deflection": 5.574422265576988e-13
+      },
+      {
+        "from": "eighteenth:configuration/here/8",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/here/9",
+        "course_deflection": 2.909143077165134e-13
+      }
+    ],
+    "B": [
+      {
+        "from": "eighteenth:configuration/across/0",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/1",
+        "course_deflection": 4.556817040749591e-13
+      },
+      {
+        "from": "eighteenth:configuration/across/1",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/2",
+        "course_deflection": 0.0
+      },
+      {
+        "from": "eighteenth:configuration/across/2",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/3",
+        "course_deflection": 3.067575291630633e-13
+      },
+      {
+        "from": "eighteenth:configuration/across/3",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/4",
+        "course_deflection": 2.1282925680856493e-13
+      },
+      {
+        "from": "eighteenth:configuration/across/4",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/5",
+        "course_deflection": 6.997037631351013e-13
+      },
+      {
+        "from": "eighteenth:configuration/across/5",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/6",
+        "course_deflection": 6.118190193195339e-13
+      },
+      {
+        "from": "eighteenth:configuration/across/6",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/7",
+        "course_deflection": 1.3975412324559375e-12
+      },
+      {
+        "from": "eighteenth:configuration/across/7",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/8",
+        "course_deflection": 1.4438769922430544e-12
+      },
+      {
+        "from": "eighteenth:configuration/across/8",
+        "endpoint_gap": 0.0,
+        "toward": "eighteenth:configuration/across/9",
+        "course_deflection": 9.151347526568505e-13
+      }
+    ]
+  },
+  "paired_path_inverse_max": 1.2560739669470201e-15,
+  "actual_material_turn": 0,
+  "native_seat_preparation": {
+    "delegated": null,
+    "physicalTransmission": null,
+    "prepared": {
+      "towardTurn": 1,
+      "wheelExtent": 1
+    },
+    "qualified": null,
+    "standing": "Occupied by the Constitutioning Human",
+    "turn": 0
+  },
+  "floor_coupon": {
+    "origin": [
+      3,
+      0.12,
+      -3
+    ],
+    "width": 0.1200000000000001,
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "bore": 0.2,
+    "axial_interval": [
+      0.12,
+      0.16
+    ],
+    "inverse_residual": 4.652682298944613e-16
+  },
+  "prepared_helix": {
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+    "stations": 17,
+    "intervals": 16
+  },
+  "center_and_up_comparison": {
+    "A": {
+      "origin": [
+        6,
+        3.02,
+        -2
+      ],
+      "direction": [
+        0,
+        0.9999999999999996,
+        0
+      ],
+      "finite_projection_controls": {
+        "flat": null,
+        "inscribed": null,
+        "monitor": null,
+        "two": null
+      }
+    },
+    "B": {
+      "origin": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -0.9999999999999996
+      ],
+      "finite_projection_controls": {
+        "flat": null,
+        "inscribed": null,
+        "monitor": null,
+        "two": null
+      }
+    }
+  },
+  "comparison": "Human Perch and existing COB as CH Machine Piece, one Seat relation per owner-local Holding.",
+  "forward_and_reverse": [
+    "A",
+    "B"
+  ],
+  "held": [
+    "supported Seat-to-Table and SEAM mounting",
+    "authorized finite Groundward purchase",
+    "actual receipt and material authority"
+  ],
+  "candidate": "40d32ff28275e680af154ab4f9b3079889667c20",
+  "authority": "cc001dab218d6b401e2d462785c06c0a2c019701",
+  "predecessor_seal": "b30c5c689f444ecd104af1f95d75bdf7da71163c",
+  "rollback_declaration": "2ee90de6",
+  "browser": {
+    "build": "40d32ff28275e680af154ab4f9b3079889667c20",
+    "faces": 20,
+    "order": "A ZERO \u2192 NINTH, B NINTH \u2192 ZERO",
+    "reciprocalIdentities": true,
+    "unchangedStanding": true,
+    "exactReturn": true,
+    "pageErrors": []
+  },
+  "independent": {
+    "earline": "c7db72541a0dcb741254fa33143c7e3c79715a0c",
+    "comment": 7860272342,
+    "visibleBothOrders": true,
+    "retainedNativeMaterialTurn": 1,
+    "guardedVisits": 40,
+    "deliberateRefusals": 280,
+    "longitudinalJoinsAndEndSections": 5,
+    "groundwardContactDegrees": {
+      "seatBack": 19.002632,
+      "axle": 53.853765,
+      "ground": 86.451081
+    },
+    "bill": {
+      "seal": "6fdfd30a73c28c3fd1c573294688df0b197a1909",
+      "comment": 7860280309,
+      "nativeExecutable": "bfbf11bbf357b82dbb6f71b1ad2d438adad0d769",
+      "focusedTests": 52,
+      "structuralTableSeparationFromCardRail": 1.010735987,
+      "floorContactDegrees": 80.877413,
+      "floorEndpointOverlapSolidEnvelope": 0.020288
+    }
+  },
+  "firstMissingMountedOperand": "Same-occurrence signed and supported Seat-to-Table mounting and finite receiving, locally elected. B-owned Groundward region and supported center path require their own appointment.",
+  "outsideFloor": "FOR PRETENDING",
+  "full": {
+    "command": "mix precommit --timeout 120000",
+    "tests": 707,
+    "failures": 0,
+    "skipped": 1,
+    "seed": 357480,
+    "elapsedSeconds": 261.3
+  },
+  "focused": {
+    "tests": 23,
+    "failures": 0,
+    "seed": 357776
+  },
+  "quarry": {
+    "tests": 1,
+    "failures": 0,
+    "seed": 817856
+  }
+}
