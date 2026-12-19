@@ -1177,7 +1177,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          %Standing{} = row <- Repo.get(Standing, owner, log: false),
          {:ok, _, _, _, saved, _} <- rooming_state(row, owner, holding),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
-      results = saved |> Map.get("fourAResults", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
+      results =
+        saved
+        |> Map.get("fourAResults", %{})
+        |> Map.drop(Map.keys(Map.get(saved, "withdrawnFourAResults", %{})))
+        |> Map.values()
+        |> Enum.sort_by(& &1["id"])
 
       receipts =
         saved |> Map.get("pathwayReceipts", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
@@ -1199,7 +1204,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         holding,
         expected,
         "four-a-elect",
-        %{"occurrence" => occurrence, "steps" => steps}
+        %{"occurrence" => occurrence, "steps" => steps} = request
       )
       when is_list(expected) and is_binary(occurrence) and byte_size(occurrence) == 64 do
     with true <- enabled?(),
@@ -1212,6 +1217,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              %{} = receipt <- get_in(saved, ["pathwayReceipts", occurrence]),
              nil <- get_in(saved, ["fourAElections", occurrence]),
              {:ok, binding} <- FourAReturn.election(receipt, frame, lane, row.revision + 1),
+             true <- Map.get(request, "condition", binding["condition"]) == binding["condition"],
              now = DateTime.utc_now(),
              {:ok, next} <- Operation.elect_four_a(row.standing, binding, steps, now) do
           saved =
@@ -1287,6 +1293,48 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  def situation_pathway(
+        entrance,
+        holding,
+        expected,
+        "four-a-withdraw",
+        %{"pupil" => name, "occurrence" => occurrence, "id" => id}
+      )
+      when is_list(expected) and is_binary(name) and byte_size(name) <= 40 and
+             is_binary(occurrence) and byte_size(occurrence) == 64 and
+             is_binary(id) and byte_size(id) == 64 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %CoStewardingProfile{owner_id: author} <- pathway_recipient(name, owner) do
+      with_pathway_rows(owner, author, fn visitor, origin ->
+        with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+             true <-
+               resource_standing?(
+                 Operation.readback(visitor.standing, visitor.revision),
+                 expected
+               ),
+             {:ok, _, _, frame, saved, _} <- rooming_state(visitor, owner, holding),
+             ^id <- get_in(saved, ["fourAReturns", occurrence]),
+             {:ok, origin_scope, origin_lane, origin_frame, origin_saved, _} <-
+               current_pathway_room(origin, author),
+             %{"from" => from, "toward" => toward, "occurrence" => ^occurrence} <-
+               get_in(origin_saved, ["fourAResults", id]),
+             true <- from == frame["identity"] and toward == origin_frame["identity"] do
+          withdrawn = Map.get(origin_saved, "withdrawnFourAResults", %{})
+
+          unless Map.has_key?(withdrawn, id) do
+            next = Map.put(origin_saved, "withdrawnFourAResults", Map.put(withdrawn, id, true))
+            store_pathway_room(origin, origin_scope, origin_lane, origin_frame, next)
+          end
+
+          {:ok, %{withdrawn: id}}
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
   def situation_pathway(entrance, holding, expected, "four-a-read", %{"id" => id})
       when is_list(expected) and is_binary(id) and byte_size(id) == 64 do
     with true <- enabled?(),
@@ -1294,6 +1342,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          %Standing{} = row <- Repo.get(Standing, owner, log: false),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
          {:ok, _, _, frame, saved, _} <- rooming_state(row, owner, holding),
+         nil <- get_in(saved, ["withdrawnFourAResults", id]),
          %{"id" => ^id, "toward" => toward} = returned <- get_in(saved, ["fourAResults", id]),
          true <- toward == frame["identity"] do
       {:ok, %{four_a: returned}}
