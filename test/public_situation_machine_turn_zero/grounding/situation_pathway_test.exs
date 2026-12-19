@@ -178,6 +178,14 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     occurrence = received["id"]
     election = %{"occurrence" => occurrence, "steps" => 4}
     assert {:error, :unauthorized_pathway} = packet(other.token, "four-a-elect", election)
+
+    assert {:error, :unauthorized_pathway} =
+             packet(
+               pupil.token,
+               "four-a-elect",
+               Map.put(election, "condition", %{condition | "threshold" => 0})
+             )
+
     assert {:ok, %{occurrence: ^occurrence}} = packet(pupil.token, "four-a-elect", election)
     assert {:error, :unauthorized_pathway} = packet(pupil.token, "four-a-elect", election)
     assert {:ok, %{receipts: []}} = packet(teacher.token, "read", %{})
@@ -305,6 +313,60 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
 
     assert {:ok, %{four_a: ^returned}} =
              packet(teacher.token, "four-a-read", %{"id" => result_id})
+
+    withdraw = %{"pupil" => teacher.name, "occurrence" => occurrence, "id" => result_id}
+    assert {:error, :unauthorized_pathway} = packet(other.token, "four-a-withdraw", withdraw)
+    assert {:error, :unauthorized_pathway} = packet(pupil.token, "four-a-withdraw", withdraw)
+    command(pupil.token, "navigate", %{"folder" => "garden"})
+    command(pupil.token, "navigate", %{"folder" => "personal"})
+
+    assert {:error, :unauthorized_pathway} =
+             packet(pupil.token, "four-a-withdraw", %{withdraw | "pupil" => other.name})
+
+    assert {:ok, %{withdrawn: ^result_id}} = packet(pupil.token, "four-a-withdraw", withdraw)
+    assert {:ok, %{withdrawn: ^result_id}} = packet(pupil.token, "four-a-withdraw", withdraw)
+
+    assert {:error, :unauthorized_pathway} =
+             packet(teacher.token, "four-a-read", %{"id" => result_id})
+
+    assert {:ok, author_room} = packet(teacher.token, "read", %{})
+    refute Map.has_key?(author_room, :four_a_results)
+
+    assert {:ok, %{four_a: %{"id" => ^return_id}}} =
+             packet(pupil.token, "four-a-read", %{"id" => return_id})
+
+    assert {:ok, %{"harbor" => private_results}} = Grounding.read(pupil.token)
+    assert private_results == final_pupil["harbor"]
+  end
+
+  test "an independently elected threshold cannot furnish a result as the bound exercise" do
+    teacher = profile("separate-condition-origin")
+    pupil = profile("separate-condition-visitor")
+    save_source(teacher.token, "Record the Garden Meter only when it reaches six.")
+    prepare_four_a_operator(pupil.token)
+
+    invitation =
+      four_a_offer(teacher.token, %{
+        "pupil" => pupil.name,
+        "purpose" => "situation-pathway",
+        "condition" => %{"resource" => "garden-meter", "threshold" => 6}
+      })
+
+    assert {:ok, %{received: receipt}} = operate(pupil.token, "receive", invitation)
+    command(pupil.token, "hold", %{"threshold" => 0, "steps" => 1})
+    assert :ok = Grounding.run_due(DateTime.add(DateTime.utc_now(), 6, :second))
+    assert {:ok, %{"harbor" => [%{"value" => 3} = local]}} = Grounding.read(pupil.token)
+
+    assert {:error, :unauthorized_pathway} =
+             packet(pupil.token, "four-a-furnish", %{
+               "pupil" => teacher.name,
+               "occurrence" => receipt["id"],
+               "result" => local["id"]
+             })
+
+    assert {:ok, %{receipts: [^receipt]}} = packet(pupil.token, "read", %{})
+    assert {:ok, %{receipts: []} = origin} = packet(teacher.token, "read", %{})
+    refute Map.has_key?(origin, :four_a_results)
   end
 
   defp four_a_offer(token, request) do
