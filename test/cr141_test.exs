@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestScene,
+    AtRestSeamAccounts,
     CardRelationings,
     CardMotor,
     ClaspedSections,
@@ -219,6 +220,7 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
 
       assert card == request["source"]
       assert reciprocal == CardMotor.face(ordinal, chart)["returnTo"]
+      assert reading.approval.office == "Stewardly Co-Occupancyingship"
       assert reading.turn == 2
       assert reading.material_delta == 0
       assert is_nil(reading.supported_join)
@@ -232,5 +234,71 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
       assert {:error, :stale_turn} =
                EncompassingCards.read(%{request | "turn" => 1}, current, things)
     end
+  end
+
+  test "operative SEAM keeps Table references and refuses a foreign or prepared reciprocal plane" do
+    a = AtRestSeamAccounts.local_roots("A", 0, %{}, nil)
+    b = AtRestSeamAccounts.local_roots("B", 0, %{}, nil)
+    close(a.center_and_up.structural_center, [6, 3, -2])
+    close(a.center_and_up.finished_center, [6, 3.02, -2])
+    close(a.center_and_up.cob_up_one, [6, 4, -2])
+    close(b.center_and_up.signed_up, [0, 0, -1])
+    assert_in_delta a.center_and_up.cob_above_finished, 0.98, 1.0e-9
+    assert Enum.all?(a.center_and_up.pure_up_forward_inside, fn {_, hit} -> not hit end)
+    assert Enum.all?(b.center_and_up.pure_up_forward_inside, fn {_, hit} -> not hit end)
+
+    for {native, reciprocal} <-
+          Enum.zip(a.center_and_up.ordered_axle, b.center_and_up.ordered_axle) do
+      close(native, CardRelationings.native_point(reciprocal, "B"))
+    end
+
+    prospective = %{
+      preceding: 0,
+      draft_revision: "term",
+      pocket: "POCKETING/01",
+      address: [0, 0],
+      reservation: %{"registration" => %{}}
+    }
+
+    receipt = %{
+      turn: 1,
+      draft_revision: "term",
+      pocket: "POCKETING/01",
+      address: [0, 0],
+      material: "retained synthetic material"
+    }
+
+    prepared = %{chart: "A", phase: "prepared", identity: prospective}
+
+    assert %{
+             optics: %{local_plane: "current prepared plane", common_forward_light: nil},
+             road_and_gauge: %{local_road_registered: true, realized_arrival: nil},
+             receiving: %{accepted_interval: nil}
+           } =
+             AtRestSeamAccounts.local_roots("A", 0, %{prepared: prospective}, prepared)
+
+    foreign = put_in(prepared.identity.draft_revision, "foreign")
+
+    assert %{optics: %{local_plane: nil}} =
+             AtRestSeamAccounts.local_roots("A", 0, %{prepared: prospective}, foreign)
+
+    assert %{optics: %{local_plane: nil}, receiving: %{local_occurrence: "unelected"}} =
+             AtRestSeamAccounts.local_roots("B", 0, %{prepared: prospective}, %{
+               prepared
+               | chart: "B"
+             })
+
+    acquired = %{chart: "B", phase: "acquired", identity: receipt}
+
+    assert %{
+             optics: %{local_plane: "retained local receipt plane", common_forward_light: nil},
+             receiving: %{local_occurrence: "retained receipt", accepted_interval: nil}
+           } =
+             AtRestSeamAccounts.local_roots("B", 1, %{acquired: receipt}, acquired)
+
+    stale = put_in(acquired.identity.turn, 0)
+
+    assert %{optics: %{local_plane: nil}} =
+             AtRestSeamAccounts.local_roots("B", 1, %{acquired: receipt}, stale)
   end
 end

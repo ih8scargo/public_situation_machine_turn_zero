@@ -2,12 +2,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
   @moduledoc "Two signed seam readbacks of an authorized furnishing and its independent receiver."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
+    AtRestRegarding,
+    AtRestTableGauge,
     CardRelationings,
+    Computatorium,
     DirectedHarbor,
     ProjectioningManifold
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, unit: 1]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   def read(%{reseating: %{issuing: author, receiving: %{facing: wall}}} = registration, optics) do
     %{id: receipt, issuing: a, receiving: b} = registration
@@ -66,6 +71,126 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
   end
 
   def read(_, _), do: nil
+
+  @doc "Read current local operands without promoting a prepared reference or an archived receipt."
+  def local_roots(chart, turn, restep, receiver) when chart in ["A", "B"] do
+    {phase, local} = local_occurrence(chart, turn, restep)
+    aperture = matched_receiver(receiver, local, chart, phase, turn)
+    axle = AtRestAxleSection.read()
+
+    %{
+      mounting: %{
+        disposition: "GENUINELY YELLOW",
+        required:
+          "Signed B-owned upright joint, supported center path and named finite Groundward faces.",
+        axle_origin: CardRelationings.point(axle.origin, chart),
+        axle_width: axle.width,
+        bore_width: axle.bore
+      },
+      center_and_up: center_and_up(chart, axle),
+      optics: %{
+        disposition: "GENUINELY YELLOW",
+        local_plane: aperture,
+        common_forward_light: nil,
+        required:
+          "Same-occurrence Glass-centered Regard and independent following Light through finite stock."
+      },
+      road_and_gauge: %{
+        disposition: "GENUINELY YELLOW",
+        local_road_registered: is_map(get_in(local, [:reservation, "registration"])),
+        gauge: AtRestTableGauge.gauge().source,
+        realized_arrival: nil,
+        required: "Signed Road-to-A04 transform, elected station and finite Scissoring support."
+      },
+      receiving: %{
+        disposition: "GENUINELY YELLOW",
+        local_occurrence: phase,
+        accepted_interval: nil,
+        material_action: "LAWFULLY NIL in this read",
+        required: "Supported WIDTH, finite common receiving and elected local material PINNING."
+      }
+    }
+  end
+
+  defp local_occurrence(_, turn, %{acquired: %{turn: turn} = receipt}),
+    do: {"retained receipt", receipt}
+
+  defp local_occurrence("A", turn, %{prepared: %{preceding: turn} = prepared}),
+    do: {"prepared", prepared}
+
+  defp local_occurrence(_, _, _), do: {"unelected", nil}
+
+  defp matched_receiver(
+         %{chart: chart, identity: identity, phase: receiver_phase},
+         %{pocket: pocket, address: address, draft_revision: revision} = local,
+         chart,
+         phase,
+         turn
+       ) do
+    with %{pocket: ^pocket, address: ^address, draft_revision: ^revision} <- identity do
+      case {phase, receiver_phase, identity} do
+        {"prepared", "prepared", %{preceding: ^turn}} ->
+          "current prepared plane"
+
+        {"retained receipt", "acquired", %{turn: ^turn, material: material}}
+        when is_binary(material) ->
+          if local[:material] == material, do: "retained local receipt plane"
+
+        _ ->
+          nil
+      end
+    else
+      _ -> nil
+    end
+  end
+
+  defp matched_receiver(_, _, _, _, _), do: nil
+
+  defp center_and_up(chart, axle) do
+    table = AtRestTableGauge.table()
+    sign = &CardRelationings.point(&1, chart)
+    structural = sign.(table.structural_table)
+    finished = sign.(table.finished_table)
+    native_up = Computatorium.axes().up
+    up = sub(sign.(native_up), sign.([0, 0, 0]))
+    cob = add(structural, scale(up, Computatorium.measures().cob_up))
+
+    crossings =
+      for %{id: id, signed: corners} <- AtRestRegarding.standings(chart), into: %{} do
+        forward_inside =
+          case ProjectioningManifold.incidence(corners, finished, up) do
+            %{inside: true, parameter: parameter} when parameter > 0 -> true
+            _ -> false
+          end
+
+        {id, forward_inside}
+      end
+
+    [left, _, front] = hd(axle.axle)
+    [right, _, back] = List.last(axle.axle)
+    [_, level, _] = axle.origin
+
+    %{
+      disposition: "REGISTERED comparison · operative bridge GENUINELY YELLOW",
+      structural_center: structural,
+      finished_center: finished,
+      signed_up: up,
+      cob_up_one: cob,
+      cob_above_finished: norm(sub(cob, finished)),
+      ordered_axle:
+        Enum.map(
+          [
+            [left, level, front],
+            [right, level, front],
+            [right, level, back],
+            [left, level, back]
+          ],
+          sign
+        ),
+      pure_up_forward_inside: crossings,
+      required: "Oriented opening and signed embodied-to-axial transform."
+    }
+  end
 
   defp monitor(side, file, occurrence) do
     native = ProjectioningManifold.reliable()

@@ -164,6 +164,8 @@ export class EncompassingCards {
     this.bearing = null
     this.item("source").open = false
     this.item("shared-seat").open = false
+    this.item("operative-seam").open = false
+    this.item("operative-seam").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
     this.referenceElection = null
     this.clearReading()
@@ -292,7 +294,7 @@ export class EncompassingCards {
     for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")
     this.item("stations").hidden = true
     this.item("reading").hidden = true
-    for (const name of ["shared-turn", "shared-support", "shared-standing", "shared-course"]) {
+    for (const name of ["shared-approval", "shared-turn", "shared-support", "shared-standing", "shared-course", "operative-roots"]) {
       this.item(name).replaceChildren()
     }
     this.setUnderside(false)
@@ -389,6 +391,32 @@ export class EncompassingCards {
     this.read(request, reply => receive(reply, true))
   }
 
+  showOperativeSeam(seam) {
+    this.item("operative-seam").hidden = !seam
+    if (!seam) return
+    const {mounting, center_and_up: center, optics, road_and_gauge: road, receiving} = seam
+    const forward = Object.values(center.pure_up_forward_inside).filter(Boolean).length
+    const roots = [
+      ["A · Seat and upright Frame", mounting.disposition,
+        `Square Axle datum ${point(mounting.axle_origin)} · ${mounting.required}`],
+      ["B · Center and UP", center.disposition,
+        `Structural Table ${point(center.structural_center)} · finished Table ${point(center.finished_center)} · COB UP ONE ${point(center.cob_up_one)} · finite forward hits in the pure-UP comparison: ${forward} · ${center.required}`],
+      ["C · Glass, Eye and following Light", optics.disposition,
+        `${optics.local_plane ?? "Local plane unelected"} · ${optics.required}`],
+      ["D · Road and OAG", road.disposition,
+        `${road.local_road_registered ? "Local Road registration observed" : "Local Road registration unavailable in this read"} · ${road.required}`],
+      ["E · Receiving and PINNING", receiving.disposition,
+        `${receiving.local_occurrence} · ${receiving.material_action} · ${receiving.required}`]
+    ]
+    this.item("operative-roots").replaceChildren(...roots.flatMap(([label, disposition, content]) => {
+      const term = document.createElement("dt")
+      term.textContent = label
+      const detail = document.createElement("dd")
+      detail.textContent = `${disposition} · ${content}`
+      return [term, detail]
+    }))
+  }
+
   show(reading) {
     this.reading = reading
     this.root.dataset.reading = JSON.stringify(reading)
@@ -398,6 +426,10 @@ export class EncompassingCards {
     const seat = reading.shared_seat
     this.item("shared-seat").hidden = !seat
     if (seat) {
+      const approval = seat.approval
+      this.item("shared-approval").textContent =
+        `${approval.office} within ${approval.locality}. ${approval.cob} ${approval.perch} ${approval.beholding}`
+      this.showOperativeSeam(seat.operative_seam)
       const adjacent = (label, card) => card ?
         `${label}: ${card.title} · ${extent(card.endpoint_gap)} u between registered path endpoints` :
         `${label}: end of native order`

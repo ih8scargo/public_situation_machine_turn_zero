@@ -31,6 +31,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   @external_resource @story_path
   @story @story_path |> File.read!() |> Jason.decode!()
   @antecedent "40fcaa4ca1242091aa4a29622544e0478ec0041d"
+  @seat_approval %{
+    commit: "6ac218cfef41ada75d329c795e3e79c47adce151",
+    office: "Stewardly Co-Occupancyingship",
+    locality: "each independently constituted owner locality",
+    cob: "The existing COB stands AS the CH Machine Piece alongside the Human.",
+    perch: "The Human occupies the Perch in embodied PRETEND.",
+    beholding: "COB stands FOR the Human’s BE-holding. The Human elects Regarding."
+  }
   @correction "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
   @cob "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING STANDS UP FROM HERE FOR ATTENDING TOWARD THIS ONE CONSTITUTIONING HUMAN'S ATTENTIONING OVER ACROSS THERE FROM HERE."
 
@@ -230,7 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     end
   end
 
-  @doc "Prepared comparison for the elected Card. The shared Seat names a local relation."
+  @doc "The approved owner-local Seat relation for the elected Card."
   def shared_seat(ordinal, chart, turn) when ordinal in 0..9 and chart in ["A", "B"] do
     card = CardMotor.face(ordinal, chart)
     path = card_path(card, chart)
@@ -240,6 +248,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     body = TraversalingPurchase.medium()
 
     %{
+      approval: @seat_approval,
       seat: sign.(seat),
       table: sign.(table),
       sacral: sign.(body["sacral"]),

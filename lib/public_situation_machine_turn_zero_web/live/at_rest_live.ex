@@ -708,7 +708,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       restep = socket.assigns.context.restep
       plane = restep.acquired || if(reading.chart == "A", do: restep.prepared)
       receiver = AtRestRegarding.receiver(plane, reading.chart)
-      reading = Map.put(reading, :receiver, receiver)
+
+      reading =
+        reading
+        |> Map.put(:receiver, receiver)
+        |> put_in(
+          [:shared_seat, :operative_seam],
+          PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts.local_roots(
+            reading.chart,
+            context.turn,
+            restep,
+            receiver
+          )
+        )
 
       reading =
         if params["bearings"],
