@@ -99,6 +99,58 @@ try {
   const start=await a.snapshot(), landing=await b.snapshot()
   assert.equal(start.standing.turn,1)
   assert.equal(landing.standing.turn,0)
+  // Exercise both independent receivers before either owner opens Hailing.
+  const annex = async (actor, other, baseline, untouched, order) => {
+    const {page,button} = actor
+    const panel = page.locator("#at-rest-architecture")
+    if (await panel.getAttribute("open")===null) await button(panel.locator(":scope > summary"))
+    const press = (action,value) => button(panel.locator(`[data-architecture="${action}"]` +
+      (value===undefined ? "" : `[data-value="${value}"]`)).filter({visible:true}))
+    const aperture = page.locator("#at-rest-aperture")
+    const read = () => aperture.evaluate(el=>JSON.parse(el.dataset.architectureReading))
+    await press("open","framing")
+    await press("framing-panel","diorama")
+    await press("framing-seat")
+    const initial = (await read()).seat
+    assert.equal(initial.reference,null)
+    const results = []
+    for (const index of order) {
+      const key = initial.receivers[index].key
+      const started = performance.now()
+      await press("seat-receiver",index)
+      await page.waitForFunction(key=>JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).seat?.reference?.pocket===key,key)
+      const elapsed = performance.now()-started
+      const seat = (await read()).seat
+      const ref = seat.reference
+      assert.equal(ref.monitor_depth,null)
+      assert.equal(ref.acquired,false)
+      assert.equal(ref.mounted,false)
+      assert.deepEqual(ref.charts.A.origin,seat.here_here)
+      assert.deepEqual(ref.charts.B.origin,seat.receivers[index].target_b)
+      for (const side of ["A","B"]) {
+        const c = ref.charts[side]
+        assert.ok(c.residual<1e-9 && c.eye.receiving.inside)
+        const status = await page.locator("#at-rest-architecture-status").textContent()
+        assert.ok(status.includes("Origin ["+c.origin.map(n=>n.toFixed(6)).join(", ")+"]"))
+        assert.match(status,/Monitor alone gives no depth/)
+        await press("side")
+      }
+      results.push({index,elapsed,origin:ref.charts.A.origin,reciprocal:ref.charts.B.origin,
+        up:ref.up_by,out:ref.out_by,range:ref.charts.A.eye_range,source:ref.source})
+      assert.deepEqual(await other.snapshot(),untouched)
+      await press("seat-return")
+      assert.deepEqual((await read()).seat,initial)
+    }
+    await press("return")
+    await page.waitForFunction(view=>{
+      const data=document.querySelector("#at-rest-aperture").dataset
+      return !data.architectureReading && data.view===view
+    },baseline.view)
+    assert.deepEqual(await actor.snapshot(),baseline)
+    return results
+  }
+  evidence.annex = {visitor:await annex(b,a,landing,start,[0,1]),teacher:await annex(a,b,start,landing,[1,0])}
   await a.enter()
   await b.enter()
   await b.field("kind").selectOption("saved")

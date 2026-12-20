@@ -417,6 +417,15 @@ export class RecursiveRegarding {
     }
     const corner = this.source.corners[this.corner]
     const receiver = seat.receivers.find(item => item.key === seat.pocket)
+    const ref = seat.reference
+    const signedRef = ref?.charts[this.side]
+    const xyz = p => p.map(x => x.toFixed(6)).join(", ")
+    const annex = signedRef ?
+      `NINTH Observationing Annex · whole Computatorium · ${this.side} · ${ref.source} [${ref.address}]. ` +
+      `Origin [${xyz(signedRef.origin)}] · inverse [${xyz(signedRef.inverse)}]. ` +
+      `FROM HERE · UP BY ${ref.up_by.toFixed(6)} · OUT BY ${ref.out_by.toFixed(6)}. ` +
+      `Eye range ${signedRef.eye_range.toFixed(6)} · bearing ${signedRef.bearing.toFixed(6)}°. ` +
+      "Monitor alone gives no depth. PRETEND only. " : ""
     const ordered = this.reverseCourse ? chronology.slice().reverse() : chronology
     const pointKey = this.side === "A" ? "point" : "reciprocal_point"
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,
@@ -428,7 +437,7 @@ export class RecursiveRegarding {
       seventh: this.source.seventh[this.side],
       status: this.seat ? this.seatRefusal ?? (this.seatReading
         ? `HERE-HERE · Pocketing ${receiver.ordinal} · signed Seat depth ${receiver.signed_seat_depth.toFixed(3)}. ` +
-          `Flat diagonal √2 · finite Seat chord ${seat.seat_chord.toFixed(6)}. ` +
+          annex + `Flat diagonal √2 · finite Seat chord ${seat.seat_chord.toFixed(6)}. ` +
           "The direct Seat-back rays and opaque Monitor refuse mounted transfer."
         : "Seat-back · two WEDGINGS · Regard an elected Pocketing from the held FROM HERE.") :
         corner ? `${corner.location} · ${corner.office} · ${chronology.length ? "signed TURN history" : "no signed TURN in this Holding"}.` :

@@ -4,14 +4,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     CardRelationings,
+    Computatorium,
     EmbodiedRegarding,
+    FirstXtLineage,
     InauguralComingAboard,
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, dot: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [norm: 1, sub: 2, dot: 2, cross: 2]
 
   def read(cards, sources) do
     seat = sources["seat-back"]
@@ -44,24 +47,90 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
       monitor_stock: perch.protected.boxes["cb:monitor"],
       table: perch.protected.table.center,
       receivers: receivers,
+      reference: nil,
       mounted: false
     }
   end
 
   def elect(cards, sources, holding, id) do
-    with %{holding: ^holding} when is_binary(holding) <-
+    with %{holding: ^holding, door: door} when is_binary(holding) <-
            AtRestNativeIII.locative_receipts(cards).first,
+         %{} <- FirstXtLineage.issuing_origin(cards, holding),
+         %{} = pocket <- Enum.find(InauguralComingAboard.pockets(door), &(&1["key"] == id)),
          source = read(cards, sources),
-         %{directed: true} = elected <- Enum.find(source.receivers, &(&1.key == id)) do
+         %{directed: true} = elected <- Enum.find(source.receivers, &(&1.key == id)),
+         true <-
+           PublicSituationMachineTurnZero.Grounding.SeventeenthReference.bounded_address?(
+             elected.address
+           ),
+         %{} = reference <- reference(cards, pocket, elected, source.from_here) do
       {:ok,
        %{
          source
          | pocket: elected.key,
+           reference: reference,
            here_here: elected.target,
            toward_wedgings: triangles(elected.corners)
        }}
     else
       _ -> {:error, "Recover a directed Pocketing in the signed ROOMING for Seat-back Regarding."}
+    end
+  end
+
+  # Only an explicit Pocketing choice supplies a finite plane. The Monitor
+  # image alone has no distance along its ray. Keep the Eye with its Camera.
+  defp reference(cards, pocket, elected, here) do
+    approach = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+
+    charts =
+      for side <- ~w(A B), into: %{} do
+        optical =
+          EmbodiedRegarding.receiving(
+            pocket,
+            elected.address,
+            approach.human_pivot,
+            side,
+            approach.seated_plane
+          )
+
+        origin = optical["target"]
+        inverse = CardRelationings.native_point(origin, side)
+
+        {side,
+         %{
+           origin: origin,
+           inverse: inverse,
+           residual: norm(sub(inverse, elected.target)),
+           here: CardRelationings.point(here, side),
+           eye: optical["eye"],
+           camera: optical["invariantCamera"],
+           sacral: optical["sacral"],
+           bearing: optical["bearing"],
+           pivot: optical["pivot"],
+           monitor: optical["monitorDatum"],
+           directed: optical["directedReceiving"],
+           eye_range: norm(sub(origin, optical["eye"]["origin"]))
+         }}
+      end
+
+    %{across: a, up: u, out: o} = Computatorium.axes()
+    volume = dot(a, cross(u, o))
+    delta = sub(elected.target, here)
+
+    if abs(volume) > 1.0e-10 and
+         Enum.all?(charts, fn {_, c} -> c.directed and c.residual < 1.0e-9 and c.eye_range > 0 end) do
+      %{
+        charts: charts,
+        pocket: elected.key,
+        address: elected.address,
+        source: if(elected.native_receipt, do: "locative address", else: "prepared center"),
+        across: dot(delta, cross(u, o)) / volume,
+        up_by: dot(delta, cross(o, a)) / volume,
+        out_by: dot(delta, cross(a, u)) / volume,
+        monitor_depth: nil,
+        mounted: false,
+        acquired: false
+      }
     end
   end
 

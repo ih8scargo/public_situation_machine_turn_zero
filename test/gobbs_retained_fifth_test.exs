@@ -574,6 +574,60 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     refute AtRestStringing.returned_section(altered, @holding).wall_calibration.receiver
   end
 
+  test "elect a finite origin only in the current Holding without inferring Monitor depth", s do
+    alias PublicSituationMachineTurnZero.Architecture.{AtRestSeatBack, AtRestScene, Computatorium}
+
+    import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+      only: [add: 2, scale: 2, norm: 1, sub: 2]
+
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    cards = s.first
+    seat = AtRestSeatBack.read(cards, sources)
+    assert is_nil(seat.reference)
+    [a, b] = seat.receivers
+    refute a.native_receipt
+    assert b.native_receipt
+
+    for receiver <- [a, b] do
+      assert {:ok, %{reference: ref}} =
+               AtRestSeatBack.elect(cards, sources, @holding, receiver.key)
+
+      assert ref.pocket == receiver.key
+
+      assert ref.source ==
+               if(receiver.native_receipt, do: "locative address", else: "prepared center")
+
+      refute ref.acquired or ref.mounted
+      assert is_nil(ref.monitor_depth)
+      %{across: x, up: y, out: z} = Computatorium.axes()
+
+      restored =
+        seat.from_here
+        |> add(scale(x, ref.across))
+        |> add(scale(y, ref.up_by))
+        |> add(scale(z, ref.out_by))
+
+      assert norm(sub(restored, receiver.target)) < 1.0e-9
+
+      for side <- ~w(A B) do
+        c = ref.charts[side]
+        assert c.origin == CardRelationings.point(receiver.target, side)
+        assert c.eye["receiving"]["inside"]
+        assert norm(sub(c.inverse, receiver.target)) < 1.0e-9
+        on_ray = fn range -> add(c.eye["origin"], scale(c.eye["direction"], range)) end
+        assert norm(sub(on_ray.(c.eye_range), c.origin)) < 1.0e-9
+        assert norm(sub(on_ray.(c.eye_range / 2), c.origin)) > 0.1
+      end
+
+      assert {:error, _} = AtRestSeatBack.elect(cards, sources, "foreign", receiver.key)
+    end
+
+    assert {:error, _} = AtRestSeatBack.elect(cards, sources, @holding, "unregistered")
+    stale = put_in(cards, ~w(inaugural_coming_aboard evidence address), [999, 999])
+    assert {:error, _} = AtRestSeatBack.elect(stale, sources, @holding, b.key)
+    assert seat == AtRestSeatBack.read(cards, sources)
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 
