@@ -1,0 +1,327 @@
+{
+  "authority": "849802d9159b499f20434dd1282dd7c864ad5bb6",
+  "liveCR002AndStanding": "4e33c44f5fb1182687d326ae970524b5bca77c5e",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "receiptUTC": "2026-12-20T03:11:46Z",
+  "native": {
+    "actual": {
+      "refusals": [
+        "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+        "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+        "The Horn refuses the wrong receiving locality.",
+        "The same Letter refuses a duplicate roll."
+      ],
+      "mounted_receiver": null,
+      "installed_transform": null,
+      "signed_handoff": null
+    },
+    "local_turns": [
+      {
+        "pocket": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            0.0,
+            0.0
+          ],
+          "sourceTurn": 0
+        },
+        "midpoint_comparisons": {
+          "A": {
+            "original": [
+              -0.17658977151660002,
+              0.0,
+              -0.984284538431705
+            ],
+            "positive_midpoint": [
+              -0.984284538431705,
+              0.0,
+              0.17658977151659996
+            ],
+            "negative_midpoint": [
+              0.984284538431705,
+              0.0,
+              -0.17658977151660007
+            ],
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "original": [
+              -0.17658977151659982,
+              -0.9842845384317052,
+              0.0
+            ],
+            "positive_midpoint": [
+              -0.9842845384317052,
+              0.17658977151659977,
+              0.0
+            ],
+            "negative_midpoint": [
+              0.9842845384317052,
+              -0.17658977151659988,
+              0.0
+            ],
+            "inverse_residual": 0.0
+          }
+        },
+        "material_source_resolved": false,
+        "xt": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        ],
+        "yt": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ],
+        "head_axis": {
+          "a": {
+            "origin": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "direction": [
+              0,
+              1,
+              0
+            ]
+          },
+          "b": {
+            "origin": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "pocket": {
+          "source": "rooming:pretend/01/pocketing/02",
+          "sourceAddress": [
+            0.0,
+            0.0
+          ],
+          "sourceTurn": 0
+        },
+        "midpoint_comparisons": {
+          "A": {
+            "original": [
+              -0.17658977151660002,
+              0.0,
+              -0.984284538431705
+            ],
+            "positive_midpoint": [
+              -0.984284538431705,
+              0.0,
+              0.17658977151659996
+            ],
+            "negative_midpoint": [
+              0.984284538431705,
+              0.0,
+              -0.17658977151660007
+            ],
+            "inverse_residual": 0.0
+          },
+          "B": {
+            "original": [
+              -0.17658977151659982,
+              -0.9842845384317052,
+              0.0
+            ],
+            "positive_midpoint": [
+              -0.9842845384317052,
+              0.17658977151659977,
+              0.0
+            ],
+            "negative_midpoint": [
+              0.9842845384317052,
+              -0.17658977151659988,
+              0.0
+            ],
+            "inverse_residual": 0.0
+          }
+        },
+        "material_source_resolved": true,
+        "xt": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "yt": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ]
+        ],
+        "head_axis": {
+          "a": {
+            "origin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "direction": [
+              0,
+              1,
+              0
+            ]
+          },
+          "b": {
+            "origin": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          }
+        }
+      }
+    ],
+    "detached_fixed_face": {
+      "gap": 0.2411784702368731,
+      "offered_min_x": 11.334686821521048,
+      "receiver_max_x": 11.093508351284175
+    },
+    "detached_order_control": {
+      "positive_midpoint": [
+        7.540915502999999,
+        3.294842128,
+        -7.23
+      ],
+      "negative_midpoint": [
+        6.7809563950000005,
+        2.644871242,
+        -7.23
+      ],
+      "material_axis": {
+        "origin": [
+          7.160935949,
+          2.969856685,
+          -7.23
+        ],
+        "direction": [
+          0,
+          0,
+          1
+        ]
+      },
+      "screen_axis": {
+        "origin": [
+          6.0,
+          4.02,
+          -0.7
+        ],
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "half_endpoint": [
+        6.835950506,
+        3.3498362389999996,
+        -7.23
+      ],
+      "opposite_order_separation": 6.995683563967745,
+      "ordered_inverse_residual": 9.930136612989092E-16,
+      "wrong_order_inverse_residual": 6.995683563967745
+    }
+  },
+  "fixedReceiverArchive": {
+    "closestPair": 0.633054612344,
+    "independentlyReplayedGap": true,
+    "scope": "Historical detached [3,9] with finite B SEVENTH fixed; original closest pair is at zero degrees."
+  },
+  "application": {
+    "firstMissingOperand": "Same elected occurrence: B signed finite Receiving Face mounted to fitted support with its Leaf-to-Receiver pivot relation.",
+    "originalDarkGreenLine": null,
+    "orderedMountedPhase": null,
+    "beforeAfterMountedReceiverFace": null,
+    "mountedClearance": null,
+    "furnishingOwnerDirectedMaterialPassage": null
+  },
+  "independent": {
+    "billInterim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7879529699",
+    "earlinePlate": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7879545190",
+    "earlineRays": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7879561592",
+    "earlineDetachedFace": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7879576229"
+  },
+  "verification": {
+    "focusedTests": {
+      "passed": 55,
+      "failed": 0
+    },
+    "protectedFourAQuarry": {
+      "passed": 1,
+      "failed": 0
+    },
+    "sharedSeat": {
+      "build": "115b775d404e02b44dee3f1c402f0badd04311dd",
+      "faces": 20,
+      "order": "A ZERO → NINTH, B NINTH → ZERO",
+      "reciprocalIdentities": true,
+      "unchangedStanding": true,
+      "exactReturn": true,
+      "pageErrors": []
+    },
+    "ordinaryReciprocal": {
+      "build": "115b775d404e02b44dee3f1c402f0badd04311dd",
+      "eye": {
+        "perch": 4.790271226415097,
+        "passage": 1.317524142757886
+      },
+      "light": {
+        "perch": 4.790271226415097,
+        "passage": null
+      },
+      "acceptedDirections": 2,
+      "distinctAuthoredTerms": true,
+      "exactReturn": true
+    }
+  },
+  "standing": [
+    "AT REST YELLOW",
+    "Human Furnishing suspended",
+    "RE-SOUNDING PENDING UN-BUTTONING",
+    "Favorable PRETEND OVER ACROSS stands",
+    "Outside-Floor FOR PRETENDING"
+  ]
+}
