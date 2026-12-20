@@ -438,6 +438,7 @@ class Aperture {
       group.children.filter(part => part.isMesh && !part.material.transparent))
     this.watchSize = new ResizeObserver(() => this.resize())
     this.watchSize.observe(this.canvas)
+    this.listen(window, "blur", () => this.cancelOnOnDrag())
     this.watchSize.observe(this.element("current"))
     for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "lostpointercapture"]) {
       this.listen(this.aperture, type, event => this.pointer(event))
@@ -2394,6 +2395,7 @@ class Aperture {
       return
     }
     if (action === "on-on-return") {
+      if (this.onOnDrag?.pair) return this.cancelOnOnDrag()
       this.requestOnOn("return")
       return
     }
@@ -2670,60 +2672,125 @@ class Aperture {
     })
   }
 
+  barContact(event) {
+    const [from, toward] = this.architecture.source.on_on.bar.endpoints.map(vector)
+    const bounds = this.canvas.getBoundingClientRect()
+    const ndc = new THREE.Vector2(2 * (event.clientX - bounds.left) / bounds.width - 1,
+      1 - 2 * (event.clientY - bounds.top) / bounds.height)
+    this.ray.setFromCamera(ndc, this.camera)
+    const point = new THREE.Vector3()
+    this.ray.ray.distanceSqToSegment(from, toward, undefined, point)
+    const hit = point.clone().project(this.camera)
+    if (Math.hypot((hit.x - ndc.x) * bounds.width / 2, (hit.y - ndc.y) * bounds.height / 2) > 12)
+      return null
+    const half = Math.sign(point.distanceToSquared(from) - point.distanceToSquared(toward))
+    from.project(this.camera)
+    toward.project(this.camera)
+    const axis = new THREE.Vector2((toward.x - from.x) * bounds.width / 2,
+      (from.y - toward.y) * bounds.height / 2)
+    const span = axis.length()
+    if (span < 16) return null
+    return {id: event.pointerId, type: event.pointerType, start: [event.clientX, event.clientY],
+      axis: axis.normalize(), span, point: point.toArray(), half, delta: 0}
+  }
+
   purchaseOnOn(event) {
     const architecture = this.architecture
     if (this.furnishing || architecture?.section !== "on-on" || architecture.closure) return false
     const drag = this.onOnDrag
     if (event.type === "pointerdown") {
-      if (!event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
-          drag || this.onOnRequest) return false
-      const [from, toward] = architecture.source.on_on.bar.endpoints.map(vector)
-      const bounds = this.canvas.getBoundingClientRect()
-      const ndc = new THREE.Vector2(2 * (event.clientX - bounds.left) / bounds.width - 1,
-        1 - 2 * (event.clientY - bounds.top) / bounds.height)
-      this.ray.setFromCamera(ndc, this.camera)
-      const contact = new THREE.Vector3()
-      this.ray.ray.distanceSqToSegment(from, toward, undefined, contact)
-      const hit = contact.clone().project(this.camera)
-      if (Math.hypot((hit.x - ndc.x) * bounds.width / 2, (hit.y - ndc.y) * bounds.height / 2) > 12)
-        return false
-      from.project(this.camera)
-      toward.project(this.camera)
-      const axis = new THREE.Vector2((toward.x - from.x) * bounds.width / 2,
-        (from.y - toward.y) * bounds.height / 2)
-      const span = axis.length()
-      if (span < 16) return false
-      const station = architecture.onOn?.station ?? architecture.source.on_on.station
-      this.onOnDrag = {id: event.pointerId, start: [event.clientX, event.clientY],
-        axis: axis.normalize(), span, point: architecture.onOn?.contact ?? contact.toArray(),
-        station, current: station}
+      if (drag?.pair) return true
+      const joining = drag && drag.first.type === "touch" && event.pointerType === "touch"
+      if (event.button !== 0 || event.target !== this.canvas || this.onOnRequest ||
+          (!joining && (!event.isPrimary || drag || this.contacts.size))) return Boolean(drag)
+      const contact = this.barContact(event)
+      if (!drag) {
+        if (!contact) return false
+        const station = architecture.onOn?.station ?? architecture.source.on_on.station
+        this.onOnDrag = {id: contact.id, first: contact, station, architecture, context: this.context}
+      } else {
+        if (drag.first.id === contact?.id) return true
+        if (!contact || contact.half * drag.first.half !== -1) {
+          this.cancelOnOnDrag("Hold opposite halves of the gold Bar.")
+          return true
+        }
+        drag.pair = [drag.first, contact].sort((a,b) => a.half - b.half)
+        architecture.onOnPreview = null
+      }
       this.aperture.setPointerCapture(event.pointerId)
+      if (drag?.pair) this.previewBarPair(drag)
       return true
     }
-    if (drag?.id !== event.pointerId) return false
-    if (event.type === "pointermove") {
-      const displacement = new THREE.Vector2(event.clientX - drag.start[0], event.clientY - drag.start[1])
-      drag.current = drag.station + Math.round(displacement.dot(drag.axis) * 6 / drag.span)
-      const [left, right] = architecture.source.on_on.bar.endpoints.map(vector)
-      const fraction = Math.min(1, Math.max(0, .5 + drag.current / 6))
-      architecture.onOnPreview = left.lerp(right, fraction).toArray()
-      architecture.draw()
-      this.invalidate()
+    if (!drag) return false
+    const contact = (drag.pair ?? [drag.first]).find(item => item.id === event.pointerId)
+    if (!contact) return true
+    if (event.type === "pointermove" && this.aperture.hasPointerCapture(contact.id)) {
+      const displacement = new THREE.Vector2(event.clientX - contact.start[0], event.clientY - contact.start[1])
+      const delta = Math.round(displacement.dot(contact.axis) * 6 / contact.span)
+      if (delta === contact.delta) return true
+      contact.delta = delta
+      if (drag.pair) this.previewBarPair(drag)
+      else {
+        const [left, right] = architecture.source.on_on.bar.endpoints.map(vector)
+        const fraction = Math.min(1, Math.max(0, .5 + (drag.station + delta) / 6))
+        architecture.onOnPreview = left.lerp(right, fraction).toArray()
+        architecture.draw()
+        this.invalidate()
+      }
     } else {
       this.cancelOnOnDrag()
-      if (event.type === "pointerup" && drag.current !== drag.station) this.moveOnOn(drag.current, drag.point)
+      if (!drag.pair && event.type === "pointerup" && contact.delta)
+        this.moveOnOn(drag.station + contact.delta, architecture.onOn?.contact ?? contact.point)
     }
     return true
   }
 
-  cancelOnOnDrag() {
+  previewBarPair(drag) {
+    // One request in flight. Intermediate motion is superseded, never replayed.
+    if (drag.pending) {
+      drag.dirty = true
+      return
+    }
+    const {architecture, context, pair} = drag
+    const token = this.onOnToken
+    const side = architecture.onOn?.side ?? architecture.side
+    const data = token ? {operation: "pair", token, side, source: architecture.source.on_on.bar.source,
+      contacts: pair.map(({id, point, delta}) => ({id, point, delta}))} : {operation: "begin"}
+    drag.pending = true
+    this.sendPreference("at-rest-on-on", data, reply => {
+      if (this.onOnDrag !== drag) return
+      drag.pending = false
+      if (this.context !== context || this.architecture !== architecture || this.onOnToken !== token ||
+          architecture.section !== "on-on" || pair.some(c => !this.aperture.hasPointerCapture(c.id)))
+        return this.cancelOnOnDrag()
+      if (reply.refusal) return this.cancelOnOnDrag(reply.refusal)
+      if (!token && reply.token) this.onOnToken = reply.token
+      if (drag.dirty || (!token && reply.token)) {
+        drag.dirty = false
+        return this.previewBarPair(drag)
+      }
+      if (!reply.pair) return this.cancelOnOnDrag("Recover the current signed Bar.")
+      architecture.barPair = reply.pair
+      architecture.draw()
+      this.renderArchitecture()
+    })
+  }
+
+  cancelOnOnDrag(reason) {
     const drag = this.onOnDrag
     if (!drag) return
     this.onOnDrag = null
-    if (this.aperture.hasPointerCapture(drag.id)) this.aperture.releasePointerCapture(drag.id)
-    this.architecture.onOnPreview = null
-    this.architecture.draw()
-    this.invalidate()
+    for (const {id} of drag.pair ?? [drag.first]) {
+      if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
+    }
+    const {architecture} = drag
+    architecture.onOnPreview = null
+    architecture.barPair = null
+    if (architecture !== this.architecture) return
+    if (reason) architecture.onOnRefusal = reason
+    architecture.draw()
+    if (drag.pair || reason) this.renderArchitecture()
+    else this.invalidate()
   }
 
   moveOnOn(station, point) {
@@ -2736,6 +2803,7 @@ class Aperture {
   }
 
   requestOnOn(operation, data = {}, then) {
+    this.cancelOnOnDrag()
     if (operation === "return") {
       this.score?.clear()
       this.onOnRequest = null
@@ -2928,7 +2996,7 @@ class Aperture {
         choice.setAttribute("aria-pressed", String(Boolean(receiver && reading.seat.pocket === receiver.key)))
       }
       panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
-      this.element("on-on-return").disabled = !reading.readback
+      this.element("on-on-return").disabled = !reading.readback && !reading.pair
       const reciprocal = this.element("on-on-reciprocal")
       reciprocal.disabled = !reading.readback || Boolean(reading.closure)
       reciprocal.textContent = reading.readback?.side === "B" ? "Regard FROM HERE" : "Regard FROM OVER ACROSS"
@@ -4067,6 +4135,7 @@ class Aperture {
   }
 
   destroy() {
+    this.cancelOnOnDrag()
     this.conjointRegard?.release(false, false)
     if (this.roomingRegard) discard(this.roomingRegard.drawing)
     this.roomingFashion?.reset(false)

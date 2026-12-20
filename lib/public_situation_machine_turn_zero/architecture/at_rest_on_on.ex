@@ -142,6 +142,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     end
   end
 
+  @doc "Read two simultaneous Bar purchases without advancing either the held station or its token."
+  def preview_pair(
+        %{revision: revision, token: token, closure: nil} = state,
+        revision,
+        cards,
+        holding,
+        %{
+          "token" => token,
+          "side" => side,
+          "source" => source,
+          "contacts" => [
+            %{"id" => l, "point" => lp, "delta" => dl},
+            %{"id" => r, "point" => rp, "delta" => dr}
+          ]
+        }
+      )
+      when side in ["A", "B"] and is_integer(l) and is_integer(r) and l != r and
+             is_integer(dl) and is_integer(dr) do
+    station = state.approach.bar_scan
+    limit = state.instrument.limit
+
+    with :ok <- check_subject(cards, holding, state.subject),
+         true <- state.regarding_side in [nil, side],
+         %{source: ^source, endpoints: [left, right]} <- state.instrument.bar,
+         {:ok, a} <- contact(lp, left, right),
+         {:ok, b} <- contact(rp, left, right),
+         mid = midpoint(left, right),
+         true <- dot(sub(a, mid), sub(right, left)) < 0,
+         true <- dot(sub(b, mid), sub(right, left)) > 0,
+         true <- abs(station + dl) <= limit and abs(station + dr) <= limit,
+         %{"corners" => [p, q, s, t] = face} <- state.subject.receiver do
+      # Apply the existing single-station pose to each ordered edge of FOUR.
+      # Equal stations recover the ordinary rigid pose. No strain law is assumed.
+      reference = Computatorium.reference()
+
+      pose = fn delta, points ->
+        TransverseRegarding.move_section(
+          reference,
+          %{state.approach | bar_scan: station + delta},
+          points
+        ).points
+      end
+
+      [p1, t1] = pose.(dl, [p, t])
+      [q1, s1] = pose.(dr, [q, s])
+
+      preview = %{
+        subject: Map.take(state.subject, [:source, :revision, :pocket, :address, :turn]),
+        side: side,
+        source: source,
+        station: station,
+        contacts: [%{id: l, point: a, delta: dl}, %{id: r, point: b, delta: dr}],
+        common: (dl + dr) / 2,
+        differential: (dr - dl) / 2,
+        prior: pose.(0, face),
+        corners: [p1, q1, s1, t1]
+      }
+
+      {:ok, state, %{pair: preview}}
+    else
+      {:error, _} = error -> error
+      _ -> {:error, "Hold opposite halves of the same signed Bar within its station limits."}
+    end
+  end
+
+  def preview_pair(_, _, _, _, _), do: {:error, "Recover both contacts on the current Bar."}
+
   def operate(%{revision: revision, token: token} = state, revision, %{
         "token" => token,
         "operation" => "return"

@@ -211,6 +211,91 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert hd(after_upgrade["traversaling_purchase"]["turns"]) == current(historical)
   end
 
+  test "paired Bar preview preserves the signed draft and applies one native pose per edge", s do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      AtRestScene,
+      AtRestOnOn,
+      Computatorium,
+      TransverseRegarding
+    }
+
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    {:ok, state} = AtRestOnOn.begin(s.draft, sources, @holding, 7)
+    [left, right] = state.instrument.bar.endpoints
+
+    contacts = fn l, r ->
+      [
+        %{"id" => 11, "point" => left, "delta" => l},
+        %{"id" => 22, "point" => right, "delta" => r}
+      ]
+    end
+
+    data = %{
+      "source" => state.instrument.bar.source,
+      "token" => state.token,
+      "side" => "A",
+      "contacts" => contacts.(0, 0)
+    }
+
+    preview = fn patch ->
+      AtRestOnOn.preview_pair(state, 7, s.draft, @holding, Map.merge(data, patch))
+    end
+
+    pose = fn delta ->
+      TransverseRegarding.move_section(
+        Computatorium.reference(),
+        %{state.approach | bar_scan: state.approach.bar_scan + delta},
+        state.subject.receiver["corners"]
+      ).points
+    end
+
+    for {l, r} <- [{0, 0}, {1, 1}, {-1, -1}, {1, -1}, {1, 2}, {0, 1}, {-1, 0}] do
+      assert {:ok, ^state, %{pair: pair}} = preview.(%{"contacts" => contacts.(l, r)})
+      assert pair.common - pair.differential == l and pair.common + pair.differential == r
+      assert pair.subject.pocket == state.subject.pocket
+      assert pair.prior == pose.(0)
+      [a, _, _, d] = pose.(l)
+      [_, b, c, _] = pose.(r)
+      assert pair.corners == [a, b, c, d]
+    end
+
+    [a, b] = contacts.(1, 1)
+
+    for patch <- [
+          %{"contacts" => [a]},
+          %{"contacts" => [a, %{b | "id" => 11}]},
+          %{"contacts" => [b, a]},
+          %{"contacts" => [a, %{b | "point" => left}]},
+          %{"contacts" => [%{a | "point" => [0, 0, 0]}, b]},
+          %{"contacts" => contacts.(6, 0)},
+          %{"contacts" => contacts.(0, -6)},
+          %{"source" => "foreign"},
+          %{"token" => "old"},
+          %{"side" => "other"}
+        ] do
+      assert {:error, _} = preview.(patch)
+    end
+
+    assert {:error, _} = AtRestOnOn.preview_pair(state, 8, s.draft, @holding, data)
+    assert {:error, _} = AtRestOnOn.preview_pair(state, 7, s.draft, "other", data)
+    assert {:error, _} = AtRestOnOn.preview_pair(state, 7, s.held, @holding, data)
+
+    assert {:error, _} =
+             AtRestOnOn.preview_pair(%{state | closure: %{}}, 7, s.draft, @holding, data)
+
+    assert {:ok, moved, _} =
+             AtRestOnOn.operate(
+               state,
+               7,
+               Map.merge(data, %{"operation" => "move", "point" => left, "station" => 1})
+             )
+
+    assert {:error, _} = AtRestOnOn.preview_pair(moved, 7, s.draft, @holding, data)
+
+    assert {:ok, ^moved, %{pair: %{station: 1}}} =
+             AtRestOnOn.preview_pair(moved, 7, s.draft, @holding, %{data | "token" => moved.token})
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 

@@ -1238,6 +1238,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             error -> error
           end
 
+        params["operation"] == "pair" ->
+          AtRestOnOn.preview_pair(state, context.receiver_revision, cards, holding, params)
+
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 

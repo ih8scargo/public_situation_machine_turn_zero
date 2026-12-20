@@ -184,6 +184,15 @@ export class RecursiveRegarding {
         stroke(reading.receivers[1].corners, color.six, outlined),
         marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
     }
+    if (this.barPair) {
+      const {prior, corners, contacts} = this.barPair
+      this.group.add(stroke(prior, color.outer, comparison), stroke(corners, color.active, outlined))
+      for (const [i, contact] of contacts.entries()) {
+        const ink = i ? color.six : color.four
+        this.group.add(marker(contact.point, ink, .065),
+          stroke(i ? [corners[1], corners[2]] : [corners[0], corners[3]], ink))
+      }
+    }
     if (this.onOnPreview) this.group.add(marker(this.onOnPreview, color.active, .055))
   }
 
@@ -305,13 +314,17 @@ export class RecursiveRegarding {
     const seat = this.seatReading ?? this.source.seat_back
     if (this.section === "on-on") {
       const reading = this.onOn
-      return {mode: "framing", section: this.section, source, side: this.side,
+      const pair = this.barPair
+      const signed = n => n > 0 ? "+" + n : String(n)
+      const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
+        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · Release either to return.`
+      return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         scan: this.scan ?? null,
         occupied: this.source.coiling.interference,
-        status: this.onOnRefusal ?? (this.closure ? "Shared Ceiling and approaching Flooring · trial fit at the signed boundary." : reading ?
+        status: paired ?? this.onOnRefusal ?? (this.closure ? "Shared Ceiling and approaching Flooring · trial fit at the signed boundary." : reading ?
           `ON-ON station ${reading.station} · ${reading.fold}° · ${reading.reading}` :
-          "FROM HERE · Take hold of the gold Bar and draw along it, or use the station controls.")}
+          "FROM HERE · Draw along the gold Bar or use the station controls. For PRETEND, hold opposite halves with two fingers and slide either or both. Release to return.")}
     }
     if (this.section === "coiling") {
       const {coiling} = this.source
