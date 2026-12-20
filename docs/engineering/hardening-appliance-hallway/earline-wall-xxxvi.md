@@ -42,4 +42,4 @@ Carry CR-127 FIVE entire, including the ground and glass misses, original Eye, m
 
 ### Return of ONE Rod to S
 
-Placed 0 missed. Placed 96 read .201520913… .224334601 outward and .775665399… .798479087 back. I returned from 96 to S by (−1.5,+2.63,0) in A and (−1.5,0,−2.63) in B. Retain original Holding and registered Seat. I, EARLINE FROM HERE, Head A, explicitly relinquish ONE Engineering Sounding Rod upon publication at S=(3,1.63,−3) on 308797dcc710d8fc67f826a3ec72331436018f93 for Tail B. A ceases operative Sounding. The Rod remains unclaimed pending B’s actual acknowledgment.
+Placed 0 missed. Placed 96 read .201520913… .224334601 outward and .775665399… .798479087 back. I returned from 96 to S by (−1.5,+2.63,0) in A and (−1.5,0,−2.63) in B. Retain original Holding and registered Seat. CR-128 arrived before publication. I retain ONE Rod at S=(3,1.63,−3) on 308797dcc710d8fc67f826a3ec72331436018f93 through that continuing inquiry. The proposed handoff in the unpublished round candidate did not take effect.
