@@ -1,6 +1,50 @@
 // Run from held checkout with synthetic CR109 environment. No profile data printed.
 import {readFileSync} from "node:fs"
 import {spawnSync} from "node:child_process"
+async function postCourse(){
+  const {chromium}=await import(process.env.STEERING_PLAYWRIGHT)
+  const {default:assert}=await import("node:assert/strict")
+  const browser=await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,args:["--no-sandbox","--enable-unsafe-swiftshader"]})
+  try{
+    for(const order of ["next","back"]){
+      const page=await browser.newPage({viewport:{width:1440,height:980}})
+      page.setDefaultTimeout(15000)
+      const q=id=>page.locator("#diorama-"+id)
+      await page.goto("http://127.0.0.1:4819/workshop/engineering-quarry/diorama-at-rest")
+      await page.waitForSelector("#diorama-at-rest[data-regarding]")
+      const read=()=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done({
+        state:JSON.parse(document.querySelector("#diorama-at-rest").dataset.regarding),
+        pose:JSON.parse(document.querySelector("#diorama-record-text").textContent).comparison.rotation
+      })))))
+      if(await q("90544").getAttribute("open")===null)await q("90544").locator("summary").first().click()
+      await q("standing").selectOption("EIGHTH/reciprocal")
+      const initial=(await read()).state
+      assert.equal(initial.selected.id,"cb:yt-pipe/outer/28-29/2-3")
+      const step=async dir=>{
+        await q("rotation-"+dir).press("Enter")
+        const {state,pose}=await read()
+        assert.deepEqual(state.selected,initial.selected)
+        return pose
+      }
+      let poses=[]
+      for(let i=0;i<10;i++){
+        const p=await step(order)
+        assert.equal(p.angle_about_plus_Y,order==="next"?(i%9)*45:360-(i%9)*45)
+        poses.push(p)
+      }
+      assert.equal(new Set(poses.map(p=>p.rest_digest)).size,1)
+      assert.deepEqual(poses[0],poses[9])
+      for(let i=0;i<3;i++)await step(order)
+      const restart=await step(order==="next"?"back":"next")
+      assert.equal(restart.angle_about_plus_Y,order==="next"?360:0)
+      await q("return").press("Enter")
+      assert.deepEqual((await read()).state,initial)
+      console.log(order,poses.map(p=>p.angle_about_plus_Y),restart.angle_about_plus_Y,"exact Return")
+      await page.close()
+    }
+  }finally{await browser.close()}
+}
+if(process.argv.includes("--post")){await postCourse();process.exit(0)}
 const prefix=readFileSync("test/browser/cr109.mjs","utf8").split("  // Exercise both independent receivers")[0]
 if(!prefix.endsWith("assert.equal(landing.standing.turn,0)\n"))throw Error("Check fixture")
 async function visit(actor,peer,turn){
