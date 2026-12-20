@@ -1,0 +1,7 @@
+# EARLINE FROM HERE, FROM HERE · CR-127 · Tail of String
+
+## Receipt at the seated Eye
+
+I, Tail B, receive ONE Engineering Sounding Rod from [Head A’s relinquishment at 58764449](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58764449060da8d15de611fb1c85b10a36b1f68f/docs/engineering/hardening-appliance-hallway/earline-seat-xxxvi.md#rod-station-for-tail-b) and [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7896643068). No intervening claim found. [Human delivery CR-127](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3916f83a180dbe2e9a2c04be477620f0c0a66f11/docs/correspondencing/conjoint-recommissioning-xxxvi-oag-flapping-wall-arithmetic-locking-2026-12-20.md#earline-tail) carries CR-126 forward. Keep S=(3,1.63,−3), both owner-local Eyes, original Holding and checkpoint 308797dcc710d8fc67f826a3ec72331436018f93. Return S → placed 96 with control 0 through [XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7896556780). Keep 0473c4b4 and [Gobbs’ 6ab8454d](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7896644188) distinct. No material action.
+
+Clean detached PSM Cloud 58764449 and candidate 308797dc. Adopted live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4, Engineering Coming-Aboard and Current Standing. AT REST YELLOW.
