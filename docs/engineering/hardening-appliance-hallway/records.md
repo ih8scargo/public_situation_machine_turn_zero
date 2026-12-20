@@ -796,3 +796,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Folded and down Apron passage](bill-xxii-janusite-atlas/support-xxv.md)
 
 [XXV · ONE axle, prepared stations and separate accounts](bill-xxii-janusite-atlas/axle-xxv.md)
+
+[XXV · Workshop B continuous separation controls](bill-xxii-janusite-atlas/workshop-xxv.md)
