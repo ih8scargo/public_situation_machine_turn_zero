@@ -99,7 +99,7 @@ const material = (b,packet) => b.hook.evaluate((el,packet)=>new Promise(resolve=
   const app=window.liveSocket.owner(el).getHook(el).appliance
   app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,...packet},resolve)
 }),packet)
-try {
+async function run() {
   const a=await approach(fixture.teacher,layouts[0])
   const b=await approach(fixture.visitor,layouts[resume?2:1])
   const start=await a.snapshot(), landing=await b.snapshot()
@@ -143,6 +143,14 @@ try {
         const pixels = await page.screenshot({clip:{x,y,width,height}})
         return {pose,box,pixels}
       }
+      await press("atlas-focus","body")
+      const body = await atlas()
+      assert.match(body.note,/grounded-HERE.*G to F 0\.175 EX-TENT/)
+      await press("side")
+      assert.notEqual((await atlas()).chart,body.chart)
+      assert.match((await atlas()).note,/G to F 0\.175 EX-TENT/)
+      await press("side")
+      assert.deepEqual(await atlas(),body)
       const frames = []
       await press("atlas-focus","fold")
       const original = await atlas()
@@ -441,8 +449,8 @@ try {
     for (const actor of [a,b]) assert.deepEqual((await material(actor,{action:"read"})).receipts,[])
     assert.deepEqual(errors,[])
     await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
-  } else await exchange()
-  async function exchange() {
+    return
+  }
   for (const [actor,other,baseline,untouched] of visits.reverse()) {
     await actor.arrive(true)
     await annex(actor,other,baseline,untouched,[0],true)
@@ -706,5 +714,6 @@ try {
     purchase:record.purchase,chartInvariant:true,inverse:record.inverse,exactReturn:true,
     unchangedTurns:[1,0],materialReceipts:0,ownSourceRetained:true}
   await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
-  }
-} finally {await browser.close()}
+}
+
+try { await run() } finally { await browser.close() }

@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import {incidence,registerRoom} from "../../assets/js/at-rest-wall.js"
+import {gestureBearing,incidence,registerRoom} from "../../assets/js/at-rest-wall.js"
 
 // Synthetic manual election. Each owner supplies their own translation,
 // scale and axes. Neither an image nor a stored Holding supplies depth.
@@ -103,4 +103,22 @@ test("near parallel targets remain elected independently of remote face instabil
     close(Math.hypot(...delta(r.target,w.screen)),3)
     assert.match(r.hits.find(h=>h.name==="remote").state,angle==="90"?/parallel/:/indeterminate/)
   }
+})
+
+test("Monitor DOWN follows the phone frame and refuses ambiguous depth",()=>{
+  const plane = z=>[[-1,-1,z],[1,-1,z],[1,1,z],[-1,1,z]]
+  const eye=[0,0,0], target=[0,0,3], glass=plane(2)
+  const compare = phone=>gestureBearing(eye,target,glass,phone)
+  for (const [indices,label,sign] of [
+    [[0,1,2,3],"phone DOWN",-1],[[2,3,0,1],"phone UP",1]
+  ]) {
+    const result=compare(indices.map(i=>plane(1)[i]))
+    assert.equal(result.direction,label)
+    close(result.down[1],sign*.5)
+    close(result.up[1],-sign*.5)
+    assert.deepEqual(result.monitor,result.phone)
+  }
+  assert.match(compare([1,2,3,0].map(i=>plane(1)[i])).direction,/lateral/)
+  for (const depth of [-1,0,2,2.5]) assert.ok(compare(plane(depth)).reason)
+  assert.ok(gestureBearing(eye,[4,0,3],glass,plane(1)).reason)
 })

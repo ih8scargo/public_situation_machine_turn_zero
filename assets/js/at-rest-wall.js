@@ -175,7 +175,11 @@ export function describe(result,side) {
     const m = result.mobile
     reading.push("Manual mobile · optical center toward elected point",
       ...m.hits.map((h,i)=>["Phone","Wider Glass","Observationary Net"][i]+" · "+hit(h)),
-      "Viewing point through phone · "+hit(m.through),m.verdict)
+      "Viewing point through phone · "+hit(m.through),m.verdict,
+      m.gesture.down
+        ? "Monitor DOWN at this point · phone Δuv "+xyz(m.gesture.down)+
+          " per Monitor height · UP "+xyz(m.gesture.up)+" · "+m.gesture.direction+" · view only"
+        : "Gesture comparison held · "+m.gesture.reason)
   }
   return reading.concat("Geometric comparison only. Visibility, Light passage and Table hinge unverified.").join("\n")
 }
@@ -272,6 +276,29 @@ function rectangle(input,key) {
   return [[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>add(c,add(mul(x,u*width/2),mul(y,v*height/2))))
 }
 
+// Differentiate the Eye ray through the elected Monitor point onto the
+// held phone. Both rectangles use right/up UV. No swipe is dispatched.
+export function gestureBearing(eye,point,glass,phone) {
+  const ray = sub(point,eye)
+  const monitor = incidence(glass,eye,ray), near = incidence(phone,eye,ray)
+  if (monitor.state!=="interior" || near.state!=="interior" ||
+      monitor.t>1+eps || near.t>=monitor.t-eps)
+    return {reason:"need distinct interior Eye → phone → Monitor → target intersections"}
+
+  const normal = unit(cross(sub(phone[1],phone[0]),sub(phone[3],phone[0])))
+  const down = sub(glass[0],glass[3])
+  const tangent = sub(down,mul(ray,dot(normal,down)/dot(normal,ray)))
+  const delta = [1,3].map(i=>{
+    const axis = sub(phone[i],phone[0])
+    return near.t/monitor.t * dot(tangent,axis)/dot(axis,axis)
+  })
+  if (!finite(delta) || Math.hypot(...delta)<=eps) return {reason:"unresolved direction"}
+  const [u,v] = delta
+  const direction = Math.abs(u)>eps ? "lateral component · no vertical mapping" :
+    v<0 ? "phone DOWN" : "phone UP"
+  return {down:delta,up:delta.map(x=>-x),direction,phone:near.uv,monitor:monitor.uv}
+}
+
 export function mobile(w,input,target) {
   const room = registerRoom(input,w.body.seat)
   const screen = rectangle(input,"phone"), net = rectangle(input,"net")
@@ -293,7 +320,7 @@ export function mobile(w,input,target) {
     else verdict="Registered COB pin reference only · CATCH held for occupied body and optical clearance"
   }
   return {screen:screen.map(room.native),net:net.map(room.native),camera:room.native(camera),
-    eye:room.native(eye),through,hits,verdict}
+    eye:room.native(eye),through,hits,verdict,gesture:gestureBearing(eye,point,room.edges,screen)}
 }
 
 // Minimize over a forward ray and each closed polyline segment. The minimum
