@@ -138,7 +138,10 @@ async function run() {
       let prior = await shot()
       for (let i=0;i<6;i++) {
         const pixels = await shot()
-        if (pixels.equals(prior)) return {pose,box,pixels}
+        if (pixels.equals(prior)) {
+          const center = await page.screenshot({clip:{x:x+width/4,y:y+height/4,width:width/2,height:height/2}})
+          return {pose,box,pixels,center}
+        }
         prior = pixels
       }
       throw Error("Diorama pixels did not settle")
@@ -166,13 +169,13 @@ async function run() {
       const home = await capture()
       assert.equal(await chart(),null)
       assert.deepEqual(home.pose,entering)
-      assert.ok(!home.pixels.equals(across.pixels))
+      assert.ok(!home.center.equals(across.center))
       if (actor===b) await rotate({width:viewport.height,height:viewport.width})
       const rotated = await capture()
       await button(flip)
       const reverse = await capture()
       assert.equal(await chart(),"B")
-      assert.ok(!reverse.pixels.equals(rotated.pixels))
+      assert.ok(!reverse.center.equals(rotated.center))
       if (actor===b) await rotate(viewport)
       const restored = await capture()
       assert.deepEqual(restored.pose,across.pose)
