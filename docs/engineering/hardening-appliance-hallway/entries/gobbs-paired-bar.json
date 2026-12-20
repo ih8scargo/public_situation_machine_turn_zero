@@ -1,0 +1,82 @@
+{
+  "office": "Gobbs · TWO-finger Fashioning FOR PRETENDING",
+  "authority": {
+    "commit": "8cce75981a20e511a9611625a783a0039cfbe2ad",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxv-earline-clasping-roundabout-tail-sail-cloth-2026-12-20.md",
+    "section": "GOBBS — SAME executable",
+    "sha256": "73b93e876727d105553e55c34f0302422fe181d91e6bd4a6a857ddeccd48218d"
+  },
+  "antecedent": "87a3b18fbf8fe533c28d549d6a4a0be51a7c9960",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Carry finite Bar purchase, signed Pocketing, ordinary single drag and refusal through reversible two-contact PRETEND.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Carry finite Bar purchase, signed Pocketing, ordinary single drag and refusal through reversible two-contact PRETEND.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Carry finite Bar purchase, signed Pocketing, ordinary single drag and refusal through reversible two-contact PRETEND.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Carry finite Bar purchase, signed Pocketing, ordinary single drag and refusal through reversible two-contact PRETEND.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Carry finite Bar purchase, signed Pocketing, ordinary single drag and refusal through reversible two-contact PRETEND.",
+      "plan": "carry"
+    }
+  ]
+}
