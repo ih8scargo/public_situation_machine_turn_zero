@@ -77,3 +77,8 @@ Recognize current PSM unhyphenated formative EN forms including ENVISIONIZING as
 ## December 19, 2026 — EX-TENTION-ING · exact two-hyphen form
 
 Recognize dictated extensioning, ex-tensioning and earlier current-use EX-TENTIONING as **EX-TENTION-ING** in the appointed Line FOR Projectioning office. Preserve EX-TENT and EX-TENTS in the countable length office. The Human expressly appoints E-X dash T-E-N-T-I-O-N dash I-N-G; preserve historical text, signed source and stable identifiers without retroactive alteration. [Protected exact form](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08b26b6e4ab71abb3bc38b98d5776693cb007887/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--ex-tention-ing--exact-hyphenation-reaffirmed).
+
+
+## December 20, 2026 — EM-BODYING-MENTING · INHABITATIONING FROM HERE · RODDING
+
+Resolve contemporary unhyphenated embodyingmenting and variants where this Machine office is intended to **EM-BODYING-MENTING**; use **INHABITATIONING FROM HERE** in the newly appointed contemporary phrase. Recognize dictated rodding variants in the specific cylinder/receiving office as **RODDING** (R-O-D-D-I-N-G); do not infer other referents. Historical EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE and exact archival sources remain as furnished. The RODDING–PINNING receiving course's latter portion remains FOR correction. [Protected appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eb7a295e3cd9a6aa8d7c8528abeb5ec5c6c0575/docs/correspondencing/conjoint-recommissioning-xxv-em-bodying-menting-table-sweep-macaroni-netting-rodding-2026-12-20.md).
