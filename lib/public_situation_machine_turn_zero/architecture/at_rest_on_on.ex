@@ -147,7 +147,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   end
 
   @doc "Read ordered edge poses against the finite, unextended source Bar. No WIDTH election."
-  def wall_registration(%{seam: [a, b], bar: [u, v]} = ref, l, r, [p, q, s, t]) do
+  def wall_registration(%{seam: [a, b], bar: [u, v]} = ref, l, r, [p, q, s, t], eye) do
     left = TransverseRegarding.move_section(ref, %{bar_scan: l}, [p, t])
     right = TransverseRegarding.move_section(ref, %{bar_scan: r}, [q, s])
     [p1, t1] = left.points
@@ -162,12 +162,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     inverse = [p0, q0, s0, t0]
     residual = Enum.zip_with(inverse, [p, q, s, t], fn x, y -> norm(sub(x, y)) end) |> Enum.max()
 
+    # Incidence uses three corners. Check the omitted corner and the two axes
+    # before treating the ordered edges as a single rectangle.
+    h = midpoint(p, s)
+    u1 = sub(q1, p1)
+    v1 = sub(t1, p1)
+    error = norm(sub(s1, add(q1, v1)))
+
+    rectangular =
+      l == r and error < 1.0e-9 and norm(u1) > 1.0e-9 and norm(v1) > 1.0e-9 and
+        abs(dot(u1, v1)) < 1.0e-9 * norm(u1) * norm(v1)
+
+    cuts =
+      if rectangular do
+        %{
+          forward: ProjectioningManifold.incidence([p1, q1, s1, t1], eye, sub(h, eye)),
+          reverse: ProjectioningManifold.incidence([q1, p1, t1, s1], h, sub(eye, h))
+        }
+      end
+
     %{
       stations: [l, r],
       degrees: [left.fold, right.fold],
       corners: [p1, q1, s1, t1],
       inverse: inverse,
       registration: %{
+        fixed: [eye, h],
+        center_shift: if(rectangular, do: norm(sub(midpoint(p1, s1), h))),
+        corner_error: error,
+        cuts: cuts,
         grips: %{a: grips, b: Enum.map(grips, &CardRelationings.point(&1, "B"))},
         slide: Enum.map(grips, &along.(&1, center)),
         margins: margins,
@@ -219,10 +242,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       # Equal stations recover the ordinary rigid pose. No strain law is assumed.
       # Only the neutral seam survives from begin/4 in this socket. Never reuse a pose.
       reference = %{seam: seam, bar: [left, right]}
-      trial = wall_registration(reference, station + dl, station + dr, face)
+
+      trial =
+        wall_registration(
+          reference,
+          station + dl,
+          station + dr,
+          face,
+          state.instrument.eye.origin
+        )
+
       prior = TransverseRegarding.move_section(reference, state.approach, face)
 
       preview = %{
+        receiver_revision: revision,
         subject: Map.take(state.subject, [:source, :revision, :pocket, :address, :turn]),
         side: side,
         source: source,

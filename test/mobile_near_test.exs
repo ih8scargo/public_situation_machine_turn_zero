@@ -24,8 +24,20 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
     assert limit == 5
 
     for l <- -limit..limit, r <- -limit..limit do
-      pose = AtRestOnOn.wall_registration(ref, l, r, ref.lower)
+      pose = AtRestOnOn.wall_registration(ref, l, r, ref.lower, [3, 1.63, -3])
       reg = pose.registration
+
+      if l == r do
+        assert reg.corner_error < 1.0e-10
+        %{forward: f, reverse: b} = reg.cuts
+        assert_in_delta f.parameter + b.parameter, 1, 1.0e-10
+        assert_in_delta hd(f.uv) + hd(b.uv), 1, 1.0e-10
+        assert_in_delta List.last(f.uv), List.last(b.uv), 1.0e-10
+      else
+        assert is_nil(reg.cuts)
+        assert reg.corner_error > 0
+      end
+
       assert reg.common - reg.differential == l
       assert reg.common + reg.differential == r
       assert pose.degrees == [9 * l, 9 * r]

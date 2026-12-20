@@ -13,11 +13,18 @@ function wallReading(reg, chart) {
   const grips = reg.grips[chart].map(p=>"["+p.map(fixed).join(", ")+"]").join(" → ")
   const state = reg.margins.some(x=>x < -1e-9) ? "MISS beyond Bar" :
     reg.margins.some(x=>Math.abs(x)<1e-9) ? "Bar end" : "inside Bar"
+  const ray = hit => {
+    if(!hit) return "parallel"
+    const finite=hit.inside && hit.parameter>=0 && hit.parameter<=1
+    return (finite?"inside":"MISS")+" t "+hit.parameter.toFixed(9)+" UV "+hit.uv.map(x=>x.toFixed(6)).join(", ")
+  }
+  const cuts=reg.cuts ? "Fixed H (native) ["+reg.fixed[1].map(x=>x.toFixed(6)).join(", ")+"], center shift "+reg.center_shift.toFixed(6)+". S → H "+ray(reg.cuts.forward)+" · H → S reversed face "+ray(reg.cuts.reverse) :
+    "Separate edges only · rectangular test withheld"
   return "Flaps · common "+reg.common+" · differential "+reg.differential+" stations. "+
     "Grip L/R "+chart.toUpperCase()+" "+grips+". Slide "+pair(reg.slide)+
     " · Bar margin "+pair(reg.margins)+" ("+state+"). Projected span "+fixed(reg.original)+" → "+
     fixed(reg.projected)+" · edge length changes "+pair(reg.span_change)+" EX-TENTS. "+
-    "Inverse error "+reg.residual.toExponential(1)+". WIDTH unelected · no Window or mounted lock."
+    "Fourth-corner error "+reg.corner_error.toFixed(6)+". "+cuts+". Inverse error "+reg.residual.toExponential(1)+". WIDTH unelected · no Window or mounted lock."
 }
 
 // discard() disposes the whole local scene, so own both shared geometries.
@@ -449,6 +456,8 @@ export class RecursiveRegarding {
           mark(p,ink)
           line(i ? wall.corners.slice(1,3) : [wall.corners[0],wall.corners[3]],ink)
         })
+        line(reg.fixed,color.outer,comparison)
+        mark(reg.fixed[1])
         line(gauge.section,color.outer,comparison)
         const hits=a.gauge_return.forward
         if(hits) line(hits.map(h=>h.a),color.active)
@@ -749,7 +758,8 @@ export class RecursiveRegarding {
         marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
     }
     if (this.barPair) {
-      const {prior, corners, contacts} = this.barPair
+      const {prior, corners, contacts, registration} = this.barPair
+      this.group.add(stroke(registration.fixed,color.outer,comparison),marker(registration.fixed[1],color.active,.045))
       this.group.add(stroke(prior, color.outer, comparison), stroke(corners, color.active, outlined))
       for (const [i, contact] of contacts.entries()) {
         const ink = i ? color.six : color.four
@@ -881,7 +891,7 @@ export class RecursiveRegarding {
       const pair = this.barPair
       const signed = n => n > 0 ? "+" + n : String(n)
       const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
-        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase())
+        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · IDs ${pair.contacts.map(c=>c.id).join("/")} · receiver ${pair.receiver_revision} · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase())
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         scan: this.scan ?? null,

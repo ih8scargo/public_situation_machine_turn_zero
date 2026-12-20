@@ -225,7 +225,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
     poses =
       for {l, h} <- stations do
-        AtRestOnOn.wall_registration(wall, l, h, [p, q1, r, t])
+        AtRestOnOn.wall_registration(wall, l, h, [p, q1, r, t], s)
       end
 
     %{
