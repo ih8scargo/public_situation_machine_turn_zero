@@ -44,7 +44,7 @@ for (const [index,layout] of layouts.entries()) {
   })
 }
 
-import {roundabout,mobile} from "../../assets/js/at-rest-wall.js"
+import {roundabout,mobile,closestCourse} from "../../assets/js/at-rest-wall.js"
 const w = {faces:{reliable_four:wall},screen:[3,.4,-1],body:{seat},
   reciprocal:{origin:[3,3.02,3],axes:[[1,0,0],[0,0,-1],[0,1,0]]},
   axes:{across:[1,0,0],up:[0,1,0],out:[0,0,1]},
@@ -82,4 +82,15 @@ test("same ray can cross Net with no acquired COB. A qualified pin is reference 
   assert.match(mobile(registered,{...input,viewer:"2 1 0"},pin).verdict,/Eye/)
   assert.match(mobile(registered,input,[3,1,0]).verdict,/changed/)
   assert.throws(()=>mobile(w,{...input,optical:"0 1 2"},pin))
+})
+
+test("finite Tunnel segments keep the closest forward point and refuse a backward extension",()=>{
+  const gap=points=>closestCourse([0,0,0],[0,0,1],points)
+  const cross=gap([[1,0,3],[-1,0,3]])
+  close(cross.gap,0)
+  close(cross.s,.5)
+  close(cross.t,3)
+  close(gap([[1,0,-2],[-1,0,-2]]).gap,2)
+  close(gap([[1,0,-3],[1,0,4]]).gap,1)
+  close(gap([[1,0,2],[1,0,2]]).gap,1)
 })

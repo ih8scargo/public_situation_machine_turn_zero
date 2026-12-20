@@ -248,6 +248,7 @@ export class RecursiveRegarding {
       mark(path.at(-1))
     }
     this.atlasBounds = new THREE.Box3().setFromObject(group)
+    if (all) for (const p of this.source.volumes.eight) this.atlasBounds.expandByPoint(vector(p))
   }
 
   view() {
@@ -298,6 +299,12 @@ export class RecursiveRegarding {
           stroke([a,c],color.six,comparison),stroke([b,d],color.six,comparison),
           stroke([trial.from,trial.target],color.active),marker(trial.target,color.active,.075),
           stroke(seat.wall.seam,color.outer),stroke(seat.wall.faces.monitor_near,color.outer,outlined))
+        if (trial.ray?.tunnel) {
+          const {point,foot,gap} = trial.ray.tunnel
+          this.group.add(stroke(seat.wall.tunnel,color.six),stroke(seat.wall.cage,color.four,outlined),
+            marker(point,color.blocked,.04))
+          if (gap>1e-9) this.group.add(stroke([point,foot],color.blocked,comparison))
+        }
         if (trial.ray) {
           const {center,target} = trial.ray
           this.group.add(stroke([center,target],color.six),marker(center,color.outer,.045),marker(target,color.six,.05))

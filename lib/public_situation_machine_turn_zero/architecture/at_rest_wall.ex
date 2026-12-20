@@ -35,6 +35,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
       cob: acquired,
       tamping: Map.new(tamp.frames, fn {name, frame} -> {name, Enum.take(frame.boundary, 4)} end),
       pointing: tamp.pointingable,
+      cage: Enum.take(hd(sources["letter-cage"].shapes).points, 4),
+      tunnel: hd(sources["tunneling-reference"].shapes).points,
+      doors: Map.new(for {"ROOMING/" <> _ = id, t} <- sources, do: {id, hd(t.shapes).points}),
       bar: AtRestOnOn.instrument(sources).bar.endpoints,
       cards: EncompassingCards.index(),
       facet_assignment: nil

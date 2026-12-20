@@ -164,6 +164,7 @@ export function describe(result,side) {
       xyz(side==="A"?ray.center:ray.centerB)+" → "+xyz(side==="A"?ray.target:ray.b)+" · inverse A "+xyz(ray.back),
       "From Screen · UP BY "+ray.up.toFixed(5)+" · OUT BY "+ray.out.toFixed(5),
       "Eye / Light origin distances from elected line "+xyz(ray.offsets),
+      ...(ray.tunnel?["Tunnel segment "+(ray.tunnel.index+1)+" · forward ray gap "+ray.tunnel.gap.toFixed(5)+" · reference only"]:[]),
       ...ray.hits.map(h=>h.name+" · "+hit(h)),
       ray.cob?"Local COB · TURN "+ray.cob.turn+" · "+ray.cob.phase.office+" · carried "+ray.cob.phase.carried+" · pin A "+xyz(ray.cob.pin):"No acquired COB reference",
       "Provisional Turning Sounding Cups · origin Table / receiving sacral reference only",
@@ -230,6 +231,8 @@ export function roundabout(w,input,address) {
     faces["lower "+p.degrees] = p.lower
     faces["upper "+p.degrees] = p.upper
   }
+  if (w.cage) faces.letter_cage = w.cage
+  Object.assign(faces,w.doors)
   if (w.cob) faces.seventh = w.cob.reference
   const hits = Object.entries(faces).map(([name,corners])=>{
     const h = incidence(corners,center,direction)
@@ -243,7 +246,8 @@ export function roundabout(w,input,address) {
   if (Math.abs(det)<=eps) throw Error("No signed OAG basis.")
   const line = unit(direction)
   const offsets = [w.rays.eye,w.rays.light].map(ray=>norm(cross(sub(ray.origin,center),line)))
-  return {center,target,back,b:sign(target),centerB:sign(center),hits,offsets,
+  const tunnel = w.tunnel && closestCourse(center,line,w.tunnel)
+  return {center,target,back,tunnel,b:sign(target),centerB:sign(center),hits,offsets,
     up:dot(direction,cross(z,x))/det,out:dot(direction,cross(x,y))/det}
 }
 
@@ -277,4 +281,27 @@ export function mobile(w,input,target) {
   }
   return {screen:screen.map(room.native),net:net.map(room.native),camera:room.native(camera),
     eye:room.native(eye),through,hits,verdict}
+}
+
+// Minimize over a forward ray and each closed polyline segment. The minimum
+// lies at an endpoint, the ray origin, or the interior perpendicular.
+export function closestCourse(origin,line,path) {
+  const n = unit(line)
+  const reject = v=>sub(v,mul(n,dot(n,v)))
+  let best
+  for(let i=0;i+1<path.length;i++) {
+    const a = path[i], v = sub(path[i+1],a), offset = sub(origin,a)
+    const normal = reject(v)
+    const choices = [0,1]
+    if (norm(v)>eps) choices.push(dot(offset,v)/dot(v,v))
+    if (norm(normal)>eps) choices.push(dot(reject(offset),normal)/dot(normal,normal))
+    for (const s of choices) {
+      if (s<0 || s>1) continue
+      const point = add(a,mul(v,s))
+      const t = Math.max(0,dot(n,sub(point,origin)))
+      const foot = add(origin,mul(n,t)), gap = norm(sub(point,foot))
+      if (!best || gap<best.gap) best = {point,foot,gap,index:i,t,s}
+    }
+  }
+  return best
 }

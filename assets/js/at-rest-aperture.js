@@ -1817,13 +1817,16 @@ class Aperture {
 
   updateSelection() {
     this.element("isolate").setAttribute("aria-pressed", String(Boolean(this.isolated)))
+    const atlas = this.architecture?.atlasRead?.()
     for (const [id, group] of this.meshes) {
+      const focus = atlas?.bindings.some(b=>b.id===id)
       group.visible = this.theatreMode === "machine" &&
         (this.selected === id || (!this.isolated && !this.things.get(id).registration.elective))
       for (const part of group.children) {
-        const selected = id === this.selected
+        const selected = atlas ? focus && atlas.focus!=="house" : id === this.selected
         part.material.color.copy(part.userData.color)
-        if (selected) part.material.color.setHex(accent)
+        if (atlas && !focus) part.material.color.multiplyScalar(atlas.focus==="house" ? .68 : .38)
+        if (selected) part.material.color.setHex(atlas ? 0x79dbcd : accent)
         if (part.material.isLineMaterial) part.material.linewidth = part.userData.width + (selected ? 2 : 0)
         if (part.material.transparent) part.material.opacity = selected ? 0.24 : 0.12
       }
@@ -3083,6 +3086,11 @@ class Aperture {
       panel.querySelector('[data-architecture-tools="framing"] > [data-architecture="side"]')
         .setAttribute("aria-pressed", String(reading.side === "B"))
       const atlas = reading.atlas
+      const focus = atlas && atlas.focus+":"+atlas.door
+      if (this.atlasFocus!==focus) {
+        this.atlasFocus=focus
+        this.updateSelection()
+      }
       this.element("atlas-detail").hidden = !atlas
       for (const button of panel.querySelectorAll('[data-architecture="atlas-focus"],[data-architecture="atlas-view"]'))
         button.setAttribute("aria-pressed",String(button.dataset.value===(button.dataset.architecture==="atlas-focus"?atlas?.focus:atlas?.aspect)))
@@ -3345,6 +3353,10 @@ class Aperture {
     group.removeFromParent()
     discard(group)
     this.architecture = null
+    if (this.atlasFocus) {
+      this.atlasFocus=null
+      this.updateSelection()
+    }
     this.clearWall()
     this.element("room-reference").open = false
     for (const name of ["unit","six","range"]) this.element("room-"+name).value = ""
