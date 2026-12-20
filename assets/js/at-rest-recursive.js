@@ -376,6 +376,7 @@ export class RecursiveRegarding {
         `File ${returned.file.id} @ ${returned.file.revision} · occurrence ${returned.occurrence}. ` +
         `Source ${returned.section.sourceInterval.join(" → ")} · developed ${returned.section.developedInterval.join(" → ")}. ` +
         `Leading Toe [${point(signed.leading)}] TOWARD trailing Toe [${point(signed.trailing)}]. ` +
+        `Section end [${point(signed.section_end)}]. Tail direction [${point(signed.direction)}]. ` +
         `Filed return [${point(signed.filed_return)}]. Next purchase reference at Tail [${point(signed.terminal)}]. ` +
         "Landinging and next physical Toe held. No material taken." :
         " No qualified returned section. Next purchase held."

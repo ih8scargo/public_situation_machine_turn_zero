@@ -183,6 +183,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
          true <- terminal == current.tail and terminal == ConstitutionalAlignment.terminal(t),
          [_, _, _] = filed <- t["return"],
          true <- filed == t["anchored"]["return"] and filed == road["fromFrame"]["center"],
+         %{
+           "A" => %{"point" => ^terminal, "direction" => [_, _, _]},
+           "B" => %{"direction" => [_, _, _]}
+         } = directions <- r["headTail"]["tail"]["charts"],
+         true <- directions["B"]["point"] == CardRelationings.point(terminal, "B"),
+         %{"native" => native} <- RibbonSection.section(road),
          [lead, trail] = toes <- List.last(frame.faces_and_toes),
          true <- lead != trail and toes == r["headTail"]["carrier"]["nativeToes"],
          true <- frame.registration == r["stringingCustody"]["sourceLetter"] do
@@ -190,8 +196,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
         for chart <- ~w(A B), into: %{} do
           point = &CardRelationings.point(&1, chart)
 
+          vector =
+            &PublicSituationMachineTurnZero.Workshop.MaterialRibbon.sub(
+              point.(&1),
+              point.([0, 0, 0])
+            )
+
           {chart,
            %{
+             basis: Enum.map(road["receivingFrame"]["basis"], vector),
+             direction: directions[chart]["direction"],
+             section_end: point.(native["toward"]["origin"]),
              leading: point.(lead),
              trailing: point.(trail),
              filed_return: point.(filed),
@@ -211,6 +226,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
         revision: b.term,
         occurrence: occurrence,
         predecessor: r["tailLink"]["prior"],
+        inherited_occurrence:
+          if(prior,
+            do:
+              get_in(
+                Enum.at(cards["traversaling_purchase"]["turns"], -2),
+                ~w(reciprocalSuccession tailLink current)
+              )
+          ),
         opening: purchase["opening"],
         phase: phase,
         head: r["authoredHead"]["identity"],

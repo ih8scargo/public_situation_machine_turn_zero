@@ -320,6 +320,15 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     refute first.next_origin || first.next_toe || first.landing_receipt || first.debit
     next = AtRestStringing.returned_section(s.held, @holding)
     assert next.predecessor && next.occurrence != first.occurrence
+    assert next.inherited_occurrence == first.occurrence
+    assert first.charts["A"].basis == current(s.first)["plane"]["basis"]
+    refute first.charts["A"].trailing == first.charts["A"].section_end
+
+    for chart <- ~w(A B) do
+      assert first.charts[chart].direction ==
+               receipt(s.first)["headTail"]["tail"]["charts"][chart]["direction"]
+    end
+
     assert next.section == first.section
     assert next.revision != first.revision
     assert next.opening == first.opening
@@ -346,6 +355,7 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
           {r ++ ~w(ribbonSection holding), fn _ -> "foreign" end},
           {r ++ ~w(ribbonSection revision), fn _ -> "stale" end},
           {r ++ ~w(ribbonSection sourcePurchase), &Enum.reverse/1},
+          {r ++ ~w(headTail tail direction), fn v -> Enum.map(v, &(-&1)) end},
           {r ++ ~w(road path), &Enum.reverse/1},
           {r ++ ~w(headTail carrier nativeToes), &Enum.reverse/1},
           {r ++ ~w(authoredMarks marks), &Enum.reverse/1},

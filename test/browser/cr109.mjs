@@ -298,6 +298,8 @@ try {
         const chart=filed.charts[side]
         const xyz=p=>p.map(n=>n.toFixed(6)).join(", ")
         assert.ok(text.includes("Leading Toe ["+xyz(chart.leading)+"] TOWARD trailing Toe ["+xyz(chart.trailing)+"]"))
+        assert.ok(text.includes("Section end ["+xyz(chart.section_end)+"]"))
+        assert.ok(text.includes("Tail direction ["+xyz(chart.direction)+"]"))
         assert.ok(text.includes("Next purchase reference at Tail ["+xyz(chart.terminal)+"]"))
         await press('[data-architecture="side"]')
       }
