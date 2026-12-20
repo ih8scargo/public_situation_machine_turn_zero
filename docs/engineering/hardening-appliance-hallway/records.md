@@ -557,3 +557,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · XXV · Table sweep, Macaroni Tunnel, RODDING and Return THROUGH the Fold](earline-netting-xxv.md)
 - [EARLINE FROM HERE · A SIDE · Standing-Down Handoff · XXV](earline-from-here-standing-down-xxv.md)
 - [EARLINE FROM HERE · XXXVI · Receiving Return and independent Sounding](earline-from-here-xxxvi.md)
+- [EARLINE FROM HERE · XXXVI · interim Floor contact and two-owner browser Return](earline-from-here-xxxvi.md#interim-sounding--floor-contact-and-browser-return)
