@@ -826,3 +826,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Ordinary Chair and whole transverse Wall sweep](bill-xxii-janusite-atlas/chair-xxv.md)
 
 [XXV · Reciprocal Cloth, provisional Turning Cups and mobile NEAR](bill-xxii-janusite-atlas/mobile-xxv.md)
+
+[XXV · Whole Atlas wiring, ROUNDABOUT, Netting and NINTH crosswalk](bill-xxii-janusite-atlas/roundabout-xxv.md)
