@@ -590,3 +590,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · CR-126 · Seat faces and Rod station for B](earline-seat-xxxvi.md#outward-return--seat-faces-and-the-two-winding-levels)
 - [EARLINE FROM HERE, FROM HERE · CR-127 · Receipt at the seated Eye](earline-tail-oag-xxxvi.md#receipt-at-the-seated-eye)
 - [EARLINE FROM HERE · CR-127 · Ordinary Wall and OAG](earline-wall-xxxvi.md)
+- [EARLINE FROM HERE · CR-127 · ONE Rod received from B at 96](earline-wall-xxxvi.md#rod-receipt-at-placed-96)
