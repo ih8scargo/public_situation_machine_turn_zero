@@ -239,10 +239,19 @@ export function roundabout(w,input,address) {
   Object.assign(faces,w.doors)
   if (w.cob) faces.seventh = w.cob.reference
   const hits = Object.entries(faces).map(([name,corners])=>{
+    const alternate = corners.map(sign)
     const h = incidence(corners,center,direction)
-    const other = incidence(corners.map(sign),sign(center),sub(sign(target),sign(center)))
-    if (!!h.uv!==!!other.uv || (h.uv && (norm(sub(h.uv,other.uv))>eps || Math.abs(h.t-other.t)>eps)))
-      throw Error("Unstable face inverse. Choose another direction.")
+    const other = incidence(alternate,sign(center),sub(sign(target),sign(center)))
+    // A grazing comparison is local to one face. Preserve the elected ray
+    // and all other faces even when this hit is too remote to locate.
+    const residual = (f,r)=>norm(sub(at(f,...r.uv),r.point))
+    const normal = unit(cross(sub(corners[1],corners[0]),sub(corners[3],corners[0])))
+    const conditioning = Math.abs(dot(normal,unit(direction)))
+    if (!!h.uv!==!!other.uv || (h.uv && (conditioning<1e-6 ||
+        norm(sub(h.uv,other.uv))>eps || Math.abs(h.t-other.t)>eps ||
+        residual(corners,h)>eps || residual(alternate,other)>eps ||
+        norm(sub(sign(h.point),other.point))>eps)))
+      return {name,state:"indeterminate face · grazing or unstable inverse"}
     return {name,...h}
   })
   const {across:x,up:y,out:z} = w.axes

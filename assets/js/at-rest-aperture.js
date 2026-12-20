@@ -375,6 +375,7 @@ class Aperture {
       if (!this.element("architecture").open) this.closeArchitecture()
     })
     this.listen(this.element("wall-panel"), "input", () => {
+      this.restoreTargetView()
       this.element("chair-fields").hidden = !this.element("use-chair").checked
       if (!this.architecture?.wallTrial && !this.element("wall-result").textContent) return
       this.element("wall-result").textContent = ""
@@ -911,6 +912,15 @@ class Aperture {
       this.renderArchitecture(false)
     }
     this.conjointRegard?.updateZeroRegarding()
+    const trial = this.architecture?.wallTrial
+    if (trial) {
+      const point = vector(trial.ray?.target ?? trial.target).project(this.camera)
+      const where = Math.abs(point.z)>1?"outside camera depth":
+        [point.x>1?"right":point.x< -1?"left":"",point.y>1?"above":point.y< -1?"below":""].filter(Boolean).join(" ")
+      const label = this.element("wall-locator")
+      const status = where?"Target off frame · "+where:"Target in frame · clearance unverified"
+      if (label.textContent!==status) label.textContent=status
+    }
     this.renderer.render(this.scene, this.camera)
     this.readStoryScreen?.()
     this.placeLabels()
@@ -2386,6 +2396,19 @@ class Aperture {
     }
     this.furnishingRequest = null
     if (this.furnishing) this.closeFurnishing(false, true)
+    if (action==="wall-frame") {
+      const trial=this.architecture.wallTrial
+      if (!trial) return
+      if (this.targetPrior) this.restoreTargetView()
+      else {
+        const point=trial.ray?.target ?? trial.target
+        this.targetPrior=this.viewFrom(vector(point).add(new THREE.Vector3(3,2,4)).toArray(),point)
+        this.element("wall-frame").textContent="Restore camera"
+      }
+      this.invalidate()
+      return
+    }
+    if (this.targetPrior) this.restoreTargetView()
     if (action.startsWith("atlas-")) {
       const arch=this.architecture
       if (arch.section!=="diorama" || !arch.source.atlas) return
@@ -2689,7 +2712,18 @@ class Aperture {
     return true
   }
 
+  restoreTargetView() {
+    if (!this.targetPrior) return
+    this.model.view=this.targetPrior
+    this.targetPrior=null
+    this.element("wall-frame").textContent="Frame target"
+    this.invalidate()
+  }
+
   clearWall() {
+    this.restoreTargetView()
+    this.element("wall-locator").textContent=""
+    this.element("wall-frame").hidden=true
     if (this.architecture) this.architecture.wallTrial = null
     const panel = this.element("wall-panel")
     panel.open = false
@@ -3110,6 +3144,8 @@ class Aperture {
       const room = this.element("room-reference")
       this.element("wall-panel").hidden = !reading.seat?.wall
       const trial = this.architecture.wallTrial
+      this.element("wall-frame").hidden=!trial
+      if (!trial) this.element("wall-locator").textContent=""
       if (trial) {
         const out = this.element("wall-result")
         const summary = describeWall(trial,reading.side)

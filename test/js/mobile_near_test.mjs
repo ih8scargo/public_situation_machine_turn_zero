@@ -94,3 +94,13 @@ test("finite Tunnel segments keep the closest forward point and refuse a backwar
   close(gap([[1,0,-3],[1,0,4]]).gap,1)
   close(gap([[1,0,2],[1,0,2]]).gap,1)
 })
+
+test("near parallel targets remain elected independently of remote face instability",()=>{
+  const remote = wall.map(([x,y,z])=>[x,y,z-1])
+  for(const angle of ["89.99999","90.00001","90"]){
+    const r=roundabout({...w,faces:{...w.faces,remote}},
+      {aim:"polar",angle,elevation:"0",depth:"3"})
+    close(Math.hypot(...delta(r.target,w.screen)),3)
+    assert.match(r.hits.find(h=>h.name==="remote").state,angle==="90"?/parallel/:/indeterminate/)
+  }
+})
