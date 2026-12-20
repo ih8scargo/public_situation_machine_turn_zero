@@ -1,0 +1,91 @@
+{
+  "office": "Gobbs · XXV SEVENTH receiver",
+  "entry": {
+    "commit": "d4cef2a5a601ba6b1aac8165e795c220f8780c64",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-four-point.json"
+  },
+  "candidate": "246db583204ec611cabbff95d7066df6bff08a2f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Chart selection preserves receiver evidence and restores the view."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The existing Stringing status discloses Cup and ordered Cloth with explicit limits."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmations keep their own event identities."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft changes preserve filed opening readback."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Snapshot and Return have no new acquisition."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Retain the issued RibbonSection interval and refuse a new debit."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Retained TURN inherits the opening across distinct material revisions."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Changed Door or successor address refuses the comparison. No TURN supplies no receiver."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "38 of 40 scoped tests passed. Both existing IA-03 adverse witnesses persist. 307 JS tests passed.",
+      "evidence": {
+        "commit": "c122fe787f46516ee9a12f42618fb0bac04463af",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/four-point.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic owners on loopback. Confirmed successor, two signed charts, decline, absent TURN refusal, exact Return and resumed readback without acquisition.",
+      "evidence": {
+        "commit": "c122fe787f46516ee9a12f42618fb0bac04463af",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/four-point.md"
+      },
+      "served": "246db583204ec611cabbff95d7066df6bff08a2f",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-18",
+        "AC-21",
+        "AC-25",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
