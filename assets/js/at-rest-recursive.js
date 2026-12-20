@@ -7,6 +7,14 @@ const comparison = {dashed: true}
 const color = {outer: 0x889eb4, six: 0x73b3aa, four: 0xf2cc85, active: 0xffe3a1, blocked: 0xf58f7d}
 const coilingRelations = ["from", "through", "toward"]
 
+// discard() disposes the whole local scene, so own both shared geometries.
+function localArrow(...args) {
+  const arrow = new THREE.ArrowHelper(...args)
+  arrow.line.geometry = arrow.line.geometry.clone()
+  arrow.cone.geometry = arrow.cone.geometry.clone()
+  return arrow
+}
+
 function envelope([[x0,y0,z0],[x1,y1,z1]], ink) {
   const volume = new THREE.Box3Helper(new THREE.Box3(vector([x0,y0,z0]), vector([x1,y1,z1])), ink)
   return volume
@@ -292,7 +300,7 @@ export class RecursiveRegarding {
         if(this.motion==="reach" && leg!==e.direct) line([leg.from,leg.tip],color.outer,comparison)
         const path=leg===e.direct?[leg.from,leg.tip]:[leg.from,leg.to]
         const dir=vector(path[1]).sub(vector(path[0]))
-        group.add(new THREE.ArrowHelper(dir.clone().normalize(),vector(path[0]),dir.length(),color.active,.16,.09))
+        group.add(localArrow(dir.clone().normalize(),vector(path[0]),dir.length(),color.active,.16,.09))
       }
       mark(target)
     }
@@ -362,11 +370,7 @@ export class RecursiveRegarding {
       line([ray.from,ray.toward])
       mark(ray.from,color.six)
       mark(ray.toward)
-      const arrow=new THREE.ArrowHelper(vector(ray.unit),vector(ray.from),ray.extent,color.active,.22,.14)
-      // ArrowHelper shares geometry internally. Dispose only local copies.
-      arrow.line.geometry=arrow.line.geometry.clone()
-      arrow.cone.geometry=arrow.cone.geometry.clone()
-      group.add(arrow)
+      group.add(localArrow(vector(ray.unit),vector(ray.from),ray.extent,color.active,.22,.14))
       mark(r.light,color.blocked)
       line([r.light,vector(r.light).add(vector(on.light.direction)).toArray()],color.blocked,comparison)
     }

@@ -35,7 +35,11 @@ async function approach(profile, [width,height,input]) {
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
-  await form.locator('[name="profile[action]"][value="return"]').press("Enter")
+  await Promise.all([
+    page.waitForResponse(r => new URL(r.url()).pathname === "/machine/profile" &&
+      r.request().method() === "POST"),
+    form.locator('[name="profile[action]"][value="return"]').press("Enter")
+  ])
   }
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
@@ -140,8 +144,16 @@ async function run() {
           box.x+box.width <= box.innerWidth+1 && box.y+box.height <= box.innerHeight+1,
           "Canvas outside viewport "+JSON.stringify(box))
         const {x,y,width,height} = box
-        const pixels = await page.screenshot({clip:{x,y,width,height}})
-        return {pose,box,pixels}
+        // The WebGL compositor can present the previous draw for one frame.
+        // Compare only stable viewport pixels, without scrolling the locator.
+        const shot = () => page.screenshot({clip:{x,y,width,height}})
+        let prior = await shot()
+        for (let i=0;i<6;i++) {
+          const pixels = await shot()
+          if (pixels.equals(prior)) return {pose,box,pixels}
+          prior = pixels
+        }
+        throw Error("Diorama pixels did not settle")
       }
       await press("atlas-focus","body")
       const body = await atlas()
