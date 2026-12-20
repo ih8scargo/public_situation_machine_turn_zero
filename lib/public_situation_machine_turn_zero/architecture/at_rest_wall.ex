@@ -53,6 +53,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
         }
       end
 
+    # Keep the registered grounded-HERE name. The proposed THERE joint has
+    # no independent finite boundary yet. A plane hit cannot establish fit.
+    here = Enum.find(squares, &(&1.id == "grounded-HERE"))
+    post = hd(Computatorium.native_world()["fixed"]["post"])
+
+    ground_course =
+      Map.new(~w(A B), fn chart ->
+        [z, g, seat, sacral, foot, post_base] =
+          Enum.map(
+            [ground, here.center, m["seat"], p, floor, post],
+            &CardRelationings.point(&1, chart)
+          )
+
+        boundary = Enum.map(here.placed, &CardRelationings.point(&1, chart))
+        hit = ProjectioningManifold.incidence(boundary, sacral, sub(foot, sacral))
+
+        {chart,
+         %{
+           receiver: here.id,
+           zero: z,
+           center: g,
+           seat: seat,
+           sacral: sacral,
+           foot: foot,
+           post: post_base,
+           nominal: norm(sub(g, z)),
+           offset: norm(sub(foot, g)),
+           hit: hit,
+           mounted: nil
+         }}
+      end)
+
     screen = Enum.find(squares, &(&1.id == "monitor-FOUR-projected-HERE"))
     [a, b, c, d] = screen.placed
     n = unit(cross(sub(b, a), sub(d, a)))
@@ -97,6 +129,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
       triangle: [p, d, c],
       limbs: [norm(sub(d, p)), norm(sub(c, p))],
       sacral_axis: [floor, p],
+      ground_course: ground_course,
       post: sources["rail"].origin,
       light: sources["projectioning-light"].origin,
       eye: s,
@@ -186,7 +219,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
     travel =
       Enum.map(1..limit, &{&1, &1}) ++
-        Enum.map((limit - 1)..-limit, &{&1, &1}) ++ Enum.map((-limit + 1)..0, &{&1, &1})
+        Enum.map((limit - 1)..-limit//-1, &{&1, &1}) ++ Enum.map((-limit + 1)..0, &{&1, &1})
 
     stations = [{0, 0}] ++ travel ++ [{-1, 0}, {-1, 1}, {0, 1}, {0, 0}]
 

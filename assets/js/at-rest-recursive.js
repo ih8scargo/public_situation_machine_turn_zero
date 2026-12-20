@@ -181,6 +181,7 @@ export class RecursiveRegarding {
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
     const d = a.bearings[this.door], face = a.cards[this.card][this.side]
     const r=a.seating, idx=this.stage
+    const ground=r.ground_course[this.side]
     const square=r.binding.squares[idx%4], step=a.scissors[idx%a.scissors.length], node=r.point_course[idx%r.point_course.length]
     const ray=idx===0?r.outward:r.returning
     const fmt=p=>"["+p.map(v=>v.toFixed(3)).join(", ")+"]"
@@ -225,7 +226,9 @@ export class RecursiveRegarding {
       house:["Whole assembly",["here","table","seat","ninth-perch","bodily-cob","tunneling-reference"],
         "Aqua marks registered geometry. Gold marks the selected course. Coral marks a miss or unresolved connection."],
       body:["Groundward → Seat → Table",["groundward-cylinder","seat-axle","seat","seated-human","seat-back","table"],
-        "Axle "+rig.axle.width.toFixed(3)+" · bore "+rig.axle.bore.toFixed(3)+". Clearance leaves the keyed coupling and load unproved."],
+        ground.receiver+" · Z "+fmt(ground.zero)+" → G "+fmt(ground.center)+" · "+ground.nominal.toFixed(3)+" EX-TENT. "+
+        "P "+fmt(ground.sacral)+" → F "+fmt(ground.foot)+" · "+finite(ground.hit)+". G to F "+ground.offset.toFixed(3)+
+        " EX-TENT. Coral shows the offset. THERE placement and mounted PITTONING remain open. Axle "+rig.axle.width.toFixed(3)+" · bore "+rig.axle.bore.toFixed(3)+". Clearance leaves the keyed coupling and load unproved."],
       optics:["Eye → Crossing → FOUR",["regarding-eye","projectioning-light","projectioning-crossing","working-seam","transverse-bar"],
         "Reliable center ["+a.center.join(", ")+"] · guide / working seam ΔY "+(a.screen[0][1]-a.hinge[1]).toFixed(3)+". Independent Light "+(rig.fixed_optics.light.hit?.inside?"inside":"misses")+". Use Seat-back for a new ray."],
       cloth:["Table → Cloth → receiver",["table","pointingable","waistband","prepared-pinning","left-xt-hip","right-yt-hip"],
@@ -398,8 +401,17 @@ export class RecursiveRegarding {
       mark(r.issuing,color.outer)
     }
     if (all || this.focus==="body") {
-      for(const p of [seat.groundward,a.seat,a.sacral,seat.table]) mark(p)
-      line([seat.groundward,a.seat,a.sacral,seat.table],color.active,comparison)
+      const g=r.ground_course.A
+      const here=r.binding.squares.find(square=>square.id===g.receiver)
+      line(here.placed,color.six,outlined)
+      line([g.zero,g.center,g.seat],color.six)
+      line([g.sacral,g.foot],color.active,comparison)
+      line([g.foot,g.center],color.blocked)
+      line([g.seat,g.sacral,seat.table],color.outer,comparison)
+      for (const point of [g.zero,g.center,g.seat]) mark(point,color.six)
+      mark(g.foot,color.blocked)
+      mark(g.sacral)
+      mark(seat.table)
       mark(this.source.infrastructure.axle.origin,color.blocked)
       for(const r of seat.receivers) line(r.corners,color.six,outlined)
     }

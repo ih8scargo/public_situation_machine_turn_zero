@@ -13,6 +13,28 @@ defmodule PublicSituationMachineTurnZero.ChairTest do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [sub: 2, norm: 1, add: 2, scale: 2]
 
+  test "Groundward preserves ZERO, the post and the offset sacral foot in both charts" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    course = AtRestWall.seated(sources).ground_course
+
+    for chart <- ~w(A B) do
+      r = course[chart]
+      assert r.receiver == "grounded-HERE"
+      assert r.hit.inside
+      assert_in_delta r.hit.parameter, 1, 1.0e-9
+      assert_in_delta r.nominal, 1, 1.0e-9
+      assert_in_delta r.offset, 0.175, 1.0e-9
+      assert norm(sub(r.post, r.center)) < 1.0e-9
+      assert norm(sub(r.hit.point, r.foot)) < 1.0e-9
+      assert is_nil(r.mounted)
+
+      for key <- ~w(zero center seat sacral foot)a do
+        native = CardRelationings.native_point(r[key], chart)
+        assert norm(sub(native, course["A"][key])) < 1.0e-9
+      end
+    end
+  end
+
   test "registered FOUR, Crossing and swing keep distinct ordered frames through both charts" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
 
