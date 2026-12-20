@@ -862,3 +862,5 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 [Bill XXVI · CR-123 Receiving Return](bill-xxii-janusite-atlas/ring-xxvi-receiving.md)
 
 [Bill XXVI · CR-123 signed Gallery register](bill-xxii-janusite-atlas/ring-xxvi.md) · [Phone plate](bill-xxii-janusite-atlas/ring-xxvi.svg) · [Offline dial](bill-xxii-janusite-atlas/ring-xxvi.html)
+
+[XXVI · CR-124 Receiving Return](bill-xxii-janusite-atlas/near-xxvi-receiving.md)
