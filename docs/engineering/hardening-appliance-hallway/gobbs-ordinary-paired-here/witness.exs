@@ -280,4 +280,107 @@ defmodule PublicSituationMachineTurnZero.Grounding.GobbsOrdinaryPairedHereWitnes
       File.write!(destination, Jason.encode!(evidence, pretty: true))
     end
   end
+
+  test "antecedent Cubicle, prepared Camera and JANUSITE source keep their own limits" do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      CardMotor,
+      CardRelationings,
+      Computatorium,
+      EmbodiedRegarding,
+      InscriptionResolution,
+      NinthPerch,
+      ProjectioningManifold
+    }
+
+    alias PublicSituationMachineTurnZero.Workshop.{
+      CubicalConstruction,
+      MaterialRibbon,
+      RailRecovery
+    }
+
+    import MaterialRibbon, only: [norm: 1, sub: 2]
+
+    cubicle = CubicalConstruction.model()
+    assert [lower, upper] = cubicle.footings
+    assert lower.minimum == [0, 0, 0] and upper.maximum == [6, 6, 6]
+    assert lower.maximum == [6, 3, 6] and upper.minimum == [0, 3, 0]
+    assert lower.entrance_reference == [3.0, 3.0, 0.0]
+
+    assert CubicalConstruction.inscription(cubicle, "footing-one-floor").id !=
+             CubicalConstruction.inscription(cubicle, "footing-one-ceiling").id
+
+    assert cubicle.actual_footings == [] and cubicle.circuit.ceiling_passage == :unproved
+    assert Enum.all?(cubicle.footings, &(is_nil(&1.actual_entrance) and not &1.acquired))
+    assert cubicle.inherited_janusite.transfer_to_new_wedges == nil
+
+    initial = CardMotor.initial()
+    assert {:error, _} = CardMotor.command(initial, :ft, "apron", %{})
+    ordinary = %{initial | "ordinal" => 9}
+    assert {:ok, folded} = CardMotor.command(ordinary, :ft, "apron", %{})
+    assert {:ok, returned} = CardMotor.command(folded, :ft, "apron", %{})
+    assert ordinary["apron"] != folded["apron"]
+    assert ordinary["apron"] == returned["apron"]
+    assert ordinary["traversaling_purchase"] == returned["traversaling_purchase"]
+    assert ordinary["piece"] == returned["piece"]
+
+    perch = NinthPerch.read()
+    [front, rear] = perch.aperture
+    seam = ProjectioningManifold.reliable()["seam"]
+    [eye_a, eye_b] = Enum.map(~w(A B), &EmbodiedRegarding.read(0, "monitorPlane", nil, &1))
+
+    for office <- ~w(camera seat) do
+      assert norm(sub(CardRelationings.point(eye_a[office], "B"), eye_b[office])) < 1.0e-9
+    end
+
+    assert seam != front and front != rear
+    assert eye_a["eye"]["origin"] != eye_a["light"]["origin"]
+
+    [x, y, z] =
+      Computatorium.native_world()["eight"] |> then(fn [low, high] -> sub(high, low) end)
+
+    assert [x, y, z] == [8.0, 8.0, 8.0] or [x, y, z] == [8, 8, 8]
+    assert_in_delta norm([0, y, z]), 8 * :math.sqrt(2), 1.0e-9
+    assert_in_delta norm([x, y, z]), 8 * :math.sqrt(3), 1.0e-9
+
+    rail = RailRecovery.model()
+    line = InscriptionResolution.letters()
+    assert Enum.map(rail.letters, & &1.id) == Enum.map(line, & &1["id"])
+    assert length(line) == 25
+    assert rail.source_to_gallery == nil
+    assert rail.fixed.discrete_turn.advance == :unavailable
+
+    if destination = System.get_env("PSM_GOBBS_ORDINARY_PAIRED_ANTECEDENT") do
+      evidence = %{
+        historical_cubicle: %{
+          whole_dimensions: [6, 6, 6],
+          lower: lower,
+          upper: upper,
+          actual_footings: cubicle.actual_footings
+        },
+        ordinary_apron: %{
+          reversible_presentation: true,
+          new_material: false,
+          changed_traversaling_purchase: false
+        },
+        prepared: %{
+          a_camera: eye_a["camera"],
+          b_camera: eye_b["camera"],
+          a_eye: eye_a["eye"],
+          b_eye: eye_b["eye"],
+          seventh_seam: seam,
+          ninth_front: front,
+          ninth_rear: rear,
+          zero_intervening_measure_domain: nil
+        },
+        eight: %{dimensions: [x, y, z], face: norm([0, y, z]), body: norm([x, y, z])},
+        rail: %{
+          ordered_letters: length(line),
+          source_to_gallery: rail.source_to_gallery,
+          installed_piping: nil
+        }
+      }
+
+      File.write!(destination, Jason.encode!(evidence, pretty: true))
+    end
+  end
 end

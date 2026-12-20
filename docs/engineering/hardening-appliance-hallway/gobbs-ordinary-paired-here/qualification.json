@@ -1,0 +1,450 @@
+{
+  "authority": "6b958cc32f06b31a9af3b61d5e59d080d56b1f14",
+  "corrective_authority": "a1c6d96d1382f326c1be490c627dbb0915e02",
+  "current_standing": "0cf0591f1e4ce1666f1f41798b80d8a664ce8e09",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "received_utc": {
+    "ordinary_print": "2026-12-20T04:53:35Z",
+    "antecedent_corrective": "2026-12-20T04:59:16Z"
+  },
+  "native_ordinary": {
+    "floor": {
+      "door_center": [
+        4.34,
+        0.62,
+        -3
+      ],
+      "low_jamb_gap": 0.64,
+      "ordered_jamb_residual": 1.6653345369377348E-16,
+      "rim_center": [
+        4.5,
+        -0.32,
+        -3
+      ]
+    },
+    "helical": {
+      "positions": 17,
+      "intervals": 16,
+      "arithmetic_comparisons": {
+        "eight_root_two": 11.313708498984761,
+        "ten_root_two": 14.142135623730951
+      }
+    },
+    "inlet": {
+      "centered_margin": 0.23999999999999996,
+      "offset_plus_width_025_margin": -0.010000000000000064,
+      "residual": 6.684427777288335E-16
+    },
+    "floor_to_door": [
+      -0.16000000000000014,
+      0.94,
+      0
+    ],
+    "scissoring": {
+      "A": {
+        "scissors": {
+          "required": "Signed bridge-to-purchase correspondence, two mounted Arc endpoints and their pivot and support through the same SEVENTH.",
+          "through": [
+            "Reference Arc PINNING",
+            "Traversaling Arc PINNING"
+          ],
+          "bridge_binding": null
+        },
+        "purchases": [
+          {
+            "source": "AtRestFitment.reservations/0",
+            "amount": 0.01,
+            "locality": "HERE"
+          },
+          {
+            "source": "AtRestFitment.reservations/0",
+            "amount": 0.01,
+            "locality": "OVER ACROSS"
+          }
+        ]
+      },
+      "B": {
+        "scissors": {
+          "required": "Signed bridge-to-purchase correspondence, two mounted Arc endpoints and their pivot and support through the same SEVENTH.",
+          "through": [
+            "Reference Arc PINNING",
+            "Traversaling Arc PINNING"
+          ],
+          "bridge_binding": null
+        },
+        "purchases": [
+          {
+            "source": "AtRestFitment.reservations/0",
+            "amount": 0.01,
+            "locality": "HERE"
+          },
+          {
+            "source": "AtRestFitment.reservations/0",
+            "amount": 0.01,
+            "locality": "OVER ACROSS"
+          }
+        ]
+      }
+    },
+    "prospective_gallery": {
+      "id": "gallery-course:1",
+      "acquired_receipt": null,
+      "actual_join": false
+    },
+    "needle_and_valve": {
+      "fitted_support": null,
+      "installed_actuation": null,
+      "cushion_plan_separation": 1.3104197800704935,
+      "prepared_pin_candidates": [
+        {
+          "mixing": {
+            "reverse": [
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ]
+            ],
+            "path": [
+              [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ]
+            ],
+            "upper": 0.28,
+            "lower": 0.27
+          },
+          "valve_incidence": -0.42239092901753944
+        },
+        {
+          "mixing": {
+            "reverse": [
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ]
+            ],
+            "path": [
+              [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ]
+            ],
+            "upper": 0.28,
+            "lower": 0.27
+          },
+          "valve_incidence": -0.3543059966305306
+        }
+      ]
+    }
+  },
+  "native_antecedent": {
+    "prepared": {
+      "a_camera": [
+        6,
+        6,
+        -2
+      ],
+      "b_camera": [
+        9.0,
+        3.0199999999999996,
+        -5.6
+      ],
+      "a_eye": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      },
+      "b_eye": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "seventh_seam": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ]
+      ],
+      "ninth_front": [
+        [
+          2.94,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          4.28,
+          -1
+        ],
+        [
+          2.94,
+          4.28,
+          -1
+        ]
+      ],
+      "ninth_rear": [
+        [
+          2.94,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          4.28,
+          -0.88
+        ],
+        [
+          2.94,
+          4.28,
+          -0.88
+        ]
+      ],
+      "zero_intervening_measure_domain": null
+    },
+    "rail": {
+      "source_to_gallery": null,
+      "ordered_letters": 25,
+      "installed_piping": null
+    },
+    "historical_cubicle": {
+      "upper": {
+        "id": "footing-two",
+        "maximum": [
+          6,
+          6,
+          6
+        ],
+        "floor": 3,
+        "acquired": false,
+        "cursor": null,
+        "basis": "prospective upper half UP FROM OUT OF first; no Landinging receipt",
+        "minimum": [
+          0,
+          3,
+          0
+        ],
+        "entrance_reference": null,
+        "actual_entrance": null,
+        "ceiling": 6
+      },
+      "lower": {
+        "id": "footing-one",
+        "maximum": [
+          6,
+          3,
+          6
+        ],
+        "floor": 0,
+        "acquired": false,
+        "cursor": null,
+        "basis": "initial horizontal bisection; architectural entry at halfway; physical floor/entry incidence unresolved",
+        "minimum": [
+          0,
+          0,
+          0
+        ],
+        "entrance_reference": [
+          3.0,
+          3.0,
+          0.0
+        ],
+        "actual_entrance": null,
+        "ceiling": 3
+      },
+      "actual_footings": [],
+      "whole_dimensions": [
+        6,
+        6,
+        6
+      ]
+    },
+    "ordinary_apron": {
+      "reversible_presentation": true,
+      "new_material": false,
+      "changed_traversaling_purchase": false
+    },
+    "eight": {
+      "body": 13.856406460551018,
+      "face": 11.313708498984761,
+      "dimensions": [
+        8.0,
+        8,
+        8.0
+      ]
+    }
+  },
+  "connected": {
+    "seat": {
+      "build": "83db28a2310c912a270d5070d0de4ebe5e19dfbf",
+      "faces": 20,
+      "order": "A ZERO → NINTH, B NINTH → ZERO",
+      "reciprocalIdentities": true,
+      "unchangedStanding": true,
+      "exactReturn": true,
+      "pageErrors": []
+    },
+    "signed_reciprocal": {
+      "build": "83db28a2310c912a270d5070d0de4ebe5e19dfbf",
+      "eye": {
+        "perch": 4.790271226415097,
+        "passage": 1.317524142757886
+      },
+      "light": {
+        "perch": 4.790271226415097,
+        "passage": null
+      },
+      "owner_directions": 2,
+      "independent_terms": true,
+      "exact_return": true
+    },
+    "needle_mixing": {
+      "build": "83db28a2310c912a270d5070d0de4ebe5e19dfbf",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "exactABAReturn": true,
+          "exactFocus": true,
+          "held": true,
+          "reconnected": true,
+          "supersededReplyRefused": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "exactABAReturn": true,
+          "exactFocus": true,
+          "held": true,
+          "reconnected": true,
+          "supersededReplyRefused": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "exactABAReturn": true,
+          "exactFocus": true,
+          "held": true,
+          "reconnected": true,
+          "supersededReplyRefused": true
+        }
+      ]
+    },
+    "ordinary_folder_and_floor": {
+      "build": "20645b83d4f0fbd6f6cf81dd64743c410d811234",
+      "menu": "Regard a Thing",
+      "folderOpened": true,
+      "exactFolderReturn": true,
+      "mixingRegarding": true,
+      "exactUnderstageReturn": true
+    }
+  },
+  "held": {
+    "first_missing_operand": "A-local under-Seat datum, ordered equal floor and ceiling, supported join from Stage Apron HERE to Groundward HERE-HERE",
+    "choose_stage_entrance_or_downstream_port": null,
+    "installed_rail_lining": null,
+    "signed_scissoring_mount": null,
+    "identified_approximate_fourteen_span": null,
+    "current_material_receipt": null
+  },
+  "verification": {
+    "focused_runs": [
+      84,
+      29
+    ],
+    "native_witnesses": 3,
+    "protected_four_a_quarry": 1,
+    "failures": 0
+  },
+  "independent": {
+    "bill_ordinary_final": 7880837603,
+    "earline_ordinary_final": 7880825942,
+    "earline_timed_occurrence": 7880812926
+  },
+  "standing": [
+    "AT REST YELLOW",
+    "Human Furnishing suspended",
+    "RE-SOUNDING PENDING UN-BUTTONING",
+    "Favorable PRETEND OVER ACROSS stands",
+    "Outside-Floor FOR PRETENDING"
+  ]
+}
