@@ -19,3 +19,20 @@ The projected Square uses +Z and reports +68.943294° from S to W. The reliable 
 ## Supplemental receipt · same active Sounding
 
 Human hand-delivered [Purchasing Surfacing, Excursioning and Return THROUGH the Fold](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/868efaf0564e5ba998351aa7a51a6e17d98b0f71/docs/correspondencing/conjoint-recommissioning-xxv-purchasing-surfacing-excursioning-flapping-wall-fold-return-2026-12-20.md) before closure and directed inclusion here. Continue under the same entry and ONE Rod. EARLINE FROM HERE remains held. Preserve the Human's interpretive appointment and the direct SIX refusal. Check the placed occurrence against R62, the two XT references and the actual reversible previews. Include [Gobbs's connected sweep](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c61b18683288638d37da7343dda2e809bd099d94/assets/js/at-rest-recursive.js) in this inspection.
+
+## Independent Fold finding · two different finite tests
+
+The [source generator](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c61b18683288638d37da7343dda2e809bd099d94/docs/architecture/inspectioning/one-working-machine/twentieth-b-sources.mjs#L6-L20) selects **constitutional:NEXT**, center (3,2.75,−1.0875). [Line 53](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c61b18683288638d37da7343dda2e809bd099d94/docs/architecture/inspectioning/one-working-machine/twentieth-b-sources.mjs#L48-L57) stores both the original and its single proper −90° X chart image. Field-side means THROUGH FROM HERE OVER ACROSS TOWARD THERE. B(x,y,z)=(3+x,5.02+z,.4−y). Subtract (3,5.02,.4) and apply the transpose to return. A chart change of both endpoints preserves separation. Holding S fixed while placing a surface changes the comparison.
+
+|Index|Source vertex|Placed vertex|S to source|S to placed|W to placed|
+|---|---|---|---:|---:|---:|
+|0|(1,4.466724,−2.113588)|(4,2.906412,−4.066724)|3.582280|1.940909|3.265157|
+|1|(5,4.466724,−2.113588)|(8,2.906412,−4.066724)|3.582280|5.269452|5.887381|
+|2|(5,1.033276,−.061412)|(8,4.958588,−.633276)|3.604356|6.456073|5.628575|
+|3|(1,1.033276,−.061412)|(4,4.958588,−.633276)|3.604356|4.204864|2.771437|
+
+**The direct refusal belongs to vertex 2.** S=(3,1.63,−3) toward that vertex stops at (7.646787,4.723448,−.800467) after SIX. Excess .456073441, address 1.076012240. With independent reappointment at W=(3,2.4,−1), the legs measure 2.143105224 and 5.628575349. Developed length 7.771680573. Undo the second vector before the first. Both direction orders passed for every vertex. This neither moves the invariant origin of one rod nor shortens the straight separation.
+
+**A material identity cannot be inferred from x=8.** [Structural FIFTH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c61b18683288638d37da7343dda2e809bd099d94/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L1179-L1203) gives V=(8,4.414213562,−.585786438), itself 6.211301980 from S. Vertex 2 minus V is (0,.544374642,−.047489066), gap **.546442094**. About the +X line through structural T their radii are 2 and 2.388305593. Even a freely chosen angle about that line alone cannot identify them. This excludes one proposed rigid coincidence only. Preserve the Human's appointment to recover the Excursioning.
+
+In both exchanged CR130 author orders the opened TURN 1 held FIRST XT lineage, nil fold and nil [retained fifthPoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c61b18683288638d37da7343dda2e809bd099d94/lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex#L123-L145). Its actual receiver corners differed from placed field-side. Distinguish structural projection, retained material receipt and field reading. The missing joint is a source-bound mapping of this ordered address into the same File, TERM, TURN, phase and elected finite Purchase receiver, with PITON axis, transformed contact and return through the opening. No second Wall or angle inferred.

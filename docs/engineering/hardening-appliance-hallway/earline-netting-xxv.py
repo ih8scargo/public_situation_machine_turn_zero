@@ -112,3 +112,52 @@ for i,(w,door) in enumerate(zip(civic['wedgings'],responsive['doors'])):
 path=np.array(civic['card']['paths'][0])
 eq(inverse(chart(path)),path)
 print('civic tunnel',len(path),path.min(0),path.max(0))
+
+with open(law['source']['planes']) as f:
+    planes=json.load(f)
+nxt=next(p for p in planes['planes'] if p['id']=='constitutional:NEXT')
+field=law['squares'][3]
+eq(nxt['boundary'],field['sourceBoundary'])
+original=np.array(field['sourceBoundary'][:4])
+placed=np.array(field['boundary'][:4])
+eq(original,inverse(placed))
+eq(chart(original),placed)
+for i,(a,b) in enumerate(zip(original,placed)):
+    print('vertex',i,a,b,norm(a-S),norm(b-S),norm(b-W))
+    for p in (a,b):
+        for start,end in ((S,W),(W,p),(p,W),(W,S)):
+            leg=end-start
+            assert norm(leg)<=6
+            eq(start+leg/norm(leg)*6*(norm(leg)/6),end)
+            eq(inverse(chart(end)-(chart(end)-chart(start))),start)
+assert sum(norm(b-S)>6 for b in placed)==1
+D=placed[2]-S
+print('straight tip',S+6*D/norm(D),'leg sum',norm(W-S)+norm(placed[2]-W))
+for key in ['upper','lower']:
+    neutral=np.array(r['scissor'][0][key])
+    for q in r['scissor']:
+        turned=np.array(q[key])
+        eq(rot(neutral-J,q['degrees'])+J,turned)
+        eq(rot(inverse(chart(turned))-J,-q['degrees'])+J,neutral)
+        eq(q['seam'],r['scissor'][0]['seam'])
+for w in civic['wedgings']:
+    delta=np.mean(w['opening'][:4],0)-W
+    print('from W',w['id'],np.degrees(np.arctan2(delta[0],-delta[2])))
+
+for row in rows:
+    ordered=row['ordered']
+    eq(ordered['half-here'][1],ordered['half-across'][0])
+    chain=np.array(ordered['half-here']+ordered['half-across'][1:])
+    eq(norm(np.diff(ordered['six'],axis=0)),6)
+    for coords in [chain,chart(chain)]:
+        for seq in [coords,coords[::-1]]:
+            legs=np.diff(seq,axis=0)
+            eq(norm(legs,axis=1),[.5,.5])
+            eq(legs[0]@legs[1],0)
+            p=seq[-1]
+            for leg in reversed(legs):p=p-leg
+            eq(p,seq[0])
+    eq(row['fifth'],[8,3+np.sqrt(2),-2+np.sqrt(2)])
+V=np.array(r['fifth'])
+print('structural fifth',V,'distance from S',norm(V-S),'gap to placed vertex',norm(placed[2]-V),'vector',placed[2]-V)
+print('separate radii about structural +X', norm((V-T)[1:]),norm((placed[2]-T)[1:]))

@@ -51,7 +51,19 @@ async function inspect(actor,label) {
       }
     }
     if(t)paths.push([t.from,t.target])
-    const target=t?.ray?.target??t?.target??r.issuing
+    let target=t?.ray?.target??t?.target??r.issuing
+    if(key==="squares"&&i===3){
+      const q=r.binding.squares[i]
+      paths.push(q.placed,q.original)
+      target=q.placed[2]
+      witness={stage:i,chart:arch.side,source:q.original[2],direct:pos(r.eye).distanceTo(pos(target)),via:pos(r.issuing).distanceTo(pos(target))}
+    }
+    if(key==="scissors"){
+      const q=a.scissors[i]
+      paths.push(q.upper,q.lower)
+      target=q.lower[0]
+      witness={stage:i,angle:q.degrees}
+    }
     const ndc=project(target), x=box.x+(1+ndc[0])*box.width/2,y=box.y+(1-ndc[1])*box.height/2
     const top=document.elementFromPoint(x,y)
     const points=[]
@@ -73,8 +85,8 @@ async function inspect(actor,label) {
   assert.ok(report.attached&&report.body>0&&report.err!==null&&report.err<1e-5)
   if(label==="fit")assert.ok(report.marker&&report.ndc.every(n=>Math.abs(n)<=1))
   const archived=!!process.env.SWEEP
-  if(process.env.VIEWS && (archived?["piece","gallery0","rodding0","sweep0","sweep3","macaroni2","fit"]:["plan","front","oblique","body","tip2","before","fit","back"]).includes(label))
-    await page.locator("#at-rest-canvas").screenshot({path:process.env.VIEWS+"/"+report.turn+"-"+label+".png"})
+  if(process.env.VIEWS && (process.env.FOLD?["fieldplan","fieldfront","fieldoblique","fieldB","flap"]:archived?["piece","gallery0","rodding0","sweep0","sweep3","macaroni2","fit"]:["plan","front","oblique","body","tip2","before","fit","back"]).includes(label))
+    await page.locator("#at-rest-canvas").screenshot({path:process.env.VIEWS+"/"+report.turn+"-"+label+(label==="flap"?report.witness.stage:"")+".png"})
 }
 let src=readFileSync("test/browser/cr109.mjs","utf8").split("  await a.enter()")[0]
 function add(key,code){
@@ -100,6 +112,43 @@ add('await result(/Observationary Net · interior/)','await inspect(actor,"net")
 add('const saved = await aperture.getAttribute("data-view")','await inspect(actor,"before")')
 add('await page.waitForFunction(()=>document.querySelector("#at-rest-wall-locator").textContent.startsWith("Target in frame"))','await inspect(actor,"fit")')
 add('await page.waitForFunction(v=>document.querySelector("#at-rest-aperture").dataset.view===v,saved)','await inspect(actor,"back")')
-const run=spawnSync(process.execPath,["--input-type=module"],{stdio:["pipe","inherit","inherit"],input:inspect.toString()+"\n"+src+
-  "\nassert.equal(evidence.recovered,2); assert.deepEqual(errors,[]); console.log('two recovered')\n}finally{await browser.close()}"})
+if(process.env.FOLD){
+  const boundary=src.indexOf("  // Exercise both independent receivers")
+  if(boundary<1)throw Error("Check receiver fixture")
+  src=src.slice(0,boundary)+`
+  for(const actor of (resume?[a,b]:[b,a])){
+    const peer=actor===a?b:a
+    const baseline=await actor.snapshot(),untouched=await peer.snapshot()
+    const {page,button}=actor
+    const panel=page.locator("#at-rest-architecture")
+    if(await panel.getAttribute("open")===null)await button(panel.locator(":scope > summary"))
+    const press=(k,v)=>button(panel.locator('[data-architecture="'+k+'"]'+(v===undefined?'':'[data-value="'+v+'"]')).filter({visible:true}))
+    await press("open","framing")
+    await press("framing-panel","diorama")
+    await press("atlas-focus","squares")
+    await press("atlas-step","-1")
+    for(const aspect of ["plan","front","oblique"]){
+      await press("atlas-view",aspect)
+      await inspect(actor,"field"+aspect)
+    }
+    await press("side")
+    await inspect(actor,"fieldB")
+    await press("side")
+    await press("atlas-focus","scissors")
+    for(const step of [-1,-1,1,1]){
+      await press("atlas-step",String(step))
+      await inspect(actor,"flap")
+    }
+    await press("atlas-return")
+    await press("return")
+    await page.waitForFunction(v=>{const d=document.querySelector("#at-rest-aperture").dataset;return !d.architectureReading&&d.view===v},baseline.view)
+    assert.deepEqual(await peer.snapshot(),untouched)
+    assert.deepEqual(await actor.snapshot(),baseline)
+  }
+  assert.deepEqual(errors,[])
+  console.log("fold views returned")
+  `
+}
+const run=spawnSync(process.execPath,["--input-type=module"],{stdio:["pipe","inherit","inherit"],input:inspect.toString()+"\n"+src+(process.env.FOLD?"\n}finally{await browser.close()}":
+  "\nassert.equal(evidence.recovered,2); assert.deepEqual(errors,[]); console.log('two recovered')\n}finally{await browser.close()}")})
 process.exitCode=run.status??1
