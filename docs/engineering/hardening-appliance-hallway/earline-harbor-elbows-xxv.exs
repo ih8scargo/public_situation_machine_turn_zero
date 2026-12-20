@@ -76,6 +76,17 @@ defmodule EarlineHarbor do
   test "separate finite endpoint trials and first movement without receipt" do
     cards = signed_room()
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    alias PublicSituationMachineTurnZero.Architecture.AtRestHarbor
+    a = AtRestHarbor.issuing_reference(sources, "A")
+    b = AtRestHarbor.issuing_reference(sources, "B")
+
+    for ref <- [a, b] do
+      assert ref.fitted_contact == nil
+      assert Enum.all?(Map.values(ref.finite_passage), &is_nil/1)
+      IO.inspect({ref.chart, ref.prepared_route, ref.prepared_through.wall.point})
+    end
+
+    assert b.prepared_route == Enum.map(a.prepared_route, &CardRelationings.point(&1, "B"))
     {:ok, s} = AtRestOnOn.begin(cards, sources, "personal", 1)
     assert s.contact == nil and s.side == nil
     assert is_nil(TheatreStanding.current_turn(cards))
