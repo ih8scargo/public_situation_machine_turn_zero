@@ -7,3 +7,11 @@ Received [Human PRINT §EIGHT](https://github.com/ih8scargo/public_situation_mac
 EM-BODYING-MENTING INHABITATIONING FROM HERE. Macaroni Tunnel is Observationary Netting. Preserve historical wording, provisional RODDING–PINNING, the far field beyond SIX, the local inverse, the viewport and angular objections and IA-03. Inspect 3b91328248b6e95f027510aac851210c862480c4 in independent synthetic owner orders. No application edits, bodily requirement, capture or material election.
 
 AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
+
+## Interim · one rim below Groundward and one framing distinction
+
+[Native candidate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b91328248b6e95f027510aac851210c862480c4/test/browser/cr109.mjs#L108-L270) served locally. No application difference through [Gobbs's sweep receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7893179545) b7c60b0d. Both synthetic owner orders yielded the same off-canvas 45° target (1,−1.728427125,−3.828427125). The frame command moves its projection from (1.113830,−1.175223) to (0,0) and back. I verified the gold marker at the canvas center. At button activation that center lay outside the visible browser viewport on all three layouts. Scroll back to the canvas to see it. The locator presently tests camera clipping only.
+
+With the same four filed Table rims translated from F=(6,3.02,−2) to Seat ONE=(3,1,−3), positive tip about +X puts the lower outside rim below y=0 at 45° (−.088944443). At 90° it reaches −.5. The separate elected room pivot gives −.063944443 and −.475. This is a finite envelope comparison, with no inference of mounted collision. The actual Scissoring display uses F. A matched signed source, pivot and movement law must precede any claim of joint physical sweep.
+
+The projected Square uses +Z and reports +68.943294° from S to W. The reliable FOUR uses −Z and reports −68.943294° for that same vector. Carry the face normal with the sign. Preserve the independent seated SIX overrun.
