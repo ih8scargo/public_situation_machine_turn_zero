@@ -1,0 +1,788 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-ring/entry.json",
+    "commit": "0a30fa8953d4557e12d7d3df5fb9053efaed4def"
+  },
+  "candidate": "08fc655d64c511bc0e486a2a31fb0a7f772ecf08",
+  "executable": {
+    "commit": "88ec2a4dc0a048d3aeba86164505ccbd4a5f963f",
+    "profile": "Source replay against f9f1c914, XXV advisory and XXVI Atlas. Offline synthetic comparison only."
+  },
+  "register": {
+    "commit": "08fc655d64c511bc0e486a2a31fb0a7f772ecf08",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-ring/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.html",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.test.mjs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM · Separate main projection, Regarding, Cross and finite glass. No changed aperture or forward Light authority."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW · Preserve fixed S, source and receiver frames, independent ONE relations and signed clipping. All Plate comparisons leave structural attachment open."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING · Bounded mock observer only. Retain same COB, authored File and Road, refusal on changed source, no operational election or inferred succession."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE · Inherited without operative changes. No native source, authority or registration changed by the passive comparison or mock readout."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "NumPy signed geometry and inverse. Node synthetic tests across both owners, 192 diagrams and once-only mock observer. Chromium HTML content trial in three dimensions with exact SVG Return and one live-region mutation.",
+      "evidence": {
+        "commit": "08fc655d64c511bc0e486a2a31fb0a7f772ecf08",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No native application run by Bill."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Review branch publication only."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "A and B observations separately attributed, no independent qualification of the new Plate."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Separate preflight, receipt and range. No protected archive run."
+    }
+  }
+}
