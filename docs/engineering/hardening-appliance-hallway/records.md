@@ -831,3 +831,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - Gobbs · [Standing-Down Handoff · Ordinary Appliance](gobbs-groundward-standing/standing-down-ordinary-2026-12-20.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-ordinary-2026-12-20/return.json) · [Gobbs Hallway issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Carries the exact CUBICAL checkpoint, verified ordinary witness, and the held A-local support.
 - Gobbs · [Coming-Aboard Receiving Return · Ordinary Appliance](gobbs-groundward-standing/receiving-ordinary-2026-12-20.md)
+- Gobbs · [A-local support and NINTH steering · Source Return](gobbs-groundward-standing/seat-steering-recovery.md) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-seat-steering-recovery/entry.json)
