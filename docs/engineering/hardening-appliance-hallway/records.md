@@ -881,3 +881,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Completed Table and interim Excursioning Return](gobbs-groundward-standing/sweep.md#completed-connected-return--one-table)
 - Gobbs · [Interim Engineering Return · combined controls](gobbs-groundward-standing/sweep.md#interim-engineering-return--combined-controls)
 - Gobbs · [Final Engineering Return · Excursion and Fold](gobbs-groundward-standing/sweep.md#final-engineering-return--excursion-and-fold)
+- Gobbs · [XXXVI Receiving Return · CR-120](gobbs-groundward-standing/xxxvi.md#receiving-return)

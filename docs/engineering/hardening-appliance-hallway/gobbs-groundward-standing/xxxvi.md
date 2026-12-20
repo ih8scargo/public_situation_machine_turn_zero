@@ -1,0 +1,11 @@
+# Gobbs · XXXVI · Common Diorama
+
+## Receiving Return
+
+I receive the Constructioning Office under the Human-delivered [CR-120, § SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd30c1ae7b83e70214ed4bb6039592e5910bb3e3/docs/correspondencing/conjoint-appointmenting-xxxvi-bill-xxvi-re-standing-xxv-reciprocal-earline-groundward-sealing-2026-12-20.md#six--conjoint-forward-laboring). The Human directly witnessed outgoing Gobbs stand down and expressly directed succession. I accept custody from the [last verified #35 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7893414210). A separate outgoing handoff was unavailable. I assume no unpublished changes.
+
+I entered through [Engineering Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) on PSM Cloud. I checked live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4, Current Standing, CR-002, morphology, [Bill XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7894355233) and [Earline](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7894374358). Clean codex/gobbs-atlas-native-fitment matched [ef7df0a9](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/ef7df0a9f942b1ca8077f53b8c3ef45ceba8de37), executable 161fc1ba. [Entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/a3a0c6f43b6ab86e47787bf773820fc883b37c2d) passed Hallway and Invariants preflight with 138 dependencies.
+
+Continue the same Common Diorama FROM UPON NINTH. First correct the nonfinite camera and check pixels, scrolling and exact Return in both owner orders. Carry Long Leg to actual Ground, Scissoring, Wall, Excursion and Fold, ONE Table and curved Netting with bodily Receiving into Flooring TOWARD Ceiling. Preserve the direct SIX refusal, Square Axle, guarded TURN [1,0] and zero material receipts. The [inherited findings](sweep.md#final-engineering-return--excursion-and-fold), two native failures, physical fit, IA-03 and acceptance remain open. No new executable qualification.
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
