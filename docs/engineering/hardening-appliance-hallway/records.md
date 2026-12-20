@@ -575,4 +575,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-123 · Interim 1 · Eight Gallery centers back to Eye](earline-b-ring-xxxvi.md#interim-1--from-eight-gallery-centers-back-to-the-seated-eye)
 - [EARLINE FROM HERE · CR-123 · Two on FOUR, neither through Near](earline-ring-xxxvi.md#interim--what-comes-back-to-the-chair)
 - [EARLINE FROM HERE · CR-124 · Reciprocal Sounding](earline-forward-xxxvi.md)
+- [EARLINE FROM HERE, FROM HERE · CR-124 · Returning through XXV](earline-b-forward-xxxvi.md)
+- [EARLINE FROM HERE, FROM HERE · CR-124 · Interim 1 · Two receivers and the return to Eye](earline-b-forward-xxxvi.md#interim-1--two-receivers-and-the-return-to-eye)
 - [EARLINE FROM HERE · CR-124 · Two receivers and one visual CLICK](earline-forward-xxxvi.md#interim--two-receivers-and-one-visual-click)
