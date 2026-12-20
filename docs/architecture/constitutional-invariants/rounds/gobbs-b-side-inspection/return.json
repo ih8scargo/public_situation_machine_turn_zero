@@ -1,0 +1,527 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-b-side-inspection/entry.json",
+    "commit": "f75e5992288f4c8219acea1e93cea66f60c48cb7"
+  },
+  "candidate": "1559132b87d8094136f98a9b066273a73afe7cd4",
+  "executable": {
+    "commit": "9fb2c917fc3fbf805b45b9415d255f975831898d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "1559132b87d8094136f98a9b066273a73afe7cd4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-directed-harbor.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-b-side-inspection/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-b-side-inspection.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/b-side-inspection.md",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+    "test/browser/cr109.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-001. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-002. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-003. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-004. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-005. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-007. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-010. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-011. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-013. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-014. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-015. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-018. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-021. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-023. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-024. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-025. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-026. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-028. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-031. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-034. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-036. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-037. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-038. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-039. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-040. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-041. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-042. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-043. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-044. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-046. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-047. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-048. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-049. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-051. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-052. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-053. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-054. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-055. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-057. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-059. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-063. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-064. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-065. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-068. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-069. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-070. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-071. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-073. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-074. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-076. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-077. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-078. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-081. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-083. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-085. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-086. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-087. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-088. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-092. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-093. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-096. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-105. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-106. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-118. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-119. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-123. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-126. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-127. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-129. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-130. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-131. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-132. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-133. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-134. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-137. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-138. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-139. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-142. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-143. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-144. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Private comparison preserves CI-145. Derive only from sealed sides and selected bounds. Existing two-owner checks, tickets, custody and material holds remain in force."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "failed",
+      "account": "Scoped 26 native tests with the two prior IA-03 failures. 307 JavaScript tests passed. Protected sources unchanged.",
+      "evidence": {
+        "commit": "1559132b87d8094136f98a9b066273a73afe7cd4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/b-side-inspection.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Synthetic profiles, ordinary connected NINTH and Understage. B prepared Screen, ordered marks and accepted readback, refusal and exact Return.",
+      "evidence": {
+        "commit": "1559132b87d8094136f98a9b066273a73afe7cd4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/b-side-inspection.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Separate Office runtime witnesses remain with their authors. This comparison is by Gobbs."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Local private browser only. No production release."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "No protected archive changes or FOUR A execution. IA-03 failures retained in local results."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-b-side-inspection.json"
+}

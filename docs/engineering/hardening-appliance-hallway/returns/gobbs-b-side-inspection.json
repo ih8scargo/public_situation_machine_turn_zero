@@ -1,0 +1,73 @@
+{
+  "office": "Gobbs · XXV B-owned Hailing and furnished extent",
+  "entry": {
+    "commit": "f75e5992288f4c8219acea1e93cea66f60c48cb7",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-b-side-inspection.json"
+  },
+  "candidate": "9fb2c917fc3fbf805b45b9415d255f975831898d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Source and view retained on Return for both owners."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Choice and receipt identify one prepared B Screen."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "The two signed drafts remain distinct. Only elected marks shown."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Accepted comparison binds both sides. No material receipt or loaded pivot inferred."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Wrong party, withdrawal, changed extent, replay and stale election refuse."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "Scoped 26 native tests with the two prior IA-03 failures. 307 JavaScript tests passed. Protected sources unchanged.",
+      "evidence": {
+        "commit": "1559132b87d8094136f98a9b066273a73afe7cd4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/b-side-inspection.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Synthetic profiles, ordinary connected NINTH and Understage. B prepared Screen, ordered marks and accepted readback, refusal and exact Return.",
+      "evidence": {
+        "commit": "1559132b87d8094136f98a9b066273a73afe7cd4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/b-side-inspection.md"
+      },
+      "served": "9fb2c917fc3fbf805b45b9415d255f975831898d",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
