@@ -876,3 +876,5 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 [The same dot can return through a different Seat interval](bill-xxii-janusite-atlas/closure-xxv.md) · [Signed tables](bill-xxii-janusite-atlas/closure-xxv.json) · [Replay](bill-xxii-janusite-atlas/closure-xxv.py)
 
 Keep placed sample 96 at the returning Chair. Of 49 pairs, 37 change Seat intersection. World SIX translation bound, reciprocal glass and receipt controls. XXVI retains the Flag. AT REST YELLOW.
+
+[XXVI · CR-126 Receiving Return](bill-xxii-janusite-atlas/pairs-xxvi-receiving.md)
