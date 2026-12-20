@@ -1,0 +1,73 @@
+{
+  "office": "Gobbs · TWO-finger Fashioning FOR PRETENDING",
+  "entry": {
+    "commit": "13b37ab44e5a728dcbc92c33369e651c6106452d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-paired-bar.json"
+  },
+  "candidate": "1aaea2ece7d92fbe1f4bbf5487b280bffcb32ecd",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "The Camera and signed view remain unchanged throughout paired preview and Return."
+    },
+    {
+      "id": "AC-03",
+      "disposition": "continuing",
+      "account": "Both touches project onto opposite halves of one finite Bar. A single mouse drag still purchases one station."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Existing status and caption carry the two readings and return to baseline."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "The signed draft Pocketing survives paired contact. A different Holding or changed Road refuses."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "The paired request refuses stale revision, token, contact and overtravel. Either lost capture clears the pair."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "Full verification 710 tests, two pre-existing IA-03 failures and one skip. Seven focused tests and 307 JS tests passed. Paired pose and single move checks, guard refusals and source preservation. See final report for broader regression scope.",
+      "evidence": {
+        "commit": "fe8709955fd89d9ffe31d7d85896338b2b75a72d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/paired-bar.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Connected Chromium synthetic touch through authenticated ordinary NINTH, framing and ON-ON at 1280×920 and 390×844. Paired readings, stationary Camera, cancellation and mouse plus keyboard Return.",
+      "evidence": {
+        "commit": "fe8709955fd89d9ffe31d7d85896338b2b75a72d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/paired-bar.md"
+      },
+      "served": "1aaea2ece7d92fbe1f4bbf5487b280bffcb32ecd",
+      "check": "test/browser/gobbs_paired_bar.mjs",
+      "covers": [
+        "AC-02",
+        "AC-03",
+        "AC-05",
+        "AC-14",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
