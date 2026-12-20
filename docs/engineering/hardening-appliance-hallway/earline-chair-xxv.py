@@ -42,3 +42,36 @@ with tempfile.TemporaryDirectory() as root:
         result=native(f'IO.puts(M.complete?(M.inspect_morphologies("{root}")))')
         print(mask,result)
         assert result==("true" if mask==0 else "false")
+
+# Compare the separate Gobbs interim page functions without altering either checkout.
+patch="bdb464b83545fe9e20c09d688ef99bc52a096df8"
+with tempfile.TemporaryDirectory() as root:
+    module=Path(root,"wall.mjs")
+    module.write_bytes(read(patch,"assets/js/at-rest-wall.js"))
+    script=Path(root,"compare.mjs")
+    script.write_text("""
+import assert from "node:assert/strict"
+import {registerRoom,incidence} from "./wall.mjs"
+for(const [unit,s,t,C,k] of [["ft",1,.37,[2,1,4],0],["m",.5,-.71,[-3,.5,2],.85]]){
+  const X=[Math.cos(t),0,-Math.sin(t)], Z=[Math.sin(t),0,Math.cos(t)]
+  const move=(u,v)=>C.map((c,i)=>c+s*(u*X[i]+v*Z[i]))
+  const data={chair:String(C),normal:"0 1 0",offset:"0 0 0",x:String(X),y:"0 1 0",
+    right:String(X),up:"0 1 0",glass:String(move(k,1.8)),six:String(s*6),unit,
+    width:String(1.2*s),height:String(1.2*s)}
+  const r=registerRoom(data,[3,1,-3])
+  assert.equal(r.inside,k===0)
+  assert.ok(Math.abs(r.distance+1.8*s)<1e-9)
+  assert.ok(Math.hypot(...r.foot.map((p,i)=>p-move(0,1.8)[i]))<1e-9)
+  assert.throws(()=>registerRoom({...data,right:"0 1 0"},[3,1,-3]))
+  const eye=r.room([3,1.63,-3])
+  let n=0
+  for(let i=0;i<=16;i++) for(let j=0;j<=16;j++){
+    const q=r.room([1+i/4,2.4-j/4,-1])
+    const h=incidence(r.edges,eye,q.map((p,a)=>p-eye[a]))
+    if(h.state==="interior" && h.t<1)n++
+  }
+  assert.equal(n,25)
+  console.log(unit,r.distance,r.inside,n)
+}
+""")
+    subprocess.run(["node",str(script)],check=True)
