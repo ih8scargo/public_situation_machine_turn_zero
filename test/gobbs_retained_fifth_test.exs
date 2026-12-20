@@ -296,6 +296,68 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
              AtRestOnOn.preview_pair(moved, 7, s.draft, @holding, %{data | "token" => moved.token})
   end
 
+  test "a later purchase takes the prior terminal without replacing the filed section", s do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestStringing
+    before = :erlang.term_to_binary(s.first)
+    first = AtRestStringing.returned_section(s.first, @holding)
+    assert first
+    assert first == AtRestStringing.returned_section(s.draft, @holding)
+    assert first == AtRestStringing.returned_section(s.pivot, @holding)
+    assert first.section["sourceInterval"] == [0, 0.04]
+    assert [0, length] = first.section["developedInterval"]
+    assert_in_delta length, 0.14368450284954332, 1.0e-12
+    assert first.charts["A"].filed_return == current(s.first)["return"]
+    refute first.charts["A"].filed_return == first.charts["A"].terminal
+    assert first.file["revision"] == "file-rev"
+    assert first.head == receipt(s.first)["authoredHead"]["identity"]
+    refute first.next_origin || first.next_toe || first.landing_receipt || first.debit
+    next = AtRestStringing.returned_section(s.held, @holding)
+    assert next.predecessor && next.occurrence != first.occurrence
+    assert next.section == first.section
+    assert next.revision != first.revision
+    assert next.opening == first.opening
+
+    for chart <- ~w(A B) do
+      assert next.charts[chart].inherited_from == first.charts[chart].terminal
+
+      assert [first.charts[chart].leading, first.charts[chart].trailing] ==
+               List.last(HeadTailRegistration.acquired(current(s.first), chart).faces_and_toes)
+    end
+
+    assert hd(s.held["traversaling_purchase"]["turns"]) == current(s.first)
+    assert before == :erlang.term_to_binary(s.first)
+  end
+
+  test "foreign, stale, substituted or reversed returns yield no purchase reference", s do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestStringing
+    refute AtRestStringing.returned_section(s.first, "foreign")
+    path = ["traversaling_purchase", "turns", Access.at(-1)]
+    r = path ++ ["reciprocalSuccession"]
+
+    for {key, change} <- [
+          {path ++ ["return"], fn _ -> [0, 0, 0] end},
+          {r ++ ~w(ribbonSection holding), fn _ -> "foreign" end},
+          {r ++ ~w(ribbonSection revision), fn _ -> "stale" end},
+          {r ++ ~w(ribbonSection sourcePurchase), &Enum.reverse/1},
+          {r ++ ~w(road path), &Enum.reverse/1},
+          {r ++ ~w(headTail carrier nativeToes), &Enum.reverse/1},
+          {r ++ ~w(authoredMarks marks), &Enum.reverse/1},
+          {r ++ ~w(authoredMarks source descriptor revision), fn _ -> "stale" end},
+          {r ++ ~w(tailLink current), fn _ -> "stale" end}
+        ] do
+      refute AtRestStringing.returned_section(update_in(s.first, key, change), @holding)
+    end
+
+    changed =
+      put_in(
+        s.held,
+        ["traversaling_purchase", "turns", Access.at(0), "reciprocalSuccession", "revision"],
+        "different"
+      )
+
+    refute AtRestStringing.returned_section(changed, @holding)
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 

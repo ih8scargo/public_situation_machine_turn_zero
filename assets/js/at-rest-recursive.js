@@ -368,6 +368,17 @@ export class RecursiveRegarding {
     }
     if (this.section === "stringing") {
       const material = this.source.material
+      const returned = material.returned_section
+      const signed = returned?.charts[this.side]
+      const point = p => p.map(x => x.toFixed(6)).join(", ")
+      const reference = signed ?
+        ` Filed ${this.side} · ${returned.pocket} · opening ${returned.opening} · ${returned.phase} · ` +
+        `File ${returned.file.id} @ ${returned.file.revision} · occurrence ${returned.occurrence}. ` +
+        `Source ${returned.section.sourceInterval.join(" → ")} · developed ${returned.section.developedInterval.join(" → ")}. ` +
+        `Leading Toe [${point(signed.leading)}] TOWARD trailing Toe [${point(signed.trailing)}]. ` +
+        `Filed return [${point(signed.filed_return)}]. Next purchase reference at Tail [${point(signed.terminal)}]. ` +
+        "Landinging and next physical Toe held. No material taken." :
+        " No qualified returned section. Next purchase held."
       const transfer = material.terminal_transport
       const native = material.acquired ? `TURN ${material.acquired.turn}` : "Prepared material account"
       return {mode: "framing", section: this.section, source, side: this.side,
@@ -377,7 +388,7 @@ export class RecursiveRegarding {
           (this.snapshot ? ` Snapshot ${this.snapshot.source} elected.` : "") +
           (transfer ? ` Terminal Bearinging · TURN ${transfer.terminal.turn} → ${transfer.head.turn} · ` +
             `${transfer.charts[this.side].signed_degrees.toFixed(6)}° · computational receipt.` : "") +
-          " Installed Valve and receiving fit remain open."}
+          " Installed Valve and receiving fit remain open." + reference}
     }
     const corner = this.source.corners[this.corner]
     const receiver = seat.receivers.find(item => item.key === seat.pocket)

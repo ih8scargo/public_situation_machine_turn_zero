@@ -269,6 +269,49 @@ try {
   await a.leave()
   assert.deepEqual(await a.snapshot(),start)
   assert.deepEqual(await b.snapshot(),landing)
+  // The saved recipient may compare A's excerpt, but cannot inherit A's Tail.
+  for (const actor of [a,b]) {
+    const panel=actor.page.locator("#at-rest-architecture")
+    if (await panel.getAttribute("open")===null) await actor.button(panel.locator(":scope > summary"))
+    const press=selector=>actor.button(panel.locator(selector).filter({visible:true}))
+    const read=()=>actor.page.locator("#at-rest-aperture").evaluate(el=>JSON.parse(el.dataset.architectureReading))
+    await press('[data-architecture="open"][data-value="framing"]')
+    await press('[data-architecture="framing-panel"][data-value="stringing"]')
+    const first=await read()
+    const filed=first.material.returned_section
+    const status=actor.page.locator("#at-rest-architecture-status")
+    if (actor===a) {
+      assert.equal(filed.turn,1)
+      assert.equal(filed.revision,first.material.acquired.revision)
+      assert.equal(filed.material,first.material.acquired.material)
+      assert.deepEqual(filed.section.sourceInterval,[0,.04])
+      assert.deepEqual(filed.section.sourcePurchase,[0,1])
+      assert.ok(filed.section.developedInterval[1]>0)
+      assert.notDeepEqual(filed.charts.A.terminal,filed.charts.A.filed_return)
+      for (const key of ["next_origin","next_toe","debit","landing_receipt"]) assert.equal(filed[key],null)
+      for (const side of ["A","B"]) {
+        const reading=await read()
+        assert.equal(reading.side,side)
+        assert.deepEqual(reading.material.returned_section,filed)
+        const text=await status.textContent()
+        assert.ok(text.includes(filed.occurrence) && text.includes(filed.file.revision))
+        const chart=filed.charts[side]
+        const xyz=p=>p.map(n=>n.toFixed(6)).join(", ")
+        assert.ok(text.includes("Leading Toe ["+xyz(chart.leading)+"] TOWARD trailing Toe ["+xyz(chart.trailing)+"]"))
+        assert.ok(text.includes("Next purchase reference at Tail ["+xyz(chart.terminal)+"]"))
+        await press('[data-architecture="side"]')
+      }
+      await press('[data-architecture="stringing-snapshot"]')
+      assert.equal((await read()).snapshot.acquired,false)
+      assert.deepEqual((await read()).material.returned_section,filed)
+    } else {
+      assert.equal(filed,null)
+      assert.match(await status.textContent(),/No qualified returned section/)
+    }
+    await press('[data-architecture="return"]')
+    assert.deepEqual(await actor.snapshot(),actor===a?start:landing)
+  }
+  evidence.stringing={reciprocal:true,exactReturn:true,unacquiredHeld:true}
   assert.deepEqual(errors,[])
   const compact=side=>side.traces.map(t=>({t:t.hit.parameter,uv:t.hit.uv,interval:t.interval,position:t.position,inverse:t.inverse}))
   evidence.measured={bounds:record.bounds,issuingGap:record.issuing_gap,receivingGap:record.receiving_gap,issuing:compact(left),receiving:compact(right),

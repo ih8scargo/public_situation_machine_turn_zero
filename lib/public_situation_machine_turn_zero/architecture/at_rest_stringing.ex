@@ -2,15 +2,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
   @moduledoc "The ordinary signed draft and its exact source-local material readback."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestNativeIII,
     CardRelationings,
     ClaspedSections,
     ClosingFraming,
     Computatorium,
     ConjointDiorama,
+    ConstitutionalAlignment,
     FurnishingSurface,
     HeadTailRegistration,
+    RetainedFifth,
     RibbonSection,
+    SameMaterialSource,
     SeamContacts,
     SeatEqualization,
     TerminalBearinging,
@@ -35,6 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       pocket: receipt && receipt.pocket,
       section: section(cards, draft, seam),
       acquired: acquired(cards, turn),
+      returned_section: returned_section(cards, holding),
       terminal_transport: TerminalBearinging.read(cards),
       table: FurnishingSurface.ordinary_table(cards),
       mixing: sources["mixing-down-under"].shapes,
@@ -156,6 +161,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
 
       _ ->
         nil
+    end
+  end
+
+  # Read the filed carrier independently of the prospective draft. The next
+  # AcquiredTail.previous check consumes this terminal only on a later TURN.
+  def returned_section(cards, holding) do
+    with true <- authorized?(cards, holding),
+         %{turn: %{"ship" => ^holding, "reciprocalSuccession" => r} = t, frame: frame, binding: b} <-
+           SameMaterialSource.read(cards),
+         %{"current" => occurrence} when is_binary(occurrence) <- r["tailLink"],
+         %{"path" => [_, _ | _]} = road <- r["road"],
+         %{} = head <- get_in(cards, ["inaugural_coming_aboard", "firstHead"]),
+         true <-
+           r["ribbonSection"] ==
+             RibbonSection.binding(road, holding, b.turn, b.material, b.term, head),
+         %{current: current, purchase_from: prior} <- AcquiredTail.course(cards, t, "A"),
+         %{phase: phase, purchase: purchase, tail: terminal} when phase in ~w(confirmed retained) <-
+           RetainedFifth.read(cards, t, "A"),
+         true <- terminal == current.tail and terminal == ConstitutionalAlignment.terminal(t),
+         [_, _, _] = filed <- t["return"],
+         true <- filed == t["anchored"]["return"] and filed == road["fromFrame"]["center"],
+         [lead, trail] = toes <- List.last(frame.faces_and_toes),
+         true <- lead != trail and toes == r["headTail"]["carrier"]["nativeToes"],
+         true <- frame.registration == r["stringingCustody"]["sourceLetter"] do
+      charts =
+        for chart <- ~w(A B), into: %{} do
+          point = &CardRelationings.point(&1, chart)
+
+          {chart,
+           %{
+             leading: point.(lead),
+             trailing: point.(trail),
+             filed_return: point.(filed),
+             terminal: point.(terminal),
+             inherited_from: prior && point.(prior)
+           }}
+        end
+
+      %{
+        section: frame.registration,
+        holding: holding,
+        file: b.file,
+        pocket: b.pocket,
+        address: b.address,
+        turn: b.turn,
+        material: b.material,
+        revision: b.term,
+        occurrence: occurrence,
+        predecessor: r["tailLink"]["prior"],
+        opening: purchase["opening"],
+        phase: phase,
+        head: r["authoredHead"]["identity"],
+        charts: charts,
+        landing_receipt: nil,
+        next_origin: nil,
+        next_toe: nil,
+        debit: nil
+      }
+    else
+      _ -> nil
     end
   end
 
