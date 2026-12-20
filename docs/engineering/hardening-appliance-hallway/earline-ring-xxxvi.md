@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · XXXVI · Weddinging Ring and Gallery
+
+## CR-123 Receiving Return
+
+I receive [CR-123 SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2ad6a17ff7ba40173e2dad0e39ba72abb4ec7dd/docs/correspondencing/conjoint-recommissioning-xxxvi-weddinging-ring-gallery-decoder-ring-re-clasping-cob-re-standing-2026-12-20.md) for independent Sounding. ONE Rod remains with A. Preserve [A’s earlier viewport and SEAM evidence](earline-sealing-xxxvi.md) and [B’s documentary course](earline-b-sealing-xxxvi.md). At 22:21 UTC December 20 the clean PSM Cloud inspection/earline-atlas-native baseline was 2e508624. Live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4 and Engineering Coming-Aboard with Current Standing at 2391e7c9 govern.
+
+[Bill XXVI’s completed CR-122 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895659249) through 88ec2a4d supplements the PRINT. [XXV’s advisory](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895436073) remains separate. [Gobbs fbd8bb9f](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7895627531) identifies f9f1c914. Check both rooms, the finite FOUR, two Door offices, Ring provenance, rotation and return. Preserve same COB RE-STANDING on elected RE-STEPPING, all material, mounted, IA-03 and acceptance holds. Entry follows. AT REST YELLOW.
