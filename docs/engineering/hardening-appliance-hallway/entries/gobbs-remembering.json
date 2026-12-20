@@ -1,0 +1,169 @@
+{
+  "office": "Gobbs · XXV RE-Membering",
+  "authority": {
+    "commit": "ae2f4dadc365d8eb27368ae57d10965a332ba25a",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxv-two-tuple-ships-human-machine-piece-re-membering-2026-12-20.md",
+    "section": "NINE — GOBBS · SAME executable succession",
+    "sha256": "da214e9081df380b61ab6b175e59c746379dcee0ecc1e3672936d5d44194e353"
+  },
+  "antecedent": "17e4fc3a821aaad12939edb18da606a23826d7e6",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Bind reversible owner-local scale and range to the elected finite origin. Preserve source, adverse controls and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
