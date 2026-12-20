@@ -1,0 +1,788 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-tamp/entry.json",
+    "commit": "e8c8bd626a1697296e716dea81a50d64dc3e7300"
+  },
+  "candidate": "06430b2d73a5b45d15d2c731209f3149bc4cc231",
+  "executable": {
+    "commit": "9c68bd5ed55e8c16b6fd2aec8a5a87bbc262a07d",
+    "profile": "Python numerical replay against native sources and signed CR-127 export"
+  },
+  "register": {
+    "commit": "06430b2d73a5b45d15d2c731209f3149bc4cc231",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-tamp/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/tamp-xxvi.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/tamp-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/tamp-xxvi.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar · Signed optical reconstruction and neutral seam only. Registration and arrival held."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry · Signed optical reconstruction and neutral seam only. Registration and arrival held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye · Both ordered faces checked. Width, mounting and lower passage held."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE · No alteration to operation order, material, custody or acceptance in isolated synthetic comparison."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "CR-125 §8 including Bellows misses, coiling, exact slide, Pillar purchases and custody.",
+    "CR-126 §5. No inference from counts to mounting, election, support or operative succession.",
+    "CR-127 §5. No physical lock, WIDTH, Road receipt or Motor acquisition by arithmetic.",
+    "CR-128 §6. Preserve original CUBICAL, separate WEDGE offices and unresolved Bar mounts."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Python signed replay, 121 edge pairs, finite Wall intersections, 6ab8454d synthetic SituatedCamera transitions and optical source check.",
+      "evidence": {
+        "commit": "06430b2d73a5b45d15d2c731209f3149bc4cc231",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/tamp-xxvi.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "In-memory synthetic tests only."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Review publication only."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "No independent qualification of this candidate claimed."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Local range only, no independent archive qualification."
+    }
+  }
+}
