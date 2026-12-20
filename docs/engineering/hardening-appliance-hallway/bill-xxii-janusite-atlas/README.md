@@ -2,6 +2,12 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-125 · Square OVER Circle
+
+[Continuous plate](slide-xxvi.svg) · [Signed joint and reciprocal Return](slide-xxvi.md) · [Replay data](slide-xxvi.json)
+
+From DOWN UNDER, follow X through P to W. NEXT lies .104459 farther along. Compare the seam drop and the center trial against the same Eye Ray.
+
 ## CR-124 · What reaches the Near pane?
 
 [Open the phone plate](near-xxvi.svg) · [Signed Return and Bar sections](near-xxvi.md) · [Replay data](near-xxvi.json)
