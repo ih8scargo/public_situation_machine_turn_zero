@@ -772,3 +772,7 @@ Historical fitting geometry, ROUNDABOUT stationing, and the Moving Leaf addendum
 ### Bill Green XXIV · Sleeve-to-Leaf referent correction
 
 The Human-carried correction identifies Instant’s conceptual connector. The source readback distinguishes the historical Stage Door, its fixed receiving arch assembly, and B’s prepared face and still-unbound consequential attachment. [Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7880033585) · [Corrective Final Return](bill-xxii-janusite-atlas/bill-xxiv-sleeve-leaf-referent.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-sleeve-leaf-referent/return.json)
+
+### Bill Green XXIV · B’s NEAR Aperture, Stage opening and separate Receiver twist
+
+The signed assembly records the Stage openings, native NEAR and NINTH geometries, [3,9] two-owner finite optics, and the first unbound supported joint. [Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7880189705) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-b-near-aperture.md) · [Plan and elevation](bill-xxii-janusite-atlas/reciprocal-workshop/b-near-aperture.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/b-near-aperture-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-b-near-aperture/return.json)
