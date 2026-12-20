@@ -862,3 +862,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Final Engineering Return · a4e3de49 · paired seam comparison, controls and exact Return · held](gobbs-groundward-standing/wall-seam.md#final-engineering-return)
 - Gobbs · [Receiving Return · SEVENTH](gobbs-groundward-standing/four-point.md)
 - Gobbs · [Interim Engineering Return · SEVENTH](gobbs-groundward-standing/four-point.md#interim-engineering-return)
+- Gobbs · [Final Engineering Return · SEVENTH](gobbs-groundward-standing/four-point.md#final-engineering-return)
