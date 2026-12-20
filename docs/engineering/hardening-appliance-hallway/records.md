@@ -838,3 +838,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 ## Bill Green XXVI · STANDING FOR PROJECTIONING FROM HERE
 
 [CR-120 · Receiving Return](bill-xxii-janusite-atlas/bill-xxvi-receiving.md)
+
+[XXVI · First Standing · Groundward intersections and Flooring TOWARD Ceiling](bill-xxii-janusite-atlas/ground-xxvi.md)
