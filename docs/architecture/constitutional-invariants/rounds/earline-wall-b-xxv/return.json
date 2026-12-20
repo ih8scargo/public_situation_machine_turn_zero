@@ -1,0 +1,560 @@
+{
+  "entry": {
+    "commit": "372dc7c4a656a761914c1ae068582f4e8742622d",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-wall-b-xxv/entry.json"
+  },
+  "candidate": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-wall-b-xxv/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.exs",
+    "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "6fa28a1561a90b3f64eaabc6083434513859ea91",
+    "profile": "Detached Gobbs candidate fe2348ca2ee281e7fb3397cbdad27a81ad27d1a9. Synthetic inspection only."
+  },
+  "register": {
+    "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "CI-001 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-002": {
+      "standing": "held",
+      "account": "CI-002 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "CI-003 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-005": {
+      "standing": "held",
+      "account": "CI-005 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "CI-006 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-007": {
+      "standing": "held",
+      "account": "CI-007 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-009": {
+      "standing": "held",
+      "account": "CI-009 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "CI-010 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "CI-011 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "CI-013 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "CI-014 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "CI-015 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "CI-017 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-022": {
+      "standing": "held",
+      "account": "CI-022 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "CI-023 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "CI-024 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "CI-025 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "CI-028 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "CI-031 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "CI-032 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "CI-033 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "CI-034 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "CI-035 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-038": {
+      "standing": "held",
+      "account": "CI-038 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "CI-039 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "CI-040 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "CI-041 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "CI-042 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-043": {
+      "standing": "held",
+      "account": "CI-043 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "CI-044 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-045": {
+      "standing": "held",
+      "account": "CI-045 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "CI-049 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "CI-053 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "CI-054 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-055": {
+      "standing": "held",
+      "account": "CI-055 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "CI-056 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "CI-057 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "CI-060 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "CI-063 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "CI-064 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "CI-067 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "CI-073 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "CI-075 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "CI-078 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "CI-081 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "CI-082 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "CI-084 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "CI-085 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "CI-089 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "CI-090 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "CI-091 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "CI-092 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-093": {
+      "standing": "held",
+      "account": "CI-093 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-094": {
+      "standing": "held",
+      "account": "CI-094 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-095": {
+      "standing": "held",
+      "account": "CI-095 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "CI-096 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "CI-097 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "CI-102 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "CI-105 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "CI-106 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "CI-107 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-110": {
+      "standing": "held",
+      "account": "CI-110 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-111": {
+      "standing": "held",
+      "account": "CI-111 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "CI-117 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "CI-118 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-121": {
+      "standing": "held",
+      "account": "CI-121 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "CI-122 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "CI-123 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "CI-124 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "CI-125 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-126": {
+      "standing": "held",
+      "account": "CI-126 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "CI-127 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "CI-129 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "CI-130 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "CI-131 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "CI-134 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "CI-136 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "CI-138 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "CI-139 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "CI-142 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "CI-144 retained through current Wall comparison. Signed projections and prepared section do not establish loaded purchase. IA-03 remains adverse."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "failed",
+      "account": "Focused runs on fe2348ca, 523b598e and d09da727 each retained two IA-03 failures. JavaScript 307 passed on d09da727 after source recovery.",
+      "evidence": {
+        "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Ten reciprocal Cards, seam-only differential with 23 matching calls, terminal and Theatre, five matching signed Stringing outputs.",
+      "evidence": {
+        "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected synthetic Wall pointer course and both CR109 successors passed exact Return and refusal checks. No physical touch claim.",
+      "evidence": {
+        "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "GitHub candidate report, both replay files, Hallway index, receipt and interim issue pointers verified. No hosted CI claim.",
+      "evidence": {
+        "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md"
+      }
+    },
+    "protected-archive": {
+      "result": "failed",
+      "account": "No authority edits. Both inherited morphology checks failed across all three pinned native scopes.",
+      "evidence": {
+        "commit": "506334d411bd6fe8a4dcbf3ee577361e0d475680",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-wall-b-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Finite receiver and passage, source-bound ownership and independent assent, actual acquisition and TURN/Tail PINNING remain held.",
+    "Preserve integration, deployment, release, consequential advancement and Human acceptance holds.",
+    "Preserve private education/source custody, faint and new paths, Human election and full elected Standing. No Human prediction or automatic advancement.",
+    "Keep wider-aperture plane fitment and both owner-local budget equality and operative offset registration held pending exact signed source and finite support.",
+    "Actual independent finite-window receiving, same-source OAG arrival and Returning Hailing through FIVE remain held pending joint measurement and qualified elected receipt.",
+    "Third inscription placement remains available for Human fashioning; preserve independent material qualification and Human interface acceptance.",
+    "Keep HERE Square locking and independent mounted support, registered ordered Lines and supported common finite passage held pending exact source-bound witness.",
+    "Own-Door recursive issuing, the exact common-framing width, actual qualified student-side passage and native Jacket/OAG mapping remain held pending applicable signed evidence. COB Tidings wording remains provisional.",
+    "Reserve actual working apparatus transform, supporting receiver, owner-local mounts, connected independent RE-SOUNDING, guarded RE-STEP and qualified receipts pending source-bound evidence.",
+    "Preserve outside surveyed local Floor as favorable FOR PRETENDING and omit local Floor containment as a readiness condition. Actual support, independent assent, source qualification, passage and receipt remain separately held.",
+    "Only a signed owner-local finite support and passage witness can qualify actual receipt. Keep the historical gauge and current surveyed Opening as separately scoped sources.",
+    "Keep receiver-side contact and threshold/jamb attachment unresolved until elected, source-bound and evidenced against the offered material. Survey geometry does not confer actual support.",
+    "Installed receiver support under load requires actual same-source contact and measured load transfer through the elected attachment and downstream stock. Preserve the retained positive clearances and adverse controls.",
+    "Retain selected Monitor-to-helical target, elected source-bound deformation and actual common receiving passage held until independently qualified. Preserve unresolved historical Meat Slicer placement. READing the OAG is the operative correction and retires the former RED inscription inquiry.",
+    "Keep finite mounted reciprocal Glass Pair placement, full same-source forward Light and occupied ROUNDABOUT support and acquisition held pending their own exact receiving evidence.",
+    "Retain visiting NINTH particular Screen and material pivots separately. Exact elected Screen PINNING/axis, ordered signed same-occurrence pivots, mounted reciprocal Glass Pair, common forward Light and supported receipt await qualified native evidence.",
+    "Retain appointed COB UPSTANDING through Caging and distinguish SIXTEEN from measured .016. Keep the exact B owner-local FOUR corner binding, mounted support, common Light and invited owner's independent response within their own held qualifications.",
+    "Retain B-origin owner-local loaded and authorized Cupping/Screen/SIXTEEN and receiving correspondence as distinct from prepared signed chart transport. Only qualified and elected action can acquire material.",
+    "Keep TENTH closure relation and the fixed-Eye /10 finite miss separately qualified. Preserve inherited forward Light and B's appointed reception/emitting office; actual joined owner-local PINNING, ordered single-hip succession, mounted optical fit and material receipt remain held.",
+    "B-mounted PINNING, single-hip succession, elected emission and downstream receipt require an exact same-occurrence chain; retain clear FOR PRETENDING.",
+    "Live Tail readback correction carries no B-local mounted succession, physical qualification, or governing integration.",
+    "No invented folder or receiver. Keep mounted signed TENTH/SEAM, actual B Pointer/PINNING, elected optical issue and supported downstream receipt held.",
+    "Incoming actual orientation, differentiated mounted binding, supported receipt and consequential issue remain held; no duplicate application.",
+    "Return Line native recipient-viewpoint binding and particular mounted SEVENTH transfer/receiving remain held. Preserve all fixed adverse and favorable crop witnesses."
+  ]
+}
