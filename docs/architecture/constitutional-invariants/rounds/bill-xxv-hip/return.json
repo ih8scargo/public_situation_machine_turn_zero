@@ -1,0 +1,267 @@
+{
+  "executable": {
+    "commit": "186232f6ef9a6bcfc2af97f60be0fde91b3088e3",
+    "profile": "Read-only geometry and negative controls on Bill review sources."
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds."
+  ],
+  "entry": {
+    "commit": "b4e16f4ff27d8b1d3c1cb1dfb5658604ce6b13db",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-hip/entry.json"
+  },
+  "candidate": "7872b30973d4095d6adae14ca5deb9b489a737b4",
+  "register": {
+    "commit": "7872b30973d4095d6adae14ca5deb9b489a737b4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-hip/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/hip-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/hip-xxv.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/hip-xxv.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "CI-007 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "CI-010 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "CI-039 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "CI-050 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "CI-063 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "CI-088 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "CI-091 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "CI-099 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "CI-118 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "CI-125 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "CI-126 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "CI-129 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "CI-130 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "CI-139 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "CI-140 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "CI-141 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "CI-142 unchanged. Source pose replay and folded incidence only. No mounted support or new TURN."
+    }
+  },
+  "witnesses": {
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No saved operative action."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Branch verification follows seal."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent qualification outstanding."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Rebuilt plate. Three JS poses, four Lanterning Footings, signed triangle and centerline checks passed.",
+      "evidence": {
+        "commit": "7872b30973d4095d6adae14ca5deb9b489a737b4",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/hip-xxv.py"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preflight passed for 137 dependencies. Register blob unchanged.",
+      "evidence": {
+        "commit": "7872b30973d4095d6adae14ca5deb9b489a737b4",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-hip/entry.json"
+      }
+    }
+  }
+}
