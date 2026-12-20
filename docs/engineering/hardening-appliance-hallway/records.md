@@ -848,3 +848,9 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXVI · CR-121 · Snail House Receiving Return](bill-xxii-janusite-atlas/house-xxvi-receiving.md)
 
 [XXVI · CR-121 · Snail House Machine Atlas](bill-xxii-janusite-atlas/README.md) · [Joint register](bill-xxii-janusite-atlas/house-xxvi-joints.md) · [Plate register](bill-xxii-janusite-atlas/house-xxvi-register.md)
+
+## Bill XXV · Second Witness on the Snail House · 20 December 2026
+
+[What comes back to the Chair?](bill-xxii-janusite-atlas/advisory-xxv.md) · [Replay](bill-xxii-janusite-atlas/advisory-xxv.py) · [Measurements](bill-xxii-janusite-atlas/advisory-xxv.json)
+
+Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occurrence through the seated Monitor, NINTH, phone rotation and Return. XXVI retains construction. AT REST YELLOW.

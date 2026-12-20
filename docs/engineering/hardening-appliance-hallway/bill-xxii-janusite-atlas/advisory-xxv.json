@@ -1,0 +1,467 @@
+{
+  "atlas": "1658f3de3d36a23268c67e0e1ddfe239ae9c590c",
+  "native": "a9d6f7dfdb819356e623acc0d8ada9173b3fbb11",
+  "rooms": {
+    "alpha": {
+      "eyeMinusChairMM": [
+        40.000000000000036,
+        46.82399999999998,
+        0.0
+      ],
+      "inversePairs": 9,
+      "startLimitDeg": 36.38586781685453,
+      "endLimitDeg": 34.08308566413312,
+      "down54mm": 3.4560000000000035,
+      "probes": [
+        {
+          "roll": 0,
+          "fractionDown": 0,
+          "edgeMM": 11.000000000000057,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 0,
+          "fractionDown": 0.09,
+          "edgeMM": 7.544000000000054,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 0,
+          "fractionDown": -0.09,
+          "edgeMM": 14.45600000000006,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 32,
+          "fractionDown": 0,
+          "edgeMM": 3.734763410240941,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 32,
+          "fractionDown": 0.09,
+          "edgeMM": 1.9033624330509866,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 32,
+          "fractionDown": -0.09,
+          "edgeMM": 5.566164387430899,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 33,
+          "fractionDown": 0,
+          "edgeMM": 2.8662969341134357,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 33,
+          "fractionDown": 0.09,
+          "edgeMM": 0.9840244291014955,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 33,
+          "fractionDown": -0.09,
+          "edgeMM": 4.748569439125369,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 34,
+          "fractionDown": 0,
+          "edgeMM": 2.0076186952259647,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 34,
+          "fractionDown": 0.09,
+          "edgeMM": 0.07504802083106199,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 34,
+          "fractionDown": -0.09,
+          "edgeMM": 3.9401893696208674,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 36,
+          "fractionDown": 0,
+          "edgeMM": 0.320670114744118,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 36,
+          "fractionDown": 0.09,
+          "edgeMM": -1.7107157171786724,
+          "native": "withheld"
+        },
+        {
+          "roll": 36,
+          "fractionDown": -0.09,
+          "edgeMM": 2.3520559466669084,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 37,
+          "fractionDown": 0,
+          "edgeMM": -0.5070863659708138,
+          "native": "withheld"
+        },
+        {
+          "roll": 37,
+          "fractionDown": 0.09,
+          "edgeMM": -2.5869590859842972,
+          "native": "withheld"
+        },
+        {
+          "roll": 37,
+          "fractionDown": -0.09,
+          "edgeMM": 1.5727863540426696,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 90,
+          "fractionDown": 0,
+          "edgeMM": -23.999999999999943,
+          "native": "withheld"
+        },
+        {
+          "roll": 90,
+          "fractionDown": 0.09,
+          "edgeMM": -27.455999999999946,
+          "native": "withheld"
+        },
+        {
+          "roll": 90,
+          "fractionDown": -0.09,
+          "edgeMM": -20.54399999999994,
+          "native": "withheld"
+        },
+        {
+          "roll": 180,
+          "fractionDown": 0,
+          "edgeMM": 11.000000000000057,
+          "native": "phone UP"
+        },
+        {
+          "roll": 180,
+          "fractionDown": 0.09,
+          "edgeMM": 7.544000000000054,
+          "native": "phone UP"
+        },
+        {
+          "roll": 180,
+          "fractionDown": -0.09,
+          "edgeMM": 14.45600000000006,
+          "native": "phone UP"
+        },
+        {
+          "roll": -90,
+          "fractionDown": 0,
+          "edgeMM": -23.999999999999943,
+          "native": "withheld"
+        },
+        {
+          "roll": -90,
+          "fractionDown": 0.09,
+          "edgeMM": -27.455999999999946,
+          "native": "withheld"
+        },
+        {
+          "roll": -90,
+          "fractionDown": -0.09,
+          "edgeMM": -20.54399999999994,
+          "native": "withheld"
+        }
+      ]
+    },
+    "beta": {
+      "eyeMinusChairMM": [
+        0.0,
+        314.99999999999994,
+        -40.000000000000036
+      ],
+      "inversePairs": 9,
+      "startLimitDeg": 36.38586781685453,
+      "endLimitDeg": 32.74125895059502,
+      "down54mm": 5.713411764705885,
+      "probes": [
+        {
+          "roll": 0,
+          "fractionDown": 0,
+          "edgeMM": 11.0,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 0,
+          "fractionDown": 0.09,
+          "edgeMM": 5.2865882352941185,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 0,
+          "fractionDown": -0.09,
+          "edgeMM": 16.71341176470588,
+          "native": "phone DOWN"
+        },
+        {
+          "roll": 32,
+          "fractionDown": 0,
+          "edgeMM": 3.7347634102409124,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 32,
+          "fractionDown": 0.09,
+          "edgeMM": 0.7071164516266322,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 32,
+          "fractionDown": -0.09,
+          "edgeMM": 6.762410368855189,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 33,
+          "fractionDown": 0,
+          "edgeMM": 2.8662969341134,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 33,
+          "fractionDown": 0.09,
+          "edgeMM": -0.24545013605951027,
+          "native": "withheld"
+        },
+        {
+          "roll": 33,
+          "fractionDown": -0.09,
+          "edgeMM": 5.978044004286318,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 34,
+          "fractionDown": 0,
+          "edgeMM": 2.007618695225929,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 34,
+          "fractionDown": 0.09,
+          "edgeMM": -1.1872806182038715,
+          "native": "withheld"
+        },
+        {
+          "roll": 34,
+          "fractionDown": -0.09,
+          "edgeMM": 5.202518008655737,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 36,
+          "fractionDown": 0,
+          "edgeMM": 0.32067011474408247,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 36,
+          "fractionDown": 0.09,
+          "edgeMM": -3.037589060824345,
+          "native": "withheld"
+        },
+        {
+          "roll": 36,
+          "fractionDown": -0.09,
+          "edgeMM": 3.6789292903125173,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 37,
+          "fractionDown": 0,
+          "edgeMM": -0.5070863659708493,
+          "native": "withheld"
+        },
+        {
+          "roll": 37,
+          "fractionDown": 0.09,
+          "edgeMM": -3.945503399424503,
+          "native": "withheld"
+        },
+        {
+          "roll": 37,
+          "fractionDown": -0.09,
+          "edgeMM": 2.931330667482804,
+          "native": "lateral component · no vertical mapping"
+        },
+        {
+          "roll": 90,
+          "fractionDown": 0,
+          "edgeMM": -24.0,
+          "native": "withheld"
+        },
+        {
+          "roll": 90,
+          "fractionDown": 0.09,
+          "edgeMM": -29.71341176470588,
+          "native": "withheld"
+        },
+        {
+          "roll": 90,
+          "fractionDown": -0.09,
+          "edgeMM": -18.28658823529412,
+          "native": "withheld"
+        },
+        {
+          "roll": 180,
+          "fractionDown": 0,
+          "edgeMM": 11.0,
+          "native": "phone UP"
+        },
+        {
+          "roll": 180,
+          "fractionDown": 0.09,
+          "edgeMM": 5.2865882352941185,
+          "native": "phone UP"
+        },
+        {
+          "roll": 180,
+          "fractionDown": -0.09,
+          "edgeMM": 16.71341176470588,
+          "native": "phone UP"
+        },
+        {
+          "roll": -90,
+          "fractionDown": 0,
+          "edgeMM": -24.0,
+          "native": "withheld"
+        },
+        {
+          "roll": -90,
+          "fractionDown": 0.09,
+          "edgeMM": -29.71341176470588,
+          "native": "withheld"
+        },
+        {
+          "roll": -90,
+          "fractionDown": -0.09,
+          "edgeMM": -18.28658823529412,
+          "native": "withheld"
+        }
+      ]
+    }
+  },
+  "monitor": {
+    "ROOMING/01": {
+      "t": 0.6866024349541979,
+      "planeXY": [
+        5.444444444444445,
+        1.21460552685271
+      ],
+      "margin": -0.44444444444444464,
+      "state": "outside"
+    },
+    "ROOMING/02": {
+      "t": 0.45830111016933034,
+      "planeXY": [
+        3.6666666666666665,
+        1.352727828347555
+      ],
+      "margin": 1.047272171652445,
+      "state": "hit"
+    },
+    "ROOMING/03": {
+      "t": 0.4973734367626571,
+      "planeXY": [
+        1.8888888888888888,
+        1.3290890707585923
+      ],
+      "margin": 0.8888888888888888,
+      "state": "hit"
+    },
+    "ROOMING/04": {
+      "t": 2.2169650059099064,
+      "planeXY": [
+        -7.0,
+        0.28873617142450647
+      ],
+      "margin": -8.0,
+      "state": "beyond"
+    },
+    "ROOMING/05": {
+      "t": -0.5343059172076167,
+      "planeXY": [
+        4.428571428571429,
+        1.9532550799106079
+      ],
+      "margin": 0.44674492008939204,
+      "state": "behind"
+    },
+    "ROOMING/06": {
+      "t": -0.4730293854573857,
+      "planeXY": [
+        2.142857142857143,
+        1.9161827782017182
+      ],
+      "margin": 0.4838172217982817,
+      "state": "behind"
+    },
+    "ROOMING/07": {
+      "t": -0.8098388080997081,
+      "planeXY": [
+        -0.1428571428571428,
+        2.1199524789003235
+      ],
+      "margin": -1.1428571428571428,
+      "state": "behind"
+    },
+    "ROOMING/08": {
+      "t": 4.802330877037937,
+      "planeXY": [
+        24.999999999999986,
+        -1.275410180607952
+      ],
+      "margin": -19.999999999999986,
+      "state": "beyond"
+    }
+  },
+  "plates": {
+    "rooms": {
+      "width": 1440,
+      "smallest": 14.0,
+      "at390": 3.7916666666666665
+    },
+    "frame": {
+      "width": 1440,
+      "smallest": 15.0,
+      "at390": 4.0625
+    },
+    "roof": {
+      "width": 1440,
+      "smallest": 15.0,
+      "at390": 4.0625
+    },
+    "motion": {
+      "width": 1440,
+      "smallest": 15.0,
+      "at390": 4.0625
+    },
+    "views": {
+      "width": 1440,
+      "smallest": 15.0,
+      "at390": 4.0625
+    },
+    "sweep": {
+      "width": 1440,
+      "smallest": 14.0,
+      "at390": 3.7916666666666665
+    },
+    "devices": {
+      "width": 1440,
+      "smallest": 15.0,
+      "at390": 4.0625
+    }
+  }
+}
