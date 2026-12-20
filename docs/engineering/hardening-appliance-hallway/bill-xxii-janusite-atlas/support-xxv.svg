@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 565">
+<rect width="860" height="565" fill="#101e30"/>
+<g font-family="sans-serif" fill="#f5f3e8">
+<text x="36" y="43" font-size="24">XXV   /   Stage Apron • A section along X</text>
+<text x="36" y="70" fill="#abc3da">+Y up   ·   +Z right   ·   101 px/u   ·   passage extends 4 u along +X</text>
+<path d="M155.773,296.885 L502.552,89.615" stroke="#55dac9" stroke-width="5"/>
+<path d="M502.552,89.615 L502.552,493.615" stroke="#f9b855" stroke-width="5"/>
+<path d="M439.000,127.600 H502.552" stroke="white" stroke-dasharray="4 4"/>
+<circle cx="439" cy="127.60000000000002" r="7" fill="white"/>
+<text x="520" y="102">Hinge</text>
+<text x="238" y="128">SEAM • end view</text>
+<text x="527" y="151">Down plane gap  0.629224496 u</text>
+<text x="527" y="192" fill="#55dac9">Folded station</text>
+<text x="527" y="216">0.733052389 u from hinge</text>
+<text x="527" y="240">18.326310% of leaf depth</text>
+<text x="130" y="329" fill="#55dac9">Folded • 59.133191°</text>
+<text x="522" y="496" fill="#f9b855">Down</text>
+<text x="36" y="537">Geometric incidence only   /   physicalMount = null   /   AT REST YELLOW</text>
+</g></svg>

@@ -792,3 +792,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 ## Bill Green XXV · Forward Engineering
 
 [Receiving Return · signed Atlas and reciprocal course](bill-xxii-janusite-atlas/bill-xxv-receiving.md)
+
+[XXV · Folded and down Apron passage](bill-xxii-janusite-atlas/support-xxv.md)
