@@ -806,3 +806,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Computatorium, Janusite Collar and Harbor PANE](bill-xxii-janusite-atlas/pane-xxv.md)
 
 [XXV · Drafting, Bobbining and TWO-finger comparisons](bill-xxii-janusite-atlas/drafting-xxv.md)
+
+[XXV · Clasping at the receiving FOUR](bill-xxii-janusite-atlas/clasp-xxv.md)
