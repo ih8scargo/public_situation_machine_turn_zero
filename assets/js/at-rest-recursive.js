@@ -76,6 +76,10 @@ export class RecursiveRegarding {
       this.zoomTarget=false
     }
     if (action==="atlas-target" && this.focus==="fold") this.zoomTarget=!this.zoomTarget
+    if (action==="atlas-pair" && this.focus==="pairs") {
+      const i=Number(value)
+      if (Number.isInteger(i) && this.source.atlas.pairs.rows[i]?.upper.index===i) this.stage=i
+    }
     if (action==="atlas-center" && this.focus==="circle") this.centerTrial=!this.centerTrial
     if (action==="atlas-receiver" && this.focus==="gallery") {
       const count=this.source.atlas.sweep.wedges[this.stage].courses.a.layers.length
@@ -192,6 +196,18 @@ export class RecursiveRegarding {
       target:leg?.to??(motion==="wall"?wall.corners[2]:table.sample)}
   }
 
+  pairedRead(pairs, side) {
+    const {upper,lower}=pairs.rows[this.stage]
+    const pos=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+    const interval=cuts=>cuts.map(c=>c.faces.join("/")+" "+c.t.toFixed(9)).join(" → ")
+    const describe=(label,q)=>label+" "+q.index+" "+pos(q[side])+" · "+
+      (q.hit?"HIT · outward "+interval(q.forward)+" · reverse "+interval(q.reverse):"MISS in both directions")
+    return ["Paired Seat courses · "+upper.index+" / "+lower.index,["seat","regarding-eye","groundward-cylinder"],
+      "S "+pos(pairs.eye[side])+" · Seat bounds only. Faces named in A. "+
+      describe("Upper",upper)+". "+describe("Lower",lower)+
+      ". Prepared station 0 uses placed "+pairs.prepared_zero+". No passage or acquisition."]
+  }
+
   atlasRead() {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
@@ -213,7 +229,7 @@ export class RecursiveRegarding {
     const seal=a.seal, trial=seal.trials[idx%seal.trials.length]
     const bearing=section.reciprocal_trials[this.side]
     const corner=seal.purchases[side][idx%4]
-    const special={circle:a.circles.length,ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
+    const special={pairs:a.pairs.rows.length,circle:a.circles.length,ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const course=wedge.courses[side]
@@ -298,7 +314,7 @@ export class RecursiveRegarding {
       cards:["Card "+this.card+" · "+face.title,["ninth-perch","table","seat"],
         face.id+" · "+this.side+" ["+face.path[0].map(n=>n.toFixed(2)).join(", ")+"] · Next follows Card order. NINE needs the signed SEAM assignment."]
     }
-    const [title,ids,note] = joints[this.focus]
+    const [title,ids,note] = this.focus==="pairs"?this.pairedRead(a.pairs,side):joints[this.focus]
     const bindings = ids.map(id=>{
       const ref = a.public_sources[id]
       return {id,source:ref.source,point:ref[this.side.toLowerCase()]}
@@ -327,6 +343,30 @@ export class RecursiveRegarding {
     const r=a.seating
     const sw=a.sweep
     const seal=a.seal
+    if (this.focus==="pairs") {
+      const {eye,bounds,rows}=a.pairs
+      const selected=rows[this.stage]
+      group.add(envelope(bounds,color.four))
+      mark(eye.a,color.active)
+      for (const level of ["upper","lower"]) {
+        const points=rows.map(row=>row[level])
+        line(points.map(p=>p.a),color.outer)
+        const geometry=new THREE.BufferGeometry().setFromPoints(points.map(p=>vector(p.a)))
+        const inks=points.flatMap(p=>new THREE.Color(p.hit?color.blocked:color.six).toArray())
+        geometry.setAttribute("color",new THREE.Float32BufferAttribute(inks,3))
+        group.add(new THREE.Points(geometry,new THREE.PointsMaterial({
+          size:5,sizeAttenuation:false,vertexColors:true
+        })))
+        const q=selected[level]
+        line([eye.a,q.a],level==="upper"?color.active:color.six,level==="upper"?{}:comparison)
+        mark(q.a,q.hit?color.blocked:color.six)
+        if (q.hit) {
+          line(q.forward.map(c=>c.a),color.blocked)
+          for (const cut of q.forward) group.add(marker(cut.a,color.blocked,.018))
+        }
+      }
+      line([selected.upper.a,selected.lower.a],color.outer,comparison)
+    }
     if (this.focus==="circle") {
       const pair=a.circles[this.stage]
       const q=pair.a

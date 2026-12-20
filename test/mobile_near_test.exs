@@ -12,6 +12,73 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "paired winding rays clip finite Seat stock and return to the same indexed point" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    p = AtRestRecursive.atlas(sources).pairs
+    assert p.eye.a == [3, 1.63, -3]
+    assert p.stride == 96 and length(p.rows) == 49
+    assert p.prepared_zero == hd(p.rows).lower.index
+    refute hd(p.rows).upper.hit
+    assert hd(p.rows).lower.hit
+
+    assert Enum.map(p.groups, &{&1.first, &1.last, &1.count, &1.upper, &1.lower}) ==
+             [
+               {0, 10, 11, false, true},
+               {11, 13, 3, true, true},
+               {14, 32, 19, false, true},
+               {33, 41, 9, true, true},
+               {42, 48, 7, false, true}
+             ]
+
+    assert Enum.count(p.rows, & &1.upper.hit) == 12
+    assert Enum.count(p.rows, &(&1.lower.hit and not &1.upper.hit)) == 37
+    [low, high] = p.bounds
+
+    for {row, i} <- Enum.with_index(p.rows) do
+      assert row.upper.index == i and row.lower.index == i + 96
+      assert norm(sub(sub(row.upper.a, row.lower.a), [0, 1, 0])) < 1.0e-9
+      assert row.lower.hit
+
+      for q <- [row.upper, row.lower] do
+        angle = q.index * :math.pi() / 48
+        expected = [3 + 1.5 * :math.cos(angle), -q.index / 96, -3 + 1.5 * :math.sin(angle)]
+        assert norm(sub(q.a, expected)) < 1.0e-9
+        assert norm(sub(CardRelationings.native_point(q.b, "B"), q.a)) < 1.0e-9
+        # Independent check at the upper surface. The eye is above the box
+        # center, so both horizontal deviations grow after this first cut.
+        t = (Enum.at(p.eye.a, 1) - Enum.at(high, 1)) / (Enum.at(p.eye.a, 1) - Enum.at(q.a, 1))
+        assert q.hit == t * max(abs(hd(q.a) - 3), abs(List.last(q.a) + 3)) <= 0.35
+
+        if q.hit do
+          [entry, exit] = q.forward
+          assert entry.faces == ["+Y"]
+          assert 0 <= entry.t and entry.t < exit.t and exit.t <= 1
+          assert_in_delta entry.t, t, 1.0e-9
+
+          for {f, r} <- Enum.zip(q.forward, Enum.reverse(q.reverse)) do
+            assert_in_delta f.t + r.t, 1, 1.0e-9
+            assert f.faces == r.faces and f.faces != []
+            assert norm(sub(f.a, r.a)) < 1.0e-9
+            assert norm(sub(f.b, r.b)) < 1.0e-9
+            assert norm(sub(CardRelationings.native_point(f.b, "B"), f.a)) < 1.0e-9
+
+            for {v, l, h} <- Enum.zip([f.a, low, high]),
+                do: assert(v >= l - 1.0e-9 and v <= h + 1.0e-9)
+          end
+        else
+          assert is_nil(q.forward) and is_nil(q.reverse)
+        end
+      end
+
+      assert List.last(row.lower.forward).faces == ["−Y"]
+    end
+
+    assert List.last(Enum.at(p.rows, 12).upper.forward).faces == ["+X", "+Z"]
+    [enter, exit] = hd(p.rows).lower.forward
+    assert_in_delta enter.t, 0.201520913, 1.0e-9
+    assert_in_delta exit.t, 0.224334601, 1.0e-9
+  end
+
   test "Square OVER Circle is a signed comparison with fixed rims, stock and inverse" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)

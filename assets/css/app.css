@@ -7918,3 +7918,25 @@ body:has(.elementary-opening), .elementary-opening { background: #edf0e9; }
 #at-rest-atlas-title { color: #ffda91; }
 #at-rest-atlas-detail summary { cursor: pointer; color: #a6e0d6; margin-top: .4rem; }
 #at-rest-atlas-sources { font: .8rem/1.55 ui-monospace, monospace; }
+
+#at-rest-pairs { margin-block: .5rem; }
+#at-rest-pair-counts { font-weight: 650; font-variant-numeric: tabular-nums; }
+#at-rest-pair-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(2.8rem, 1fr));
+  gap: .3rem;
+  margin-block: .5rem;
+}
+#at-rest-pairs button {
+  min-height: 44px;
+  padding: .35rem;
+  border: 1px solid #80d7ca;
+  border-radius: .35rem;
+  background: #102129;
+  color: #b2f1e6;
+  font-variant-numeric: tabular-nums;
+}
+#at-rest-pairs button[data-hit="true"] { color: #ffb8ab; border-color: #f58f7d; }
+#at-rest-pairs button[aria-pressed="true"] { background: #ffe3a1; color: #102129; }
+#at-rest-pairs button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+#at-rest-atlas-note { font-variant-numeric: tabular-nums; }

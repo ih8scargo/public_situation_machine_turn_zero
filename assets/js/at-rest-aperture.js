@@ -2492,8 +2492,10 @@ class Aperture {
       if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
       if (action==="atlas-return") arch.side=arch.atlasPrior.side
       arch.control(action,value)
-      if (arch.focus) this.viewFrom(...arch.view())
-      else {
+      if (arch.focus) {
+        if (arch.focus!=="pairs" || !["atlas-pair","atlas-step"].includes(action))
+          this.viewFrom(...arch.view())
+      } else {
         this.model.view=arch.atlasPrior.view
         arch.atlasPrior=null
       }
@@ -3111,6 +3113,37 @@ class Aperture {
     this.architecture.scan = null
   }
 
+  renderSeatPairs(pairs,index) {
+    const choices=this.element("pair-choices")
+    const runs=this.element("pair-runs")
+    if (this.pairSource!==pairs) {
+      this.pairSource=pairs
+      const button=(i,label,hit)=>{
+        const el=document.createElement("button")
+        el.type="button"
+        el.dataset.architecture="atlas-pair"
+        el.dataset.value=String(i)
+        el.dataset.hit=String(hit)
+        el.textContent=label
+        return el
+      }
+      const {groups,rows}=pairs
+      const both=rows.filter(row=>row.upper.hit && row.lower.hit).length
+      const onlyLower=rows.filter(row=>!row.upper.hit && row.lower.hit).length
+      const counts=groups.filter(g=>g.upper && g.lower).map(g=>g.count).join(" + ")
+      this.element("pair-counts").textContent=rows.length+" pairs · "+both+" both HIT ("+counts+") · "+onlyLower+" lower only"
+      runs.replaceChildren(...groups.map(g=>button(g.first,g.first+"–"+g.last+" "+(g.upper?"HIT":"MISS"),g.upper)))
+      choices.replaceChildren(...rows.map(({upper,lower})=>{
+        const el=button(upper.index,String(upper.index),upper.hit)
+        el.setAttribute("aria-label","Upper "+upper.index+" "+(upper.hit?"HIT":"MISS")+
+          ", lower "+lower.index+" "+(lower.hit?"HIT":"MISS"))
+        return el
+      }))
+    }
+    pairs.groups.forEach((g,i)=>runs.children[i].setAttribute("aria-pressed",String(index>=g.first && index<=g.last)))
+    for (const el of choices.children) el.setAttribute("aria-pressed",String(Number(el.dataset.value)===index))
+  }
+
   renderArchitecture(redraw = true) {
     const reading = this.architecture.read()
     const furnishing = this.furnishing?.read()
@@ -3205,6 +3238,8 @@ class Aperture {
         this.element("atlas-back").hidden = true
         this.atlasScroll = null
       }
+      this.element("pairs").hidden = atlas?.focus !== "pairs"
+      if (atlas?.focus==="pairs") this.renderSeatPairs(this.architecture.source.atlas.pairs,atlas.index)
       this.element("decoder").hidden = atlas?.focus !== "gallery"
       const centerTrial = this.element("atlas-center")
       centerTrial.hidden = atlas?.focus !== "circle"

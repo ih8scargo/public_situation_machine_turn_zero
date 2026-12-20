@@ -111,6 +111,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       sweep: sweep(medium, sources),
       seating: seating,
       seal: seal,
+      pairs: seat_pairs(seating.eye, helix),
       circles: circle_trials(seating, seal, screen),
       scissors: AtRestWall.scissoring(),
       screen: screen["corners"],
@@ -310,29 +311,109 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     }
   end
 
-  defp clip_stock(start, finish, [low, high]) do
+  # Keep the placed ordinal. In particular, prepared station zero starts on
+  # the second winding, not on the first point with the same plan address.
+  @coil_path "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+  @coil_file Path.expand("../../../" <> @coil_path, __DIR__)
+  @external_resource @coil_file
+  @placed_coil @coil_file |> File.read!() |> Jason.decode!() |> get_in(["assembly", "coil"])
+
+  defp seat_pairs(eye, helix) do
+    [0, stride] = helix.courses.spatial.winding
+    stock = Computatorium.native_world()["stock"]["cb:seat"]
+    bounds = stock["bounds"]
+
+    rows =
+      @placed_coil
+      |> Enum.zip(Enum.drop(@placed_coil, stride))
+      |> Enum.with_index(fn {upper, lower}, i ->
+        %{
+          upper: seat_course(i, eye, upper, bounds),
+          lower: seat_course(i + stride, eye, lower, bounds)
+        }
+      end)
+
+    groups =
+      rows
+      |> Enum.chunk_by(&{&1.upper.hit, &1.lower.hit})
+      |> Enum.map(fn [first | _] = group ->
+        %{
+          first: first.upper.index,
+          last: List.last(group).upper.index,
+          count: length(group),
+          upper: first.upper.hit,
+          lower: first.lower.hit
+        }
+      end)
+
+    %{
+      eye: %{a: eye, b: reciprocal(eye)},
+      bounds: bounds,
+      revision: stock["revision"],
+      source: @coil_path <> "#/assembly/coil",
+      stride: stride,
+      rows: rows,
+      groups: groups,
+      prepared_zero: hd(helix.stations).sample
+    }
+  end
+
+  defp seat_course(index, eye, point, bounds) do
+    forward = seat_cut(eye, point, bounds)
+
+    %{
+      index: index,
+      a: point,
+      b: reciprocal(point),
+      hit: not is_nil(forward),
+      forward: forward,
+      reverse: seat_cut(point, eye, bounds)
+    }
+  end
+
+  defp seat_cut(start, finish, [low, high] = bounds) do
     alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
     delta = V.sub(finish, start)
 
-    interval =
-      Enum.zip([start, delta, low, high])
-      |> Enum.reduce_while({0.0, 1.0}, fn {s, d, l, h}, {a, b} ->
-        cond do
-          abs(d) < 1.0e-12 and (s < l or s > h) ->
-            {:halt, nil}
+    if interval = stock_interval(start, delta, bounds) do
+      for t <- Tuple.to_list(interval) do
+        point = V.add(start, V.scale(delta, t))
 
-          abs(d) < 1.0e-12 ->
-            {:cont, {a, b}}
+        faces =
+          for {p, l, h, axis} <- Enum.zip([point, low, high, ~w(X Y Z)]),
+              {edge, sign} <- [{l, "−"}, {h, "+"}],
+              abs(p - edge) < 1.0e-9,
+              do: sign <> axis
 
-          true ->
-            {u, v} = Enum.min_max([(l - s) / d, (h - s) / d])
-            if max(a, u) > min(b, v), do: {:halt, nil}, else: {:cont, {max(a, u), min(b, v)}}
-        end
-      end)
+        %{t: t, faces: faces, a: point, b: reciprocal(point)}
+      end
+    end
+  end
 
-    if interval do
+  defp clip_stock(start, finish, bounds) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    delta = V.sub(finish, start)
+
+    if interval = stock_interval(start, delta, bounds) do
       for t <- Tuple.to_list(interval), do: V.add(start, V.scale(delta, t))
     end
+  end
+
+  defp stock_interval(start, delta, [low, high]) do
+    Enum.zip([start, delta, low, high])
+    |> Enum.reduce_while({0.0, 1.0}, fn {s, d, l, h}, {a, b} ->
+      cond do
+        abs(d) < 1.0e-12 and (s < l or s > h) ->
+          {:halt, nil}
+
+        abs(d) < 1.0e-12 ->
+          {:cont, {a, b}}
+
+        true ->
+          {u, v} = Enum.min_max([(l - s) / d, (h - s) / d])
+          if max(a, u) > min(b, v), do: {:halt, nil}, else: {:cont, {max(a, u), min(b, v)}}
+      end
+    end)
   end
 
   defp bellows_trials(frame, s, w) do

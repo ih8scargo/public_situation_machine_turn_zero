@@ -1892,13 +1892,23 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"circle","Square OVER Circle"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
+                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"circle","Square OVER Circle"},{"pairs","Paired Seat courses"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
                         type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
                 <strong id="at-rest-atlas-title"></strong>
                 <button type="button" hidden id="at-rest-atlas-center" data-architecture="atlas-center"
                         aria-pressed="false" style="min-height:44px">Compare centered Square</button>
+                <section id="at-rest-pairs" hidden aria-label="Paired Seat courses">
+                  <p id="at-rest-pair-counts"></p>
+                  <p>Solid upper · dashed lower. Coral HIT · aqua MISS. Select the first pair in a run or choose any upper index.</p>
+                  <div id="at-rest-pair-runs" class="at-rest-theatre-controls"></div>
+                  <details>
+                    <summary>Choose upper index</summary>
+                    <div id="at-rest-pair-choices"></div>
+                  </details>
+                  <button type="button" data-architecture="atlas-decline">Decline and return</button>
+                </section>
                 <div id="at-rest-decoder" hidden>
                   <div class="at-rest-theatre-controls">
                     <button type="button" data-architecture="atlas-view" data-value="eye">From seated Eye</button>
