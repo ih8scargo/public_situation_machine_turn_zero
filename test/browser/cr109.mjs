@@ -310,6 +310,18 @@ try {
         near(calibration.seven.three.projected,calibration.seven.four.return)
         const chart=filed.charts[side]
         const xyz=p=>p.map(n=>n.toFixed(6)).join(", ")
+        const opening=calibration.receiver
+        const frame=opening.charts[side]
+        assert.ok(text.includes("Door "+opening.door+" · confirmation "+opening.confirmation))
+        assert.ok(text.includes("Cup reference ["+xyz(frame.registration.cup)+"]"))
+        assert.equal(frame.registration.transported.length,4)
+        assert.ok(text.includes("Ordered Cloth "+frame.registration.transported.map(p=>"["+xyz(p)+"]").join(" → ")))
+        assert.deepEqual(frame.lines.ytToXt,[...frame.lines.xtTowardYt].reverse())
+        assert.deepEqual(frame.lines.ytTowardYt[0],frame.tail)
+        assert.ok(text.includes("Groundward ZERO depth to aperture "+opening.zero_plane_depth.toFixed(6)))
+        assert.match(text,/Cup placement unverified/)
+        for (const key of ["cup_placement","elected_receiver","rear_frame","resounding","unbuttoning","material_acceptance"])
+          assert.equal(opening[key],null)
         assert.ok(text.includes("Leading Toe ["+xyz(chart.leading)+"] TOWARD trailing Toe ["+xyz(chart.trailing)+"]"))
         assert.ok(text.includes("Projected Toes ["+xyz(face.projected_leading)+"] → ["+xyz(face.projected_trailing)+"]"))
         assert.ok(text.includes("Inherited point ["+xyz(face.inherited)+"]"))
@@ -324,6 +336,7 @@ try {
       assert.deepEqual((await read()).material.returned_section,filed)
     } else {
       assert.equal(filed,null)
+      assert.match(await status.textContent(),/No verified opening receiver/)
       assert.match(await status.textContent(),/No verified Wall calibration/)
       assert.match(await status.textContent(),/No qualified returned section/)
     }

@@ -390,6 +390,15 @@ export class RecursiveRegarding {
         `Projected Toes [${point(face.projected_leading)}] → [${point(face.projected_trailing)}]. ` +
         `Inherited point [${point(face.inherited)}]. Wall alignment held.` :
         " No verified Wall calibration for this occurrence."
+      const opening = calibration?.receiver
+      const frame = opening?.charts[this.side]
+      const receiver = frame ?
+        ` Door ${opening.door} · confirmation ${opening.confirmation} · pivot ${opening.pivot}°. ` +
+        `Groundward ZERO depth to aperture ${opening.zero_plane_depth.toFixed(6)}. ` +
+        `Cup reference [${point(frame.registration.cup)}] · Collar [${point(frame.registration.collar)}]. ` +
+        `Ordered Cloth ${frame.registration.transported.map(p => "[" + point(p) + "]").join(" → ")}. ` +
+        "Cup placement unverified. Receiver election and rear frame held." :
+        " No verified opening receiver."
       const election = material.wall_election
       const prospective = election ?
         ` Prospective Wall from TURN ${election.from} · ${election.pocket} [${election.address}] · ` +
@@ -404,7 +413,7 @@ export class RecursiveRegarding {
           (this.snapshot ? ` Snapshot ${this.snapshot.source} elected.` : "") +
           (transfer ? ` Terminal Bearinging · TURN ${transfer.terminal.turn} → ${transfer.head.turn} · ` +
             `${transfer.charts[this.side].signed_degrees.toFixed(6)}° · computational receipt.` : "") +
-          " Installed Valve and receiving fit remain open." + reference + wall + prospective}
+          " Installed Valve and receiving fit remain open." + reference + wall + receiver + prospective}
     }
     const corner = this.source.corners[this.corner]
     const receiver = seat.receivers.find(item => item.key === seat.pocket)

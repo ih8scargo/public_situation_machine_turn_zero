@@ -395,6 +395,35 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     second = AtRestStringing.returned_section(s.held, @holding)
     a = first.wall_calibration
     b = second.wall_calibration
+    assert a.receiver && a.receiver == b.receiver
+    assert_in_delta a.receiver.zero_plane_depth, -2.242, 0.001
+    assert a.receiver.door == s.first["inaugural_coming_aboard"]["evidence"]["door"]
+
+    for side <- ~w(A B) do
+      face = a.receiver.charts[side]
+      purchase = RetainedFifth.read(s.first, current(s.first), side).purchase
+      assert face.aperture == purchase["four"]
+      assert face.registration["transported"] == purchase["cloth"]
+      assert face.tail == purchase["openingTail"]
+      assert face.lines["xtTowardYt"] == purchase["xtTowardYt"]
+      assert face.lines["ytToXt"] == Enum.reverse(face.lines["xtTowardYt"])
+      assert List.last(face.lines["xtTowardYt"]) != hd(face.lines["ytTowardYt"])
+      assert hd(face.lines["ytTowardYt"]) == face.tail
+      assert face.registration["inverseResidual"] < 1.0e-9
+    end
+
+    for key <- [
+          :cup_placement,
+          :elected_receiver,
+          :rear_frame,
+          :resounding,
+          :unbuttoning,
+          :material_acceptance
+        ],
+        do: assert(Map.fetch!(a.receiver, key) == nil)
+
+    changed = put_in(s.first, ~w(inaugural_coming_aboard evidence door), "foreign")
+    refute AtRestStringing.returned_section(changed, @holding).wall_calibration.receiver
     assert a.wall == b.wall
     assert b.preceding == a.index
     assert b.index == [2, second.pocket, second.address]

@@ -11,6 +11,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     ClaspedPassage,
     ClaspedSections,
     ClosingFraming,
+    CollarRegistration,
+    InauguralComingAboard,
+    ResponsiveApproach,
     Computatorium,
     ConjointDiorama,
     ConstitutionalAlignment,
@@ -27,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     TraversalingPurchase
   }
 
+  alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon
   alias PublicSituationMachineTurnZero.Grounding
   alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
 
@@ -348,6 +352,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
         end
 
       %{
+        receiver: opening_receiver(cards, turns, opening),
         wall: Map.take(wall, ~w(id bearing legs source alignment)),
         charts: signed,
         index: [index, pocket, address],
@@ -363,6 +368,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       _ -> nil
     end
   end
+
+  # The first Door lock can only attest its own opening. A retained TURN
+  # inherits that registration, never another Cup placement or Screen mount.
+  defp opening_receiver(
+         cards,
+         turns,
+         %{"index" => 1, "ship" => ship, "aperture" => pocket, "address" => address} = opening
+       ) do
+    with %{
+           "holding" => ^ship,
+           "evidence" => %{"door" => door, "pocket" => ^pocket, "address" => ^address} = lock
+         } <- cards["inaugural_coming_aboard"],
+         %{"reading" => ^lock, "occasion" => occasion} <-
+           Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")),
+         approach =
+           ResponsiveApproach.restore(%{
+             yaw: lock["regarding"],
+             human_pivot: lock["pivot"],
+             seated_plane: lock["monitor"]
+           }),
+         {:ok, ^lock} <- InauguralComingAboard.prospect(door, pocket, address, approach),
+         %{"inaugural" => %{"confirmation" => ^occasion}, "receiver" => [^pocket, ^address]} =
+           purchase <- get_in(opening, ~w(reciprocalSuccession fifth purchase)),
+         %{"cupToCollar" => cup} = collar <- CollarRegistration.acquired(turns, opening, "A"),
+         true <-
+           purchase["cloth"] == cup["transported"] and
+             purchase["clothSource"] == cup["sailclothSource"] and
+             purchase["openingTail"] == collar["pinning"]["terminal"] and
+             purchase["four"] == opening["plane"]["corners"],
+         true <- opening["groundwardZero"] == TraversalingPurchase.medium()["zero"] do
+      plane = opening["plane"]
+      normal = List.last(plane["basis"])
+      offset = MaterialRibbon.sub(opening["groundwardZero"], plane["center"])
+
+      charts =
+        for side <- ~w(A B), into: %{} do
+          signed = CollarRegistration.acquired(turns, opening, side)
+
+          {side,
+           %{
+             aperture: Enum.map(purchase["four"], &CardRelationings.point(&1, side)),
+             tail: signed["pinning"]["terminal"],
+             lines: Map.take(signed, ~w(xtTowardYt ytTowardYt ytToXt xtToXt)),
+             registration:
+               Map.take(
+                 signed["cupToCollar"],
+                 ~w(cupSource cup collarSource collar sailclothSource purchases transported signedDegrees inverseResidual)
+               )
+           }}
+        end
+
+      %{
+        zero_plane_depth: MaterialRibbon.dot(offset, normal),
+        door: door,
+        confirmation: occasion,
+        pivot: lock["pivot"],
+        bearing: lock["bearing"],
+        charts: charts,
+        cup_placement: nil,
+        elected_receiver: nil,
+        rear_frame: nil,
+        resounding: nil,
+        unbuttoning: nil,
+        material_acceptance: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp opening_receiver(_, _, _), do: nil
 
   defp carried_anchor(base, %{"succession" => %{"office" => "retained-tunnel"}} = turn, prior)
        when is_map(prior) do
