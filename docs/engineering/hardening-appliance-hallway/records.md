@@ -846,3 +846,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Receiving Return · ROUNDABOUT, reciprocal Tail and Sail Cloth](gobbs-groundward-standing/roundabout-tail.md)
 - Gobbs · [Interim Engineering Return · TURN 2 transformed Cloth and Tail](gobbs-groundward-standing/roundabout-tail.md#interim-engineering-return)
 - Gobbs · [Bilateral aperture and source Return · native witnesses](gobbs-groundward-standing/roundabout-tail.md#bilateral-aperture-and-source-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-roundabout-tail/entry.json)
+- Gobbs · [Receiving Return · TWO-finger Fashioning FOR PRETENDING](gobbs-groundward-standing/paired-bar.md)
