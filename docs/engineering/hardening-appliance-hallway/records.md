@@ -884,3 +884,5 @@ Keep placed sample 96 at the returning Chair. Of 49 pairs, 37 change Seat inters
 [Why the Seat catches three rays, then nine](bill-xxii-janusite-atlas/twelve-xxv.md) · [Plate](bill-xxii-janusite-atlas/twelve-xxv.svg) · [Signed pairs](bill-xxii-janusite-atlas/twelve-xxv.json) · [Replay](bill-xxii-janusite-atlas/twelve-xxv.py)
 
 Four contact transitions, two underside limits and the 36/132 wrong-winding control. Source comparisons only. AT REST YELLOW.
+
+[Bill XXVI · CR-126 signed Atlas Return](bill-xxii-janusite-atlas/pairs-xxvi.md) · [Dimensioned plate](bill-xxii-janusite-atlas/pairs-xxvi.svg) · [Offline inspector](bill-xxii-janusite-atlas/pairs-xxvi.html)

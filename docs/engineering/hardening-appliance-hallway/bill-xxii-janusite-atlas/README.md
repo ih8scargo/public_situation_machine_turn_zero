@@ -2,6 +2,12 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-126 · One plan, two heights
+
+[Dimensioned plate](pairs-xxvi.svg) · [Offline inspector](pairs-xxvi.html) · [Signed Return](pairs-xxvi.md) · [XXV Closure](twelve-xxv.md)
+
+Select 0 / 96, 12 / 108 and 36 / 132. The first pair differs in contact, the next in exit faces and the last in position along the segment.
+
 ## CR-125 · Square OVER Circle
 
 [Continuous plate](slide-xxvi.svg) · [Signed joint and reciprocal Return](slide-xxvi.md) · [Replay data](slide-xxvi.json)

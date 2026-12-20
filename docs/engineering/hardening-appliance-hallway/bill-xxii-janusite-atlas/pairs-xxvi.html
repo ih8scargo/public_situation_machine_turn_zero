@@ -1,0 +1,1085 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CR-126 · Paired Seat courses</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8edea;color:#152f45;font:16px/1.45 system-ui}
+main{display:grid;grid-template-columns:minmax(340px,420px) minmax(0,790px);justify-content:center;align-items:start;gap:22px;padding:18px}
+aside{position:sticky;top:12px;background:#fcfaf4;padding:20px;border-radius:12px}
+h1{font-size:25px;line-height:1.15;margin:8px 0}small{font-size:13px;font-weight:bold;color:#007363}
+nav{display:flex;align-items:center;gap:6px;margin:12px 0}
+button,select{min-height:42px;font:inherit;color:inherit;border:1px solid #9caaa9;border-radius:7px;background:white;padding:6px;cursor:pointer}
+input{width:100%;accent-color:#007363}button{flex:1}button:disabled{opacity:.4}button:hover:enabled{background:#e3efed}
+section{border-top:1px solid #ced8d6;padding:9px 0;font-size:14px}b{font-size:16px}
+code{display:block;font:13px/1.6 monospace;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+svg{display:block;width:100%;height:auto}.pair{cursor:pointer}.pair:hover circle,.chosen circle{stroke:#102737;stroke-width:3}
+p{font-size:14px;margin:6px 0}#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px;margin:10px 0}
+#grid button{font-size:13px}#grid button[aria-pressed=true]{color:white;background:#152f45}
+@media(max-width:850px){main{display:block;padding:8px}aside{position:static;padding:14px;margin-bottom:10px}}
+@media(max-height:740px){aside{position:static}}</style>
+<main><aside><small>XXVI &nbsp; / &nbsp; CR–126 &nbsp; / &nbsp; PRETEND</small><h1>Trace a pair</h1>
+<p>Choose a placed index or a point on the plate. Both levels stay in the same view.</p>
+<nav><button id="prev" aria-label="Previous pair">−</button><select id="pick" aria-label="Upper and lower indices"></select><button id="next" aria-label="Next pair">+</button><button id="home">0 / 96</button></nav>
+<input type="range" id="slider" aria-label="Upper sample" min="0" max="48" value="0">
+<div id="grid"></div>
+<label><input style="width:auto" type="checkbox" id="back"> Return from Q to S</label>
+<div aria-live="polite" id="read"></div>
+<p>Coordinates are world X, Y, Z in EX-TENTS. A negative top margin means the ray misses. A tied exit names both faces.</p>
+<small>SEAT BOUNDS ONLY &nbsp; / &nbsp; AT REST YELLOW</small></aside>
+<article><svg xmlns="http://www.w3.org/2000/svg" width="800" height="3320" viewBox="0 0 800 3320">
+<title>Two winding levels at the Seat · all 49 pairs</title>
+<rect width="800" height="3320" fill="#fcfaf4"/>
+<text x="34" y="46" font-family="DejaVu Sans" font-size="18" fill="#007363" text-anchor="start" font-weight="700">BILL GREEN XXVI     /     XXXVI     /     CR–126</text>
+<text x="34" y="103" font-family="DejaVu Sans" font-size="46" fill="#152f45" text-anchor="start" font-weight="700">One plan, two heights</text>
+<text x="34" y="141" font-family="DejaVu Sans" font-size="22" fill="#687988" text-anchor="start" font-weight="400">49 paired Seat tests from the same Eye S   ·   EX-TENTS</text>
+<circle cx="41.000" cy="185.000" r="7" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<text x="58" y="192" font-family="DejaVu Sans" font-size="20" fill="#007363" text-anchor="start" font-weight="700">12 upper hits</text>
+<circle cx="276.000" cy="185.000" r="7" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<text x="293" y="192" font-family="DejaVu Sans" font-size="20" fill="#b54123" text-anchor="start" font-weight="700">37 upper misses</text>
+<circle cx="558.000" cy="185.000" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<text x="575" y="192" font-family="DejaVu Sans" font-size="20" fill="#3159bc" text-anchor="start" font-weight="700">49 lower hits</text>
+<polyline points="34.000,228.000 766.000,228.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="265" font-family="DejaVu Sans" font-size="25" fill="#152f45" text-anchor="start" font-weight="700">01    Plan     /     +X right, +Z up</text>
+<polyline points="68.350,663.000 731.650,663.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,733.350 400.000,331.350" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,592.650 329.650,592.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,592.650 470.350,592.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,592.650 470.350,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,733.350 329.650,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,733.350 470.350,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,592.650 329.650,592.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,592.650 470.350,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="470.350,733.350 329.650,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="329.650,592.650 329.650,592.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="329.650,592.650 329.650,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="329.650,733.350 329.650,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="329.650,592.650 329.650,733.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 639.196,479.458" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 626.680,464.207" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 598.793,436.320" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 583.542,423.804" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 249.250,401.893" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 232.496,412.312" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 129.593,529.650" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,663.000 121.450,547.621" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<g class="pair p0" data-index="0">
+<circle cx="701.500" cy="663.000" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="701.500" cy="663.000" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p1" data-index="1">
+<circle cx="700.854" cy="643.281" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="700.854" cy="643.281" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p2" data-index="2">
+<circle cx="698.921" cy="623.646" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="698.921" cy="623.646" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p3" data-index="3">
+<circle cx="695.707" cy="604.180" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="695.707" cy="604.180" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p4" data-index="4">
+<circle cx="691.227" cy="584.966" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="691.227" cy="584.966" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p5" data-index="5">
+<circle cx="685.499" cy="566.086" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="685.499" cy="566.086" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p6" data-index="6">
+<circle cx="678.550" cy="547.621" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="678.550" cy="547.621" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p7" data-index="7">
+<circle cx="670.407" cy="529.650" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="670.407" cy="529.650" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p8" data-index="8">
+<circle cx="661.107" cy="512.250" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="661.107" cy="512.250" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p9" data-index="9">
+<circle cx="650.688" cy="495.496" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="650.688" cy="495.496" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p10" data-index="10">
+<circle cx="639.196" cy="479.458" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="639.196" cy="479.458" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p11" data-index="11">
+<circle cx="626.680" cy="464.207" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="626.680" cy="464.207" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p12" data-index="12">
+<circle cx="613.193" cy="449.807" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="613.193" cy="449.807" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p13" data-index="13">
+<circle cx="598.793" cy="436.320" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="598.793" cy="436.320" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p14" data-index="14">
+<circle cx="583.542" cy="423.804" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="583.542" cy="423.804" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p15" data-index="15">
+<circle cx="567.504" cy="412.312" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="567.504" cy="412.312" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p16" data-index="16">
+<circle cx="550.750" cy="401.893" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="550.750" cy="401.893" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p17" data-index="17">
+<circle cx="533.350" cy="392.593" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="533.350" cy="392.593" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p18" data-index="18">
+<circle cx="515.379" cy="384.450" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="515.379" cy="384.450" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p19" data-index="19">
+<circle cx="496.914" cy="377.501" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="496.914" cy="377.501" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p20" data-index="20">
+<circle cx="478.034" cy="371.773" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="478.034" cy="371.773" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p21" data-index="21">
+<circle cx="458.820" cy="367.293" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="458.820" cy="367.293" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p22" data-index="22">
+<circle cx="439.354" cy="364.079" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="439.354" cy="364.079" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p23" data-index="23">
+<circle cx="419.719" cy="362.146" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="419.719" cy="362.146" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p24" data-index="24">
+<circle cx="400.000" cy="361.500" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="400.000" cy="361.500" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p25" data-index="25">
+<circle cx="380.281" cy="362.146" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="380.281" cy="362.146" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p26" data-index="26">
+<circle cx="360.646" cy="364.079" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="360.646" cy="364.079" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p27" data-index="27">
+<circle cx="341.180" cy="367.293" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="341.180" cy="367.293" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p28" data-index="28">
+<circle cx="321.966" cy="371.773" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="321.966" cy="371.773" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p29" data-index="29">
+<circle cx="303.086" cy="377.501" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="303.086" cy="377.501" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p30" data-index="30">
+<circle cx="284.621" cy="384.450" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="284.621" cy="384.450" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p31" data-index="31">
+<circle cx="266.650" cy="392.593" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="266.650" cy="392.593" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p32" data-index="32">
+<circle cx="249.250" cy="401.893" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="249.250" cy="401.893" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p33" data-index="33">
+<circle cx="232.496" cy="412.312" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="232.496" cy="412.312" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p34" data-index="34">
+<circle cx="216.458" cy="423.804" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="216.458" cy="423.804" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p35" data-index="35">
+<circle cx="201.207" cy="436.320" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="201.207" cy="436.320" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p36" data-index="36">
+<circle cx="186.807" cy="449.807" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="186.807" cy="449.807" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p37" data-index="37">
+<circle cx="173.320" cy="464.207" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="173.320" cy="464.207" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p38" data-index="38">
+<circle cx="160.804" cy="479.458" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="160.804" cy="479.458" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p39" data-index="39">
+<circle cx="149.312" cy="495.496" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="149.312" cy="495.496" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p40" data-index="40">
+<circle cx="138.893" cy="512.250" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="138.893" cy="512.250" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p41" data-index="41">
+<circle cx="129.593" cy="529.650" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="129.593" cy="529.650" r="4.6" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p42" data-index="42">
+<circle cx="121.450" cy="547.621" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="121.450" cy="547.621" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p43" data-index="43">
+<circle cx="114.501" cy="566.086" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="114.501" cy="566.086" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p44" data-index="44">
+<circle cx="108.773" cy="584.966" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="108.773" cy="584.966" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p45" data-index="45">
+<circle cx="104.293" cy="604.180" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="104.293" cy="604.180" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p46" data-index="46">
+<circle cx="101.079" cy="623.646" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="101.079" cy="623.646" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p47" data-index="47">
+<circle cx="99.146" cy="643.281" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="99.146" cy="643.281" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p48" data-index="48">
+<circle cx="98.500" cy="663.000" r="7" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="98.500" cy="663.000" r="4.6" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<circle cx="400.000" cy="663.000" r="5" fill="#152f45" stroke="#fcfaf4" stroke-width="1"/>
+<text x="738.886" y="669.0" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">0</text>
+<text x="720.9013638640785" y="560.0686653612727" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">5</text>
+<text x="668.8563400779357" y="462.6992743689506" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">10</text>
+<text x="639.6285886491843" y="429.37141135081566" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="700">12</text>
+<text x="606.3007256310493" y="400.14365992206444" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">14</text>
+<text x="508.9313346387273" y="348.0986361359216" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">19</text>
+<text x="400.0" y="330.114" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">24</text>
+<text x="291.0686653612727" y="348.0986361359216" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">29</text>
+<text x="230.5570000000001" y="375.5161150131067" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">32</text>
+<text x="160.37141135081566" y="429.3714113508156" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="700">36</text>
+<text x="96.0623841129534" y="519.1145549264435" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="700">41</text>
+<text x="72.66126043220277" y="581.2898490813873" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">44</text>
+<text x="61.113999999999976" y="669.0" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="middle" font-weight="700">48</text>
+<circle cx="400.000" cy="698.175" r="4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<text x="412" y="688" font-family="DejaVu Sans" font-size="17" fill="#152f45" text-anchor="start" font-weight="400">S / G</text>
+<text x="412" y="713" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="start" font-weight="400">P</text>
+<text x="40" y="737" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="start" font-weight="700">R 1.50</text>
+<text x="760" y="737" font-family="DejaVu Sans" font-size="18" fill="#152f45" text-anchor="end" font-weight="400">Seat  .70 × .70</text>
+<polyline points="38.000,785.000 168.000,785.000" stroke="#b54123" fill="none" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="103" y="818" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="700">0–10</text>
+<text x="103" y="846" font-family="DejaVu Sans" font-size="18" fill="#b54123" text-anchor="middle" font-weight="400">11  miss</text>
+<polyline points="186.000,785.000 316.000,785.000" stroke="#007363" fill="none" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="251" y="818" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="700">11–13</text>
+<text x="251" y="846" font-family="DejaVu Sans" font-size="18" fill="#007363" text-anchor="middle" font-weight="400">3  hit</text>
+<polyline points="334.000,785.000 464.000,785.000" stroke="#b54123" fill="none" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="399" y="818" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="700">14–32</text>
+<text x="399" y="846" font-family="DejaVu Sans" font-size="18" fill="#b54123" text-anchor="middle" font-weight="400">19  miss</text>
+<polyline points="482.000,785.000 612.000,785.000" stroke="#007363" fill="none" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="547" y="818" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="700">33–41</text>
+<text x="547" y="846" font-family="DejaVu Sans" font-size="18" fill="#007363" text-anchor="middle" font-weight="400">9  hit</text>
+<polyline points="630.000,785.000 760.000,785.000" stroke="#b54123" fill="none" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="695" y="818" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="700">42–48</text>
+<text x="695" y="846" font-family="DejaVu Sans" font-size="18" fill="#b54123" text-anchor="middle" font-weight="400">7  miss</text>
+<text x="34" y="888" font-family="DejaVu Sans" font-size="20" fill="#687988" text-anchor="start" font-weight="400">Upper i   /   lower i + 96     •     Rays bound each change.</text>
+<polyline points="34.000,929.000 766.000,929.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="966" font-family="DejaVu Sans" font-size="25" fill="#152f45" text-anchor="start" font-weight="700">02    Elevation     /     +X right, +Y up</text>
+<polyline points="117.000,1274.000 684.000,1274.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="102" y="1280.0" font-family="DejaVu Sans" font-size="16" fill="#687988" text-anchor="end" font-weight="400">0</text>
+<polyline points="117.000,1357.000 684.000,1357.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="102" y="1363.0" font-family="DejaVu Sans" font-size="16" fill="#687988" text-anchor="end" font-weight="400">-0.5</text>
+<polyline points="117.000,1440.000 684.000,1440.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="102" y="1446.0" font-family="DejaVu Sans" font-size="16" fill="#687988" text-anchor="end" font-weight="400">-1</text>
+<polyline points="117.000,1523.000 684.000,1523.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="102" y="1529.0" font-family="DejaVu Sans" font-size="16" fill="#687988" text-anchor="end" font-weight="400">-1.5</text>
+<polyline points="458.100,1091.400 341.900,1091.400" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1091.400 458.100,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1091.400 458.100,1091.400" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1091.400 341.900,1091.400" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1091.400 458.100,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1101.360 341.900,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1101.360 458.100,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="458.100,1101.360 341.900,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="341.900,1091.400 341.900,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="341.900,1091.400 341.900,1091.400" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="341.900,1091.400 341.900,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="341.900,1101.360 341.900,1101.360" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 597.545,1291.292" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 597.545,1457.292" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 587.208,1293.021" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 587.208,1459.021" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 564.177,1296.479" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 564.177,1462.479" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 551.582,1298.208" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 551.582,1464.208" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 275.500,1329.333" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 275.500,1495.333" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 261.663,1331.062" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 261.663,1497.062" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 176.679,1344.896" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 176.679,1510.896" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="400.000,1003.420 169.954,1346.625" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="400.000,1003.420 169.954,1512.625" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<g class="pair p0" data-index="0">
+<circle cx="649.000" cy="1274.000" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="649.000" cy="1440.000" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p1" data-index="1">
+<circle cx="648.467" cy="1275.729" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="648.467" cy="1441.729" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p2" data-index="2">
+<circle cx="646.870" cy="1277.458" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="646.870" cy="1443.458" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p3" data-index="3">
+<circle cx="644.216" cy="1279.188" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="644.216" cy="1445.188" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p4" data-index="4">
+<circle cx="640.516" cy="1280.917" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="640.516" cy="1446.917" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p5" data-index="5">
+<circle cx="635.786" cy="1282.646" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="635.786" cy="1448.646" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p6" data-index="6">
+<circle cx="630.046" cy="1284.375" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="630.046" cy="1450.375" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p7" data-index="7">
+<circle cx="623.321" cy="1286.104" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="623.321" cy="1452.104" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p8" data-index="8">
+<circle cx="615.640" cy="1287.833" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="615.640" cy="1453.833" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p9" data-index="9">
+<circle cx="607.036" cy="1289.562" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="607.036" cy="1455.562" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p10" data-index="10">
+<circle cx="597.545" cy="1291.292" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="597.545" cy="1457.292" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p11" data-index="11">
+<circle cx="587.208" cy="1293.021" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="587.208" cy="1459.021" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p12" data-index="12">
+<circle cx="576.070" cy="1294.750" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="576.070" cy="1460.750" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p13" data-index="13">
+<circle cx="564.177" cy="1296.479" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="564.177" cy="1462.479" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p14" data-index="14">
+<circle cx="551.582" cy="1298.208" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="551.582" cy="1464.208" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p15" data-index="15">
+<circle cx="538.337" cy="1299.938" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="538.337" cy="1465.938" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p16" data-index="16">
+<circle cx="524.500" cy="1301.667" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="524.500" cy="1467.667" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p17" data-index="17">
+<circle cx="510.130" cy="1303.396" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="510.130" cy="1469.396" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p18" data-index="18">
+<circle cx="495.288" cy="1305.125" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="495.288" cy="1471.125" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p19" data-index="19">
+<circle cx="480.038" cy="1306.854" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="480.038" cy="1472.854" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p20" data-index="20">
+<circle cx="464.446" cy="1308.583" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="464.446" cy="1474.583" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p21" data-index="21">
+<circle cx="448.577" cy="1310.312" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="448.577" cy="1476.312" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p22" data-index="22">
+<circle cx="432.501" cy="1312.042" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="432.501" cy="1478.042" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p23" data-index="23">
+<circle cx="416.285" cy="1313.771" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="416.285" cy="1479.771" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p24" data-index="24">
+<circle cx="400.000" cy="1315.500" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="400.000" cy="1481.500" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p25" data-index="25">
+<circle cx="383.715" cy="1317.229" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="383.715" cy="1483.229" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p26" data-index="26">
+<circle cx="367.499" cy="1318.958" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="367.499" cy="1484.958" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p27" data-index="27">
+<circle cx="351.423" cy="1320.688" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="351.423" cy="1486.688" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p28" data-index="28">
+<circle cx="335.554" cy="1322.417" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="335.554" cy="1488.417" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p29" data-index="29">
+<circle cx="319.962" cy="1324.146" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="319.962" cy="1490.146" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p30" data-index="30">
+<circle cx="304.712" cy="1325.875" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="304.712" cy="1491.875" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p31" data-index="31">
+<circle cx="289.870" cy="1327.604" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="289.870" cy="1493.604" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p32" data-index="32">
+<circle cx="275.500" cy="1329.333" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="275.500" cy="1495.333" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p33" data-index="33">
+<circle cx="261.663" cy="1331.062" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="261.663" cy="1497.062" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p34" data-index="34">
+<circle cx="248.418" cy="1332.792" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="248.418" cy="1498.792" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p35" data-index="35">
+<circle cx="235.823" cy="1334.521" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="235.823" cy="1500.521" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p36" data-index="36">
+<circle cx="223.930" cy="1336.250" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="223.930" cy="1502.250" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p37" data-index="37">
+<circle cx="212.792" cy="1337.979" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="212.792" cy="1503.979" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p38" data-index="38">
+<circle cx="202.455" cy="1339.708" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="202.455" cy="1505.708" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p39" data-index="39">
+<circle cx="192.964" cy="1341.438" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="192.964" cy="1507.438" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p40" data-index="40">
+<circle cx="184.360" cy="1343.167" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="184.360" cy="1509.167" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p41" data-index="41">
+<circle cx="176.679" cy="1344.896" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="176.679" cy="1510.896" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p42" data-index="42">
+<circle cx="169.954" cy="1346.625" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="169.954" cy="1512.625" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p43" data-index="43">
+<circle cx="164.214" cy="1348.354" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="164.214" cy="1514.354" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p44" data-index="44">
+<circle cx="159.484" cy="1350.083" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="159.484" cy="1516.083" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p45" data-index="45">
+<circle cx="155.784" cy="1351.812" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="155.784" cy="1517.812" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p46" data-index="46">
+<circle cx="153.130" cy="1353.542" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="153.130" cy="1519.542" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p47" data-index="47">
+<circle cx="151.533" cy="1355.271" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="151.533" cy="1521.271" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p48" data-index="48">
+<circle cx="151.000" cy="1357.000" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="151.000" cy="1523.000" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<circle cx="400.000" cy="1003.420" r="5" fill="#152f45" stroke="#fcfaf4" stroke-width="1"/>
+<text x="419" y="1010" font-family="DejaVu Sans" font-size="18" fill="#152f45" text-anchor="start" font-weight="700">S   1.63</text>
+<text x="472" y="1096" font-family="DejaVu Sans" font-size="17" fill="#152f45" text-anchor="start" font-weight="400">1.10 / 1.04</text>
+<text x="673" y="1262" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="start" font-weight="400">0</text>
+<text x="673" y="1431" font-family="DejaVu Sans" font-size="17" fill="#3159bc" text-anchor="start" font-weight="400">96</text>
+<text x="125" y="1384" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="end" font-weight="400">48</text>
+<text x="125" y="1548" font-family="DejaVu Sans" font-size="17" fill="#3159bc" text-anchor="end" font-weight="400">144</text>
+<text x="400" y="1573" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="middle" font-weight="400">One winding lower   •   ΔY = −1   •   slope changes</text>
+<polyline points="34.000,1612.000 766.000,1612.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="1649" font-family="DejaVu Sans" font-size="25" fill="#152f45" text-anchor="start" font-weight="700">03    Seat top     /     plan at Y = 1.10</text>
+<polyline points="617.350,1762.650 182.650,1762.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,1762.650 617.350,1762.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,1762.650 617.350,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,2197.350 182.650,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,2197.350 617.350,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,1762.650 182.650,1762.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,1762.650 617.350,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="617.350,2197.350 182.650,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="182.650,1762.650 182.650,1762.650" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="182.650,1762.650 182.650,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="182.650,2197.350 182.650,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="182.650,1762.650 182.650,2197.350" stroke="#152f45" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<g class="pair p0" data-index="0">
+<circle cx="702.880" cy="1980.000" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="587.717" cy="1980.000" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p1" data-index="1">
+<circle cx="700.313" cy="1960.316" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="586.576" cy="1967.771" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p2" data-index="2">
+<circle cx="696.500" cy="1940.965" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="584.648" cy="1955.691" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p3" data-index="3">
+<circle cx="691.473" cy="1922.023" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="581.948" cy="1943.808" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p4" data-index="4">
+<circle cx="685.268" cy="1903.563" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="578.493" cy="1932.173" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p5" data-index="5">
+<circle cx="677.926" cy="1885.657" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="574.303" cy="1920.832" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p6" data-index="6">
+<circle cx="669.492" cy="1868.373" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="569.402" cy="1909.831" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p7" data-index="7">
+<circle cx="660.014" cy="1851.775" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="563.816" cy="1899.215" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p8" data-index="8">
+<circle cx="649.544" cy="1835.926" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="557.575" cy="1889.024" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p9" data-index="9">
+<circle cx="638.139" cy="1820.880" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="550.709" cy="1879.300" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p10" data-index="10">
+<circle cx="625.858" cy="1806.693" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="543.252" cy="1870.079" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p11" data-index="11">
+<circle cx="612.761" cy="1793.413" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="535.241" cy="1861.397" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p12" data-index="12">
+<circle cx="598.915" cy="1781.085" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="526.713" cy="1853.287" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p13" data-index="13">
+<circle cx="584.385" cy="1769.750" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="517.709" cy="1845.778" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p14" data-index="14">
+<circle cx="569.240" cy="1759.442" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="508.271" cy="1838.898" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p15" data-index="15">
+<circle cx="553.552" cy="1750.193" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="498.441" cy="1832.672" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p16" data-index="16">
+<circle cx="537.392" cy="1742.030" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="488.265" cy="1827.121" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p17" data-index="17">
+<circle cx="520.833" cy="1734.974" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="477.787" cy="1822.263" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p18" data-index="18">
+<circle cx="503.950" cy="1729.043" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="467.056" cy="1818.114" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p19" data-index="19">
+<circle cx="486.816" cy="1724.247" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="456.117" cy="1814.686" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p20" data-index="20">
+<circle cx="469.507" cy="1720.595" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="445.019" cy="1811.988" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p21" data-index="21">
+<circle cx="452.097" cy="1718.089" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="433.810" cy="1810.028" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p22" data-index="22">
+<circle cx="434.661" cy="1716.725" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="422.538" cy="1808.806" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p23" data-index="23">
+<circle cx="417.271" cy="1716.499" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="411.252" cy="1808.324" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p24" data-index="24">
+<circle cx="400.000" cy="1717.396" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="400.000" cy="1808.578" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p25" data-index="25">
+<circle cx="382.920" cy="1719.402" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="388.829" cy="1809.562" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p26" data-index="26">
+<circle cx="366.099" cy="1722.496" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="377.786" cy="1811.265" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p27" data-index="27">
+<circle cx="349.606" cy="1726.653" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="366.916" cy="1813.677" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p28" data-index="28">
+<circle cx="333.507" cy="1731.844" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="356.265" cy="1816.781" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p29" data-index="29">
+<circle cx="317.864" cy="1738.036" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="345.877" cy="1820.559" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p30" data-index="30">
+<circle cx="302.739" cy="1745.192" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="335.793" cy="1824.991" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p31" data-index="31">
+<circle cx="288.190" cy="1753.272" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="326.054" cy="1830.053" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p32" data-index="32">
+<circle cx="274.271" cy="1762.231" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="316.699" cy="1835.719" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p33" data-index="33">
+<circle cx="261.035" cy="1772.024" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="307.766" cy="1841.961" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p34" data-index="34">
+<circle cx="248.530" cy="1782.600" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="299.288" cy="1848.749" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p35" data-index="35">
+<circle cx="236.800" cy="1793.906" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="291.298" cy="1856.050" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p36" data-index="36">
+<circle cx="225.888" cy="1805.888" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="283.829" cy="1863.829" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p37" data-index="37">
+<circle cx="215.830" cy="1818.487" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="276.906" cy="1872.050" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p38" data-index="38">
+<circle cx="206.660" cy="1831.645" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="270.556" cy="1880.674" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p39" data-index="39">
+<circle cx="198.408" cy="1845.300" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="264.803" cy="1889.664" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p40" data-index="40">
+<circle cx="191.098" cy="1859.390" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="259.666" cy="1898.978" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p41" data-index="41">
+<circle cx="184.753" cy="1873.852" r="4.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="255.162" cy="1908.574" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p42" data-index="42">
+<circle cx="179.388" cy="1888.620" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="251.307" cy="1918.409" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p43" data-index="43">
+<circle cx="175.018" cy="1903.629" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="248.113" cy="1928.441" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p44" data-index="44">
+<circle cx="171.649" cy="1918.814" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="245.589" cy="1938.626" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p45" data-index="45">
+<circle cx="169.287" cy="1934.108" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="243.741" cy="1948.918" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p46" data-index="46">
+<circle cx="167.931" cy="1949.448" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="242.572" cy="1959.274" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p47" data-index="47">
+<circle cx="167.578" cy="1964.766" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="242.082" cy="1969.650" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p48" data-index="48">
+<circle cx="168.218" cy="1980.000" r="4.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="242.270" cy="1980.000" r="4.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<text x="400" y="1701" font-family="DejaVu Sans" font-size="18" fill="#152f45" text-anchor="middle" font-weight="700">+Z</text>
+<text x="164" y="2014" font-family="DejaVu Sans" font-size="17" fill="#152f45" text-anchor="end" font-weight="400">−X</text>
+<text x="635" y="2014" font-family="DejaVu Sans" font-size="17" fill="#152f45" text-anchor="start" font-weight="400">+X</text>
+<text x="400" y="2040" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="middle" font-weight="700">Upper exits, in index order</text>
+<text x="400" y="2074" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="400">11   +X      12   +X / +Z      13   +Z</text>
+<text x="400" y="2106" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="400">33–34   +Z      35–38   −Y</text>
+<text x="400" y="2138" font-family="DejaVu Sans" font-size="17" fill="#007363" text-anchor="middle" font-weight="400">39–41   −X</text>
+<text x="400" y="2174" font-family="DejaVu Sans" font-size="17" fill="#3159bc" text-anchor="middle" font-weight="700">All lower exits   −Y</text>
+<polyline points="34.000,2243.000 766.000,2243.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="2280" font-family="DejaVu Sans" font-size="25" fill="#152f45" text-anchor="start" font-weight="700">04    Oblique     /     fixed Chair and Monitor</text>
+<polyline points="239.555,2553.044 187.031,2563.339" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="239.555,2553.044 239.555,2557.878" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="239.555,2553.044 268.969,2571.428" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.969,2571.428 216.445,2581.723" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.969,2571.428 268.969,2576.262" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="239.555,2557.878 187.031,2568.173" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="239.555,2557.878 268.969,2576.262" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.969,2576.262 216.445,2586.556" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="187.031,2563.339 187.031,2568.173" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="187.031,2563.339 216.445,2581.723" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="216.445,2581.723 216.445,2586.556" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="187.031,2568.173 216.445,2586.556" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.549,2518.801 216.024,2529.096" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.549,2518.801 268.549,2571.165" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.549,2518.801 271.070,2520.377" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="271.070,2520.377 218.546,2530.672" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="271.070,2520.377 271.070,2572.741" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.549,2571.165 216.024,2581.460" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="268.549,2571.165 271.070,2572.741" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="271.070,2572.741 218.546,2583.036" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="216.024,2529.096 216.024,2581.460" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="216.024,2529.096 218.546,2530.672" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="218.546,2530.672 218.546,2583.036" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="216.024,2581.460 218.546,2583.036" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="233.583,2319.715 53.497,2355.011" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="233.583,2319.715 233.583,2464.723" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="233.583,2319.715 234.423,2320.240" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="234.423,2320.240 54.338,2355.537" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="234.423,2320.240 234.423,2465.249" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="233.583,2464.723 53.497,2500.020" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="233.583,2464.723 234.423,2465.249" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="234.423,2465.249 54.338,2500.545" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="53.497,2355.011 53.497,2500.020" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="53.497,2355.011 54.338,2355.537" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="54.338,2355.537 54.338,2500.545" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="53.497,2500.020 54.338,2500.545" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="229.981,2577.815 220.977,2579.580" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="229.981,2577.815 229.981,2653.542" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="229.981,2577.815 235.023,2580.966" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="235.023,2580.966 226.019,2582.731" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="235.023,2580.966 235.023,2656.693" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="229.981,2653.542 220.977,2655.307" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="229.981,2653.542 235.023,2656.693" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="235.023,2656.693 226.019,2658.458" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="220.977,2579.580 220.977,2655.307" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="220.977,2579.580 226.019,2582.731" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="226.019,2582.731 226.019,2658.458" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="220.977,2655.307 226.019,2658.458" stroke="#687988" fill="none" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 278.924,2622.909" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 278.924,2703.469" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 271.064,2622.671" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 271.064,2703.231" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 254.823,2622.746" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 254.823,2703.307" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 246.513,2623.066" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 246.513,2703.626" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 117.138,2659.768" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 117.138,2740.328" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 113.061,2663.194" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 113.061,2743.755" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 99.177,2692.768" stroke="#007363" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 99.177,2773.329" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="228.000,2524.686 99.894,2696.551" stroke="#b54123" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="228.000,2524.686 99.894,2777.112" stroke="#3159bc" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<g class="pair p0" data-index="0">
+<circle cx="340.553" cy="2633.940" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="340.553" cy="2714.500" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p1" data-index="1">
+<circle cx="336.190" cy="2632.249" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="336.190" cy="2712.810" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p2" data-index="2">
+<circle cx="331.363" cy="2630.665" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="331.363" cy="2711.225" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p3" data-index="3">
+<circle cx="326.094" cy="2629.196" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="326.094" cy="2709.756" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p4" data-index="4">
+<circle cx="320.405" cy="2627.852" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="320.405" cy="2708.413" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p5" data-index="5">
+<circle cx="314.320" cy="2626.643" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="314.320" cy="2707.204" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p6" data-index="6">
+<circle cx="307.865" cy="2625.579" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="307.865" cy="2706.139" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p7" data-index="7">
+<circle cx="301.069" cy="2624.665" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="301.069" cy="2705.226" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p8" data-index="8">
+<circle cx="293.959" cy="2623.912" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="293.959" cy="2704.472" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p9" data-index="9">
+<circle cx="286.567" cy="2623.324" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="286.567" cy="2703.884" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p10" data-index="10">
+<circle cx="278.924" cy="2622.909" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="278.924" cy="2703.469" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p11" data-index="11">
+<circle cx="271.064" cy="2622.671" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="271.064" cy="2703.231" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p12" data-index="12">
+<circle cx="263.018" cy="2622.615" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="263.018" cy="2703.176" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p13" data-index="13">
+<circle cx="254.823" cy="2622.746" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="254.823" cy="2703.307" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p14" data-index="14">
+<circle cx="246.513" cy="2623.066" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="246.513" cy="2703.626" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p15" data-index="15">
+<circle cx="238.124" cy="2623.577" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="238.124" cy="2704.137" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p16" data-index="16">
+<circle cx="229.691" cy="2624.281" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="229.691" cy="2704.841" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p17" data-index="17">
+<circle cx="221.251" cy="2625.178" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="221.251" cy="2705.738" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p18" data-index="18">
+<circle cx="212.840" cy="2626.268" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="212.840" cy="2706.828" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p19" data-index="19">
+<circle cx="204.494" cy="2627.550" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="204.494" cy="2708.111" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p20" data-index="20">
+<circle cx="196.249" cy="2629.022" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="196.249" cy="2709.583" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p21" data-index="21">
+<circle cx="188.139" cy="2630.682" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="188.139" cy="2711.243" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p22" data-index="22">
+<circle cx="180.201" cy="2632.526" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="180.201" cy="2713.086" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p23" data-index="23">
+<circle cx="172.466" cy="2634.549" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="172.466" cy="2715.109" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p24" data-index="24">
+<circle cx="164.970" cy="2636.746" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="164.970" cy="2717.307" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p25" data-index="25">
+<circle cx="157.744" cy="2639.113" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="157.744" cy="2719.673" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p26" data-index="26">
+<circle cx="150.818" cy="2641.641" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="150.818" cy="2722.202" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p27" data-index="27">
+<circle cx="144.223" cy="2644.325" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="144.223" cy="2724.885" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p28" data-index="28">
+<circle cx="137.987" cy="2647.155" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="137.987" cy="2727.716" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p29" data-index="29">
+<circle cx="132.136" cy="2650.124" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="132.136" cy="2730.685" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p30" data-index="30">
+<circle cx="126.696" cy="2653.222" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="126.696" cy="2733.783" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p31" data-index="31">
+<circle cx="121.689" cy="2656.440" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="121.689" cy="2737.001" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p32" data-index="32">
+<circle cx="117.138" cy="2659.768" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="117.138" cy="2740.328" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p33" data-index="33">
+<circle cx="113.061" cy="2663.194" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="113.061" cy="2743.755" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p34" data-index="34">
+<circle cx="109.477" cy="2666.708" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="109.477" cy="2747.269" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p35" data-index="35">
+<circle cx="106.400" cy="2670.299" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="106.400" cy="2750.859" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p36" data-index="36">
+<circle cx="103.844" cy="2673.954" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="103.844" cy="2754.514" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p37" data-index="37">
+<circle cx="101.820" cy="2677.661" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="101.820" cy="2758.222" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p38" data-index="38">
+<circle cx="100.335" cy="2681.409" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="100.335" cy="2761.969" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p39" data-index="39">
+<circle cx="99.398" cy="2685.184" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="99.398" cy="2765.745" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p40" data-index="40">
+<circle cx="99.011" cy="2688.975" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="99.011" cy="2769.535" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p41" data-index="41">
+<circle cx="99.177" cy="2692.768" r="3.4" fill="#007363" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="99.177" cy="2773.329" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p42" data-index="42">
+<circle cx="99.894" cy="2696.551" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="99.894" cy="2777.112" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p43" data-index="43">
+<circle cx="101.160" cy="2700.311" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="101.160" cy="2780.872" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p44" data-index="44">
+<circle cx="102.969" cy="2704.036" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="102.969" cy="2784.597" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p45" data-index="45">
+<circle cx="105.313" cy="2707.714" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="105.313" cy="2788.274" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p46" data-index="46">
+<circle cx="108.183" cy="2711.332" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="108.183" cy="2791.892" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p47" data-index="47">
+<circle cx="111.565" cy="2714.878" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="111.565" cy="2795.438" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<g class="pair p48" data-index="48">
+<circle cx="115.447" cy="2718.341" r="3.4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="115.447" cy="2798.901" r="3.4" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+</g>
+<circle cx="228.000" cy="2524.686" r="5" fill="#152f45" stroke="#fcfaf4" stroke-width="1"/>
+<polyline points="235.353,2571.979 143.960,2410.130" stroke="#b54123" fill="none" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="235.353" cy="2571.979" r="4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<circle cx="143.960" cy="2410.130" r="4" fill="#b54123" stroke="#fcfaf4" stroke-width="1"/>
+<text x="461" y="2363" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="start" font-weight="700">S   (3, 1.63, −3)</text>
+<text x="461" y="2402" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="start" font-weight="400">G   (3, 0, −3)</text>
+<text x="461" y="2441" font-family="DejaVu Sans" font-size="19" fill="#b54123" text-anchor="start" font-weight="400">P   (3, 1.10, −3.175)</text>
+<text x="461" y="2480" font-family="DejaVu Sans" font-size="19" fill="#b54123" text-anchor="start" font-weight="400">W  (3, 2.40, −1)</text>
+<text x="461" y="2545" font-family="DejaVu Sans" font-size="19" fill="#b54123" text-anchor="start" font-weight="400">P → W in red</text>
+<text x="461" y="2584" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="start" font-weight="400">Seat depth  .70</text>
+<text x="461" y="2623" font-family="DejaVu Sans" font-size="19" fill="#152f45" text-anchor="start" font-weight="400">Thickness  .06</text>
+<polyline points="34.000,2815.000 766.000,2815.000" stroke="#cfdbde" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="2852" font-family="DejaVu Sans" font-size="25" fill="#152f45" text-anchor="start" font-weight="700">05    Passaging test     /     +X right, +Z up</text>
+<polyline points="55.200,2934.000 749.920,2934.000" stroke="#152f45" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="42" y="2924" font-family="DejaVu Sans" font-size="17" fill="#152f45" text-anchor="start" font-weight="400">SEVEN   z = −1</text>
+<polyline points="55.200,3038.000 749.920,3038.000" stroke="#b54123" fill="none" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="42" y="3028.0" font-family="DejaVu Sans" font-size="17" fill="#b54123" text-anchor="start" font-weight="400">Nearest approach   z = −1.5</text>
+<polyline points="593.716,3115.426 577.934,3102.474 561.338,3090.581 544.000,3079.800 525.994,3070.176 507.397,3061.750 488.289,3054.558 468.752,3048.631 448.868,3043.995 428.724,3040.669 408.406,3038.668 388.000,3038.000 367.594,3038.668 347.276,3040.669 327.132,3043.995 307.248,3048.631 287.711,3054.558 268.603,3061.750 250.006,3070.176 232.000,3079.800 214.662,3090.581 198.066,3102.474 182.284,3115.426" stroke="#3159bc" fill="none" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="388.000" cy="3038.000" r="5" fill="#3159bc" stroke="#fcfaf4" stroke-width="1"/>
+<polyline points="628.309,3004.720 680.309,3004.720 680.309,2952.720 628.309,2952.720 628.309,3004.720" stroke="#007363" fill="#c3e6db" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="654.3086578651014" y="2984.7200000000003" font-family="DejaVu Sans" font-size="16" fill="#152f45" text-anchor="middle" font-weight="700">12</text>
+<polyline points="674.000,2978.720 726.000,2978.720 726.000,2926.720 674.000,2926.720 674.000,2978.720" stroke="#007363" fill="#c3e6db" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="700.0" y="2958.7200000000003" font-family="DejaVu Sans" font-size="16" fill="#152f45" text-anchor="middle" font-weight="700">24</text>
+<polyline points="492.000,3024.411 544.000,3024.411 544.000,2972.411 492.000,2972.411 492.000,3024.411" stroke="#007363" fill="#c3e6db" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="518.0" y="3004.4113421348984" font-family="DejaVu Sans" font-size="16" fill="#152f45" text-anchor="middle" font-weight="700">36</text>
+<polyline points="466.000,2978.720 518.000,2978.720 518.000,2926.720 466.000,2926.720 466.000,2978.720" stroke="#007363" fill="#c3e6db" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="492.0" y="2958.7200000000003" font-family="DejaVu Sans" font-size="16" fill="#152f45" text-anchor="middle" font-weight="700">48</text>
+<text x="34" y="3174" font-family="DejaVu Sans" font-size="20" fill="#152f45" text-anchor="start" font-weight="400">Closest pad edge   /   36 sits .065330 beyond the coil in Z.</text>
+<text x="34" y="3210" font-family="DejaVu Sans" font-size="18" fill="#687988" text-anchor="start" font-weight="400">Only plan is shown here. Height and sample identity stay separate.</text>
+<text x="34" y="3275" font-family="DejaVu Sans" font-size="21" fill="#007363" text-anchor="start" font-weight="700">Bounding boxes only    /    AT REST YELLOW</text>
+</svg></article></main>
+<script>
+const rows=[{"i": 0, "degrees": 0.0, "upper": {"index": 0, "Q": [4.5, 0.0, -3.0], "direction": [1.5, -1.63, 0.0], "out": {"limits": [0.32515337423312873, 0.2333333333333334], "faces": [["+Y"], ["+X"]], "points": [[3.4877300613496933, 1.1, -3.0], [3.35, 1.2496666666666665, -3.0]], "hit": false, "signedSpan": -0.20339538075015673}, "back": {"limits": [0.7666666666666666, 0.6748466257668713], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2496666666666665, -3.0], [3.4877300613496933, 1.1, -3.0]], "hit": false, "signedSpan": -0.20339538075015673}, "topMargin": -0.13773006134969334}, "lower": {"index": 96, "Q": [4.5, -1.0, -3.0000000000000004], "direction": [1.5, -2.63, -4.440892098500626e-16], "out": {"limits": [0.20152091254752846, 0.22433460076045622], "faces": [["+Y"], ["-Y"]], "points": [[3.302281368821293, 1.1, -3.0], [3.3365019011406845, 1.04, -3.0]], "hit": true, "signedSpan": 0.06907275028708881}, "back": {"limits": [0.7756653992395438, 0.7984790874524715], "faces": [["-Y"], ["+Y"]], "points": [[3.336501901140684, 1.04, -3.0], [3.3022813688212924, 1.1, -3.0]], "hit": true, "signedSpan": 0.06907275028708873}, "topMargin": 0.047718631178707116}}, {"i": 1, "degrees": 3.75, "upper": {"index": 1, "Q": [4.496788384857905, -0.01041666666666663, -2.9018953061547856], "direction": [1.496788384857905, -1.6404166666666664, 0.09810469384521436], "out": {"limits": [0.32308864617729227, 0.23383398985503667], "faces": [["+Y"], ["+X"]], "points": [[3.4835953328776363, 1.1, -2.968303487281912], [3.35, 1.2464148258086336, -2.9770597880146665]], "hit": false, "signedSpan": -0.1983977998511611}, "back": {"limits": [0.7661660101449633, 0.6769113538227077], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2464148258086336, -2.9770597880146665], [3.483595332877637, 1.1, -2.968303487281912]], "hit": false, "signedSpan": -0.1983977998511611}, "topMargin": -0.13359533287763636}, "lower": {"index": 97, "Q": [4.496788384857905, -1.0104166666666667, -2.901895306154785], "direction": [1.496788384857905, -2.640416666666667, 0.09810469384521481], "out": {"limits": [0.20072589553416434, 0.2234495818210509], "faces": [["+Y"], ["-Y"]], "points": [[3.3004441889757383, 1.1, -2.9803078474718143], [3.334456738671105, 1.04, -2.9780785471856044]], "hit": true, "signedSpan": 0.06900596580402225}, "back": {"limits": [0.7765504181789491, 0.7992741044658355], "faces": [["-Y"], ["+Y"]], "points": [[3.334456738671105, 1.0400000000000003, -2.9780785471856044], [3.3004441889757388, 1.0999999999999999, -2.9803078474718143]], "hit": true, "signedSpan": 0.06900596580402167}, "topMargin": 0.04955581102426165}}, {"i": 2, "degrees": 7.5, "upper": {"index": 2, "Q": [4.4871672920607155, -0.02083333333333337, -2.804210711669923], "direction": [1.4871672920607155, -1.6508333333333334, 0.19578928833007714], "out": {"limits": [0.32104997476022196, 0.23534675746870237], "faces": [["+Y"], ["+X"]], "points": [[3.47745502158032, 1.1, -2.9371418539233067], [3.35, 1.2414817278787504, -2.9539216258444116]], "hit": false, "signedSpan": -0.1911633400925003}, "back": {"limits": [0.7646532425312976, 0.678950025239778], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2414817278787504, -2.9539216258444116], [3.4774550215803206, 1.1, -2.9371418539233067]], "hit": false, "signedSpan": -0.19116334009250044}, "topMargin": -0.12745502158032018}, "lower": {"index": 98, "Q": [4.4871672920607155, -1.0208333333333335, -2.8042107116699233], "direction": [1.4871672920607155, -2.6508333333333334, 0.1957892883300767], "out": {"limits": [0.19993712668972013, 0.2225715183904432], "faces": [["+Y"], ["-Y"]], "points": [[3.297339955281551, 1.1, -2.9608544522546594], [3.331001082294557, 1.04, -2.9564228808117905]], "hit": true, "signedSpan": 0.06893990351921715}, "back": {"limits": [0.7774284816095568, 0.8000628733102798], "faces": [["-Y"], ["+Y"]], "points": [[3.3310010822945575, 1.04, -2.9564228808117905], [3.2973399552815517, 1.1, -2.9608544522546594]], "hit": true, "signedSpan": 0.06893990351921699}, "topMargin": 0.05266004471844876}}, {"i": 3, "degrees": 11.25, "upper": {"index": 3, "Q": [4.471177920604846, -0.03125, -2.7073645169758076], "direction": [1.4711779206048456, -1.66125, 0.2926354830241924], "out": {"limits": [0.31903686982693746, 0.23790460358194102], "faces": [["+Y"], ["+X"]], "points": [[3.469359998748273, 1.1, -2.9066384914956678], [3.35, 1.2347809772995004, -2.9303806714171197]], "hit": false, "signedSpan": -0.18159408649628064}, "back": {"limits": [0.762095396418059, 0.6809631301730625], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2347809772995004, -2.9303806714171197], [3.4693599987482724, 1.1, -2.9066384914956678]], "hit": false, "signedSpan": -0.1815940864962807}, "topMargin": -0.11935999874827286}, "lower": {"index": 99, "Q": [4.471177920604846, -1.03125, -2.7073645169758076], "direction": [1.4711779206048456, -2.66125, 0.2926354830241924], "out": {"limits": [0.19915453264443395, 0.22170032879286045], "faces": [["+Y"], ["-Y"]], "points": [[3.2929917512148683, 1.1, -2.941720317143139], [3.326160628710891, 1.04, -2.935122617197079]], "hit": true, "signedSpan": 0.06887455320308372}, "back": {"limits": [0.7782996712071395, 0.800845467355566], "faces": [["-Y"], ["+Y"]], "points": [[3.326160628710891, 1.04, -2.935122617197079], [3.292991751214868, 1.1, -2.941720317143139]], "hit": true, "signedSpan": 0.06887455320308389}, "topMargin": 0.057008248785131665}}, {"i": 4, "degrees": 15.0, "upper": {"index": 4, "Q": [4.4488887394336025, -0.04166666666666663, -2.611771432346219], "direction": [1.4488887394336025, -1.6716666666666664, 0.3882285676537811], "out": {"limits": [0.31704885343968087, 0.2415644420956861], "faces": [["+Y"], ["+X"]], "points": [[3.459368513599088, 1.1, -2.8769125777528393], [3.35, 1.2261847742967114, -2.906217782649107]], "hit": false, "signedSpan": -0.16953720554851118}, "back": {"limits": [0.7584355579043139, 0.6829511465603191], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2261847742967111, -2.906217782649107], [3.459368513599088, 1.1, -2.8769125777528393]], "hit": false, "signedSpan": -0.16953720554851137}, "topMargin": -0.10936851359908817}, "lower": {"index": 100, "Q": [4.4488887394336025, -1.0416666666666665, -2.61177143234622], "direction": [1.4488887394336025, -2.6716666666666664, 0.3882285676537802], "out": {"limits": [0.19837804117280095, 0.22083593262632562], "faces": [["+Y"], ["-Y"]], "points": [[3.287427710006167, 1.1, -2.922983977221521], [3.319966696044601, 1.04, -2.914265182189995]], "hit": true, "signedSpan": 0.06880990480454958}, "back": {"limits": [0.7791640673736744, 0.8016219588271991], "faces": [["-Y"], ["+Y"]], "points": [[3.3199666960446006, 1.04, -2.914265182189995], [3.287427710006167, 1.1, -2.922983977221521]], "hit": true, "signedSpan": 0.06880990480454975}, "topMargin": 0.06257228999383313}}, {"i": 5, "degrees": 18.75, "upper": {"index": 5, "Q": [4.4203951942426585, -0.05208333333333337, -2.5178408020452574], "direction": [1.4203951942426585, -1.6820833333333334, 0.4821591979547426], "out": {"limits": [0.3150854594996283, 0.24641029582377377], "faces": [["+Y"], ["+X"]], "points": [[3.447545872449012, 1.1, -2.848078647560458], [3.35, 1.2155173482330937, -2.8811910093978184]], "hit": false, "signedSpan": -0.15477688290275457}, "back": {"limits": [0.7535897041762262, 0.6849145405003717], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2155173482330937, -2.8811910093978184], [3.4475458724490116, 1.1, -2.848078647560458]], "hit": false, "signedSpan": -0.15477688290275443}, "topMargin": -0.09754587244901203}, "lower": {"index": 101, "Q": [4.420395194242659, -1.0520833333333333, -2.517840802045259], "direction": [1.4203951942426594, -2.682083333333333, 0.4821591979547408], "out": {"limits": [0.19760758117135307, 0.21997825073792138], "faces": [["+Y"], ["-Y"]], "points": [[3.280680858641706, 1.1, -2.904721687152644], [3.31245605018605, 1.04, -2.893935463056717]], "hit": true, "signedSpan": 0.06874594844736179}, "back": {"limits": [0.7800217492620787, 0.8023924188286471], "faces": [["-Y"], ["+Y"]], "points": [[3.31245605018605, 1.0399999999999998, -2.893935463056717], [3.280680858641706, 1.1000000000000003, -2.904721687152644]], "hit": true, "signedSpan": 0.06874594844736213}, "topMargin": 0.06931914135829398}}, {"i": 6, "degrees": 22.5, "upper": {"index": 6, "Q": [4.38581929876693, -0.0625, -2.4259748514523656], "direction": [1.38581929876693, -1.6925, 0.5740251485476344], "out": {"limits": [0.3131462333825701, 0.25255818006822534], "faces": [["+Y"], ["+X"]], "points": [[3.433964093557739, 1.1, -2.820246186865438], [3.35, 1.2025452802345287, -2.855025253169417]], "hit": false, "signedSpan": -0.13702221337552245}, "back": {"limits": [0.7474418199317746, 0.6868537666174299], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.2025452802345284, -2.855025253169417], [3.433964093557739, 1.1, -2.820246186865438]], "hit": false, "signedSpan": -0.13702221337552234}, "topMargin": -0.08396409355773893}, "lower": {"index": 102, "Q": [4.38581929876693, -1.0625, -2.425974851452365], "direction": [1.38581929876693, -2.6925, 0.5740251485476349], "out": {"limits": [0.19684308263695444, 0.21912720519962856], "faces": [["+Y"], ["-Y"]], "points": [[3.272788942747065, 1.1, -2.887007120248748], [3.3036707098505063, 1.04, -2.874215473484455]], "hit": true, "signedSpan": 0.06868267442647849}, "back": {"limits": [0.7808727948003714, 0.8031569173630455], "faces": [["-Y"], ["+Y"]], "points": [[3.3036707098505067, 1.04, -2.874215473484455], [3.272788942747065, 1.1, -2.887007120248748]], "hit": true, "signedSpan": 0.06868267442647841}, "topMargin": 0.07721105725293487}}, {"i": 7, "degrees": 26.25, "upper": {"index": 7, "Q": [4.345309112299033, -0.07291666666666663, -2.336566964671498], "direction": [1.3453091122990326, -1.7029166666666664, 0.6634330353285018], "out": {"limits": [0.3112307315879618, 0.26016325675656526], "faces": [["+Y"], ["+X"]], "points": [[3.4187015392327793, 1.1, -2.793519251055088], [3.35, 1.1869636540149657, -2.8273991008890436]], "hit": false, "signedSpan": -0.11588970117037625}, "back": {"limits": [0.7398367432434347, 0.6887692684120382], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.1869636540149657, -2.8273991008890436], [3.4187015392327793, 1.1, -2.793519251055088]], "hit": false, "signedSpan": -0.11588970117037625}, "topMargin": -0.06870153923277933}, "lower": {"index": 103, "Q": [4.345309112299033, -1.0729166666666667, -2.3365669646714986], "direction": [1.3453091122990326, -2.702916666666667, 0.6634330353285014], "out": {"limits": [0.1960844766455988, 0.21828271928472323], "faces": [["+Y"], ["-Y"]], "points": [[3.263794233211711, 1.1, -2.86991108047821], [3.29365773131115, 1.04, -2.8551840329851768]], "hit": true, "signedSpan": 0.06862007320454601}, "back": {"limits": [0.7817172807152768, 0.8039155233544011], "faces": [["-Y"], ["+Y"]], "points": [[3.29365773131115, 1.0400000000000003, -2.8551840329851768], [3.263794233211711, 1.0999999999999999, -2.8699110804782095]], "hit": true, "signedSpan": 0.06862007320454558}, "topMargin": 0.08620576678828884}}, {"i": 8, "degrees": 30.0, "upper": {"index": 8, "Q": [4.299038105676658, -0.08333333333333337, -2.25], "direction": [1.299038105676658, -1.7133333333333334, 0.75], "out": {"limits": [0.3093385214007781, 0.26943012562182544], "faces": [["+Y"], ["+X"]], "points": [[3.4018425268532853, 1.1, -2.7679961089494163], [3.35, 1.168376384767939, -2.7979274057836307]], "hit": false, "signedSpan": -0.09087827086077652}, "back": {"limits": [0.7305698743781746, 0.6906614785992219], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.1683763847679391, -2.797927405783631], [3.4018425268532853, 1.1, -2.7679961089494163]], "hit": false, "signedSpan": -0.09087827086077652}, "topMargin": -0.051842526853285276}, "lower": {"index": 104, "Q": [4.299038105676658, -1.0833333333333333, -2.25], "direction": [1.299038105676658, -2.713333333333333, 0.75], "out": {"limits": [0.19533169533169528, 0.2174447174447174], "faces": [["+Y"], ["-Y"]], "points": [[3.2537433154822955, 1.1, -2.8535012285012287], [3.282468973838782, 1.04, -2.836916461916462]], "hit": true, "signedSpan": 0.06855813540846023}, "back": {"limits": [0.7825552825552826, 0.8046683046683049], "faces": [["-Y"], ["+Y"]], "points": [[3.282468973838782, 1.0399999999999998, -2.836916461916462], [3.2537433154822955, 1.1000000000000003, -2.8535012285012287]], "hit": true, "signedSpan": 0.06855813540846056}, "topMargin": 0.09625668451770453}}, {"i": 9, "degrees": 33.75, "upper": {"index": 9, "Q": [4.247204418453818, -0.09375, -2.1666446504705967], "direction": [1.2472044184538182, -1.72375, 0.8333553495294033], "out": {"limits": [0.30746918056562716, 0.2806276139030211], "faces": [["+Y"], ["+X"]], "points": [[3.383476920539825, 1.1, -2.7437689135602126], [3.35, 1.1462681505346672, -2.7661374767282454]], "hit": false, "signedSpan": -0.06133350292401908}, "back": {"limits": [0.7193723860969788, 0.6925308194343728], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.1462681505346672, -2.7661374767282454], [3.383476920539825, 1.1, -2.7437689135602126]], "hit": false, "signedSpan": -0.06133350292401908}, "topMargin": -0.033476920539825206}, "lower": {"index": 105, "Q": [4.247204418453818, -1.09375, -2.166644650470597], "direction": [1.2472044184538182, -2.72375, 0.8333553495294028], "out": {"limits": [0.1945846718678292, 0.21661312528682877], "faces": [["+Y"], ["-Y"]], "points": [[3.242686862516943, 1.1, -2.837841822762521], [3.270160846952823, 1.04, -2.8194842932639386]], "hit": true, "signedSpan": 0.06849685182600972}, "back": {"limits": [0.7833868747131713, 0.8054153281321708], "faces": [["-Y"], ["+Y"]], "points": [[3.270160846952823, 1.04, -2.8194842932639386], [3.242686862516943, 1.1, -2.8378418227625213]], "hit": true, "signedSpan": 0.06849685182600955}, "topMargin": 0.10731313748305682}}, {"i": 10, "degrees": 37.5, "upper": {"index": 10, "Q": [4.190030010436853, -0.10416666666666663, -2.086857856486919], "direction": [1.1900300104368533, -1.7341666666666664, 0.9131421435130811], "out": {"limits": [0.30562229697260923, 0.29411022993572833], "faces": [["+Y"], ["+X"]], "points": [[3.363699705256049, 1.1, -2.72092340063704], [3.35, 1.1199638429197911, -2.731435554207364]], "hit": false, "signedSpan": -0.026395876968094423}, "back": {"limits": [0.7058897700642717, 0.6943777030273908], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.1199638429197911, -2.731435554207364], [3.363699705256049, 1.1, -2.72092340063704]], "hit": false, "signedSpan": -0.026395876968094423}, "topMargin": -0.013699705256049133}, "lower": {"index": 106, "Q": [4.190030010436853, -1.1041666666666667, -2.086857856486919], "direction": [1.1900300104368533, -2.734166666666667, 0.9131421435130811], "out": {"limits": [0.1938433404449862, 0.2157878695519658], "faces": [["+Y"], ["-Y"]], "points": [[3.2306793924528616, 1.1, -2.8229934766003293], [3.2567940406550724, 1.04, -2.8029550022531966]], "hit": true, "signedSpan": 0.06843621340259798}, "back": {"limits": [0.7842121304480342, 0.8061566595550136], "faces": [["-Y"], ["+Y"]], "points": [[3.2567940406550724, 1.0400000000000003, -2.8029550022531966], [3.2306793924528616, 1.0999999999999999, -2.8229934766003293]], "hit": true, "signedSpan": 0.06843621340259737}, "topMargin": 0.11932060754713836}}, {"i": 11, "degrees": 41.25, "upper": {"index": 11, "Q": [4.127759711218466, -0.11458333333333337, -2.0109812773498965], "direction": [1.1277597112184656, -1.7445833333333334, 0.9890187226501035], "out": {"limits": [0.3037974683544303, 0.3103497992687197], "faces": [["+Y"], ["+X"]], "points": [[3.3426105451802934, 1.1, -2.699538615903766], [3.35, 1.088568912692446, -2.6930582379525347]], "hit": true, "signedSpan": 0.01507544685759655}, "back": {"limits": [0.6896502007312804, 0.6962025316455698], "faces": [["+X"], ["+Y"]], "points": [[3.35, 1.088568912692446, -2.6930582379525347], [3.3426105451802934, 1.1, -2.699538615903766]], "hit": true, "signedSpan": 0.01507544685759655}, "topMargin": 0.007389454819706542}, "lower": {"index": 107, "Q": [4.127759711218466, -1.1145833333333335, -2.0109812773498965], "direction": [1.1277597112184656, -2.7445833333333334, 0.9890187226501035], "out": {"limits": [0.19310763625322597, 0.21496887809321386], "faces": [["+Y"], ["-Y"]], "points": [[3.2177790120950185, 1.1, -2.8090129322588537], [3.2424332398793605, 1.04, -2.787391754778724]], "hit": true, "signedSpan": 0.06837621123804312}, "back": {"limits": [0.7850311219067861, 0.806892363746774], "faces": [["-Y"], ["+Y"]], "points": [[3.2424332398793605, 1.04, -2.787391754778724], [3.2177790120950185, 1.1, -2.8090129322588537]], "hit": true, "signedSpan": 0.06837621123804294}, "topMargin": 0.1322209879049815}}, {"i": 12, "degrees": 45.0, "upper": {"index": 12, "Q": [4.060660171779821, -0.125, -1.9393398282201788], "direction": [1.060660171779821, -1.755, 1.0606601717798212], "out": {"limits": [0.3019943019943019, 0.32998316455372234], "faces": [["+Y"], ["+X", "+Z"]], "points": [[3.3203133282298034, 1.1, -2.6796866717701966], [3.35, 1.0508795462082172, -2.65]], "hit": true, "signedSpan": 0.06461745849453897}, "back": {"limits": [0.6700168354462777, 0.6980056980056981], "faces": [["+X", "+Z"], ["+Y"]], "points": [[3.35, 1.0508795462082172, -2.65], [3.3203133282298034, 1.1, -2.6796866717701966]], "hit": true, "signedSpan": 0.06461745849453897}, "topMargin": 0.02968667177019657}, "lower": {"index": 108, "Q": [4.060660171779822, -1.125, -1.939339828220179], "direction": [1.0606601717798219, -2.755, 1.060660171779821], "out": {"limits": [0.19237749546279487, 0.2141560798548094], "faces": [["+Y"], ["-Y"]], "points": [[3.20404714738414, 1.1, -2.7959528526158604], [3.2271468244464954, 1.04, -2.7728531755535046]], "hit": true, "signedSpan": 0.06831683658345301}, "back": {"limits": [0.7858439201451906, 0.8076225045372052], "faces": [["-Y"], ["+Y"]], "points": [[3.2271468244464954, 1.04, -2.7728531755535046], [3.2040471473841396, 1.1, -2.7959528526158604]], "hit": true, "signedSpan": 0.06831683658345336}, "topMargin": 0.14595285261585988}}, {"i": 13, "degrees": 48.75, "upper": {"index": 13, "Q": [3.989018722650103, -0.13541666666666663, -1.8722402887815341], "direction": [0.989018722650103, -1.7654166666666664, 1.1277597112184659], "out": {"limits": [0.3002124144441821, 0.31034979926871964], "faces": [["+Y"], ["+Z"]], "points": [[3.2969156986572883, 1.1, -2.661432534182231], [3.306941762047465, 1.0821032918743478, -2.65]], "hit": true, "signedSpan": 0.02348439794132492}, "back": {"limits": [0.6896502007312804, 0.6997875855558179], "faces": [["+Z"], ["+Y"]], "points": [[3.306941762047465, 1.0821032918743478, -2.65], [3.2969156986572883, 1.1, -2.661432534182231]], "hit": true, "signedSpan": 0.02348439794132492}, "topMargin": 0.011432534182230891}, "lower": {"index": 109, "Q": [3.989018722650104, -1.1354166666666665, -1.8722402887815348], "direction": [0.9890187226501039, -2.7654166666666664, 1.1277597112184652], "out": {"limits": [0.19165285520566516, 0.21334940485158954], "faces": [["+Y"], ["-Y"]], "points": [[3.189548262047752, 1.1, -2.7838616313590645], [3.211006555864479, 1.04, -2.75939313679594]], "hit": true, "signedSpan": 0.0682580808381736}, "back": {"limits": [0.7866505951484104, 0.8083471447943349], "faces": [["-Y"], ["+Y"]], "points": [[3.211006555864479, 1.04, -2.75939313679594], [3.189548262047752, 1.1, -2.783861631359065]], "hit": true, "signedSpan": 0.06825808083817396}, "topMargin": 0.13386163135906448}}, {"i": 14, "degrees": 52.5, "upper": {"index": 14, "Q": [3.913142143513081, -0.14583333333333337, -1.8099699895631471], "direction": [0.9131421435130811, -1.7758333333333334, 1.1900300104368529], "out": {"limits": [0.2984514312529328, 0.29411022993572844], "faces": [["+Y"], ["+Z"]], "points": [[3.27252857966885, 1.1, -2.6448338401511786], [3.268564445792636, 1.1077092500058021, -2.65]], "hit": false, "signedSpan": -0.010091387447921922}, "back": {"limits": [0.7058897700642716, 0.7015485687470672], "faces": [["+Z"], ["+Y"]], "points": [[3.268564445792636, 1.1077092500058021, -2.65], [3.27252857966885, 1.1, -2.6448338401511786]], "hit": false, "signedSpan": -0.01009138744792205}, "topMargin": -0.0051661598488214056}, "lower": {"index": 110, "Q": [3.9131421435130815, -1.1458333333333333, -1.8099699895631474], "direction": [0.9131421435130815, -2.775833333333333, 1.1900300104368526], "out": {"limits": [0.1909336535574902, 0.2125487841489042], "faces": [["+Y"], ["-Y"]], "points": [[3.1743495656782708, 1.1, -2.7727832222642337], [3.1940872523588295, 1.04, -2.747060568180939]], "hit": true, "signedSpan": 0.06819993554680781}, "back": {"limits": [0.7874512158510958, 0.80906634644251], "faces": [["-Y"], ["+Y"]], "points": [[3.1940872523588295, 1.0399999999999998, -2.747060568180939], [3.1743495656782708, 1.1000000000000003, -2.7727832222642337]], "hit": true, "signedSpan": 0.06819993554680834}, "topMargin": 0.12278322226423366}}, {"i": 15, "degrees": 56.25, "upper": {"index": 15, "Q": [3.8333553495294033, -0.15625, -1.752795581546182], "direction": [0.8333553495294033, -1.78625, 1.247204418453818], "out": {"limits": [0.2967109867039887, 0.28062761390302116], "faces": [["+Y"], ["+Z"]], "points": [[3.2472656880339166, 1.1, -2.629940746378993], [3.2338625232717546, 1.1287289246657284, -2.65]], "hit": false, "signedSpan": -0.03751492494891364}, "back": {"limits": [0.7193723860969788, 0.7032890132960112], "faces": [["+Z"], ["+Y"]], "points": [[3.2338625232717546, 1.1287289246657284, -2.65], [3.2472656880339166, 1.1, -2.629940746378993]], "hit": false, "signedSpan": -0.03751492494891377}, "topMargin": -0.0200592536210068}, "lower": {"index": 111, "Q": [3.8333553495294033, -1.15625, -1.752795581546182], "direction": [0.8333553495294033, -2.78625, 1.247204418453818], "out": {"limits": [0.19021982951996405, 0.21175414984297888], "faces": [["+Y"], ["-Y"]], "points": [[3.158520712517033, 1.1, -2.762756988145169], [3.176466453556697, 1.04, -2.7358992886899047]], "hit": true, "signedSpan": 0.06814239239630483}, "back": {"limits": [0.7882458501570211, 0.8097801704800359], "faces": [["-Y"], ["+Y"]], "points": [[3.1764664535566975, 1.04, -2.7358992886899047], [3.158520712517033, 1.1, -2.762756988145169]], "hit": true, "signedSpan": 0.06814239239630483}, "topMargin": 0.11275698814516877}}, {"i": 16, "degrees": 60.0, "upper": {"index": 16, "Q": [3.75, -0.16666666666666663, -1.700961894323342], "direction": [0.75, -1.7966666666666664, 1.299038105676658], "out": {"limits": [0.29499072356215206, 0.26943012562182544], "faces": [["+Y"], ["+Z"]], "points": [[3.221243042671614, 1.1, -2.6167958092716352], [3.2020725942163693, 1.1459238742994535, -2.65]], "hit": false, "signedSpan": -0.05982496641514158}, "back": {"limits": [0.7305698743781746, 0.7050092764378479], "faces": [["+Z"], ["+Y"]], "points": [[3.202072594216369, 1.1459238742994535, -2.65], [3.221243042671614, 1.1, -2.6167958092716352]], "hit": false, "signedSpan": -0.05982496641514158}, "topMargin": -0.03320419072836478}, "lower": {"index": 112, "Q": [3.750000000000001, -1.1666666666666667, -1.7009618943233422], "direction": [0.7500000000000009, -2.796666666666667, 1.2990381056766578], "out": {"limits": [0.1895113230035756, 0.21096543504171628], "faces": [["+Y"], ["-Y"]], "points": [[3.142133492252682, 1.1, -2.753817569961158], [3.158224076281287, 1.04, -2.725947860900157]], "hit": true, "signedSpan": 0.06808544321311621}, "back": {"limits": [0.7890345649582837, 0.8104886769964242], "faces": [["-Y"], ["+Y"]], "points": [[3.1582240762812877, 1.0400000000000003, -2.725947860900157], [3.142133492252682, 1.0999999999999999, -2.753817569961158]], "hit": true, "signedSpan": 0.06808544321311569}, "topMargin": 0.10381756996115798}}, {"i": 17, "degrees": 63.75, "upper": {"index": 17, "Q": [3.663433035328502, -0.17708333333333326, -1.6546908877009672], "direction": [0.6634330353285018, -1.8070833333333332, 1.3453091122990328], "out": {"limits": [0.2932902928291445, 0.2601632567565652], "faces": [["+Y"], ["+Z"]], "points": [[3.1945784692040244, 1.1, -2.6054338965081003], [3.1726008991109564, 1.1598633147694901, -2.65]], "hit": false, "signedSpan": -0.07779953484975012}, "back": {"limits": [0.7398367432434348, 0.7067097071708555], "faces": [["+Z"], ["+Y"]], "points": [[3.1726008991109564, 1.1598633147694903, -2.65], [3.1945784692040244, 1.1, -2.6054338965081003]], "hit": false, "signedSpan": -0.07779953484975038}, "topMargin": -0.04456610349189971}, "lower": {"index": 113, "Q": [3.6634330353285023, -1.1770833333333333, -1.6546908877009676], "direction": [0.6634330353285023, -2.807083333333333, 1.3453091122990324], "out": {"limits": [0.18880807481074657, 0.21018257384592545], "faces": [["+Y"], ["-Y"]], "points": [[3.1252615141662243, 1.1, -2.7459947764814654], [3.1394420629397595, 1.04, -2.717239468158612]], "hit": true, "signedSpan": 0.068029079960418}, "back": {"limits": [0.7898174261540746, 0.8111919251892535], "faces": [["-Y"], ["+Y"]], "points": [[3.1394420629397595, 1.0399999999999998, -2.7172394681586125], [3.1252615141662243, 1.1000000000000003, -2.7459947764814654]], "hit": true, "signedSpan": 0.06802907996041826}, "topMargin": 0.09599477648146537}}, {"i": 18, "degrees": 67.5, "upper": {"index": 18, "Q": [3.5740251485476344, -0.1875, -1.61418070123307], "direction": [0.5740251485476344, -1.8175, 1.38581929876693], "out": {"limits": [0.2916093535075652, 0.25255818006822534], "faces": [["+Y"], ["+Z"]], "points": [[3.16739110246506, 1.1, -2.595882130208268], [3.144974746830583, 1.1709755077260005, -2.65]], "hit": false, "signedSpan": -0.09202586336291381}, "back": {"limits": [0.7474418199317746, 0.7083906464924348], "faces": [["+Z"], ["+Y"]], "points": [[3.144974746830583, 1.1709755077260002, -2.65], [3.16739110246506, 1.1, -2.595882130208268]], "hit": false, "signedSpan": -0.09202586336291368}, "topMargin": -0.05411786979173183}, "lower": {"index": 114, "Q": [3.5740251485476358, -1.1875, -1.6141807012330704], "direction": [0.5740251485476358, -2.8175, 1.3858192987669296], "out": {"limits": [0.18811002661934334, 0.20940550133096714], "faces": [["+Y"], ["-Y"]], "points": [[3.107979885973468, 1.1, -2.739313494819353], [3.1202040240082005, 1.04, -2.709801814987582]], "hit": true, "signedSpan": 0.06797329473539718}, "back": {"limits": [0.7905944986690329, 0.8118899733806567], "faces": [["-Y"], ["+Y"]], "points": [[3.1202040240082005, 1.04, -2.709801814987582], [3.107979885973468, 1.1, -2.739313494819353]], "hit": true, "signedSpan": 0.06797329473539736}, "topMargin": 0.08931349481935313}}, {"i": 19, "degrees": 71.25, "upper": {"index": 19, "Q": [3.4821591979547426, -0.19791666666666674, -1.5796048057573415], "direction": [0.4821591979547426, -1.8279166666666666, 1.4203951942426585], "out": {"limits": [0.2899475723729199, 0.24641029582377377], "faces": [["+Y"], ["+Z"]], "points": [[3.1398008889442517, 1.1, -2.588159861619179], [3.1188089906021816, 1.17958251342546, -2.65]], "hit": false, "signedSpan": -0.10294774865958164}, "back": {"limits": [0.7535897041762262, 0.7100524276270801], "faces": [["+Z"], ["+Y"]], "points": [[3.1188089906021816, 1.17958251342546, -2.65], [3.1398008889442517, 1.1, -2.588159861619179]], "hit": false, "signedSpan": -0.1029477486595815}, "topMargin": -0.06184013838082081}, "lower": {"index": 115, "Q": [3.4821591979547417, -1.1979166666666667, -1.5796048057573413], "direction": [0.4821591979547417, -2.827916666666667, 1.4203951942426587], "out": {"limits": [0.18741712096655364, 0.20863415352880502], "faces": [["+Y"], ["-Y"]], "points": [[3.0903648887282205, 1.1, -2.733793622060312], [3.100594876131415, 1.04, -2.7036570509728004]], "hit": true, "signedSpan": 0.06791807976659961}, "back": {"limits": [0.791365846471195, 0.8125828790334462], "faces": [["-Y"], ["+Y"]], "points": [[3.100594876131415, 1.0400000000000003, -2.7036570509728004], [3.0903648887282205, 1.0999999999999999, -2.733793622060312]], "hit": true, "signedSpan": 0.0679180797665989}, "topMargin": 0.08379362206031205}}, {"i": 20, "degrees": 75.0, "upper": {"index": 20, "Q": [3.388228567653781, -0.20833333333333337, -1.5511112605663975], "direction": [0.3882285676537811, -1.8383333333333334, 1.4488887394336025], "out": {"limits": [0.2883046237533997, 0.2415644420956861], "faces": [["+Y"], ["+Z"]], "points": [[3.1119280911277447, 1.1, -2.5822786771170576], [3.093782217350893, 1.1859240339474302, -2.65]], "hit": false, "signedSpan": -0.11089810601601949}, "back": {"limits": [0.7584355579043139, 0.7116953762466003], "faces": [["+Z"], ["+Y"]], "points": [[3.093782217350893, 1.1859240339474306, -2.65], [3.1119280911277447, 1.1, -2.5822786771170576]], "hit": false, "signedSpan": -0.11089810601601956}, "topMargin": -0.06772132288294241}, "lower": {"index": 116, "Q": [3.388228567653781, -1.2083333333333335, -1.5511112605663975], "direction": [0.3882285676537811, -2.8383333333333334, 1.4488887394336025], "out": {"limits": [0.18672930123311796, 0.2078684674104521], "faces": [["+Y"], ["-Y"]], "points": [[3.072493649156725, 1.1, -2.7294500181210304], [3.0807004773631466, 1.04, -2.698821718285675]], "hit": true, "signedSpan": 0.06786342741133945}, "back": {"limits": [0.7921315325895479, 0.8132706987668821], "faces": [["-Y"], ["+Y"]], "points": [[3.0807004773631466, 1.04, -2.698821718285675], [3.072493649156725, 1.1, -2.7294500181210304]], "hit": true, "signedSpan": 0.06786342741133945}, "topMargin": 0.07945001812103036}}, {"i": 21, "degrees": 78.75, "upper": {"index": 21, "Q": [3.2926354830241924, -0.21875, -1.5288220793951544], "direction": [0.2926354830241924, -1.84875, 1.4711779206048456], "out": {"limits": [0.28668018931710604, 0.23790460358194102], "faces": [["+Y"], ["+Z"]], "points": [[3.083892795674278, 1.1, -2.5782424352018563], [3.0696193285828803, 1.1901738641278865, -2.65]], "hit": false, "signedSpan": -0.11612151282309183}, "back": {"limits": [0.762095396418059, 0.713319810682894], "faces": [["+Z"], ["+Y"]], "points": [[3.0696193285828803, 1.1901738641278865, -2.65], [3.083892795674278, 1.1, -2.5782424352018563]], "hit": false, "signedSpan": -0.1161215128230919}, "topMargin": -0.07175756479814377}, "lower": {"index": 117, "Q": [3.2926354830241933, -1.21875, -1.5288220793951546], "direction": [0.2926354830241933, -2.84875, 1.4711779206048454], "out": {"limits": [0.18604651162790692, 0.20710838086880207], "faces": [["+Y"], ["-Y"]], "points": [[3.0544438107951986, 1.1, -2.7262924798874706], [3.0606072610739004, 1.04, -2.6953067228935996]], "hit": true, "signedSpan": 0.06780933015316755}, "back": {"limits": [0.792891619131198, 0.8139534883720931], "faces": [["-Y"], ["+Y"]], "points": [[3.0606072610739004, 1.04, -2.6953067228935996], [3.0544438107951986, 1.1, -2.726292479887471]], "hit": true, "signedSpan": 0.06780933015316755}, "topMargin": 0.07629247988747057}}, {"i": 22, "degrees": 82.5, "upper": {"index": 22, "Q": [3.195789288330077, -0.22916666666666674, -1.5128327079392845], "direction": [0.19578928833007714, -1.8591666666666666, 1.4871672920607155], "out": {"limits": [0.28507395786642753, 0.23534675746870237], "faces": [["+Y"], ["+Z"]], "points": [[3.0558144273321064, 1.1, -2.5760473340427543], [3.0460783741555884, 1.192451153406104, -2.65]], "hit": false, "signedSpan": -0.11878974408491202}, "back": {"limits": [0.7646532425312976, 0.7149260421335725], "faces": [["+Z"], ["+Y"]], "points": [[3.0460783741555884, 1.192451153406104, -2.65], [3.0558144273321064, 1.1, -2.5760473340427543]], "hit": false, "signedSpan": -0.11878974408491202}, "topMargin": -0.0739526659572457}, "lower": {"index": 118, "Q": [3.1957892883300776, -1.2291666666666665, -1.5128327079392845], "direction": [0.19578928833007758, -2.8591666666666664, 1.4871672920607155], "out": {"limits": [0.18536869717283586, 0.20635383270183616], "faces": [["+Y"], ["-Y"]], "points": [[3.036293205298143, 1.1, -2.7243257365926508], [3.040401870048876, 1.04, -2.6931173294144606]], "hit": true, "signedSpan": 0.06775578059939723}, "back": {"limits": [0.7936461672981638, 0.8146313028271641], "faces": [["-Y"], ["+Y"]], "points": [[3.040401870048876, 1.04, -2.69311732941446], [3.036293205298143, 1.1, -2.7243257365926508]], "hit": true, "signedSpan": 0.06775578059939713}, "topMargin": 0.07432573659265074}}, {"i": 23, "degrees": 86.25, "upper": {"index": 23, "Q": [3.098104693845215, -0.23958333333333326, -1.503211615142095], "direction": [0.09810469384521481, -1.8695833333333332, 1.496788384857905], "out": {"limits": [0.2834856251392912, 0.23383398985503667], "faces": [["+Y"], ["+Z"]], "points": [[3.0278112704638094, 1.1, -2.575682009017327], [3.0229402119853335, 1.1928278698001877, -2.65]], "hit": false, "signedSpan": -0.11901220276106977}, "back": {"limits": [0.7661660101449633, 0.7165143748607088], "faces": [["+Z"], ["+Y"]], "points": [[3.0229402119853335, 1.1928278698001875, -2.65], [3.0278112704638094, 1.1, -2.575682009017327]], "hit": false, "signedSpan": -0.11901220276106977}, "topMargin": -0.07431799098267311}, "lower": {"index": 119, "Q": [3.0981046938452157, -1.2395833333333333, -1.503211615142095], "direction": [0.0981046938452157, -2.869583333333333, 1.496788384857905], "out": {"limits": [0.18469580368810798, 0.2056047625961957], "faces": [["+Y"], ["-Y"]], "points": [[3.018119525275318, 1.1, -2.7235494663076443], [3.020170792287618, 1.04, -2.6922531794745472]], "hit": true, "signedSpan": 0.0677027714786864}, "back": {"limits": [0.7943952374038042, 0.8153041963118922], "faces": [["-Y"], ["+Y"]], "points": [[3.020170792287618, 1.0399999999999998, -2.6922531794745472], [3.018119525275318, 1.1000000000000003, -2.7235494663076443]], "hit": true, "signedSpan": 0.06770277147868721}, "topMargin": 0.07354946630764425}}, {"i": 24, "degrees": 90.0, "upper": {"index": 24, "Q": [3.0, -0.25, -1.5], "direction": [0.0, -1.88, 1.5], "out": {"limits": [0.2819148936170212, 0.2333333333333334], "faces": [["+Y"], ["+Z"]], "points": [[3.0, 1.1, -2.5771276595744683], [3.0, 1.1913333333333331, -2.65]], "hit": false, "signedSpan": -0.1168424399645622}, "back": {"limits": [0.7666666666666666, 0.7180851063829788], "faces": [["+Z"], ["+Y"]], "points": [[3.0, 1.1913333333333331, -2.65], [3.0, 1.1, -2.5771276595744683]], "hit": false, "signedSpan": -0.11684243996456206}, "topMargin": -0.0728723404255317}, "lower": {"index": 120, "Q": [3.0000000000000004, -1.25, -1.5], "direction": [4.440892098500626e-16, -2.88, 1.5], "out": {"limits": [0.1840277777777777, 0.20486111111111108], "faces": [["+Y"], ["-Y"]], "points": [[3.0, 1.1, -2.7239583333333335], [3.0, 1.04, -2.6927083333333335]], "hit": true, "signedSpan": 0.06765029563867415}, "back": {"limits": [0.795138888888889, 0.8159722222222223], "faces": [["-Y"], ["+Y"]], "points": [[3.0, 1.04, -2.6927083333333335], [3.0, 1.1, -2.7239583333333335]], "hit": true, "signedSpan": 0.06765029563867415}, "topMargin": 0.07395833333333346}}, {"i": 25, "degrees": 93.75, "upper": {"index": 25, "Q": [2.9018953061547856, -0.26041666666666663, -1.503211615142095], "direction": [-0.09810469384521436, -1.8904166666666664, 1.496788384857905], "out": {"limits": [0.28036147233854963, 0.23383398985503667], "faces": [["+Y"], ["+Z"]], "points": [[2.972495223590233, 1.1, -2.580358204641998], [2.9770597880146665, 1.1879563283448744, -2.65]], "hit": false, "signedSpan": -0.1122814793498106}, "back": {"limits": [0.7661660101449633, 0.7196385276614503], "faces": [["+Z"], ["+Y"]], "points": [[2.9770597880146665, 1.1879563283448742, -2.65], [2.972495223590233, 1.1, -2.580358204641998]], "hit": false, "signedSpan": -0.11228147934981074}, "topMargin": -0.06964179535800208}, "lower": {"index": 121, "Q": [2.901895306154785, -1.2604166666666667, -1.503211615142095], "direction": [-0.09810469384521481, -2.890416666666667, 1.496788384857905], "out": {"limits": [0.18336456681562627, 0.20412281966267834], "faces": [["+Y"], ["-Y"]], "points": [[2.9820110753104925, 1.1, -2.7255420461958693], [2.979974593270171, 1.04, -2.6944713344444584]], "hit": true, "signedSpan": 0.06759834604367061}, "back": {"limits": [0.7958771803373217, 0.8166354331843736], "faces": [["-Y"], ["+Y"]], "points": [[2.979974593270171, 1.0400000000000003, -2.694471334444458], [2.9820110753104925, 1.0999999999999999, -2.7255420461958693]], "hit": true, "signedSpan": 0.06759834604367007}, "topMargin": 0.07554204619586924}}, {"i": 26, "degrees": 97.5, "upper": {"index": 26, "Q": [2.8042107116699224, -0.27083333333333326, -1.5128327079392845], "direction": [-0.19578928833007758, -1.9008333333333332, 1.4871672920607155], "out": {"limits": [0.2788250767207364, 0.23534675746870237], "faces": [["+Y"], ["+Z"]], "points": [[2.945409036660268, 1.1, -2.585340465694601], [2.953921625844411, 1.1826450385115748, -2.65]], "hit": false, "signedSpan": -0.10527830708075003}, "back": {"limits": [0.7646532425312976, 0.7211749232792636], "faces": [["+Z"], ["+Y"]], "points": [[2.953921625844411, 1.1826450385115748, -2.65], [2.945409036660268, 1.1, -2.585340465694601]], "hit": false, "signedSpan": -0.10527830708075003}, "topMargin": -0.06465953430539895}, "lower": {"index": 122, "Q": [2.8042107116699233, -1.2708333333333333, -1.5128327079392845], "direction": [-0.1957892883300767, -2.900833333333333, 1.4871672920607155], "out": {"limits": [0.18270611893134153, 0.20338983050847456], "faces": [["+Y"], ["-Y"]], "points": [[2.9642280990008825, 1.1, -2.7282854358659536], [2.960178449831171, 1.04, -2.697525296530024]], "hit": true, "signedSpan": 0.06754691577239902}, "back": {"limits": [0.7966101694915254, 0.8172938810686586], "faces": [["-Y"], ["+Y"]], "points": [[2.960178449831171, 1.0399999999999998, -2.6975252965300243], [2.9642280990008825, 1.1000000000000003, -2.728285435865954]], "hit": true, "signedSpan": 0.06754691577239964}, "topMargin": 0.0782854358659536}}, {"i": 27, "degrees": 101.25, "upper": {"index": 27, "Q": [2.7073645169758076, -0.28125, -1.5288220793951544], "direction": [-0.2926354830241924, -1.91125, 1.4711779206048456], "out": {"limits": [0.277305428384565, 0.23790460358194102], "faces": [["+Y"], ["+Z"]], "points": [[2.918850592019452, 1.1, -2.59203437649676], [2.9303806714171197, 1.1753048264040151, -2.65]], "hit": false, "signedSpan": -0.09572759852192449}, "back": {"limits": [0.762095396418059, 0.722694571615435], "faces": [["+Z"], ["+Y"]], "points": [[2.9303806714171197, 1.1753048264040151, -2.65], [2.918850592019452, 1.1, -2.59203437649676]], "hit": false, "signedSpan": -0.09572759852192443}, "topMargin": -0.05796562350324008}, "lower": {"index": 123, "Q": [2.707364516975809, -1.28125, -1.528822079395154], "direction": [-0.29263548302419107, -2.91125, 1.471177920604846], "out": {"limits": [0.18205238299699436, 0.2026620867325032], "faces": [["+Y"], ["-Y"]], "points": [[2.9467250129659694, 1.1, -2.732168553741325], [2.9406938823583433, 1.04, -2.701848012655437]], "hit": true, "signedSpan": 0.06749599801578805}, "back": {"limits": [0.7973379132674968, 0.8179476170030057], "faces": [["-Y"], ["+Y"]], "points": [[2.9406938823583433, 1.04, -2.7018480126554367], [2.9467250129659694, 1.1, -2.732168553741325]], "hit": true, "signedSpan": 0.06749599801578814}, "topMargin": 0.08216855374132492}}, {"i": 28, "degrees": 105.0, "upper": {"index": 28, "Q": [2.611771432346219, -0.29166666666666674, -1.5511112605663975], "direction": [-0.3882285676537811, -1.9216666666666666, 1.4488887394336025], "out": {"limits": [0.27580225498699035, 0.2415644420956861], "faces": [["+Y"], ["+Z"]], "points": [[2.892925685590718, 1.1, -2.6003932184389544], [2.906217782649107, 1.16579366377279, -2.65]], "hit": false, "signedSpan": -0.08346447635792013}, "back": {"limits": [0.7584355579043139, 0.7241977450130096], "faces": [["+Z"], ["+Y"]], "points": [[2.906217782649107, 1.16579366377279, -2.65], [2.892925685590718, 1.1, -2.6003932184389544]], "hit": false, "signedSpan": -0.08346447635792034}, "topMargin": -0.04960678156104559}, "lower": {"index": 124, "Q": [2.61177143234622, -1.2916666666666667, -1.5511112605663975], "direction": [-0.3882285676537802, -2.921666666666667, 1.4488887394336025], "out": {"limits": [0.18140330861380483, 0.20193953223046202], "faces": [["+Y"], ["-Y"]], "points": [[2.929574053329206, 1.1, -2.7371667888534597], [2.9216013046494935, 1.04, -2.7074120857047945]], "hit": true, "signedSpan": 0.06744558607481327}, "back": {"limits": [0.798060467769538, 0.8185966913861951], "faces": [["-Y"], ["+Y"]], "points": [[2.9216013046494935, 1.0400000000000003, -2.7074120857047945], [2.9295740533292056, 1.0999999999999999, -2.737166788853459]], "hit": true, "signedSpan": 0.0674455860748129}, "topMargin": 0.08716678885345963}}, {"i": 29, "degrees": 108.75, "upper": {"index": 29, "Q": [2.5178408020452574, -0.30208333333333337, -1.5796048057573415], "direction": [-0.4821591979547426, -1.9320833333333334, 1.4203951942426585], "out": {"limits": [0.2743152900582272, 0.24641029582377377], "faces": [["+Y"], ["+Z"]], "points": [[2.8677363597588026, 1.1, -2.6103638802940132], [2.8811910093978184, 1.1539147742771503, -2.65]], "hit": false, "signedSpan": -0.06825578706316435}, "back": {"limits": [0.7535897041762262, 0.7256847099417728], "faces": [["+Z"], ["+Y"]], "points": [[2.8811910093978184, 1.1539147742771503, -2.65], [2.8677363597588026, 1.1, -2.6103638802940132]], "hit": false, "signedSpan": -0.06825578706316422}, "topMargin": -0.039636119705986794}, "lower": {"index": 125, "Q": [2.517840802045258, -1.3020833333333335, -1.5796048057573415], "direction": [-0.48215919795474216, -2.9320833333333334, 1.4203951942426585], "out": {"limits": [0.18075884609918993, 0.20122211169532467], "faces": [["+Y"], ["-Y"]], "points": [[2.91284545974159, 1.1, -2.7432510036838624], [2.9029789080142225, 1.04, -2.7141850795726015]], "hit": true, "signedSpan": 0.06739567335838702}, "back": {"limits": [0.7987778883046753, 0.8192411539008101], "faces": [["-Y"], ["+Y"]], "points": [[2.9029789080142225, 1.04, -2.7141850795726015], [2.91284545974159, 1.1, -2.7432510036838624]], "hit": true, "signedSpan": 0.0673956733583871}, "topMargin": 0.09325100368386241}}, {"i": 30, "degrees": 112.5, "upper": {"index": 30, "Q": [2.4259748514523656, -0.3125, -1.61418070123307], "direction": [-0.5740251485476344, -1.9425, 1.38581929876693], "out": {"limits": [0.27284427284427276, 0.25255818006822534], "faces": [["+Y"], ["+Z"]], "points": [[2.843380525750195, 1.1, -2.621887141134377], [2.855025253169417, 1.1394057352174722, -2.65]], "hit": false, "signedSpan": -0.049786991054852174}, "back": {"limits": [0.7474418199317746, 0.7271557271557273], "faces": [["+Z"], ["+Y"]], "points": [[2.855025253169417, 1.139405735217472, -2.65], [2.843380525750195, 1.1, -2.621887141134377]], "hit": false, "signedSpan": -0.049786991054851897}, "topMargin": -0.02811285886562287}, "lower": {"index": 126, "Q": [2.425974851452365, -1.3125, -1.61418070123307], "direction": [-0.5740251485476349, -2.9425, 1.38581929876693], "out": {"limits": [0.1801189464740866, 0.2005097706032285], "faces": [["+Y"], ["-Y"]], "points": [[2.896607194993969, 1.1, -2.750387687902643], [2.8849023491442294, 1.04, -2.722129690306716]], "hit": true, "signedSpan": 0.06734625338129502}, "back": {"limits": [0.7994902293967715, 0.8198810535259135], "faces": [["-Y"], ["+Y"]], "points": [[2.8849023491442294, 1.04, -2.7221296903067156], [2.896607194993969, 1.1, -2.750387687902643]], "hit": true, "signedSpan": 0.06734625338129521}, "topMargin": 0.10038768790264319}}, {"i": 31, "degrees": 116.25, "upper": {"index": 31, "Q": [2.336566964671498, -0.32291666666666674, -1.6546908877009672], "direction": [-0.6634330353285018, -1.9529166666666666, 1.3453091122990328], "out": {"limits": [0.27138894815446973, 0.2601632567565652], "faces": [["+Y"], ["+Z"]], "points": [[2.8199516063712706, 1.1, -2.634897975070542], [2.8273991008890436, 1.1219228398258245, -2.65]], "hit": false, "signedSpan": -0.027643213228403348}, "back": {"limits": [0.7398367432434348, 0.7286110518455303], "faces": [["+Z"], ["+Y"]], "points": [[2.8273991008890436, 1.1219228398258245, -2.65], [2.8199516063712706, 1.1, -2.634897975070542]], "hit": false, "signedSpan": -0.027643213228403348}, "topMargin": -0.015102024929457891}, "lower": {"index": 127, "Q": [2.3365669646715, -1.3229166666666665, -1.6546908877009667], "direction": [-0.6634330353285001, -2.9529166666666664, 1.3453091122990333], "out": {"limits": [0.1794835614505432, 0.19980245519966133], "faces": [["+Y"], ["-Y"]], "points": [[2.880924676035297, 1.1, -2.758539129272701], [2.867444450680802, 1.04, -2.7312039363601763]], "hit": true, "signedSpan": 0.06729731976217851}, "back": {"limits": [0.8001975448003387, 0.8205164385494568], "faces": [["-Y"], ["+Y"]], "points": [[2.867444450680802, 1.04, -2.7312039363601763], [2.880924676035297, 1.1, -2.758539129272701]], "hit": true, "signedSpan": 0.06729731976217841}, "topMargin": 0.10853912927270082}}, {"i": 32, "degrees": 120.0, "upper": {"index": 32, "Q": [2.2500000000000004, -0.33333333333333326, -1.700961894323342], "direction": [-0.7499999999999996, -1.9633333333333332, 1.299038105676658], "out": {"limits": [0.26994906621392184, 0.26943012562182544], "faces": [["+Y"], ["+Z"]], "points": [[2.7975382003395586, 1.1, -2.649325876396284], [2.797927405783631, 1.1010188533624827, -2.65]], "hit": false, "signedSpan": -0.0012821800517182178}, "back": {"limits": [0.7305698743781746, 0.7300509337860782], "faces": [["+Z"], ["+Y"]], "points": [[2.797927405783631, 1.1010188533624827, -2.65], [2.7975382003395586, 1.1, -2.6493258763962846]], "hit": false, "signedSpan": -0.0012821800517180805}, "topMargin": -0.0006741236037158815}, "lower": {"index": 128, "Q": [2.2500000000000013, -1.3333333333333333, -1.7009618943233413], "direction": [-0.7499999999999987, -2.963333333333333, 1.2990381056766587], "out": {"limits": [0.17885264341957252, 0.19910011248593923], "faces": [["+Y"], ["-Y"]], "points": [[2.865860517435321, 1.1, -2.7676636008969755], [2.8506749156355458, 1.04, -2.741361367036256]], "hit": true, "signedSpan": 0.06724886622156037}, "back": {"limits": [0.8008998875140607, 0.8211473565804276], "faces": [["-Y"], ["+Y"]], "points": [[2.8506749156355458, 1.0399999999999998, -2.741361367036256], [2.865860517435321, 1.1000000000000003, -2.7676636008969755]], "hit": true, "signedSpan": 0.06724886622156091}, "topMargin": 0.11766360089697547}}, {"i": 33, "degrees": 123.75, "upper": {"index": 33, "Q": [2.166644650470597, -0.34375, -1.7527955815461818], "direction": [-0.8333553495294028, -1.97375, 1.2472044184538182], "out": {"limits": [0.2685243825205826, 0.2806276139030211], "faces": [["+Y"], ["+Z"]], "points": [[2.776223769347393, 1.1, -2.665095203657746], [2.7661374767282454, 1.076111247058912, -2.65]], "hit": true, "signedSpan": 0.03000451614921064}, "back": {"limits": [0.7193723860969788, 0.7314756174794175], "faces": [["+Z"], ["+Y"]], "points": [[2.7661374767282454, 1.0761112470589118, -2.65], [2.776223769347393, 1.1, -2.665095203657746]], "hit": true, "signedSpan": 0.030004516149210913}, "topMargin": 0.015095203657746192}, "lower": {"index": 129, "Q": [2.166644650470597, -1.34375, -1.7527955815461818], "direction": [-0.8333553495294028, -2.97375, 1.2472044184538182], "out": {"limits": [0.17822614543926013, 0.19840269020596885], "faces": [["+Y"], ["-Y"]], "points": [[2.851474288272187, 1.1, -2.7777155639241617], [2.834660056755831, 1.04, -2.7525512881419916]], "hit": true, "signedSpan": 0.06720088657991616}, "back": {"limits": [0.8015973097940311, 0.8217738545607398], "faces": [["-Y"], ["+Y"]], "points": [[2.834660056755831, 1.04, -2.7525512881419916], [2.851474288272187, 1.1, -2.777715563924162]], "hit": true, "signedSpan": 0.06720088657991616}, "topMargin": 0.12771556392416172}}, {"i": 34, "degrees": 127.5, "upper": {"index": 34, "Q": [2.086857856486919, -0.35416666666666663, -1.8099699895631471], "direction": [-0.9131421435130811, -1.9841666666666664, 1.1900300104368529], "out": {"limits": [0.2671146577068458, 0.29411022993572844], "faces": [["+Y"], ["+Z"]], "points": [[2.756086348897808, 1.1, -2.682125541101286], [2.731435554207364, 1.0464362854358589, -2.65]], "hit": true, "signedSpan": 0.06714747640700768}, "back": {"limits": [0.7058897700642716, 0.7328853422931542], "faces": [["+Z"], ["+Y"]], "points": [[2.731435554207364, 1.0464362854358589, -2.65], [2.756086348897808, 1.1, -2.6821255411012856]], "hit": true, "signedSpan": 0.06714747640700754}, "topMargin": 0.03212554110128607}, "lower": {"index": 130, "Q": [2.086857856486919, -1.3541666666666667, -1.8099699895631471], "direction": [-0.9131421435130811, -2.984166666666667, 1.1900300104368529], "out": {"limits": [0.17760402122312197, 0.19771013683328673], "faces": [["+Y"], ["-Y"]], "points": [[2.8378222833637756, 1.1, -2.7886458847702214], [2.819462541857788, 1.04, -2.764719003800812]], "hit": true, "signedSpan": 0.06715337475578537}, "back": {"limits": [0.8022898631667132, 0.8223959787768779], "faces": [["-Y"], ["+Y"]], "points": [[2.819462541857788, 1.0400000000000003, -2.764719003800812], [2.8378222833637756, 1.0999999999999999, -2.788645884770221]], "hit": true, "signedSpan": 0.0671533747557849}, "topMargin": 0.13864588477022133}}, {"i": 35, "degrees": 131.25, "upper": {"index": 35, "Q": [2.010981277349897, -0.36458333333333326, -1.8722402887815341], "direction": [-0.989018722650103, -1.9945833333333332, 1.1277597112184659], "out": {"limits": [0.2657196574054731, 0.2958011280551493], "faces": [["+Y"], ["-Y"]], "points": [[2.737198283849816, 1.1, -2.700332075899334], [2.7074471461724365, 1.04, -2.6664074052464284]], "hit": true, "signedSpan": 0.07507338724212789}, "back": {"limits": [0.7041988719448506, 0.7342803425945269], "faces": [["-Y"], ["+Y"]], "points": [[2.7074471461724365, 1.04, -2.6664074052464284], [2.737198283849816, 1.1, -2.700332075899334]], "hit": true, "signedSpan": 0.07507338724212803}, "topMargin": 0.05033207589933386}, "lower": {"index": 131, "Q": [2.0109812773498965, -1.3645833333333333, -1.8722402887815341], "direction": [-0.9890187226501035, -2.994583333333333, 1.1277597112184659], "out": {"limits": [0.17698622512870457, 0.19702240155836925], "faces": [["+Y"], ["-Y"]], "points": [[2.824957309696545, 1.1, -2.8004020658592057], [2.805141156077286, 1.04, -2.7778060733149648]], "hit": true, "signedSpan": 0.06710632476392568}, "back": {"limits": [0.8029775984416307, 0.8230137748712956], "faces": [["-Y"], ["+Y"]], "points": [[2.805141156077286, 1.0399999999999998, -2.7778060733149648], [2.8249573096965452, 1.1000000000000003, -2.800402065859206]], "hit": true, "signedSpan": 0.06710632476392615}, "topMargin": 0.15040206585920568}}, {"i": 36, "degrees": 135.0, "upper": {"index": 36, "Q": [1.9393398282201788, -0.375, -1.9393398282201786], "direction": [-1.0606601717798212, -2.005, 1.0606601717798214], "out": {"limits": [0.26433915211970066, 0.29426433915211964], "faces": [["+Y"], ["-Y"]], "points": [[2.719625989504586, 1.1, -2.719625989504586], [2.687885535486237, 1.04, -2.687885535486237]], "hit": true, "signedSpan": 0.0749327221084476}, "back": {"limits": [0.7057356608478803, 0.7356608478802993], "faces": [["-Y"], ["+Y"]], "points": [[2.687885535486237, 1.04, -2.687885535486237], [2.719625989504586, 1.1, -2.719625989504586]], "hit": true, "signedSpan": 0.0749327221084476}, "topMargin": 0.06962598950458598}, "lower": {"index": 132, "Q": [1.93933982822018, -1.375, -1.9393398282201775], "direction": [-1.06066017177982, -3.005, 1.0606601717798225], "out": {"limits": [0.17637271214642258, 0.1963394342762063], "faces": [["+Y"], ["-Y"]], "points": [[2.812928488837503, 1.1, -2.8129284888375023], [2.7917505819134463, 1.04, -2.791750581913446]], "hit": true, "signedSpan": 0.06705973071350638}, "back": {"limits": [0.8036605657237937, 0.8236272878535774], "faces": [["-Y"], ["+Y"]], "points": [[2.7917505819134463, 1.04, -2.791750581913446], [2.812928488837503, 1.1, -2.8129284888375023]], "hit": true, "signedSpan": 0.06705973071350628}, "topMargin": 0.16292848883750233}}, {"i": 37, "degrees": 138.75, "upper": {"index": 37, "Q": [1.8722402887815341, -0.38541666666666663, -2.0109812773498965], "direction": [-1.1277597112184659, -2.0154166666666664, 0.9890187226501035], "out": {"limits": [0.26297291709737436, 0.2927434360140583], "faces": [["+Y"], ["-Y"]], "points": [[2.7034297389559874, 1.1, -2.7399148614407833], [2.6698557471396844, 1.04, -2.710471260849174]], "hit": true, "signedSpan": 0.07479397397036364}, "back": {"limits": [0.7072565639859417, 0.7370270829026256], "faces": [["-Y"], ["+Y"]], "points": [[2.6698557471396844, 1.04, -2.710471260849174], [2.7034297389559874, 1.1, -2.7399148614407833]], "hit": true, "signedSpan": 0.07479397397036364}, "topMargin": 0.05342973895598735}, "lower": {"index": 133, "Q": [1.8722402887815328, -1.3854166666666667, -2.010981277349898], "direction": [-1.1277597112184672, -3.015416666666667, 0.9890187226501022], "out": {"limits": [0.1757634378886278, 0.19566118557413287], "faces": [["+Y"], ["-Y"]], "points": [[2.801781076043956, 1.1, -2.826166669170799], [2.779341197860253, 1.04, -2.8064874241712667]], "hit": true, "signedSpan": 0.06701358680634142}, "back": {"limits": [0.8043388144258671, 0.8242365621113721], "faces": [["-Y"], ["+Y"]], "points": [[2.779341197860253, 1.0400000000000003, -2.8064874241712667], [2.801781076043956, 1.0999999999999999, -2.8261666691707985]], "hit": true, "signedSpan": 0.06701358680634123}, "topMargin": 0.15178107604395608}}, {"i": 38, "degrees": 142.5, "upper": {"index": 38, "Q": [1.8099699895631474, -0.39583333333333337, -2.086857856486919], "direction": [-1.1900300104368526, -2.0258333333333334, 0.9131421435130811], "out": {"limits": [0.2616207322089674, 0.2912381735911147], "faces": [["+Y"], ["-Y"]], "points": [[2.6886634773188653, 1.1, -2.7611030838032415], [2.6534178332417557, 1.04, -2.7340581498941745]], "hit": true, "signedSpan": 0.07465710868066147}, "back": {"limits": [0.7087618264088853, 0.7383792677910326], "faces": [["-Y"], ["+Y"]], "points": [[2.6534178332417557, 1.04, -2.7340581498941745], [2.6886634773188653, 1.1, -2.761103083803242]], "hit": true, "signedSpan": 0.07465710868066147}, "topMargin": 0.038663477318865325}, "lower": {"index": 134, "Q": [1.8099699895631478, -1.3958333333333335, -2.0868578564869185], "direction": [-1.1900300104368522, -3.0258333333333334, 0.9131421435130815], "out": {"limits": [0.17515835857890383, 0.19498760671991183], "faces": [["+Y"], ["-Y"]], "points": [[2.7915562967122454, 1.1, -2.840055520993027], [2.7679588963400463, 1.04, -2.821948598841294]], "hit": true, "signedSpan": 0.0669678873351606}, "back": {"limits": [0.8050123932800882, 0.8248416414210962], "faces": [["-Y"], ["+Y"]], "points": [[2.7679588963400468, 1.04, -2.821948598841294], [2.791556296712245, 1.1, -2.840055520993027]], "hit": true, "signedSpan": 0.0669678873351604}, "topMargin": 0.14155629671224534}}, {"i": 39, "degrees": 146.25, "upper": {"index": 39, "Q": [1.7527955815461826, -0.40625, -2.1666446504705963], "direction": [-1.2472044184538174, -2.03625, 0.8333553495294037], "out": {"limits": [0.26028238182934305, 0.2806276139030213], "faces": [["+Y"], ["-X"]], "points": [[2.67537466333676, 1.1, -2.7830922847142623], [2.65, 1.0585720211899727, -2.766137476728245]], "hit": true, "signedSpan": 0.051454994719470036}, "back": {"limits": [0.7193723860969787, 0.739717618170657], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.058572021189973, -2.766137476728245], [2.67537466333676, 1.1, -2.783092284714262]], "hit": true, "signedSpan": 0.0514549947194699}, "topMargin": 0.025374663336759862}, "lower": {"index": 135, "Q": [1.7527955815461822, -1.40625, -2.1666446504705967], "direction": [-1.2472044184538178, -3.03625, 0.8333553495294033], "out": {"limits": [0.17455743104158084, 0.1943186496500617], "faces": [["+Y"], ["-Y"]], "points": [[2.7822912007309926, 1.1, -2.8545316310413886], [2.7576449215684637, 1.04, -2.8380635138007912]], "hit": true, "signedSpan": 0.0669226266819182}, "back": {"limits": [0.8056813503499383, 0.8254425689584192], "faces": [["-Y"], ["+Y"]], "points": [[2.7576449215684633, 1.04, -2.8380635138007912], [2.7822912007309926, 1.1, -2.8545316310413886]], "hit": true, "signedSpan": 0.0669226266819183}, "topMargin": 0.13229120073099254}}, {"i": 40, "degrees": 150.0, "upper": {"index": 40, "Q": [1.700961894323342, -0.41666666666666674, -2.25], "direction": [-1.299038105676658, -2.046666666666667, 0.75], "out": {"limits": [0.25895765472312693, 0.26943012562182544], "faces": [["+Y"], ["-X"]], "points": [[2.663604138757999, 1.1, -2.8057817589576546], [2.65, 1.078566342893997, -2.7979274057836307]], "hit": true, "signedSpan": 0.02657376736683957}, "back": {"limits": [0.7305698743781746, 0.741042345276873], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.0785663428939973, -2.797927405783631], [2.663604138757999, 1.1, -2.8057817589576546]], "hit": true, "signedSpan": 0.02657376736683929}, "topMargin": 0.013604138757999151}, "lower": {"index": 136, "Q": [1.7009618943233418, -1.4166666666666665, -2.2500000000000004], "direction": [-1.2990381056766582, -3.0466666666666664, 0.7499999999999996], "out": {"limits": [0.17396061269146604, 0.19365426695842447], "faces": [["+Y"], ["-Y"]], "points": [[2.774018535226927, 1.1, -2.8695295404814005], [2.7484357278941265, 1.04, -2.8547592997811817]], "hit": true, "signedSpan": 0.06687779931613783}, "back": {"limits": [0.8063457330415755, 0.826039387308534], "faces": [["-Y"], ["+Y"]], "points": [[2.7484357278941265, 1.04, -2.8547592997811817], [2.774018535226927, 1.1, -2.8695295404814005]], "hit": true, "signedSpan": 0.06687779931613792}, "topMargin": 0.12401853522692707}}, {"i": 41, "degrees": 153.75, "upper": {"index": 41, "Q": [1.6546908877009676, -0.42708333333333326, -2.336566964671498], "direction": [-1.3453091122990324, -2.057083333333333, 0.6634330353285018], "out": {"limits": [0.25764634393356284, 0.26016325675656526], "faces": [["+Y"], ["-X"]], "points": [[2.6533860257556476, 1.1, -2.8290689040028654], [2.65, 1.094822500580349, -2.8273991008890436]], "hit": true, "signedSpan": 0.0064078009564378265}, "back": {"limits": [0.7398367432434347, 0.7423536560664372], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.0948225005803487, -2.8273991008890436], [2.6533860257556476, 1.1, -2.8290689040028654]], "hit": true, "signedSpan": 0.006407800956437968}, "topMargin": 0.0033860257556476148}, "lower": {"index": 137, "Q": [1.6546908877009683, -1.4270833333333333, -2.3365669646714964], "direction": [-1.3453091122990317, -3.057083333333333, 0.6634330353285036], "out": {"limits": [0.17336786152378353, 0.19299441188496658], "faces": [["+Y"], ["-Y"]], "points": [[2.766766636112257, 1.1, -2.8849820334008647], [2.740362859068362, 1.04, -2.8719611315217173]], "hit": true, "signedSpan": 0.0668333997932929}, "back": {"limits": [0.8070055881150334, 0.8266321384762166], "faces": [["-Y"], ["+Y"]], "points": [[2.740362859068362, 1.0399999999999998, -2.8719611315217173], [2.7667666361122576, 1.1000000000000003, -2.8849820334008647]], "hit": true, "signedSpan": 0.06683339979329346}, "topMargin": 0.11676663611225713}}, {"i": 42, "degrees": 157.5, "upper": {"index": 42, "Q": [1.61418070123307, -0.4375, -2.425974851452365], "direction": [-1.38581929876693, -2.0675, 0.5740251485476349], "out": {"limits": [0.25634824667472783, 0.25255818006822534], "faces": [["+Y"], ["-X"]], "points": [[2.6447476525530966, 1.1, -2.8528496596226134], [2.65, 1.107835962708944, -2.8550252531694165]], "hit": false, "signedSpan": -0.009681047079724465}, "back": {"limits": [0.7474418199317746, 0.7436517533252721], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.107835962708944, -2.8550252531694165], [2.6447476525530966, 1.1, -2.8528496596226134]], "hit": false, "signedSpan": -0.009681047079724465}, "topMargin": -0.005252347446903394}, "lower": {"index": 138, "Q": [1.6141807012330704, -1.4375, -2.4259748514523642], "direction": [-1.3858192987669296, -3.0675, 0.5740251485476358], "out": {"limits": [0.17277913610431941, 0.19233903830480845], "faces": [["+Y"], ["-Y"]], "points": [[2.760559338762356, 1.1, -2.9008204307317857], [2.733452848810925, 1.04, -2.889592554965573]], "hit": true, "signedSpan": 0.06678942275322176}, "back": {"limits": [0.8076609616951915, 0.8272208638956806], "faces": [["-Y"], ["+Y"]], "points": [[2.7334528488109244, 1.04, -2.889592554965573], [2.760559338762356, 1.1, -2.9008204307317857]], "hit": true, "signedSpan": 0.06678942275322196}, "topMargin": 0.11055933876235613}}, {"i": 43, "degrees": 161.25, "upper": {"index": 43, "Q": [1.5796048057573415, -0.44791666666666663, -2.5178408020452574], "direction": [-1.4203951942426585, -2.0779166666666664, 0.4821591979547426], "out": {"limits": [0.2550631642269901, 0.24641029582377377], "faces": [["+Y"], ["-X"]], "points": [[2.6377095073036574, 1.1, -2.877018949308516], [2.65, 1.1179799394695167, -2.8811910093978184]], "hit": false, "signedSpan": -0.02217522309775224}, "back": {"limits": [0.7535897041762262, 0.7449368357730098], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1179799394695165, -2.8811910093978184], [2.637709507303657, 1.1, -2.877018949308516]], "hit": false, "signedSpan": -0.02217522309775224}, "topMargin": -0.012290492696342636}, "lower": {"index": 139, "Q": [1.5796048057573415, -1.4479166666666667, -2.517840802045257], "direction": [-1.4203951942426585, -3.077916666666667, 0.48215919795474305], "out": {"limits": [0.1721943955597671, 0.19168810071747658], "faces": [["+Y"], ["-Y"]], "points": [[2.7554159080713876, 1.1, -2.9169748883446007], [2.7277271429473937, 1.04, -2.9075758191005936]], "hit": true, "signedSpan": 0.06674586291857605}, "back": {"limits": [0.8083118992825234, 0.8278056044402328], "faces": [["-Y"], ["+Y"]], "points": [[2.7277271429473937, 1.0400000000000003, -2.9075758191005936], [2.755415908071387, 1.0999999999999999, -2.9169748883446007]], "hit": true, "signedSpan": 0.06674586291857547}, "topMargin": 0.10541590807138757}}, {"i": 44, "degrees": 165.0, "upper": {"index": 44, "Q": [1.5511112605663975, -0.45833333333333326, -2.6117714323462193], "direction": [-1.4488887394336025, -2.088333333333333, 0.38822856765378067], "out": {"limits": [0.25379090183559455, 0.2415644420956861], "faces": [["+Y"], ["-X"]], "points": [[2.6322852201597082, 1.1, -2.901471121696806], [2.65, 1.125532923423509, -2.906217782649107]], "hit": false, "signedSpan": -0.031436831798654134}, "back": {"limits": [0.7584355579043139, 0.7462090981644056], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1255329234235087, -2.906217782649107], [2.6322852201597087, 1.1, -2.901471121696806]], "hit": false, "signedSpan": -0.03143683179865378}, "topMargin": -0.017714779840291794}, "lower": {"index": 140, "Q": [1.5511112605663975, -1.4583333333333333, -2.611771432346219], "direction": [-1.4488887394336025, -3.088333333333333, 0.3882285676537811], "out": {"limits": [0.17161359956826763, 0.19104155423637342], "faces": [["+Y"], ["-Y"]], "points": [[2.7513509880518696, 1.1, -2.9333746980497017], [2.723202043303025, 1.04, -2.9258322110364605]], "hit": true, "signedSpan": 0.0667027150933037}, "back": {"limits": [0.8089584457636265, 0.8283864004317325], "faces": [["-Y"], ["+Y"]], "points": [[2.723202043303025, 1.0399999999999998, -2.9258322110364605], [2.75135098805187, 1.1000000000000003, -2.933374698049702]], "hit": true, "signedSpan": 0.06670271509330436}, "topMargin": 0.1013509880518696}}, {"i": 45, "degrees": 168.75, "upper": {"index": 45, "Q": [1.5288220793951544, -0.46875, -2.707364516975807], "direction": [-1.4711779206048456, -2.09875, 0.29263548302419284], "out": {"limits": [0.25253126861226916, 0.23790460358194102], "faces": [["+Y"], ["-X"]], "points": [[2.628481573355298, 1.1, -2.9261003902309364], [2.65, 1.1306977132324012, -2.9303806714171197]], "hit": false, "signedSpan": -0.03773212278675748}, "back": {"limits": [0.762095396418059, 0.7474687313877308], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1306977132324012, -2.9303806714171197], [2.628481573355298, 1.1, -2.9261003902309364]], "hit": false, "signedSpan": -0.03773212278675755}, "topMargin": -0.021518426644701827}, "lower": {"index": 141, "Q": [1.5288220793951546, -1.4687499999999998, -2.7073645169758054], "direction": [-1.4711779206048454, -3.09875, 0.2926354830241946], "out": {"limits": [0.17103670835014112, 0.19039935457845902], "faces": [["+Y"], ["-Y"]], "points": [[2.748374571062342, 1.1, -2.949948590237088], [2.719888673446758, 1.04, -2.944282392905438]], "hit": true, "signedSpan": 0.06665997416116172}, "back": {"limits": [0.809600645421541, 0.8289632916498587], "faces": [["-Y"], ["+Y"]], "points": [[2.719888673446758, 1.0400000000000003, -2.944282392905438], [2.7483745710623415, 1.0999999999999999, -2.949948590237088]], "hit": true, "signedSpan": 0.06665997416116115}, "topMargin": 0.09837457106234193}}, {"i": 46, "degrees": 172.5, "upper": {"index": 46, "Q": [1.5128327079392845, -0.47916666666666674, -2.804210711669922], "direction": [-1.4871672920607155, -2.109166666666667, 0.19578928833007803], "out": {"limits": [0.251284077439747, 0.23534675746870237], "faces": [["+Y"], ["-X"]], "points": [[2.626298539015956, 1.1, -2.950801269309392], [2.65, 1.1336144640389283, -2.953921625844411]], "hit": false, "signedSpan": -0.041248370517005715}, "back": {"limits": [0.7646532425312976, 0.7487159225602529], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1336144640389287, -2.953921625844411], [2.626298539015956, 1.1, -2.950801269309392]], "hit": false, "signedSpan": -0.041248370517006}, "topMargin": -0.02370146098404391}, "lower": {"index": 142, "Q": [1.5128327079392845, -1.4791666666666667, -2.8042107116699238], "direction": [-1.4871672920607155, -3.109166666666667, 0.19578928833007625], "out": {"limits": [0.17046368265880454, 0.18976145805414094], "faces": [["+Y"], ["-Y"]], "points": [[2.7464919866656086, 1.1, -2.966625036886109], [2.71779296628813, 1.04, -2.9628467391751023]], "hit": true, "signedSpan": 0.06661763508426219}, "back": {"limits": [0.8102385419458591, 0.8295363173411954], "faces": [["-Y"], ["+Y"]], "points": [[2.71779296628813, 1.0400000000000003, -2.9628467391751023], [2.7464919866656086, 1.0999999999999999, -2.966625036886109]], "hit": true, "signedSpan": 0.06661763508426181}, "topMargin": 0.09649198666560854}}, {"i": 47, "degrees": 176.25, "upper": {"index": 47, "Q": [1.503211615142095, -0.48958333333333326, -2.901895306154785], "direction": [-1.496788384857905, -2.119583333333333, 0.09810469384521481], "out": {"limits": [0.25004914487910357, 0.23383398985503667], "faces": [["+Y"], ["-X"]], "points": [[2.6257293443013063, 1.1, -2.975469005195378], [2.65, 1.1343693723364285, -2.9770597880146665]], "hit": false, "signedSpan": -0.04210521431868893}, "back": {"limits": [0.7661660101449633, 0.7499508551208965], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1343693723364283, -2.9770597880146665], [2.6257293443013063, 1.1, -2.975469005195378]], "hit": false, "signedSpan": -0.04210521431868865}, "topMargin": -0.02427065569869369}, "lower": {"index": 143, "Q": [1.503211615142095, -1.4895833333333337, -2.9018953061547843], "direction": [-1.496788384857905, -3.119583333333334, 0.0981046938452157], "out": {"limits": [0.16989448377187116, 0.18912782155736602], "faces": [["+Y"], ["-Y"]], "points": [[2.7457039100388334, 1.1, -2.9833325536835695], [2.716915673439456, 1.04, -2.981445672968502]], "hit": true, "signedSpan": 0.0665756929016486}, "back": {"limits": [0.8108721784426339, 0.8301055162281287], "faces": [["-Y"], ["+Y"]], "points": [[2.716915673439456, 1.0400000000000003, -2.981445672968502], [2.7457039100388334, 1.0999999999999999, -2.9833325536835695]], "hit": true, "signedSpan": 0.0665756929016482}, "topMargin": 0.09570391003883338}}, {"i": 48, "degrees": 180.0, "upper": {"index": 48, "Q": [1.5, -0.5, -3.0], "direction": [-1.5, -2.13, 0.0], "out": {"limits": [0.24882629107981213, 0.2333333333333334], "faces": [["+Y"], ["-X"]], "points": [[2.626760563380282, 1.1, -3.0], [2.65, 1.1329999999999998, -3.0]], "hit": false, "signedSpan": -0.040361756829973054}, "back": {"limits": [0.7666666666666666, 0.7511737089201879], "faces": [["-X"], ["+Y"]], "points": [[2.65, 1.1329999999999998, -3.0], [2.626760563380282, 1.1, -3.0]], "hit": false, "signedSpan": -0.040361756829973054}, "topMargin": -0.023239436619718057}, "lower": {"index": 144, "Q": [1.5, -1.4999999999999998, -2.9999999999999996], "direction": [-1.5, -3.13, 4.440892098500626e-16], "out": {"limits": [0.16932907348242807, 0.1884984025559105], "faces": [["+Y"], ["-Y"]], "points": [[2.746006389776358, 1.1, -3.0], [2.7172523961661343, 1.04, -3.0]], "hit": true, "signedSpan": 0.0665341427279016}, "back": {"limits": [0.8115015974440895, 0.8306709265175718], "faces": [["-Y"], ["+Y"]], "points": [[2.717252396166134, 1.0400000000000003, -3.0], [2.746006389776358, 1.0999999999999999, -3.0]], "hit": true, "signedSpan": 0.06653414272790131}, "topMargin": 0.09600638977635778}}], views=[{"plan": [[[400.0, 663.0], [701.5, 663.0]], [[400.0, 663.0], [701.5, 663.0]]], "elevation": [[[400.0, 1003.42], [649.0, 1274.0]], [[400.0, 1003.42], [649.0, 1440.0]]], "oblique": [[[228.0, 2524.686], [340.553, 2633.94]], [[228.0, 2524.686], [340.553, 2714.5]]]}, {"plan": [[[400.0, 663.0], [700.854, 643.281]], [[400.0, 663.0], [700.854, 643.281]]], "elevation": [[[400.0, 1003.42], [648.467, 1275.729]], [[400.0, 1003.42], [648.467, 1441.729]]], "oblique": [[[228.0, 2524.686], [336.19, 2632.249]], [[228.0, 2524.686], [336.19, 2712.81]]]}, {"plan": [[[400.0, 663.0], [698.921, 623.646]], [[400.0, 663.0], [698.921, 623.646]]], "elevation": [[[400.0, 1003.42], [646.87, 1277.458]], [[400.0, 1003.42], [646.87, 1443.458]]], "oblique": [[[228.0, 2524.686], [331.363, 2630.665]], [[228.0, 2524.686], [331.363, 2711.225]]]}, {"plan": [[[400.0, 663.0], [695.707, 604.18]], [[400.0, 663.0], [695.707, 604.18]]], "elevation": [[[400.0, 1003.42], [644.216, 1279.188]], [[400.0, 1003.42], [644.216, 1445.188]]], "oblique": [[[228.0, 2524.686], [326.094, 2629.196]], [[228.0, 2524.686], [326.094, 2709.756]]]}, {"plan": [[[400.0, 663.0], [691.227, 584.966]], [[400.0, 663.0], [691.227, 584.966]]], "elevation": [[[400.0, 1003.42], [640.516, 1280.917]], [[400.0, 1003.42], [640.516, 1446.917]]], "oblique": [[[228.0, 2524.686], [320.405, 2627.852]], [[228.0, 2524.686], [320.405, 2708.413]]]}, {"plan": [[[400.0, 663.0], [685.499, 566.086]], [[400.0, 663.0], [685.499, 566.086]]], "elevation": [[[400.0, 1003.42], [635.786, 1282.646]], [[400.0, 1003.42], [635.786, 1448.646]]], "oblique": [[[228.0, 2524.686], [314.32, 2626.643]], [[228.0, 2524.686], [314.32, 2707.204]]]}, {"plan": [[[400.0, 663.0], [678.55, 547.621]], [[400.0, 663.0], [678.55, 547.621]]], "elevation": [[[400.0, 1003.42], [630.046, 1284.375]], [[400.0, 1003.42], [630.046, 1450.375]]], "oblique": [[[228.0, 2524.686], [307.865, 2625.579]], [[228.0, 2524.686], [307.865, 2706.139]]]}, {"plan": [[[400.0, 663.0], [670.407, 529.65]], [[400.0, 663.0], [670.407, 529.65]]], "elevation": [[[400.0, 1003.42], [623.321, 1286.104]], [[400.0, 1003.42], [623.321, 1452.104]]], "oblique": [[[228.0, 2524.686], [301.069, 2624.665]], [[228.0, 2524.686], [301.069, 2705.226]]]}, {"plan": [[[400.0, 663.0], [661.107, 512.25]], [[400.0, 663.0], [661.107, 512.25]]], "elevation": [[[400.0, 1003.42], [615.64, 1287.833]], [[400.0, 1003.42], [615.64, 1453.833]]], "oblique": [[[228.0, 2524.686], [293.959, 2623.912]], [[228.0, 2524.686], [293.959, 2704.472]]]}, {"plan": [[[400.0, 663.0], [650.688, 495.496]], [[400.0, 663.0], [650.688, 495.496]]], "elevation": [[[400.0, 1003.42], [607.036, 1289.562]], [[400.0, 1003.42], [607.036, 1455.562]]], "oblique": [[[228.0, 2524.686], [286.567, 2623.324]], [[228.0, 2524.686], [286.567, 2703.884]]]}, {"plan": [[[400.0, 663.0], [639.196, 479.458]], [[400.0, 663.0], [639.196, 479.458]]], "elevation": [[[400.0, 1003.42], [597.545, 1291.292]], [[400.0, 1003.42], [597.545, 1457.292]]], "oblique": [[[228.0, 2524.686], [278.924, 2622.909]], [[228.0, 2524.686], [278.924, 2703.469]]]}, {"plan": [[[400.0, 663.0], [626.68, 464.207]], [[400.0, 663.0], [626.68, 464.207]]], "elevation": [[[400.0, 1003.42], [587.208, 1293.021]], [[400.0, 1003.42], [587.208, 1459.021]]], "oblique": [[[228.0, 2524.686], [271.064, 2622.671]], [[228.0, 2524.686], [271.064, 2703.231]]]}, {"plan": [[[400.0, 663.0], [613.193, 449.807]], [[400.0, 663.0], [613.193, 449.807]]], "elevation": [[[400.0, 1003.42], [576.07, 1294.75]], [[400.0, 1003.42], [576.07, 1460.75]]], "oblique": [[[228.0, 2524.686], [263.018, 2622.615]], [[228.0, 2524.686], [263.018, 2703.176]]]}, {"plan": [[[400.0, 663.0], [598.793, 436.32]], [[400.0, 663.0], [598.793, 436.32]]], "elevation": [[[400.0, 1003.42], [564.177, 1296.479]], [[400.0, 1003.42], [564.177, 1462.479]]], "oblique": [[[228.0, 2524.686], [254.823, 2622.746]], [[228.0, 2524.686], [254.823, 2703.307]]]}, {"plan": [[[400.0, 663.0], [583.542, 423.804]], [[400.0, 663.0], [583.542, 423.804]]], "elevation": [[[400.0, 1003.42], [551.582, 1298.208]], [[400.0, 1003.42], [551.582, 1464.208]]], "oblique": [[[228.0, 2524.686], [246.513, 2623.066]], [[228.0, 2524.686], [246.513, 2703.626]]]}, {"plan": [[[400.0, 663.0], [567.504, 412.312]], [[400.0, 663.0], [567.504, 412.312]]], "elevation": [[[400.0, 1003.42], [538.337, 1299.938]], [[400.0, 1003.42], [538.337, 1465.938]]], "oblique": [[[228.0, 2524.686], [238.124, 2623.577]], [[228.0, 2524.686], [238.124, 2704.137]]]}, {"plan": [[[400.0, 663.0], [550.75, 401.893]], [[400.0, 663.0], [550.75, 401.893]]], "elevation": [[[400.0, 1003.42], [524.5, 1301.667]], [[400.0, 1003.42], [524.5, 1467.667]]], "oblique": [[[228.0, 2524.686], [229.691, 2624.281]], [[228.0, 2524.686], [229.691, 2704.841]]]}, {"plan": [[[400.0, 663.0], [533.35, 392.593]], [[400.0, 663.0], [533.35, 392.593]]], "elevation": [[[400.0, 1003.42], [510.13, 1303.396]], [[400.0, 1003.42], [510.13, 1469.396]]], "oblique": [[[228.0, 2524.686], [221.251, 2625.178]], [[228.0, 2524.686], [221.251, 2705.738]]]}, {"plan": [[[400.0, 663.0], [515.379, 384.45]], [[400.0, 663.0], [515.379, 384.45]]], "elevation": [[[400.0, 1003.42], [495.288, 1305.125]], [[400.0, 1003.42], [495.288, 1471.125]]], "oblique": [[[228.0, 2524.686], [212.84, 2626.268]], [[228.0, 2524.686], [212.84, 2706.828]]]}, {"plan": [[[400.0, 663.0], [496.914, 377.501]], [[400.0, 663.0], [496.914, 377.501]]], "elevation": [[[400.0, 1003.42], [480.038, 1306.854]], [[400.0, 1003.42], [480.038, 1472.854]]], "oblique": [[[228.0, 2524.686], [204.494, 2627.55]], [[228.0, 2524.686], [204.494, 2708.111]]]}, {"plan": [[[400.0, 663.0], [478.034, 371.773]], [[400.0, 663.0], [478.034, 371.773]]], "elevation": [[[400.0, 1003.42], [464.446, 1308.583]], [[400.0, 1003.42], [464.446, 1474.583]]], "oblique": [[[228.0, 2524.686], [196.249, 2629.022]], [[228.0, 2524.686], [196.249, 2709.583]]]}, {"plan": [[[400.0, 663.0], [458.82, 367.293]], [[400.0, 663.0], [458.82, 367.293]]], "elevation": [[[400.0, 1003.42], [448.577, 1310.312]], [[400.0, 1003.42], [448.577, 1476.312]]], "oblique": [[[228.0, 2524.686], [188.139, 2630.682]], [[228.0, 2524.686], [188.139, 2711.243]]]}, {"plan": [[[400.0, 663.0], [439.354, 364.079]], [[400.0, 663.0], [439.354, 364.079]]], "elevation": [[[400.0, 1003.42], [432.501, 1312.042]], [[400.0, 1003.42], [432.501, 1478.042]]], "oblique": [[[228.0, 2524.686], [180.201, 2632.526]], [[228.0, 2524.686], [180.201, 2713.086]]]}, {"plan": [[[400.0, 663.0], [419.719, 362.146]], [[400.0, 663.0], [419.719, 362.146]]], "elevation": [[[400.0, 1003.42], [416.285, 1313.771]], [[400.0, 1003.42], [416.285, 1479.771]]], "oblique": [[[228.0, 2524.686], [172.466, 2634.549]], [[228.0, 2524.686], [172.466, 2715.109]]]}, {"plan": [[[400.0, 663.0], [400.0, 361.5]], [[400.0, 663.0], [400.0, 361.5]]], "elevation": [[[400.0, 1003.42], [400.0, 1315.5]], [[400.0, 1003.42], [400.0, 1481.5]]], "oblique": [[[228.0, 2524.686], [164.97, 2636.746]], [[228.0, 2524.686], [164.97, 2717.307]]]}, {"plan": [[[400.0, 663.0], [380.281, 362.146]], [[400.0, 663.0], [380.281, 362.146]]], "elevation": [[[400.0, 1003.42], [383.715, 1317.229]], [[400.0, 1003.42], [383.715, 1483.229]]], "oblique": [[[228.0, 2524.686], [157.744, 2639.113]], [[228.0, 2524.686], [157.744, 2719.673]]]}, {"plan": [[[400.0, 663.0], [360.646, 364.079]], [[400.0, 663.0], [360.646, 364.079]]], "elevation": [[[400.0, 1003.42], [367.499, 1318.958]], [[400.0, 1003.42], [367.499, 1484.958]]], "oblique": [[[228.0, 2524.686], [150.818, 2641.641]], [[228.0, 2524.686], [150.818, 2722.202]]]}, {"plan": [[[400.0, 663.0], [341.18, 367.293]], [[400.0, 663.0], [341.18, 367.293]]], "elevation": [[[400.0, 1003.42], [351.423, 1320.688]], [[400.0, 1003.42], [351.423, 1486.688]]], "oblique": [[[228.0, 2524.686], [144.223, 2644.325]], [[228.0, 2524.686], [144.223, 2724.885]]]}, {"plan": [[[400.0, 663.0], [321.966, 371.773]], [[400.0, 663.0], [321.966, 371.773]]], "elevation": [[[400.0, 1003.42], [335.554, 1322.417]], [[400.0, 1003.42], [335.554, 1488.417]]], "oblique": [[[228.0, 2524.686], [137.987, 2647.155]], [[228.0, 2524.686], [137.987, 2727.716]]]}, {"plan": [[[400.0, 663.0], [303.086, 377.501]], [[400.0, 663.0], [303.086, 377.501]]], "elevation": [[[400.0, 1003.42], [319.962, 1324.146]], [[400.0, 1003.42], [319.962, 1490.146]]], "oblique": [[[228.0, 2524.686], [132.136, 2650.124]], [[228.0, 2524.686], [132.136, 2730.685]]]}, {"plan": [[[400.0, 663.0], [284.621, 384.45]], [[400.0, 663.0], [284.621, 384.45]]], "elevation": [[[400.0, 1003.42], [304.712, 1325.875]], [[400.0, 1003.42], [304.712, 1491.875]]], "oblique": [[[228.0, 2524.686], [126.696, 2653.222]], [[228.0, 2524.686], [126.696, 2733.783]]]}, {"plan": [[[400.0, 663.0], [266.65, 392.593]], [[400.0, 663.0], [266.65, 392.593]]], "elevation": [[[400.0, 1003.42], [289.87, 1327.604]], [[400.0, 1003.42], [289.87, 1493.604]]], "oblique": [[[228.0, 2524.686], [121.689, 2656.44]], [[228.0, 2524.686], [121.689, 2737.001]]]}, {"plan": [[[400.0, 663.0], [249.25, 401.893]], [[400.0, 663.0], [249.25, 401.893]]], "elevation": [[[400.0, 1003.42], [275.5, 1329.333]], [[400.0, 1003.42], [275.5, 1495.333]]], "oblique": [[[228.0, 2524.686], [117.138, 2659.768]], [[228.0, 2524.686], [117.138, 2740.328]]]}, {"plan": [[[400.0, 663.0], [232.496, 412.312]], [[400.0, 663.0], [232.496, 412.312]]], "elevation": [[[400.0, 1003.42], [261.663, 1331.062]], [[400.0, 1003.42], [261.663, 1497.062]]], "oblique": [[[228.0, 2524.686], [113.061, 2663.194]], [[228.0, 2524.686], [113.061, 2743.755]]]}, {"plan": [[[400.0, 663.0], [216.458, 423.804]], [[400.0, 663.0], [216.458, 423.804]]], "elevation": [[[400.0, 1003.42], [248.418, 1332.792]], [[400.0, 1003.42], [248.418, 1498.792]]], "oblique": [[[228.0, 2524.686], [109.477, 2666.708]], [[228.0, 2524.686], [109.477, 2747.269]]]}, {"plan": [[[400.0, 663.0], [201.207, 436.32]], [[400.0, 663.0], [201.207, 436.32]]], "elevation": [[[400.0, 1003.42], [235.823, 1334.521]], [[400.0, 1003.42], [235.823, 1500.521]]], "oblique": [[[228.0, 2524.686], [106.4, 2670.299]], [[228.0, 2524.686], [106.4, 2750.859]]]}, {"plan": [[[400.0, 663.0], [186.807, 449.807]], [[400.0, 663.0], [186.807, 449.807]]], "elevation": [[[400.0, 1003.42], [223.93, 1336.25]], [[400.0, 1003.42], [223.93, 1502.25]]], "oblique": [[[228.0, 2524.686], [103.844, 2673.954]], [[228.0, 2524.686], [103.844, 2754.514]]]}, {"plan": [[[400.0, 663.0], [173.32, 464.207]], [[400.0, 663.0], [173.32, 464.207]]], "elevation": [[[400.0, 1003.42], [212.792, 1337.979]], [[400.0, 1003.42], [212.792, 1503.979]]], "oblique": [[[228.0, 2524.686], [101.82, 2677.661]], [[228.0, 2524.686], [101.82, 2758.222]]]}, {"plan": [[[400.0, 663.0], [160.804, 479.458]], [[400.0, 663.0], [160.804, 479.458]]], "elevation": [[[400.0, 1003.42], [202.455, 1339.708]], [[400.0, 1003.42], [202.455, 1505.708]]], "oblique": [[[228.0, 2524.686], [100.335, 2681.409]], [[228.0, 2524.686], [100.335, 2761.969]]]}, {"plan": [[[400.0, 663.0], [149.312, 495.496]], [[400.0, 663.0], [149.312, 495.496]]], "elevation": [[[400.0, 1003.42], [192.964, 1341.438]], [[400.0, 1003.42], [192.964, 1507.438]]], "oblique": [[[228.0, 2524.686], [99.398, 2685.184]], [[228.0, 2524.686], [99.398, 2765.745]]]}, {"plan": [[[400.0, 663.0], [138.893, 512.25]], [[400.0, 663.0], [138.893, 512.25]]], "elevation": [[[400.0, 1003.42], [184.36, 1343.167]], [[400.0, 1003.42], [184.36, 1509.167]]], "oblique": [[[228.0, 2524.686], [99.011, 2688.975]], [[228.0, 2524.686], [99.011, 2769.535]]]}, {"plan": [[[400.0, 663.0], [129.593, 529.65]], [[400.0, 663.0], [129.593, 529.65]]], "elevation": [[[400.0, 1003.42], [176.679, 1344.896]], [[400.0, 1003.42], [176.679, 1510.896]]], "oblique": [[[228.0, 2524.686], [99.177, 2692.768]], [[228.0, 2524.686], [99.177, 2773.329]]]}, {"plan": [[[400.0, 663.0], [121.45, 547.621]], [[400.0, 663.0], [121.45, 547.621]]], "elevation": [[[400.0, 1003.42], [169.954, 1346.625]], [[400.0, 1003.42], [169.954, 1512.625]]], "oblique": [[[228.0, 2524.686], [99.894, 2696.551]], [[228.0, 2524.686], [99.894, 2777.112]]]}, {"plan": [[[400.0, 663.0], [114.501, 566.086]], [[400.0, 663.0], [114.501, 566.086]]], "elevation": [[[400.0, 1003.42], [164.214, 1348.354]], [[400.0, 1003.42], [164.214, 1514.354]]], "oblique": [[[228.0, 2524.686], [101.16, 2700.311]], [[228.0, 2524.686], [101.16, 2780.872]]]}, {"plan": [[[400.0, 663.0], [108.773, 584.966]], [[400.0, 663.0], [108.773, 584.966]]], "elevation": [[[400.0, 1003.42], [159.484, 1350.083]], [[400.0, 1003.42], [159.484, 1516.083]]], "oblique": [[[228.0, 2524.686], [102.969, 2704.036]], [[228.0, 2524.686], [102.969, 2784.597]]]}, {"plan": [[[400.0, 663.0], [104.293, 604.18]], [[400.0, 663.0], [104.293, 604.18]]], "elevation": [[[400.0, 1003.42], [155.784, 1351.812]], [[400.0, 1003.42], [155.784, 1517.812]]], "oblique": [[[228.0, 2524.686], [105.313, 2707.714]], [[228.0, 2524.686], [105.313, 2788.274]]]}, {"plan": [[[400.0, 663.0], [101.079, 623.646]], [[400.0, 663.0], [101.079, 623.646]]], "elevation": [[[400.0, 1003.42], [153.13, 1353.542]], [[400.0, 1003.42], [153.13, 1519.542]]], "oblique": [[[228.0, 2524.686], [108.183, 2711.332]], [[228.0, 2524.686], [108.183, 2791.892]]]}, {"plan": [[[400.0, 663.0], [99.146, 643.281]], [[400.0, 663.0], [99.146, 643.281]]], "elevation": [[[400.0, 1003.42], [151.533, 1355.271]], [[400.0, 1003.42], [151.533, 1521.271]]], "oblique": [[[228.0, 2524.686], [111.565, 2714.878]], [[228.0, 2524.686], [111.565, 2795.438]]]}, {"plan": [[[400.0, 663.0], [98.5, 663.0]], [[400.0, 663.0], [98.5, 663.0]]], "elevation": [[[400.0, 1003.42], [151.0, 1357.0]], [[400.0, 1003.42], [151.0, 1523.0]]], "oblique": [[[228.0, 2524.686], [115.447, 2718.341]], [[228.0, 2524.686], [115.447, 2798.901]]]}], S=[3.0, 1.63, -3.0], el=id=>document.getElementById(id)
+const pick=el('pick'),slider=el('slider'),back=el('back'),fmt=n=>n.toFixed(6)
+const point=q=>q.map(n=>n.toFixed(4)).join('  ')
+rows.forEach(r=>pick.add(new Option(r.i+' / '+r.lower.index,r.i)))
+for(const i of [10, 11, 13, 14, 32, 33, 41, 42]){
+ const btn=document.createElement('button')
+ btn.textContent=i+' / '+(i+96)+'  '+(rows[i].upper.out.hit?'HIT':'MISS')
+ btn.dataset.i=i;btn.onclick=()=>select(i);el('grid').appendChild(btn)
+}
+function describe(a){
+ const cut=back.checked?a.back:a.out, faces=cut.faces.map(f=>f.join(' & ')), text=cut.hit?'HIT':'MISS'
+ const interval=cut.hit?faces[0]+' '+fmt(cut.limits[0])+' → '+faces[1]+' '+fmt(cut.limits[1]):'No interval · '+a.out.faces[1].join(' & ')+' limit before top from S'
+ return '<section><b style="color:'+(cut.hit?'#007363':'#b54123')+'">Placed '+a.index+'  ·  '+text+'</b><code>Q  '+point(a.Q)+'</code>'+interval+'<code>Top margin '+fmt(a.topMargin)+'</code>'+(cut.hit?'<code>In  '+point(cut.points[0])+'<br>Out '+point(cut.points[1])+'</code>':'')+'</section>'
+}
+function select(i){
+ const r=rows[i];pick.value=slider.value=i
+ el('prev').disabled=i===0;el('next').disabled=i===48
+ document.querySelectorAll('#grid button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))
+ el('read').innerHTML='<p><b>'+r.degrees+'° · '+(back.checked?'Q → S':'S → Q')+'</b></p>'+describe(r.upper)+describe(r.lower)
+ document.querySelectorAll('.pair').forEach(g=>g.classList.toggle('chosen',+g.dataset.index===i))
+ document.querySelectorAll('.overlay').forEach(g=>g.remove())
+ const drawing=document.querySelector('svg')
+ for(const name of ['plan','elevation','oblique']){
+  for(const [idx,c] of [[0,'#152f45'],[1,'#3159bc']]){
+   if(name==='plan'&&idx===1)continue
+   const [a,b]=views[i][name][idx]
+   const line=document.createElementNS(drawing.namespaceURI,'line')
+   for(const [key,value] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:c,'stroke-width':3,'pointer-events':'none',class:'overlay'}))line.setAttribute(key,value)
+   drawing.appendChild(line)
+  }
+ }
+}
+document.querySelectorAll('.pair').forEach(g=>g.onclick=()=>select(+g.dataset.index))
+el('prev').onclick=()=>select(+pick.value-1);el('next').onclick=()=>select(+pick.value+1)
+el('home').onclick=()=>{back.checked=false;select(0)}
+slider.oninput=()=>select(+slider.value);pick.onchange=back.onchange=()=>select(+pick.value);select(0)
+</script></html>
