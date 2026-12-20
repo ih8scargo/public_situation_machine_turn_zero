@@ -824,3 +824,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Two Tuple Ships, room calibration and RE-Membering](bill-xxii-janusite-atlas/remembering-xxv.md)
 
 [XXV · Ordinary Chair and whole transverse Wall sweep](bill-xxii-janusite-atlas/chair-xxv.md)
+
+[XXV · Reciprocal Cloth, provisional Turning Cups and mobile NEAR](bill-xxii-janusite-atlas/mobile-xxv.md)
