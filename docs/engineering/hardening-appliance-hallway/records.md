@@ -814,3 +814,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · THERE–HERE and B’s elected FOUR](bill-xxii-janusite-atlas/engage-xxv.md)
 
 [XXV · Leading and trailing Toes, SIX and next purchase](bill-xxii-janusite-atlas/toes-xxv.md)
+
+[XXV · Wall and LiveView](bill-xxii-janusite-atlas/wall-xxv.md)

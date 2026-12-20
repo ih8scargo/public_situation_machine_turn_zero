@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="900" viewBox="0 0 1080 900">
+<title>Bill XXV • ZERO, Wall and paired preview</title><rect width="1080" height="900" fill="#faf9f4"/>
+<text x="40" y="42" font-family="DejaVu Sans" font-size="16" fill="#007673">JANUSITE    /    BILL GREEN XXV                                      20 DEC 2026    •    fe2348ca    /    PRETEND</text>
+<text x="40" y="91" font-family="DejaVu Sans" font-size="36" fill="#102f42">One Wall   /   signed returns</text>
+<polyline points="40.000,115.000 1040.000,115.000" fill="none" stroke="#102f42" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="40.000,485.000 1040.000,485.000" fill="none" stroke="#102f42" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="40.000,824.000 1040.000,824.000" fill="none" stroke="#102f42" stroke-width="1" stroke-dasharray="none"/>
+<text x="40" y="147" font-family="DejaVu Sans" font-size="20" fill="#102f42">01    A plan    +X →   +Z ↑</text>
+<polyline points="348.000,315.000 347.321,301.180 345.291,287.492 341.929,274.070 337.267,261.042 331.351,248.533 324.237,236.665 315.994,225.551 306.702,215.298 296.449,206.006 285.335,197.763 273.467,190.649 260.958,184.733 247.930,180.071 234.508,176.709 220.820,174.679 207.000,174.000 193.180,174.679 179.492,176.709 166.070,180.071 153.042,184.733 140.533,190.649 128.665,197.763 117.551,206.006 107.298,215.298 98.006,225.551 89.763,236.665 82.649,248.533 76.733,261.042 72.071,274.070 68.709,287.492 66.679,301.180 66.000,315.000 66.679,328.820 68.709,342.508 72.071,355.930 76.733,368.958 82.649,381.467 89.763,393.335 98.006,404.449 107.298,414.702 117.551,423.994 128.665,432.237 140.533,439.351 153.042,445.267 166.070,449.929 179.492,453.291 193.180,455.321 207.000,456.000 220.820,455.321 234.508,453.291 247.930,449.929 260.958,445.267 273.467,439.351 285.335,432.237 296.449,423.994 306.702,414.702 315.994,404.449 324.237,393.335 331.351,381.467 337.267,368.958 341.929,355.930 345.291,342.508 347.321,328.820 348.000,315.000" fill="none" stroke="#697b87" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="163.760,291.500 161.685,281.068 155.776,272.224 146.932,266.315 136.500,264.240 126.068,266.315 117.224,272.224 111.315,281.068 109.240,291.500 111.315,301.932 117.224,310.776 126.068,316.685 136.500,318.760 146.932,316.685 155.776,310.776 161.685,301.932 163.760,291.500" fill="none" stroke="#007673" stroke-width="2" stroke-dasharray="none"/>
+<polyline points="157.650,291.500 156.040,283.406 151.455,276.545 144.594,271.960 136.500,270.350 128.406,271.960 121.545,276.545 116.960,283.406 115.350,291.500 116.960,299.594 121.545,306.455 128.406,311.040 136.500,312.650 144.594,311.040 151.455,306.455 156.040,299.594 157.650,291.500" fill="none" stroke="#007673" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="136.500" cy="291.500" r="5" fill="#007673"/>
+<text x="169.5" y="284.5" font-family="DejaVu Sans" font-size="14" fill="#007673">ZERO</text>
+<circle cx="136.500" cy="338.500" r="5" fill="#102f42"/>
+<text x="146.5" y="331.5" font-family="DejaVu Sans" font-size="14" fill="#102f42">axle</text>
+<circle cx="207.000" cy="315.000" r="5" fill="#697b87"/>
+<text x="217.0" y="308.0" font-family="DejaVu Sans" font-size="14" fill="#697b87">SIX</text>
+<circle cx="136.500" cy="347.607" r="5" fill="#bb461c"/>
+<text x="146.5" y="367.60729100992455" font-family="DejaVu Sans" font-size="14" fill="#bb461c">Toe</text>
+<circle cx="253.923" cy="242.427" r="5" fill="#bb461c"/>
+<text x="263.92298185836887" y="235.42665120678907" font-family="DejaVu Sans" font-size="14" fill="#bb461c">H</text>
+<text x="388" y="147" font-family="DejaVu Sans" font-size="20" fill="#102f42">02    Card SIX    /    display units</text>
+<text x="404" y="194" font-family="DejaVu Sans" font-size="18" fill="#007673">A    HERE</text>
+<polyline points="417.013,241.388 662.987,368.612" fill="none" stroke="#697b87" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="417.013" cy="241.388" r="5" fill="#697b87"/>
+<polyline points="405.019,251.876 674.981,358.124" fill="none" stroke="#bb461c" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="405.019" cy="251.876" r="5" fill="#bb461c"/>
+<text x="404" y="401" font-family="DejaVu Sans" font-size="18" fill="#102f42">25°  →  40°  →  25°</text>
+<text x="404" y="435" font-family="DejaVu Sans" font-size="15" fill="#697b87">●  first path point</text>
+<text x="734" y="194" font-family="DejaVu Sans" font-size="18" fill="#007673">B    ACROSS</text>
+<polyline points="992.987,263.274 747.013,346.726" fill="none" stroke="#697b87" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="992.987" cy="263.274" r="5" fill="#697b87"/>
+<polyline points="1004.981,252.785 735.019,357.215" fill="none" stroke="#bb461c" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1004.981" cy="252.785" r="5" fill="#bb461c"/>
+<text x="734" y="401" font-family="DejaVu Sans" font-size="18" fill="#102f42">25°  →  40°  →  25°</text>
+<text x="734" y="435" font-family="DejaVu Sans" font-size="15" fill="#697b87">●  first path point</text>
+<text x="40" y="516" font-family="DejaVu Sans" font-size="20" fill="#102f42">03    Paired edges    /    A (+Z up, +Y right)     •     B (+Y up, −Z right)</text>
+<text x="67" y="558" font-family="DejaVu Sans" font-size="16" fill="#102f42">L +0°    R +0°</text>
+<polyline points="75.000,602.860 75.000,724.405 199.000,724.405 199.000,602.860 75.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="75.000,602.860 75.000,724.405 199.000,724.405 199.000,602.860 75.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="75.000,602.860 199.000,602.860" fill="none" stroke="#007673" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="75.000,724.405 199.000,724.405" fill="none" stroke="#bb461c" stroke-width="4" stroke-dasharray="none"/>
+<text x="65" y="789" font-family="DejaVu Sans" font-size="15" fill="#102f42">grip X   3.0 / 3.0</text>
+<text x="267" y="558" font-family="DejaVu Sans" font-size="16" fill="#102f42">L +9°    R +9°</text>
+<polyline points="275.000,602.860 275.000,724.405 399.000,724.405 399.000,602.860 275.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="265.840,610.754 284.854,730.802 407.327,711.404 388.314,591.356 265.840,610.754" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="265.840,610.754 388.314,591.356" fill="none" stroke="#007673" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="284.854,730.802 407.327,711.404" fill="none" stroke="#bb461c" stroke-width="4" stroke-dasharray="none"/>
+<text x="265" y="789" font-family="DejaVu Sans" font-size="15" fill="#102f42">grip X   3.4 / 3.4</text>
+<text x="467" y="558" font-family="DejaVu Sans" font-size="16" fill="#102f42">L +9°    R -9°</text>
+<polyline points="475.000,602.860 475.000,724.405 599.000,724.405 599.000,602.860 475.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="465.840,610.754 466.268,716.545 588.741,735.943 588.314,591.356 465.840,610.754" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="465.840,610.754 588.314,591.356" fill="none" stroke="#007673" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="466.268,716.545 588.741,735.943" fill="none" stroke="#bb461c" stroke-width="4" stroke-dasharray="none"/>
+<text x="465" y="789" font-family="DejaVu Sans" font-size="15" fill="#102f42">grip X   3.4 / 2.6</text>
+<text x="667" y="558" font-family="DejaVu Sans" font-size="16" fill="#102f42">L +0°    R +9°</text>
+<polyline points="675.000,602.860 675.000,724.405 799.000,724.405 799.000,602.860 675.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="675.000,602.860 684.854,730.802 807.327,711.404 799.000,602.860 675.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="675.000,602.860 799.000,602.860" fill="none" stroke="#007673" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="684.854,730.802 807.327,711.404" fill="none" stroke="#bb461c" stroke-width="4" stroke-dasharray="none"/>
+<text x="665" y="789" font-family="DejaVu Sans" font-size="15" fill="#102f42">grip X   3.0 / 3.4</text>
+<text x="867" y="558" font-family="DejaVu Sans" font-size="16" fill="#102f42">L -9°    R +9°</text>
+<polyline points="875.000,602.860 875.000,724.405 999.000,724.405 999.000,602.860 875.000,602.860" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="885.282,596.497 884.854,730.802 1007.327,711.404 1007.755,615.894 885.282,596.497" fill="none" stroke="#697b87" stroke-width="1" stroke-dasharray="none"/>
+<polyline points="885.282,596.497 1007.755,615.894" fill="none" stroke="#007673" stroke-width="4" stroke-dasharray="none"/>
+<polyline points="884.854,730.802 1007.327,711.404" fill="none" stroke="#bb461c" stroke-width="4" stroke-dasharray="none"/>
+<text x="865" y="789" font-family="DejaVu Sans" font-size="15" fill="#102f42">grip X   2.6 / 3.4</text>
+<text x="40" y="853" font-family="DejaVu Sans" font-size="17" fill="#102f42">Head a   /   retained Toe (3, 2.861, −3.194)     •     filed return (3, 2.4, −3) above axle</text>
+<text x="40" y="882" font-family="DejaVu Sans" font-size="16" fill="#697b87">H   /   computational terminal only      •      Bar seam +X      •      No mounted flap or acquired Tail</text>
+</svg>

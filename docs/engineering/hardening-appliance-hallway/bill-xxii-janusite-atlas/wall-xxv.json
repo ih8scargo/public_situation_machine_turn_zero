@@ -1,0 +1,3512 @@
+{
+  "rev": "fe2348ca2ee281e7fb3397cbdad27a81ad27d1a9",
+  "source": {
+    "id": "RE-STEP-Wall-FOUR",
+    "local": [
+      [
+        -0.8,
+        -1,
+        0
+      ],
+      [
+        0.8,
+        -1,
+        0
+      ],
+      [
+        0.8,
+        1,
+        0
+      ],
+      [
+        -0.8,
+        1,
+        0
+      ]
+    ],
+    "origin": [
+      0,
+      0,
+      0.55
+    ],
+    "face": [
+      [
+        -0.8,
+        -1,
+        0.55
+      ],
+      [
+        0.8,
+        -1,
+        0.55
+      ],
+      [
+        0.8,
+        1,
+        0.55
+      ],
+      [
+        -0.8,
+        1,
+        0.55
+      ]
+    ],
+    "half_width": 0.8
+  },
+  "lower": {
+    "bearing": [
+      0,
+      0,
+      1
+    ],
+    "first": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ],
+    "height": 0.2919999999999999,
+    "id": "lower-door",
+    "installed": null,
+    "jamb": [
+      [
+        3.08338395993844,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        3.08338395993844,
+        0.6674999999999999,
+        -2.6087876341103406
+      ]
+    ],
+    "points": [
+      [
+        3.08338395993844,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        2.91661604006156,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        2.91661604006156,
+        0.6674999999999999,
+        -2.6087876341103406
+      ],
+      [
+        3.08338395993844,
+        0.6674999999999999,
+        -2.6087876341103406
+      ]
+    ],
+    "source": {
+      "entry": "lower-door",
+      "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "threshold": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ],
+    "width": 0.16676791987687967
+  },
+  "inverse": 1.7798229048217483e-15,
+  "wall": {
+    "alignment": null,
+    "bearing": "XT TOWARD YT TOWARD YT TOWARD YT",
+    "id": "tuple:re-step-wall",
+    "legs": [
+      {
+        "from": "XT",
+        "knownExtent": 5.65685424949238,
+        "toward": "YT"
+      },
+      {
+        "from": "YT",
+        "knownExtent": null,
+        "toward": "YT"
+      },
+      {
+        "from": "YT",
+        "knownExtent": null,
+        "toward": "YT"
+      }
+    ],
+    "path": [
+      [
+        1,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        5,
+        0.7239117953136975,
+        -3.8042244963020826
+      ]
+    ],
+    "source": {
+      "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+      "revision": "c59efae0b1d03854ef98fb531097f2e4571cab32"
+    }
+  },
+  "edges": [
+    {
+      "reductions": null,
+      "fold": [
+        0.0,
+        0.0
+      ],
+      "r": 0,
+      "l": 0,
+      "side": "A",
+      "station": 0,
+      "points": [
+        [
+          5.8944009200959036,
+          -0.3700000000000001,
+          1.004509843714831
+        ],
+        [
+          5.1023217121751125,
+          -0.3700000000000001,
+          -2.9162822354930897
+        ],
+        [
+          5.1023217121751125,
+          3.63,
+          -2.9162822354930897
+        ],
+        [
+          5.8944009200959036,
+          3.63,
+          1.004509843714831
+        ]
+      ],
+      "grips": [
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    {
+      "reductions": null,
+      "fold": [
+        9.0,
+        9.0
+      ],
+      "r": 1,
+      "l": 1,
+      "side": "A",
+      "station": 0,
+      "points": [
+        [
+          6.294400920095903,
+          -0.6654762857442591,
+          0.7498723376361811
+        ],
+        [
+          5.502321712175112,
+          -0.05212927429939351,
+          -3.1226482848952504
+        ],
+        [
+          5.502321712175112,
+          3.8986240880811582,
+          -2.4969104247343266
+        ],
+        [
+          6.294400920095903,
+          3.2852770766362926,
+          1.3756101977971045
+        ]
+      ],
+      "grips": [
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": [
+        [
+          7738.6,
+          2765.8
+        ],
+        [
+          8881.8,
+          2477.5
+        ],
+        [
+          7771.2,
+          2769.0
+        ],
+        [
+          8884.7,
+          2477.5
+        ],
+        [
+          7769.4,
+          2767.8
+        ]
+      ],
+      "fold": [
+        9.0,
+        -9.0
+      ],
+      "r": -1,
+      "l": 1,
+      "side": "A",
+      "station": 0,
+      "points": [
+        [
+          6.294400920095903,
+          -0.6654762857442591,
+          0.7498723376361811
+        ],
+        [
+          4.702321712175113,
+          -0.651674447050312,
+          -2.6627309576769713
+        ],
+        [
+          4.702321712175113,
+          3.29907891533024,
+          -3.288468817837895
+        ],
+        [
+          6.294400920095903,
+          3.2852770766362926,
+          1.3756101977971045
+        ]
+      ],
+      "grips": [
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": null,
+      "fold": [
+        0.0,
+        9.0
+      ],
+      "r": 1,
+      "l": 0,
+      "side": "A",
+      "station": 0,
+      "points": [
+        [
+          5.8944009200959036,
+          -0.3700000000000001,
+          1.004509843714831
+        ],
+        [
+          5.502321712175112,
+          -0.05212927429939351,
+          -3.1226482848952504
+        ],
+        [
+          5.502321712175112,
+          3.8986240880811582,
+          -2.4969104247343266
+        ],
+        [
+          5.8944009200959036,
+          3.63,
+          1.004509843714831
+        ]
+      ],
+      "grips": [
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": null,
+      "fold": [
+        -9.0,
+        9.0
+      ],
+      "r": 1,
+      "l": -1,
+      "side": "A",
+      "station": 0,
+      "points": [
+        [
+          5.494400920095904,
+          -0.03832743560544638,
+          1.2097896648544597
+        ],
+        [
+          5.502321712175112,
+          -0.05212927429939351,
+          -3.1226482848952504
+        ],
+        [
+          5.502321712175112,
+          3.8986240880811582,
+          -2.4969104247343266
+        ],
+        [
+          5.494400920095904,
+          3.9124259267751054,
+          0.5840518046935363
+        ]
+      ],
+      "grips": [
+        [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.3322676295501878e-15
+    },
+    {
+      "reductions": null,
+      "fold": [
+        0.0,
+        0.0
+      ],
+      "r": 0,
+      "l": 0,
+      "side": "B",
+      "station": 0,
+      "points": [
+        [
+          8.894400920095904,
+          6.024509843714831,
+          0.77
+        ],
+        [
+          8.102321712175112,
+          2.10371776450691,
+          0.77
+        ],
+        [
+          8.102321712175112,
+          2.10371776450691,
+          -3.23
+        ],
+        [
+          8.894400920095904,
+          6.024509843714831,
+          -3.23
+        ]
+      ],
+      "grips": [
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    {
+      "reductions": null,
+      "fold": [
+        9.0,
+        9.0
+      ],
+      "r": 1,
+      "l": 1,
+      "side": "B",
+      "station": 0,
+      "points": [
+        [
+          9.294400920095903,
+          5.769872337636181,
+          1.0654762857442588
+        ],
+        [
+          8.502321712175112,
+          1.8973517151047492,
+          0.4521292742993932
+        ],
+        [
+          8.502321712175112,
+          2.523089575265673,
+          -3.4986240880811583
+        ],
+        [
+          9.294400920095903,
+          6.3956101977971045,
+          -2.8852770766362927
+        ]
+      ],
+      "grips": [
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": [
+        [
+          7529.5,
+          2817.7
+        ],
+        [
+          8972.3,
+          2532.9
+        ],
+        [
+          7750.2,
+          2818.8
+        ],
+        [
+          8971.3,
+          2533.1
+        ],
+        [
+          7751.1,
+          2819.0
+        ]
+      ],
+      "fold": [
+        9.0,
+        -9.0
+      ],
+      "r": -1,
+      "l": 1,
+      "side": "B",
+      "station": 0,
+      "points": [
+        [
+          9.294400920095903,
+          5.769872337636181,
+          1.0654762857442588
+        ],
+        [
+          7.702321712175113,
+          2.3572690423230283,
+          1.0516744470503117
+        ],
+        [
+          7.702321712175113,
+          1.7315311821621044,
+          -2.89907891533024
+        ],
+        [
+          9.294400920095903,
+          6.3956101977971045,
+          -2.8852770766362927
+        ]
+      ],
+      "grips": [
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": null,
+      "fold": [
+        0.0,
+        9.0
+      ],
+      "r": 1,
+      "l": 0,
+      "side": "B",
+      "station": 0,
+      "points": [
+        [
+          8.894400920095904,
+          6.024509843714831,
+          0.77
+        ],
+        [
+          8.502321712175112,
+          1.8973517151047492,
+          0.4521292742993932
+        ],
+        [
+          8.502321712175112,
+          2.523089575265673,
+          -3.4986240880811583
+        ],
+        [
+          8.894400920095904,
+          6.024509843714831,
+          -3.23
+        ]
+      ],
+      "grips": [
+        [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.2560739669470201e-15
+    },
+    {
+      "reductions": null,
+      "fold": [
+        -9.0,
+        9.0
+      ],
+      "r": 1,
+      "l": -1,
+      "side": "B",
+      "station": 0,
+      "points": [
+        [
+          8.494400920095904,
+          6.22978966485446,
+          0.43832743560544607
+        ],
+        [
+          8.502321712175112,
+          1.8973517151047492,
+          0.4521292742993932
+        ],
+        [
+          8.502321712175112,
+          2.523089575265673,
+          -3.4986240880811583
+        ],
+        [
+          8.494400920095904,
+          5.604051804693536,
+          -3.5124259267751055
+        ]
+      ],
+      "grips": [
+        [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "residual": 1.3322676295501878e-15
+    }
+  ],
+  "motors": [
+    {
+      "reductions": [
+        [
+          14230.8,
+          12386.4
+        ],
+        [
+          15541.6,
+          12331.6
+        ],
+        [
+          14151.6,
+          12387.0
+        ],
+        [
+          15542.4,
+          12331.8
+        ],
+        [
+          14153.2,
+          12387.8
+        ]
+      ],
+      "rows": [
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              158.63565511872056,
+              246.8823925973748
+            ],
+            [
+              441.3643448812794,
+              393.1176074026252
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 10
+        },
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              144.84913290767554,
+              258.93843279098735
+            ],
+            [
+              455.15086709232446,
+              381.0615672090127
+            ]
+          ],
+          "yaw": 40,
+          "sequence": 11
+        },
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              158.63565511872056,
+              246.8823925973748
+            ],
+            [
+              441.3643448812794,
+              393.1176074026252
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 12
+        }
+      ],
+      "render": {
+        "initial": 74696,
+        "reinvoked": 39398,
+        "changed": 39512,
+        "fresh": 74782
+      },
+      "side": "A",
+      "turn": 1
+    },
+    {
+      "reductions": [
+        [
+          17450.0,
+          13201.4
+        ],
+        [
+          16688.4,
+          14084.6
+        ],
+        [
+          17450.8,
+          13201.6
+        ],
+        [
+          16689.4,
+          14085.4
+        ],
+        [
+          17451.4,
+          13202.0
+        ]
+      ],
+      "rows": [
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              441.3643448812794,
+              272.0391992496415
+            ],
+            [
+              158.63565511872056,
+              367.9608007503585
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 10
+        },
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              455.15086709232446,
+              259.983159056029
+            ],
+            [
+              144.84913290767554,
+              380.016840943971
+            ]
+          ],
+          "yaw": 40,
+          "sequence": 11
+        },
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              441.3643448812794,
+              272.0391992496415
+            ],
+            [
+              158.63565511872056,
+              367.9608007503585
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 12
+        }
+      ],
+      "render": {
+        "initial": 74912,
+        "reinvoked": 39557,
+        "changed": 39698,
+        "fresh": 75025
+      },
+      "side": "B",
+      "turn": 1
+    },
+    {
+      "reductions": [
+        [
+          16308.4,
+          12391.8
+        ],
+        [
+          15826.6,
+          12606.6
+        ],
+        [
+          16308.8,
+          12391.8
+        ],
+        [
+          15826.4,
+          12606.6
+        ],
+        [
+          16314.0,
+          12391.8
+        ]
+      ],
+      "rows": [
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              158.63565511872056,
+              246.8823925973748
+            ],
+            [
+              441.3643448812794,
+              393.1176074026252
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 13
+        },
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              144.84913290767554,
+              258.93843279098735
+            ],
+            [
+              455.15086709232446,
+              381.0615672090127
+            ]
+          ],
+          "yaw": 40,
+          "sequence": 14
+        },
+        {
+          "id": "eighteenth:configuration/here/6",
+          "wall": [
+            [
+              158.63565511872056,
+              246.8823925973748
+            ],
+            [
+              441.3643448812794,
+              393.1176074026252
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 15
+        }
+      ],
+      "render": {
+        "initial": 74696,
+        "reinvoked": 39398,
+        "changed": 39512,
+        "fresh": 74782
+      },
+      "side": "A",
+      "turn": 2
+    },
+    {
+      "reductions": [
+        [
+          17286.4,
+          13216.0
+        ],
+        [
+          16676.8,
+          14090.0
+        ],
+        [
+          17286.6,
+          13216.2
+        ],
+        [
+          16677.8,
+          14090.0
+        ],
+        [
+          17287.6,
+          13216.0
+        ]
+      ],
+      "rows": [
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              441.3643448812794,
+              272.0391992496415
+            ],
+            [
+              158.63565511872056,
+              367.9608007503585
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 13
+        },
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              455.15086709232446,
+              259.983159056029
+            ],
+            [
+              144.84913290767554,
+              380.016840943971
+            ]
+          ],
+          "yaw": 40,
+          "sequence": 14
+        },
+        {
+          "id": "eighteenth:configuration/across/6",
+          "wall": [
+            [
+              441.3643448812794,
+              272.0391992496415
+            ],
+            [
+              158.63565511872056,
+              367.9608007503585
+            ]
+          ],
+          "yaw": 25,
+          "sequence": 15
+        }
+      ],
+      "render": {
+        "initial": 74912,
+        "reinvoked": 39557,
+        "changed": 39698,
+        "fresh": 75025
+      },
+      "side": "B",
+      "turn": 2
+    }
+  ],
+  "reads": [
+    {
+      "return": "eighteenth:configuration/across/0",
+      "reductions": null,
+      "full": 12028,
+      "source": "eighteenth:configuration/here/0",
+      "side": "A",
+      "turn": 1,
+      "card": 0,
+      "ref": 11105
+    },
+    {
+      "return": "eighteenth:configuration/across/1",
+      "reductions": null,
+      "full": 12211,
+      "source": "eighteenth:configuration/here/1",
+      "side": "A",
+      "turn": 1,
+      "card": 1,
+      "ref": 11288
+    },
+    {
+      "return": "eighteenth:configuration/across/2",
+      "reductions": null,
+      "full": 12383,
+      "source": "eighteenth:configuration/here/2",
+      "side": "A",
+      "turn": 1,
+      "card": 2,
+      "ref": 11460
+    },
+    {
+      "return": "eighteenth:configuration/across/3",
+      "reductions": null,
+      "full": 12178,
+      "source": "eighteenth:configuration/here/3",
+      "side": "A",
+      "turn": 1,
+      "card": 3,
+      "ref": 11255
+    },
+    {
+      "return": "eighteenth:configuration/across/4",
+      "reductions": null,
+      "full": 12249,
+      "source": "eighteenth:configuration/here/4",
+      "side": "A",
+      "turn": 1,
+      "card": 4,
+      "ref": 11326
+    },
+    {
+      "return": "eighteenth:configuration/across/5",
+      "reductions": null,
+      "full": 12466,
+      "source": "eighteenth:configuration/here/5",
+      "side": "A",
+      "turn": 1,
+      "card": 5,
+      "ref": 11543
+    },
+    {
+      "return": "eighteenth:configuration/across/6",
+      "reductions": [
+        [
+          127436.66666666667,
+          119800.66666666667
+        ],
+        [
+          121212.33333333333,
+          124633.66666666667
+        ],
+        [
+          124738.0,
+          120903.0
+        ],
+        [
+          121207.66666666667,
+          124633.33333333333
+        ],
+        [
+          124737.66666666667,
+          121271.0
+        ]
+      ],
+      "full": 12370,
+      "source": "eighteenth:configuration/here/6",
+      "side": "A",
+      "turn": 1,
+      "card": 6,
+      "ref": 11447
+    },
+    {
+      "return": "eighteenth:configuration/across/7",
+      "reductions": null,
+      "full": 11872,
+      "source": "eighteenth:configuration/here/7",
+      "side": "A",
+      "turn": 1,
+      "card": 7,
+      "ref": 10949
+    },
+    {
+      "return": "eighteenth:configuration/across/8",
+      "reductions": null,
+      "full": 14491,
+      "source": "eighteenth:configuration/here/8",
+      "side": "A",
+      "turn": 1,
+      "card": 8,
+      "ref": 13568
+    },
+    {
+      "return": "eighteenth:configuration/across/9",
+      "reductions": null,
+      "full": 14280,
+      "source": "eighteenth:configuration/here/9",
+      "side": "A",
+      "turn": 1,
+      "card": 9,
+      "ref": 13357
+    },
+    {
+      "return": "eighteenth:configuration/here/0",
+      "reductions": null,
+      "full": 12370,
+      "source": "eighteenth:configuration/across/0",
+      "side": "B",
+      "turn": 1,
+      "card": 0,
+      "ref": 11303
+    },
+    {
+      "return": "eighteenth:configuration/here/1",
+      "reductions": null,
+      "full": 12524,
+      "source": "eighteenth:configuration/across/1",
+      "side": "B",
+      "turn": 1,
+      "card": 1,
+      "ref": 11457
+    },
+    {
+      "return": "eighteenth:configuration/here/2",
+      "reductions": null,
+      "full": 12698,
+      "source": "eighteenth:configuration/across/2",
+      "side": "B",
+      "turn": 1,
+      "card": 2,
+      "ref": 11631
+    },
+    {
+      "return": "eighteenth:configuration/here/3",
+      "reductions": null,
+      "full": 12476,
+      "source": "eighteenth:configuration/across/3",
+      "side": "B",
+      "turn": 1,
+      "card": 3,
+      "ref": 11409
+    },
+    {
+      "return": "eighteenth:configuration/here/4",
+      "reductions": null,
+      "full": 12563,
+      "source": "eighteenth:configuration/across/4",
+      "side": "B",
+      "turn": 1,
+      "card": 4,
+      "ref": 11496
+    },
+    {
+      "return": "eighteenth:configuration/here/5",
+      "reductions": null,
+      "full": 12714,
+      "source": "eighteenth:configuration/across/5",
+      "side": "B",
+      "turn": 1,
+      "card": 5,
+      "ref": 11647
+    },
+    {
+      "return": "eighteenth:configuration/here/6",
+      "reductions": [
+        [
+          141057.66666666666,
+          131294.0
+        ],
+        [
+          133113.0,
+          137349.0
+        ],
+        [
+          140349.66666666666,
+          137348.66666666666
+        ],
+        [
+          140349.0,
+          131450.33333333334
+        ],
+        [
+          140349.66666666666,
+          137349.33333333334
+        ]
+      ],
+      "full": 12733,
+      "source": "eighteenth:configuration/across/6",
+      "side": "B",
+      "turn": 1,
+      "card": 6,
+      "ref": 11666
+    },
+    {
+      "return": "eighteenth:configuration/here/7",
+      "reductions": null,
+      "full": 12115,
+      "source": "eighteenth:configuration/across/7",
+      "side": "B",
+      "turn": 1,
+      "card": 7,
+      "ref": 11048
+    },
+    {
+      "return": "eighteenth:configuration/here/8",
+      "reductions": null,
+      "full": 14828,
+      "source": "eighteenth:configuration/across/8",
+      "side": "B",
+      "turn": 1,
+      "card": 8,
+      "ref": 13761
+    },
+    {
+      "return": "eighteenth:configuration/here/9",
+      "reductions": null,
+      "full": 14493,
+      "source": "eighteenth:configuration/across/9",
+      "side": "B",
+      "turn": 1,
+      "card": 9,
+      "ref": 13426
+    },
+    {
+      "return": "eighteenth:configuration/across/0",
+      "reductions": null,
+      "full": 12028,
+      "source": "eighteenth:configuration/here/0",
+      "side": "A",
+      "turn": 2,
+      "card": 0,
+      "ref": 11105
+    },
+    {
+      "return": "eighteenth:configuration/across/1",
+      "reductions": null,
+      "full": 12211,
+      "source": "eighteenth:configuration/here/1",
+      "side": "A",
+      "turn": 2,
+      "card": 1,
+      "ref": 11288
+    },
+    {
+      "return": "eighteenth:configuration/across/2",
+      "reductions": null,
+      "full": 12383,
+      "source": "eighteenth:configuration/here/2",
+      "side": "A",
+      "turn": 2,
+      "card": 2,
+      "ref": 11460
+    },
+    {
+      "return": "eighteenth:configuration/across/3",
+      "reductions": null,
+      "full": 12178,
+      "source": "eighteenth:configuration/here/3",
+      "side": "A",
+      "turn": 2,
+      "card": 3,
+      "ref": 11255
+    },
+    {
+      "return": "eighteenth:configuration/across/4",
+      "reductions": null,
+      "full": 12249,
+      "source": "eighteenth:configuration/here/4",
+      "side": "A",
+      "turn": 2,
+      "card": 4,
+      "ref": 11326
+    },
+    {
+      "return": "eighteenth:configuration/across/5",
+      "reductions": null,
+      "full": 12466,
+      "source": "eighteenth:configuration/here/5",
+      "side": "A",
+      "turn": 2,
+      "card": 5,
+      "ref": 11543
+    },
+    {
+      "return": "eighteenth:configuration/across/6",
+      "reductions": [
+        [
+          119962.0,
+          127419.66666666667
+        ],
+        [
+          119962.33333333333,
+          127606.0
+        ],
+        [
+          127972.66666666667,
+          119719.0
+        ],
+        [
+          119962.33333333333,
+          127867.33333333333
+        ],
+        [
+          127973.0,
+          119718.66666666667
+        ]
+      ],
+      "full": 12370,
+      "source": "eighteenth:configuration/here/6",
+      "side": "A",
+      "turn": 2,
+      "card": 6,
+      "ref": 11447
+    },
+    {
+      "return": "eighteenth:configuration/across/7",
+      "reductions": null,
+      "full": 11872,
+      "source": "eighteenth:configuration/here/7",
+      "side": "A",
+      "turn": 2,
+      "card": 7,
+      "ref": 10949
+    },
+    {
+      "return": "eighteenth:configuration/across/8",
+      "reductions": null,
+      "full": 14491,
+      "source": "eighteenth:configuration/here/8",
+      "side": "A",
+      "turn": 2,
+      "card": 8,
+      "ref": 13568
+    },
+    {
+      "return": "eighteenth:configuration/across/9",
+      "reductions": null,
+      "full": 14280,
+      "source": "eighteenth:configuration/here/9",
+      "side": "A",
+      "turn": 2,
+      "card": 9,
+      "ref": 13357
+    },
+    {
+      "return": "eighteenth:configuration/here/0",
+      "reductions": null,
+      "full": 12370,
+      "source": "eighteenth:configuration/across/0",
+      "side": "B",
+      "turn": 2,
+      "card": 0,
+      "ref": 11303
+    },
+    {
+      "return": "eighteenth:configuration/here/1",
+      "reductions": null,
+      "full": 12524,
+      "source": "eighteenth:configuration/across/1",
+      "side": "B",
+      "turn": 2,
+      "card": 1,
+      "ref": 11457
+    },
+    {
+      "return": "eighteenth:configuration/here/2",
+      "reductions": null,
+      "full": 12698,
+      "source": "eighteenth:configuration/across/2",
+      "side": "B",
+      "turn": 2,
+      "card": 2,
+      "ref": 11631
+    },
+    {
+      "return": "eighteenth:configuration/here/3",
+      "reductions": null,
+      "full": 12476,
+      "source": "eighteenth:configuration/across/3",
+      "side": "B",
+      "turn": 2,
+      "card": 3,
+      "ref": 11409
+    },
+    {
+      "return": "eighteenth:configuration/here/4",
+      "reductions": null,
+      "full": 12563,
+      "source": "eighteenth:configuration/across/4",
+      "side": "B",
+      "turn": 2,
+      "card": 4,
+      "ref": 11496
+    },
+    {
+      "return": "eighteenth:configuration/here/5",
+      "reductions": null,
+      "full": 12714,
+      "source": "eighteenth:configuration/across/5",
+      "side": "B",
+      "turn": 2,
+      "card": 5,
+      "ref": 11647
+    },
+    {
+      "return": "eighteenth:configuration/here/6",
+      "reductions": [
+        [
+          139854.0,
+          130892.33333333333
+        ],
+        [
+          139853.33333333334,
+          138304.0
+        ],
+        [
+          132884.66666666666,
+          138689.0
+        ],
+        [
+          139917.33333333334,
+          131603.0
+        ],
+        [
+          132884.66666666666,
+          138112.33333333334
+        ]
+      ],
+      "full": 12733,
+      "source": "eighteenth:configuration/across/6",
+      "side": "B",
+      "turn": 2,
+      "card": 6,
+      "ref": 11666
+    },
+    {
+      "return": "eighteenth:configuration/here/7",
+      "reductions": null,
+      "full": 12115,
+      "source": "eighteenth:configuration/across/7",
+      "side": "B",
+      "turn": 2,
+      "card": 7,
+      "ref": 11048
+    },
+    {
+      "return": "eighteenth:configuration/here/8",
+      "reductions": null,
+      "full": 14828,
+      "source": "eighteenth:configuration/across/8",
+      "side": "B",
+      "turn": 2,
+      "card": 8,
+      "ref": 13761
+    },
+    {
+      "return": "eighteenth:configuration/here/9",
+      "reductions": null,
+      "full": 14493,
+      "source": "eighteenth:configuration/across/9",
+      "side": "B",
+      "turn": 2,
+      "card": 9,
+      "ref": 13426
+    }
+  ],
+  "turns": [
+    {
+      "anchored": {
+        "calibrationing": {
+          "additional": [
+            0.49999999999999994,
+            0.49999999999999983
+          ],
+          "available": 1.0,
+          "credited": -0.0,
+          "inheritedLocal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "inheritedTowardYT": -0.0,
+          "medium": 0.5,
+          "overrun": 0,
+          "projectioningReference": [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ],
+          "references": [
+            [
+              3,
+              2.4,
+              -1
+            ],
+            [
+              3,
+              1.9385156030822626,
+              -1.1881542504703533
+            ],
+            [
+              3,
+              1.5465197123293954,
+              -1.4957763820213803
+            ]
+          ],
+          "sampledMedium": 0.5,
+          "source": "Twentieth C SEAM quarter trace · bounded correspondence",
+          "success": true,
+          "target": 1.5
+        },
+        "chartResidual": 0.0,
+        "developed": 3.592112571238583,
+        "fromChart": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "fromFace": "A",
+        "index": [
+          1,
+          "rooming:pretend/01/pocketing/02",
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "inheritedLocal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inheritedProjectioning": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "office": "new aperture · Diagonal A",
+        "preceding": null,
+        "return": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "seven": {
+          "available": 0.2735118856906871,
+          "four": {
+            "developed": 3.592112571238583,
+            "return": 3.318600685547896
+          },
+          "humanFraction": null,
+          "particular": null,
+          "reciprocalResidual": 0.0,
+          "remaining": 0.2735118856906871,
+          "three": {
+            "projected": 3.318600685547896,
+            "reliable": 3.318600685547896
+          }
+        },
+        "six": 3.318600685547896
+      },
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "material": "card-pretend/9",
+      "section": {
+        "authoredHead": {
+          "character": "a",
+          "revision": "26736af251f1a607eb91567d0d7edfb2fc1b464e724d387ccf2b17f0881c368c"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.14368450284954332
+        ],
+        "holding": "personal",
+        "material": "card-pretend/9",
+        "revision": "89e4e7b77e3a8fdef8672bb5864213e36cc8d8fff34a282df6d2dd4752f53510",
+        "road": "ribbon-source-25",
+        "roadRegistration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 1
+      },
+      "toes": [
+        [
+          3.0,
+          2.8609255408575494,
+          -3.1937721491473314
+        ],
+        [
+          3.0917959709832554,
+          2.9037640643574316,
+          -3.0918722130594625
+        ]
+      ],
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    },
+    {
+      "anchored": {
+        "calibrationing": {
+          "additional": [
+            0.49999999999999994,
+            0.49999999999999983
+          ],
+          "available": 1.0,
+          "credited": -0.0,
+          "inheritedLocal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "inheritedTowardYT": -0.0,
+          "medium": 0.5,
+          "overrun": 0,
+          "projectioningReference": [
+            3,
+            1.2540596878826673,
+            -1.8992776993539597
+          ],
+          "references": [
+            [
+              3,
+              2.4,
+              -1
+            ],
+            [
+              3,
+              1.9385156030822626,
+              -1.1881542504703533
+            ],
+            [
+              3,
+              1.5465197123293954,
+              -1.4957763820213803
+            ]
+          ],
+          "sampledMedium": 0.5,
+          "source": "Twentieth C SEAM quarter trace · bounded correspondence",
+          "success": true,
+          "target": 1.5
+        },
+        "chartResidual": 0.0,
+        "developed": 3.592112571238583,
+        "fromChart": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "fromFace": "A",
+        "index": [
+          2,
+          "rooming:pretend/01/pocketing/02",
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "inheritedLocal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inheritedProjectioning": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "office": "Accumulationing ALONG the acquired tunnel",
+        "preceding": [
+          1,
+          "rooming:pretend/01/pocketing/02",
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "return": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "seven": {
+          "available": 0.2735118856906871,
+          "four": {
+            "developed": 3.592112571238583,
+            "return": 3.318600685547896
+          },
+          "humanFraction": null,
+          "particular": null,
+          "reciprocalResidual": 0.0,
+          "remaining": 0.2735118856906871,
+          "three": {
+            "projected": 3.318600685547896,
+            "reliable": 3.318600685547896
+          }
+        },
+        "six": 3.318600685547896
+      },
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "material": "card-pretend/12",
+      "section": {
+        "authoredHead": {
+          "character": "a",
+          "revision": "26736af251f1a607eb91567d0d7edfb2fc1b464e724d387ccf2b17f0881c368c"
+        },
+        "cage": "inscription-letter-1",
+        "developedInterval": [
+          0,
+          0.14368450284954332
+        ],
+        "holding": "personal",
+        "material": "card-pretend/12",
+        "revision": "67f0b7968f1888241889055727320ca0f1671ebb33133998fe95515d8f22507f",
+        "road": "ribbon-source-25",
+        "roadRegistration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1",
+        "sourceInterval": [
+          0,
+          0.04
+        ],
+        "sourcePurchase": [
+          0,
+          1
+        ],
+        "turn": 2
+      },
+      "toes": [
+        [
+          3.0,
+          2.8609255408575494,
+          -3.1937721491473314
+        ],
+        [
+          3.0917959709832554,
+          2.9037640643574316,
+          -3.0918722130594625
+        ]
+      ],
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    }
+  ],
+  "seam": [
+    [
+      1.0,
+      1.0999999999999999,
+      -1.0
+    ],
+    [
+      5.0,
+      1.0999999999999999,
+      -1.0
+    ]
+  ],
+  "stock": {
+    "axisA": [
+      0,
+      1,
+      0
+    ],
+    "axisB": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "axisEndpointsB": [
+      [
+        7.5,
+        2.5199999999999996,
+        0.3999999999999999
+      ],
+      [
+        7.5,
+        2.5199999999999996,
+        -5.6
+      ]
+    ],
+    "base": [
+      4.5,
+      0,
+      -2.5
+    ],
+    "bounds": [
+      [
+        1.5,
+        0,
+        -5.5
+      ],
+      [
+        7.5,
+        6,
+        0.5
+      ]
+    ],
+    "diameter": 6.0,
+    "doors": [
+      {
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ]
+      },
+      {
+        "id": "ROOMING/02",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ]
+      },
+      {
+        "id": "ROOMING/03",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          1.543071206464104,
+          1.63,
+          -0.37752817163538666
+        ]
+      },
+      {
+        "id": "ROOMING/04",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          0.05825797292723944,
+          1.63,
+          -2.411651594585448
+        ]
+      },
+      {
+        "id": "ROOMING/05",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          1.2562854188427106,
+          1.63,
+          -5.441200413620205
+        ]
+      },
+      {
+        "id": "ROOMING/06",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          4.181757895737503,
+          1.63,
+          -5.757435090054173
+        ]
+      },
+      {
+        "id": "ROOMING/07",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          5.530984463196322,
+          1.63,
+          -4.610626476579478
+        ]
+      },
+      {
+        "id": "ROOMING/08",
+        "source": "measurements.json#/reinspection/roomings",
+        "threshold": [
+          5.987679619403112,
+          1.63,
+          -2.7283927618724446
+        ]
+      }
+    ],
+    "height": 6,
+    "inverseResidual": 9.930136612989092e-16,
+    "lowerThreshold": {
+      "height": 0.2919999999999999,
+      "id": "lower-door",
+      "installed": null,
+      "source": {
+        "entry": "lower-door",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      },
+      "threshold": [
+        3,
+        0.5215,
+        -2.6087876341103406
+      ],
+      "width": 0.16676791987687967
+    },
+    "mountedGroundwardBinding": null,
+    "post": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        6,
+        -3
+      ]
+    ],
+    "postCenteredOverrunXZ": [
+      1.5,
+      0.5
+    ],
+    "postOffset": 1.5811388300841898,
+    "ringsA": [
+      [
+        [
+          7.5,
+          0,
+          -2.5
+        ],
+        [
+          7.485554180016591,
+          0,
+          -2.2059485790113182
+        ],
+        [
+          7.442355841209691,
+          0,
+          -1.9147290339516152
+        ],
+        [
+          7.370821007196627,
+          0,
+          -1.629145968236613
+        ],
+        [
+          7.27163859753386,
+          0,
+          -1.3519497029047307
+        ],
+        [
+          7.145763793045065,
+          0,
+          -1.0858097895220071
+        ],
+        [
+          6.994408836907636,
+          0,
+          -0.8332893009411935
+        ],
+        [
+          6.819031360088211,
+          0,
+          -0.5968201475090635
+        ],
+        [
+          6.621320343559643,
+          0,
+          -0.3786796564403576
+        ],
+        [
+          6.403179852490936,
+          0,
+          -0.1809686399117889
+        ],
+        [
+          6.166710699058807,
+          0,
+          -0.005591163092364404
+        ],
+        [
+          5.914190210477994,
+          0,
+          0.14576379304506482
+        ],
+        [
+          5.64805029709527,
+          0,
+          0.27163859753386
+        ],
+        [
+          5.370854031763387,
+          0,
+          0.3708210071966267
+        ],
+        [
+          5.085270966048385,
+          0,
+          0.4423558412096913
+        ],
+        [
+          4.794051420988683,
+          0,
+          0.48555418001659056
+        ],
+        [
+          4.5,
+          0,
+          0.5
+        ],
+        [
+          4.205948579011318,
+          0,
+          0.48555418001659056
+        ],
+        [
+          3.914729033951615,
+          0,
+          0.4423558412096913
+        ],
+        [
+          3.6291459682366134,
+          0,
+          0.3708210071966267
+        ],
+        [
+          3.3519497029047307,
+          0,
+          0.27163859753386
+        ],
+        [
+          3.085809789522007,
+          0,
+          0.14576379304506526
+        ],
+        [
+          2.8332893009411944,
+          0,
+          -0.005591163092363516
+        ],
+        [
+          2.5968201475090638,
+          0,
+          -0.18096863991178846
+        ],
+        [
+          2.3786796564403576,
+          0,
+          -0.37867965644035717
+        ],
+        [
+          2.180968639911789,
+          0,
+          -0.5968201475090635
+        ],
+        [
+          2.005591163092364,
+          0,
+          -0.8332893009411935
+        ],
+        [
+          1.8542362069549352,
+          0,
+          -1.0858097895220065
+        ],
+        [
+          1.72836140246614,
+          0,
+          -1.3519497029047303
+        ],
+        [
+          1.6291789928033733,
+          0,
+          -1.629145968236613
+        ],
+        [
+          1.5576441587903087,
+          0,
+          -1.9147290339516143
+        ],
+        [
+          1.5144458199834094,
+          0,
+          -2.2059485790113174
+        ],
+        [
+          1.5,
+          0,
+          -2.4999999999999996
+        ],
+        [
+          1.5144458199834094,
+          0,
+          -2.7940514209886818
+        ],
+        [
+          1.5576441587903087,
+          0,
+          -3.085270966048385
+        ],
+        [
+          1.6291789928033733,
+          0,
+          -3.370854031763386
+        ],
+        [
+          1.7283614024661396,
+          0,
+          -3.648050297095269
+        ],
+        [
+          1.8542362069549347,
+          0,
+          -3.914190210477993
+        ],
+        [
+          2.0055911630923635,
+          0,
+          -4.166710699058806
+        ],
+        [
+          2.1809686399117885,
+          0,
+          -4.403179852490936
+        ],
+        [
+          2.378679656440357,
+          0,
+          -4.621320343559642
+        ],
+        [
+          2.596820147509062,
+          0,
+          -4.81903136008821
+        ],
+        [
+          2.8332893009411935,
+          0,
+          -4.994408836907636
+        ],
+        [
+          3.0858097895220062,
+          0,
+          -5.145763793045065
+        ],
+        [
+          3.351949702904729,
+          0,
+          -5.27163859753386
+        ],
+        [
+          3.629145968236613,
+          0,
+          -5.370821007196627
+        ],
+        [
+          3.914729033951614,
+          0,
+          -5.442355841209691
+        ],
+        [
+          4.205948579011318,
+          0,
+          -5.485554180016591
+        ],
+        [
+          4.499999999999999,
+          0,
+          -5.5
+        ],
+        [
+          4.79405142098868,
+          0,
+          -5.485554180016591
+        ],
+        [
+          5.085270966048385,
+          0,
+          -5.442355841209691
+        ],
+        [
+          5.370854031763386,
+          0,
+          -5.370821007196627
+        ],
+        [
+          5.64805029709527,
+          0,
+          -5.27163859753386
+        ],
+        [
+          5.914190210477993,
+          0,
+          -5.145763793045065
+        ],
+        [
+          6.166710699058806,
+          0,
+          -4.9944088369076365
+        ],
+        [
+          6.403179852490936,
+          0,
+          -4.819031360088211
+        ],
+        [
+          6.621320343559642,
+          0,
+          -4.621320343559643
+        ],
+        [
+          6.81903136008821,
+          0,
+          -4.403179852490938
+        ],
+        [
+          6.994408836907636,
+          0,
+          -4.1667106990588065
+        ],
+        [
+          7.145763793045065,
+          0,
+          -3.9141902104779938
+        ],
+        [
+          7.27163859753386,
+          0,
+          -3.648050297095271
+        ],
+        [
+          7.370821007196627,
+          0,
+          -3.3708540317633875
+        ],
+        [
+          7.442355841209691,
+          0,
+          -3.085270966048386
+        ],
+        [
+          7.485554180016591,
+          0,
+          -2.7940514209886818
+        ],
+        [
+          7.5,
+          0,
+          -2.500000000000001
+        ]
+      ],
+      [
+        [
+          7.5,
+          6,
+          -2.5
+        ],
+        [
+          7.485554180016591,
+          6,
+          -2.2059485790113182
+        ],
+        [
+          7.442355841209691,
+          6,
+          -1.9147290339516152
+        ],
+        [
+          7.370821007196627,
+          6,
+          -1.629145968236613
+        ],
+        [
+          7.27163859753386,
+          6,
+          -1.3519497029047307
+        ],
+        [
+          7.145763793045065,
+          6,
+          -1.0858097895220071
+        ],
+        [
+          6.994408836907636,
+          6,
+          -0.8332893009411935
+        ],
+        [
+          6.819031360088211,
+          6,
+          -0.5968201475090635
+        ],
+        [
+          6.621320343559643,
+          6,
+          -0.3786796564403576
+        ],
+        [
+          6.403179852490936,
+          6,
+          -0.1809686399117889
+        ],
+        [
+          6.166710699058807,
+          6,
+          -0.005591163092364404
+        ],
+        [
+          5.914190210477994,
+          6,
+          0.14576379304506482
+        ],
+        [
+          5.64805029709527,
+          6,
+          0.27163859753386
+        ],
+        [
+          5.370854031763387,
+          6,
+          0.3708210071966267
+        ],
+        [
+          5.085270966048385,
+          6,
+          0.4423558412096913
+        ],
+        [
+          4.794051420988683,
+          6,
+          0.48555418001659056
+        ],
+        [
+          4.5,
+          6,
+          0.5
+        ],
+        [
+          4.205948579011318,
+          6,
+          0.48555418001659056
+        ],
+        [
+          3.914729033951615,
+          6,
+          0.4423558412096913
+        ],
+        [
+          3.6291459682366134,
+          6,
+          0.3708210071966267
+        ],
+        [
+          3.3519497029047307,
+          6,
+          0.27163859753386
+        ],
+        [
+          3.085809789522007,
+          6,
+          0.14576379304506526
+        ],
+        [
+          2.8332893009411944,
+          6,
+          -0.005591163092363516
+        ],
+        [
+          2.5968201475090638,
+          6,
+          -0.18096863991178846
+        ],
+        [
+          2.3786796564403576,
+          6,
+          -0.37867965644035717
+        ],
+        [
+          2.180968639911789,
+          6,
+          -0.5968201475090635
+        ],
+        [
+          2.005591163092364,
+          6,
+          -0.8332893009411935
+        ],
+        [
+          1.8542362069549352,
+          6,
+          -1.0858097895220065
+        ],
+        [
+          1.72836140246614,
+          6,
+          -1.3519497029047303
+        ],
+        [
+          1.6291789928033733,
+          6,
+          -1.629145968236613
+        ],
+        [
+          1.5576441587903087,
+          6,
+          -1.9147290339516143
+        ],
+        [
+          1.5144458199834094,
+          6,
+          -2.2059485790113174
+        ],
+        [
+          1.5,
+          6,
+          -2.4999999999999996
+        ],
+        [
+          1.5144458199834094,
+          6,
+          -2.7940514209886818
+        ],
+        [
+          1.5576441587903087,
+          6,
+          -3.085270966048385
+        ],
+        [
+          1.6291789928033733,
+          6,
+          -3.370854031763386
+        ],
+        [
+          1.7283614024661396,
+          6,
+          -3.648050297095269
+        ],
+        [
+          1.8542362069549347,
+          6,
+          -3.914190210477993
+        ],
+        [
+          2.0055911630923635,
+          6,
+          -4.166710699058806
+        ],
+        [
+          2.1809686399117885,
+          6,
+          -4.403179852490936
+        ],
+        [
+          2.378679656440357,
+          6,
+          -4.621320343559642
+        ],
+        [
+          2.596820147509062,
+          6,
+          -4.81903136008821
+        ],
+        [
+          2.8332893009411935,
+          6,
+          -4.994408836907636
+        ],
+        [
+          3.0858097895220062,
+          6,
+          -5.145763793045065
+        ],
+        [
+          3.351949702904729,
+          6,
+          -5.27163859753386
+        ],
+        [
+          3.629145968236613,
+          6,
+          -5.370821007196627
+        ],
+        [
+          3.914729033951614,
+          6,
+          -5.442355841209691
+        ],
+        [
+          4.205948579011318,
+          6,
+          -5.485554180016591
+        ],
+        [
+          4.499999999999999,
+          6,
+          -5.5
+        ],
+        [
+          4.79405142098868,
+          6,
+          -5.485554180016591
+        ],
+        [
+          5.085270966048385,
+          6,
+          -5.442355841209691
+        ],
+        [
+          5.370854031763386,
+          6,
+          -5.370821007196627
+        ],
+        [
+          5.64805029709527,
+          6,
+          -5.27163859753386
+        ],
+        [
+          5.914190210477993,
+          6,
+          -5.145763793045065
+        ],
+        [
+          6.166710699058806,
+          6,
+          -4.9944088369076365
+        ],
+        [
+          6.403179852490936,
+          6,
+          -4.819031360088211
+        ],
+        [
+          6.621320343559642,
+          6,
+          -4.621320343559643
+        ],
+        [
+          6.81903136008821,
+          6,
+          -4.403179852490938
+        ],
+        [
+          6.994408836907636,
+          6,
+          -4.1667106990588065
+        ],
+        [
+          7.145763793045065,
+          6,
+          -3.9141902104779938
+        ],
+        [
+          7.27163859753386,
+          6,
+          -3.648050297095271
+        ],
+        [
+          7.370821007196627,
+          6,
+          -3.3708540317633875
+        ],
+        [
+          7.442355841209691,
+          6,
+          -3.085270966048386
+        ],
+        [
+          7.485554180016591,
+          6,
+          -2.7940514209886818
+        ],
+        [
+          7.5,
+          6,
+          -2.500000000000001
+        ]
+      ]
+    ],
+    "ringsB": [
+      [
+        [
+          10.5,
+          2.5199999999999996,
+          0.3999999999999999
+        ],
+        [
+          10.48555418001659,
+          2.8140514209886813,
+          0.3999999999999999
+        ],
+        [
+          10.442355841209691,
+          3.1052709660483844,
+          0.3999999999999999
+        ],
+        [
+          10.370821007196627,
+          3.3908540317633866,
+          0.3999999999999999
+        ],
+        [
+          10.27163859753386,
+          3.668050297095269,
+          0.3999999999999999
+        ],
+        [
+          10.145763793045065,
+          3.9341902104779924,
+          0.3999999999999999
+        ],
+        [
+          9.994408836907635,
+          4.186710699058806,
+          0.3999999999999999
+        ],
+        [
+          9.81903136008821,
+          4.423179852490936,
+          0.3999999999999999
+        ],
+        [
+          9.621320343559642,
+          4.6413203435596415,
+          0.3999999999999999
+        ],
+        [
+          9.403179852490936,
+          4.83903136008821,
+          0.3999999999999999
+        ],
+        [
+          9.166710699058807,
+          5.014408836907635,
+          0.3999999999999999
+        ],
+        [
+          8.914190210477994,
+          5.165763793045064,
+          0.3999999999999999
+        ],
+        [
+          8.64805029709527,
+          5.29163859753386,
+          0.3999999999999999
+        ],
+        [
+          8.370854031763386,
+          5.390821007196626,
+          0.3999999999999999
+        ],
+        [
+          8.085270966048384,
+          5.462355841209691,
+          0.3999999999999999
+        ],
+        [
+          7.794051420988683,
+          5.50555418001659,
+          0.3999999999999999
+        ],
+        [
+          7.5,
+          5.52,
+          0.3999999999999999
+        ],
+        [
+          7.205948579011318,
+          5.50555418001659,
+          0.3999999999999999
+        ],
+        [
+          6.914729033951615,
+          5.462355841209691,
+          0.3999999999999999
+        ],
+        [
+          6.629145968236614,
+          5.390821007196626,
+          0.3999999999999999
+        ],
+        [
+          6.351949702904731,
+          5.29163859753386,
+          0.3999999999999999
+        ],
+        [
+          6.085809789522007,
+          5.165763793045064,
+          0.3999999999999999
+        ],
+        [
+          5.833289300941194,
+          5.014408836907636,
+          0.3999999999999999
+        ],
+        [
+          5.596820147509064,
+          4.839031360088211,
+          0.3999999999999999
+        ],
+        [
+          5.378679656440358,
+          4.641320343559642,
+          0.3999999999999999
+        ],
+        [
+          5.180968639911789,
+          4.423179852490936,
+          0.3999999999999999
+        ],
+        [
+          5.0055911630923635,
+          4.186710699058806,
+          0.3999999999999999
+        ],
+        [
+          4.854236206954935,
+          3.9341902104779933,
+          0.3999999999999999
+        ],
+        [
+          4.72836140246614,
+          3.6680502970952693,
+          0.3999999999999999
+        ],
+        [
+          4.629178992803373,
+          3.3908540317633866,
+          0.3999999999999999
+        ],
+        [
+          4.557644158790309,
+          3.1052709660483853,
+          0.3999999999999999
+        ],
+        [
+          4.514445819983409,
+          2.814051420988682,
+          0.3999999999999999
+        ],
+        [
+          4.5,
+          2.52,
+          0.3999999999999999
+        ],
+        [
+          4.514445819983409,
+          2.225948579011318,
+          0.3999999999999999
+        ],
+        [
+          4.557644158790309,
+          1.9347290339516148,
+          0.3999999999999999
+        ],
+        [
+          4.629178992803373,
+          1.6491459682366134,
+          0.3999999999999999
+        ],
+        [
+          4.72836140246614,
+          1.3719497029047307,
+          0.3999999999999999
+        ],
+        [
+          4.854236206954935,
+          1.1058097895220067,
+          0.3999999999999999
+        ],
+        [
+          5.0055911630923635,
+          0.8532893009411939,
+          0.3999999999999999
+        ],
+        [
+          5.1809686399117885,
+          0.6168201475090633,
+          0.3999999999999999
+        ],
+        [
+          5.378679656440357,
+          0.39867965644035763,
+          0.3999999999999999
+        ],
+        [
+          5.596820147509062,
+          0.20096863991178981,
+          0.3999999999999999
+        ],
+        [
+          5.8332893009411935,
+          0.025591163092363978,
+          0.3999999999999999
+        ],
+        [
+          6.085809789522006,
+          -0.12576379304506524,
+          0.3999999999999999
+        ],
+        [
+          6.351949702904729,
+          -0.2516385975338604,
+          0.3999999999999999
+        ],
+        [
+          6.629145968236613,
+          -0.3508210071966271,
+          0.3999999999999999
+        ],
+        [
+          6.914729033951614,
+          -0.4223558412096917,
+          0.3999999999999999
+        ],
+        [
+          7.205948579011318,
+          -0.465554180016591,
+          0.3999999999999999
+        ],
+        [
+          7.499999999999999,
+          -0.4800000000000004,
+          0.3999999999999999
+        ],
+        [
+          7.79405142098868,
+          -0.465554180016591,
+          0.3999999999999999
+        ],
+        [
+          8.085270966048384,
+          -0.4223558412096917,
+          0.3999999999999999
+        ],
+        [
+          8.370854031763386,
+          -0.3508210071966271,
+          0.3999999999999999
+        ],
+        [
+          8.64805029709527,
+          -0.2516385975338604,
+          0.3999999999999999
+        ],
+        [
+          8.914190210477994,
+          -0.12576379304506524,
+          0.3999999999999999
+        ],
+        [
+          9.166710699058806,
+          0.02559116309236309,
+          0.3999999999999999
+        ],
+        [
+          9.403179852490936,
+          0.20096863991178893,
+          0.3999999999999999
+        ],
+        [
+          9.621320343559642,
+          0.39867965644035674,
+          0.3999999999999999
+        ],
+        [
+          9.81903136008821,
+          0.6168201475090616,
+          0.3999999999999999
+        ],
+        [
+          9.994408836907635,
+          0.853289300941193,
+          0.3999999999999999
+        ],
+        [
+          10.145763793045065,
+          1.1058097895220058,
+          0.3999999999999999
+        ],
+        [
+          10.27163859753386,
+          1.3719497029047285,
+          0.3999999999999999
+        ],
+        [
+          10.370821007196627,
+          1.649145968236612,
+          0.3999999999999999
+        ],
+        [
+          10.442355841209691,
+          1.9347290339516134,
+          0.3999999999999999
+        ],
+        [
+          10.48555418001659,
+          2.225948579011318,
+          0.3999999999999999
+        ],
+        [
+          10.5,
+          2.5199999999999987,
+          0.3999999999999999
+        ]
+      ],
+      [
+        [
+          10.5,
+          2.5199999999999996,
+          -5.6
+        ],
+        [
+          10.48555418001659,
+          2.8140514209886813,
+          -5.6
+        ],
+        [
+          10.442355841209691,
+          3.1052709660483844,
+          -5.6
+        ],
+        [
+          10.370821007196627,
+          3.3908540317633866,
+          -5.6
+        ],
+        [
+          10.27163859753386,
+          3.668050297095269,
+          -5.6
+        ],
+        [
+          10.145763793045065,
+          3.9341902104779924,
+          -5.6
+        ],
+        [
+          9.994408836907635,
+          4.186710699058806,
+          -5.6
+        ],
+        [
+          9.81903136008821,
+          4.423179852490936,
+          -5.6
+        ],
+        [
+          9.621320343559642,
+          4.6413203435596415,
+          -5.6
+        ],
+        [
+          9.403179852490936,
+          4.83903136008821,
+          -5.6
+        ],
+        [
+          9.166710699058807,
+          5.014408836907635,
+          -5.6
+        ],
+        [
+          8.914190210477994,
+          5.165763793045064,
+          -5.6
+        ],
+        [
+          8.64805029709527,
+          5.29163859753386,
+          -5.6
+        ],
+        [
+          8.370854031763386,
+          5.390821007196626,
+          -5.6
+        ],
+        [
+          8.085270966048384,
+          5.462355841209691,
+          -5.6
+        ],
+        [
+          7.794051420988683,
+          5.50555418001659,
+          -5.6
+        ],
+        [
+          7.5,
+          5.52,
+          -5.6
+        ],
+        [
+          7.205948579011318,
+          5.50555418001659,
+          -5.6
+        ],
+        [
+          6.914729033951615,
+          5.462355841209691,
+          -5.6
+        ],
+        [
+          6.629145968236614,
+          5.390821007196626,
+          -5.6
+        ],
+        [
+          6.351949702904731,
+          5.29163859753386,
+          -5.6
+        ],
+        [
+          6.085809789522007,
+          5.165763793045064,
+          -5.6
+        ],
+        [
+          5.833289300941194,
+          5.014408836907636,
+          -5.6
+        ],
+        [
+          5.596820147509064,
+          4.839031360088211,
+          -5.6
+        ],
+        [
+          5.378679656440358,
+          4.641320343559642,
+          -5.6
+        ],
+        [
+          5.180968639911789,
+          4.423179852490936,
+          -5.6
+        ],
+        [
+          5.0055911630923635,
+          4.186710699058806,
+          -5.6
+        ],
+        [
+          4.854236206954935,
+          3.9341902104779933,
+          -5.6
+        ],
+        [
+          4.72836140246614,
+          3.6680502970952693,
+          -5.6
+        ],
+        [
+          4.629178992803373,
+          3.3908540317633866,
+          -5.6
+        ],
+        [
+          4.557644158790309,
+          3.1052709660483853,
+          -5.6
+        ],
+        [
+          4.514445819983409,
+          2.814051420988682,
+          -5.6
+        ],
+        [
+          4.5,
+          2.52,
+          -5.6
+        ],
+        [
+          4.514445819983409,
+          2.225948579011318,
+          -5.6
+        ],
+        [
+          4.557644158790309,
+          1.9347290339516148,
+          -5.6
+        ],
+        [
+          4.629178992803373,
+          1.6491459682366134,
+          -5.6
+        ],
+        [
+          4.72836140246614,
+          1.3719497029047307,
+          -5.6
+        ],
+        [
+          4.854236206954935,
+          1.1058097895220067,
+          -5.6
+        ],
+        [
+          5.0055911630923635,
+          0.8532893009411939,
+          -5.6
+        ],
+        [
+          5.1809686399117885,
+          0.6168201475090633,
+          -5.6
+        ],
+        [
+          5.378679656440357,
+          0.39867965644035763,
+          -5.6
+        ],
+        [
+          5.596820147509062,
+          0.20096863991178981,
+          -5.6
+        ],
+        [
+          5.8332893009411935,
+          0.025591163092363978,
+          -5.6
+        ],
+        [
+          6.085809789522006,
+          -0.12576379304506524,
+          -5.6
+        ],
+        [
+          6.351949702904729,
+          -0.2516385975338604,
+          -5.6
+        ],
+        [
+          6.629145968236613,
+          -0.3508210071966271,
+          -5.6
+        ],
+        [
+          6.914729033951614,
+          -0.4223558412096917,
+          -5.6
+        ],
+        [
+          7.205948579011318,
+          -0.465554180016591,
+          -5.6
+        ],
+        [
+          7.499999999999999,
+          -0.4800000000000004,
+          -5.6
+        ],
+        [
+          7.79405142098868,
+          -0.465554180016591,
+          -5.6
+        ],
+        [
+          8.085270966048384,
+          -0.4223558412096917,
+          -5.6
+        ],
+        [
+          8.370854031763386,
+          -0.3508210071966271,
+          -5.6
+        ],
+        [
+          8.64805029709527,
+          -0.2516385975338604,
+          -5.6
+        ],
+        [
+          8.914190210477994,
+          -0.12576379304506524,
+          -5.6
+        ],
+        [
+          9.166710699058806,
+          0.02559116309236309,
+          -5.6
+        ],
+        [
+          9.403179852490936,
+          0.20096863991178893,
+          -5.6
+        ],
+        [
+          9.621320343559642,
+          0.39867965644035674,
+          -5.6
+        ],
+        [
+          9.81903136008821,
+          0.6168201475090616,
+          -5.6
+        ],
+        [
+          9.994408836907635,
+          0.853289300941193,
+          -5.6
+        ],
+        [
+          10.145763793045065,
+          1.1058097895220058,
+          -5.6
+        ],
+        [
+          10.27163859753386,
+          1.3719497029047285,
+          -5.6
+        ],
+        [
+          10.370821007196627,
+          1.649145968236612,
+          -5.6
+        ],
+        [
+          10.442355841209691,
+          1.9347290339516134,
+          -5.6
+        ],
+        [
+          10.48555418001659,
+          2.225948579011318,
+          -5.6
+        ],
+        [
+          10.5,
+          2.5199999999999987,
+          -5.6
+        ]
+      ]
+    ],
+    "source": "source-world.json#/six · Supplemental §§THREE–FOUR",
+    "tangencies": [
+      [
+        1.5,
+        0,
+        -2.5
+      ],
+      [
+        7.5,
+        0,
+        -2.5
+      ],
+      [
+        4.5,
+        0,
+        -5.5
+      ],
+      [
+        4.5,
+        0,
+        0.5
+      ]
+    ],
+    "top": [
+      4.5,
+      6,
+      -2.5
+    ]
+  },
+  "charts": {
+    "A": {
+      "wall": {
+        "face": [
+          [
+            6.476769765490615,
+            3.370450118730856,
+            -0.4915381011618758
+          ],
+          [
+            7.264233960046137,
+            2.2454621665520538,
+            -1.3126971903434832
+          ],
+          [
+            7.264233960046137,
+            3.424608249264261,
+            -2.928127323659207
+          ],
+          [
+            6.476769765490615,
+            4.549596201443063,
+            -2.1069682344775993
+          ]
+        ],
+        "contact": {
+          "signed": -0.4999999999999996,
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "parameter": 0.9999999999999999,
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "outside": {
+          "signed": -0.4999999999999996,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "parameter": 0.9999999999999999,
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        }
+      },
+      "tenth": {
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "human": {
+          "groundward": [
+            3,
+            0,
+            -3
+          ],
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "seat": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "through": [
+          [
+            4.5,
+            4,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ],
+          [
+            7.5,
+            4,
+            -2
+          ]
+        ],
+        "voice": [
+          3,
+          1.568,
+          -2.9570000000000003
+        ]
+      },
+      "eye": {
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ]
+      }
+    },
+    "B": {
+      "wall": {
+        "face": [
+          [
+            9.476769765490616,
+            4.528461898838124,
+            -2.9704501187308563
+          ],
+          [
+            10.264233960046138,
+            3.7073028096565164,
+            -1.8454621665520539
+          ],
+          [
+            10.264233960046138,
+            2.0918726763407927,
+            -3.024608249264261
+          ],
+          [
+            9.476769765490616,
+            2.9130317655224003,
+            -4.149596201443064
+          ]
+        ],
+        "contact": {
+          "signed": -0.4999999999999996,
+          "point": [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          "parameter": 0.9999999999999999,
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.5000000000000001
+          ]
+        },
+        "outside": {
+          "signed": -0.4999999999999996,
+          "point": [
+            10.313450472205858,
+            2.8482652999248037,
+            -2.364723460896982
+          ],
+          "parameter": 0.9999999999999999,
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        }
+      },
+      "tenth": {
+        "zero": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "human": {
+          "groundward": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "sacral": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        },
+        "through": [
+          [
+            7.5,
+            3.0199999999999996,
+            -3.6
+          ],
+          [
+            9.0,
+            3.0199999999999996,
+            -3.6
+          ],
+          [
+            10.5,
+            3.0199999999999996,
+            -3.6
+          ]
+        ],
+        "voice": [
+          6.0,
+          2.0629999999999993,
+          -1.1680000000000001
+        ]
+      },
+      "eye": {
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "light": {
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ]
+      }
+    }
+  }
+}
