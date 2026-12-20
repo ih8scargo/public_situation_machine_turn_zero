@@ -878,3 +878,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Final Engineering Return · whole Diorama and seated TWO](gobbs-groundward-standing/mobile.md#final-engineering-return--common-diorama)
 - Gobbs · [Interim Engineering Return · ONE Table and Macaroni Tunnel](gobbs-groundward-standing/sweep.md)
 - Gobbs · [Interim Engineering Return · swept limits](gobbs-groundward-standing/sweep.md#interim-engineering-return--swept-limits)
+- Gobbs · [Completed Table and interim Excursioning Return](gobbs-groundward-standing/sweep.md#completed-connected-return--one-table)
