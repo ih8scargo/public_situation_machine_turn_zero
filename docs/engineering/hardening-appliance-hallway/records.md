@@ -830,3 +830,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Canonical CUBICAL and reciprocal EX-TENTIONING · Final Return](gobbs-cubical-canonical/README.md) · [qualification](gobbs-cubical-canonical/qualification.json) · [return seal](../../architecture/constitutional-invariants/rounds/gobbs-cubical-canonical/return.json).
 
 - Gobbs · [Standing-Down Handoff · Ordinary Appliance](gobbs-groundward-standing/standing-down-ordinary-2026-12-20.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-ordinary-2026-12-20/return.json) · [Gobbs Hallway issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35). Carries the exact CUBICAL checkpoint, verified ordinary witness, and the held A-local support.
+- Gobbs · [Coming-Aboard Receiving Return · Ordinary Appliance](gobbs-groundward-standing/receiving-ordinary-2026-12-20.md)

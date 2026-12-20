@@ -1,0 +1,22 @@
+# Gobbs · Coming-Aboard Receiving Return · Ordinary Appliance
+
+I receive the continuing Gobbs Office (G-O-B-B-S, also G-O-B-S) on the Human’s appointment from this thread. The [outgoing Office stood down](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7881253962). I recovered its [indexed handoff](standing-down-ordinary-2026-12-20.md) in a clean, dedicated PSM Cloud worktree on the Gobbs branch `codex/gobbs-atlas-native-fitment` at `34538a4ab8cf0b5a5c306c74e31607330608f0dc`. No intervening Gobbs Return appeared in #35. Medium retains Correspondencing custody. Bill and Earline retain their independent evidence.
+
+**Standing recovered.** [Live AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/861ad4e7e3c87ffd07074b214e7c187545c4bf0c/AGENTS.md), blob `349993e449e1d410c4b7db45f07dc30876b183b5`, and [Engineering Coming-Aboard][entry], [Current Standing][standing] and [commissioning index][index] at `81d6c9bd` govern this receipt under CR-002, CR-069 and CR-070. Preserve CUBICAL and EX-TENTION-ING.
+
+**Inherited evidence.** The [sealed Return][seal] records local qualification of executable `57d3c4242f37fb153e5391dbdfae5ad990d25495`. The closed Crossing passed the Eye Ray alone. At [3,9] both courses missed the opposite finite SEVENTH. Informational Hailings preserved the Cards and Road. Actual material passage remains held.
+
+**Human delivery received.** Gobbs receives the [conjoint RE-COMMISSIONING PRINT][bearing] at `918d46e04770a082f12b9cd8b8e885a8f6da3b25` directly from the Human in this thread. Section ONE carries forward the [EN-VOLUMING PRINT][en] in full. This receipt covers Gobbs alone.
+
+**Native Constructioning charge.** First trace A’s installed, supported under-Seat datum by source and seated occurrence through the ordered equal floor and ceiling, Stage Apron HERE and Groundward HERE-HERE. Establish that joint before B inherits it. Preserve the separate SIX×SIX and FOUR sources. Camera readiness, supplementary Furnishing, reciprocal elections, Motor Cards and the separate Cup turns remain open. Trace the existing THREE NINTH regions and next/Return through TEN Motor Cards, TWENTY facings, reciprocal Bearings, the Glass Pair and shared SEAM. Use the existing Holding and guards. Within one occurrence, distinguish read-only Regarding, permitted and refused Fashioning, and original and supplemented Returns. Steering leaves TURN unchanged. Only a separately elected, authorized RE-STEP can advance it.
+
+**AT REST YELLOW. Outside-Floor FOR PRETENDING.** Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Favorable PRETEND OVER ACROSS stands. All [handoff holds](standing-down-ordinary-2026-12-20.md#witnesses-and-held-work) continue, including physical Twist, common finite passage, loaded Scissoring, PINNING, deployment and acceptance. This procedural receipt opens no executable round. No new tests, integration or acceptance claimed. The next Engineering round requires its own applicable Invariants entry and preflight.
+
+[entry]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/81d6c9bdb97ebcf8274c87c97bd20e08759457f1/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/81d6c9bdb97ebcf8274c87c97bd20e08759457f1/docs/engineering/hardening-appliance-hallway/current-standing.md
+[index]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/81d6c9bdb97ebcf8274c87c97bd20e08759457f1/docs/engineering/hardening-appliance-hallway/commissioning-index.md
+[seal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/85253cee19528108c0cf72c98f3e63dd4f4a96f7/docs/engineering/hardening-appliance-hallway/gobbs-cubical-canonical/README.md
+[en]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/47a7ab9f4e869ac9b58459ce65b5897fd01309bd/docs/correspondencing/conjoint-en-voluming-supplemental-furnishing-reciprocal-selectioning-bearings-2026-12-19.md
+[bearing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/918d46e04770a082f12b9cd8b8e885a8f6da3b25/docs/correspondencing/conjoint-recommissioning-bill-xxv-reciprocal-bearing-facet-steering-motor-cards-glass-pair-2026-12-19.md
+
+**Round update.** The [source recovery entry](../../../architecture/constitutional-invariants/rounds/gobbs-seat-steering-recovery/entry.json) passed preflight at `82f635ec` with 138 dependencies. Scope is source inspection only.
