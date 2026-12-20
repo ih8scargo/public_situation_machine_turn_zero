@@ -883,3 +883,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Final Engineering Return · Excursion and Fold](gobbs-groundward-standing/sweep.md#final-engineering-return--excursion-and-fold)
 - Gobbs · [XXXVI Receiving Return · CR-120](gobbs-groundward-standing/xxxvi.md#receiving-return)
 - Gobbs · [CR-121 Receiving Return · Snail House Machine](gobbs-groundward-standing/snail.md#receiving-return)
+- Gobbs · [CR-121 Interim Engineering Return · camera, Groundward and Mobile](gobbs-groundward-standing/snail.md#interim-engineering-return)
