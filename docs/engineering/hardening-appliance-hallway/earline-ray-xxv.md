@@ -1,0 +1,7 @@
+# EARLINE FROM HERE, FROM HERE · Centered Ray and Observationary Netting · XXV
+
+## Receiving Return
+
+[Human hand-delivery §§ZEROETH and SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/56a918cdb866976f71320f6ea2fef4ffb8994e76/docs/correspondencing/conjoint-recommissioning-xxv-centered-ray-roundabout-deformationing-observationary-netting-nine-facetings-2026-12-20.md) received after verification of [EARLINE FROM HERE's completed Turning Sounding](earline-turning-xxv.md) at 22ad2e3fe05860df8a05c36b0d116bae58dedd70 and [final notice](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7892655797). One active Sounding Rod. Recovered live CR-002, #35–37, [Chair](earline-chair-xxv.md), Bill a7a96aed and [Gobbs mobile interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/214fa5a94710b5b2c4a1740e9627d88576c335aa/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/mobile.md). Predecessor receipt, range and [current preflight](../../architecture/constitutional-invariants/rounds/earline-ray-xxv/entry.json) passed.
+
+Inspect 8f9fae89b8d6cf77ff727096053ca89dc350b9b1 independently. Retain the .10 ft Chair miss, Eye hit, four-point Cloth, TURNs 1/0, provisional Cup wording and both IA-03 objections. Center, physical registration, net, facet and contact authority remain open. Synthetic comparisons only. No camera or private room data. AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
