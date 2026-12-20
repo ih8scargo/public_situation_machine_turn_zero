@@ -1,0 +1,2484 @@
+{
+  "authority": "fadf59e6d4c72bde6af06843449b64f9d5657aca",
+  "carried_footing_authority": "ab1a57b5364e0f66a5cea70d2533dd53ab27150e",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "native": {
+    "room_frames": [
+      {
+        "offsetA": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "offsetB": [
+          1.3374253673305265,
+          1.0942571187249763,
+          0.0
+        ],
+        "one": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "constituted": null,
+          "inverseA": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "office": "ONE",
+          "pointA": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "pointB": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "source": "rooming:pretend/01/pocketing/01"
+        },
+        "room": {
+          "floorSource": "responsive-registration.json#/floor/0",
+          "id": "ROOMING/01",
+          "tableSource": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+        },
+        "two": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "constituted": null,
+          "inverseA": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "office": "TWO",
+          "pointA": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "pointB": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "source": "rooming:pretend/01/pocketing/02"
+        }
+      },
+      {
+        "offsetA": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "offsetB": [
+          1.3374253673305256,
+          1.0942571187249763,
+          0.0
+        ],
+        "one": {
+          "address": [
+            0.25,
+            -0.25
+          ],
+          "constituted": null,
+          "inverseA": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "office": "ONE",
+          "pointA": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "pointB": [
+            7.113443114535687,
+            3.027903482826143,
+            -1.18
+          ],
+          "source": "rooming:pretend/01/pocketing/01"
+        },
+        "room": {
+          "floorSource": "responsive-registration.json#/floor/0",
+          "id": "ROOMING/01",
+          "tableSource": {
+            "entry": "table",
+            "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+            "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+          },
+          "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+        },
+        "two": {
+          "address": [
+            0.25,
+            -0.25
+          ],
+          "constituted": null,
+          "inverseA": [
+            5.4508684818662125,
+            1.5799999999999998,
+            -0.8978393984488804
+          ],
+          "office": "TWO",
+          "pointA": [
+            5.450868481866213,
+            1.5799999999999998,
+            -0.8978393984488803
+          ],
+          "pointB": [
+            8.450868481866213,
+            4.122160601551119,
+            -1.18
+          ],
+          "source": "rooming:pretend/01/pocketing/02"
+        }
+      }
+    ],
+    "courses": [
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.17658977151660016,
+                0.0,
+                -0.9842845384317052
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9842845384317052,
+                0.0,
+                -0.17658977151660016
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          },
+          "B": {
+            "basis": [
+              [
+                -0.17658977151660027,
+                -0.9842845384317052,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9842845384317052,
+                -0.17658977151659982,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          }
+        },
+        "next": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 49.46059313749963,
+          "index": 2
+        },
+        "mode": "same",
+        "source": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/8",
+          "revision": "0822a00e8dc9febabf2618207d841f240d08b0f384e6acaf84479b201828f53d",
+          "turn": 1
+        },
+        "holding": "collar-A",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 50.71059313749963,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.22813175659026538
+          ],
+          "registration": "b06f175e32aaa7d73c167f56d825cf4b9261e254bff514f1b6f618be82ec045d",
+          "remainder": 1.5969222961318577
+        },
+        "fixed_yt": 0.0,
+        "received": {
+          "bearing": 49.46059313749963,
+          "material": "card-pretend/10",
+          "revision": "7c4641191e5d385b3c120448e893ba495b9ee4cfb251fdb43e7ef633f30e7641",
+          "turn": 2
+        },
+        "road_before": "3282062ea9a7222a884f3f5fa178ec573e86af1881559524babea53016536514",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          }
+        ],
+        "receiving_center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "receiving_corners": [
+          [
+            4.514115491838181,
+            -0.3700000000000001,
+            -0.08157423775069561
+          ],
+          [
+            3.8077564057717814,
+            -0.3700000000000001,
+            -4.018712391477516
+          ],
+          [
+            3.8077564057717814,
+            3.63,
+            -4.018712391477516
+          ],
+          [
+            4.514115491838181,
+            3.63,
+            -0.08157423775069561
+          ]
+        ],
+        "native_address": [
+          0.0,
+          0.0,
+          0
+        ],
+        "translation_a": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "translation_b": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle": -1.2499999999999931,
+        "reverse_residual": 8.881784197001252e-16,
+        "held_arrow": 0.0,
+        "road_third_yt": -0.23998169928917346,
+        "projected_marker_yt": -0.015944258132497172
+      },
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.19801980198019783,
+                0.0,
+                -0.9801980198019801
+              ],
+              [
+                0.0,
+                0.9999999999999994,
+                0.0
+              ],
+              [
+                0.9801980198019801,
+                0.0,
+                -0.19801980198019783
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          },
+          "B": {
+            "basis": [
+              [
+                -0.19801980198019775,
+                -0.9801980198019802,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -0.9999999999999996
+              ],
+              [
+                0.9801980198019802,
+                -0.1980198019801982,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          }
+        },
+        "next": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 50.710593137499636,
+          "index": 2
+        },
+        "mode": "paired",
+        "source": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/8",
+          "revision": "0822a00e8dc9febabf2618207d841f240d08b0f384e6acaf84479b201828f53d",
+          "turn": 1
+        },
+        "holding": "collar-A",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 50.71059313749963,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.23380699956886491
+          ],
+          "registration": "0752e483bdedb675242ef26808b82f747cb5826e938e03e9303ef1c4cb0b97ae",
+          "remainder": 1.6366489969820543
+        },
+        "fixed_yt": 0.0,
+        "received": {
+          "bearing": 50.710593137499636,
+          "material": "card-pretend/11",
+          "revision": "7c4641191e5d385b3c120448e893ba495b9ee4cfb251fdb43e7ef633f30e7641",
+          "turn": 2
+        },
+        "road_before": "3282062ea9a7222a884f3f5fa178ec573e86af1881559524babea53016536514",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          }
+        ],
+        "receiving_center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "receiving_corners": [
+          [
+            5.8944009200959036,
+            -0.3700000000000001,
+            1.0045098437148305
+          ],
+          [
+            5.1023217121751125,
+            -0.3700000000000001,
+            -2.9162822354930893
+          ],
+          [
+            5.1023217121751125,
+            3.63,
+            -2.9162822354930893
+          ],
+          [
+            5.8944009200959036,
+            3.63,
+            1.0045098437148305
+          ]
+        ],
+        "native_address": [
+          0.0,
+          0.0,
+          0
+        ],
+        "translation_a": [
+          1.3374253673305265,
+          0.0,
+          1.0942571187249763
+        ],
+        "translation_b": [
+          1.3374253673305265,
+          1.0942571187249763,
+          0.0
+        ],
+        "angle": 1.431249606658583e-14,
+        "reverse_residual": 8.881784197001252e-16,
+        "held_arrow": -1.5373155609509852,
+        "road_third_yt": 0.3013455543293557,
+        "projected_marker_yt": -1.5373155609509852
+      },
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.17519865078000854,
+                0.0,
+                -0.9845331039456543
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9845331039456543,
+                0.0,
+                -0.17519865078000854
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.25,
+                -0.25
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          },
+          "B": {
+            "basis": [
+              [
+                -0.1751986507800085,
+                -0.9845331039456546,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9845331039456542,
+                -0.1751986507800085,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.25,
+                -0.25
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          }
+        },
+        "next": {
+          "address": [
+            0.25,
+            -0.25
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 49.37962542162802,
+          "index": 2
+        },
+        "mode": "particular",
+        "source": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/8",
+          "revision": "0822a00e8dc9febabf2618207d841f240d08b0f384e6acaf84479b201828f53d",
+          "turn": 1
+        },
+        "holding": "collar-A",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 50.71059313749963,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.23412487037990515
+          ],
+          "registration": "f7f444de158b8c2aa15f399f459b65e264f88f0f5df346351b2f0e9426983e45",
+          "remainder": 1.6388740926593361
+        },
+        "fixed_yt": -0.050000000000000044,
+        "received": {
+          "bearing": 49.37962542162802,
+          "material": "card-pretend/11",
+          "revision": "7c4641191e5d385b3c120448e893ba495b9ee4cfb251fdb43e7ef633f30e7641",
+          "turn": 2
+        },
+        "road_before": "3282062ea9a7222a884f3f5fa178ec573e86af1881559524babea53016536514",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 1.825054052722123,
+            "projected_developed": 1.825054052722123
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221228,
+            "projected_developed": 1.8250540527221228
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 1.8250540527221235,
+            "projected_developed": 1.8250540527221235
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 1.825054052722123,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 1.8250540527221233,
+            "projected_developed": 1.8250540527221233
+          }
+        ],
+        "receiving_center": [
+          5.450868481866213,
+          1.5799999999999998,
+          -0.8978393984488803
+        ],
+        "receiving_corners": [
+          [
+            5.8012657834262304,
+            -0.42000000000000015,
+            1.071226809442428
+          ],
+          [
+            5.100471180306196,
+            -0.42000000000000015,
+            -2.8669056063401888
+          ],
+          [
+            5.100471180306196,
+            3.58,
+            -2.8669056063401888
+          ],
+          [
+            5.8012657834262304,
+            3.58,
+            1.071226809442428
+          ]
+        ],
+        "native_address": [
+          0.075,
+          -0.05,
+          0
+        ],
+        "translation_a": [
+          1.289932533061232,
+          -0.050000000000000044,
+          1.1523039161652253
+        ],
+        "translation_b": [
+          1.289932533061231,
+          1.1523039161652253,
+          0.050000000000000044
+        ],
+        "angle": -1.3309677158716098,
+        "reverse_residual": 9.930136612989092e-16,
+        "held_arrow": -1.5601494526968556,
+        "road_third_yt": 0.27105663598828644,
+        "projected_marker_yt": -1.5771407768707093
+      },
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.17658977151660016,
+                0.0,
+                -0.9842845384317052
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9842845384317052,
+                0.0,
+                -0.17658977151660016
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          },
+          "B": {
+            "basis": [
+              [
+                -0.17658977151660027,
+                -0.9842845384317052,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9842845384317052,
+                -0.17658977151659982,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": 26,
+            "same_material_file_read": true
+          }
+        },
+        "next": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 49.460593137499636,
+          "index": 2
+        },
+        "mode": "same",
+        "source": {
+          "bearing": 50.710593137499636,
+          "material": "card-pretend/8",
+          "revision": "d897189e38bcd82e7eab12023f8dd7dcb887ffdb9b24f781a79dd42824198f41",
+          "turn": 1
+        },
+        "holding": "collar-B",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 50.710593137499636,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+          "remainder": 3.14309849983376
+        },
+        "fixed_yt": 0.0,
+        "received": {
+          "bearing": 49.460593137499636,
+          "material": "card-pretend/10",
+          "revision": "14dd30fcb8be94dcc837b2d6cfbac526c5ea4ff6d414c5c76ec0d4f948cafc3e",
+          "turn": 2
+        },
+        "road_before": "9673a47d9990f5e1a059488da2a8c05023a991a380ee71e44acd0bca34ce03f5",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.5921125712385833,
+            "projected_developed": 3.5921125712385833
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.5921125712385837,
+            "projected_developed": 3.5921125712385837
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.5921125712385824,
+            "projected_developed": 3.5921125712385824
+          }
+        ],
+        "receiving_center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "receiving_corners": [
+          [
+            5.851540859168708,
+            -0.3700000000000001,
+            1.0126828809742807
+          ],
+          [
+            5.145181773102308,
+            -0.3700000000000001,
+            -2.9244552727525397
+          ],
+          [
+            5.145181773102308,
+            3.63,
+            -2.9244552727525397
+          ],
+          [
+            5.851540859168708,
+            3.63,
+            1.0126828809742807
+          ]
+        ],
+        "native_address": [
+          0.0,
+          0.0,
+          0
+        ],
+        "translation_a": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "translation_b": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle": -1.250000000000009,
+        "reverse_residual": 9.930136612989092e-16,
+        "held_arrow": 0.0,
+        "road_third_yt": 0.07317906719440037,
+        "projected_marker_yt": -0.017433199387856226
+      },
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.19801980198019764,
+                0.0,
+                -0.9801980198019802
+              ],
+              [
+                0.0,
+                0.9999999999999997,
+                0.0
+              ],
+              [
+                0.9801980198019802,
+                0.0,
+                -0.19801980198019764
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          },
+          "B": {
+            "basis": [
+              [
+                -0.19801980198019775,
+                -0.9801980198019802,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -0.9999999999999996
+              ],
+              [
+                0.9801980198019802,
+                -0.1980198019801973,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.0,
+                0.0
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          }
+        },
+        "next": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 50.71059313749963,
+          "index": 2
+        },
+        "mode": "paired",
+        "source": {
+          "bearing": 50.710593137499636,
+          "material": "card-pretend/8",
+          "revision": "d897189e38bcd82e7eab12023f8dd7dcb887ffdb9b24f781a79dd42824198f41",
+          "turn": 1
+        },
+        "holding": "collar-B",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 50.710593137499636,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.23380699956886491
+          ],
+          "registration": "0a08727bc1eec27f7412af8cfc387ab9aba5c334128efaa3d99e8d4b5a562341",
+          "remainder": 1.6366489969820543
+        },
+        "fixed_yt": 0.0,
+        "received": {
+          "bearing": 50.71059313749963,
+          "material": "card-pretend/11",
+          "revision": "14dd30fcb8be94dcc837b2d6cfbac526c5ea4ff6d414c5c76ec0d4f948cafc3e",
+          "turn": 2
+        },
+        "road_before": "9673a47d9990f5e1a059488da2a8c05023a991a380ee71e44acd0bca34ce03f5",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.5921125712385833,
+            "projected_developed": 3.5921125712385833
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.5921125712385837,
+            "projected_developed": 3.5921125712385837
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.5921125712385824,
+            "projected_developed": 3.5921125712385824
+          }
+        ],
+        "receiving_center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "receiving_corners": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014579
+          ],
+          [
+            3.7648963448445865,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.7648963448445865,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014579
+          ]
+        ],
+        "native_address": [
+          0.0,
+          0.0,
+          0
+        ],
+        "translation_a": [
+          -1.3374253673305265,
+          0.0,
+          -1.0942571187249763
+        ],
+        "translation_b": [
+          -1.3374253673305265,
+          -1.0942571187249763,
+          0.0
+        ],
+        "angle": -1.5902773407317593e-14,
+        "reverse_residual": 8.881784197001252e-16,
+        "held_arrow": 1.6808764931802198,
+        "road_third_yt": -0.3013455543293557,
+        "projected_marker_yt": 1.6808764931802194
+      },
+      {
+        "signed": {
+          "A": {
+            "basis": [
+              [
+                -0.14882398712981754,
+                0.0,
+                -0.9888637018592521
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.9888637018592521,
+                0.0,
+                -0.14882398712981754
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.25,
+                -0.25
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          },
+          "B": {
+            "basis": [
+              [
+                -0.1488239871298176,
+                -0.9888637018592519,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.9888637018592519,
+                -0.14882398712981804,
+                0.0
+              ]
+            ],
+            "through": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "from_there": [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                6.0,
+                0.0
+              ]
+            ],
+            "opened_at": 2,
+            "source_pocket": {
+              "source": "rooming:pretend/01/pocketing/01",
+              "sourceAddress": [
+                0.25,
+                -0.25
+              ],
+              "sourceTurn": 0
+            },
+            "cage_reference": "/registration/inscription/letters",
+            "authored_mark_count": null,
+            "same_material_file_read": false
+          }
+        },
+        "next": {
+          "address": [
+            0.25,
+            -0.25
+          ],
+          "aperture": "rooming:pretend/01/pocketing/01",
+          "bearing": 47.848187911387896,
+          "index": 2
+        },
+        "mode": "particular",
+        "source": {
+          "bearing": 50.710593137499636,
+          "material": "card-pretend/8",
+          "revision": "d897189e38bcd82e7eab12023f8dd7dcb887ffdb9b24f781a79dd42824198f41",
+          "turn": 1
+        },
+        "holding": "collar-B",
+        "prior": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "aperture": "rooming:pretend/01/pocketing/02",
+          "bearing": 50.710593137499636,
+          "index": 1
+        },
+        "road": {
+          "interval": [
+            0,
+            0.23412487037990515
+          ],
+          "registration": "5b8cc4f0ebed91a0ecf2c755e7b6545c13ab99e74d8aad643155854bdcc69244",
+          "remainder": 1.6388740926593361
+        },
+        "fixed_yt": -0.050000000000000044,
+        "received": {
+          "bearing": 47.848187911387896,
+          "material": "card-pretend/11",
+          "revision": "14dd30fcb8be94dcc837b2d6cfbac526c5ea4ff6d414c5c76ec0d4f948cafc3e",
+          "turn": 2
+        },
+        "road_before": "9673a47d9990f5e1a059488da2a8c05023a991a380ee71e44acd0bca34ce03f5",
+        "turn_one_transverse_comparisons": [
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.5921125712385833,
+            "projected_developed": 3.5921125712385833
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "A",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "from",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.5921125712385837,
+            "projected_developed": 3.5921125712385837
+          },
+          {
+            "lock": "from",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "from",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": -5,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 3.592112571238583
+          },
+          {
+            "lock": "toward",
+            "step": 0,
+            "side": "B",
+            "source_length": 3.592112571238583,
+            "projected_developed": 0.0
+          },
+          {
+            "lock": "toward",
+            "step": 5,
+            "side": "B",
+            "source_length": 3.5921125712385824,
+            "projected_developed": 3.5921125712385824
+          }
+        ],
+        "receiving_center": [
+          4.113443114535687,
+          1.5799999999999998,
+          -1.9920965171738567
+        ],
+        "receiving_corners": [
+          [
+            4.411091088795322,
+            -0.42000000000000015,
+            -0.014369113455352522
+          ],
+          [
+            3.815795140276052,
+            -0.42000000000000015,
+            -3.969823920892361
+          ],
+          [
+            3.815795140276052,
+            3.58,
+            -3.969823920892361
+          ],
+          [
+            4.411091088795322,
+            3.58,
+            -0.014369113455352522
+          ]
+        ],
+        "native_address": [
+          0.075,
+          -0.05,
+          0
+        ],
+        "translation_a": [
+          -1.3849182015998212,
+          -0.050000000000000044,
+          -1.0362103212847273
+        ],
+        "translation_b": [
+          -1.3849182015998212,
+          -1.0362103212847273,
+          0.050000000000000044
+        ],
+        "angle": -2.8624052261117425,
+        "reverse_residual": 1.7763568394002505e-15,
+        "held_arrow": 1.6692752179295811,
+        "road_third_yt": -0.3318195041409626,
+        "projected_marker_yt": 1.6286904368182893
+      }
+    ],
+    "room_stations": {
+      "ROOMING/01": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "floorSource": "responsive-registration.json#/floor/0",
+        "table": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "tableSource": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+      },
+      "ROOMING/02": {
+        "bearing": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "floorSource": "responsive-registration.json#/floor/1",
+        "table": [
+          1.480484634122634,
+          1.025,
+          -0.33603456263259623
+        ],
+        "tableSource": {
+          "entry": "table",
+          "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+          "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+        },
+        "threshold": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ],
+        "thresholdSource": "responsive-registration.json#/doors/1/threshold"
+      }
+    },
+    "distinct_station_comparators": {
+      "table": {
+        "a": [
+          -2.2702814162023035,
+          0.0,
+          -0.3183297095852932
+        ],
+        "b": [
+          -2.2702814162023035,
+          -0.31832970958529305,
+          0.0
+        ],
+        "distance": 2.2924902426745883
+      },
+      "threshold": {
+        "a": [
+          -1.373188599559449,
+          0.0,
+          0.9463365233797529
+        ],
+        "b": [
+          -1.373188599559449,
+          0.9463365233797525,
+          0.0
+        ],
+        "distance": 1.6676929409943901
+      }
+    },
+    "particular_address_shift_a": [
+      -0.047492834269294626,
+      -0.050000000000000044,
+      0.0580467974402491
+    ],
+    "particular_address_shift_b": [
+      -0.047492834269294626,
+      0.05804679744024899,
+      0.050000000000000266
+    ],
+    "civic_cage_ids": [
+      "inscription-letter-1",
+      "inscription-letter-2",
+      "inscription-letter-3",
+      "inscription-letter-4",
+      "inscription-letter-5",
+      "inscription-letter-6",
+      "inscription-letter-7",
+      "inscription-letter-8",
+      "inscription-letter-9",
+      "inscription-letter-10",
+      "inscription-letter-11",
+      "inscription-letter-12",
+      "inscription-letter-13",
+      "inscription-letter-14",
+      "inscription-letter-15",
+      "inscription-letter-16",
+      "inscription-letter-17",
+      "inscription-letter-18",
+      "inscription-letter-19",
+      "inscription-letter-20",
+      "inscription-letter-21",
+      "inscription-letter-22",
+      "inscription-letter-23",
+      "inscription-letter-24",
+      "inscription-letter-25"
+    ],
+    "prepared_lattice_control": {
+      "address": "EIGHT/0/0/0",
+      "faces": [
+        {
+          "basis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "basisB": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/X/-1",
+          "interface": "EIGHT/face/X/0/0/0",
+          "neighbor": null,
+          "opposite": null,
+          "origin": [
+            0.5,
+            0.5,
+            -6.0
+          ],
+          "originB": [
+            3.5,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ],
+          "returnError": null
+        },
+        {
+          "basis": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "basisB": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/X/1",
+          "interface": "EIGHT/face/X/1/0/0",
+          "neighbor": "EIGHT/1/0/0",
+          "opposite": "EIGHT/1/0/0/face/X/-1",
+          "origin": [
+            1.5,
+            0.5,
+            -6.0
+          ],
+          "originB": [
+            4.5,
+            -0.9800000000000004,
+            -0.10000000000000009
+          ],
+          "returnError": 0.0
+        },
+        {
+          "basis": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "basisB": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/Y/-1",
+          "interface": "EIGHT/face/Y/0/0/0",
+          "neighbor": null,
+          "opposite": null,
+          "origin": [
+            1.0,
+            0.0,
+            -6.0
+          ],
+          "originB": [
+            4.0,
+            -0.9800000000000004,
+            0.3999999999999999
+          ],
+          "returnError": null
+        },
+        {
+          "basis": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "basisB": [
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/Y/1",
+          "interface": "EIGHT/face/Y/1/0/0",
+          "neighbor": "EIGHT/0/1/0",
+          "opposite": "EIGHT/0/1/0/face/Y/-1",
+          "origin": [
+            1.0,
+            1.0,
+            -6.0
+          ],
+          "originB": [
+            4.0,
+            -0.9800000000000004,
+            -0.6000000000000001
+          ],
+          "returnError": 0.0
+        },
+        {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "basisB": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/Z/-1",
+          "interface": "EIGHT/face/Z/0/0/0",
+          "neighbor": null,
+          "opposite": null,
+          "origin": [
+            1.0,
+            0.5,
+            -6.5
+          ],
+          "originB": [
+            4.0,
+            -1.4800000000000004,
+            -0.10000000000000009
+          ],
+          "returnError": null
+        },
+        {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "basisB": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "id": "EIGHT/0/0/0/face/Z/1",
+          "interface": "EIGHT/face/Z/1/0/0",
+          "neighbor": "EIGHT/0/0/1",
+          "opposite": "EIGHT/0/0/1/face/Z/-1",
+          "origin": [
+            1.0,
+            0.5,
+            -5.5
+          ],
+          "originB": [
+            4.0,
+            -0.4800000000000004,
+            -0.10000000000000009
+          ],
+          "returnError": 0.0
+        }
+      ],
+      "latticeToCarrier": null,
+      "refusal": "Exact directed lattice face and curved carrier correspondence is unregistered."
+    },
+    "law_holds": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+    ],
+    "footing": {
+      "acquired": [],
+      "interference": {
+        "reason": "occupied_common_aperture_contact",
+        "material_a": "coil-candidate-1",
+        "material_b": "coil-candidate-2",
+        "segment_a": "coil-candidate-1:segment-0",
+        "segment_b": "coil-candidate-2:segment-0"
+      },
+      "transverse": {
+        "A": {
+          "legs": 5,
+          "breaks": [
+            8.48528137423857,
+            2.3853720883753127,
+            2.402448727378929,
+            3.2003350129095463
+          ]
+        },
+        "B": {
+          "legs": 5,
+          "breaks": [
+            8.48528137423857,
+            2.3853720883753127,
+            2.402448727378929,
+            3.2003350129095467
+          ]
+        }
+      },
+      "stations": [
+        12,
+        24
+      ],
+      "native_samples": 145,
+      "finite_snail_y_range": [
+        4.886446360776786,
+        11.3992679249375
+      ],
+      "contraption_bounds": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ],
+      "scene_bounds": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "aperture_comparisons": {
+        "A": {
+          "EIGHTH": [
+            {
+              "parameter": 0.4444444444444444,
+              "inside": true,
+              "uv": [
+                0.42745098039215684,
+                0.34384384384384353
+              ]
+            },
+            {
+              "parameter": 0.47111111111111115,
+              "inside": true,
+              "uv": [
+                0.450980392156863,
+                0.5193393393393394
+              ]
+            }
+          ],
+          "far EIGHT corner": [
+            {
+              "parameter": 0.4444444444444444,
+              "inside": false,
+              "uv": [
+                1.4732026143790853,
+                1.2447447447447433
+              ]
+            },
+            {
+              "parameter": 0.47111111111111115,
+              "inside": false,
+              "uv": [
+                1.559477124183007,
+                1.4742942942942938
+              ]
+            }
+          ]
+        },
+        "B": {
+          "EIGHTH": [
+            {
+              "parameter": 0.4444444444444444,
+              "inside": true,
+              "uv": [
+                0.4274509803921573,
+                0.3438438438438429
+              ]
+            },
+            {
+              "parameter": 0.47111111111111115,
+              "inside": true,
+              "uv": [
+                0.45098039215686314,
+                0.5193393393393388
+              ]
+            }
+          ],
+          "far EIGHT corner": [
+            {
+              "parameter": 0.4444444444444444,
+              "inside": false,
+              "uv": [
+                1.4732026143790853,
+                1.2447447447447426
+              ]
+            },
+            {
+              "parameter": 0.47111111111111115,
+              "inside": false,
+              "uv": [
+                1.5594771241830068,
+                1.4742942942942934
+              ]
+            }
+          ]
+        }
+      },
+      "prepared_eighth_through": true,
+      "five_adverse_through": false
+    }
+  },
+  "connected_ninth": {
+    "build": "b7f0ab814228ca95b79c9547617bdc5105632bf9",
+    "faces": 20,
+    "order": "A ZERO → NINTH, B NINTH → ZERO",
+    "reciprocalIdentities": true,
+    "unchangedStanding": true,
+    "exactReturn": true,
+    "pageErrors": []
+  },
+  "tests": {
+    "focused": 63,
+    "additional_direct": 17,
+    "failures": 0,
+    "protected_quarry": 1
+  },
+  "peers": {
+    "bill_collar_interim": "7878888964",
+    "earline_collar_interim": "7878922415",
+    "bill_footing_final": "7878797866",
+    "earline_footing_final": "7878811381",
+    "earline_catalogue_scope": "7878938477"
+  }
+}

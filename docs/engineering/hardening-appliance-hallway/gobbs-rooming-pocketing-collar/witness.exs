@@ -2,13 +2,16 @@ alias PublicSituationMachineTurnZero.Architecture.{
   AtRestFootings,
   AtRestScene,
   BoundedStageOne,
+  CageCensus,
   CagingPassage,
   CardMotor,
   CardRelationings,
   CardThreshold,
   CivicInstrument,
   ConstitutionalAlignment,
+  Computatorium,
   FurnishingSurface,
+  HeadTailRegistration,
   InauguralComingAboard,
   NinthPerch,
   ProjectioningLaw,
@@ -20,10 +23,11 @@ alias PublicSituationMachineTurnZero.Architecture.{
   TerminalBearinging,
   TheatreStanding,
   TransverseCircuit,
+  TransverseRegarding,
   TwoArrows
 }
 
-alias PublicSituationMachineTurnZero.Workshop.GeometryExploration
+alias PublicSituationMachineTurnZero.Workshop.{GeometryExploration, HereWedging, RoomFromHere}
 import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, norm: 1, sub: 2]
 
 near = fn a, b -> true = norm(sub(a, b)) < 1.0e-9 end
@@ -153,18 +157,51 @@ preview_footings = AtRestFootings.read(CardMotor.initial())
 frame = GeometryExploration.frame()
 [] = frame.actual_footings
 2 = frame.minimum_capacity
+stair = RoomFromHere.staircase()
+0 = stair.footing_count
+0 = stair.acquired_turns
+nil = stair.toybox_transform
+snail = HereWedging.model().snail
+false = snail.fits_six_height
+snail_height = for face <- snail.faces, [_, y, _] <- face, do: y
+true = Enum.max(snail_height) > 6
+lattice_control = HeadTailRegistration.selected_cell(CageCensus.resolve([0, 0, 0]))
+nil = lattice_control["latticeToCarrier"]
+rigid_reference = Computatorium.reference()
+scan_limit = TransverseRegarding.limit()
 
 courses =
   for {name, pocket, delta} <- [{"collar-A", one, 1}, {"collar-B", two, -1}],
       {mode, address} <- [{:same, same_index}, {:paired, same_index}, {:particular, diagonal}] do
     {seated, command, act, draft, point, open} = start.(name, pocket, same_index)
     first_draft = seated |> act.("ordinary_aboard", %{}) |> draft.(0) |> point.(0, same_index)
-    {first, _, _} = open.(first_draft, nil)
+    {first, first_plan, _} = open.(first_draft, nil)
     prior = TheatreStanding.current_turn(first)
     1 = prior["index"]
     nil = TerminalBearinging.read(first)
     prior_road = FurnishingSurface.acquired_road(prior)
     held = TwoArrows.held(prior)
+    nil = TwoArrows.closing_read(first_plan, TwoArrows.held(nil))["end"]
+
+    initial_scans =
+      for side <- ~w(A B), lock <- ~w(from toward), step <- [-scan_limit, 0, scan_limit] do
+        state = %{ResponsiveApproach.initial() | bar_scan: step, curvature_lock: lock}
+        reading = TransverseRegarding.locked_curve(rigid_reference, state, first_plan, side)
+
+        source_point =
+          if lock == "from", do: hd(prior_road["path"]), else: List.last(prior_road["path"])
+
+        near.(CardRelationings.point(source_point, side), reading.held)
+        true = reading.returning == Enum.reverse(reading.approaching)
+
+        %{
+          side: side,
+          lock: lock,
+          step: step,
+          source_length: reading.road.source_length,
+          projected_developed: reading.road.unscrolled
+        }
+      end
 
     along = if mode == :same, do: 0, else: delta
     aimed = point.(first, along, address)
@@ -284,6 +321,7 @@ courses =
       received: joined.head,
       road: joined.road,
       road_before: prior_road["registration"],
+      turn_one_transverse_comparisons: initial_scans,
       receiving_center: receiving["center"],
       receiving_corners: receiving["corners"],
       native_address: address_reference["nativeOrdinates"],
@@ -362,12 +400,15 @@ IO.puts(
       particular_address_shift_b: vector.(address_shift, "B"),
       courses: courses,
       civic_cage_ids: civic_ids,
+      prepared_lattice_control: lattice_control,
       law_holds: main_obligations,
       footing: %{
         stations: [12, 24],
         acquired: [],
         interference: preview_footings.interference,
         native_samples: length(preview_footings.native),
+        finite_snail_y_range: [Enum.min(snail_height), Enum.max(snail_height)],
+        contraption_bounds: scene.theatre.contraption,
         transverse: transverse,
         scene_bounds: scene.theatre.bounds,
         aperture_comparisons: perch_checks,
