@@ -2,6 +2,10 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-128 · [One fixed line through two TAMPING positions](tamp-xxvi.md)
+
+Historic Bar endpoints, moving cuts and signed optical inheritance.
+
 ## CR-127 · [What meets at H?](lock-xxvi.md)
 
 Full Gauge endpoint, signed Window and A04 plan.

@@ -901,3 +901,4 @@ Equal and opposed stations, a false Gauge coincidence and chart B ONE-Z pitch. S
 [TAMPING from the Chair · what actually returns?](bill-xxii-janusite-atlas/tamp-xxv.md) · [Plate](bill-xxii-janusite-atlas/tamp-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/tamp-xxv.json) · [Replay](bill-xxii-janusite-atlas/tamp-xxv.py)
 
 Signed Push and Pull, ordered inverses, H and A04 limits. Local source and JS replay. AT REST YELLOW.
+- [CR-128 · XXVI · TAMPING, two WEDGEs and both Bar references](bill-xxii-janusite-atlas/tamp-xxvi.md)
