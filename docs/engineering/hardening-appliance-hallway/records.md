@@ -558,3 +558,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · A SIDE · Standing-Down Handoff · XXV](earline-from-here-standing-down-xxv.md)
 - [EARLINE FROM HERE · XXXVI · Receiving Return and independent Sounding](earline-from-here-xxxvi.md)
 - [EARLINE FROM HERE · XXXVI · interim Floor contact and two-owner browser Return](earline-from-here-xxxvi.md#interim-sounding--floor-contact-and-browser-return)
+- [EARLINE FROM HERE, FROM HERE · XXXVI · B SIDE Receiving Return · Curvature and seated Return](earline-from-here-from-here-xxxvi.md)
