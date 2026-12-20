@@ -834,3 +834,7 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · ONE Table sweep and Macaroni Tunnel as Observationary Netting](bill-xxii-janusite-atlas/tunnel-xxv.md)
 
 [XXV · Purchasing Surfacing, Excursioning and Return THROUGH the Fold](bill-xxii-janusite-atlas/fold-xxv.md)
+
+## Bill Green XXVI · STANDING FOR PROJECTIONING FROM HERE
+
+[CR-120 · Receiving Return](bill-xxii-janusite-atlas/bill-xxvi-receiving.md)
