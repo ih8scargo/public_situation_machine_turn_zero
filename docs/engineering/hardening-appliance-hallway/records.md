@@ -788,3 +788,7 @@ The source-bound Atlas follows both owners’ ordinary courses through the Galle
 ### Bill Green XXIV · Canonical CUBICAL and EX-TENTIONING reciprocal Scissoring
 
 The canonical morphology and visible labels carry forward. The paired signed read distinguishes each owner’s prepared Eye and sacral bearing, Light, represented Line and finite aperture. [Interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7880912751) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-cubical-ex-tentioning.md) · [Signed plates](bill-xxii-janusite-atlas/reciprocal-workshop/ex-tentioning-scissoring.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/ex-tentioning-scissoring-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-cubical-ex-tentioning/return.json)
+
+## Bill Green XXV · Forward Engineering
+
+[Receiving Return · signed Atlas and reciprocal course](bill-xxii-janusite-atlas/bill-xxv-receiving.md)
