@@ -249,8 +249,22 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       ).points
     end
 
-    for {l, r} <- [{0, 0}, {1, 1}, {-1, -1}, {1, -1}, {1, 2}, {0, 1}, {-1, 0}] do
-      assert {:ok, ^state, %{pair: pair}} = preview.(%{"contacts" => contacts.(l, r)})
+    assert state.prepared_seam == Computatorium.reference().seam
+
+    assert {:error, _} =
+             AtRestOnOn.preview_pair(
+               Map.delete(state, :prepared_seam),
+               7,
+               s.draft,
+               @holding,
+               data
+             )
+
+    for side <- ~w(A B), {l, r} <- [{0, 0}, {1, 1}, {-1, -1}, {1, -1}, {1, 2}, {0, 1}, {-1, 0}] do
+      assert {:ok, ^state, %{pair: pair}} =
+               preview.(%{"side" => side, "contacts" => contacts.(l, r)})
+
+      assert pair.side == side
       assert pair.common - pair.differential == l and pair.common + pair.differential == r
       assert pair.subject.pocket == state.subject.pocket
       assert pair.prior == pose.(0)

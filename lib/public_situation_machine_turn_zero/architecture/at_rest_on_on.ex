@@ -35,12 +35,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   def initial_station(cards), do: approach(cards).bar_scan
 
-  def instrument(sources) do
+  def instrument(sources), do: instrument(sources, Computatorium.reference())
+
+  defp instrument(sources, reference) do
     bar = sources[@bar]
     crossing = sources["projectioning-crossing"]
     light = sources["projectioning-light"]
     eye = sources["regarding-eye"]
-    [left, right] = Computatorium.reference().bar
+    [left, right] = reference.bar
     corners = crossing.registration["corners"]
 
     %{
@@ -68,7 +70,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   end
 
   def begin(cards, sources, holding, receiver_revision) do
-    instrument = instrument(sources)
+    reference = Computatorium.reference()
+    instrument = instrument(sources, reference)
 
     with :ok <- eligible(cards, holding),
          %{inside: true, parameter: t} when t > 0 <- instrument.eye.hit,
@@ -79,6 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
        %{
          revision: receiver_revision,
          instrument: instrument,
+         prepared_seam: reference.seam,
          subject: subject,
          token: token(),
          approach: approach,
@@ -144,7 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   @doc "Read two simultaneous Bar purchases without advancing either the held station or its token."
   def preview_pair(
-        %{revision: revision, token: token, closure: nil} = state,
+        %{revision: revision, token: token, closure: nil, prepared_seam: [_, _] = seam} = state,
         revision,
         cards,
         holding,
@@ -175,7 +179,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
          %{"corners" => [p, q, s, t] = face} <- state.subject.receiver do
       # Apply the existing single-station pose to each ordered edge of FOUR.
       # Equal stations recover the ordinary rigid pose. No strain law is assumed.
-      reference = Computatorium.reference()
+      # Only the neutral seam survives from begin/4 in this socket. Never reuse a pose.
+      reference = %{seam: seam}
 
       pose = fn delta, points ->
         TransverseRegarding.move_section(
