@@ -1,0 +1,153 @@
+{
+  "office": "Gobbs · XXV SEVENTH receiver",
+  "authority": {
+    "commit": "e1be8500c76b8f4cd30074b248595a332d55b69d",
+    "path": "docs/correspondencing/conjoint-addendum-xxv-seventh-seam-four-point-receiver-sail-cloth-2026-12-20.md",
+    "section": "SEVEN — GOBBS · SAME executable succession",
+    "sha256": "febde559f2289688341a6dd3396216f524b124d437c54631c37de06f98dae1d3"
+  },
+  "antecedent": "5cb6765d3bbe321b20fe4dd6b5a734325dff8dc6",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry guarded signed receiver readback with exact Return and no new acquisition.",
+      "plan": "carry"
+    }
+  ]
+}
