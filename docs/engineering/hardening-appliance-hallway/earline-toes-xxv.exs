@@ -11,6 +11,13 @@ extra = ~S"""
     assert h.inheritance.next_material_points == []
     refute h.inheritance.cursor_furnishes_length
     assert h.inheritance.next_xt_origin == nil
+    assert h.inheritance.actual_landing == nil
+    assert h.inheritance.yt_toward_yt.material_points == []
+    cancelled = regard(s.pivot, %{"action"=>"return"})
+    assert current(cancelled) == current(s.first)
+    assert receipt(cancelled)["pinning"] == receipt(s.first)["pinning"]
+    assert cancelled["traversaling_purchase"]["turns"] == s.first["traversaling_purchase"]["turns"]
+    assert current(s.held)["index"] == current(cancelled)["index"] + 1
     proposal = FurnishingSurface.ordinary_proposal(s.draft)
     road = FurnishingSurface.road_registration(proposal)
     letters = InscriptionResolution.transport(road["path"], road["developed"], 2, road["projection"])
