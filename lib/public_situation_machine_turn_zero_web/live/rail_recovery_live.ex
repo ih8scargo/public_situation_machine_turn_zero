@@ -48,7 +48,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RailRecoveryLive do
             field={@inspection[:stand]}
             type="select"
             label="Repeatable Regarding stand"
-            options={@stands}
+            options={Enum.map(@stands, &{stand_label(&1), &1})}
           />
           <.input
             field={@inspection[:hand]}
@@ -62,7 +62,7 @@ defmodule PublicSituationMachineTurnZeroWeb.RailRecoveryLive do
         </p>
         <section class="rr-views" aria-label="Paired source-world Regards">
           <article :for={v <- @views}>
-            <h2>{v.kind} · {@stand}</h2>
+            <h2>{v.kind} · {stand_label(@stand)}</h2>
             <p>Camera eye {coord(v.eye)} · target {coord(v.target)}</p>
             <svg
               id={"rr-#{v.kind}"}
@@ -192,6 +192,9 @@ defmodule PublicSituationMachineTurnZeroWeb.RailRecoveryLive do
   end
 
   defp coord(p), do: "[" <> Enum.map_join(p, ", ", &to_string(Float.round(&1 * 1.0, 4))) <> "]"
+
+  defp stand_label("cubical"), do: "CUBICAL"
+  defp stand_label(stand), do: stand
 
   def scene(m, kind, stand) do
     apparatus? =

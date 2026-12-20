@@ -308,3 +308,10 @@ The appointed material Inscriptioning is **100% JANUSITE RIBBONATING SUBSTRATION
 Protect **CON-Jointing-Menting** and **POINTS STANDING TOWARD CON-Jointing-Menting**. The eight appointed points retain IDs J01–J08 and their inherited source Inscriptionings. The title names the signed computational office and its qualifications. Each particular material transport retains its own finite clearance and authority.
 
 [Road-to-HEEx Commissioning §§ FOURTEEN–SEVENTEEN](../docs/architecture/constitutional-operationings/twenty-sixth-road-commissioning.md#fourteen--standing-toward-con-jointing-menting)
+
+
+## December 19, 2026 — CUBICAL · canonical form
+
+**CUBICAL** is the canonical form in every Machine office. Use the uppercase form in titles, ordinary wording, captions, interfaces and current readbacks. Use **one CUBICAL**, **two CUBICAL frames**, or an appropriate counted noun such as **CUBICAL positions**. Resolve dictation and legacy prose to **CUBICAL** before resurfacing them. Preserve the byte-exact custody of signed records, archival source quotations and stable source identifiers. [Conjoint term and measurement offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)
+
+In the countable measure office, use **EX-TENT** for one measurable length and **EX-TENTS** for several. Keep magnitude and unit, signed direction, basis and endpoints available for readback. **EX-TENTIONING** is the Line FOR Projectioning ALONGSIDE WITH the Ray FOR Regarding. It retains its own source, direction and finite incidence. The preserved optical Light, material and authored Inscriptioning have separate records.

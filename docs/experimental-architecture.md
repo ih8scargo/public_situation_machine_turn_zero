@@ -53,7 +53,7 @@ after PULL. PULL adds the wireframe and initial square COB to the same compositi
 The box's reference bounds now have equal dimensions, preserving an actual CUBICAL
 reference rather than a rectangular container. PUFF adds JANUSITE and rounded COB;
 it does not delete or replace the wireframe. The rounded body remains outside the
-initial frame and can respond to activity without being trapped in a cubicle.
+initial frame and can respond to activity without being confined to a fixed view.
 
 Four graspable square handles lie on one bottom turning course. Dragging and
 releasing successive handles turns the same page about its **vertical** axis;
