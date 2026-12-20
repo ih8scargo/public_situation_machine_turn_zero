@@ -1,6 +1,95 @@
 // Run from held checkout with synthetic CR109 environment. No profile data printed.
 import {readFileSync} from "node:fs"
 import {spawnSync} from "node:child_process"
+async function visual(actor,owner,stage){
+  const {page,hook}=actor
+  await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))))
+  const result=await hook.evaluate(el=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    const arch=app.architecture, t=arch.wallTrial, ray=t.ray
+    const objects=arch.group.children
+    const lines=objects.filter(o=>o.isLine && o.geometry.attributes.position)
+    const projected=p=>app.camera.position.clone().fromArray(p).project(app.camera).toArray()
+    const check=points=>{
+      const ideal=points.flat()
+      const errors=lines.map(o=>o.geometry.attributes.position.array).filter(v=>v.length===ideal.length)
+        .map(v=>Math.max(...ideal.map((x,i)=>Math.abs(x-v[i]))))
+      return Math.min(...errors)
+    }
+    const expected=[t.face,t.table.path,[t.from,t.target],arch.seatReading.wall.seam,
+      arch.seatReading.wall.faces.monitor_near,t.room.edges]
+    if(ray)expected.push([ray.center,ray.target])
+    if(t.mobile)expected.push(t.mobile.screen,t.mobile.net,[t.mobile.camera,ray.target],[t.mobile.eye,ray.target])
+    if(t.upper)expected.push(t.upper)
+    const target=ray?.target??t.target
+    const p=projected(target)
+    return {side:arch.side,faces:expected.length,residual:Math.max(...expected.map(check)),
+      marker:objects.some(o=>o.isMesh && o.position.distanceTo(app.camera.position.clone().fromArray(target))<1e-8),
+      bounds:p,visible:arch.group.visible,attached:arch.group.parent===app.scene,
+      turn:app.context.standing.turn,pin:!!arch.seatReading.wall.cob,
+      trial:ray?[ray.center,ray.target,ray.b,ray.back]:[t.target],
+      size:[app.renderer.domElement.width,app.renderer.domElement.height]}
+  })
+  console.log(owner,stage,JSON.stringify(result))
+  assert.ok(result.attached && result.visible && result.marker && result.residual<1e-6)
+  assert.equal(result.pin,owner==="issuer")
+  const canvas=page.locator("#at-rest-canvas")
+  await canvas.screenshot({path:process.env.RAY_VIEWS+"/"+owner+"-"+stage+"-"+result.side+".png"})
+}
+async function checkSweep(w,owner){
+  const {roundabout,mobile}=await import("file://"+process.cwd()+"/assets/js/at-rest-wall.js")
+  const polar=(angle,elevation=0,depth=3)=>roundabout(w,{aim:"polar",angle:String(angle),elevation:String(elevation),depth:String(depth)})
+  const close=(a,b)=>assert.ok(Math.hypot(...a.map((v,i)=>v-b[i]))<1e-9)
+  const outcomes={}
+  for(let i=-360;i<=360;i++){
+    const r=polar(i)
+    close(r.target,polar(i+360).target)
+    close(r.back,r.target)
+    for(const h of r.hits)outcomes[h.state]=(outcomes[h.state]||0)+1
+  }
+  for(const a of [-135.25,0,45.25,90.1,359.999]){
+    for(const e of [-90,-25,25,90]){
+      const r=polar(a,e)
+      close(r.target,r.back)
+    }
+  }
+  for(const bad of [()=>polar(0,91),()=>polar(0,0,0),()=>roundabout(w,{aim:"address"},w.screen)])assert.throws(bad)
+  for(const a of [89.999,89.9999,89.99999,90,90.00001]){
+    try{polar(a); console.log(owner,a,"returned")}catch(e){console.log(owner,a,e.message)}
+  }
+  // Place only synthetic instruments about the existing pin, never change its standing.
+  const target=w.cob?.pin??w.screen
+  const pos=(z,x=0)=>target.map((v,i)=>v+[x,0,z][i]).join(" ")
+  const input={unit:"ft",six:"6",chair:w.body.seat.join(" "),offset:"0 0 0",normal:"0 1 0",
+    x:"1 0 0",y:"0 1 0",right:"1 0 0",up:"0 1 0",glass:pos(-1),width:"1",height:"1",
+    phoneX:"1 0 0",netX:"1 0 0",phoneY:"0 1 0",netY:"0 1 0",phoneW:".2",phoneH:".3",
+    netW:"1",netH:"1",phone:pos(-2.1),net:pos(-.5),optical:pos(-2),viewer:pos(-3),mobile:"catch",aim:"pin"}
+  const trial=(diff={},point=target)=>mobile(w,{...input,...diff},point).verdict
+  assert.throws(()=>trial({optical:pos(0)}),/depth/)
+  if(w.cob){
+    assert.match(trial(),/Registered COB pin reference only/)
+    for(const x of [.5,1])assert.match(trial({net:pos(-.5,x)}),/outside receiving Net/)
+    assert.match(trial({glass:pos(-1,2)}),/check Eye/)
+    assert.match(trial({},w.screen),/changed COB/)
+  }else assert.match(trial(),/Refused/)
+  console.log(owner,trial())
+  const r=polar(0)
+  console.log(owner,"sweep",outcomes,"offsets",r.offsets,"screen",r.center,"target",r.target)
+}
+if(process.argv.includes("--visual")){
+  let src=readFileSync("test/browser/cr109.mjs","utf8").split("  await a.enter()")[0]
+  const after=(key,more)=>{
+    if(!src.includes(key))throw Error(key)
+    src=src.replace(key,key+"\n"+more)
+  }
+  after('assert.equal(seat.wall.facet_assignment,null)','await checkSweep(seat.wall,actor===a?"issuer":"visitor")')
+  after('await result(/Observationary Net · interior/)','await visual(actor,actor===a?"issuer":"visitor","net")')
+  after('assert.match(await output.textContent(),/B target/)','await visual(actor,actor===a?"issuer":"visitor","net")')
+  src=src.replace('        await field("width").fill("0")','        await visual(actor,actor===a?"issuer":"visitor","swing")\n        await field("width").fill("0")')
+  const run=spawnSync(process.execPath,["--input-type=module"],{stdio:["pipe","inherit","inherit"],input:visual.toString()+"\n"+checkSweep.toString()+"\n"+src+
+    "\nassert.equal(evidence.recovered,2); assert.deepEqual(errors,[]); console.log('owner order and reload passed')\n}finally{await browser.close()}"})
+  process.exit(run.status??1)
+}
 async function postCourse(){
   const {chromium}=await import(process.env.STEERING_PLAYWRIGHT)
   const {default:assert}=await import("node:assert/strict")
