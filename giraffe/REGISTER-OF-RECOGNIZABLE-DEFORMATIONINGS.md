@@ -62,3 +62,8 @@ For the Human-appointed singular contemporary PSM office, recognize *extent*, sp
 ## December 19, 2026 — EX-TENT remains · corrective differentiation
 
 Recognize contemporary PSM *extent* / *extents* as **EX-TENT** / **EX-TENTS** in the countable office and dictated *extensioning* as **EX-TENTIONING** in the ING office, as established by referent. Do not automatically change the countable form to the ING form. The Human's corrective appointment supersedes the preceding singular replacement reading. The ING form can stand Furnishing Traversaling BY WAY OF Traversaling Furnishing and vice versa; differentiated authority and actual material acquisition keep their separate offices. Preserve exact historical quotation, numerical measure and signed source identifiers. [Protected corrective appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7c86530d99fc62dc3c95a0933619baeb14cae3a4/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--corrective-appointment--ex-tent--ex-tents--ex-tentioning).
+
+
+## December 19, 2026 — CUBICAL · canonical form
+
+Resolve any conventional spelling or dictation variant for this office to **CUBICAL** when writing or displaying a current readback. Keep **CUBICAL** invariant when the count changes. Preserve exact archival quotations, signed evidence and source identifiers. Read **EX-TENT / EX-TENTS** as the countable length offices and **EX-TENTIONING** as the Line FOR Projectioning. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)

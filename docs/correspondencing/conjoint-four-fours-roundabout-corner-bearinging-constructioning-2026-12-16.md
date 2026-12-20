@@ -5,7 +5,7 @@ December 16, 2026 · Human-directed conjoint addendum, no new Office appointment
 ### ONE — Human furnishing; carry forward, do not re-ask
 FOUR is the Relationing standing THROUGH all FOUR squares standing ALONG THROUGH the Projectioning Crossing. TWO are FROM HERE; TWO are FOR standing Regarding FROM HERE OVER ACROSS TOWARD THERE. This is THE LAWFUL QUADRANGLING MENTING, the SIXTEEN, the FOUR fours.
 
-The Constitutioning Human further confirms: **You can enter from any of the FOUR corners because they all resolve to the same OVER ACROSS Bearinging.** Wire the Machine through this established constitutional Relationing. Do not make the Human repeat it or treat a speculative independently grounded FOUR cubicle as the generating geometry.
+The Constitutioning Human further confirms: **You can enter from any of the FOUR corners because they all resolve to the same OVER ACROSS Bearinging.** Wire the Machine through this established constitutional Relationing. Do not make the Human repeat it or treat a speculative independently grounded FOUR CUBICAL as the generating geometry.
 
 ### TWO — Exact inherited source witness
 [Original Coming Aboard clockwise circuit and separate diagonals](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex#L283-L363):
