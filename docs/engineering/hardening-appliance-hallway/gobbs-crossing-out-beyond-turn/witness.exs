@@ -396,12 +396,134 @@ frame =
      }}
   end
 
+rail = AtRestHarbor.read(scene).rail
+two = rail.prepared_front ++ rail.prepared_back
+8 = length(Enum.uniq(two))
+nil = rail.mounted_route
+nil = rail.acquired_exchange
+road_path = FurnishingSurface.acquired_road(TheatreStanding.current_turn(owner_a))["path"]
+road_origin = hd(road_path)
+
+projection_max = fn points, chart, measure ->
+  origin = signed.(road_origin, chart)
+
+  points
+  |> Enum.map(fn p -> measure.(sub(signed.(p, chart), origin), chart) end)
+  |> Enum.max()
+end
+
+support =
+  for chart <- ~w(A B), into: %{} do
+    axis_projection = fn displacement, side -> dot(displacement, vector.(out, side)) end
+
+    ordered = fn displacement, side ->
+      dot(displacement, vector.(cross(across, up), side)) / det
+    end
+
+    p_two = projection_max.(two, chart, axis_projection)
+    p_road = projection_max.(road_path, chart, axis_projection)
+    o_two = projection_max.(two, chart, ordered)
+    o_road = projection_max.(road_path, chart, ordered)
+    true = p_two > p_road and o_two > o_road
+
+    {chart,
+     %{
+       two_axis_projection: p_two,
+       road_axis_projection: p_road,
+       two_ordered_out: o_two,
+       road_ordered_out: o_road
+     }}
+  end
+
+composition =
+  Jason.decode!(
+    File.read!("docs/architecture/inspectioning/one-working-machine/composition.json")
+  )
+
+four_volume = Enum.find(composition["things"], &(&1["id"] == "quadrangling"))
+box = Enum.concat(four_volume["paths"])
+two_bottom = Enum.min_by(two, &Enum.at(&1, 1)) |> Enum.at(1)
+two_far = Enum.max_by(two, &Enum.at(&1, 2)) |> Enum.at(2)
+four_bottom = Enum.min_by(box, &Enum.at(&1, 1)) |> Enum.at(1)
+four_far = Enum.max_by(box, &Enum.at(&1, 2)) |> Enum.at(2)
+true = two_bottom < four_bottom and two_far > four_far
+b_two = Enum.map(two, &signed.(&1, "B"))
+b_four = Enum.map(box, &signed.(&1, "B"))
+true = Enum.max(Enum.map(b_two, &Enum.at(&1, 2))) > Enum.max(Enum.map(b_four, &Enum.at(&1, 2)))
+true = Enum.max(Enum.map(b_two, &Enum.at(&1, 1))) > Enum.max(Enum.map(b_four, &Enum.at(&1, 1)))
+
+operating =
+  Jason.decode!(
+    File.read!("docs/architecture/inspectioning/one-working-machine/operating-witness.json")
+  )
+
+route = operating["route"]
+[cross_low, cross_high] = route["crossingEnvelope"]
+
+[world_low, world_high] =
+  for extreme <- [&Enum.min/1, &Enum.max/1] do
+    for index <- 0..2, do: extreme.(Enum.map(box, &Enum.at(&1, index)))
+  end
+
+named_crossing =
+  for x <- [hd(cross_low), hd(cross_high)],
+      y <- [Enum.at(cross_low, 1), Enum.at(cross_high, 1)],
+      z <- [List.last(cross_low), List.last(cross_high)],
+      do: [x, y, z]
+
+cross_center = scale(add(cross_low, cross_high), 0.5)
+cob_displacement = sub(route["cob"], cross_center)
+close.(cob_displacement, [0, 2.5, 2.5])
+
+relative_offsets =
+  Enum.zip_with(sub(world_low, cross_low), sub(world_high, cross_high), &[&1, &2])
+
+true = hd(hd(relative_offsets)) > 0
+false = route["actualCourseAuthorized"]
+nil = route["receipt"]
+
+named_support =
+  for chart <- ~w(A B), into: %{} do
+    ordered = fn d, side -> dot(d, vector.(cross(across, up), side)) / det end
+    crossing_out = projection_max.(named_crossing, chart, ordered)
+    road_out = projection_max.(road_path, chart, ordered)
+    true = crossing_out > road_out
+
+    {chart,
+     %{
+       crossing_ordered_out: crossing_out,
+       road_ordered_out: road_out,
+       excess: crossing_out - road_out
+     }}
+  end
+
 IO.puts(
   Jason.encode!(
     %{
       owners: owners,
       reference: frame,
       census: census,
+      named_crossing: %{
+        source: "operating-witness.json#/route/crossingEnvelope",
+        bounds: route["crossingEnvelope"],
+        center_to_cob: cob_displacement,
+        cob_ordered_coordinates: coordinates.(cob_displacement),
+        signed_support: named_support,
+        translation_intervals_at_fixed_orientation: relative_offsets,
+        actual_course_authorized: route["actualCourseAuthorized"],
+        receipt: route["receipt"]
+      },
+      prepared_out_support: %{
+        scope: "Knotting Rail TWO and complete authored Road compared at the Road origin",
+        a_origin: road_origin,
+        signed: support,
+        four_containment_a: %{
+          two_min_y: two_bottom,
+          four_min_y: four_bottom,
+          two_max_z: two_far,
+          four_max_z: four_far
+        }
+      },
       pointing_read: %{
         source: pointing["source"],
         a: fifth_delta,

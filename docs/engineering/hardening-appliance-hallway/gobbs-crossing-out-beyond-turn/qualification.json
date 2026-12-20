@@ -1,0 +1,2173 @@
+{
+  "print": "1c2a53129681592e4db2d182c0d759a0602cc6e4",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "native": {
+    "reference": {
+      "A": {
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "axes": {
+          "out": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "across": [
+            1,
+            0,
+            0
+          ]
+        },
+        "cob": [
+          3,
+          6.13,
+          1.5
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "structural_table": [
+          6,
+          3,
+          -2
+        ],
+        "finished_table": [
+          6,
+          3.02,
+          -2
+        ],
+        "four_center": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "crossing_center": [
+          3,
+          1.75,
+          -2.0875
+        ]
+      },
+      "B": {
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "axes": {
+          "out": [
+            0.0,
+            0.7071067811865479,
+            -0.707106781186547
+          ],
+          "up": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "cob": [
+          6.0,
+          6.52,
+          -5.73
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "structural_table": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "finished_table": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "four_center": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "crossing_center": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ]
+      }
+    },
+    "census": {
+      "addresses": 512,
+      "boundaryFaces": 384,
+      "bounds": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "curvedInscriptionPositions": 25,
+      "geometrySource": "source-world.json#/eight · Floatationing.Diorama.address/1",
+      "interiorInterfaces": 1344,
+      "localFaces": 3072,
+      "missing": [
+        "signedFaceOfficeAssignment",
+        "interfaceSeamAndStitchRegistration"
+      ],
+      "officeAppointments": [
+        {
+          "office": "First Projectioning · FROM HERE",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "Second Projectioning · THROUGH Regarding",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "Third Projectioning · THROUGH Appointmenting TOWARD the LONGHOUSE Gallery Road",
+          "source": "machine-atlas/third/opening-the-tuple/README.md#e-reciprocal-presentationing-and-three-projectionings"
+        },
+        {
+          "office": "HOLDING THE LINE",
+          "source": "twenty-sixth-seven-re-referencing.md#final-pre-issuance-appointmenting--at-rest-three-four-and-512-cages"
+        },
+        {
+          "office": "PURCHASING SURFACE · Reciprocal Bearing",
+          "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+        },
+        {
+          "office": "RESONANCING THROUGH THE RETURN · STANDINGING LANDINGING",
+          "source": "twenty-eighth-re-standing.md#six-cubical-offices"
+        }
+      ],
+      "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
+    },
+    "owners": [
+      {
+        "term": "971c23e9b6a306992533d016f130876bdcd44419042b76b525ae7e1afb5c1ed3",
+        "address": [
+          0.0,
+          0.0
+        ],
+        "from": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "holding": "fixture-A",
+        "turn": 3,
+        "bearing": 49.460593137499636,
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "occurrence": {
+          "occasion": 15,
+          "operation": "surface_open",
+          "reference": "eighteenth:configuration/here/0",
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          }
+        },
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "next_prepared": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "apertureOffice": "retained",
+          "bearing": 49.460593137499636,
+          "from": 3,
+          "pocket": "rooming:pretend/01/pocketing/02"
+        },
+        "road": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+        "coefficients": {
+          "across": 2.498361316135508,
+          "up_by": -2.814113804110867,
+          "out_by": 2.890813464807651
+        },
+        "reads": {
+          "A": {
+            "head": {
+              "origin": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "reversed": {
+                "parameter": -1.0000000000000002,
+                "point": [
+                  5.498361316135508,
+                  1.6300000000000001,
+                  -0.9558861958891289
+                ],
+                "inside": true,
+                "uv": [
+                  0.49999999999999983,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 1.0000000000000002,
+                "point": [
+                  5.498361316135508,
+                  1.6300000000000001,
+                  -0.9558861958891289
+                ],
+                "inside": true,
+                "uv": [
+                  0.49999999999999983,
+                  0.5
+                ]
+              },
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "axis": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ]
+            },
+            "tail": {
+              "origin": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "reversed": {
+                "parameter": -1.0000000000000002,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.49999999999999994,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 1.0000000000000002,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.49999999999999994,
+                  0.5
+                ]
+              },
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "axis": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ]
+            },
+            "end_axis_cosine": 0.2556132139567455,
+            "receiver_regard": [
+              1.0,
+              -1.0
+            ],
+            "holding_chart": true,
+            "frame_inverse_u": 0.0,
+            "fifth": {
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": "confirmed",
+              "purchase": {
+                "cloth": [
+                  [
+                    2.5316199980143086,
+                    1.275,
+                    -0.9878613758561016
+                  ],
+                  [
+                    2.3620938173583728,
+                    1.275,
+                    -1.9327745327505386
+                  ],
+                  [
+                    2.3620938173583728,
+                    1.4949999999999997,
+                    -1.9327745327505386
+                  ],
+                  [
+                    2.5316199980143086,
+                    1.4949999999999997,
+                    -0.9878613758561016
+                  ]
+                ],
+                "clothSource": "/piece/fittings/sail/0/0–3",
+                "establishedAt": 15,
+                "fifthPoint": null,
+                "four": [
+                  [
+                    5.851540859168708,
+                    -0.3700000000000001,
+                    1.0126828809742807
+                  ],
+                  [
+                    5.145181773102308,
+                    -0.3700000000000001,
+                    -2.9244552727525397
+                  ],
+                  [
+                    5.145181773102308,
+                    3.63,
+                    -2.9244552727525397
+                  ],
+                  [
+                    5.851540859168708,
+                    3.63,
+                    1.0126828809742807
+                  ]
+                ],
+                "fromHead": {
+                  "address": 1,
+                  "identity": "3e8984fc5841134b5f484e9fbf1e6d034b3011ccb5c200f780ee639393f995f9",
+                  "material": "card-pretend/10",
+                  "revision": "f1d553d201ac6cdf3dee7dc0f43b2c4af16f471380889ef341c1de9756bd6ceb",
+                  "turn": 2
+                },
+                "inaugural": null,
+                "opening": 3,
+                "openingHead": {
+                  "address": 1,
+                  "identity": "65c686e21da6f9fae571950d90e1ae94e3b016b58982b2668dfa3d2425ff8366",
+                  "material": "card-pretend/15",
+                  "revision": "971c23e9b6a306992533d016f130876bdcd44419042b76b525ae7e1afb5c1ed3"
+                },
+                "openingMaterial": {
+                  "material": "card-pretend/15",
+                  "revision": "971c23e9b6a306992533d016f130876bdcd44419042b76b525ae7e1afb5c1ed3",
+                  "turn": 3
+                },
+                "openingTail": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "pointingable": {
+                  "extent": 0.5,
+                  "origin": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "outComparison": [
+                    [
+                      3,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      3.0,
+                      2.7535533905932734,
+                      -0.6464466094067259
+                    ]
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+                },
+                "receiver": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "regarding": null,
+                "twoTowardThree": [
+                  [
+                    3,
+                    1,
+                    -3
+                  ],
+                  [
+                    6,
+                    3.02,
+                    -2
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "pinning": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "from_head": {
+                "address": 1,
+                "identity": "3e8984fc5841134b5f484e9fbf1e6d034b3011ccb5c200f780ee639393f995f9",
+                "material": "card-pretend/10",
+                "revision": "f1d553d201ac6cdf3dee7dc0f43b2c4af16f471380889ef341c1de9756bd6ceb",
+                "turn": 2
+              }
+            },
+            "card_return_ids": [
+              "eighteenth:configuration/across/0",
+              "eighteenth:configuration/across/1",
+              "eighteenth:configuration/across/2",
+              "eighteenth:configuration/across/3",
+              "eighteenth:configuration/across/4",
+              "eighteenth:configuration/across/5",
+              "eighteenth:configuration/across/6",
+              "eighteenth:configuration/across/7",
+              "eighteenth:configuration/across/8",
+              "eighteenth:configuration/across/9"
+            ]
+          },
+          "B": {
+            "head": {
+              "origin": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ],
+              "reversed": {
+                "parameter": -1.0000000000000002,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110871,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999998,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 1.0000000000000002,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110871,
+                  -1.2300000000000002
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999998,
+                  0.5
+                ]
+              },
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "axis": [
+                0.47089314768550494,
+                0.7665115911219278,
+                -0.4367145797183427
+              ]
+            },
+            "tail": {
+              "origin": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "reversed": {
+                "parameter": -0.9999999999999998,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000002,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 0.9999999999999998,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000002,
+                  0.5
+                ]
+              },
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "axis": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ]
+            },
+            "end_axis_cosine": 0.2556132139567455,
+            "receiver_regard": [
+              1.0,
+              -1.0
+            ],
+            "holding_chart": false,
+            "frame_inverse_u": 4.440892098500626e-16,
+            "fifth": {
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "phase": "confirmed",
+              "purchase": {
+                "cloth": [
+                  [
+                    5.531619998014309,
+                    4.032138624143898,
+                    -0.875
+                  ],
+                  [
+                    5.362093817358373,
+                    3.087225467249461,
+                    -0.875
+                  ],
+                  [
+                    5.362093817358373,
+                    3.087225467249461,
+                    -1.0949999999999998
+                  ],
+                  [
+                    5.531619998014309,
+                    4.032138624143898,
+                    -1.0949999999999998
+                  ]
+                ],
+                "clothSource": "/piece/fittings/sail/0/0–3",
+                "establishedAt": 15,
+                "fifthPoint": null,
+                "four": [
+                  [
+                    8.851540859168708,
+                    6.0326828809742805,
+                    0.77
+                  ],
+                  [
+                    8.145181773102308,
+                    2.09554472724746,
+                    0.77
+                  ],
+                  [
+                    8.145181773102308,
+                    2.09554472724746,
+                    -3.23
+                  ],
+                  [
+                    8.851540859168708,
+                    6.0326828809742805,
+                    -3.23
+                  ]
+                ],
+                "fromHead": {
+                  "address": 1,
+                  "identity": "3e8984fc5841134b5f484e9fbf1e6d034b3011ccb5c200f780ee639393f995f9",
+                  "material": "card-pretend/10",
+                  "revision": "f1d553d201ac6cdf3dee7dc0f43b2c4af16f471380889ef341c1de9756bd6ceb",
+                  "turn": 2
+                },
+                "inaugural": null,
+                "opening": 3,
+                "openingHead": {
+                  "address": 1,
+                  "identity": "65c686e21da6f9fae571950d90e1ae94e3b016b58982b2668dfa3d2425ff8366",
+                  "material": "card-pretend/15",
+                  "revision": "971c23e9b6a306992533d016f130876bdcd44419042b76b525ae7e1afb5c1ed3"
+                },
+                "openingMaterial": {
+                  "material": "card-pretend/15",
+                  "revision": "971c23e9b6a306992533d016f130876bdcd44419042b76b525ae7e1afb5c1ed3",
+                  "turn": 3
+                },
+                "openingTail": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "pointingable": {
+                  "extent": 0.5,
+                  "origin": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ],
+                  "outComparison": [
+                    [
+                      6.0,
+                      4.02,
+                      -2.0
+                    ],
+                    [
+                      6.0,
+                      4.3735533905932735,
+                      -2.3535533905932735
+                    ]
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+                },
+                "receiver": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "regarding": null,
+                "twoTowardThree": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ],
+                  [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "pinning": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "from_head": {
+                "address": 1,
+                "identity": "3e8984fc5841134b5f484e9fbf1e6d034b3011ccb5c200f780ee639393f995f9",
+                "material": "card-pretend/10",
+                "revision": "f1d553d201ac6cdf3dee7dc0f43b2c4af16f471380889ef341c1de9756bd6ceb",
+                "turn": 2
+              }
+            },
+            "card_return_ids": [
+              "eighteenth:configuration/here/0",
+              "eighteenth:configuration/here/1",
+              "eighteenth:configuration/here/2",
+              "eighteenth:configuration/here/3",
+              "eighteenth:configuration/here/4",
+              "eighteenth:configuration/here/5",
+              "eighteenth:configuration/here/6",
+              "eighteenth:configuration/here/7",
+              "eighteenth:configuration/here/8",
+              "eighteenth:configuration/here/9"
+            ]
+          }
+        },
+        "ticks": {
+          "forward": {
+            "movement": {
+              "ordered": {
+                "across": 1.996474244846407e-05,
+                "up_by": -1.2845290248922959e-05,
+                "out_by": 3.1342165639488846e-05
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                1.996474244846407e-05,
+                9.316967611831588e-06,
+                2.216225786075458e-05
+              ],
+              "dot_products": {
+                "out": 2.2259173798165988e-05,
+                "up": 9.316967611831588e-06,
+                "across": 1.996474244846407e-05
+              }
+            },
+            "arrival": null,
+            "movement_b": [
+              1.9964742448586037e-05,
+              2.2162257860891543e-05,
+              -9.316967611638916e-06
+            ],
+            "finite_gauge": {
+              "nearest": {
+                "address": "/stations/0→1",
+                "parameter": 0,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "toward": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "closest": [
+                  3.056750418760469,
+                  1.6557956448911222,
+                  -3.1263986599664992
+                ],
+                "residual": 0.7569923073808847
+              },
+              "distinctContacts": 0
+            },
+            "station_address": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            }
+          },
+          "reverse": {
+            "movement": {
+              "ordered": {
+                "across": -1.9954731704344584e-05,
+                "up_by": 3.213179168099747e-05,
+                "out_by": -1.4837387362257925e-05
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                -1.9954731704344584e-05,
+                2.1640174462053327e-05,
+                -1.0491617218944167e-05
+              ],
+              "dot_products": {
+                "out": 7.88322042704887e-06,
+                "up": 2.1640174462053327e-05,
+                "across": -1.9954731704344584e-05
+              }
+            },
+            "arrival": null,
+            "movement_b": [
+              -1.995473170435247e-05,
+              -1.0491617219443583e-05,
+              -2.164017446215638e-05
+            ],
+            "finite_gauge": {
+              "nearest": {
+                "address": "/stations/0→1",
+                "parameter": 0,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "toward": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "closest": [
+                  3.056750418760469,
+                  1.6557956448911222,
+                  -3.1263986599664992
+                ],
+                "residual": 0.7569923073808847
+              },
+              "distinctContacts": 0
+            },
+            "station_address": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            }
+          }
+        },
+        "movement_b": [
+          2.498361316135508,
+          2.0441138041108706,
+          0.77
+        ],
+        "elected_chart": "A",
+        "preceding": 2,
+        "native_road_measures": {
+          "opening": {
+            "origin": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "from": [
+              0,
+              0,
+              -1
+            ],
+            "degrees": 90,
+            "toward": [
+              0.0,
+              1.0,
+              -6.123233995736766e-17
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "cob": {
+            "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+            "prospective": [
+              [
+                6,
+                4,
+                -2
+              ],
+              [
+                5.783471682147557,
+                4.0,
+                -1.5493166437863595
+              ]
+            ],
+            "rise": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6,
+                4,
+                -2
+              ]
+            ]
+          },
+          "cubical": {
+            "source": "RoomToyBox.origin/0 · SIX native World comparison",
+            "bounds": [
+              [
+                1.5,
+                0,
+                -5.5
+              ],
+              [
+                7.5,
+                6,
+                0.5
+              ]
+            ]
+          },
+          "re_step": {
+            "source": "Atlas II L13 detached comparison · signed originating frame",
+            "extent": 1.0,
+            "points": [
+              [
+                3.0,
+                2.4,
+                -2.5
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.5
+              ]
+            ]
+          }
+        },
+        "movement_a": [
+          2.498361316135508,
+          -0.77,
+          2.0441138041108706
+        ],
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "material_marks": 22,
+        "tail_bend_degrees": 15.969717576977446,
+        "head_predecessor_registered": true,
+        "toe_source": [
+          [
+            3.0,
+            2.8609255408575494,
+            -3.1937721491473314
+          ],
+          [
+            3.0917959709832554,
+            2.9037640643574316,
+            -3.0918722130594625
+          ]
+        ],
+        "card": {
+          "turn": 3,
+          "material_delta": 0,
+          "seat": [
+            3,
+            1,
+            -3
+          ]
+        }
+      },
+      {
+        "term": "f1f2c35b7109a3aa9c8fd9a460dfeba741dca414d5d6cfe10e9442c51c2ad7b9",
+        "address": [
+          0.0,
+          0.0
+        ],
+        "from": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "holding": "fixture-B",
+        "turn": 3,
+        "bearing": 48.210593137499636,
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "occurrence": {
+          "occasion": 15,
+          "operation": "surface_open",
+          "reference": "eighteenth:configuration/here/0",
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          }
+        },
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "next_prepared": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "apertureOffice": "retained",
+          "bearing": 48.210593137499636,
+          "from": 3,
+          "pocket": "rooming:pretend/01/pocketing/02"
+        },
+        "road": "ab33f24e2063c28545e4103b0bb637913423e54f8c40698e05b48d86f9ceb39d",
+        "coefficients": {
+          "across": 2.498361316135508,
+          "up_by": -2.814113804110867,
+          "out_by": 2.890813464807651
+        },
+        "reads": {
+          "A": {
+            "head": {
+              "origin": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "reversed": {
+                "parameter": -0.9999999999999999,
+                "point": [
+                  5.498361316135508,
+                  1.6299999999999997,
+                  -0.9558861958891296
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000001,
+                  0.49999999999999994
+                ]
+              },
+              "forward": {
+                "parameter": 0.9999999999999999,
+                "point": [
+                  5.498361316135508,
+                  1.6299999999999997,
+                  -0.9558861958891296
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000001,
+                  0.49999999999999994
+                ]
+              },
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "axis": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ]
+            },
+            "tail": {
+              "origin": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "reversed": {
+                "parameter": -1.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 1.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "axis": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ]
+            },
+            "end_axis_cosine": 0.2556132139567455,
+            "receiver_regard": [
+              1.0,
+              -1.0
+            ],
+            "holding_chart": false,
+            "frame_inverse_u": 0.0,
+            "fifth": {
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": "confirmed",
+              "purchase": {
+                "cloth": [
+                  [
+                    2.52201685125116,
+                    1.275,
+                    -0.9818218951308582
+                  ],
+                  [
+                    2.373144185120763,
+                    1.275,
+                    -1.930208382423474
+                  ],
+                  [
+                    2.373144185120763,
+                    1.4949999999999997,
+                    -1.930208382423474
+                  ],
+                  [
+                    2.52201685125116,
+                    1.4949999999999997,
+                    -0.9818218951308582
+                  ]
+                ],
+                "clothSource": "/piece/fittings/sail/0/0–3",
+                "establishedAt": 15,
+                "fifthPoint": null,
+                "four": [
+                  [
+                    5.808512703907169,
+                    -0.3700000000000001,
+                    1.0199189859704871
+                  ],
+                  [
+                    5.188209928363847,
+                    -0.3700000000000001,
+                    -2.931691377748746
+                  ],
+                  [
+                    5.188209928363847,
+                    3.63,
+                    -2.931691377748746
+                  ],
+                  [
+                    5.808512703907169,
+                    3.63,
+                    1.0199189859704871
+                  ]
+                ],
+                "fromHead": {
+                  "address": 1,
+                  "identity": "a73a5521a3e10e3b00bc56be0e418705fedc4a5dda808711c5a7b8638e351be5",
+                  "material": "card-pretend/10",
+                  "revision": "c2cc2e1334232c1a50176ada6a3b494c538d5cba86800ebbbc9fc03b57045a2e",
+                  "turn": 2
+                },
+                "inaugural": null,
+                "opening": 3,
+                "openingHead": {
+                  "address": 1,
+                  "identity": "db9847792599080bab67f56c80425825c19fa09b96daef2e36fc8e1ba9c047d1",
+                  "material": "card-pretend/15",
+                  "revision": "f1f2c35b7109a3aa9c8fd9a460dfeba741dca414d5d6cfe10e9442c51c2ad7b9"
+                },
+                "openingMaterial": {
+                  "material": "card-pretend/15",
+                  "revision": "f1f2c35b7109a3aa9c8fd9a460dfeba741dca414d5d6cfe10e9442c51c2ad7b9",
+                  "turn": 3
+                },
+                "openingTail": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "pointingable": {
+                  "extent": 0.5,
+                  "origin": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "outComparison": [
+                    [
+                      3,
+                      2.4,
+                      -1
+                    ],
+                    [
+                      3.0,
+                      2.7535533905932734,
+                      -0.6464466094067259
+                    ]
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+                },
+                "receiver": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "regarding": null,
+                "twoTowardThree": [
+                  [
+                    3,
+                    1,
+                    -3
+                  ],
+                  [
+                    6,
+                    3.02,
+                    -2
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "pinning": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "from_head": {
+                "address": 1,
+                "identity": "a73a5521a3e10e3b00bc56be0e418705fedc4a5dda808711c5a7b8638e351be5",
+                "material": "card-pretend/10",
+                "revision": "c2cc2e1334232c1a50176ada6a3b494c538d5cba86800ebbbc9fc03b57045a2e",
+                "turn": 2
+              }
+            },
+            "card_return_ids": [
+              "eighteenth:configuration/across/0",
+              "eighteenth:configuration/across/1",
+              "eighteenth:configuration/across/2",
+              "eighteenth:configuration/across/3",
+              "eighteenth:configuration/across/4",
+              "eighteenth:configuration/across/5",
+              "eighteenth:configuration/across/6",
+              "eighteenth:configuration/across/7",
+              "eighteenth:configuration/across/8",
+              "eighteenth:configuration/across/9"
+            ]
+          },
+          "B": {
+            "head": {
+              "origin": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ],
+              "reversed": {
+                "parameter": -0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.2299999999999995
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4999999999999999
+                ]
+              },
+              "forward": {
+                "parameter": 0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.2299999999999998
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.49999999999999994
+                ]
+              },
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "axis": [
+                0.47089314768550494,
+                0.7665115911219278,
+                -0.4367145797183427
+              ]
+            },
+            "tail": {
+              "origin": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "reversed": {
+                "parameter": -0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000003,
+                  0.5
+                ]
+              },
+              "forward": {
+                "parameter": 0.9999999999999999,
+                "point": [
+                  8.498361316135508,
+                  4.064113804110869,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5000000000000003,
+                  0.5
+                ]
+              },
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "axis": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ]
+            },
+            "end_axis_cosine": 0.2556132139567455,
+            "receiver_regard": [
+              1.0,
+              -1.0
+            ],
+            "holding_chart": true,
+            "frame_inverse_u": 4.440892098500626e-16,
+            "fifth": {
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "phase": "confirmed",
+              "purchase": {
+                "cloth": [
+                  [
+                    5.52201685125116,
+                    4.038178104869141,
+                    -0.875
+                  ],
+                  [
+                    5.373144185120763,
+                    3.089791617576526,
+                    -0.875
+                  ],
+                  [
+                    5.373144185120763,
+                    3.089791617576526,
+                    -1.0949999999999998
+                  ],
+                  [
+                    5.52201685125116,
+                    4.038178104869141,
+                    -1.0949999999999998
+                  ]
+                ],
+                "clothSource": "/piece/fittings/sail/0/0–3",
+                "establishedAt": 15,
+                "fifthPoint": null,
+                "four": [
+                  [
+                    8.80851270390717,
+                    6.039918985970487,
+                    0.77
+                  ],
+                  [
+                    8.188209928363847,
+                    2.0883086222512537,
+                    0.77
+                  ],
+                  [
+                    8.188209928363847,
+                    2.0883086222512537,
+                    -3.23
+                  ],
+                  [
+                    8.80851270390717,
+                    6.039918985970487,
+                    -3.23
+                  ]
+                ],
+                "fromHead": {
+                  "address": 1,
+                  "identity": "a73a5521a3e10e3b00bc56be0e418705fedc4a5dda808711c5a7b8638e351be5",
+                  "material": "card-pretend/10",
+                  "revision": "c2cc2e1334232c1a50176ada6a3b494c538d5cba86800ebbbc9fc03b57045a2e",
+                  "turn": 2
+                },
+                "inaugural": null,
+                "opening": 3,
+                "openingHead": {
+                  "address": 1,
+                  "identity": "db9847792599080bab67f56c80425825c19fa09b96daef2e36fc8e1ba9c047d1",
+                  "material": "card-pretend/15",
+                  "revision": "f1f2c35b7109a3aa9c8fd9a460dfeba741dca414d5d6cfe10e9442c51c2ad7b9"
+                },
+                "openingMaterial": {
+                  "material": "card-pretend/15",
+                  "revision": "f1f2c35b7109a3aa9c8fd9a460dfeba741dca414d5d6cfe10e9442c51c2ad7b9",
+                  "turn": 3
+                },
+                "openingTail": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "pointingable": {
+                  "extent": 0.5,
+                  "origin": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ],
+                  "outComparison": [
+                    [
+                      6.0,
+                      4.02,
+                      -2.0
+                    ],
+                    [
+                      6.0,
+                      4.3735533905932735,
+                      -2.3535533905932735
+                    ]
+                  ],
+                  "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+                },
+                "receiver": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0.0,
+                    0.0
+                  ]
+                ],
+                "regarding": null,
+                "twoTowardThree": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ],
+                  [
+                    9.0,
+                    3.0199999999999996,
+                    -2.62
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "pinning": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "from_head": {
+                "address": 1,
+                "identity": "a73a5521a3e10e3b00bc56be0e418705fedc4a5dda808711c5a7b8638e351be5",
+                "material": "card-pretend/10",
+                "revision": "c2cc2e1334232c1a50176ada6a3b494c538d5cba86800ebbbc9fc03b57045a2e",
+                "turn": 2
+              }
+            },
+            "card_return_ids": [
+              "eighteenth:configuration/here/0",
+              "eighteenth:configuration/here/1",
+              "eighteenth:configuration/here/2",
+              "eighteenth:configuration/here/3",
+              "eighteenth:configuration/here/4",
+              "eighteenth:configuration/here/5",
+              "eighteenth:configuration/here/6",
+              "eighteenth:configuration/here/7",
+              "eighteenth:configuration/here/8",
+              "eighteenth:configuration/here/9"
+            ]
+          }
+        },
+        "ticks": {
+          "forward": {
+            "movement": {
+              "ordered": {
+                "across": 1.996474244846407e-05,
+                "up_by": -1.2845290248922959e-05,
+                "out_by": 3.1342165639488846e-05
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                1.996474244846407e-05,
+                9.316967611831588e-06,
+                2.216225786075458e-05
+              ],
+              "dot_products": {
+                "out": 2.2259173798165988e-05,
+                "up": 9.316967611831588e-06,
+                "across": 1.996474244846407e-05
+              }
+            },
+            "arrival": null,
+            "movement_b": [
+              1.9964742448586037e-05,
+              2.2162257860891543e-05,
+              -9.316967611638916e-06
+            ],
+            "finite_gauge": {
+              "nearest": {
+                "address": "/stations/0→1",
+                "parameter": 0,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "toward": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "closest": [
+                  3.056750418760469,
+                  1.6557956448911222,
+                  -3.1263986599664992
+                ],
+                "residual": 0.7569923073808847
+              },
+              "distinctContacts": 0
+            },
+            "station_address": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            }
+          },
+          "reverse": {
+            "movement": {
+              "ordered": {
+                "across": -1.9954731704344584e-05,
+                "up_by": 3.213179168099747e-05,
+                "out_by": -1.4837387362257925e-05
+              },
+              "frame": {
+                "out": [
+                  0,
+                  0.7071067811865469,
+                  0.707106781186548
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "across": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "world": [
+                -1.9954731704344584e-05,
+                2.1640174462053327e-05,
+                -1.0491617218944167e-05
+              ],
+              "dot_products": {
+                "out": 7.88322042704887e-06,
+                "up": 2.1640174462053327e-05,
+                "across": -1.9954731704344584e-05
+              }
+            },
+            "arrival": null,
+            "movement_b": [
+              -1.995473170435247e-05,
+              -1.0491617219443583e-05,
+              -2.164017446215638e-05
+            ],
+            "finite_gauge": {
+              "nearest": {
+                "address": "/stations/0→1",
+                "parameter": 0,
+                "from": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "toward": [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "closest": [
+                  3.056750418760469,
+                  1.6557956448911222,
+                  -3.1263986599664992
+                ],
+                "residual": 0.7569923073808847
+              },
+              "distinctContacts": 0
+            },
+            "station_address": {
+              "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+              "thing": "gauge",
+              "station": "toy-box/rail/gauge/gauge",
+              "purpose": "read-prepared-gauge"
+            }
+          }
+        },
+        "movement_b": [
+          2.498361316135508,
+          2.0441138041108706,
+          0.77
+        ],
+        "elected_chart": "B",
+        "preceding": 2,
+        "native_road_measures": {
+          "opening": {
+            "origin": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "from": [
+              0,
+              0,
+              -1
+            ],
+            "degrees": 90,
+            "toward": [
+              0.0,
+              1.0,
+              -6.123233995736766e-17
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ]
+          },
+          "cob": {
+            "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+            "prospective": [
+              [
+                6,
+                4,
+                -2
+              ],
+              [
+                5.783471682147557,
+                4.0,
+                -1.5493166437863595
+              ]
+            ],
+            "rise": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6,
+                4,
+                -2
+              ]
+            ]
+          },
+          "cubical": {
+            "source": "RoomToyBox.origin/0 · SIX native World comparison",
+            "bounds": [
+              [
+                1.5,
+                0,
+                -5.5
+              ],
+              [
+                7.5,
+                6,
+                0.5
+              ]
+            ]
+          },
+          "re_step": {
+            "source": "Atlas II L13 detached comparison · signed originating frame",
+            "extent": 1.0,
+            "points": [
+              [
+                3.0,
+                2.4,
+                -2.5
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.5
+              ]
+            ]
+          }
+        },
+        "movement_a": [
+          2.498361316135508,
+          -0.77,
+          2.0441138041108706
+        ],
+        "developed": 3.592112571238583,
+        "chord": 3.318600685547896,
+        "material_marks": 22,
+        "tail_bend_degrees": 15.969717576977446,
+        "head_predecessor_registered": true,
+        "toe_source": [
+          [
+            3.0,
+            2.8609255408575494,
+            -3.1937721491473314
+          ],
+          [
+            3.0917959709832554,
+            2.9037640643574316,
+            -3.0918722130594625
+          ]
+        ],
+        "card": {
+          "turn": 3,
+          "material_delta": 0,
+          "seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      }
+    ],
+    "named_crossing": {
+      "source": "operating-witness.json#/route/crossingEnvelope",
+      "bounds": [
+        [
+          2,
+          2.63,
+          -2
+        ],
+        [
+          4,
+          4.63,
+          0
+        ]
+      ],
+      "receipt": null,
+      "center_to_cob": [
+        0.0,
+        2.5,
+        2.5
+      ],
+      "cob_ordered_coordinates": {
+        "across": 0.0,
+        "up_by": 3.7682219008410574e-15,
+        "out_by": 3.535533905932735
+      },
+      "signed_support": {
+        "A": {
+          "road_ordered_out": 2.890813464807651,
+          "crossing_ordered_out": 4.242640687119282,
+          "excess": 1.351827222311631
+        },
+        "B": {
+          "road_ordered_out": 2.890813464807651,
+          "crossing_ordered_out": 4.242640687119282,
+          "excess": 1.351827222311631
+        }
+      },
+      "translation_intervals_at_fixed_orientation": [
+        [
+          0.5,
+          2.5
+        ],
+        [
+          -0.6299999999999999,
+          1.37
+        ],
+        [
+          -2.5,
+          -0.5
+        ]
+      ],
+      "actual_course_authorized": false
+    },
+    "prepared_out_support": {
+      "scope": "Knotting Rail TWO and complete authored Road compared at the Road origin",
+      "signed": {
+        "A": {
+          "two_axis_projection": 2.2770885888691343,
+          "road_axis_projection": 1.082152419232507,
+          "two_ordered_out": 4.2289080583924505,
+          "road_ordered_out": 2.890813464807651
+        },
+        "B": {
+          "two_axis_projection": 2.277088588869134,
+          "road_axis_projection": 1.0821524192325067,
+          "two_ordered_out": 4.2289080583924505,
+          "road_ordered_out": 2.890813464807651
+        }
+      },
+      "a_origin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "four_containment_a": {
+        "two_min_y": 0.6299999999999999,
+        "four_min_y": 2,
+        "two_max_z": -0.009710434896259335,
+        "four_max_z": -0.5
+      }
+    },
+    "pointing_read": {
+      "b": [
+        0.0,
+        0.35355339059327395,
+        -0.3535533905932735
+      ],
+      "a": [
+        0.0,
+        0.3535533905932735,
+        0.35355339059327406
+      ],
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "coefficients": {
+        "across": 0.0,
+        "up_by": 0.0,
+        "out_by": 0.5000000000000001
+      }
+    },
+    "prepared_four_to_five": {
+      "A": {
+        "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "prepared_through": {
+          "from": [
+            6,
+            3,
+            -2
+          ],
+          "toward": [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          "wall": {
+            "signed": 1.4999999999999998,
+            "parameter": 0.6666666666666671,
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105412
+            ],
+            "inside": true,
+            "uv": [
+              0.4999999999999999,
+              0.49999999999999994
+            ]
+          }
+        },
+        "shifted": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            7.313450472205857,
+            2.764723460896982,
+            -2.171734700075196
+          ],
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "prepared_route": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ]
+        ],
+        "finite_passage": {
+          "entrance": null,
+          "departure": null,
+          "terminal_purchase": null,
+          "through_section": null
+        }
+      },
+      "B": {
+        "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "prepared_through": {
+          "from": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          "toward": [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ],
+          "wall": {
+            "signed": 1.4999999999999998,
+            "parameter": 0.6666666666666671,
+            "point": [
+              9.870501862768375,
+              3.3101672875894583,
+              -2.9975291839975586
+            ],
+            "inside": true,
+            "uv": [
+              0.4999999999999999,
+              0.49999999999999994
+            ]
+          }
+        },
+        "shifted": {
+          "signed": -0.4999999999999996,
+          "parameter": 0.9999999999999999,
+          "point": [
+            10.313450472205858,
+            2.8482652999248037,
+            -2.364723460896982
+          ],
+          "inside": false,
+          "uv": [
+            1.0625000000000002,
+            0.5
+          ]
+        },
+        "prepared_route": [
+          [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ]
+        ],
+        "finite_passage": {
+          "entrance": null,
+          "departure": null,
+          "terminal_purchase": null,
+          "through_section": null
+        }
+      }
+    },
+    "filed_projectioning_crossing_section_extent_u": 4,
+    "body_scope": "One CivicInstrument COB reference. Prepared chart geometry and synthetic owner-local TURNs."
+  },
+  "ordinary_turn_zero_cards": {
+    "build": "b3f8ada3f1cc1bf93b2aa43695f7a81acf9c5064",
+    "faces": 20,
+    "order": "A ZERO → NINTH, B NINTH → ZERO",
+    "reciprocalIdentities": true,
+    "unchangedStanding": true,
+    "exactReturn": true,
+    "pageErrors": []
+  },
+  "focused_exunit": {
+    "tests": 52,
+    "failures": 0
+  },
+  "protected_quarry": {
+    "tests": 1,
+    "failures": 0
+  },
+  "independent": {
+    "bill": "7878308176",
+    "earline": "7878335491",
+    "earline_prepared_two": "7878358593",
+    "earline_named_crossing": "7878381971"
+  }
+}
