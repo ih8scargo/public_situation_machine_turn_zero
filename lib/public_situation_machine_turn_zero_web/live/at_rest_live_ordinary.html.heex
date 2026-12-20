@@ -1917,6 +1917,57 @@
                 <button type="button" data-architecture="seat-recall">Recall</button>
                 <button type="button" data-architecture="seat-forget">Forget</button>
               </details>
+              <details id="at-rest-wall-panel" hidden style="width:100%;min-width:0">
+                <summary>Regard the FOUR Wall · Chair and Glass</summary>
+                <p>Address the whole face from its first ordered corner. Across and along run from 0 to 4, including the edges. The lower square starts at its seam.</p>
+                <div class="at-rest-theatre-controls">
+                  <label>Surface
+                    <select data-wall="surface">
+                      <option value="wall">Reliable FOUR Wall</option>
+                      <option value="crossing">Historical Crossing</option>
+                      <option value="-1">Lower square −45°</option>
+                      <option value="0">Lower square 0°</option>
+                      <option value="1">Lower square +45°</option>
+                    </select>
+                  </label>
+                  <label>From
+                    <select data-wall="origin">
+                      <option value="eye">Current Eye</option>
+                      <option value="camera">Camera comparison</option>
+                      <option value="pocket">Elected Pocketing</option>
+                    </select>
+                  </label>
+                  <label>Table comparison
+                    <select data-wall="table">
+                      <option value="current">Current tilt</option>
+                      <option value="flat">Flat 0°</option>
+                      <option value="raised">Raised 90°</option>
+                    </select>
+                  </label>
+                  <label>Across <input data-wall="u" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
+                  <label>Along <input data-wall="v" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
+                </div>
+                <label><input type="checkbox" id="at-rest-use-chair" /> Include an optional local Chair trial</label>
+                <section id="at-rest-chair-fields" hidden>
+                  <p>Use known or synthetic values only. No movement needed. These inputs stay on this page and clear on Return. The trial does not change a kept reference.</p>
+                  <p>Set room Y up, floor Y = 0. Enter X Y Z triples in room axes. Use perpendicular directions for each right/up pair. Glass right × up sets the positive normal. Seat offset runs from Chair to PRETEND Seat.</p>
+                  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem">
+                    <label>Unit
+                      <select data-wall="unit" autocomplete="off">
+                        <option value="">Choose</option><option value="m">Metres</option>
+                        <option value="ft">Feet</option><option value="yd">Yards</option>
+                      </select>
+                    </label>
+                    <label :for={{key, label} <- [{"six","Full SIX length"},{"chair","Chair point"},{"normal","Chair plane normal"},{"offset","Seat offset"},{"x","Native +X in room"},{"y","Native +Y in room"},{"glass","Glass center"},{"right","Glass right direction"},{"up","Glass up direction"},{"width","Glass width"},{"height","Glass height"}]}>
+                      {label}
+                      <input data-wall={key} autocomplete="off" spellcheck="false" maxlength="96" style="display:block;width:100%" />
+                    </label>
+                  </div>
+                </section>
+                <button type="button" data-architecture="wall-read">Regard address</button>
+                <button type="button" data-architecture="wall-clear">Clear trial</button>
+                <output id="at-rest-wall-result" aria-live="polite" style="display:block;white-space:pre-line;overflow-wrap:anywhere"></output>
+              </details>
               <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
             </div>
             <div id="at-rest-framing-course" hidden>

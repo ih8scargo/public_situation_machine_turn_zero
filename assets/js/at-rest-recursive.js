@@ -156,6 +156,17 @@ export class RecursiveRegarding {
       for (const entry of this.source.chronology) this.group.add(marker(entry.point, color.active, .04))
     if (this.seat) {
       const seat = this.seatReading ?? this.source.seat_back
+      const trial = this.wallTrial
+      if (trial) {
+        const [a,b,c,d] = trial.face
+        this.group.add(stroke(trial.table.path,color.four),marker(trial.table.point,color.four,.06),
+          stroke(trial.face,color.active,outlined),
+          stroke([a,c],color.six,comparison),stroke([b,d],color.six,comparison),
+          stroke([trial.from,trial.target],color.active),marker(trial.target,color.active,.075),
+          stroke(seat.wall.seam,color.outer),stroke(seat.wall.faces.monitor_near,color.outer,outlined))
+        if (trial.upper) this.group.add(stroke(trial.upper,color.four,outlined))
+        if (trial.room) this.group.add(stroke(trial.room.edges,color.six,outlined))
+      }
       for (const wedge of seat.wedgings) this.group.add(stroke(wedge, color.active, outlined))
       for (const wedge of seat.toward_wedgings) this.group.add(stroke(wedge, color.six, outlined))
       this.group.add(marker(seat.here_here, color.six, .05), marker(seat.from_here, color.four, .05),

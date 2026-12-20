@@ -50,6 +50,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
       table: perch.protected.table.center,
       receivers: receivers,
       reference: nil,
+      wall: nil,
       mounted: false
     }
   end
@@ -71,6 +72,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
          source
          | pocket: elected.key,
            reference: reference,
+           wall:
+             PublicSituationMachineTurnZero.Architecture.AtRestWall.read(
+               sources,
+               reference,
+               ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+             ),
            here_here: elected.target,
            toward_wedgings: triangles(elected.corners)
        }}

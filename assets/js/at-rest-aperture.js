@@ -1,3 +1,4 @@
+import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {AtRestDocenting} from "./at-rest-docenting"
@@ -372,6 +373,16 @@ class Aperture {
     })
     this.listen(this.element("architecture"), "toggle", () => {
       if (!this.element("architecture").open) this.closeArchitecture()
+    })
+    this.listen(this.element("wall-panel"), "input", () => {
+      this.element("chair-fields").hidden = !this.element("use-chair").checked
+      if (!this.architecture?.wallTrial && !this.element("wall-result").textContent) return
+      this.element("wall-result").textContent = ""
+      if (this.architecture) {
+        this.architecture.wallTrial = null
+        this.architecture.draw()
+        this.renderArchitecture()
+      }
     })
     this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
     this.listen(this.element("closure-letter"), "change", event =>
@@ -2372,6 +2383,23 @@ class Aperture {
     }
     this.furnishingRequest = null
     if (this.furnishing) this.closeFurnishing(false, true)
+    if (action === "wall-read" || action === "wall-clear") {
+      const arch = this.architecture
+      if (arch.section !== "diorama" || !arch.seatReading || !arch.seat) return
+      if (action === "wall-clear") this.clearWall()
+      else {
+        try {
+          arch.wallTrial = readPanel(this.element("wall-panel"),arch.seatReading)
+        } catch (error) {
+          arch.wallTrial = null
+          this.element("wall-result").textContent = error.message
+        }
+      }
+      arch.draw()
+      this.renderArchitecture()
+      return
+    }
+    if (["seat-receiver","seat-return","framing-seat","framing-panel"].includes(action)) this.clearWall()
     if (["seat-receiver","seat-return","seat-keep","seat-recall","seat-forget"].includes(action)) {
       this.regardSeat(action, value)
       return
@@ -2641,6 +2669,19 @@ class Aperture {
     if (!this.furnishing) return false
     this.closeFurnishing()
     return true
+  }
+
+  clearWall() {
+    if (this.architecture) this.architecture.wallTrial = null
+    const panel = this.element("wall-panel")
+    panel.open = false
+    this.element("use-chair").checked = false
+    this.element("chair-fields").hidden = true
+    this.element("wall-result").textContent = ""
+    for (const field of panel.querySelectorAll("[data-wall]")) {
+      if (field.tagName === "SELECT") field.selectedIndex = 0
+      else field.value = field.defaultValue
+    }
   }
 
   regardSeat(action, value) {
@@ -3026,6 +3067,13 @@ class Aperture {
       panel.querySelector('[data-architecture-tools="framing"] > [data-architecture="side"]')
         .setAttribute("aria-pressed", String(reading.side === "B"))
       const room = this.element("room-reference")
+      this.element("wall-panel").hidden = !reading.seat?.wall
+      const trial = this.architecture.wallTrial
+      if (trial) {
+        const out = this.element("wall-result")
+        const summary = describeWall(trial,reading.side)
+        if (out.textContent !== summary) out.textContent = summary
+      }
       room.hidden = !reading.seat?.reference
       if (room.hidden) {
         room.open = false
@@ -3264,6 +3312,7 @@ class Aperture {
     group.removeFromParent()
     discard(group)
     this.architecture = null
+    this.clearWall()
     this.element("room-reference").open = false
     for (const name of ["unit","six","range"]) this.element("room-"+name).value = ""
     const prior = this.architecturePrior

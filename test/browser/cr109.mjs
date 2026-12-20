@@ -143,6 +143,48 @@ try {
         assert.match(status,/Monitor alone gives no depth/)
         await press("side")
       }
+      if (index===0 && !recall) {
+        const wall = page.locator("#at-rest-wall-panel")
+        const field = name => wall.locator(`[data-wall="${name}"]`)
+        const output = wall.locator("#at-rest-wall-result")
+        const result = async pattern => {
+          await press("wall-read")
+          assert.match(await output.textContent(),pattern)
+        }
+        await button(wall.locator(":scope > summary"))
+        await result(/Reliable Wall interior/)
+        await button(wall.locator("#at-rest-use-chair"))
+        await field("unit").selectOption(actor===a?"ft":"m")
+        const values = actor===a ?
+          {six:"6",chair:"0 1 0",offset:"0 .2 0",glass:"0 1.6 1",right:"1 0 0",height:"1"} :
+          {six:"3",chair:"1 1 2",offset:"0 .1 0",glass:"1.5 1.415 2",right:"0 0 -1",height:".4"}
+        for (const [name,val] of Object.entries({...values,normal:"0 1 0",x:values.right,
+            y:"0 1 0",up:"0 1 0",width:"1",v:".77"})) await field(name).fill(val)
+        await result(/Ordinary Glass interior/)
+        assert.match(await output.textContent(), actor===a?/on Glass · signed distance -1.00000/:
+          /outside Glass · signed distance -0.50000/)
+        await field("u").fill("0")
+        await field("v").fill("4")
+        await result(/Reliable Wall boundary/)
+        assert.match(await output.textContent(),/Ordinary Glass outside/)
+        await press("side")
+        assert.match(await output.textContent(),/B target/)
+        await press("side")
+        await field("surface").selectOption("crossing")
+        await field("origin").selectOption("camera")
+        await result(/Crossing boundary/)
+        await field("surface").selectOption("1")
+        await field("table").selectOption("raised")
+        await result(/Table 90°/)
+        assert.match(await output.textContent(),/prepared swing 45°/)
+        await field("width").fill("0")
+        await result(/positive Glass dimensions/)
+        await press("wall-clear")
+        assert.equal(await field("chair").inputValue(),"")
+        assert.equal(await output.textContent(),"")
+        assert.deepEqual((await read()).seat,seat)
+        assert.deepEqual(await other.snapshot(),untouched)
+      }
       if (index === 0) {
         const unit = actor===a ? "ft" : "m"
         const room = page.locator("#at-rest-room-reference")
