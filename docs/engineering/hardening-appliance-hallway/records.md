@@ -794,3 +794,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [Receiving Return · signed Atlas and reciprocal course](bill-xxii-janusite-atlas/bill-xxv-receiving.md)
 
 [XXV · Folded and down Apron passage](bill-xxii-janusite-atlas/support-xxv.md)
+
+[XXV · ONE axle, prepared stations and separate accounts](bill-xxii-janusite-atlas/axle-xxv.md)
