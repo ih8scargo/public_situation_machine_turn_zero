@@ -97,7 +97,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
       },
       road_and_gauge: %{
         disposition: "GENUINELY YELLOW",
-        local_road_registered: is_map(get_in(local, [:reservation, "registration"])),
+        local_road_registered: registered_road?(local),
         gauge: AtRestTableGauge.gauge().source,
         realized_arrival: nil,
         required: "Signed Road-to-A04 transform, elected station and finite Scissoring support."
@@ -119,6 +119,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
     do: {"prepared", prepared}
 
   defp local_occurrence(_, _, _), do: {"unelected", nil}
+
+  defp registered_road?(%{reservation: %{"registration" => digest}})
+       when is_binary(digest) and byte_size(digest) == 64,
+       do: match?({:ok, _}, Base.decode16(digest, case: :lower))
+
+  defp registered_road?(_), do: false
 
   defp matched_receiver(
          %{chart: chart, identity: identity, phase: receiver_phase},
@@ -170,6 +176,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
     [right, _, back] = List.last(axle.axle)
     [_, level, _] = axle.origin
 
+    lower_axle_order =
+      Enum.map(
+        [
+          [left, level, front],
+          [right, level, front],
+          [right, level, back],
+          [left, level, back]
+        ],
+        sign
+      )
+
     %{
       disposition: "REGISTERED comparison · operative bridge GENUINELY YELLOW",
       structural_center: structural,
@@ -177,16 +194,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
       signed_up: up,
       cob_up_one: cob,
       cob_above_finished: norm(sub(cob, finished)),
-      ordered_axle:
-        Enum.map(
-          [
-            [left, level, front],
-            [right, level, front],
-            [right, level, back],
-            [left, level, back]
-          ],
-          sign
-        ),
+      lower_axle_order: lower_axle_order,
+      up_axle_order: Enum.reverse(lower_axle_order),
       pure_up_forward_inside: crossings,
       required: "Oriented opening and signed embodied-to-axial transform."
     }

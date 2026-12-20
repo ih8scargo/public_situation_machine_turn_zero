@@ -2,6 +2,12 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRegarding,
+    AtRestRestep,
+    FurnishingSurface,
+    InauguralComingAboard,
+    SameMaterialSource,
+    TheatreStanding,
     AtRestScene,
     AtRestSeamAccounts,
     CardRelationings,
@@ -248,8 +254,15 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
     assert Enum.all?(b.center_and_up.pure_up_forward_inside, fn {_, hit} -> not hit end)
 
     for {native, reciprocal} <-
-          Enum.zip(a.center_and_up.ordered_axle, b.center_and_up.ordered_axle) do
+          Enum.zip(a.center_and_up.lower_axle_order, b.center_and_up.lower_axle_order) do
       close(native, CardRelationings.native_point(reciprocal, "B"))
+    end
+
+    for %{center_and_up: center} <- [a, b] do
+      [one, two, _, four] = center.lower_axle_order
+      close(unit(cross(sub(two, one), sub(four, one))), Enum.map(center.signed_up, &(-&1)))
+      [one, two, _, four] = center.up_axle_order
+      close(unit(cross(sub(two, one), sub(four, one))), center.signed_up)
     end
 
     prospective = %{
@@ -272,7 +285,7 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
 
     assert %{
              optics: %{local_plane: "current prepared plane", common_forward_light: nil},
-             road_and_gauge: %{local_road_registered: true, realized_arrival: nil},
+             road_and_gauge: %{local_road_registered: false, realized_arrival: nil},
              receiving: %{accepted_interval: nil}
            } =
              AtRestSeamAccounts.local_roots("A", 0, %{prepared: prospective}, prepared)
@@ -300,5 +313,96 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
 
     assert %{optics: %{local_plane: nil}} =
              AtRestSeamAccounts.local_roots("B", 1, %{acquired: receipt}, stale)
+  end
+
+  test "operative SEAM reads the native prepared and retained Road digests without Gauge arrival" do
+    holding = "test"
+
+    command = fn cards, operation, attrs ->
+      {:ok, next} = CardMotor.command(cards, :ft, operation, Map.put(attrs, "holding", holding))
+      next
+    end
+
+    door = InauguralComingAboard.prepared()
+    [_, pocket | _] = InauguralComingAboard.pockets(door)
+
+    {:ok, prospect} =
+      InauguralComingAboard.prospect(door, pocket["key"], [0, 0], ResponsiveApproach.initial())
+
+    seated =
+      CardMotor.initial()
+      |> command.("inaugural_seat", %{})
+      |> command.("inaugural_within", %{"direction" => 1})
+      |> command.("inaugural_rooming", %{"door" => door})
+      |> command.("inaugural_confirm", %{"lock" => prospect})
+      |> command.("ordinary_aboard", %{})
+
+    source = %{
+      "path" => ["garden"],
+      "descriptor" => %{"id" => "synthetic", "revision" => "synthetic-file-revision"}
+    }
+
+    draft = fn cards, wording, turn ->
+      cards
+      |> command.("ordinary_text", %{
+        "draft_source" => source,
+        "text" => wording,
+        "turn" => Integer.to_string(turn)
+      })
+      |> command.("ordinary_square", %{"index" => 3})
+    end
+
+    staged = draft.(seated, "FIRST · synthetic String", 0)
+
+    staged =
+      command.(staged, "ordinary_regarding", %{
+        "occasion" => FurnishingSurface.ordinary_occasion(staged),
+        "action" => "point",
+        "along" => 0,
+        "pivot" => 0
+      })
+
+    proposal = FurnishingSurface.ordinary_proposal(staged)
+    restep = AtRestRestep.read(staged, holding, nil)
+    prepared = AtRestRegarding.receiver(restep.prepared, "A")
+
+    assert restep.prepared.reservation["registration"] ==
+             FurnishingSurface.road_registration(proposal)["registration"]
+
+    assert %{
+             optics: %{local_plane: "current prepared plane"},
+             road_and_gauge: %{local_road_registered: true, realized_arrival: nil}
+           } = AtRestSeamAccounts.local_roots("A", 0, restep, prepared)
+
+    first =
+      command.(staged, "surface_open", %{
+        "token" => FurnishingSurface.token(staged, proposal)
+      })
+
+    successor = draft.(first, "R SECOND · synthetic String", 1)
+    # The elected successor uses the native retained TURN bearing, not the browser view.
+    bearing = TheatreStanding.current_turn(first)["bearing"] - 1.25
+    proposal = FurnishingSurface.ordinary_proposal(successor, bearing)
+
+    current =
+      command.(successor, "surface_open", %{
+        "token" => FurnishingSurface.token(successor, proposal),
+        "bearing" => bearing
+      })
+
+    %{binding: binding} = SameMaterialSource.read(current)
+    restep = AtRestRestep.read(current, holding, nil)
+    assert restep.acquired.turn == 2
+    assert restep.acquired.reservation["registration"] == binding.road["registration"]
+
+    for chart <- ~w(A B) do
+      receiver = AtRestRegarding.receiver(restep.acquired, chart)
+
+      assert %{
+               optics: %{local_plane: "retained local receipt plane", common_forward_light: nil},
+               road_and_gauge: %{local_road_registered: true, realized_arrival: nil},
+               receiving: %{accepted_interval: nil}
+             } = AtRestSeamAccounts.local_roots(chart, 2, restep, receiver)
+    end
   end
 end
