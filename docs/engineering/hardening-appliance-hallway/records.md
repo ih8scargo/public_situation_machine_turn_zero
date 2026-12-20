@@ -818,3 +818,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Wall and LiveView](bill-xxii-janusite-atlas/wall-xxv.md)
 
 [XXV · SEVENTH, Groundward purchases and elected Receiver](bill-xxii-janusite-atlas/seventh-xxv.md)
+
+[XXV · Observationing Annex, independent origins and paired Sail Cloth](bill-xxii-janusite-atlas/annex-xxv.md)

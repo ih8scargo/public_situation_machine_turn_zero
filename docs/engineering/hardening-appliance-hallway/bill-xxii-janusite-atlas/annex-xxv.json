@@ -1,0 +1,7413 @@
+{
+  "5958813dfbba6fbad869a488fb4335eec77bd071": [
+    {
+      "acquired": false,
+      "address": [
+        0.25,
+        -0.25
+      ],
+      "source": "locative address",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "mounted": false,
+      "charts": {
+        "A": {
+          "monitor": "monitorPlane",
+          "origin": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "pivot": 0,
+          "inverse": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "directed": true,
+          "residual": 0.0,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 1.984316984789095,
+              "point": [
+                5.209424083769633,
+                1.530784150760545,
+                -1.0
+              ],
+              "signed": -1.0079034828261433,
+              "uv": [
+                1.0523560209424083,
+                0.2173039623098637
+              ]
+            },
+            "direction": [
+              0.7409587730597628,
+              -0.03327331066072235,
+              0.6707257140019655
+            ],
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                4.113443114535687,
+                1.5799999999999998,
+                -1.9920965171738567
+              ],
+              "signed": -1.5,
+              "uv": [
+                0.7499999999999994,
+                0.25
+              ]
+            }
+          },
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "bearing": 47.848187911387896,
+          "eye_range": 1.502705892714872
+        },
+        "B": {
+          "monitor": "monitorPlane",
+          "origin": [
+            7.113443114535687,
+            3.027903482826143,
+            -1.18
+          ],
+          "pivot": 0,
+          "inverse": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "here": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "directed": true,
+          "residual": 0.0,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 1.984316984789095,
+              "point": [
+                8.209424083769633,
+                4.02,
+                -1.1307841507605452
+              ],
+              "signed": -1.0079034828261433,
+              "uv": [
+                1.0523560209424083,
+                0.2173039623098637
+              ]
+            },
+            "direction": [
+              0.7409587730597629,
+              0.670725714001966,
+              0.033273310660722366
+            ],
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                7.113443114535687,
+                3.027903482826143,
+                -1.18
+              ],
+              "signed": -1.5,
+              "uv": [
+                0.7499999999999994,
+                0.25
+              ]
+            }
+          },
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "sacral": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "bearing": -47.848187911387896,
+          "eye_range": 1.502705892714872
+        }
+      },
+      "across": 1.113443114535687,
+      "up_by": -1.827903482826142,
+      "out_by": 1.4253907749758088,
+      "monitor_depth": null
+    },
+    {
+      "acquired": false,
+      "address": [
+        -0.25,
+        0.25
+      ],
+      "source": "locative address",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "mounted": false,
+      "charts": {
+        "A": {
+          "monitor": "monitorPlane",
+          "origin": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "pivot": 0,
+          "inverse": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "directed": true,
+          "residual": 0.0,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 2.2426304384302784,
+              "point": [
+                5.710059171597631,
+                1.7421315219215139,
+                -1.0
+              ],
+              "signed": -0.8918098879456453,
+              "uv": [
+                1.1775147928994079,
+                0.1644671195196215
+              ]
+            },
+            "direction": [
+              0.8041685262117803,
+              0.03327331066072235,
+              0.5934693490383883
+            ],
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 0.9999999999999999,
+              "point": [
+                4.208428783074276,
+                1.68,
+                -2.1081901120543547
+              ],
+              "signed": -1.5000000000000002,
+              "uv": [
+                0.24999999999999983,
+                0.75
+              ]
+            }
+          },
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "bearing": 53.57299836361138,
+          "eye_range": 1.502705892714872
+        },
+        "B": {
+          "monitor": "monitorPlane",
+          "origin": [
+            7.208428783074276,
+            2.911809887945645,
+            -1.28
+          ],
+          "pivot": 0,
+          "inverse": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "here": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "directed": true,
+          "residual": 0.0,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 2.2426304384302784,
+              "point": [
+                8.710059171597631,
+                4.02,
+                -1.342131521921514
+              ],
+              "signed": -0.8918098879456453,
+              "uv": [
+                1.1775147928994079,
+                0.1644671195196215
+              ]
+            },
+            "direction": [
+              0.8041685262117801,
+              0.5934693490383882,
+              -0.033273310660722366
+            ],
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 0.9999999999999999,
+              "point": [
+                7.208428783074276,
+                2.911809887945645,
+                -1.28
+              ],
+              "signed": -1.5000000000000002,
+              "uv": [
+                0.24999999999999983,
+                0.75
+              ]
+            }
+          },
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "sacral": [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          "bearing": -53.57299836361138,
+          "eye_range": 1.502705892714872
+        }
+      },
+      "across": 1.2084287830742761,
+      "up_by": -1.6118098879456437,
+      "out_by": 1.2612096385911609,
+      "monitor_depth": null
+    }
+  ],
+  "address": {
+    "addressHalf": 0.5,
+    "office": "Particular finite POINTING reservation in the inherited WEDGING span",
+    "receivingId": "constitutional:HERE",
+    "sourceId": "eighth:TWO-projectioning-cross",
+    "sourceRevision": "originating-relationings/1",
+    "stockHalf": [
+      0.03,
+      0.03
+    ]
+  },
+  "annex": {
+    "inscriptions": [
+      {
+        "id": "xt-to-xt",
+        "office": "XT TO XT",
+        "points": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "source": "source-world.json#/fixed/zero_one/0–1"
+      },
+      {
+        "id": "xt-toward-yt",
+        "office": "XT TOWARD YT",
+        "points": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.0,
+            8.4,
+            -3.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · xtTowardYt"
+      },
+      {
+        "id": "yt-toward-yt",
+        "office": "YT TOWARD YT · COMMON ONWARD",
+        "points": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytTowardYt"
+      },
+      {
+        "id": "yt-to-xt",
+        "office": "YT TO XT",
+        "points": [
+          [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytToXt"
+      },
+      {
+        "id": "up-one",
+        "office": "UP BY ONE",
+        "points": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "source": "source-world.json#/fixed/zero_one/1–2"
+      },
+      {
+        "id": "half-here",
+        "office": "HALF FOR HERE",
+        "points": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+      },
+      {
+        "id": "half-across",
+        "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+        "points": [
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+      },
+      {
+        "id": "six",
+        "office": "SIX",
+        "points": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            6,
+            -3
+          ]
+        ],
+        "source": "source-world.json#/fixed/post"
+      },
+      {
+        "id": "seven",
+        "office": "SEVEN · Transverse SEAM",
+        "points": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ]
+        ],
+        "source": "ProjectioningManifold.reliable/0 · seam"
+      },
+      {
+        "id": "eight",
+        "office": "EIGHT",
+        "points": [
+          [
+            0.5,
+            0,
+            -6.5
+          ],
+          [
+            0.5,
+            8,
+            -6.5
+          ],
+          [
+            0.5,
+            8,
+            1.5
+          ],
+          [
+            0.5,
+            0,
+            1.5
+          ],
+          [
+            0.5,
+            0,
+            -6.5
+          ]
+        ],
+        "source": "card-sources.json#/computatorium/paths/0"
+      },
+      {
+        "id": "lanterning",
+        "office": "Projectioning Cross · Lanterning Bugs",
+        "points": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "source": "civic-registration.json#/cross"
+      }
+    ],
+    "intervening": {
+      "bounds": [
+        [
+          4.5,
+          0,
+          -3.5
+        ],
+        [
+          7.5,
+          3,
+          -0.5
+        ]
+      ],
+      "center": [
+        6,
+        1.5,
+        -2
+      ],
+      "extent": [
+        3.0,
+        3,
+        3.0
+      ],
+      "faces": [
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -3.5
+          ],
+          [
+            7.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -0.5
+          ],
+          [
+            4.5,
+            0,
+            -3.5
+          ]
+        ],
+        [
+          [
+            4.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -0.5
+          ],
+          [
+            7.5,
+            3,
+            -3.5
+          ],
+          [
+            4.5,
+            3,
+            -3.5
+          ]
+        ]
+      ],
+      "fitted_mount": null,
+      "source": "responsive-registration.json#/screens/cabinet"
+    },
+    "joins": [
+      {
+        "id": "post-roof",
+        "office": "RE-CLASPING",
+        "points": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            6,
+            -3
+          ]
+        ],
+        "source": "source-world.json#/fixed/post"
+      },
+      {
+        "id": "groundward-cubical",
+        "office": "GROUNDING EN-STANDING-MENTING",
+        "points": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            6,
+            0.0,
+            -2
+          ]
+        ],
+        "source": "responsive-registration.json#/screens/cabinet"
+      },
+      {
+        "id": "cubical-table",
+        "office": "UP BY",
+        "points": [
+          [
+            6,
+            0.0,
+            -2
+          ],
+          [
+            6,
+            1.5,
+            -2
+          ],
+          [
+            6,
+            3.0,
+            -2
+          ],
+          [
+            6,
+            3.02,
+            -2
+          ]
+        ],
+        "source": "responsive-registration.json#/screens/cabinet"
+      },
+      {
+        "id": "central-diorama",
+        "office": "Projectioning toward the monitor",
+        "points": [
+          [
+            6,
+            3.0,
+            -2
+          ],
+          [
+            4.5,
+            3,
+            -2.5
+          ],
+          [
+            3,
+            2.4,
+            -1.01
+          ]
+        ],
+        "source": "composition.json#/center"
+      },
+      {
+        "id": "consoling",
+        "office": "FROM DOWN UNDER",
+        "points": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1.7,
+            -1
+          ],
+          [
+            6,
+            0.0,
+            -2
+          ]
+        ],
+        "source": "TheatreStanding.referent/1 · understage"
+      },
+      {
+        "id": "ninth-join",
+        "office": "UP UPON the NINTH Perch",
+        "points": [
+          [
+            3,
+            8,
+            -3
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "source": "perch-plates/measurements.json#/perchTrial"
+      },
+      {
+        "id": "regarding-through-roof",
+        "office": "DOWN THROUGH the EIGHT opening",
+        "points": [
+          [
+            4.5,
+            8.0,
+            0.0
+          ],
+          [
+            4.5,
+            6.5,
+            1.5
+          ]
+        ],
+        "source": "perch-plates/measurements.json#/perchTrial"
+      }
+    ],
+    "measures": {
+      "cob_ahead": 0.5,
+      "cob_up": 1,
+      "contiguous_square": 4,
+      "cubical": 6,
+      "footing": 3,
+      "footing_here": 1.5,
+      "footing_there": 1.5,
+      "footing_turn": 0.125,
+      "opening": 0.25,
+      "re_step": 1,
+      "re_step_here": 0.5,
+      "re_step_over_across": 0.5,
+      "working_card": 0.1
+    },
+    "ninth_join": {
+      "down_for_regarding": [
+        [
+          4.5,
+          8.0,
+          0.0
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "elevation_degrees": -45.0,
+      "fitted_mount": null,
+      "historical_slate_refusal": [
+        3,
+        8,
+        -6.635
+      ],
+      "joining": [
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "opening": [
+        4.5,
+        6.5,
+        1.5
+      ],
+      "perch": [
+        4.5,
+        8.0,
+        0.0
+      ],
+      "reciprocal": [
+        [
+          4.5,
+          6.5,
+          1.5
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "reference": "perch-plates/measurements.json#/perchTrial",
+      "signed_direction": [
+        0.0,
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "translation_from_rail": [
+        1.5,
+        0.0,
+        3.0
+      ],
+      "world_source": "source-world.json#/eight"
+    },
+    "optics": {
+      "displacement": [
+        0,
+        3,
+        0
+      ],
+      "finished_table": [
+        6,
+        3.02,
+        -2
+      ],
+      "invariant_camera": [
+        6,
+        6,
+        -2
+      ],
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+      "structural_table": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "vertical_rail": {
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "fitted_mount": null,
+      "office": "RE-CLASPING",
+      "pinning": [
+        3,
+        0,
+        -3
+      ],
+      "roof": [
+        3,
+        6,
+        -3
+      ],
+      "stations": [
+        {
+          "elevation": 0,
+          "id": "vertical-rail-0",
+          "index": 0,
+          "office": "Post foot",
+          "ordinal": "ZERO",
+          "point": [
+            3,
+            0,
+            -3
+          ],
+          "predecessor": null,
+          "source": "source-world.json#/fixed/post/0"
+        },
+        {
+          "elevation": 1,
+          "id": "vertical-rail-1",
+          "index": 1,
+          "office": "Seated locality",
+          "ordinal": "ONE",
+          "point": [
+            3,
+            1,
+            -3
+          ],
+          "predecessor": "vertical-rail-0",
+          "source": "source-world.json#/fixed/zero_one/2"
+        },
+        {
+          "elevation": 1.63,
+          "id": "vertical-rail-2",
+          "index": 2,
+          "office": "Eye reference",
+          "ordinal": "TWO",
+          "point": [
+            3,
+            1.63,
+            -3
+          ],
+          "predecessor": "vertical-rail-1",
+          "source": "civic-registration.json#/registration/eye"
+        },
+        {
+          "elevation": 3,
+          "id": "vertical-rail-3",
+          "index": 3,
+          "office": "Structural Table level",
+          "ordinal": "THREE",
+          "point": [
+            3,
+            3,
+            -3
+          ],
+          "predecessor": "vertical-rail-2",
+          "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+        },
+        {
+          "elevation": 4.0,
+          "id": "vertical-rail-4",
+          "index": 4,
+          "office": "World mid-height",
+          "ordinal": "FOUR",
+          "point": [
+            3,
+            4.0,
+            -3
+          ],
+          "predecessor": "vertical-rail-3",
+          "source": "source-world.json#/eight"
+        },
+        {
+          "elevation": 5,
+          "id": "vertical-rail-5",
+          "index": 5,
+          "office": "ONE below the roof",
+          "ordinal": "FIVE",
+          "point": [
+            3,
+            5,
+            -3
+          ],
+          "predecessor": "vertical-rail-4",
+          "source": "source-world.json#/fixed/post/1"
+        },
+        {
+          "elevation": 6,
+          "id": "vertical-rail-6",
+          "index": 6,
+          "office": "Snail House roof · SIX",
+          "ordinal": "SIX",
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "predecessor": "vertical-rail-5",
+          "source": "source-world.json#/six/1"
+        },
+        {
+          "elevation": 6.666666666666667,
+          "id": "vertical-rail-7",
+          "index": 7,
+          "office": "First division beyond the roof",
+          "ordinal": "SEVEN",
+          "point": [
+            3,
+            6.666666666666667,
+            -3
+          ],
+          "predecessor": "vertical-rail-6",
+          "source": "source-world.json#/six/1 → /eight/1"
+        },
+        {
+          "elevation": 7.333333333333333,
+          "id": "vertical-rail-8",
+          "index": 8,
+          "office": "Second division beyond the roof",
+          "ordinal": "EIGHT",
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "predecessor": "vertical-rail-7",
+          "source": "source-world.json#/six/1 → /eight/1"
+        },
+        {
+          "elevation": 8,
+          "id": "vertical-rail-9",
+          "index": 9,
+          "office": "EIGHT roof contact · toward NINTH Perch",
+          "ordinal": "NINE",
+          "point": [
+            3,
+            8,
+            -3
+          ],
+          "predecessor": "vertical-rail-8",
+          "source": "source-world.json#/eight/1"
+        }
+      ],
+      "zeroeth": [
+        3,
+        0,
+        -2
+      ]
+    },
+    "world": {
+      "extent": [
+        8.0,
+        8,
+        8.0
+      ],
+      "lower": [
+        0.5,
+        0,
+        -6.5
+      ],
+      "source": "card-sources.json#/computatorium/paths",
+      "upper": [
+        0.5,
+        8,
+        1.5
+      ]
+    }
+  },
+  "bodily": {
+    "a": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6,
+        4,
+        -2
+      ],
+      [
+        6.16,
+        4,
+        -2
+      ]
+    ],
+    "axial_comparison": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ]
+    ],
+    "b": [
+      [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      [
+        6.16,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    ],
+    "chord": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6,
+        4,
+        -2
+      ]
+    ],
+    "cob": [
+      6,
+      4,
+      -2
+    ],
+    "down": [
+      [
+        3,
+        0,
+        -3
+      ],
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        3.16,
+        1,
+        -3
+      ]
+    ],
+    "feet": [
+      {
+        "contact": null,
+        "obligation": 1
+      },
+      {
+        "contact": null,
+        "obligation": 2
+      },
+      {
+        "contact": null,
+        "obligation": 3
+      },
+      {
+        "contact": null,
+        "obligation": 4
+      }
+    ],
+    "foot": [
+      3,
+      0,
+      -3
+    ],
+    "inverse_residual": 0.0,
+    "optical_comparison": [
+      [
+        6,
+        4,
+        -2
+      ],
+      [
+        3,
+        2.4,
+        -1
+      ]
+    ],
+    "pointing": {
+      "cobAtTerminalComparison": [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ],
+      "extent": 0.5,
+      "inheritedPointing": {
+        "extent": 0.5,
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "id": "embodied:near",
+        "point": [
+          3,
+          1.63,
+          -2.5
+        ],
+        "source": "AR-08"
+      },
+      "ninth": {
+        "down_for_regarding": [
+          [
+            4.5,
+            8.0,
+            0.0
+          ],
+          [
+            4.5,
+            6.5,
+            1.5
+          ]
+        ],
+        "elevation_degrees": -45.0,
+        "fitted_mount": null,
+        "historical_slate_refusal": [
+          3,
+          8,
+          -6.635
+        ],
+        "joining": [
+          [
+            3,
+            8,
+            -3
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "opening": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "perch": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "reciprocal": [
+          [
+            4.5,
+            6.5,
+            1.5
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "reference": "perch-plates/measurements.json#/perchTrial",
+        "signed_direction": [
+          0.0,
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "translation_from_rail": [
+          1.5,
+          0.0,
+          3.0
+        ],
+        "world_source": "source-world.json#/eight"
+      },
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "outAngleFromSeatedEyeDegrees": 23.94329440929518,
+      "outComparison": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ]
+      ],
+      "outElevationDegrees": 44.999999999999964,
+      "reciprocalComparison": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.0464466094067264,
+          -1.353553390593274
+        ]
+      ],
+      "remaining": "The prior finite extent has a Cross-centered comparison. The TENTH S-E-A-M, dashboard mount and supported under-Table sweep remain open.",
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+      "tenthSeamMount": null
+    },
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+    "table": [
+      6,
+      3,
+      -2
+    ]
+  },
+  "cob_line": {
+    "chain": [
+      {
+        "A": [
+          [
+            3,
+            3.63,
+            -1
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "extent": 4.14450238267515,
+        "from": "crossing",
+        "toward": "here"
+      },
+      {
+        "A": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "extent": 3.1240998703626617,
+        "from": "here",
+        "toward": "seam"
+      },
+      {
+        "A": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3.0,
+            4.4,
+            -1.0
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          [
+            6.0,
+            4.02,
+            -4.0
+          ]
+        ],
+        "extent": 2.0000000000000004,
+        "from": "seam",
+        "toward": "upper"
+      },
+      {
+        "A": [
+          [
+            3.0,
+            4.4,
+            -1.0
+          ],
+          [
+            3,
+            3.936396103067893,
+            -0.3636038969321072
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            4.02,
+            -4.0
+          ],
+          [
+            6.0,
+            4.656396103067893,
+            -3.536396103067893
+          ]
+        ],
+        "extent": 0.7873554300635996,
+        "from": "upper",
+        "toward": "housing"
+      },
+      {
+        "A": [
+          [
+            3,
+            3.936396103067893,
+            -0.3636038969321072
+          ],
+          [
+            3,
+            6.13,
+            1.5
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            4.656396103067893,
+            -3.536396103067893
+          ],
+          [
+            6.0,
+            6.52,
+            -5.73
+          ]
+        ],
+        "extent": 2.878353269023151,
+        "from": "housing",
+        "toward": "upward"
+      }
+    ],
+    "extent": 0.3799999999999999,
+    "original": [
+      3,
+      6.13,
+      1.5
+    ],
+    "radius": 0.18999999999999995,
+    "rail": [
+      {
+        "elevation": 0,
+        "id": "vertical-rail-0",
+        "index": 0,
+        "office": "Post foot",
+        "ordinal": "ZERO",
+        "point": [
+          3,
+          0,
+          -3
+        ],
+        "predecessor": null,
+        "source": "source-world.json#/fixed/post/0"
+      },
+      {
+        "elevation": 1,
+        "id": "vertical-rail-1",
+        "index": 1,
+        "office": "Seated locality",
+        "ordinal": "ONE",
+        "point": [
+          3,
+          1,
+          -3
+        ],
+        "predecessor": "vertical-rail-0",
+        "source": "source-world.json#/fixed/zero_one/2"
+      },
+      {
+        "elevation": 1.63,
+        "id": "vertical-rail-2",
+        "index": 2,
+        "office": "Eye reference",
+        "ordinal": "TWO",
+        "point": [
+          3,
+          1.63,
+          -3
+        ],
+        "predecessor": "vertical-rail-1",
+        "source": "civic-registration.json#/registration/eye"
+      },
+      {
+        "elevation": 3,
+        "id": "vertical-rail-3",
+        "index": 3,
+        "office": "Structural Table level",
+        "ordinal": "THREE",
+        "point": [
+          3,
+          3,
+          -3
+        ],
+        "predecessor": "vertical-rail-2",
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/table"
+      },
+      {
+        "elevation": 4.0,
+        "id": "vertical-rail-4",
+        "index": 4,
+        "office": "World mid-height",
+        "ordinal": "FOUR",
+        "point": [
+          3,
+          4.0,
+          -3
+        ],
+        "predecessor": "vertical-rail-3",
+        "source": "source-world.json#/eight"
+      },
+      {
+        "elevation": 5,
+        "id": "vertical-rail-5",
+        "index": 5,
+        "office": "ONE below the roof",
+        "ordinal": "FIVE",
+        "point": [
+          3,
+          5,
+          -3
+        ],
+        "predecessor": "vertical-rail-4",
+        "source": "source-world.json#/fixed/post/1"
+      },
+      {
+        "elevation": 6,
+        "id": "vertical-rail-6",
+        "index": 6,
+        "office": "Snail House roof · SIX",
+        "ordinal": "SIX",
+        "point": [
+          3,
+          6,
+          -3
+        ],
+        "predecessor": "vertical-rail-5",
+        "source": "source-world.json#/six/1"
+      },
+      {
+        "elevation": 6.666666666666667,
+        "id": "vertical-rail-7",
+        "index": 7,
+        "office": "First division beyond the roof",
+        "ordinal": "SEVEN",
+        "point": [
+          3,
+          6.666666666666667,
+          -3
+        ],
+        "predecessor": "vertical-rail-6",
+        "source": "source-world.json#/six/1 → /eight/1"
+      },
+      {
+        "elevation": 7.333333333333333,
+        "id": "vertical-rail-8",
+        "index": 8,
+        "office": "Second division beyond the roof",
+        "ordinal": "EIGHT",
+        "point": [
+          3,
+          7.333333333333333,
+          -3
+        ],
+        "predecessor": "vertical-rail-7",
+        "source": "source-world.json#/six/1 → /eight/1"
+      },
+      {
+        "elevation": 8,
+        "id": "vertical-rail-9",
+        "index": 9,
+        "office": "EIGHT roof contact · toward NINTH Perch",
+        "ordinal": "NINE",
+        "point": [
+          3,
+          8,
+          -3
+        ],
+        "predecessor": "vertical-rail-8",
+        "source": "source-world.json#/eight/1"
+      }
+    ],
+    "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+    "stations": [
+      {
+        "id": "crossing",
+        "point": [
+          3,
+          3.63,
+          -1
+        ],
+        "provisional": false,
+        "source": "main-projection",
+        "title": "Initial Crossing"
+      },
+      {
+        "id": "here",
+        "point": [
+          3,
+          0,
+          -3
+        ],
+        "provisional": false,
+        "source": "zero",
+        "title": "Slides into HERE"
+      },
+      {
+        "id": "seam",
+        "point": [
+          3,
+          2.4,
+          -1
+        ],
+        "provisional": false,
+        "source": "Reliable HERE–Monitor SEAM",
+        "title": "Squares meet"
+      },
+      {
+        "id": "upper",
+        "point": [
+          3.0,
+          4.4,
+          -1.0
+        ],
+        "provisional": true,
+        "source": "NINTH upper edge",
+        "title": "Upper tip OVER ACROSS"
+      },
+      {
+        "id": "housing",
+        "point": [
+          3,
+          3.936396103067893,
+          -0.3636038969321072
+        ],
+        "provisional": true,
+        "source": "F native Wall tip",
+        "title": "THROUGH the Housing tip"
+      },
+      {
+        "id": "upward",
+        "point": [
+          3,
+          6.13,
+          1.5
+        ],
+        "provisional": false,
+        "source": "cob",
+        "title": "COB UPWARD"
+      }
+    ]
+  },
+  "cylinder": {
+    "bearing": [
+      0,
+      0,
+      1
+    ],
+    "first": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ],
+    "height": 0.2919999999999999,
+    "id": "lower-door",
+    "installed": null,
+    "jamb": [
+      [
+        3.08338395993844,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        3.08338395993844,
+        0.6674999999999999,
+        -2.6087876341103406
+      ]
+    ],
+    "points": [
+      [
+        3.08338395993844,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        2.91661604006156,
+        0.37549999999999994,
+        -2.6087876341103406
+      ],
+      [
+        2.91661604006156,
+        0.6674999999999999,
+        -2.6087876341103406
+      ],
+      [
+        3.08338395993844,
+        0.6674999999999999,
+        -2.6087876341103406
+      ]
+    ],
+    "source": {
+      "entry": "lower-door",
+      "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-turn.mjs",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "threshold": [
+      3,
+      0.5215,
+      -2.6087876341103406
+    ],
+    "width": 0.16676791987687967
+  },
+  "doors": [
+    {
+      "bearing": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "id": "ROOMING/01",
+      "threshold": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ]
+    },
+    {
+      "bearing": [
+        0.31622776601683794,
+        0,
+        0.9486832980505138
+      ],
+      "id": "ROOMING/02",
+      "threshold": [
+        3.948683298050514,
+        1.63,
+        -0.15395010584845892
+      ]
+    },
+    {
+      "bearing": [
+        -0.48564293117863205,
+        0,
+        0.8741572761215377
+      ],
+      "id": "ROOMING/03",
+      "threshold": [
+        1.543071206464104,
+        1.63,
+        -0.37752817163538666
+      ]
+    },
+    {
+      "bearing": [
+        -0.9805806756909202,
+        0,
+        0.19611613513818404
+      ],
+      "id": "ROOMING/04",
+      "threshold": [
+        0.05825797292723944,
+        1.63,
+        -2.411651594585448
+      ]
+    },
+    {
+      "bearing": [
+        -0.5812381937190965,
+        0,
+        -0.813733471206735
+      ],
+      "id": "ROOMING/05",
+      "threshold": [
+        1.2562854188427106,
+        1.63,
+        -5.441200413620205
+      ]
+    },
+    {
+      "bearing": [
+        0.39391929857916763,
+        0,
+        -0.9191450300180578
+      ],
+      "id": "ROOMING/06",
+      "threshold": [
+        4.181757895737503,
+        1.63,
+        -5.757435090054173
+      ]
+    },
+    {
+      "bearing": [
+        0.8436614877321074,
+        0,
+        -0.5368754921931592
+      ],
+      "id": "ROOMING/07",
+      "threshold": [
+        5.530984463196322,
+        1.63,
+        -4.610626476579478
+      ]
+    },
+    {
+      "bearing": [
+        0.9958932064677039,
+        0,
+        0.09053574604251853
+      ],
+      "id": "ROOMING/08",
+      "threshold": [
+        5.987679619403112,
+        1.63,
+        -2.7283927618724446
+      ]
+    }
+  ],
+  "flat": [
+    [
+      [
+        1,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        4.4,
+        -1
+      ],
+      [
+        1,
+        4.4,
+        -1
+      ],
+      [
+        1,
+        0.3999999999999999,
+        -1
+      ]
+    ]
+  ],
+  "floor": [
+    3.8343878669267446,
+    0.0,
+    -2.375260705857884
+  ],
+  "monitor": {
+    "acquiredPin": null,
+    "axis": [
+      0,
+      -1,
+      0
+    ],
+    "camera": [
+      6,
+      6,
+      -2
+    ],
+    "cross": [
+      3.0,
+      1.63,
+      -2.288269230769231
+    ],
+    "degrees": 0,
+    "eye": {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ]
+    },
+    "face": "A",
+    "flatMonitor": [
+      3,
+      2.4,
+      -1.035
+    ],
+    "hipRegistration": {
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "cup": [
+        3.0,
+        1.81,
+        -3.69
+      ],
+      "groundward": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "reClasping": [
+        [
+          3.0,
+          1.81,
+          -3.69
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3,
+          1,
+          -3
+        ]
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "source": "civic-registration.json#/registration/hips · thirds on the retained transverse segment"
+    },
+    "hipSections": [
+      {
+        "id": "hip-section-1",
+        "materialAddress": "/registration/hips · third/0",
+        "vertices": [
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          [
+            3.0722072140274013,
+            1.18,
+            -3.101420818024533
+          ],
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ]
+        ]
+      },
+      {
+        "id": "hip-section-2",
+        "materialAddress": "/registration/hips · third/1",
+        "vertices": [
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.0722072140274013,
+            1.18,
+            -3.101420818024533
+          ],
+          [
+            2.957312976175977,
+            1.18,
+            -3.0811618639633913
+          ],
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ]
+        ]
+      },
+      {
+        "id": "hip-section-3",
+        "materialAddress": "/registration/hips · third/2",
+        "vertices": [
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            2.957312976175977,
+            1.18,
+            -3.0811618639633913
+          ],
+          [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ],
+          [
+            3.0,
+            1.0999999999999999,
+            -3.175
+          ]
+        ]
+      }
+    ],
+    "hips": {
+      "left": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "right": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    },
+    "light": {
+      "direction": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ],
+      "origin": [
+        3,
+        3.63,
+        -1
+      ]
+    },
+    "prospectiveNeedle": null,
+    "prospectiveReturn": {
+      "xtToXt": [
+        [
+          3.0,
+          1.63,
+          -2.288269230769231
+        ],
+        [
+          9.0,
+          1.63,
+          -2.288269230769231
+        ]
+      ],
+      "xtTowardYt": [
+        [
+          3.0,
+          1.63,
+          -2.288269230769231
+        ],
+        [
+          3.0,
+          1.63,
+          -8.288269230769231
+        ]
+      ]
+    },
+    "quadrangularHeight": {
+      "resolution": [
+        3.0,
+        1.63,
+        -2.288269230769231
+      ],
+      "sharedEdge": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "squares": [
+        [
+          [
+            1.0,
+            1.0999999999999996,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999996,
+            -1.0
+          ],
+          [
+            5.0,
+            5.1,
+            -1.0
+          ],
+          [
+            1.0,
+            5.1,
+            -1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            -2.9000000000000004,
+            -1.0
+          ],
+          [
+            5.0,
+            -2.9000000000000004,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ]
+      ]
+    },
+    "rayParameters": [
+      0.7117307692307692,
+      1.0330495908234958
+    ],
+    "reReferencedPlane": {
+      "center": [
+        3.0,
+        1.63,
+        -2.288269230769231
+      ],
+      "corners": [
+        [
+          1.0,
+          3.63,
+          -2.288269230769231
+        ],
+        [
+          5.0,
+          3.63,
+          -2.288269230769231
+        ],
+        [
+          5.0,
+          -0.3700000000000001,
+          -2.288269230769231
+        ],
+        [
+          1.0,
+          -0.3700000000000001,
+          -2.288269230769231
+        ]
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "seatedDistance": 0.7117307692307691,
+      "uprightDegrees": 90
+    },
+    "residual": 4.440892098500626e-16,
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "sacralRay": {
+      "direction": [
+        0.0,
+        0.5130441023431512,
+        0.8583622481510413
+      ],
+      "origin": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ]
+    },
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "seatedEyeComparison": [
+      [
+        3.0,
+        1.63,
+        -2.288269230769231
+      ],
+      [
+        3.0,
+        1.63,
+        -3.0
+      ]
+    ]
+  },
+  "near": [
+    [
+      [
+        2.2,
+        1.75,
+        -1.034
+      ],
+      [
+        3.8,
+        1.75,
+        -1.034
+      ],
+      [
+        3.8,
+        3.05,
+        -1.034
+      ],
+      [
+        2.2,
+        3.05,
+        -1.034
+      ],
+      [
+        2.2,
+        1.75,
+        -1.034
+      ]
+    ]
+  ],
+  "owners": [
+    {
+      "before": {
+        "disposition": "prepared comparison",
+        "fitted_support": null,
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "native_through": {
+          "addresses": [
+            "/route/ribbon/15",
+            "/route/ribbon/16",
+            "/route/ribbon/17"
+          ],
+          "collarPlane": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": false,
+            "intersection": null,
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": null,
+            "signedIncidence": 0.0
+          },
+          "valve": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": true,
+            "intersection": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": 0.27,
+            "signedIncidence": 1.0
+          }
+        },
+        "pinning": {
+          "directionResidual": 1.7763568394002505e-15,
+          "fromThere": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.0,
+              0.0
+            ]
+          ],
+          "fromThereInCollar": [
+            [
+              1.6939110889381772,
+              0.3549999999999999,
+              1.0831184547473018
+            ],
+            [
+              1.6939110889381772,
+              6.3549999999999995,
+              1.0831184547473018
+            ]
+          ],
+          "terminal": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "terminalInDeparture": [
+            -2.220446049250313e-16,
+            1.63,
+            1.5
+          ],
+          "through": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.0,
+              0.0
+            ]
+          ],
+          "throughInCollar": [
+            [
+              1.6939110889381772,
+              -1.2749999999999997,
+              -0.41688154525269805
+            ],
+            [
+              1.6939110889381772,
+              4.724999999999999,
+              -0.41688154525269805
+            ]
+          ]
+        },
+        "receiving": {
+          "apertureNormalIncidence": 1.0,
+          "approach": [
+            0.773957299203321,
+            0.0,
+            0.6332377902572627
+          ],
+          "axis": [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          "collar": [
+            2.25,
+            1.275,
+            -1.425
+          ],
+          "collarBasis": [
+            [
+              0.6332377902572627,
+              0.0,
+              -0.7739572992033209
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ],
+            [
+              0.7739572992033209,
+              0.0,
+              0.6332377902572627
+            ]
+          ],
+          "collarSource": "/piece/fittings/collar/0",
+          "cup": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "cupBasis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "cupSource": "/tongue/cup/center",
+          "inverseResidual": 0.0,
+          "nativeCollarAxis": [
+            -0.5345224838248479,
+            0.8017837257372732,
+            -0.2672612419124259
+          ],
+          "purchases": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "recovered": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "sailclothSource": "/piece/fittings/sail/0/0–3",
+          "signedDegrees": 50.71059313749964,
+          "transported": [
+            [
+              2.100837320517178,
+              1.275,
+              -0.9268529383309536
+            ],
+            [
+              2.7087455991641503,
+              1.275,
+              -1.6698519455661418
+            ],
+            [
+              2.7087455991641503,
+              1.4949999999999997,
+              -1.6698519455661418
+            ],
+            [
+              2.100837320517178,
+              1.4949999999999997,
+              -0.9268529383309536
+            ]
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat_pan_margin": -0.1499999999999999,
+        "valve": [
+          [
+            3.12,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0300000000000007
+          ],
+          [
+            3.12,
+            1.19,
+            -3.0300000000000007
+          ]
+        ]
+      },
+      "body": {
+        "axle": [
+          [
+            2.94,
+            0,
+            -3.06
+          ],
+          [
+            3.06,
+            0.94,
+            -2.94
+          ]
+        ],
+        "body": [
+          6,
+          4,
+          -2
+        ],
+        "fitted_ball": null,
+        "glass_head": [
+          3.0,
+          2.4,
+          -1.025
+        ],
+        "globe": {
+          "center": [
+            3,
+            6.13,
+            1.5
+          ],
+          "kind": "globe",
+          "radius": 0.18999999999999995
+        },
+        "pointing": {
+          "axis": [
+            0.0,
+            0.707106781186547,
+            0.7071067811865481
+          ],
+          "extent": 0.5,
+          "from": [
+            3,
+            2.4,
+            -1
+          ],
+          "optical_comparison": [
+            [
+              6,
+              4,
+              -2
+            ],
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "toward": [
+            3.0,
+            2.7535533905932734,
+            -0.6464466094067259
+          ]
+        },
+        "pointing_gap": 0.02499999999999991,
+        "ribbon_ready": false,
+        "story": "GIRAFFE-VIDEO-ONE.md · Movement Six · YT axle and Little Crystal Ball",
+        "supported_tip": null
+      },
+      "camera": {
+        "aperture_parameter": 1.0465116279069768,
+        "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+        "available": false,
+        "blocker": null,
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+        "image": null,
+        "inside_aperture": false,
+        "inside_tamping": true,
+        "material": "joints-witness.json#/seam/string/4",
+        "station": 0,
+        "tamping_parameter": 0.996203549544693,
+        "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+      },
+      "gallery": {
+        "doors": 8,
+        "prepared": {
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "door": "ROOMING/01",
+          "footprint": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "pocket": "rooming:pretend/01/pocketing/01"
+        }
+      },
+      "lane": {
+        "address": [
+          0.25,
+          -0.25
+        ],
+        "anchor": [
+          3.25,
+          2.15,
+          -1
+        ],
+        "bias": 0.0,
+        "disposition": "appointed finite Pointing reference for prospective WEDGING",
+        "file": "alpha-fixture",
+        "folder": [
+          "garden"
+        ],
+        "footprintHalf": [
+          0.03,
+          0.03
+        ],
+        "hereHere": "eighth:TWO-projectioning-cross",
+        "id": "here-here:ce07af4890d2d4d3c8bb15ed427d77aa60fefc8c3dc3f15efc812387e41344ed",
+        "lanterning": "Little ROUNDING Footing /12",
+        "operativeFoot": "left",
+        "pittoning": "alpha-pin",
+        "predecessor": null,
+        "receipt": null,
+        "restingFoot": "right",
+        "revision": 1,
+        "scissor": 0.0,
+        "scope": "alpha",
+        "segmentation": "rooming:pretend/01/pocketing/01/HERE-HERE",
+        "sourceRevision": "originating-relationings/1"
+      },
+      "preparation": {
+        "cob": "bodily-cob",
+        "half_offices": [
+          {
+            "office": "HALF FOR HERE",
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          },
+          {
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+            "points": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        ],
+        "machine_piece": "seated-human",
+        "needle": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "opening_slice": {
+          "phase": "prepared",
+          "pocketing": 1,
+          "rooming": 1
+        }
+      },
+      "prospect": {
+        "address": [
+          0.25,
+          -0.25
+        ],
+        "bearing": 47.848187911387896,
+        "door": "ROOMING/01",
+        "doorBearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "doorSource": "measurements.json#/reinspection/roomings",
+        "monitor": "monitorPlane",
+        "optical": {
+          "address": [
+            0.25,
+            -0.25
+          ],
+          "bearing": 47.848187911387896,
+          "directedReceiving": true,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 1.984316984789095,
+              "point": [
+                5.209424083769633,
+                1.530784150760545,
+                -1.0
+              ],
+              "signed": -1.0079034828261433,
+              "uv": [
+                1.0523560209424083,
+                0.2173039623098637
+              ]
+            },
+            "direction": [
+              0.7409587730597628,
+              -0.03327331066072235,
+              0.6707257140019655
+            ],
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                4.113443114535687,
+                1.5799999999999998,
+                -1.9920965171738567
+              ],
+              "signed": -1.5,
+              "uv": [
+                0.7499999999999994,
+                0.25
+              ]
+            }
+          },
+          "face": "A",
+          "includedAngle": 84.84442616910405,
+          "invariantCamera": [
+            6,
+            6,
+            -2
+          ],
+          "monitorDatum": "monitorPlane",
+          "monitorObstruction": {
+            "datum": "monitorPlane",
+            "eyeBetween": false,
+            "eyeSignedDepth": 2.0,
+            "geometricThrough": false,
+            "office": "Appointed obstruction",
+            "projectionBetween": false,
+            "projectionSignedDepth": 0.0,
+            "separatedOrigins": true,
+            "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+            "throughAvailable": false,
+            "verified": true
+          },
+          "monitorThrough": false,
+          "pivot": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "projection": {
+            "aperture": {
+              "inside": false,
+              "parameter": 0.0,
+              "point": [
+                3.0,
+                3.63,
+                -1.0
+              ],
+              "signed": 0.9920965171738567,
+              "uv": [
+                0.5,
+                -0.3075
+              ]
+            },
+            "direction": [
+              0.43921827709850486,
+              -0.8086605020925623,
+              -0.3913508622937041
+            ],
+            "origin": [
+              3,
+              3.63,
+              -1
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 1.0,
+              "point": [
+                4.113443114535687,
+                1.58,
+                -1.9920965171738567
+              ],
+              "signed": -0.23352441948547564,
+              "uv": [
+                0.7499999999999994,
+                0.2500000000000011
+              ]
+            }
+          },
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+          "target": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ]
+        },
+        "pivot": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "reference": {
+          "cross": [
+            3.25,
+            2.15,
+            -1.0
+          ],
+          "crossing": [
+            3.25,
+            1.621738974414212,
+            -2.30209056203776
+          ],
+          "cupBearing": [
+            0,
+            1,
+            0
+          ],
+          "hereToPocketAxes": [
+            [
+              -0.6332377902572627,
+              0,
+              -0.773957299203321
+            ],
+            [
+              0.6643357273170708,
+              0.5130441023431512,
+              -0.5435474132594216
+            ],
+            [
+              0.39707422782169755,
+              -0.8583622481510413,
+              -0.324878913672298
+            ]
+          ],
+          "hereToPocketOrigin": [
+            0.7062360355230303,
+            0.1200000000000001,
+            0.9221705163902478
+          ],
+          "inHereBasis": [
+            1.113443114535687,
+            -0.0053267493982482456,
+            0.19486777639262604
+          ],
+          "localView": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "nativeOrdinates": [
+            0.075,
+            -0.05,
+            0
+          ],
+          "pocketBasis": [
+            [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -0.773957299203321,
+              0,
+              -0.6332377902572627
+            ]
+          ],
+          "pocketCenter": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "point": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "reciprocal": [
+            7.113443114535687,
+            3.027903482826143,
+            -1.18
+          ],
+          "reciprocalReturn": [
+            4.113443114535687,
+            1.5799999999999998,
+            -1.9920965171738567
+          ],
+          "recoveredPoint": [
+            4.113443114535687,
+            1.58,
+            -1.9920965171738567
+          ],
+          "road": "rooming:pretend/01/road/1",
+          "signedApproach": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            0.25,
+            -0.25
+          ],
+          "sourceTurn": 0
+        },
+        "regarding": 0
+      },
+      "seat_back": "rooming:pretend/01/pocketing/01"
+    },
+    {
+      "before": {
+        "disposition": "prepared comparison",
+        "fitted_support": null,
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "native_through": {
+          "addresses": [
+            "/route/ribbon/15",
+            "/route/ribbon/16",
+            "/route/ribbon/17"
+          ],
+          "collarPlane": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": false,
+            "intersection": null,
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": null,
+            "signedIncidence": 0.0
+          },
+          "valve": {
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "forwardInsideSection": true,
+            "intersection": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "origin": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "parameter": 0.27,
+            "signedIncidence": 1.0
+          }
+        },
+        "pinning": {
+          "directionResidual": 1.7763568394002505e-15,
+          "fromThere": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.0,
+              0.0
+            ]
+          ],
+          "fromThereInCollar": [
+            [
+              1.6939110889381772,
+              0.3549999999999999,
+              1.0831184547473018
+            ],
+            [
+              1.6939110889381772,
+              6.3549999999999995,
+              1.0831184547473018
+            ]
+          ],
+          "terminal": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "terminalInDeparture": [
+            -2.220446049250313e-16,
+            1.63,
+            1.5
+          ],
+          "through": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.0,
+              0.0
+            ]
+          ],
+          "throughInCollar": [
+            [
+              1.6939110889381772,
+              -1.2749999999999997,
+              -0.41688154525269805
+            ],
+            [
+              1.6939110889381772,
+              4.724999999999999,
+              -0.41688154525269805
+            ]
+          ]
+        },
+        "receiving": {
+          "apertureNormalIncidence": 1.0,
+          "approach": [
+            0.773957299203321,
+            0.0,
+            0.6332377902572627
+          ],
+          "axis": [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          "collar": [
+            2.25,
+            1.275,
+            -1.425
+          ],
+          "collarBasis": [
+            [
+              0.6332377902572627,
+              0.0,
+              -0.7739572992033209
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ],
+            [
+              0.7739572992033209,
+              0.0,
+              0.6332377902572627
+            ]
+          ],
+          "collarSource": "/piece/fittings/collar/0",
+          "cup": [
+            3,
+            1.81,
+            -3.69
+          ],
+          "cupBasis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "cupSource": "/tongue/cup/center",
+          "inverseResidual": 0.0,
+          "nativeCollarAxis": [
+            -0.5345224838248479,
+            0.8017837257372732,
+            -0.2672612419124259
+          ],
+          "purchases": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "recovered": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "sailclothSource": "/piece/fittings/sail/0/0–3",
+          "signedDegrees": 50.71059313749964,
+          "transported": [
+            [
+              2.100837320517178,
+              1.275,
+              -0.9268529383309536
+            ],
+            [
+              2.7087455991641503,
+              1.275,
+              -1.6698519455661418
+            ],
+            [
+              2.7087455991641503,
+              1.4949999999999997,
+              -1.6698519455661418
+            ],
+            [
+              2.100837320517178,
+              1.4949999999999997,
+              -0.9268529383309536
+            ]
+          ]
+        },
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat_pan_margin": -0.1499999999999999,
+        "valve": [
+          [
+            3.12,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0300000000000007
+          ],
+          [
+            3.12,
+            1.19,
+            -3.0300000000000007
+          ]
+        ]
+      },
+      "body": {
+        "axle": [
+          [
+            2.94,
+            0,
+            -3.06
+          ],
+          [
+            3.06,
+            0.94,
+            -2.94
+          ]
+        ],
+        "body": [
+          6,
+          4,
+          -2
+        ],
+        "fitted_ball": null,
+        "glass_head": [
+          3.0,
+          2.4,
+          -1.025
+        ],
+        "globe": {
+          "center": [
+            3,
+            6.13,
+            1.5
+          ],
+          "kind": "globe",
+          "radius": 0.18999999999999995
+        },
+        "pointing": {
+          "axis": [
+            0.0,
+            0.707106781186547,
+            0.7071067811865481
+          ],
+          "extent": 0.5,
+          "from": [
+            3,
+            2.4,
+            -1
+          ],
+          "optical_comparison": [
+            [
+              6,
+              4,
+              -2
+            ],
+            [
+              3,
+              2.4,
+              -1
+            ]
+          ],
+          "toward": [
+            3.0,
+            2.7535533905932734,
+            -0.6464466094067259
+          ]
+        },
+        "pointing_gap": 0.02499999999999991,
+        "ribbon_ready": false,
+        "story": "GIRAFFE-VIDEO-ONE.md · Movement Six · YT axle and Little Crystal Ball",
+        "supported_tip": null
+      },
+      "camera": {
+        "aperture_parameter": 1.0465116279069768,
+        "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+        "available": false,
+        "blocker": null,
+        "camera": [
+          6,
+          6,
+          -2
+        ],
+        "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+        "image": null,
+        "inside_aperture": false,
+        "inside_tamping": true,
+        "material": "joints-witness.json#/seam/string/4",
+        "station": 0,
+        "tamping_parameter": 0.996203549544693,
+        "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+      },
+      "gallery": {
+        "doors": 8,
+        "prepared": {
+          "center": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "door": "ROOMING/01",
+          "footprint": [
+            [
+              4.255921617343571,
+              1.5299999999999998,
+              -2.1662369094946037
+            ],
+            [
+              4.065950280266392,
+              1.5299999999999998,
+              -1.9340497197336075
+            ],
+            [
+              4.065950280266392,
+              1.73,
+              -1.9340497197336075
+            ],
+            [
+              4.255921617343571,
+              1.73,
+              -2.1662369094946037
+            ]
+          ],
+          "pocket": "rooming:pretend/01/pocketing/01"
+        }
+      },
+      "lane": {
+        "address": [
+          -0.25,
+          0.25
+        ],
+        "anchor": [
+          2.75,
+          2.65,
+          -1
+        ],
+        "bias": 0.0,
+        "disposition": "appointed finite Pointing reference for prospective WEDGING",
+        "file": "beta-fixture",
+        "folder": [
+          "garden"
+        ],
+        "footprintHalf": [
+          0.03,
+          0.03
+        ],
+        "hereHere": "eighth:TWO-projectioning-cross",
+        "id": "here-here:935dcd451f7b83505811eda8ee05945b4fd055abafb21cdd86af589e78c696cb",
+        "lanterning": "Little ROUNDING Footing /12",
+        "operativeFoot": "right",
+        "pittoning": "beta-pin",
+        "predecessor": null,
+        "receipt": null,
+        "restingFoot": "left",
+        "revision": 1,
+        "scissor": 0.0,
+        "scope": "beta",
+        "segmentation": "rooming:pretend/01/pocketing/01/HERE-HERE",
+        "sourceRevision": "originating-relationings/1"
+      },
+      "preparation": {
+        "cob": "bodily-cob",
+        "half_offices": [
+          {
+            "office": "HALF FOR HERE",
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          },
+          {
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+            "points": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+          }
+        ],
+        "machine_piece": "seated-human",
+        "needle": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "opening_slice": {
+          "phase": "prepared",
+          "pocketing": 1,
+          "rooming": 1
+        }
+      },
+      "prospect": {
+        "address": [
+          -0.25,
+          0.25
+        ],
+        "bearing": 53.57299836361138,
+        "door": "ROOMING/01",
+        "doorBearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "doorSource": "measurements.json#/reinspection/roomings",
+        "monitor": "monitorPlane",
+        "optical": {
+          "address": [
+            -0.25,
+            0.25
+          ],
+          "bearing": 53.57299836361138,
+          "directedReceiving": true,
+          "eye": {
+            "aperture": {
+              "inside": false,
+              "parameter": 2.2426304384302784,
+              "point": [
+                5.710059171597631,
+                1.7421315219215139,
+                -1.0
+              ],
+              "signed": -0.8918098879456453,
+              "uv": [
+                1.1775147928994079,
+                0.1644671195196215
+              ]
+            },
+            "direction": [
+              0.8041685262117803,
+              0.03327331066072235,
+              0.5934693490383883
+            ],
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 0.9999999999999999,
+              "point": [
+                4.208428783074276,
+                1.68,
+                -2.1081901120543547
+              ],
+              "signed": -1.5000000000000002,
+              "uv": [
+                0.24999999999999983,
+                0.75
+              ]
+            }
+          },
+          "face": "A",
+          "includedAngle": 84.38629461111779,
+          "invariantCamera": [
+            6,
+            6,
+            -2
+          ],
+          "monitorDatum": "monitorPlane",
+          "monitorObstruction": {
+            "datum": "monitorPlane",
+            "eyeBetween": false,
+            "eyeSignedDepth": 2.0,
+            "geometricThrough": false,
+            "office": "Appointed obstruction",
+            "projectionBetween": false,
+            "projectionSignedDepth": 0.0,
+            "separatedOrigins": true,
+            "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+            "throughAvailable": false,
+            "verified": true
+          },
+          "monitorThrough": false,
+          "pivot": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "projection": {
+            "aperture": {
+              "inside": false,
+              "parameter": 0.0,
+              "point": [
+                3.0,
+                3.63,
+                -1.0
+              ],
+              "signed": 1.1081901120543547,
+              "uv": [
+                0.5,
+                -0.3075
+              ]
+            },
+            "direction": [
+              0.47431743485416833,
+              -0.7653897448657329,
+              -0.43497299852718485
+            ],
+            "origin": [
+              3,
+              3.63,
+              -1
+            ],
+            "receiving": {
+              "inside": true,
+              "parameter": 0.9999999999999996,
+              "point": [
+                4.208428783074275,
+                1.6800000000000008,
+                -2.1081901120543542
+              ],
+              "signed": -0.23352441948547575,
+              "uv": [
+                0.25000000000000283,
+                0.7500000000000044
+              ]
+            }
+          },
+          "sacral": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+          "target": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ]
+        },
+        "pivot": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "reference": {
+          "cross": [
+            2.75,
+            2.65,
+            -1.0
+          ],
+          "crossing": [
+            2.75,
+            1.878261025585788,
+            -1.8729094379622395
+          ],
+          "cupBearing": [
+            0,
+            1,
+            0
+          ],
+          "hereToPocketAxes": [
+            [
+              -0.6332377902572627,
+              0,
+              -0.773957299203321
+            ],
+            [
+              0.6643357273170708,
+              0.5130441023431512,
+              -0.5435474132594216
+            ],
+            [
+              0.39707422782169755,
+              -0.8583622481510413,
+              -0.324878913672298
+            ]
+          ],
+          "hereToPocketOrigin": [
+            0.7062360355230303,
+            0.1200000000000001,
+            0.9221705163902478
+          ],
+          "inHereBasis": [
+            1.2084287830742761,
+            -0.053672698261493554,
+            0.04947041740426729
+          ],
+          "localView": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "nativeOrdinates": [
+            -0.075,
+            0.05,
+            0
+          ],
+          "pocketBasis": [
+            [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -0.773957299203321,
+              0,
+              -0.6332377902572627
+            ]
+          ],
+          "pocketCenter": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "point": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "reciprocal": [
+            7.208428783074276,
+            2.911809887945645,
+            -1.28
+          ],
+          "reciprocalReturn": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "recoveredPoint": [
+            4.208428783074276,
+            1.68,
+            -2.1081901120543547
+          ],
+          "road": "rooming:pretend/01/road/1",
+          "signedApproach": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            -0.25,
+            0.25
+          ],
+          "sourceTurn": 0
+        },
+        "regarding": 0
+      },
+      "seat_back": "rooming:pretend/01/pocketing/01"
+    }
+  ],
+  "perch": {
+    "ancestry": {
+      "eighth": "perch-plates/measurements.json#/perchTrial",
+      "file": "Grounding.Cabinet · verified current material",
+      "flat": "responsive-registration.json#/screens/perch",
+      "folder": "Grounding.read/1 · signed Holding",
+      "groundward": "source-world.json#/fixed/post/0",
+      "plate": "source-world.json#/stock/cb:monitor",
+      "stile": "source-world.json#/stock/cb:square-axle"
+    },
+    "aperture": [
+      [
+        [
+          2.94,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          4.28,
+          -1
+        ],
+        [
+          2.94,
+          4.28,
+          -1
+        ]
+      ],
+      [
+        [
+          2.94,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          4.28,
+          -0.88
+        ],
+        [
+          2.94,
+          4.28,
+          -0.88
+        ]
+      ]
+    ],
+    "eighth": [
+      [
+        2.8726415094339623,
+        5.9275,
+        1.5
+      ],
+      [
+        6.481132075471697,
+        5.9275,
+        1.5
+      ],
+      [
+        6.481132075471697,
+        7.255000000000001,
+        1.5
+      ],
+      [
+        2.8726415094339623,
+        7.255000000000001,
+        1.5
+      ]
+    ],
+    "eighth_reference": [
+      4.5,
+      6.5,
+      1.5
+    ],
+    "groundward": {
+      "contacts": [
+        [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1.12,
+            0,
+            -1
+          ],
+          [
+            1.12,
+            0,
+            -0.88
+          ],
+          [
+            1,
+            0,
+            -0.88
+          ]
+        ],
+        [
+          [
+            4.64,
+            0,
+            -1
+          ],
+          [
+            4.76,
+            0,
+            -1
+          ],
+          [
+            4.76,
+            0,
+            -0.88
+          ],
+          [
+            4.64,
+            0,
+            -0.88
+          ]
+        ]
+      ],
+      "eye": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "here": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -5.0
+          ],
+          [
+            1.0,
+            2.4,
+            -5.0
+          ]
+        ],
+        "extent": 4
+      },
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "seat_back": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "toward": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "center": [
+          3.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        "corners": [
+          [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            2.4,
+            -1.0
+          ],
+          [
+            5.0,
+            -1.6,
+            -1.0
+          ],
+          [
+            1.0,
+            -1.6,
+            -1.0
+          ]
+        ],
+        "extent": 4
+      }
+    },
+    "id": "ninth-perch",
+    "optics": {
+      "aimed_light": {
+        "from": [
+          3,
+          3.63,
+          -1
+        ],
+        "hits": [
+          {
+            "inside": true,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 2.5,
+            "uv": [
+              0.03529411764705886,
+              0.12162162162162139
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 0.048,
+            "point": [
+              3.072,
+              3.76776,
+              -0.88
+            ],
+            "signed": 2.5,
+            "uv": [
+              0.07764705882352949,
+              0.3077837837837836
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "signed": 2.5,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ],
+        "through": true,
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "eye": {
+        "from": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "hits": [
+          {
+            "inside": true,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "signed": 4.5,
+            "uv": [
+              0.42745098039215684,
+              0.34384384384384353
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 0.47111111111111115,
+            "point": [
+              3.706666666666667,
+              3.9243111111111113,
+              -0.8799999999999999
+            ],
+            "signed": 4.5,
+            "uv": [
+              0.450980392156863,
+              0.5193393393393394
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "signed": 4.5,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ],
+        "through": true,
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "five_control": {
+        "from": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "hits": [
+          {
+            "inside": false,
+            "parameter": 0.18427253128129015,
+            "point": [
+              6.7887296246245175,
+              4.131367071990729,
+              -1.0
+            ],
+            "signed": 3.064749068615812,
+            "uv": [
+              2.2639586027203045,
+              0.7991446918793631
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": 0.22342744977978823,
+            "point": [
+              6.678870602642541,
+              4.245061452535174,
+              -0.88
+            ],
+            "signed": 3.064749068615812,
+            "uv": [
+              2.1993356486132596,
+              0.9527857466691543
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "signed": 3.064749068615812,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ],
+        "through": false,
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      },
+      "reciprocal_eye": {
+        "from": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "hits": [
+          {
+            "inside": true,
+            "parameter": 0.5288888888888889,
+            "point": [
+              3.706666666666667,
+              3.9243111111111113,
+              -0.8799999999999999
+            ],
+            "signed": -4.5,
+            "uv": [
+              0.450980392156863,
+              0.5193393393393394
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 0.5555555555555556,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "signed": -4.5,
+            "uv": [
+              0.42745098039215684,
+              0.34384384384384353
+            ]
+          }
+        ],
+        "through": true,
+        "toward": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      },
+      "upper_inherited": {
+        "from": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "hits": [
+          {
+            "inside": false,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.5,
+              9.0,
+              -1.0
+            ],
+            "signed": 1.5,
+            "uv": [
+              0.9176470588235296,
+              7.378378378378375
+            ]
+          },
+          {
+            "inside": false,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.5,
+              8.88,
+              -0.88
+            ],
+            "signed": 1.5,
+            "uv": [
+              0.9176470588235296,
+              7.216216216216216
+            ]
+          },
+          {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "signed": 1.5,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ],
+        "through": false,
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ]
+      }
+    },
+    "origin": [
+      1.97,
+      3.91,
+      -1.0
+    ],
+    "plate": {
+      "bounds": [
+        [
+          1.12,
+          3.54,
+          -1
+        ],
+        [
+          2.82,
+          4.28,
+          -0.98
+        ]
+      ],
+      "id": "presentationing-stock"
+    },
+    "protected": {
+      "boxes": {
+        "cb:glass": [
+          [
+            2.2,
+            1.75,
+            -1.034
+          ],
+          [
+            3.8,
+            3.05,
+            -1.025
+          ]
+        ],
+        "cb:monitor": [
+          [
+            1.8,
+            1.5,
+            -1.01
+          ],
+          [
+            4.2,
+            3.3,
+            -0.99
+          ]
+        ],
+        "cb:seat": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "cb:seat-back": [
+          [
+            2.65,
+            1.1,
+            -3.4
+          ],
+          [
+            3.35,
+            1.75,
+            -3.34
+          ]
+        ],
+        "cb:square-axle": [
+          [
+            2.94,
+            0,
+            -3.06
+          ],
+          [
+            3.06,
+            0.94,
+            -2.94
+          ]
+        ]
+      },
+      "inherited_cross": [
+        3,
+        2.4,
+        -1
+      ],
+      "table": {
+        "center": [
+          6,
+          3,
+          -2
+        ],
+        "levels": [
+          2.98,
+          3.02
+        ],
+        "radius": 1.5
+      }
+    },
+    "readable": {
+      "basis": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "corners": [
+        [
+          2.82,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          3.54,
+          -1
+        ],
+        [
+          1.12,
+          4.28,
+          -1
+        ],
+        [
+          2.82,
+          4.28,
+          -1
+        ]
+      ],
+      "id": "ninth-flat",
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "thickness": 0.02
+    },
+    "reciprocal": {
+      "aperture": [
+        [
+          [
+            5.9399999999999995,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.02,
+            -3.8800000000000003
+          ]
+        ],
+        [
+          [
+            5.9399999999999995,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.14,
+            -3.8800000000000003
+          ]
+        ]
+      ],
+      "eighth": [
+        [
+          5.872641509433962,
+          6.52,
+          -5.5275
+        ],
+        [
+          9.481132075471697,
+          6.52,
+          -5.5275
+        ],
+        [
+          9.481132075471697,
+          6.52,
+          -6.855
+        ],
+        [
+          5.872641509433962,
+          6.52,
+          -6.855
+        ]
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "readable": [
+        [
+          5.82,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.14
+        ],
+        [
+          4.12,
+          4.02,
+          -3.8800000000000003
+        ],
+        [
+          5.82,
+          4.02,
+          -3.8800000000000003
+        ]
+      ],
+      "residual": 4.577566798522237e-16
+    },
+    "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+    "supports": [
+      {
+        "bounds": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1.12,
+            4.4,
+            -0.88
+          ]
+        ],
+        "id": "left-stile"
+      },
+      {
+        "bounds": [
+          [
+            4.64,
+            0,
+            -1
+          ],
+          [
+            4.76,
+            4.4,
+            -0.88
+          ]
+        ],
+        "id": "right-stile"
+      },
+      {
+        "bounds": [
+          [
+            1.12,
+            3.42,
+            -1
+          ],
+          [
+            4.64,
+            3.54,
+            -0.88
+          ]
+        ],
+        "id": "sill"
+      },
+      {
+        "bounds": [
+          [
+            1.12,
+            4.28,
+            -1
+          ],
+          [
+            4.64,
+            4.4,
+            -0.88
+          ]
+        ],
+        "id": "header"
+      },
+      {
+        "bounds": [
+          [
+            2.82,
+            3.54,
+            -1
+          ],
+          [
+            2.94,
+            4.28,
+            -0.88
+          ]
+        ],
+        "id": "divider"
+      }
+    ]
+  },
+  "preview": [
+    {
+      "name": "beta",
+      "points": [
+        [
+          5.101871770302042,
+          -0.43235535013118587,
+          -0.40237266161833896
+        ],
+        [
+          3.31498579584651,
+          -0.7790736048153788,
+          -3.786720244059472
+        ],
+        [
+          3.31498579584651,
+          3.1716797575651716,
+          -4.412458104220395
+        ],
+        [
+          5.101871770302042,
+          3.5183980122493645,
+          0.2233651985425844
+        ]
+      ],
+      "prior": [
+        [
+          4.701871770302042,
+          -0.32000000000000006,
+          -0.1700172564102207
+        ],
+        [
+          3.71498579584651,
+          -0.32000000000000006,
+          -4.046362967698489
+        ],
+        [
+          3.71498579584651,
+          3.6799999999999997,
+          -4.046362967698489
+        ],
+        [
+          4.701871770302042,
+          3.6799999999999997,
+          -0.1700172564102207
+        ]
+      ],
+      "reductions": [
+        136793.8,
+        136350.1,
+        136533.0,
+        136342.6,
+        136596.7
+      ],
+      "side": "A"
+    },
+    {
+      "name": "beta",
+      "points": [
+        [
+          5.101871770302042,
+          -0.43235535013118587,
+          -0.40237266161833896
+        ],
+        [
+          3.31498579584651,
+          -0.7790736048153788,
+          -3.786720244059472
+        ],
+        [
+          3.31498579584651,
+          3.1716797575651716,
+          -4.412458104220395
+        ],
+        [
+          5.101871770302042,
+          3.5183980122493645,
+          0.2233651985425844
+        ]
+      ],
+      "prior": [
+        [
+          4.701871770302042,
+          -0.32000000000000006,
+          -0.1700172564102207
+        ],
+        [
+          3.71498579584651,
+          -0.32000000000000006,
+          -4.046362967698489
+        ],
+        [
+          3.71498579584651,
+          3.6799999999999997,
+          -4.046362967698489
+        ],
+        [
+          4.701871770302042,
+          3.6799999999999997,
+          -0.1700172564102207
+        ]
+      ],
+      "reductions": [
+        136369.2,
+        137389.3,
+        137389.4,
+        137389.5,
+        137389.5
+      ],
+      "side": "B"
+    },
+    {
+      "name": "alpha",
+      "points": [
+        [
+          4.811091088795322,
+          -0.55547291816835,
+          -0.2642842520905535
+        ],
+        [
+          3.4157951402760522,
+          -0.8658690940330869,
+          -3.6954800734247706
+        ],
+        [
+          3.4157951402760522,
+          3.084884268347465,
+          -4.321217933585695
+        ],
+        [
+          4.811091088795322,
+          3.3952804442122018,
+          0.3614536080703701
+        ]
+      ],
+      "prior": [
+        [
+          4.411091088795322,
+          -0.42000000000000015,
+          -0.014369113455352522
+        ],
+        [
+          3.815795140276052,
+          -0.42000000000000015,
+          -3.969823920892361
+        ],
+        [
+          3.815795140276052,
+          3.58,
+          -3.969823920892361
+        ],
+        [
+          4.411091088795322,
+          3.58,
+          -0.014369113455352522
+        ]
+      ],
+      "reductions": [
+        136458.1,
+        136689.0,
+        136568.6,
+        137094.6,
+        137029.0
+      ],
+      "side": "A"
+    },
+    {
+      "name": "alpha",
+      "points": [
+        [
+          4.811091088795322,
+          -0.55547291816835,
+          -0.2642842520905535
+        ],
+        [
+          3.4157951402760522,
+          -0.8658690940330869,
+          -3.6954800734247706
+        ],
+        [
+          3.4157951402760522,
+          3.084884268347465,
+          -4.321217933585695
+        ],
+        [
+          4.811091088795322,
+          3.3952804442122018,
+          0.3614536080703701
+        ]
+      ],
+      "prior": [
+        [
+          4.411091088795322,
+          -0.42000000000000015,
+          -0.014369113455352522
+        ],
+        [
+          3.815795140276052,
+          -0.42000000000000015,
+          -3.969823920892361
+        ],
+        [
+          3.815795140276052,
+          3.58,
+          -3.969823920892361
+        ],
+        [
+          4.411091088795322,
+          3.58,
+          -0.014369113455352522
+        ]
+      ],
+      "reductions": [
+        136457.6,
+        137049.2,
+        136606.3,
+        136821.8,
+        136434.6
+      ],
+      "side": "B"
+    }
+  ],
+  "served": "246db583204ec611cabbff95d7066df6bff08a2f",
+  "shell": [
+    [
+      8829676.0,
+      10.0
+    ],
+    [
+      8809285.5,
+      10.0
+    ],
+    [
+      8748877.0,
+      10.0
+    ],
+    [
+      8867537.5,
+      10.0
+    ],
+    [
+      8814192.5,
+      10.0
+    ]
+  ],
+  "squares": [
+    {
+      "ground_arc": [
+        [
+          3.187101451878825,
+          0,
+          -3.121679772085675
+        ],
+        [
+          3.173975481324093,
+          0,
+          -3.0879222651991336
+        ],
+        [
+          3.154819615392051,
+          0,
+          -3.057182825149058
+        ],
+        [
+          3.1302977859571945,
+          0,
+          -3.0305268641765775
+        ],
+        [
+          3.1012599062649264,
+          0,
+          -3.0088782633632243
+        ],
+        [
+          3.068712413401614,
+          0,
+          -2.992987351416102
+        ],
+        [
+          3.0337833857336216,
+          0,
+          -2.9834048986837782
+        ],
+        [
+          2.9976834443258618,
+          0,
+          -2.9804630277561395
+        ],
+        [
+          2.961663793475395,
+          0,
+          -2.984263702276408
+        ],
+        [
+          2.926972854652318,
+          0,
+          -2.9946751929368327
+        ],
+        [
+          2.894812996891922,
+          0,
+          -3.0113366431447126
+        ],
+        [
+          2.8662988633391397,
+          0,
+          -3.0336705761152554
+        ],
+        [
+          2.842418738324553,
+          0,
+          -3.0609029099022496
+        ]
+      ],
+      "pivot": -45,
+      "pivot_lower": [
+        [
+          1.0,
+          -1.7284271247461904,
+          1.8284271247461898
+        ],
+        [
+          5.0,
+          -1.7284271247461904,
+          1.8284271247461898
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "pivot_upper": [
+        [
+          1.0,
+          1.0999999999999996,
+          -0.9999999999999999
+        ],
+        [
+          5.0,
+          1.0999999999999996,
+          -0.9999999999999999
+        ],
+        [
+          5.0,
+          3.9284271247461904,
+          -3.82842712474619
+        ],
+        [
+          1.0,
+          3.9284271247461904,
+          -3.82842712474619
+        ]
+      ],
+      "seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "wall": [
+        [
+          3,
+          0,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      ]
+    },
+    {
+      "ground_arc": [
+        [
+          3.187101451878825,
+          0,
+          -3.121679772085675
+        ],
+        [
+          3.173975481324093,
+          0,
+          -3.0879222651991336
+        ],
+        [
+          3.154819615392051,
+          0,
+          -3.057182825149058
+        ],
+        [
+          3.1302977859571945,
+          0,
+          -3.0305268641765775
+        ],
+        [
+          3.1012599062649264,
+          0,
+          -3.0088782633632243
+        ],
+        [
+          3.068712413401614,
+          0,
+          -2.992987351416102
+        ],
+        [
+          3.0337833857336216,
+          0,
+          -2.9834048986837782
+        ],
+        [
+          2.9976834443258618,
+          0,
+          -2.9804630277561395
+        ],
+        [
+          2.961663793475395,
+          0,
+          -2.984263702276408
+        ],
+        [
+          2.926972854652318,
+          0,
+          -2.9946751929368327
+        ],
+        [
+          2.894812996891922,
+          0,
+          -3.0113366431447126
+        ],
+        [
+          2.8662988633391397,
+          0,
+          -3.0336705761152554
+        ],
+        [
+          2.842418738324553,
+          0,
+          -3.0609029099022496
+        ]
+      ],
+      "pivot": 0,
+      "pivot_lower": [
+        [
+          1.0,
+          -2.9000000000000004,
+          -1.0
+        ],
+        [
+          5.0,
+          -2.9000000000000004,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "pivot_upper": [
+        [
+          1.0,
+          1.0999999999999996,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999996,
+          -1.0
+        ],
+        [
+          5.0,
+          5.1,
+          -1.0
+        ],
+        [
+          1.0,
+          5.1,
+          -1.0
+        ]
+      ],
+      "seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "wall": [
+        [
+          3,
+          0,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      ]
+    },
+    {
+      "ground_arc": [
+        [
+          3.187101451878825,
+          0,
+          -3.121679772085675
+        ],
+        [
+          3.173975481324093,
+          0,
+          -3.0879222651991336
+        ],
+        [
+          3.154819615392051,
+          0,
+          -3.057182825149058
+        ],
+        [
+          3.1302977859571945,
+          0,
+          -3.0305268641765775
+        ],
+        [
+          3.1012599062649264,
+          0,
+          -3.0088782633632243
+        ],
+        [
+          3.068712413401614,
+          0,
+          -2.992987351416102
+        ],
+        [
+          3.0337833857336216,
+          0,
+          -2.9834048986837782
+        ],
+        [
+          2.9976834443258618,
+          0,
+          -2.9804630277561395
+        ],
+        [
+          2.961663793475395,
+          0,
+          -2.984263702276408
+        ],
+        [
+          2.926972854652318,
+          0,
+          -2.9946751929368327
+        ],
+        [
+          2.894812996891922,
+          0,
+          -3.0113366431447126
+        ],
+        [
+          2.8662988633391397,
+          0,
+          -3.0336705761152554
+        ],
+        [
+          2.842418738324553,
+          0,
+          -3.0609029099022496
+        ]
+      ],
+      "pivot": 45,
+      "pivot_lower": [
+        [
+          1.0,
+          -1.7284271247461904,
+          -3.82842712474619
+        ],
+        [
+          5.0,
+          -1.7284271247461904,
+          -3.82842712474619
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "pivot_upper": [
+        [
+          1.0,
+          1.0999999999999996,
+          -1.0000000000000002
+        ],
+        [
+          5.0,
+          1.0999999999999996,
+          -1.0000000000000002
+        ],
+        [
+          5.0,
+          3.9284271247461904,
+          1.8284271247461898
+        ],
+        [
+          1.0,
+          3.9284271247461904,
+          1.8284271247461898
+        ]
+      ],
+      "seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "wall": [
+        [
+          3,
+          0,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      ]
+    }
+  ],
+  "successors": [
+    [
+      {
+        "name": "alpha",
+        "opened": 1,
+        "phase": "confirmed",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "receiver": null,
+        "turn": 1
+      },
+      {
+        "name": "alpha",
+        "opened": 1,
+        "phase": "retained",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "receiver": null,
+        "turn": 2
+      }
+    ],
+    [
+      {
+        "name": "beta",
+        "opened": 1,
+        "phase": "confirmed",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "receiver": {
+          "bearing": 50.710593137499636,
+          "charts": {
+            "A": {
+              "aperture": [
+                [
+                  5.8944009200959036,
+                  -0.3700000000000001,
+                  1.004509843714831
+                ],
+                [
+                  5.1023217121751125,
+                  -0.3700000000000001,
+                  -2.9162822354930897
+                ],
+                [
+                  5.1023217121751125,
+                  3.63,
+                  -2.9162822354930897
+                ],
+                [
+                  5.8944009200959036,
+                  3.63,
+                  1.004509843714831
+                ]
+              ],
+              "lines": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    1.8118811881188126,
+                    2.4,
+                    -8.881188118811881
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "registration": {
+                "collar": [
+                  2.25,
+                  1.275,
+                  -1.425
+                ],
+                "collarSource": "/piece/fittings/collar/0",
+                "cup": [
+                  3,
+                  1.81,
+                  -3.69
+                ],
+                "cupSource": "/tongue/cup/center",
+                "inverseResidual": 4.440892098500626e-16,
+                "purchases": [
+                  [
+                    2.52,
+                    1.81,
+                    -3.49
+                  ],
+                  [
+                    3.48,
+                    1.81,
+                    -3.49
+                  ],
+                  [
+                    3.48,
+                    2.03,
+                    -3.49
+                  ],
+                  [
+                    2.52,
+                    2.03,
+                    -3.49
+                  ]
+                ],
+                "sailclothSource": "/piece/fittings/sail/0/0–3",
+                "signedDegrees": 101.42118627499927,
+                "transported": [
+                  [
+                    2.541089108910891,
+                    1.275,
+                    -0.9941089108910891
+                  ],
+                  [
+                    2.3509900990099006,
+                    1.275,
+                    -1.93509900990099
+                  ],
+                  [
+                    2.3509900990099006,
+                    1.4949999999999997,
+                    -1.93509900990099
+                  ],
+                  [
+                    2.541089108910891,
+                    1.4949999999999997,
+                    -0.9941089108910891
+                  ]
+                ]
+              },
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "aperture": [
+                [
+                  8.894400920095904,
+                  6.024509843714831,
+                  0.77
+                ],
+                [
+                  8.102321712175112,
+                  2.10371776450691,
+                  0.77
+                ],
+                [
+                  8.102321712175112,
+                  2.10371776450691,
+                  -3.23
+                ],
+                [
+                  8.894400920095904,
+                  6.024509843714831,
+                  -3.23
+                ]
+              ],
+              "lines": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    4.811881188118813,
+                    -3.8611881188118815,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "registration": {
+                "collar": [
+                  5.25,
+                  3.5949999999999998,
+                  -0.875
+                ],
+                "collarSource": "/piece/fittings/collar/0",
+                "cup": [
+                  6.0,
+                  1.3299999999999996,
+                  -1.4100000000000001
+                ],
+                "cupSource": "/tongue/cup/center",
+                "inverseResidual": 4.440892098500626e-16,
+                "purchases": [
+                  [
+                    5.52,
+                    1.5299999999999994,
+                    -1.4100000000000001
+                  ],
+                  [
+                    6.48,
+                    1.5299999999999994,
+                    -1.4100000000000001
+                  ],
+                  [
+                    6.48,
+                    1.5299999999999994,
+                    -1.63
+                  ],
+                  [
+                    5.52,
+                    1.5299999999999994,
+                    -1.63
+                  ]
+                ],
+                "sailclothSource": "/piece/fittings/sail/0/0–3",
+                "signedDegrees": 101.42118627499927,
+                "transported": [
+                  [
+                    5.5410891089108905,
+                    4.02589108910891,
+                    -0.875
+                  ],
+                  [
+                    5.3509900990099,
+                    3.0849009900990096,
+                    -0.875
+                  ],
+                  [
+                    5.3509900990099,
+                    3.0849009900990096,
+                    -1.0949999999999998
+                  ],
+                  [
+                    5.5410891089108905,
+                    4.02589108910891,
+                    -1.0949999999999998
+                  ]
+                ]
+              },
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "confirmation": 7,
+          "cup_placement": null,
+          "door": "ROOMING/01",
+          "elected_receiver": null,
+          "material_acceptance": null,
+          "pivot": 0,
+          "rear_frame": null,
+          "resounding": null,
+          "unbuttoning": null,
+          "zero_plane_depth": -2.2421336060910684
+        },
+        "turn": 1
+      },
+      {
+        "name": "beta",
+        "opened": 1,
+        "phase": "retained",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "receiver": {
+          "bearing": 50.710593137499636,
+          "charts": {
+            "A": {
+              "aperture": [
+                [
+                  5.8944009200959036,
+                  -0.3700000000000001,
+                  1.004509843714831
+                ],
+                [
+                  5.1023217121751125,
+                  -0.3700000000000001,
+                  -2.9162822354930897
+                ],
+                [
+                  5.1023217121751125,
+                  3.63,
+                  -2.9162822354930897
+                ],
+                [
+                  5.8944009200959036,
+                  3.63,
+                  1.004509843714831
+                ]
+              ],
+              "lines": {
+                "xtToXt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    1.8118811881188126,
+                    2.4,
+                    -8.881188118811881
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    8.4,
+                    -3.0
+                  ],
+                  [
+                    3.0,
+                    2.4,
+                    -3.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ],
+                  [
+                    5.498361316135508,
+                    7.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "registration": {
+                "collar": [
+                  2.25,
+                  1.275,
+                  -1.425
+                ],
+                "collarSource": "/piece/fittings/collar/0",
+                "cup": [
+                  3,
+                  1.81,
+                  -3.69
+                ],
+                "cupSource": "/tongue/cup/center",
+                "inverseResidual": 4.440892098500626e-16,
+                "purchases": [
+                  [
+                    2.52,
+                    1.81,
+                    -3.49
+                  ],
+                  [
+                    3.48,
+                    1.81,
+                    -3.49
+                  ],
+                  [
+                    3.48,
+                    2.03,
+                    -3.49
+                  ],
+                  [
+                    2.52,
+                    2.03,
+                    -3.49
+                  ]
+                ],
+                "sailclothSource": "/piece/fittings/sail/0/0–3",
+                "signedDegrees": 101.42118627499927,
+                "transported": [
+                  [
+                    2.541089108910891,
+                    1.275,
+                    -0.9941089108910891
+                  ],
+                  [
+                    2.3509900990099006,
+                    1.275,
+                    -1.93509900990099
+                  ],
+                  [
+                    2.3509900990099006,
+                    1.4949999999999997,
+                    -1.93509900990099
+                  ],
+                  [
+                    2.541089108910891,
+                    1.4949999999999997,
+                    -0.9941089108910891
+                  ]
+                ]
+              },
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "aperture": [
+                [
+                  8.894400920095904,
+                  6.024509843714831,
+                  0.77
+                ],
+                [
+                  8.102321712175112,
+                  2.10371776450691,
+                  0.77
+                ],
+                [
+                  8.102321712175112,
+                  2.10371776450691,
+                  -3.23
+                ],
+                [
+                  8.894400920095904,
+                  6.024509843714831,
+                  -3.23
+                ]
+              ],
+              "lines": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    4.811881188118813,
+                    -3.8611881188118815,
+                    -2.0
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -8.0
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -2.0
+                  ]
+                ],
+                "ytTowardYt": [
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -7.23
+                  ]
+                ]
+              },
+              "registration": {
+                "collar": [
+                  5.25,
+                  3.5949999999999998,
+                  -0.875
+                ],
+                "collarSource": "/piece/fittings/collar/0",
+                "cup": [
+                  6.0,
+                  1.3299999999999996,
+                  -1.4100000000000001
+                ],
+                "cupSource": "/tongue/cup/center",
+                "inverseResidual": 4.440892098500626e-16,
+                "purchases": [
+                  [
+                    5.52,
+                    1.5299999999999994,
+                    -1.4100000000000001
+                  ],
+                  [
+                    6.48,
+                    1.5299999999999994,
+                    -1.4100000000000001
+                  ],
+                  [
+                    6.48,
+                    1.5299999999999994,
+                    -1.63
+                  ],
+                  [
+                    5.52,
+                    1.5299999999999994,
+                    -1.63
+                  ]
+                ],
+                "sailclothSource": "/piece/fittings/sail/0/0–3",
+                "signedDegrees": 101.42118627499927,
+                "transported": [
+                  [
+                    5.5410891089108905,
+                    4.02589108910891,
+                    -0.875
+                  ],
+                  [
+                    5.3509900990099,
+                    3.0849009900990096,
+                    -0.875
+                  ],
+                  [
+                    5.3509900990099,
+                    3.0849009900990096,
+                    -1.0949999999999998
+                  ],
+                  [
+                    5.5410891089108905,
+                    4.02589108910891,
+                    -1.0949999999999998
+                  ]
+                ]
+              },
+              "tail": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "confirmation": 7,
+          "cup_placement": null,
+          "door": "ROOMING/01",
+          "elected_receiver": null,
+          "material_acceptance": null,
+          "pivot": 0,
+          "rear_frame": null,
+          "resounding": null,
+          "unbuttoning": null,
+          "zero_plane_depth": -2.2421336060910684
+        },
+        "turn": 2
+      }
+    ]
+  ],
+  "table": {
+    "angle": 0.7853981633974483,
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "offset": [
+      2.0000000000000004,
+      1.4142135623730951,
+      1.414213562373095
+    ],
+    "outward": [
+      0.7071067811865476,
+      0.7071067811865476,
+      0.0
+    ],
+    "point": [
+      8.0,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "table": {
+      "bore": 0.32,
+      "bore_exclusion": 0.2800000000000005,
+      "center": [
+        6,
+        3,
+        -2
+      ],
+      "cob": [
+        6.9,
+        4.030000000000001,
+        -2
+      ],
+      "cob_up": 1.0000000000000004,
+      "contact": 0.0,
+      "levels": {
+        "correspondence": "Read measured elevation relative to each receiver. This signed chart offset preserves the operative level and leaves native mounts fixed.",
+        "fromLonghouse": -0.5981980515339465,
+        "inverse": 0.5981980515339465,
+        "longhouse": 3.6181980515339465,
+        "resolvedPoint": [
+          3,
+          3.02,
+          -0.6818019484660536
+        ],
+        "roundabout": 3.02
+      },
+      "radius": 1.5,
+      "raised_twist": 0.007573593,
+      "rim_margin": 0.598002217297625,
+      "sections": [
+        {
+          "center": [
+            6.6000000000000005,
+            4.13,
+            -2
+          ],
+          "id": "Table approach",
+          "onward": [
+            0.8653751907035141,
+            -0.14139222250489547,
+            -0.48076399483528554
+          ],
+          "up": [
+            0.12359904008964985,
+            0.9899536551854973,
+            -0.06866613338313879
+          ],
+          "vertices": [
+            [
+              6.627902585469822,
+              4.120100463448145,
+              -1.9468639020988763
+            ],
+            [
+              6.569625433728386,
+              4.120100463448145,
+              -2.051762775233461
+            ],
+            [
+              6.572097414530179,
+              4.139899536551855,
+              -2.0531360979011235
+            ],
+            [
+              6.630374566271615,
+              4.139899536551855,
+              -1.9482372247665392
+            ]
+          ]
+        },
+        {
+          "center": [
+            6.6000000000000005,
+            3.0300000000000007,
+            -2
+          ],
+          "id": "Table support begins",
+          "onward": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            [
+              6.6000000000000005,
+              3.02,
+              -1.94
+            ],
+            [
+              6.6000000000000005,
+              3.02,
+              -2.06
+            ],
+            [
+              6.6000000000000005,
+              3.0400000000000014,
+              -2.06
+            ],
+            [
+              6.6000000000000005,
+              3.0400000000000014,
+              -1.94
+            ]
+          ]
+        },
+        {
+          "center": [
+            6.9,
+            3.0300000000000007,
+            -2
+          ],
+          "id": "Tail at Table receiving address",
+          "onward": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "vertices": [
+            [
+              6.9,
+              3.02,
+              -1.94
+            ],
+            [
+              6.9,
+              3.02,
+              -2.06
+            ],
+            [
+              6.9,
+              3.0400000000000014,
+              -2.06
+            ],
+            [
+              6.9,
+              3.0400000000000014,
+              -1.94
+            ]
+          ]
+        }
+      ],
+      "top": 3.02,
+      "twisted": -0.016,
+      "underside": 2.98,
+      "upright": 0.008
+    },
+    "zero": [
+      3,
+      0,
+      -2
+    ]
+  },
+  "tenth": {
+    "A": {
+      "human": {
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ]
+      },
+      "through": [
+        [
+          4.5,
+          4,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ],
+        [
+          7.5,
+          4,
+          -2
+        ]
+      ],
+      "voice": [
+        3,
+        1.568,
+        -2.9570000000000003
+      ],
+      "zero": [
+        3,
+        0,
+        -2
+      ]
+    },
+    "B": {
+      "human": {
+        "groundward": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "through": [
+        [
+          7.5,
+          3.0199999999999996,
+          -3.6
+        ],
+        [
+          9.0,
+          3.0199999999999996,
+          -3.6
+        ],
+        [
+          10.5,
+          3.0199999999999996,
+          -3.6
+        ]
+      ],
+      "voice": [
+        6.0,
+        2.0629999999999993,
+        -1.1680000000000001
+      ],
+      "zero": [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ]
+    }
+  },
+  "theatre": [
+    [
+      0.5,
+      0,
+      -6.5
+    ],
+    [
+      8.5,
+      8,
+      1.5
+    ]
+  ],
+  "threshold": [
+    {
+      "basis": [
+        [
+          -0.6332377902572627,
+          0,
+          0.773957299203321
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.773957299203321,
+          0,
+          -0.6332377902572627
+        ]
+      ],
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "footprint": [
+        [
+          4.255921617343571,
+          1.5299999999999998,
+          -2.1662369094946037
+        ],
+        [
+          4.065950280266392,
+          1.5299999999999998,
+          -1.9340497197336075
+        ],
+        [
+          4.065950280266392,
+          1.73,
+          -1.9340497197336075
+        ],
+        [
+          4.255921617343571,
+          1.73,
+          -2.1662369094946037
+        ]
+      ],
+      "halfSpans": [
+        0.15,
+        0.1
+      ],
+      "key": "rooming:pretend/01/pocketing/01"
+    },
+    {
+      "basis": [
+        [
+          -0.6332377902572627,
+          0,
+          0.773957299203321
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.773957299203321,
+          0,
+          -0.6332377902572627
+        ]
+      ],
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "footprint": [
+        [
+          5.593346984674097,
+          1.5299999999999998,
+          -1.0719797907696276
+        ],
+        [
+          5.403375647596919,
+          1.5299999999999998,
+          -0.8397926010086312
+        ],
+        [
+          5.403375647596919,
+          1.73,
+          -0.8397926010086312
+        ],
+        [
+          5.593346984674097,
+          1.73,
+          -1.0719797907696276
+        ]
+      ],
+      "halfSpans": [
+        0.15,
+        0.1
+      ],
+      "key": "rooming:pretend/01/pocketing/02"
+    }
+  ],
+  "valve": {
+    "flap": {
+      "lower_edges": [
+        [
+          3.12,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.0,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.0,
+          -3.0300000000000007
+        ]
+      ],
+      "outline": [
+        [
+          3.12,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0099999999999993
+        ],
+        [
+          3.24,
+          1.19,
+          -3.0300000000000007
+        ],
+        [
+          3.12,
+          1.19,
+          -3.0300000000000007
+        ]
+      ],
+      "site": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    },
+    "gallery_open": true,
+    "installed_actuation": null,
+    "interval": 0.040000000000000036,
+    "lead_intersection": [
+      [
+        3.12,
+        1.0,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.0,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.0,
+        -3.0300000000000007
+      ],
+      [
+        3.12,
+        1.0,
+        -3.0300000000000007
+      ]
+    ],
+    "lower": 1.0,
+    "native_margin": -0.1499999999999999,
+    "native_pan": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ],
+    "references": {
+      "Gallery Floor (native trial)": [
+        3.85,
+        -0.32,
+        -2.6
+      ],
+      "Pan axle underside": [
+        3,
+        1.04,
+        -3
+      ],
+      "Station 24": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "Tongue return": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "Valve site": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    },
+    "relief": [
+      0.3,
+      0.3
+    ],
+    "relieved_margin": 0.0423678656958586,
+    "relieved_pan": [
+      [
+        [
+          2.65,
+          1.04,
+          -3.35
+        ],
+        [
+          3.0300000000000002,
+          1.1,
+          -2.65
+        ]
+      ],
+      [
+        [
+          3.33,
+          1.04,
+          -3.35
+        ],
+        [
+          3.35,
+          1.1,
+          -2.65
+        ]
+      ],
+      [
+        [
+          3.0300000000000002,
+          1.04,
+          -3.35
+        ],
+        [
+          3.33,
+          1.1,
+          -3.17
+        ]
+      ],
+      [
+        [
+          3.0300000000000002,
+          1.04,
+          -2.87
+        ],
+        [
+          3.33,
+          1.1,
+          -2.65
+        ]
+      ]
+    ],
+    "route": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "toward": [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    },
+    "station_section": [
+      [
+        3.12,
+        1.04,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.04,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.04,
+        -3.0300000000000007
+      ],
+      [
+        3.12,
+        1.04,
+        -3.0300000000000007
+      ]
+    ],
+    "upper": 1.04
+  },
+  "wedging": {
+    "distances": {
+      "finite": 0.1802775637731993,
+      "full_two": 1.4142135623730951
+    },
+    "localities": {
+      "center": {
+        "address": null,
+        "eye": {
+          "closed_ninth": {
+            "inside": true,
+            "parameter": 1.0,
+            "point": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "signed": -2.0,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "monitor": {
+            "inside": false,
+            "parameter": 1.0,
+            "point": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "signed": -2.0,
+            "uv": [
+              0.2425,
+              -0.37750000000000006
+            ]
+          },
+          "reverse": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              1.97,
+              3.91,
+              -1.0
+            ],
+            "signed": 2.0,
+            "uv": [
+              0.2425,
+              -0.37750000000000006
+            ]
+          },
+          "slate": {
+            "inside": false,
+            "parameter": 0.9825,
+            "point": [
+              1.988025,
+              3.8701000000000003,
+              -1.035
+            ],
+            "signed": 2.0,
+            "uv": [
+              -0.06220833333333343,
+              1.4800666666666669
+            ]
+          }
+        },
+        "label": "NINTH CENTER",
+        "light": {
+          "closed_ninth": null,
+          "monitor": null,
+          "reverse": null,
+          "slate": null
+        },
+        "point": {
+          "a": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "b": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ]
+        },
+        "source": "ninth-perch"
+      },
+      "finite": {
+        "address": [
+          -0.5,
+          -0.5
+        ],
+        "eye": {
+          "closed_ninth": {
+            "inside": false,
+            "parameter": 2.3987629373083355,
+            "point": [
+              6.0126582278481,
+              1.3901237062691663,
+              -1.0
+            ],
+            "signed": -0.8337630905053963,
+            "uv": [
+              -1.878034251675353,
+              -2.9052382347713963
+            ]
+          },
+          "monitor": {
+            "inside": false,
+            "parameter": 2.3987629373083355,
+            "point": [
+              6.0126582278481,
+              1.3901237062691663,
+              -1.0
+            ],
+            "signed": -0.8337630905053963,
+            "uv": [
+              1.253164556962025,
+              0.2524690734327084
+            ]
+          },
+          "reverse": {
+            "inside": false,
+            "parameter": -1.3987629373083355,
+            "point": [
+              6.0126582278481,
+              1.3901237062691663,
+              -1.0
+            ],
+            "signed": 0.8337630905053963,
+            "uv": [
+              1.253164556962025,
+              0.2524690734327084
+            ]
+          },
+          "slate": {
+            "inside": false,
+            "parameter": 2.3567845859054395,
+            "point": [
+              5.9599367088607575,
+              1.3943215414094556,
+              -1.0350000000000001
+            ],
+            "signed": 0.8337630905053963,
+            "uv": [
+              2.144409282700421,
+              -0.17045230572702952
+            ]
+          }
+        },
+        "label": "Finite receiver lower-left XT",
+        "light": {
+          "closed_ninth": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.1662369094946037,
+            "uv": [
+              -0.10588235294117658,
+              0.12162162162162139
+            ]
+          },
+          "monitor": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.1662369094946037,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "reverse": {
+            "inside": false,
+            "parameter": 1.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": -1.1662369094946037,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "slate": {
+            "inside": false,
+            "parameter": 0.0300110549709556,
+            "point": [
+              3.0376915326973095,
+              3.566976784560993,
+              -1.035
+            ],
+            "signed": -1.1662369094946037,
+            "uv": [
+              0.5209397403873942,
+              1.2779845230406621
+            ]
+          }
+        },
+        "point": {
+          "a": [
+            4.255921617343571,
+            1.5299999999999998,
+            -2.1662369094946037
+          ],
+          "b": [
+            7.255921617343571,
+            2.853763090505396,
+            -1.13
+          ]
+        },
+        "source": "rooming:pretend/01/pocketing/01"
+      },
+      "two": {
+        "address": [
+          -1,
+          -1,
+          0
+        ],
+        "eye": {
+          "closed_ninth": {
+            "inside": false,
+            "parameter": 11.370136322841496,
+            "point": [
+              23.399999999999963,
+              -9.740136322841497,
+              -1.0
+            ],
+            "signed": -0.17589938618257328,
+            "uv": [
+              -12.105882352941157,
+              -17.946130166002018
+            ]
+          },
+          "monitor": {
+            "inside": false,
+            "parameter": 11.370136322841496,
+            "point": [
+              23.399999999999963,
+              -9.740136322841497,
+              -1.0
+            ],
+            "signed": -0.17589938618257328,
+            "uv": [
+              5.599999999999991,
+              3.0350340807103744
+            ]
+          },
+          "reverse": {
+            "inside": false,
+            "parameter": -10.370136322841496,
+            "point": [
+              23.399999999999963,
+              -9.740136322841497,
+              -1.0
+            ],
+            "signed": 0.17589938618257328,
+            "uv": [
+              5.599999999999991,
+              3.0350340807103744
+            ]
+          },
+          "slate": {
+            "inside": false,
+            "parameter": 11.17115893719177,
+            "point": [
+              23.042999999999964,
+              -9.54115893719177,
+              -1.035
+            ],
+            "signed": 0.17589938618257328,
+            "uv": [
+              11.63499999999998,
+              -7.460772624794513
+            ]
+          }
+        },
+        "label": "Full TWO lower-left XT",
+        "light": {
+          "closed_ninth": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.8241006138174267,
+            "uv": [
+              -0.10588235294117658,
+              0.12162162162162139
+            ]
+          },
+          "monitor": {
+            "inside": false,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": 1.8241006138174267,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "reverse": {
+            "inside": false,
+            "parameter": 1.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "signed": -1.8241006138174267,
+            "uv": [
+              0.5,
+              -0.3075
+            ]
+          },
+          "slate": {
+            "inside": false,
+            "parameter": 0.019187538085825705,
+            "point": [
+              3.034425776950845,
+              3.5724373857425227,
+              -1.035
+            ],
+            "signed": -1.8241006138174267,
+            "uv": [
+              0.5191254316393584,
+              1.2816249238283486
+            ]
+          }
+        },
+        "point": {
+          "a": [
+            4.794173739062244,
+            0.6299999999999999,
+            -2.8241006138174267
+          ],
+          "b": [
+            7.794173739062244,
+            2.195899386182573,
+            -0.22999999999999998
+          ]
+        },
+        "source": "rooming:pretend/01/pocketing/01"
+      }
+    },
+    "needle": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "blocked": [
+        [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        [
+          3.18,
+          1.1,
+          -3.02
+        ]
+      ],
+      "continuation": [
+        [
+          3.18,
+          1.1,
+          -3.02
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        [
+          3.18,
+          1.47,
+          -3.02
+        ]
+      ],
+      "ordered_sites": [
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        [
+          3.18,
+          1.47,
+          -3.02
+        ]
+      ],
+      "pan": [
+        [
+          2.65,
+          1.04,
+          -3.35
+        ],
+        [
+          3.35,
+          1.1,
+          -2.65
+        ]
+      ],
+      "root": {
+        "a": [
+          3,
+          0,
+          -3
+        ],
+        "b": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ]
+      },
+      "route": [
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        [
+          3.18,
+          1.04,
+          -3.02
+        ]
+      ],
+      "seat": {
+        "a": [
+          3,
+          1,
+          -3
+        ],
+        "b": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ]
+      },
+      "shaft": [
+        [
+          2.3,
+          1.2,
+          -1.4
+        ],
+        [
+          2.3,
+          1.55,
+          -1.4
+        ]
+      ],
+      "station": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "tie": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3.18,
+          0,
+          -3.02
+        ],
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ]
+      ]
+    },
+    "optics": {
+      "eye": {
+        "a": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "b": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "light": {
+        "a": [
+          3,
+          3.63,
+          -1
+        ],
+        "b": [
+          6.0,
+          4.02,
+          -3.23
+        ]
+      }
+    },
+    "pocket_center": {
+      "address": [
+        0,
+        0
+      ],
+      "eye": {
+        "closed_ninth": {
+          "inside": false,
+          "parameter": 2.105580800526206,
+          "point": [
+            5.444444444444443,
+            1.63,
+            -1.0
+          ],
+          "signed": -0.9498566853858943,
+          "uv": [
+            -1.543790849673202,
+            -2.5810810810810803
+          ]
+        },
+        "monitor": {
+          "inside": false,
+          "parameter": 2.105580800526206,
+          "point": [
+            5.444444444444443,
+            1.63,
+            -1.0
+          ],
+          "signed": -0.9498566853858943,
+          "uv": [
+            1.1111111111111107,
+            0.1925
+          ]
+        },
+        "reverse": {
+          "inside": false,
+          "parameter": -1.105580800526206,
+          "point": [
+            5.444444444444444,
+            1.63,
+            -1.0
+          ],
+          "signed": 0.9498566853858943,
+          "uv": [
+            1.111111111111111,
+            0.1925
+          ]
+        },
+        "slate": {
+          "inside": false,
+          "parameter": 2.0687331365169976,
+          "point": [
+            5.4016666666666655,
+            1.63,
+            -1.035
+          ],
+          "signed": 0.9498566853858943,
+          "uv": [
+            1.8342592592592586,
+            -0.013333333333333345
+          ]
+        }
+      },
+      "label": "Pocketing CENTER",
+      "light": {
+        "closed_ninth": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            -0.10588235294117658,
+            0.12162162162162139
+          ]
+        },
+        "monitor": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "reverse": {
+          "inside": false,
+          "parameter": 1.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "signed": -1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "slate": {
+          "inside": false,
+          "parameter": 0.03332878428394443,
+          "point": [
+            3.0386925838051977,
+            3.563342431432111,
+            -1.035
+          ],
+          "signed": -1.0501433146141057,
+          "uv": [
+            0.5214958798917765,
+            1.2755616209547407
+          ]
+        }
+      },
+      "point": {
+        "a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      "source": "rooming:pretend/01/pocketing/01"
+    },
+    "receiver_corners": [
+      [
+        4.255921617343571,
+        1.5299999999999998,
+        -2.1662369094946037
+      ],
+      [
+        4.065950280266392,
+        1.5299999999999998,
+        -1.9340497197336075
+      ],
+      [
+        4.065950280266392,
+        1.73,
+        -1.9340497197336075
+      ],
+      [
+        4.255921617343571,
+        1.73,
+        -2.1662369094946037
+      ]
+    ],
+    "wedging": {
+      "actual_pinning": null,
+      "degrees": 90,
+      "groundward_boundary": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "here": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "lip_discrepancy": 0.7330523886126938,
+      "monitor": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ],
+      "seam": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ]
+      ],
+      "waist_degrees": 45,
+      "waist_lower": [
+        [
+          1.0,
+          -1.7284271247461904,
+          -3.82842712474619
+        ],
+        [
+          5.0,
+          -1.7284271247461904,
+          -3.82842712474619
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "waist_seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ]
+    }
+  }
+}
