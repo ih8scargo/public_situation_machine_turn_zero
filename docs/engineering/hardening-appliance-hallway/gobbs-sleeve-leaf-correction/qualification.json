@@ -1,0 +1,47 @@
+{
+  "authority": "cb346dcebc6973260d62563343cad4020895672d",
+  "standingReadback": "b76511771ba039bafae221be794c8d340ed4d704",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "referent": "Conceptual Receiving Sleeve-to-Moving Leaf connector",
+  "workshopV13": {
+    "changedGeometryOnOpening": ["doorway:stage-leaf"],
+    "pivotOriginA": [3.65, 5.02, -4.78],
+    "pivotDirectionA": [0, 1, 0],
+    "openDegrees": 90,
+    "vertexInverseTolerance": 1e-10,
+    "fixedAxleWidth": 0.12,
+    "fixedBoreWidth": 0.20,
+    "fixedBoreAlignedSideClearance": 0.04,
+    "historicalUnitContactArea": 1,
+    "historicalUnitRouteLegsClear": 17,
+    "newAcquisitions": 0
+  },
+  "selectedHailing": {
+    "bounds": [3, 9],
+    "issuerTurn": 1,
+    "receiverPreparedTurn": 0,
+    "electedFacing": true,
+    "receivingFaceVertices": 4,
+    "authoredRoadRegistrationResolved": true,
+    "sameForwardAddress": false,
+    "independentOpticalProvenance": true,
+    "acceptedSeamIntervals": [null, null],
+    "actualTailPinning": null,
+    "materialReceipt": null,
+    "mountedE3": null,
+    "mountedReceiver": null,
+    "authorizedReturnRetainedRegistrationOrderOpticalApproachFaceAndMotorCards": true,
+    "refusals": ["stale Hailing guard", "duplicate Hailing acceptance", "foreign Return", "recipient sender-outcome access", "either unsupported approaching hand"]
+  },
+  "firstMissingOperand": "Signed Leaf-to-Receiver attachment keyed to the same selected owner, [3,9] stock, finite B face and fitted support",
+  "verification": {
+    "focused": {"passed": 48, "failed": 0},
+    "corrective": {"passed": 2, "failed": 0},
+    "protectedFourAQuarry": {"passed": 1, "failed": 0},
+    "priorConnected": "115b775d404e02b44dee3f1c402f0badd04311dd",
+    "billCorrectiveInterim": 7880033585,
+    "earlineIndependentNative": 7880043514,
+    "earlineIndependentAperture": 7880062438
+  },
+  "standing": ["AT REST YELLOW", "Human Furnishing suspended", "RE-SOUNDING PENDING UN-BUTTONING", "Favorable PRETEND OVER ACROSS stands", "Outside-Floor FOR PRETENDING"]
+}
