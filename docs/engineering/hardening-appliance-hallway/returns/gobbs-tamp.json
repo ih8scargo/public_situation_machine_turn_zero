@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs · CR-128 · TAMPING and TWO WEDGEs",
+  "entry": {
+    "commit": "37aa2a40446e968945a6ab9b7bd3dcce0c1468c5",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-tamp.json"
+  },
+  "candidate": "a84775c88b0f8630e149a62ee234061ad1bc8dc0",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Receiver and chart restored after changing aspect."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Both chart readings distinguish finite openings from sections. No projection drive inferred."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmation logic unchanged."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "No change to draft or filed opening."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Camera Return left owner snapshots and peer intact."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "No material debit in Gallery. Separate isolated receipt test only."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Independent TURN values 1 and 0 remained unchanged during inspection. Each fresh synthetic detent fixture advanced once."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "No new cross-owner permission. Foreign and stale exchange checks remain outside this focused run."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "323 JavaScript tests, 42 focused native tests, assets build and local Constructioning gate passed. IA-03 passed 5/7 with inherited failures at lines 76 and 107. Full precommit and postflight remain open.",
+      "evidence": {
+        "commit": "fbc284e60c108b0fbe84813ab19ac5a421190709",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/tamp.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Focused NINTH and Fold sections of CR-109 in both orders on desktop, portrait touch and landscape keyboard. Both TAMP frames and chart return, retained station, separate ray readings and historical B stock rehearsal. Camera, peer, TURN and Holding preserved. Synthetic two-touch preview and one-click witnesses separate. No device pairing or full exchange claim.",
+      "evidence": {
+        "commit": "fbc284e60c108b0fbe84813ab19ac5a421190709",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/tamp.md"
+      },
+      "served": "a84775c88b0f8630e149a62ee234061ad1bc8dc0",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-21",
+        "AC-46"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
