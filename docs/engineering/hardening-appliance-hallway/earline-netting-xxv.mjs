@@ -52,6 +52,17 @@ async function inspect(actor,label) {
     }
     if(t)paths.push([t.from,t.target])
     let target=t?.ray?.target??t?.target??r.issuing
+    if(key==="fold"){
+      const e=r.excursion, f=arch.foldRead()
+      target=f.target
+      paths.push(e.placed,e.original,[r.eye,e.direct.tip],[e.direct.tip,e.direct.to],e.upper,f.wall.corners,e.seam,e.bar,e.post,f.table.rims[0],...e.xt.map(x=>x.points))
+      const neutral=e.wall[0].corners
+      witness={mode:arch.motion,i,chart:arch.side,stations:f.wall.stations,angle:f.wall.degrees,
+        length:f.leg?.length,tip:f.leg?.tip,installed:e.installed,
+        inverse:Math.max(...f.wall.inverse.map((p,j)=>pos(p).distanceTo(pos(neutral[j])))),
+        fixed:f.wall.corners.map((p,j)=>pos(p).distanceTo(pos(neutral[j]))<1e-9),
+        marked:scene.children.some(o=>o.isMesh && o.position.distanceTo(pos(target))<1e-8)}
+    }
     if(key==="squares"&&i===3){
       const q=r.binding.squares[i]
       paths.push(q.placed,q.original)
@@ -65,13 +76,13 @@ async function inspect(actor,label) {
       witness={stage:i,angle:q.degrees}
     }
     const ndc=project(target), x=box.x+(1+ndc[0])*box.width/2,y=box.y+(1-ndc[1])*box.height/2
-    const top=document.elementFromPoint(x,y)
+    const top=Number.isFinite(x+y)?document.elementFromPoint(x,y):null
     const points=[]
     scene?.traverse(o=>{
       if(o.isLine)for(let j=0;j<o.geometry.attributes.position.count;j++)
         points.push(pos(target).fromBufferAttribute(o.geometry.attributes.position,j).applyMatrix4(o.matrixWorld).project(app.camera).toArray())
     })
-    return {witness,turn:app.context.standing.turn,body:arch.source.body.length,
+    return {witness,problem:ndc.every(Number.isFinite)?undefined:{eye:app.camera.position.toArray(),view:arch.view(),invalid:lines.map((l,i)=>l.every(Number.isFinite)?null:i).filter(x=>x!=null)},turn:app.context.standing.turn,body:arch.source.body.length,
       attached:group.parent===app.scene&&group.visible,err:Math.max(...paths.map(error)),
       client:[x,y,innerWidth,innerHeight],dims:[box.width,box.height],target,ndc,top:top===canvas?"canvas":top?.id||top?.tagName||"outside viewport",
       marker:group.children.some(o=>o.isMesh&&o.position.distanceTo(pos(target))<1e-8),
@@ -83,9 +94,16 @@ async function inspect(actor,label) {
   },label)
   console.log(label,JSON.stringify(report))
   assert.ok(report.attached&&report.body>0&&report.err!==null&&report.err<1e-5)
+  if(report.witness.mode){
+    assert.equal(report.witness.installed,null)
+    assert.ok(report.witness.marked && report.witness.inverse<1e-9)
+    const [left,right]=report.witness.stations
+    assert.deepEqual(report.witness.fixed,[!left,!right,!right,!left])
+    if(label==="zoom")assert.ok(Math.hypot(...report.ndc.slice(0,2))<1e-6)
+  }
   if(label==="fit")assert.ok(report.marker&&report.ndc.every(n=>Math.abs(n)<=1))
   const archived=!!process.env.SWEEP
-  if(process.env.VIEWS && (process.env.FOLD?["fieldplan","fieldfront","fieldoblique","fieldB","flap"]:archived?["piece","gallery0","rodding0","sweep0","sweep3","macaroni2","fit"]:["plan","front","oblique","body","tip2","before","fit","back"]).includes(label))
+  if(process.env.VIEWS && (process.env.COMBINED?["plan","front","transverse","oblique","zoom","wall22","half2","table3"]:process.env.FOLD?["fieldplan","fieldfront","fieldoblique","fieldB","flap"]:archived?["piece","gallery0","rodding0","sweep0","sweep3","macaroni2","fit"]:["plan","front","oblique","body","tip2","before","fit","back"]).includes(label))
     await page.locator("#at-rest-canvas").screenshot({path:process.env.VIEWS+"/"+report.turn+"-"+label+(label==="flap"?report.witness.stage:"")+".png"})
 }
 let src=readFileSync("test/browser/cr109.mjs","utf8").split("  await a.enter()")[0]
@@ -125,6 +143,35 @@ if(process.env.FOLD){
     const press=(k,v)=>button(panel.locator('[data-architecture="'+k+'"]'+(v===undefined?'':'[data-value="'+v+'"]')).filter({visible:true}))
     await press("open","framing")
     await press("framing-panel","diorama")
+    if(process.env.COMBINED){
+      await press("atlas-focus","fold")
+      for(const aspect of ["plan","front","transverse","oblique"]){
+        await press("atlas-view",aspect)
+        await inspect(actor,aspect)
+      }
+      await press("atlas-target")
+      await inspect(actor,"zoom")
+      await press("atlas-target")
+      for(const [motion,count] of [["reach",5],["wall",25],["half",4],["table",6]]){
+        await press("atlas-motion",motion)
+        const read=()=>actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.architecture.atlasRead())
+        const initial=await read()
+        assert.equal(initial.motion,motion)
+        assert.equal(initial.count,count)
+        const sign=resume?-1:1
+        for(let j=0;j<count;j++){
+          const k=(j*sign+count)%count
+          assert.equal((await read()).index,k)
+          await inspect(actor,motion+k)
+          await press("atlas-step",String(sign))
+        }
+        assert.deepEqual(await read(),initial)
+        await press("side")
+        await inspect(actor,motion+"B")
+        await press("side")
+        assert.deepEqual(await read(),initial)
+      }
+    }else{
     await press("atlas-focus","squares")
     await press("atlas-step","-1")
     for(const aspect of ["plan","front","oblique"]){
@@ -138,6 +185,7 @@ if(process.env.FOLD){
     for(const step of [-1,-1,1,1]){
       await press("atlas-step",String(step))
       await inspect(actor,"flap")
+    }
     }
     await press("atlas-return")
     await press("return")

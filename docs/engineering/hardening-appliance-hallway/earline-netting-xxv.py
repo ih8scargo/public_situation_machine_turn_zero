@@ -161,3 +161,16 @@ for row in rows:
 V=np.array(r['fifth'])
 print('structural fifth',V,'distance from S',norm(V-S),'gap to placed vertex',norm(placed[2]-V),'vector',placed[2]-V)
 print('separate radii about structural +X', norm((V-T)[1:]),norm((placed[2]-T)[1:]))
+
+with open('docs/architecture/geometry/diagrams/co-building-v7-witness.json') as f:
+    parts=json.load(f)['parts']
+A,B=[p for p in parts if p['id'] in ['cb:wedge-A','cb:wedge-B']]
+eq(A['points'][:2],B['points'][:2])
+eq(A['points'][:2],ordered['xt-to-xt'])
+eq(A['points'][2],H)
+for part in [A,B]:
+    pp=np.array(part['points'])
+    eq(inverse(chart(pp)),pp)
+    eq(norm(np.cross(pp[1]-pp[0],pp[2]-pp[0]))/2,.5)
+    eq(part['pivot']['axis'],[0,0,-1])
+    print(part['id'],part['points'],'trial pivot line offset',norm((G-part['pivot']['origin'])[:2]))
