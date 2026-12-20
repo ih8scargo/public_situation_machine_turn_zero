@@ -1,3 +1,4 @@
+import {parkedBearing, recoverBearing, claspReceipt, showDetent} from "./at-rest-decoder.js"
 import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
@@ -754,6 +755,11 @@ class Aperture {
     }
     this.pulse?.observe(current, packet)
     if (current) this.score?.stop()
+    if (current !== packet) {
+      this.parkedGallery = null
+      this.element("bearing")?.replaceChildren()
+      this.element("detent")?.replaceChildren()
+    }
     this.context = packet
     this.sounding.receiveScope(packet.scope)
     this.aperture.dataset.contextGeneration = String(packet.generation)
@@ -2469,6 +2475,20 @@ class Aperture {
         this.atlasScroll = null
         return
       }
+      if (action==="atlas-park") {
+        this.parkedGallery=parkedBearing(this.context,arch)
+        this.element("bearing").textContent=this.parkedGallery ? "Parked · "+arch.atlasRead().title : "Recover the current Holding."
+        return
+      }
+      if (action==="atlas-recover" && !recoverBearing(this.parkedGallery,this.context,arch)) {
+        this.element("bearing").textContent="No bearing parked for this source and revision."
+        return
+      }
+      if (action==="atlas-decline" || action==="atlas-return") {
+        this.parkedGallery=null
+        this.element("bearing").textContent=""
+        action="atlas-return"
+      }
       if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
       if (action==="atlas-return") arch.side=arch.atlasPrior.side
       arch.control(action,value)
@@ -3185,6 +3205,7 @@ class Aperture {
         this.element("atlas-back").hidden = true
         this.atlasScroll = null
       }
+      this.element("decoder").hidden = atlas?.focus !== "gallery"
       this.element("atlas-detail").hidden = !atlas
       for (const button of panel.querySelectorAll('[data-architecture="atlas-focus"],[data-architecture="atlas-view"]'))
         button.setAttribute("aria-pressed",String(button.dataset.value===(button.dataset.architecture==="atlas-focus"?atlas?.focus:atlas?.aspect)))
@@ -3809,7 +3830,9 @@ class Aperture {
     }
     if (action === "reclasp-unstaged") {
       this.closeArchitecture()
-      this.element("restep-status").textContent = "RE-CLASPING · AT REST. Material standing retained."
+      const status=this.element("restep-status")
+      const note="PRETEND · RE-CLASPING · AT REST. Material standing retained. No TURN."
+      if (status.textContent!==note) status.textContent=note
       return
     }
     if (action === "restep-accessible")
@@ -3864,9 +3887,14 @@ class Aperture {
     if (action === "confirm") Object.assign(params, {
       token: this.native.token, face: this.reciprocalNinth ? "B" : "A"
     })
+    const entering=this.context
     this.sendPreference("at-rest-native-iii", params, reply => {
+      const current=this.context
       if (action === "touch") this.inauguralTouch = false
       if (reply.context) this.acceptReply({context:reply.context})
+      if (action==="restep-sweep" && (current===entering || current===this.context)) {
+        showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
+      }
       if (reply.refusal) {
         const target = action.startsWith("material-") || action === "restep-sweep" ?
           "restep-status" : "native-status"

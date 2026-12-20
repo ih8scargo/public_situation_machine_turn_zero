@@ -64,6 +64,7 @@ export class RecursiveRegarding {
     if (action === "atlas-focus") {
       this.motion="reach"
       this.zoomTarget=false
+      if (this.aspect==="eye" && value!=="gallery") this.aspect="oblique"
       this.focus=value
       this.stage=0
     }
@@ -208,6 +209,7 @@ export class RecursiveRegarding {
     const special={ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
+    const course=wedge.courses[side]
     const joints = {
       ground:["grounded-HERE · purchase "+(idx+1)+" of 4",["here","seat","groundward-cylinder"],
         "Ordered corner "+fmt(corner)+" · G "+fmt(ground.center)+" · F "+fmt(ground.foot)+
@@ -228,7 +230,11 @@ export class RecursiveRegarding {
       sweep:["ONE Table · "+(idx<sw.poses.length/2?"original":"at Seat ONE")+" · "+pose.tilt+"°",["table","seat","working-seam","groundward-cylinder"],
         "responsive-registration.json#/table · Δ from finished "+fmt(pose[side])+" · rim[24] "+fmt(side==="a"?pose.sample:pose.sample_b)+
         ". Gold is the selected pose. Dashes trace the sampled rim. Tip about the local axis, translate raised, then lower. Previous reverses. Cylinder coupling open."],
-      gallery:[wedge.id+" · Gallery Wedging",["gallery-floor","seat-axle","six","projectioning-cross"],
+      gallery:[wedge.id+" · Gallery Wedging",["regarding-eye","gallery-floor","seat-axle","six","projectioning-cross"],
+        "S "+fmt(course.eye)+" → "+fmt(course.center)+" · Monitor FOUR "+course.state+
+        " · t "+course.forward.parameter.toFixed(6)+" · inverse "+course.reverse.parameter.toFixed(6)+
+        " · plane "+fmt(course.forward.point)+" · margins "+fmt(course.margins)+
+        " · perpendicular foot "+fmt(course.foot)+" · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. "+
         "civic-registration.json#/wedgings/"+idx+" · W → opening Δ "+fmt(wedge[side])+" · A azimuth from −Z "+wedge.azimuth.toFixed(3)+"°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock."],
       macaroni:["Macaroni Tunnel · "+section.angle+"° · "+standing,["tunneling-reference","projectioning-cross","regarding-eye"],
         "Observationary Netting · twentieth-c-relationings.json#/bellows/"+section.index+" · center "+fmt(section[side])+
@@ -371,6 +377,11 @@ export class RecursiveRegarding {
       for(const q of sw.wedges) line(q.floor,color.outer)
       if(!all) {
         const q=sw.wedges[this.stage]
+        const c=q.courses.a
+        panel(c.monitor)
+        line([c.eye,c.foot],color.six,comparison)
+        line([c.eye,c.center],c.state==="inside"?color.active:color.blocked)
+        if (c.state==="inside") mark(c.forward.point)
         line(q.floor)
         panel(q.opening)
         line([r.issuing,q.center],color.active,comparison)
@@ -526,6 +537,10 @@ export class RecursiveRegarding {
 
   view() {
     if (this.section==="diorama" && this.focus) {
+      if (this.focus==="gallery" && this.aspect==="eye") {
+        const c=this.source.atlas.sweep.wedges[this.stage].courses.a
+        return [c.eye,c.center]
+      }
       const sphere = this.atlasBounds.getBoundingSphere(new THREE.Sphere())
       const zoom=this.focus==="fold" && this.zoomTarget
       const pivot = zoom?vector(this.foldRead().target):sphere.center

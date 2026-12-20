@@ -272,6 +272,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   # Two placements of the filed Table. Re-evaluate each pose from the
   # original rim so neither a chart change nor a reverse step adds drift.
+  # The last vertex closes the filed polygon. It is not a fifth corner.
+  defp course(eye, center, opening, monitor) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    delta = V.sub(center, eye)
+    hit = ProjectioningManifold.incidence(monitor, eye, delta)
+    back = ProjectioningManifold.incidence(monitor, center, V.sub(eye, center))
+    [a, b, _, d] = monitor
+    margin = Enum.zip_with(hit.uv, [b, d], fn f, p -> min(f, 1 - f) * V.norm(V.sub(p, a)) end)
+    normal = V.unit(V.cross(V.sub(b, a), V.sub(d, a)))
+    foot = V.add(eye, V.scale(normal, V.dot(V.sub(a, eye), normal)))
+
+    state =
+      cond do
+        hit.parameter < 0 -> "behind"
+        hit.parameter > 1 -> "beyond"
+        Enum.min(margin) < -1.0e-9 -> "outside"
+        true -> "inside"
+      end
+
+    %{
+      eye: eye,
+      center: center,
+      foot: foot,
+      monitor: monitor,
+      distance: V.norm(delta),
+      forward: hit,
+      reverse: back,
+      margins: margin,
+      state: state,
+      door: ProjectioningManifold.incidence(opening, eye, delta),
+      returning: ProjectioningManifold.incidence(opening, center, V.sub(eye, center))
+    }
+  end
+
   defp sweep(medium, sources) do
     alias PublicSituationMachineTurnZero.Architecture.{ResponsiveApproach, CivicInstrument}
     alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
@@ -308,6 +342,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         }
       end
 
+    monitor = ProjectioningManifold.reliable()["monitor"]["corners"]
+
     wedges =
       for wedge <- civic["wedgings"] do
         [left, _, right | _] = wedge["opening"]
@@ -316,6 +352,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
         %{
           id: wedge["id"],
+          courses: %{
+            a: course(s, center, Enum.take(wedge["opening"], 4), monitor),
+            b:
+              course(
+                reciprocal(s),
+                reciprocal(center),
+                Enum.map(Enum.take(wedge["opening"], 4), &reciprocal/1),
+                Enum.map(monitor, &reciprocal/1)
+              )
+          },
           floor: wedge["floor"],
           opening: wedge["opening"],
           center: center,

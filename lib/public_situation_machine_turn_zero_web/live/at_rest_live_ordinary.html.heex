@@ -183,6 +183,7 @@
           <p>Prepared Needle · ROOMING ONE · POCKETING ONE</p>
           <ul></ul>
         </div>
+        <output id="at-rest-detent" aria-live="polite" aria-atomic="true"></output>
         <p id="at-rest-restep-status" role="status"></p>
       </details>
       <details :if={@succession} id="at-rest-understage" class="at-rest-help" phx-update="ignore">
@@ -1891,11 +1892,20 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery Wedgings"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
+                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
                         type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
                 <strong id="at-rest-atlas-title"></strong>
+                <div id="at-rest-decoder" hidden>
+                  <div class="at-rest-theatre-controls">
+                    <button type="button" data-architecture="atlas-view" data-value="eye">From seated Eye</button>
+                    <button type="button" data-architecture="atlas-park">Park bearing</button>
+                    <button type="button" data-architecture="atlas-recover">Recall bearing</button>
+                    <button type="button" data-architecture="atlas-decline">Decline and return</button>
+                  </div>
+                  <output id="at-rest-bearing" aria-live="polite"></output>
+                </div>
                 <div id="at-rest-atlas-motions" hidden>
                   <div class="at-rest-theatre-controls">
                     <button :for={{key,label} <- [{"reach","SIX & excursion"},{"wall","Flapping Wall"},{"half","Fold & Return"},{"table","ONE Table"}]}

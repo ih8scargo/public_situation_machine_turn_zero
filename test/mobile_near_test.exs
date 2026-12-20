@@ -12,6 +12,36 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "all eight center segments and signed inverse in both charts" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    wedges = AtRestRecursive.atlas(sources).sweep.wedges
+
+    for side <- [:a, :b] do
+      courses = Enum.map(wedges, & &1.courses[side])
+
+      assert Enum.map(courses, & &1.state) ==
+               ~w(outside inside inside beyond behind behind behind beyond)
+
+      for q <- courses do
+        assert q.distance <= 6
+        assert_in_delta norm(sub(q.eye, q.foot)), 2, 1.0e-8
+        assert_in_delta q.forward.parameter + q.reverse.parameter, 1, 1.0e-8
+        assert norm(sub(q.forward.point, q.reverse.point)) < 1.0e-8
+        assert_in_delta q.door.parameter, 1, 1.0e-8
+        assert_in_delta q.returning.parameter, 0, 1.0e-8
+        assert q.door.inside and q.returning.inside
+      end
+
+      for {q, m} <- Enum.zip(Enum.take(courses, 3), [-4 / 9, 1.047272, 8 / 9]) do
+        assert_in_delta Enum.min(q.margins), m, 1.0e-6
+      end
+    end
+
+    q = Enum.at(wedges, 1).courses.a
+    assert norm(sub(q.foot, [3, 1.63, -1])) < 1.0e-8
+    assert norm(sub(q.forward.point, [3.666667, 1.352728, -1])) < 1.0e-6
+  end
+
   test "Groundward FOUR, finite Gallery encounter and directed Bellows preserve both charts" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)
