@@ -752,3 +752,7 @@ The owner-local Seat approval carries the twenty facings forward into signed A鈥
 ### Bill Green XXIV 路 Projectioning Crossing and signed UP BY / OUT BY
 
 One COB stands through the inherited framings. The round traces signed displacement and the finite extent appointed to each discrete TURN. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-crossing-up-by-out-by-interim.md) 路 [Final Return](bill-xxii-janusite-atlas/bill-xxiv-crossing-up-by-out-by.md) 路 [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/crossing-up-by-out-by.svg) 路 [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/crossing-up-by-out-by-witness.json) 路 [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-crossing-up-by-out-by/return.json)
+
+### Bill Green XXIV 路 Human Pointing-Menting, two EIGHTHs and remaining FOURTH
+
+The continuing signed Atlas distinguishes the four angular offices and their actual source operands from a compound mounted motion. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-pointing-two-eighths-interim.md)
