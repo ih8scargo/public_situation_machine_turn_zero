@@ -578,3 +578,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-124 · Returning through XXV](earline-b-forward-xxxvi.md)
 - [EARLINE FROM HERE, FROM HERE · CR-124 · Interim 1 · Two receivers and the return to Eye](earline-b-forward-xxxvi.md#interim-1--two-receivers-and-the-return-to-eye)
 - [EARLINE FROM HERE · CR-124 · Two receivers and one visual CLICK](earline-forward-xxxvi.md#interim--two-receivers-and-one-visual-click)
+- [EARLINE FROM HERE, FROM HERE · CR-124 · Interim 2 · From room glass back to each Eye](earline-b-forward-xxxvi.md#interim-2--from-room-glass-back-to-each-eye)

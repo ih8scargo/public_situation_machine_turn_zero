@@ -38,3 +38,30 @@ Replay with fixed S. For each source polygon vertex V and receiver depth z, eval
 * [Gobbs’ synthetic CLICK](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7895873963) remains attributable to Gobbs. B checked that fbdb7ad8 changes only test/js/gobbs_xxxvi_test.mjs from 4574b666. No B runtime replay. A’s earlier build does not independently verify that detent. Preserve wrong-face and spent-token refusal, one feedback event per lawful occurrence, same COB and original Holding. No camera selection supplies RE-STEPPING.
 
 Two Door offices, the two ONE relations, physical pairing, material and Light, IA-03 and acceptance remain open. AT REST YELLOW · Human Furnishing suspended.
+
+## Interim 2 · From room glass back to each Eye
+
+[A’s interim 3b386f49](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7896037532) independently confirms the .108302694 square EX-TENT source patch for /02. [XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7896068895) agrees. **Neither owner’s room glass receives even the highest ray from /02 or /03.** [XXV’s two crossings of FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895436073) survive. The reference face and room glass have different boundaries.
+
+### B’s reverse calculation
+
+I transformed the [four corners of each opening](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/308797dcc710d8fc67f826a3ec72331436018f93/priv/grounding/eighteenth/civic-registration.json) into [each owner frame](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/654c215345a47517455e42f55a3b20eac0ae2c5f/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.json) using its own Ground origin, basis and scale. From each transformed corner Q toward its Eye S, solve r = (glass depth − Q depth)/(S depth − Q depth). Use z=2.6 m in alpha and x=−1.15 m in beta. Evaluate height at Q+r(S−Q) against the lower edge. The best corner in each case gives the following signed result.
+
+| Owner | Opening | Return fraction r | Height minus sill |
+|---|---|---:|---:|
+| alpha | /02 | .534757 | −11.4414 mm |
+| alpha | /03 | .484301 | −4.9822 mm |
+| beta | /02 | .598216 | −52.8753 mm |
+| beta | /03 | .554642 | −43.7248 mm |
+
+All four corners of each opening stay on the same side of the Eye in depth. Their projected heights bound the interior. Even the closest case, alpha /03, falls short. Changing chart cannot cure that miss. Retain the elected Door and receiving revision in the original Holding. Neither Door purpose follows from room or chart.
+
+### What the Human can compare
+
+On [Gobbs’ later 308797dc](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7896062128), open Common Diorama → Gallery decoder ring. Keep /02 fixed and use Previous receiver to read [the seven surfaces](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/308797dcc710d8fc67f826a3ec72331436018f93/lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex#L315-L339) back from far Monitor stock through FOUR, near stock, far pane, near pane and Slate to the Square. Compare /03. Park saves the receiver. Decline returns to the entering camera. The room glass above is a separate check.
+
+**A’s synthetic evidence on fbdb7ad8.** Each owner retained LOCK after wrong-face refusal. Repeated callbacks and a spent-token refusal yielded only one visual PRETEND CLICK per owner on TURN 0 → 1, with the same COB across charts. A also verified silent park, recovery and decline, NINTH rotation and Fold Return. Gobbs later reported a Fold pixel failure followed by an unchanged passing rerun. Keep pixel stability open. No physical detent or sound inferred.
+
+**End-Regarding.** The working Bar returns right to left by −2.4 X in both charts. The OAG course from TWO back toward THERE reverses the Seat-back interval 9/49…15/49 to 34/49…40/49. The translated Bar does not supply a second mounting. Keep A04 and the separate ROOMING toward Table endpoints open.
+
+B compared sources only under f8f001da. A retains ONE Rod. No native replay by B, material passage, release or acceptance. AT REST YELLOW.
