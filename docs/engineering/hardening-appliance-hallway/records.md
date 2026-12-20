@@ -760,3 +760,7 @@ The continuing signed Atlas distinguishes the four angular offices and their act
 ### Bill Green XXIV · Little ROUNDING Footing and whole Theatre
 
 The inherited R12 coil, signed whole-Theatre extent and local TURN boundary continue through the existing Atlas. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-little-rounding-footing-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-little-rounding-footing.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/little-rounding-footing.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/little-rounding-footing-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-little-rounding-footing/return.json)
+
+### Bill Green XXIV · ROOMING, Pocketing offset, Collar YT and Cubical Lettering Caging
+
+The signed Atlas follows the reliable locality and particular address through receiving FOUR and the native Cage source. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-rooming-collar-caging-interim.md)
