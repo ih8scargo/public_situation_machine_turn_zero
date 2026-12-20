@@ -119,6 +119,69 @@ try {
     await press("framing-panel","diorama")
     if (!recall) {
       const atlas = async () => (await read()).atlas
+      // Read the actual Three camera after painting, including the untouched peer.
+      const camera = actor => actor.hook.evaluate(async el => {
+        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const values = [...app.camera.matrixWorld.elements, ...app.camera.projectionMatrix.elements,
+          ...app.model.view.center.toArray()]
+        if (!values.every(Number.isFinite)) throw Error("Nonfinite native camera")
+        return values
+      })
+      const entering = await camera(actor)
+      const peer = await camera(other)
+      const capture = async () => {
+        const pose = await camera(actor)
+        const box = await page.locator("#at-rest-canvas").evaluate(el => {
+          const {x,y,width,height} = el.getBoundingClientRect()
+          return {x,y,width,height,scrollX,scrollY,innerWidth,innerHeight}
+        })
+        assert.ok(box.x >= -1 && box.y >= -1 && box.width > 0 && box.height > 0 &&
+          box.x+box.width <= box.innerWidth+1 && box.y+box.height <= box.innerHeight+1,
+          "Canvas outside viewport "+JSON.stringify(box))
+        const {x,y,width,height} = box
+        const pixels = await page.screenshot({clip:{x,y,width,height}})
+        return {pose,box,pixels}
+      }
+      const frames = []
+      await press("atlas-focus","fold")
+      const original = await atlas()
+      for (const aspect of ["oblique","front","plan","transverse","oblique"]) {
+        await press("atlas-view",aspect)
+        const show = page.locator("#at-rest-atlas-show")
+        await show.scrollIntoViewIfNeeded()
+        const scroll = () => page.evaluate(() => [scrollX,scrollY])
+        const prior = await scroll()
+        await button(show)
+        const frame = await capture()
+        await button(page.locator("#at-rest-atlas-back"))
+        assert.deepEqual(await scroll(),prior)
+        frames.push(frame)
+        await press("side")
+        assert.notEqual((await atlas()).chart,original.chart)
+        await camera(actor)
+        await press("side")
+        assert.deepEqual(await camera(actor),frame.pose)
+      }
+      assert.deepEqual(await atlas(),original)
+      assert.deepEqual(frames.at(-1).pose,frames[0].pose)
+      assert.deepEqual(frames.at(-1).box,frames[0].box)
+      assert.ok(frames.at(-1).pixels.equals(frames[0].pixels),"Fold pixels did not return")
+      assert.equal(new Set(frames.map(f=>f.pixels.toString("base64"))).size,4)
+      await press("atlas-return")
+      assert.deepEqual(await camera(actor),entering)
+      assert.deepEqual(await camera(other),peer)
+      console.log("Fold camera and pixels returned",frames[0].box)
+      if (process.env.PSM_CAMERA_ONLY === "1") {
+        await press("return")
+        await page.waitForFunction(view => {
+          const data = document.querySelector("#at-rest-aperture").dataset
+          return !data.architectureReading && data.view === view
+        },baseline.view)
+        assert.deepEqual(await actor.snapshot(),baseline)
+        assert.deepEqual(await other.snapshot(),untouched)
+        return {cameraReturned:true,viewport:frames[0].box}
+      }
       await press("atlas-focus","house")
       assert.equal((await atlas()).focus,"house")
       for (const aspect of ["plan","front","transverse","oblique"]) {
@@ -374,6 +437,12 @@ try {
   if (resume) visits.reverse()
   evidence.annex = {}
   for (const args of visits) evidence.annex[args[0]===a?"teacher":"visitor"] = await annex(...args)
+  if (process.env.PSM_CAMERA_ONLY === "1") {
+    for (const actor of [a,b]) assert.deepEqual((await material(actor,{action:"read"})).receipts,[])
+    assert.deepEqual(errors,[])
+    await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
+  } else await exchange()
+  async function exchange() {
   for (const [actor,other,baseline,untouched] of visits.reverse()) {
     await actor.arrive(true)
     await annex(actor,other,baseline,untouched,[0],true)
@@ -637,4 +706,5 @@ try {
     purchase:record.purchase,chartInvariant:true,inverse:record.inverse,exactReturn:true,
     unchangedTurns:[1,0],materialReceipts:0,ownSourceRetained:true}
   await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
+  }
 } finally {await browser.close()}

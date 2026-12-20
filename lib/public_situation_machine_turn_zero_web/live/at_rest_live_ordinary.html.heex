@@ -873,6 +873,10 @@
             >
               Use the Thing list to Regard the registered Machine.
             </canvas>
+            <button type="button" id="at-rest-atlas-back" data-architecture="atlas-back"
+                    style="position:absolute;right:.75rem;top:.75rem;z-index:2;min-height:44px" hidden>
+              Back to controls
+            </button>
             <div id="at-rest-caption" class="at-rest-aperture-caption" aria-hidden="true">
               BUG-EYED APERTURE
             </div>
@@ -1894,6 +1898,8 @@
                   <button type="button" data-architecture="atlas-step" data-value="1">Next · Regard</button>
                   <button :for={{key,label} <- [{"oblique","Oblique"},{"plan","Plan"},{"front","Elevation"},{"transverse","Transverse"}]}
                           type="button" data-architecture="atlas-view" data-value={key} aria-pressed="false">{label}</button>
+                  <button type="button" id="at-rest-atlas-show" data-architecture="atlas-show"
+                          aria-controls="at-rest-canvas" style="min-height:44px">Show Diorama</button>
                   <button type="button" data-architecture="atlas-return">Return to prior view</button>
                 </div>
                 <output id="at-rest-atlas-note" aria-live="polite"></output>

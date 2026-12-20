@@ -2413,6 +2413,21 @@ class Aperture {
       const arch=this.architecture
       if (arch.section!=="diorama" || !arch.source.atlas) return
       if (!arch.focus && action!=="atlas-focus") return
+      if (action==="atlas-show") {
+        this.atlasScroll = [window.scrollX,window.scrollY]
+        const back = this.element("atlas-back")
+        back.hidden = false
+        back.focus({preventScroll:true})
+        this.canvas.scrollIntoView({block:"center",inline:"nearest",behavior:"instant"})
+        return
+      }
+      if (action==="atlas-back") {
+        this.element("atlas-back").hidden = true
+        this.element("atlas-show").focus({preventScroll:true})
+        if (this.atlasScroll) window.scrollTo(...this.atlasScroll)
+        this.atlasScroll = null
+        return
+      }
       if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
       if (action==="atlas-return") arch.side=arch.atlasPrior.side
       arch.control(action,value)
@@ -3125,6 +3140,10 @@ class Aperture {
         this.atlasFocus=focus
         this.updateSelection()
       }
+      if (!atlas) {
+        this.element("atlas-back").hidden = true
+        this.atlasScroll = null
+      }
       this.element("atlas-detail").hidden = !atlas
       for (const button of panel.querySelectorAll('[data-architecture="atlas-focus"],[data-architecture="atlas-view"]'))
         button.setAttribute("aria-pressed",String(button.dataset.value===(button.dataset.architecture==="atlas-focus"?atlas?.focus:atlas?.aspect)))
@@ -3411,6 +3430,8 @@ class Aperture {
     for (const tools of panel.querySelectorAll("[data-architecture-tools]")) tools.hidden = true
     panel.querySelector('[data-architecture="return"]').hidden = true
     this.element("architecture-status").hidden = true
+    this.element("atlas-back").hidden = true
+    this.atlasScroll = null
     delete this.aperture.dataset.architectureReading
     this.invalidate()
   }
