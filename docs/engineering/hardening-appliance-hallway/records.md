@@ -864,3 +864,5 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 [Bill XXVI · CR-123 signed Gallery register](bill-xxii-janusite-atlas/ring-xxvi.md) · [Phone plate](bill-xxii-janusite-atlas/ring-xxvi.svg) · [Offline dial](bill-xxii-janusite-atlas/ring-xxvi.html)
 
 [XXVI · CR-124 Receiving Return](bill-xxii-janusite-atlas/near-xxvi-receiving.md)
+
+* [CR-124 · Bill Green XXVI · Signed Near, Door, Bar and OAG Return](bill-xxii-janusite-atlas/near-xxvi.md) · [Plate](bill-xxii-janusite-atlas/near-xxvi.svg) · AT REST YELLOW

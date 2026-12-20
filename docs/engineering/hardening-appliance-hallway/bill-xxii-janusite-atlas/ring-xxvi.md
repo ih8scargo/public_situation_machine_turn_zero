@@ -2,6 +2,8 @@
 
 Bill Green XXVI · CR-123 · 20 December 2026 · [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2ad6a17ff7ba40173e2dad0e39ba72abb4ec7dd/docs/correspondencing/conjoint-recommissioning-xxxvi-weddinging-ring-gallery-decoder-ring-re-clasping-cob-re-standing-2026-12-20.md) · [Receipt](ring-xxvi-receiving.md) · [XXV’s questions](advisory-xxv.md)
 
+**CR-124 correction.** [Named receiver comparison](near-xxvi.md). The legacy JSON key Near means composition square at −2.5. The native Near pane is c-pane-near at −1.034, identical to the glass entry here. Both center courses miss that pane.
+
 [Phone plate](ring-xxvi.svg) · [Offline decoder](ring-xxvi.html) · [Signed points](ring-xxvi.json) · [Replay](ring-xxvi.py) · [Controls](ring-xxvi.mjs) · [Tests](ring-xxvi.test.mjs)
 
 **Open the HTML locally.** Start parked at ROOMING/02. Open the dial. Compare 01, 02 and 03. At 02 choose Upper probe, then Keep view. Change bearing, inspect Joint, dial another address and Return. A different Holding refuses the saved view. Decline clears it. Park holds the dial while the view remains free. No network, material, File write or Motor operation occurs. The readout test below the controls has its own fixed synthetic record.
@@ -35,9 +37,9 @@ All eight lengths from S are 4.639615 EX-TENTS. From W, 05–07 require 6.482540
 |Opening area facing Monitor entry|.592269|.400742|
 |Opening area facing glass entry|.109474|0|
 
-The [Near square](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9f1c9147e1bd4757aa29c34755435c13409bbd2/docs/architecture/inspectioning/one-working-machine/composition.json) spans x=2.1…3.9, y=.73…2.53 at z=−2.5. All three 01–03 centers cross it. The TWO Cross spans x=2…4, y=1.4…3.4 at z=−1. [Monitor stock and glass](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9f1c9147e1bd4757aa29c34755435c13409bbd2/docs/architecture/inspectioning/machine-atlas/source-world.json) start at z=−1.01 and −1.034 with lower edges y=1.5 and 1.75. Both centers pass below. These cuts test directed incidence. They confer no optical transmission through solid stock.
+The [composition square](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9f1c9147e1bd4757aa29c34755435c13409bbd2/docs/architecture/inspectioning/one-working-machine/composition.json) spans x=2.1…3.9, y=.73…2.53 at z=−2.5. All three 01–03 centers cross it. The TWO Cross spans x=2…4, y=1.4…3.4 at z=−1. [Monitor stock and glass](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9f1c9147e1bd4757aa29c34755435c13409bbd2/docs/architecture/inspectioning/machine-atlas/source-world.json) start at z=−1.01 and −1.034 with lower edges y=1.5 and 1.75. Both centers pass below. These cuts test directed incidence. They confer no optical transmission through solid stock.
 
-**A reproducible comparison point.** Clip the actual Opening polygon against the four planes through S and each receiver edge. For 01–03 the entire source lies beyond the receiver. Areas above are measured on the source Opening in square EX-TENTS. The mean of the four surviving 02 glass vertices is (4.396806087,1.973770815,1.383223717). It crosses Near, Slate, both glass faces, both Monitor faces, Cross and FOUR. At glass entry (3.626507,1.784191,−1.034) the margins are +.173493,+.034191. This is my numerical probe. The Human retains election and WHAT FOR.
+**A reproducible comparison point.** Clip the actual Opening polygon against the four planes through S and each receiver edge. For 01–03 the entire source lies beyond the receiver. Areas above are measured on the source Opening in square EX-TENTS. The mean of the four surviving 02 glass vertices is (4.396806087,1.973770815,1.383223717). It crosses the composition square, Slate, both glass faces, both Monitor faces, Cross and FOUR. At glass entry (3.626507,1.784191,−1.034) the margins are +.173493,+.034191. This is my numerical probe. The Human retains election and WHAT FOR.
 
 ## Both Observationing Harbors
 

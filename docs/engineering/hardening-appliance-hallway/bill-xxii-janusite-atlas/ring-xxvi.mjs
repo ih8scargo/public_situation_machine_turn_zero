@@ -141,8 +141,8 @@ function decoder(D) {
     label(14,1224,'Black  FOUR    Blue  TWO    Gold  glass')
     label(14,1249,'FOUR   '+hit.state+'    t '+fmt(hit.t)+'   1−t '+fmt(hit.back),red,15,true)
     label(14,1273,'XYZ   '+vec(hit.point))
-    label(14,1297,'Near   '+cuts.Near.state+'     Cross   '+cuts.Cross.state)
-    label(14,1321,'Stock   '+cuts.monitor.state+'     Glass   '+cuts.glass.state)
+    label(14,1297,'Square   '+cuts.Near.state+'     Cross   '+cuts.Cross.state)
+    label(14,1321,'Stock   '+cuts.monitor.state+'     Near pane   '+cuts.glass.state)
     label(14,1345,'Room glass   '+glass.state+'   (m)')
     label(14,1369,'Margins    '+vec(glass.margins))
     rule(1387)
@@ -245,7 +245,7 @@ if(typeof process!=='undefined'&&process.argv[1]?.endsWith('ring-xxvi.mjs')){
   '<label>View <select id="bearing"></select></label><button data-action="focus" id="focus"></button><button data-action="probe" id="probe"></button><br>'+
   '<button data-action="keep">Keep view</button><button data-action="return">Return</button><button data-action="decline">Decline</button>'+
   '<div id="result" role="status"></div><details><summary>Holding, File and point</summary><pre id="record"></pre></details>'+
-  '<details><summary>How to read the drawings</summary>Open the dial. Compare 02 and 01. Try the upper probe on 02. Park freezes the dial while bearings stay free. Keep view remembers a local comparison. Decline clears it. Return refuses a different Holding. Views are parallel drawings along the indicated directions. TOWARD follows the Eye and THROUGH follows the NINTH reference. Neither assigns a physical Door. NINTH is a view from the Flat toward G. No TURN or file change.</details>'+
+  '<details><summary>How to read the drawings</summary>Open the dial. Compare 02 and 01. Try the upper probe on 02. Park freezes the dial while bearings stay free. Keep view remembers a local comparison. Decline clears it. Return refuses a different Holding. Views are parallel drawings along the indicated directions. TOWARD follows the Eye and THROUGH follows the NINTH reference. Square is the composition square at Z −2.5. Near pane is c-pane-near at Z −1.034. Neither assigns a physical Door. NINTH is a view from the Flat toward G. No TURN or file change.</details>'+
   '<details><summary>PRETEND • readout test</summary>Separate alpha fixture. A prepared clasp stays silent. A mock success, duplicate and replay yield one visual detent for the same COB. No sound, hardware or real advancement.<br><button id="demo">Play mock comparison</button><div role="status" id="click"></div></details></section>'+
   '<div id="sheet"></div></main><script>'+decoder.toString()+';'+mount.toString()+';mount('+JSON.stringify(D).replaceAll('<','\\u003c')+')</script></html>'
   fs.writeFileSync(base+'.html',page)

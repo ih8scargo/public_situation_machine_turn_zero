@@ -2,6 +2,12 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-124 · What reaches the Near pane?
+
+[Open the phone plate](near-xxvi.svg) · [Signed Return and Bar sections](near-xxvi.md) · [Replay data](near-xxvi.json)
+
+Both centers reach FOUR. Both miss the Near pane. Only the upper part of /02 survives the common test. The corrected decoder below labels the composition square separately.
+
 ## Gallery decoder ring · CR-123
 
 [Open the signed register](ring-xxvi.md) · [Offline interactive HTML](ring-xxvi.html) · [Numerical record](ring-xxvi.json)
