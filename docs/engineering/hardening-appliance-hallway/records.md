@@ -888,3 +888,9 @@ Four contact transitions, two underside limits and the 36/132 wrong-winding cont
 [Bill XXVI · CR-126 signed Atlas Return](bill-xxii-janusite-atlas/pairs-xxvi.md) · [Dimensioned plate](bill-xxii-janusite-atlas/pairs-xxvi.svg) · [Offline inspector](bill-xxii-janusite-atlas/pairs-xxvi.html)
 
 [Bill XXVI · CR-127 Receiving Return](bill-xxii-janusite-atlas/lock-xxvi-receiving.md)
+
+## Bill Green XXV · CR-127 · Reciprocal Wall locks · 20 December 2026
+
+[What locks on the way back to the Chair?](bill-xxii-janusite-atlas/lock-xxv.md) · [Plate](bill-xxii-janusite-atlas/lock-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/lock-xxv.json) · [Replay](bill-xxii-janusite-atlas/lock-xxv.py)
+
+Equal and opposed stations, a false Gauge coincidence and chart B ONE-Z pitch. Source comparisons only. AT REST YELLOW.
