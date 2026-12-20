@@ -832,3 +832,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Seated TWO, Scissoring and common Square binding](bill-xxii-janusite-atlas/seated-xxv.md)
 
 [XXV · ONE Table sweep and Macaroni Tunnel as Observationary Netting](bill-xxii-janusite-atlas/tunnel-xxv.md)
+
+[XXV · Purchasing Surfacing, Excursioning and Return THROUGH the Fold](bill-xxii-janusite-atlas/fold-xxv.md)
