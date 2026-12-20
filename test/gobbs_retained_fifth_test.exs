@@ -624,6 +624,8 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
             {"", "6", ""},
             {"m", "0", ""},
             {"ft", "1e309", ""},
+            {"ft", "1e-310", ""},
+            {"m", "6", "1e-30"},
             {"yd", "6", "-1"},
             {"m", "6", "999"},
             {"m", "6", "0"}

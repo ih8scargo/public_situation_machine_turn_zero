@@ -143,13 +143,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
       when unit in ~w(m ft yd) do
     with {:ok, six} <- positive(length),
          scale = six / 6,
+         true <- invertible?(scale),
          {:ok, distance} <-
            if(range == "", do: {:ok, a.eye_range * scale}, else: positive(range)),
          true <- distance <= a.eye_range * scale do
       fraction = distance / (a.eye_range * scale)
       native = add(a.eye["origin"], scale(sub(a.origin, a.eye["origin"]), fraction))
-      room = scale(sub(native, a.eye["origin"]), scale)
-      recovered = add(a.eye["origin"], scale(room, 1 / scale))
 
       charts =
         for side <- ~w(A B), into: %{} do
@@ -162,8 +161,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
            %{native: point, room: local, inverse: inverse, residual: norm(sub(inverse, native))}}
         end
 
-      if norm(sub(recovered, native)) < 1.0e-9 and
-           Enum.all?(charts, fn {_, c} -> c.residual < 1.0e-9 end) do
+      # An inverse of a rounded zero displacement would agree with itself.
+      # Independently require the requested range along each signed Eye ray.
+      if Enum.all?(charts, fn {side, c} ->
+           expected = ref.charts[side].eye["direction"]
+
+           c.residual < 1.0e-9 and
+             norm(sub(Enum.map(c.room, &(&1 / distance)), expected)) < 1.0e-9
+         end) do
         {:ok,
          %{
            unit: unit,
@@ -185,6 +190,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
   end
 
   def measure(_, _), do: {:error, "Choose a unit and elect a finite Pocketing first."}
+
+  defp invertible?(scale) when 1 / scale > 0, do: true
+  defp invertible?(_), do: false
 
   defp positive(value) when is_binary(value) and byte_size(value) <= 32 do
     case Float.parse(value) do

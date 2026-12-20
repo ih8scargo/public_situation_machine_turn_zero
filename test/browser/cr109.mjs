@@ -185,6 +185,14 @@ try {
           assert.ok(await attempt(other,key,token))
           assert.ok(await attempt(actor,initial.receivers[1].key,token))
           assert.ok(await attempt(actor,key,"invalid"))
+          const stale = await actor.hook.evaluate((el,address)=>new Promise(resolve=>{
+            const app=window.liveSocket.owner(el).getHook(el).appliance
+            app.hook.pushEvent("at-rest-seat-back",{address,scope:app.context.scope,
+              geometry_revision:app.context.geometry_revision,receiver_revision:[],
+              reference_action:"keep",unit:"ft",six:"6",range:""},reply=>resolve(reply.refusal))
+          }),key)
+          assert.match(stale,/stale/)
+          assert.deepEqual((await read()).seat.measurement,measured)
         }
       }
       results.push({index,elapsed,origin:ref.charts.A.origin,reciprocal:ref.charts.B.origin,
