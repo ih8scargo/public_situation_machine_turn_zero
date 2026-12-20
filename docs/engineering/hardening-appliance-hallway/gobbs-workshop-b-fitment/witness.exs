@@ -15,8 +15,7 @@ alias PublicSituationMachineTurnZero.Workshop.{
   OneCubicalDoorway,
   RailRecovery,
   RoomFromHere,
-  RoomRibbon,
-  RoomToyBox
+  RoomRibbon
 }
 
 import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, norm: 1, sub: 2]
@@ -25,7 +24,6 @@ read = fn path -> Jason.decode!(File.read!(path)) end
 near = fn a, b -> true = abs(a - b) < 1.0e-8 end
 sign = &CardRelationings.point(&1, "B")
 vector = fn d -> sub(sign.(d), sign.([0, 0, 0])) end
-angle = fn radians -> radians * 180 / :math.pi() end
 
 v13 = RoomFromHere.model(RoomFromHere.new())
 door = OneCubicalDoorway.measurements(v13)
