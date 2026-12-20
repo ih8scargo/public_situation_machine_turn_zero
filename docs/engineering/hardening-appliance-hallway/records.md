@@ -828,3 +828,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Reciprocal Cloth, provisional Turning Cups and mobile NEAR](bill-xxii-janusite-atlas/mobile-xxv.md)
 
 [XXV · Whole Atlas wiring, ROUNDABOUT, Netting and NINTH crosswalk](bill-xxii-janusite-atlas/roundabout-xxv.md)
+
+[XXV · Seated TWO, Scissoring and common Square binding](bill-xxii-janusite-atlas/seated-xxv.md)
