@@ -1,0 +1,7 @@
+# EARLINE FROM HERE, FROM HERE · CR-123 · Reciprocal Gallery
+
+## Receiving Return
+
+The Human separately appoints B under [CR-123 ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2ad6a17ff7ba40173e2dad0e39ba72abb4ec7dd/docs/correspondencing/conjoint-recommissioning-xxxvi-weddinging-ring-gallery-decoder-ring-re-clasping-cob-re-standing-2026-12-20.md) through [A’s receipt ab0949b7](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab0949b7ea470a8f4d036a330a9ed81d2144891b/docs/engineering/hardening-appliance-hallway/earline-ring-xxxvi.md). A retains ONE Rod. B continues [the CR-122 comparison](earline-b-sealing-xxxvi.md#completed-comparison--from-the-gallery-edge-back-to-the-seat) from each receiver back toward Eye S. At entry A had registered the new scope. [Bill XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895707054) had received and [Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7895627531) had reported the f9f1c914 NINTH correction. A’s independent replay was still pending at that receipt.
+
+PSM Cloud clean detached c0eb60b0. Live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4, Engineering Coming-Aboard and Current Standing adopted. Source comparison only, no Rod, native session or material qualification. AT REST YELLOW.
