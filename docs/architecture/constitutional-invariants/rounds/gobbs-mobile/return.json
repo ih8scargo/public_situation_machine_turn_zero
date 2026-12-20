@@ -1,0 +1,536 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-mobile/entry.json",
+    "commit": "e7175d29930c687ca7b3165477d213ef7f7e4087"
+  },
+  "candidate": "43019b15a7ea092063de8816b452e641bd2bd904",
+  "executable": {
+    "commit": "3b91328248b6e95f027510aac851210c862480c4",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "43019b15a7ea092063de8816b452e641bd2bd904",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/css/app.css",
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-recursive.js",
+    "assets/js/at-rest-wall.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-mobile/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-mobile.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/mobile.md",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_wall.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/cr109.mjs",
+    "test/gobbs_retained_fifth_test.exs",
+    "test/js/mobile_near_test.mjs",
+    "test/mobile_near_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "CI-001 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "CI-002 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "CI-003 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "CI-004 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "CI-005 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "CI-007 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "CI-010 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "CI-011 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "CI-013 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "CI-014 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "CI-015 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "CI-018 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "CI-021 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "CI-023 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "CI-024 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "CI-025 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "CI-026 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "CI-028 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "CI-031 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "CI-034 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "CI-036 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "CI-037 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "CI-038 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "CI-039 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "CI-040 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "CI-041 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "CI-042 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "CI-043 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "CI-044 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "CI-046 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "CI-047 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "CI-048 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "CI-049 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "CI-051 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "CI-052 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "CI-053 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "CI-054 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "CI-055 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "CI-057 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "CI-059 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "CI-063 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "CI-064 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "CI-065 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "CI-068 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "CI-069 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "CI-070 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "CI-071 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "CI-073 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "CI-074 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "CI-076 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "CI-077 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "CI-078 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "CI-081 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "CI-083 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "CI-085 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "CI-086 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "CI-087 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "CI-088 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "CI-092 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "CI-093 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "CI-096 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "CI-105 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "CI-106 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "CI-118 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "CI-119 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "CI-123 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "CI-126 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "CI-127 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "CI-129 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "CI-130 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "CI-131 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "CI-132 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "CI-133 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "CI-134 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "CI-137 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "CI-138 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "CI-139 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "CI-142 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "CI-143 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "CI-144 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "CI-145 remains inherited. The existing native scene exposes read-only joints. Private Chair, phone and Net poses stay on the page. It confers no authority over material. IA-03 remains adverse."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "failed",
+      "account": "50 of 52 scoped tests passed. Both existing IA-03 adverse witnesses persist. 317 JS tests passed.",
+      "evidence": {
+        "commit": "43019b15a7ea092063de8816b452e641bd2bd904",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/mobile.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated synthetic owners on loopback. Common Diorama and seated return, single pivot previews, signed mobile and Net trials, grazing faces and target framing, signed Chair offsets, Glass hit and miss, Wall boundary, reciprocal chart, Table preview, clear and independent pre-Hailing scales in each owner order, reload and exact recall, foreign owner and stale packet refusals, two signed charts, decline, absent TURN refusal, exact Return and resumed readback without acquisition.",
+      "evidence": {
+        "commit": "43019b15a7ea092063de8816b452e641bd2bd904",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/mobile.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "No separate-office execution of this candidate claimed."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Local private browser only. No production release."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "No protected archive changes or FOUR A execution. IA-03 failures retained in local results."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-mobile.json"
+}
