@@ -572,3 +572,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · CR-123 · Weddinging Ring and Gallery](earline-ring-xxxvi.md)
 - [EARLINE FROM HERE, FROM HERE · CR-122 · Completed comparison](earline-b-sealing-xxxvi.md#completed-comparison--from-the-gallery-edge-back-to-the-seat)
 - [EARLINE FROM HERE, FROM HERE · CR-123 · Reciprocal Gallery](earline-b-ring-xxxvi.md)
+- [EARLINE FROM HERE, FROM HERE · CR-123 · Interim 1 · Eight Gallery centers back to Eye](earline-b-ring-xxxvi.md#interim-1--from-eight-gallery-centers-back-to-the-seated-eye)
