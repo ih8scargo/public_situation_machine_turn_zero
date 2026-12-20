@@ -895,3 +895,9 @@ Four contact transitions, two underside limits and the 36/132 wrong-winding cont
 
 Equal and opposed stations, a false Gauge coincidence and chart B ONE-Z pitch. Source comparisons only. AT REST YELLOW.
 - [CR-127 · XXVI · What meets at H?](bill-xxii-janusite-atlas/lock-xxvi.md)
+
+## Bill Green XXV · CR-128 · TAMPING and the returning Square · 20 December 2026
+
+[TAMPING from the Chair · what actually returns?](bill-xxii-janusite-atlas/tamp-xxv.md) · [Plate](bill-xxii-janusite-atlas/tamp-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/tamp-xxv.json) · [Replay](bill-xxii-janusite-atlas/tamp-xxv.py)
+
+Signed Push and Pull, ordered inverses, H and A04 limits. Local source and JS replay. AT REST YELLOW.
