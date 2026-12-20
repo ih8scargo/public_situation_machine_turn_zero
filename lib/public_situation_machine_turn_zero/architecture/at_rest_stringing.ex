@@ -382,7 +382,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
         seated_plane: first["monitor"]
       })
 
-    with {:ok, lock} <- InauguralComingAboard.prospect(door, pocket, address, approach) do
+    # Replay optics with the original input ordinates. Filing may normalize
+    # integer coordinates to floats even though the address is unchanged.
+    input = get_in(cards, ~w(inaugural_coming_aboard successor address)) || address
+
+    with true <- input == address,
+         {:ok, lock} <- InauguralComingAboard.prospect(door, pocket, input, approach) do
       case cards["inaugural_coming_aboard"]["successor"] do
         nil when lock == first ->
           {lock, origin["confirmation"]}
