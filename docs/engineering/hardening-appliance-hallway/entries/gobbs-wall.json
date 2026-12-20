@@ -1,0 +1,129 @@
+{
+  "office": "Gobbs · XXV common Wall calibration",
+  "authority": {
+    "commit": "faa722ec0ae3bcc7b76d8e32934e0b2ff64bac62",
+    "path": "docs/correspondencing/conjoint-addendum-xxv-wall-motor-cards-reciprocal-flap-liveview-2026-12-20.md",
+    "section": "SIX — Gobbs · patch forward existing native joins",
+    "sha256": "dfb5734a3c969c6e70085c7f0986cb0af75fff382e234234ff9632a901b5f17b"
+  },
+  "antecedent": "e4b5bf9d0ad34aff698c17cdc63c73988c1f833e",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry common Wall source and distinct occurrence calibration through signed Stringing. Preserve actual election boundaries, filed identity and Return.",
+      "plan": "carry"
+    }
+  ]
+}
