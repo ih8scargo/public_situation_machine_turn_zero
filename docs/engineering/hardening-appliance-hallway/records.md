@@ -570,3 +570,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-122 · Interim 1 · Reciprocal Groundward FOUR](earline-b-sealing-xxxvi.md#interim-1--from-the-sacral-foot-back-to-groundward-four)
 - [EARLINE FROM HERE · CR-122 · Gallery edge, cabinet, Bellows and NINTH](earline-sealing-xxxvi.md#interim--two-cabinet-crossings-and-one-gallery-edge)
 - [EARLINE FROM HERE · CR-123 · Weddinging Ring and Gallery](earline-ring-xxxvi.md)
+- [EARLINE FROM HERE · CR-123 · Two on FOUR, neither through Near](earline-ring-xxxvi.md#interim--what-comes-back-to-the-chair)
