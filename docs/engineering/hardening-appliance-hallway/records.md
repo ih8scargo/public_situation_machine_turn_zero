@@ -856,3 +856,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Interim Engineering Return · leading and trailing Toes](gobbs-groundward-standing/toes.md#interim-engineering-return)
 - Gobbs · [Final Engineering Return · fe2348ca · signed Toes, filed return and terminal · held](gobbs-groundward-standing/toes.md#final-engineering-return)
 - Gobbs · [Receiving Return · common Wall calibration](gobbs-groundward-standing/wall.md#receiving-return)
+- Gobbs · [Interim Engineering Return · Card SIX and retained anchor](gobbs-groundward-standing/wall.md#interim-engineering-return)
