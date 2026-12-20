@@ -1892,11 +1892,13 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
+                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"circle","Square OVER Circle"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
                         type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
                 <strong id="at-rest-atlas-title"></strong>
+                <button type="button" hidden id="at-rest-atlas-center" data-architecture="atlas-center"
+                        aria-pressed="false" style="min-height:44px">Compare centered Square</button>
                 <div id="at-rest-decoder" hidden>
                   <div class="at-rest-theatre-controls">
                     <button type="button" data-architecture="atlas-view" data-value="eye">From seated Eye</button>

@@ -3206,6 +3206,9 @@ class Aperture {
         this.atlasScroll = null
       }
       this.element("decoder").hidden = atlas?.focus !== "gallery"
+      const centerTrial = this.element("atlas-center")
+      centerTrial.hidden = atlas?.focus !== "circle"
+      centerTrial.setAttribute("aria-pressed",String(Boolean(this.architecture?.centerTrial)))
       this.element("atlas-detail").hidden = !atlas
       for (const button of panel.querySelectorAll('[data-architecture="atlas-focus"],[data-architecture="atlas-view"]'))
         button.setAttribute("aria-pressed",String(button.dataset.value===(button.dataset.architecture==="atlas-focus"?atlas?.focus:atlas?.aspect)))

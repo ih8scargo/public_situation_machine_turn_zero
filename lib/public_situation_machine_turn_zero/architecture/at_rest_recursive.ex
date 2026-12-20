@@ -105,11 +105,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       end
 
     seating = AtRestWall.seated(sources)
+    seal = ground_section(seating)
 
     %{
       sweep: sweep(medium, sources),
       seating: seating,
-      seal: ground_section(seating),
+      seal: seal,
+      circles: circle_trials(seating, seal, screen),
       scissors: AtRestWall.scissoring(),
       screen: screen["corners"],
       center: screen["center"],
@@ -130,6 +132,104 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   # All stock clipping is in the native frame. Map the resulting points,
   # never a pair of opposite bounding-box corners, into the reciprocal chart.
+  # Read the Landinging rim and reproduce HeadTailRegistration.circle/0
+  # from its own sacral, transverse and Monitor operands. These are comparison
+  # drawings only. No receiver identity, stock offset or Motor event is created.
+  defp circle_trials(seating, seal, screen) do
+    alias PublicSituationMachineTurnZero.Architecture.{CivicInstrument, EmbodiedRegarding}
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    paths = CardRelationings.source()["frozen"]["groundward-foundations"]["paths"]
+    [[g]] = paths["groundward-zero"]
+    rim = Enum.concat(paths["landinging"])
+
+    ground = %{
+      center: g,
+      radius: V.norm(V.sub(hd(rim), g)),
+      rim: rim,
+      source: "groundward-foundations · Landinging"
+    }
+
+    [left, right] = Computatorium.reference().seam
+    normal = CivicInstrument.source()["registration"]["monitor"]["normal"]
+    root = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")["sacral"]
+    mid = V.scale(V.add(left, right), 0.5)
+    axis = V.unit(V.sub(right, left))
+    up = Computatorium.axes().up
+    center = V.add(root, V.scale(normal, V.dot(V.sub(mid, root), normal)))
+    radius = V.norm(V.sub(right, left)) / 2
+
+    arc =
+      for i <- 0..64 do
+        angle = i * :math.pi() / 32
+
+        V.add(
+          center,
+          V.add(V.scale(axis, radius * :math.cos(angle)), V.scale(up, radius * :math.sin(angle)))
+        )
+      end
+
+    head = %{center: center, radius: radius, rim: arc, source: "Head–Tail · transverse Bar"}
+    projected = Enum.find(seating.binding.squares, &(&1.id == "monitor-FOUR-projected-HERE"))
+    down = {seating.issuing, seating.ground_course["A"].sacral}
+    across = {seating.eye, seating.issuing}
+
+    for {label, square, circle, ray} <- [
+          {"Grounded HERE", seal.purchases.a, ground, down},
+          {"Closure SIX", seal.closure, ground, down},
+          {"World SIX", seal.world, ground, down},
+          {"Reliable Monitor FOUR", screen["corners"], head, across},
+          {"Projected HERE FOUR", projected.placed, head, across}
+        ] do
+      %{
+        label: label,
+        source: circle.source,
+        radius: circle.radius,
+        rim: circle.rim,
+        a: compare_square(square, circle, ray, "A"),
+        b: compare_square(square, circle, ray, "B")
+      }
+    end
+  end
+
+  defp compare_square(square, circle, {start, finish}, chart) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    map = &CardRelationings.point(&1, chart)
+    [a, b, c, d] = original = Enum.map(square, map)
+    fixed = map.(circle.center)
+    center = V.scale(V.add(a, c), 0.5)
+    delta = V.sub(fixed, center)
+    inverse = V.sub(center, fixed)
+    trial = Enum.map(original, &V.add(&1, delta))
+    from = map.(start)
+    toward = map.(finish)
+
+    read = fn corners ->
+      h = receiver(from, toward, {:square, corners})
+      [o, x, _, y] = corners
+
+      margins =
+        for edge <- [x, y] do
+          v = V.sub(edge, o)
+          half = V.norm(v) / 2
+          half - abs(V.dot(V.sub(fixed, o), V.unit(v)) - half) - circle.radius
+        end
+
+      Map.put(h, :rim_margin, Enum.min(margins))
+    end
+
+    %{
+      center: center,
+      fixed: fixed,
+      delta: delta,
+      inverse: inverse,
+      normal: V.unit(V.cross(V.sub(b, a), V.sub(d, a))),
+      ray: [from, toward],
+      before: read.(original),
+      comparison: read.(trial),
+      restored: Enum.map(trial, &V.add(&1, inverse))
+    }
+  end
+
   defp ground_section(seating) do
     alias PublicSituationMachineTurnZero.Architecture.ClosingFraming
     alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V

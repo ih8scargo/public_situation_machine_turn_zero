@@ -65,6 +65,7 @@ export class RecursiveRegarding {
       this.motion="reach"
       this.zoomTarget=false
       if (this.aspect==="eye" && value!=="gallery") this.aspect="oblique"
+      this.centerTrial=false
       this.receiverIndex=0
       this.focus=value
       this.stage=0
@@ -75,6 +76,7 @@ export class RecursiveRegarding {
       this.zoomTarget=false
     }
     if (action==="atlas-target" && this.focus==="fold") this.zoomTarget=!this.zoomTarget
+    if (action==="atlas-center" && this.focus==="circle") this.centerTrial=!this.centerTrial
     if (action==="atlas-receiver" && this.focus==="gallery") {
       const count=this.source.atlas.sweep.wedges[this.stage].courses.a.layers.length
       this.receiverIndex=(this.receiverIndex+Number(value)+count)%count
@@ -211,7 +213,7 @@ export class RecursiveRegarding {
     const seal=a.seal, trial=seal.trials[idx%seal.trials.length]
     const bearing=section.reciprocal_trials[this.side]
     const corner=seal.purchases[side][idx%4]
-    const special={ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
+    const special={circle:a.circles.length,ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const course=wedge.courses[side]
@@ -222,7 +224,19 @@ export class RecursiveRegarding {
       " · "+layer.state+" · t "+layer.forward.parameter.toFixed(6)+" · inverse "+layer.reverse.parameter.toFixed(6)+
       " · margins "+layer.margins.map(n=>n.toFixed(6)).join(" / ")+" · plane "+fmt(layer.forward.point)
 
+    const trialPair=a.circles[idx%a.circles.length]
+    const pair=trialPair[side]
+    const shown=this.centerTrial?pair.comparison:pair.before
+    const margin=n=>Math.abs(n)<1e-9?"0":n.toFixed(6)
     const joints = {
+      circle:[trialPair.label+" · "+(this.centerTrial?"Centered comparison":"Original"),
+        ["here","seat","regarding-eye","projectioning-cross","groundward-cylinder"],
+        "PRETEND · "+trialPair.source+" · radius "+trialPair.radius+" at "+fmt(pair.fixed)+
+        " · Square center "+fmt(pair.center)+" · Δ "+fmt(pair.delta)+" · inverse "+fmt(pair.inverse)+
+        " · normal "+fmt(pair.normal)+". Rim margin "+margin(pair.before.rim_margin)+" → "+margin(pair.comparison.rim_margin)+
+        ". "+(idx<3?"W → P":"S → W")+" · "+shown.state+" · t "+margin(shown.forward.parameter)+
+        " · reverse "+margin(shown.reverse.parameter)+" · plane edge margin "+margin(Math.min(...shown.margins))+
+        ". Gold Square, aqua Circle. Dashed extension is outside the segment. No fitted slide."],
       ground:["grounded-HERE · purchase "+(idx+1)+" of 4",["here","seat","groundward-cylinder"],
         "Ordered corner "+fmt(corner)+" · G "+fmt(ground.center)+" · F "+fmt(ground.foot)+
         ". Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. "+
@@ -313,6 +327,21 @@ export class RecursiveRegarding {
     const r=a.seating
     const sw=a.sweep
     const seal=a.seal
+    if (this.focus==="circle") {
+      const pair=a.circles[this.stage]
+      const q=pair.a
+      line(pair.rim,color.six)
+      mark(q.fixed,color.six)
+      if (this.centerTrial) {
+        line(q.before.corners,color.outer,{closed:true,dashed:true})
+        if (q.delta.some(x=>Math.abs(x)>1e-9)) line([q.center,q.fixed],color.active)
+      }
+      panel((this.centerTrial?q.comparison:q.before).corners,color.four)
+      line(q.ray,color.outer)
+      const hit=q.before.forward
+      if (hit.parameter>1) line([q.ray[1],hit.point],color.blocked,comparison)
+      mark(hit.point,hit.parameter>1?color.blocked:color.active)
+    }
     if (all || this.focus==="ground") {
       for (const point of seal.supports.a) mark(point,color.blocked)
       line(seal.purchases.a,color.six,outlined)

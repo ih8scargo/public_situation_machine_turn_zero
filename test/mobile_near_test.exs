@@ -12,6 +12,62 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "Square OVER Circle is a signed comparison with fixed rims, stock and inverse" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    atlas = AtRestRecursive.atlas(sources)
+    [here, closure, world, monitor, projected] = atlas.circles
+    assert here.a.before.corners == atlas.seal.purchases.a
+    assert closure.a.before.corners == atlas.seal.closure
+    assert world.a.before.corners == atlas.seal.world
+    assert monitor.a.before.corners == atlas.screen
+    assert_in_delta dot(monitor.a.normal, projected.a.normal), -1, 1.0e-9
+    assert_in_delta List.last(here.a.before.margins), -1 / 65, 1.0e-9
+    assert_in_delta List.last(closure.a.comparison.margins), 64 / 65, 1.0e-9
+    assert_in_delta List.last(world.a.before.margins), 63 / 130, 1.0e-9
+    offsets = [[0, 0, 0], [0, 0, -1], [-1.5, 0, -0.5], [0, 0.7, 0], [0, -1.3, 0]]
+
+    for {trial, delta} <- Enum.zip(atlas.circles, offsets) do
+      assert norm(sub(trial.a.delta, delta)) < 1.0e-9
+
+      for point <- trial.rim do
+        assert_in_delta norm(sub(point, trial.a.fixed)), trial.radius, 1.0e-9
+        assert abs(dot(sub(point, trial.a.fixed), trial.a.normal)) < 1.0e-9
+      end
+
+      for q <- [trial.a, trial.b] do
+        assert norm(sub(q.fixed, q.delta) |> sub(q.center)) < 1.0e-9
+        assert_in_delta dot(q.normal, q.delta), 0, 1.0e-9
+        assert_in_delta q.before.rim_margin, trial.a.before.rim_margin, 1.0e-9
+        assert_in_delta q.comparison.rim_margin, trial.a.comparison.rim_margin, 1.0e-9
+
+        for {from, back} <- Enum.zip(q.before.corners, q.restored),
+            do: assert(norm(sub(from, back)) < 1.0e-9)
+
+        for r <- [q.before, q.comparison] do
+          assert norm(sub(r.forward.point, r.reverse.point)) < 1.0e-9
+          assert_in_delta r.forward.parameter + r.reverse.parameter, 1, 1.0e-9
+
+          if trial.radius == 1.5 do
+            assert r.state == "beyond"
+            assert_in_delta r.reverse.parameter, -11 / 13, 1.0e-9
+          else
+            assert_in_delta r.forward.parameter, 1, 1.0e-9
+          end
+        end
+      end
+
+      for {a, b} <- Enum.zip(trial.a.comparison.corners, trial.b.comparison.corners) do
+        assert norm(sub(CardRelationings.native_point(b, "B"), a)) < 1.0e-9
+      end
+    end
+
+    assert_in_delta monitor.a.before.rim_margin, -0.7, 1.0e-9
+    assert_in_delta projected.a.before.rim_margin, -1.3, 1.0e-9
+
+    for trial <- [monitor, projected],
+        do: assert_in_delta(trial.a.comparison.rim_margin, 0, 1.0e-9)
+  end
+
   test "Square FOR Regarding and Glass entry are separate finite receivers" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     wedges = AtRestRecursive.atlas(sources).sweep.wedges
