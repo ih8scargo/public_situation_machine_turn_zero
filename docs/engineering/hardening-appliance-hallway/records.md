@@ -567,3 +567,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-121 · Completed Return · B toward A](earline-b-snail-xxxvi.md#completed-return--b-toward-a)
 - [EARLINE FROM HERE · CR-122 · SEALING](earline-sealing-xxxvi.md)
 - [EARLINE FROM HERE, FROM HERE · CR-122 · Reciprocal SEALING](earline-b-sealing-xxxvi.md)
+- [EARLINE FROM HERE, FROM HERE · CR-122 · Interim 1 · Reciprocal Groundward FOUR](earline-b-sealing-xxxvi.md#interim-1--from-the-sacral-foot-back-to-groundward-four)
