@@ -65,6 +65,7 @@ export class RecursiveRegarding {
       this.motion="reach"
       this.zoomTarget=false
       if (this.aspect==="eye" && value!=="gallery") this.aspect="oblique"
+      this.receiverIndex=0
       this.focus=value
       this.stage=0
     }
@@ -74,6 +75,10 @@ export class RecursiveRegarding {
       this.zoomTarget=false
     }
     if (action==="atlas-target" && this.focus==="fold") this.zoomTarget=!this.zoomTarget
+    if (action==="atlas-receiver" && this.focus==="gallery") {
+      const count=this.source.atlas.sweep.wedges[this.stage].courses.a.layers.length
+      this.receiverIndex=(this.receiverIndex+Number(value)+count)%count
+    }
     if (action === "atlas-view") this.aspect = value
     if (action === "atlas-step") {
       const count=this.atlasRead().count
@@ -210,6 +215,13 @@ export class RecursiveRegarding {
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const course=wedge.courses[side]
+    const layer=course.layers[this.receiverIndex??0]
+    const label={square:"Square FOR Regarding",slate:"Slate",pane_near:"Glass entry",pane_far:"Glass exit",
+      stock_near:"Monitor stock entry",stock_far:"Monitor stock exit",four:"Reliable FOUR"}[layer.name]
+    const receiverRead=label+" · A z="+wedge.courses.a.layers[this.receiverIndex??0].corners[0][2]+
+      " · "+layer.state+" · t "+layer.forward.parameter.toFixed(6)+" · inverse "+layer.reverse.parameter.toFixed(6)+
+      " · margins "+layer.margins.map(n=>n.toFixed(6)).join(" / ")+" · plane "+fmt(layer.forward.point)
+
     const joints = {
       ground:["grounded-HERE · purchase "+(idx+1)+" of 4",["here","seat","groundward-cylinder"],
         "Ordered corner "+fmt(corner)+" · G "+fmt(ground.center)+" · F "+fmt(ground.foot)+
@@ -231,6 +243,7 @@ export class RecursiveRegarding {
         "responsive-registration.json#/table · Δ from finished "+fmt(pose[side])+" · rim[24] "+fmt(side==="a"?pose.sample:pose.sample_b)+
         ". Gold is the selected pose. Dashes trace the sampled rim. Tip about the local axis, translate raised, then lower. Previous reverses. Cylinder coupling open."],
       gallery:[wedge.id+" · Gallery Wedging",["regarding-eye","gallery-floor","seat-axle","six","projectioning-cross"],
+        receiverRead+". Common patch on Opening "+wedge.patch.area.toFixed(9)+" square EX-TENTS. Optical clearance held. "+
         "S "+fmt(course.eye)+" → "+fmt(course.center)+" · Monitor FOUR "+course.state+
         " · t "+course.forward.parameter.toFixed(6)+" · inverse "+course.reverse.parameter.toFixed(6)+
         " · plane "+fmt(course.forward.point)+" · margins "+fmt(course.margins)+
@@ -378,10 +391,13 @@ export class RecursiveRegarding {
       if(!all) {
         const q=sw.wedges[this.stage]
         const c=q.courses.a
-        panel(c.monitor)
+        const layer=c.layers[this.receiverIndex??0]
+        panel(layer.corners)
+        if (layer.state==="inside") mark(layer.forward.point)
+        if (q.patch.area>0) line(q.patch.vertices,color.active,outlined)
         line([c.eye,c.foot],color.six,comparison)
         line([c.eye,c.center],c.state==="inside"?color.active:color.blocked)
-        if (c.state==="inside") mark(c.forward.point)
+
         line(q.floor)
         panel(q.opening)
         line([r.issuing,q.center],color.active,comparison)

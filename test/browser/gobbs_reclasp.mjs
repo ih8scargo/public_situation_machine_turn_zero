@@ -1,0 +1,164 @@
+import assert from "node:assert/strict"
+import {readFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+const layouts = [[1280,920,"pointer"], [390,844,"touch"], [844,390,"keyboard"]]
+
+async function approach(profile, [width,height,input]) {
+  const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
+  const page = await context.newPage()
+  page.setDefaultTimeout(60000)
+  page.on("pageerror", error => errors.push(error.message))
+  const button = locator => input === "touch" ? locator.tap() : input === "keyboard" ? locator.press("Enter") : locator.click()
+  const open = async details => {
+    if (await details.getAttribute("open") === null) await button(details.locator(":scope > summary"))
+  }
+
+  assert.equal((await page.goto(entrance)).status(),200)
+  const profilePanel = page.locator(".phx-connected #steward-profile")
+  await profilePanel.waitFor()
+  await open(profilePanel)
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
+    button(form.locator('[name="profile[action]"][value="return"]'))])
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+  await open(page.locator("#at-rest-things"))
+  await button(page.locator("#at-rest-choice-ninth-perch"))
+  await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+  await open(page.locator("#at-rest-understage"))
+
+  const hook = page.locator("#at-rest-hook")
+  const panel = page.locator("[data-docent-furnishing]")
+  const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
+  const part = key => panel.locator(`[data-en-${key}]`)
+  return {page,open,button,hook,control,part}
+}
+
+async function regard(actor,face,reference="") {
+  const {part,button,control,open}=actor
+  await open(actor.page.locator("#at-rest-understage"))
+  await open(part("helmet"))
+  await part("helmet-reference").fill(reference)
+  await part("helmet-face").selectOption(face)
+  await button(control("helmet-arcs"))
+  await part("helmet-arcs-status").getByText(/Chart |Choose B/).waitFor()
+  const result=await part("helmet-arc-reading").textContent()
+  if(!result) {
+    assert.match(await part("helmet-arcs-status").textContent(),/Choose B/)
+    return null
+  }
+  const {story,condition}=JSON.parse(result)
+  if (story?.phase === "prepared") {
+    assert.equal(condition.requested,false)
+    assert.equal(condition.buttoned,true)
+    await button(control("helmet-request"))
+    await part("helmet-condition").getByText(/Cup UP OVER Horn/).waitFor()
+    const preview=JSON.parse(await part("helmet-arc-reading").textContent())
+    assert.deepEqual(preview.story,story)
+    assert.equal(preview.condition.twist.degrees,180)
+    assert.equal(preview.condition.twist.applied,false)
+  } else assert.equal(condition,null)
+  await button(control("helmet-return"))
+  assert.equal(await part("helmet-arc-reading").textContent(),"")
+  assert.ok(await part("helmet").locator(":scope > summary").evaluate(el=>document.activeElement===el))
+  return story
+}
+
+async function furnish(actor) {
+    const {page,open}=actor
+    const $ = name => page.locator("#at-rest-"+name)
+    const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const {selected} = app.context
+      const packet = event === "at-rest-rooming-fashion"
+        ? {source: selected.source, holding: selected.groundward?.folder?.id, ...data}
+        : data
+      app.sendPreference(event, packet, reply => {
+        if (reply.context) app.acceptReply({context: reply.context})
+        resolve(reply)
+      })
+    }), [event, data])
+    const savePending = async () => {
+      const operate = async (action, params, read) => {
+        const result = await send("at-rest-rooming-fashion", {action, ...params,
+          frame: read?.frame.identity, expected: read?.revision})
+        assert.ok(result.reading, result.refusal)
+        return result.reading
+      }
+      let read = await operate("read", {}, null)
+      for (const locality of ["one", "two"]) {
+        read = await operate("save", {locality, digest: read.stringRevision}, read)
+      }
+      read = await operate("pending", {locality: "two", draft: read.record.two.id}, read)
+      const pending = read.record.pending
+      read = await operate("elect", {pending: pending.id, receiver: pending.preparedReceiver}, read)
+      assert.equal(read.record.election.materialConfirmation, null)
+      return {id: pending.id, election: read.record.election.id, frame: read.frame.identity}
+    }
+    const opticalRegard = async pivot => {
+      const reply = await send("at-rest-native-iii", {action: "material-regard", pivot})
+      assert.ok(!reply.refusal, reply.refusal)
+      assert.equal(reply.context.restep.prepared.optical.pivot, pivot)
+    }
+    const act=async name=>{
+      await open($("native-iii"))
+      await $("native-iii").locator('[data-native-iii="'+name+'"]').press("Enter")
+    }
+    const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
+    assert.equal((await state()).isolated,true)
+    await opticalRegard(9)
+    const saved=await savePending()
+    await act("material-lock")
+    await page.locator('[data-native-iii="material-unlock"]').waitFor()
+    const lock=await state()
+    assert.ok(lock.token)
+    const a=await regard(actor,"A")
+    assert.equal(a?.phase,"prepared")
+    assert.equal(a.turn,0)
+    assert.equal(await regard(actor,"B"),null)
+    assert.deepEqual(await state(),lock)
+    const wrong=await send("at-rest-native-iii",{action:"restep-sweep",face:"B",token:lock.token,from:[300,0],toward:[300,54]})
+    assert.ok(wrong.refusal)
+    assert.equal(await $("detent").textContent(),"")
+    await actor.hook.evaluate(el=>{
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      window.clicks=[]
+      const out=document.querySelector("#at-rest-detent")
+      new MutationObserver(records=>records.forEach(r=>r.addedNodes.forEach(n=>window.clicks.push(n.textContent)))).observe(out,{childList:true})
+      const send=app.sendPreference.bind(app)
+      app.sendPreference=(event,payload,callback)=>send(event,payload,response=>{
+        callback(response)
+        if(payload.action==="restep-sweep") callback(response)
+      })
+    })
+    await act("restep-accessible")
+    await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state:"attached"})
+    const acquired=(await state()).acquired
+    assert.equal(acquired.saved_rooming.pending,saved.id)
+    const repeated=await send("at-rest-native-iii",{action:"restep-sweep",face:"A",token:lock.token,from:[300,0],toward:[300,54]})
+    assert.ok(repeated.refusal)
+    assert.equal((await state()).acquired.turn,1)
+    const clicks=await page.evaluate(()=>window.clicks)
+    console.log("clicks",clicks,errors)
+    assert.equal(clicks.length,1)
+    assert.match(clicks[0],/synthetic receipt.*CLICK.*RE-STANDING COB.*0 → 1/)
+    assert.deepEqual(errors,[])
+}
+try {
+  await furnish(await approach(fixture.teacher,layouts[0]))
+  await furnish(await approach(fixture.pupil,layouts[2]))
+} finally {await browser.close()}

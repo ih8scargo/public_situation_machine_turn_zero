@@ -12,6 +12,59 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "Square FOR Regarding and Glass entry are separate finite receivers" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    wedges = AtRestRecursive.atlas(sources).sweep.wedges
+    [second] = Enum.filter(wedges, &(&1.patch.area > 0))
+    assert second.id == "ROOMING/02"
+    assert_in_delta second.patch.area, 0.108302694, 1.0e-9
+
+    square =
+      File.read!("docs/architecture/inspectioning/one-working-machine/composition.json")
+      |> Jason.decode!()
+      |> Map.fetch!("things")
+      |> Enum.find(&(&1["id"] == "square"))
+
+    for w <- wedges do
+      [first, _, glass | _] = w.courses.a.layers
+      assert first.corners == Enum.take(hd(square["paths"]), 4)
+      assert hd(glass.corners) == [2.2, 1.75, -1.034]
+
+      for {a, b} <- Enum.zip(w.courses.a.layers, w.courses.b.layers) do
+        assert a.state == b.state
+        assert_in_delta a.forward.parameter, b.forward.parameter, 1.0e-9
+
+        for r <- [a, b] do
+          assert_in_delta r.forward.parameter + r.reverse.parameter, 1, 1.0e-9
+          assert norm(sub(r.forward.point, r.reverse.point)) < 1.0e-9
+        end
+
+        for vertex <- w.patch.vertices do
+          eye = w.courses.a.eye
+
+          hit =
+            PublicSituationMachineTurnZero.Architecture.ProjectioningManifold.incidence(
+              a.corners,
+              eye,
+              sub(vertex, eye)
+            )
+
+          assert hit.parameter >= 0 and hit.parameter <= 1
+          assert Enum.all?(hit.uv, &(&1 >= -1.0e-9 and &1 <= 1 + 1.0e-9))
+        end
+      end
+    end
+
+    for {w, margin} <- Enum.zip(Enum.slice(wedges, 1, 2), [-0.39256, -0.41580]) do
+      for q <- [w.courses.a, w.courses.b] do
+        assert Enum.map(q.layers, & &1.state) ==
+                 ~w(inside outside outside outside outside inside outside)
+
+        assert_in_delta List.last(Enum.at(q.layers, 2).margins), margin, 1.0e-5
+      end
+    end
+  end
+
   test "all eight center segments and signed inverse in both charts" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     wedges = AtRestRecursive.atlas(sources).sweep.wedges

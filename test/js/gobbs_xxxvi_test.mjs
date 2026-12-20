@@ -79,3 +79,11 @@ test("Finite glass cone retains a sliver of /02 even though both centers pass be
     }
   }
 })
+
+test("A stale accepted pocket or changed isolation cannot announce a receipt",()=>{
+  for (const restep of [{...next.restep,isolated:false},{...next.restep,token:"again"},
+    {...next.restep,acquired:{...next.restep.acquired,pocket:"other"}}]) {
+    assert.equal(claspReceipt(before,params,{context:next},{...next,restep}),null)
+  }
+  assert.equal(claspReceipt(before,params,{context:next},null),null)
+})

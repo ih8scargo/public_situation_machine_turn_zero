@@ -2,13 +2,13 @@
 export function parkedBearing(context, arch) {
   if (!context?.scope || !context.standing?.holding || !context.receiver_revision ||
       context.standing.identity === "return_required" || arch.focus !== "gallery") return null
-  return {context, source: arch.source, stage: arch.stage, aspect: arch.aspect, side: arch.side}
+  return {context, source: arch.source, stage: arch.stage, receiverIndex: arch.receiverIndex, aspect: arch.aspect, side: arch.side}
 }
 
 export function recoverBearing(park, context, arch) {
   if (!park || park.context !== context || park.source !== arch.source || arch.focus !== "gallery") return false
-  const {stage,aspect,side} = park
-  Object.assign(arch,{stage,aspect,side})
+  const {stage,aspect,side,receiverIndex} = park
+  Object.assign(arch,{stage,aspect,side,receiverIndex})
   return true
 }
 
@@ -17,7 +17,11 @@ export function claspReceipt(before, params, reply, accepted) {
   const next = reply?.context
   const offer = before?.restep?.prepared
   const receipt = next?.restep?.acquired
-  if (reply?.refusal || !next || !offer || !receipt || !before.restep.token ||
+  if (!Array.isArray(before?.receiver_revision) || !Array.isArray(next?.receiver_revision) ||
+      !next?.standing || !before.standing || !accepted?.standing ||
+      !Number.isSafeInteger(before.standing.turn) || !Number.isSafeInteger(before.generation) ||
+      before.restep?.isolated !== next.restep?.isolated ||
+      reply?.refusal || !next || !offer || !receipt || !before.restep.token ||
       params.action !== "restep-sweep" || params.token !== before.restep.token || params.face !== "A" ||
       !before.scope || before.scope !== next.scope || next.geometry_revision !== before.geometry_revision ||
       next.generation !== before.generation + 1 || next.restep.token ||
@@ -30,7 +34,8 @@ export function claspReceipt(before, params, reply, accepted) {
       JSON.stringify(receipt.reservation) !== JSON.stringify(offer.reservation) ||
       accepted?.scope !== next.scope || accepted.generation !== next.generation ||
       JSON.stringify(accepted.receiver_revision) !== JSON.stringify(next.receiver_revision) ||
-      accepted.restep?.acquired?.draft_revision !== receipt.draft_revision ||
+      accepted.restep?.isolated !== next.restep.isolated || accepted.restep?.token ||
+      JSON.stringify(accepted.restep?.acquired) !== JSON.stringify(receipt) ||
       accepted.standing.turn !== receipt.turn) return null
   return {scope: next.scope, turn: receipt.turn,
     text: (next.restep.isolated ? "PRETEND · synthetic receipt" : "Recorded receipt") +

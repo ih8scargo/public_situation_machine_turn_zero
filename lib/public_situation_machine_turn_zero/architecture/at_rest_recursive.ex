@@ -272,35 +272,112 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   # Two placements of the filed Table. Re-evaluate each pose from the
   # original rim so neither a chart change nor a reverse step adds drift.
-  # The last vertex closes the filed polygon. It is not a fifth corner.
-  defp course(eye, center, opening, monitor) do
+  # Clip in the common native frame. Each receiving edge and S define one
+  # half-space. The depth cut excludes extensions past the source Opening.
+  defp edges([]), do: []
+  defp edges([head | tail] = points), do: Enum.zip(points, tail ++ [head])
+
+  defp cut_face(points, distance) do
     alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
-    delta = V.sub(center, eye)
-    hit = ProjectioningManifold.incidence(monitor, eye, delta)
-    back = ProjectioningManifold.incidence(monitor, center, V.sub(eye, center))
-    [a, b, _, d] = monitor
-    margin = Enum.zip_with(hit.uv, [b, d], fn f, p -> min(f, 1 - f) * V.norm(V.sub(p, a)) end)
-    normal = V.unit(V.cross(V.sub(b, a), V.sub(d, a)))
-    foot = V.add(eye, V.scale(normal, V.dot(V.sub(a, eye), normal)))
+
+    Enum.flat_map(edges(points), fn {a, b} ->
+      u = distance.(a)
+      v = distance.(b)
+      kept = if u >= 0, do: [a], else: []
+
+      if u >= 0 != v >= 0 do
+        kept ++ [V.add(a, V.scale(V.sub(b, a), u / (u - v)))]
+      else
+        kept
+      end
+    end)
+  end
+
+  defp common_patch(eye, opening, faces) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+
+    points =
+      Enum.reduce(faces, opening, fn {_, [first, _, opposite, _] = face}, polygon ->
+        middle = V.scale(V.add(first, opposite), 0.5)
+        depth = List.last(first)
+        forward = cut_face(polygon, fn p -> List.last(p) - depth end)
+
+        Enum.reduce(edges(face), forward, fn {a, b}, prior ->
+          n = V.cross(V.sub(a, eye), V.sub(b, eye))
+          sign = if V.dot(n, V.sub(middle, eye)) > 0, do: 1, else: -1
+          cut_face(prior, fn p -> sign * V.dot(n, V.sub(p, eye)) end)
+        end)
+      end)
+
+    twice = Enum.reduce(edges(points), [0, 0, 0], fn {a, b}, v -> V.add(v, V.cross(a, b)) end)
+    %{vertices: points, area: V.norm(twice) / 2}
+  end
+
+  defp gallery_faces(monitor) do
+    paths = CardThreshold.source()["paths"]
+
+    [[left, low, front], [right, high, back]] =
+      Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+
+    stock = fn z -> [[left, low, z], [right, low, z], [right, high, z], [left, high, z]] end
+    square = CardRelationings.source()["frozen"]["regarding"]["paths"]["square"]
+
+    [
+      square: Enum.take(hd(square), 4),
+      slate: Enum.take(hd(paths["c-slate"]), 4),
+      pane_near: Enum.take(hd(paths["c-pane-near"]), 4),
+      pane_far: Enum.take(hd(paths["c-pane-far"]), 4),
+      stock_near: stock.(front),
+      four: monitor,
+      stock_far: stock.(back)
+    ]
+  end
+
+  defp receiver(eye, center, {name, [a, b, _, d] = corners}) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    hit = ProjectioningManifold.incidence(corners, eye, V.sub(center, eye))
+    reverse = ProjectioningManifold.incidence(corners, center, V.sub(eye, center))
+    margins = Enum.zip_with(hit.uv, [b, d], fn f, p -> min(f, 1 - f) * V.norm(V.sub(p, a)) end)
 
     state =
       cond do
         hit.parameter < 0 -> "behind"
         hit.parameter > 1 -> "beyond"
-        Enum.min(margin) < -1.0e-9 -> "outside"
+        Enum.min(margins) < -1.0e-9 -> "outside"
         true -> "inside"
       end
 
     %{
+      name: name,
+      corners: corners,
+      forward: hit,
+      reverse: reverse,
+      margins: margins,
+      state: state
+    }
+  end
+
+  # The last vertex closes the filed polygon. It is not a fifth corner.
+  defp course(eye, center, opening, faces) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    layers = Enum.map(faces, &receiver(eye, center, &1))
+    four = Enum.find(layers, &(&1.name == :four))
+    [a, b, _, d] = monitor = four.corners
+    delta = V.sub(center, eye)
+    normal = V.unit(V.cross(V.sub(b, a), V.sub(d, a)))
+    foot = V.add(eye, V.scale(normal, V.dot(V.sub(a, eye), normal)))
+
+    %{
+      layers: layers,
       eye: eye,
       center: center,
       foot: foot,
       monitor: monitor,
       distance: V.norm(delta),
-      forward: hit,
-      reverse: back,
-      margins: margin,
-      state: state,
+      forward: four.forward,
+      reverse: four.reverse,
+      margins: four.margins,
+      state: four.state,
       door: ProjectioningManifold.incidence(opening, eye, delta),
       returning: ProjectioningManifold.incidence(opening, center, V.sub(eye, center))
     }
@@ -344,6 +421,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
     monitor = ProjectioningManifold.reliable()["monitor"]["corners"]
 
+    faces = gallery_faces(monitor)
+    faces_b = Enum.map(faces, fn {name, corners} -> {name, Enum.map(corners, &reciprocal/1)} end)
+
     wedges =
       for wedge <- civic["wedgings"] do
         [left, _, right | _] = wedge["opening"]
@@ -352,14 +432,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
         %{
           id: wedge["id"],
+          patch: common_patch(s, Enum.take(wedge["opening"], 4), faces),
           courses: %{
-            a: course(s, center, Enum.take(wedge["opening"], 4), monitor),
+            a: course(s, center, Enum.take(wedge["opening"], 4), faces),
             b:
               course(
                 reciprocal(s),
                 reciprocal(center),
                 Enum.map(Enum.take(wedge["opening"], 4), &reciprocal/1),
-                Enum.map(monitor, &reciprocal/1)
+                faces_b
               )
           },
           floor: wedge["floor"],
