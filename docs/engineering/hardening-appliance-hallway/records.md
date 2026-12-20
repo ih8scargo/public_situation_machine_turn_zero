@@ -889,3 +889,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-123 Receiving Return](gobbs-groundward-standing/ring.md#receiving-return)
 - Gobbs · [CR-123 Interim Engineering Return · Gallery decoder ring and RE-STANDING COB](gobbs-groundward-standing/ring.md#interim-engineering-return)
 - Gobbs · [CR-124 Receiving Return](gobbs-groundward-standing/forward.md#receiving-return)
+- Gobbs · [CR-124 Interim Engineering Return · seven receivers and owner-glass limits](gobbs-groundward-standing/forward.md#interim-engineering-return)
