@@ -563,3 +563,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-121 · Reciprocal Human Regarding](earline-b-snail-xxxvi.md)
 - [EARLINE FROM HERE, FROM HERE · CR-121 · Interim 1 · Wall, Stage and Table controls](earline-b-snail-xxxvi.md#interim-1--from-the-wall-back-to-the-seated-table)
 - [EARLINE FROM HERE · XXXVI · CR-121 interim · mobile Return and two tube crossings](earline-snail-xxxvi.md#interim--regard-over-across-after-rotation)
+- [EARLINE FROM HERE, FROM HERE · CR-121 · Interim 2 · NINTH after rotation and Gallery reach](earline-b-snail-xxxvi.md#interim-2--ninth-after-rotation-and-gallery-reach)
