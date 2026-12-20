@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs · CR-127 · Reciprocal Wall",
+  "entry": {
+    "commit": "8c3efe1e616f0f4423c2404863990e590d2df92b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-flaps.json"
+  },
+  "candidate": "08ccc453a4dcad892a05aa6bb2bcbe835fcdc76a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Receiver and chart restored after changing aspect."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Both chart readings distinguish finite openings from sections. No projection drive inferred."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmation logic unchanged."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "No change to draft or filed opening."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Camera Return left owner snapshots and peer intact."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "No material debit in Gallery. Separate isolated receipt test only."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Independent TURN values 1 and 0 remained unchanged during inspection. Each fresh synthetic detent fixture advanced once."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "No new cross-owner permission. Foreign and stale exchange checks remain outside this focused run."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "323 JavaScript tests, 30 focused native tests, assets build and local Constructioning gate passed. IA-03 passed 5/7 with inherited failures at lines 76 and 107. Full precommit and postflight remain open.",
+      "evidence": {
+        "commit": "e08bfbc26de60c0f36cf598ac8d96206323326e9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/flaps.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Camera-only CR-109 on separate synthetic owners in both orders. NINTH portrait and landscape rotation in session, both signed bearings and reachable Return. Gallery parking and recovery, Groundward FOUR, Gallery SEAM and Bellows reads. Flapping Wall signed margin, chart and return, two-touch paired Bar, paired Seat courses including transitions, wrong winding, corner tie and decline. Five Square OVER Circle trials with signed chart and restored original, seven receiver selector and restored signed readout. Separate synthetic one-click probe on two fresh owners. Four distinct Fold views, exact oblique pixel Return, camera and peer, scroll, Groundward offset, TURN [1,0] and zero material receipts. No device pairing or full exchange claim.",
+      "evidence": {
+        "commit": "e08bfbc26de60c0f36cf598ac8d96206323326e9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/flaps.md"
+      },
+      "served": "08ccc453a4dcad892a05aa6bb2bcbe835fcdc76a",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-21",
+        "AC-46"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
