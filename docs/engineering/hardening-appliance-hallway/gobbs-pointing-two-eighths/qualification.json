@@ -1,0 +1,442 @@
+{
+  "authority": "cb7fa350cbe3bd7f9141dadc618f6a1d7ff331a7",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "focused_exunit": {
+    "tests": 58,
+    "failures": 0
+  },
+  "quarry": {
+    "tests": 1,
+    "failures": 0
+  },
+  "native": {
+    "table": [
+      {
+        "scope": "World",
+        "pivot": [
+          6,
+          3.02,
+          -2
+        ],
+        "axis": [
+          1,
+          0.0,
+          0
+        ],
+        "radius": 1.5000000000000002,
+        "signed_b_pivot": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "signed_b_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "fixed_seam_clearance_lower_bound": 0.04415025175660925
+      },
+      {
+        "scope": "ROOMING/01 PRETEND",
+        "pivot": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "axis": [
+          1,
+          0.0,
+          0
+        ],
+        "radius": 1.5000000000000002,
+        "signed_b_pivot": [
+          6.750766050324938,
+          5.002295146952696,
+          -0.625
+        ],
+        "signed_b_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "fixed_seam_clearance_lower_bound": 0.18983098436702228
+      }
+    ],
+    "coil": {
+      "stations": 17,
+      "station_step": {
+        "up": [
+          0.0,
+          0.125,
+          5.551115123125783E-17
+        ],
+        "degrees": 45
+      },
+      "arrival": null
+    },
+    "appointments": [
+      {
+        "holding": "pointing-A",
+        "originating_turn": 3,
+        "prior_bearing": 49.460593137499636,
+        "prior_pocket": "rooming:pretend/01/pocketing/02",
+        "same_empty_ordinary_occasion": true,
+        "prior_source": {
+          "id": "fixture-pointing-A",
+          "revision": "fixture-revision"
+        },
+        "prior_term": "fbdf0d2e434851c2298af78116bd11e9dd4608734bdc55e05de6f14fbe4c3128",
+        "prior_road": "bddd8da0c64b63e7131fa8b2190e6c586609ef6bc049b03f59c3cf4096845c11",
+        "appointments": [
+          {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "destination": "rooming:pretend/01/pocketing/01",
+            "elected": {
+              "term": "458b76f664a28348468f267c901ea4bd758b0410eee8d3f91f99ad4238dfbce2",
+              "terminal": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "turn": 4,
+              "bearing_degrees": 49.90265610871801,
+              "road": "38a068ff6e58acc1d9eceeaa1d8866de544298f5c736c8f98e3a5b440dd89d40",
+              "from_next": 4,
+              "file_reader_present": false,
+              "retained_head": true
+            },
+            "old_region_ready": false,
+            "prepared_bearing_degrees": 49.90265610871801,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "monitor_through": false,
+            "preview_turn": 3,
+            "exact_cancel": true
+          },
+          {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "destination": "rooming:pretend/01/pocketing/02",
+            "elected": {
+              "term": "458b76f664a28348468f267c901ea4bd758b0410eee8d3f91f99ad4238dfbce2",
+              "terminal": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "turn": 4,
+              "bearing_degrees": 50.304485530407014,
+              "road": "5c7a8f9d19effd077de4175260396c31d57a238645abd1d22b061e260893329a",
+              "from_next": 4,
+              "file_reader_present": true,
+              "retained_head": true
+            },
+            "old_region_ready": true,
+            "prepared_bearing_degrees": 50.304485530407014,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "monitor_through": false,
+            "preview_turn": 3,
+            "exact_cancel": true
+          }
+        ]
+      },
+      {
+        "holding": "pointing-B",
+        "originating_turn": 3,
+        "prior_bearing": 48.210593137499636,
+        "prior_pocket": "rooming:pretend/01/pocketing/02",
+        "same_empty_ordinary_occasion": true,
+        "prior_source": {
+          "id": "fixture-pointing-B",
+          "revision": "fixture-revision"
+        },
+        "prior_term": "26af525c44ca3973e5cfd5732604ce4a9afe21bb868afc02807770af33a5e7ba",
+        "prior_road": "ab33f24e2063c28545e4103b0bb637913423e54f8c40698e05b48d86f9ceb39d",
+        "appointments": [
+          {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "destination": "rooming:pretend/01/pocketing/01",
+            "elected": {
+              "term": "26eb0d19a43d0cf7396f198a6a1da8a98caf9e4cda0f194a99b127560b925383",
+              "terminal": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "turn": 4,
+              "bearing_degrees": 49.90265610871801,
+              "road": "c432cda1914e7d57460b242039361ec27480316caa84942f2113c246918106af",
+              "from_next": 4,
+              "file_reader_present": false,
+              "retained_head": true
+            },
+            "old_region_ready": false,
+            "prepared_bearing_degrees": 49.90265610871801,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "monitor_through": false,
+            "preview_turn": 3,
+            "exact_cancel": true
+          },
+          {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "destination": "rooming:pretend/01/pocketing/02",
+            "elected": {
+              "term": "26eb0d19a43d0cf7396f198a6a1da8a98caf9e4cda0f194a99b127560b925383",
+              "terminal": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "turn": 4,
+              "bearing_degrees": 50.304485530407014,
+              "road": "1a435b20644fad887ea8c9b1ecff239db220d6052937c7fe8e5f3bd3db8e5905",
+              "from_next": 4,
+              "file_reader_present": true,
+              "retained_head": true
+            },
+            "old_region_ready": true,
+            "prepared_bearing_degrees": 50.304485530407014,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "monitor_through": false,
+            "preview_turn": 3,
+            "exact_cancel": true
+          }
+        ]
+      }
+    ],
+    "account_degrees": [
+      180,
+      45,
+      45,
+      90
+    ],
+    "prepared_sacral_eye_comparisons": {
+      "A": {
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "pivot": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "comparisons": [
+          {
+            "degrees": 45,
+            "eye": [
+              2.8762563132923544,
+              1.63,
+              -3.0512563132923542
+            ]
+          },
+          {
+            "degrees": 90,
+            "eye": [
+              2.825,
+              1.63,
+              -3.175
+            ]
+          },
+          {
+            "degrees": 180,
+            "eye": [
+              3.0,
+              1.63,
+              -3.3499999999999996
+            ]
+          }
+        ]
+      },
+      "B": {
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "pivot": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "comparisons": [
+          {
+            "degrees": 45,
+            "eye": [
+              5.876256313292354,
+              1.9687436867076455,
+              -1.23
+            ]
+          },
+          {
+            "degrees": 90,
+            "eye": [
+              5.825,
+              1.8449999999999998,
+              -1.23
+            ]
+          },
+          {
+            "degrees": 180,
+            "eye": [
+              6.0,
+              1.67,
+              -1.23
+            ]
+          }
+        ]
+      }
+    },
+    "prepared_downward_regarding": {
+      "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+      "from": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "toward": [
+        3,
+        0,
+        -3
+      ],
+      "directionB": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "residual": 2.220446049250313E-16,
+      "away": [
+        3,
+        1.63,
+        -3
+      ],
+      "fromB": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ],
+      "towardB": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ]
+    },
+    "signed_coil": {
+      "A": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "rise": [
+          0.0,
+          0.125,
+          5.551115123125783E-17
+        ],
+        "intervals": 16,
+        "rail_receiving": null
+      },
+      "B": {
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "rise": [
+          0.0,
+          0.0,
+          -0.125
+        ],
+        "intervals": 16,
+        "rail_receiving": null
+      }
+    },
+    "positions": {
+      "structural_up": {
+        "up_by": 1.0,
+        "out_by": 0.0
+      },
+      "finished_up": {
+        "up_by": 0.98,
+        "out_by": 0.0
+      },
+      "crossing_to_cob": {
+        "up_by": 3.7682219008410574E-15,
+        "out_by": 3.535533905932735
+      },
+      "five_pointing": {
+        "up_by": 0.0,
+        "out_by": 0.5000000000000001
+      }
+    },
+    "quarter_order": {
+      "world_delta": [
+        0.0,
+        -0.3799999999999999,
+        -1.62
+      ],
+      "reciprocal_delta": [
+        0.0,
+        -1.62,
+        0.3799999999999999
+      ],
+      "separation": 2.3532105728132366
+    }
+  },
+  "ordinary_turn_zero_cards": {
+    "build": "dc1ec91d126fb843ec49fa286e33270bdf2318bf",
+    "faces": 20,
+    "order": "A ZERO → NINTH, B NINTH → ZERO",
+    "reciprocalIdentities": true,
+    "unchangedStanding": true,
+    "exactReturn": true,
+    "pageErrors": []
+  },
+  "independent": {
+    "bill": "7878639740",
+    "earline": "7878724163",
+    "one_four": "7878679899"
+  }
+}
