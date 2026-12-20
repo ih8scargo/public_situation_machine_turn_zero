@@ -2383,6 +2383,21 @@ class Aperture {
     }
     this.furnishingRequest = null
     if (this.furnishing) this.closeFurnishing(false, true)
+    if (action.startsWith("atlas-")) {
+      const arch=this.architecture
+      if (arch.section!=="diorama" || !arch.source.atlas) return
+      if (!arch.focus && action!=="atlas-focus") return
+      if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
+      if (action==="atlas-return") arch.side=arch.atlasPrior.side
+      arch.control(action,value)
+      if (arch.focus) this.viewFrom(...arch.view())
+      else {
+        this.model.view=arch.atlasPrior.view
+        arch.atlasPrior=null
+      }
+      this.renderArchitecture()
+      return
+    }
     if (action === "wall-read" || action === "wall-clear") {
       const arch = this.architecture
       if (arch.section !== "diorama" || !arch.seatReading || !arch.seat) return
@@ -3067,6 +3082,23 @@ class Aperture {
     if (reading.mode === "framing") {
       panel.querySelector('[data-architecture-tools="framing"] > [data-architecture="side"]')
         .setAttribute("aria-pressed", String(reading.side === "B"))
+      const atlas = reading.atlas
+      this.element("atlas-detail").hidden = !atlas
+      for (const button of panel.querySelectorAll('[data-architecture="atlas-focus"],[data-architecture="atlas-view"]'))
+        button.setAttribute("aria-pressed",String(button.dataset.value===(button.dataset.architecture==="atlas-focus"?atlas?.focus:atlas?.aspect)))
+      if (atlas) {
+        const set = (name,value)=>{
+          const el=this.element("atlas-"+name)
+          if(el.textContent!==value) el.textContent=value
+        }
+        set("title",atlas.title+" · Chart "+atlas.chart)
+        set("note",atlas.note)
+        set("sources",atlas.bindings.map(b=>b.id+" ["+b.point.map(n=>n.toFixed(3)).join(", ")+"] · "+b.source).join("\n"))
+        for (const b of panel.querySelectorAll('[data-architecture="atlas-step"]')) {
+          b.hidden=atlas.index===null
+          b.disabled=atlas.focus==="cards" && (b.dataset.value==="1"?atlas.index===9:atlas.index===0)
+        }
+      }
       const room = this.element("room-reference")
       this.element("wall-panel").hidden = !reading.seat?.wall
       const trial = this.architecture.wallTrial

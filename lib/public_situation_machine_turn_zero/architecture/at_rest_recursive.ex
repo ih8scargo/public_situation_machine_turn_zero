@@ -13,6 +13,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     FurnishingSurface,
     AtRestTableGauge,
     CardRelationings,
+    CardMotor,
+    ConjointRegard,
+    HelicalNext,
     CardThreshold,
     ClaspedPassage,
     Computatorium,
@@ -37,6 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
     %{
       source: @revision,
+      atlas: atlas(sources),
       volumes: Map.take(world, ~w(six eight)),
       four: reference["here"],
       transverse: reference["seam"],
@@ -59,6 +63,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       draft_occasion: FurnishingSurface.ordinary_occasion(cards),
       seat_back: AtRestSeatBack.read(cards, sources),
       infrastructure: infrastructure(cards, sources, world, instrument, material, course)
+    }
+  end
+
+  # The original Appliance scene remains the geometric authority. The atlas
+  # indexes that scene and adds signed, read-only connections from the Card
+  # and optical readers. No second owner is constructed from a chart.
+  def atlas(sources) do
+    medium = TraversalingPurchase.medium()
+    [sail] = medium["machinePiece"]["fittings"]["sail"]
+    screen = ProjectioningManifold.reliable()["monitor"]
+    helix = HelicalNext.reference()
+
+    bearings =
+      for d <- ConjointRegard.doors() do
+        request = %{"door" => d.id, "index" => d.index, "source" => d.source, "extent" => ""}
+        # Prepared geometry only. The acquired comparison stays in NINTH.
+        camera = ConjointRegard.attach(%{chart: "A"}, request, %{}, helix).conjoint.camera
+
+        Map.merge(
+          d,
+          Map.take(camera, [:yaw, :from, :first, :threshold, :face, :opening, :prepared])
+        )
+      end
+
+    cards =
+      for n <- 0..9 do
+        Map.new(~w(A B), fn side ->
+          face = CardMotor.face(n, side)
+          path = hd(face[if(side == "A", do: "paths", else: "across")])
+
+          {side,
+           %{
+             id: face["id"],
+             title: face["title"],
+             path: path,
+             world: Enum.map(path, &CardRelationings.native_point(&1, side))
+           }}
+        end)
+      end
+
+    %{
+      screen: screen["corners"],
+      center: screen["center"],
+      seat: medium["seat"],
+      cup: medium["soundCup"],
+      sacral: medium["sacral"],
+      cloth: Enum.take(sail, 4),
+      bearings: bearings,
+      cards: cards,
+      pivot: FurnishingSurface.geometry(0).pivot_lower,
+      hinge: sources["working-seam"].origin,
+      public_sources:
+        Map.new(sources, fn {id, t} ->
+          {id, %{source: t.source, a: t.origin, b: reciprocal(t.origin)}}
+        end)
     }
   end
 

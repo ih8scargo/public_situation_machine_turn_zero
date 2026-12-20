@@ -17,6 +17,10 @@ export class RecursiveRegarding {
     this.source = source
     this.group = new THREE.Group()
     this.section = "diorama"
+    this.focus = null
+    this.aspect = "oblique"
+    this.door = 0
+    this.card = 9
     this.corner = null
     this.seat = false
     this.seatReading = null
@@ -48,6 +52,18 @@ export class RecursiveRegarding {
   }
 
   control(action, value) {
+    if (action === "atlas-focus") this.focus = value
+    if (action === "atlas-view") this.aspect = value
+    if (action === "atlas-step") {
+      if (this.focus==="doors") this.door=(this.door+Number(value)+8)%8
+      if (this.focus==="cards") this.card=Math.min(9,Math.max(0,this.card+Number(value)))
+    }
+    if (["atlas-return","framing-panel","framing-seat","framing-corner"].includes(action)) {
+      this.focus=null
+      this.aspect="oblique"
+      this.door=0
+      this.card=9
+    }
     if (action === "framing-panel") this.section = value
     if (action === "framing-corner") this.corner = Number(value)
     if (action === "framing-seat") {
@@ -125,7 +141,124 @@ export class RecursiveRegarding {
     return true
   }
 
+  // Draw into the existing Three scene. Native A is the common render space.
+  // The opposite chart only changes the signed readback and Card traversal.
+  atlasRead() {
+    if (!this.focus || this.section!=="diorama") return null
+    const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
+    const d = a.bearings[this.door], face = a.cards[this.card][this.side]
+    const joints = {
+      house:["Whole assembly",["here","table","seat","ninth-perch","bodily-cob","tunneling-reference"],
+        "Aqua marks registered geometry. Gold marks the selected course. Coral marks a miss or unresolved connection."],
+      body:["Groundward → Seat → Table",["groundward-cylinder","seat-axle","seat","seated-human","seat-back","table"],
+        "Axle "+rig.axle.width.toFixed(3)+" · bore "+rig.axle.bore.toFixed(3)+". Clearance leaves the keyed coupling and load unproved."],
+      optics:["Eye → Crossing → FOUR",["regarding-eye","projectioning-light","projectioning-crossing","working-seam","transverse-bar"],
+        "Reliable center ["+a.center.join(", ")+"] · guide / working seam ΔY "+(a.screen[0][1]-a.hinge[1]).toFixed(3)+". Independent Light "+(rig.fixed_optics.light.hit?.inside?"inside":"misses")+". Use Seat-back for a new ray."],
+      cloth:["Table → Cloth → receiver",["table","pointingable","waistband","prepared-pinning","left-xt-hip","right-yt-hip"],
+        "Four prepared purchases · provisional Cups. The Seat–Cup line meets the Wall behind departure. Actual Cup, loaded XT and peer acceptance remain open."],
+      course:["Gallery → Tunnel → Gauge",["gallery-floor","tunneling-reference","letter-cage","rail","doll-source","gauge"],
+        "Local history "+(chronology.length?"· TURN "+chronology.at(-1).turn:"· no filed TURN")+". Gauge has no same-occurrence A04 contact. Coiling retains the separate body-study frame."],
+      doors:[d.id+" · "+d.yaw.toFixed(3)+"°",[d.id,"regarding-eye","ninth-perch"],
+        "Opening "+(d.opening.inside?"inside":"miss")+" · Cloth "+(d.prepared.inside?"inside":d.prepared.parameter<0?"behind":"outside")+" · t "+d.prepared.parameter.toFixed(4)+". Bearing changes only the comparison."],
+      cards:["Card "+this.card+" · "+face.title,["ninth-perch","table","seat"],
+        face.id+" · "+this.side+" ["+face.path[0].map(n=>n.toFixed(2)).join(", ")+"] · Next follows Card order. NINE needs the signed SEAM assignment."]
+    }
+    const [title,ids,note] = joints[this.focus]
+    const bindings = ids.map(id=>{
+      const ref = a.public_sources[id]
+      return {id,source:ref.source,point:ref[this.side.toLowerCase()]}
+    })
+    const index = this.focus==="doors"?this.door:this.focus==="cards"?this.card:null
+    return {title,bindings,note,index,focus:this.focus,aspect:this.aspect,chart:this.side,
+      face:this.focus==="cards"?face.id:null,door:this.focus==="doors"?d.id:null,
+      receiver:seat.pocket,turn:chronology.at(-1)?.turn??null}
+  }
+
+  drawAtlas() {
+    const {atlas:a,on_on:on,seat_back:seat,gauge,chronology,coiling} = this.source
+    const all = this.focus==="house"
+    const group = new THREE.Group()
+    group.name = "registered-atlas"
+    this.group.add(group)
+    const line = (path,ink=color.active,options={})=>group.add(stroke(path,ink,options))
+    const mark = (p,ink=color.active)=>group.add(marker(p,ink,.066))
+    const panel = (points,ink=color.six)=>{
+      line(points,ink,outlined)
+      const geo = new THREE.BufferGeometry().setFromPoints(points.map(vector))
+      geo.setIndex([0,1,2,0,2,3])
+      group.add(new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:ink,side:THREE.DoubleSide,
+        transparent:true,opacity:.15,depthWrite:false})))
+    }
+    if (all || this.focus==="body") {
+      for(const p of [seat.groundward,a.seat,a.sacral,seat.table]) mark(p)
+      line([seat.groundward,a.seat,a.sacral,seat.table],color.active,comparison)
+      mark(this.source.infrastructure.axle.origin,color.blocked)
+      for(const r of seat.receivers) line(r.corners,color.six,outlined)
+    }
+    if (all || this.focus==="optics") {
+      panel(a.screen)
+      panel(on.crossing.corners,color.four)
+      line(a.pivot,color.outer,outlined)
+      line([a.hinge,a.screen[0]],color.blocked,comparison)
+      line(on.bar.endpoints)
+      mark(a.center)
+      for(const ray of [on.eye,on.light]) {
+        const end=ray.hit?.point ?? vector(ray.origin).add(vector(ray.direction)).toArray()
+        const ink=ray.hit?.inside && ray.hit.parameter>0 ? color.active : color.blocked
+        line([ray.origin,end],ink,comparison)
+        mark(end,ink)
+      }
+    }
+    if (all || this.focus==="cloth") {
+      panel(a.cloth,color.four)
+      a.cloth.forEach(p=>mark(p))
+      line([a.seat,a.cup],color.blocked,comparison)
+      mark(a.cup,color.blocked)
+      mark(a.sacral,color.six)
+      for (const r of seat.receivers) line(r.corners,color.six,outlined)
+      if(this.seatReading?.wall.cob) {
+        const c=this.seatReading.wall.cob
+        line(c.reference,color.active,outlined)
+        line(c.yt_toward_yt)
+        mark(c.pin)
+      }
+    }
+    if (all || this.focus==="course") {
+      for(const f of coiling.footings) line(f.aperture,color.six,outlined)
+      line(gauge.section,color.active)
+      for(const row of chronology) mark(row.point)
+      if(chronology.length>1) line(chronology.map(row=>row.point),color.active,comparison)
+    }
+    if (all || this.focus==="doors") {
+      for(const d of a.bearings) line(d.face,color.outer,outlined)
+      if (!all) {
+        const d=a.bearings[this.door]
+        panel(d.face)
+        line([d.from,d.first,d.threshold,d.opening.point])
+        mark(d.opening.point)
+        panel(a.cloth,color.outer)
+        mark(d.prepared.point,color.blocked)
+        line([d.from,d.prepared.point],color.blocked,comparison)
+      }
+    }
+    if (this.focus==="cards") {
+      const path=a.cards[this.card][this.side].world
+      line(path)
+      mark(path[0],color.six)
+      mark(path.at(-1))
+    }
+    this.atlasBounds = new THREE.Box3().setFromObject(group)
+  }
+
   view() {
+    if (this.section==="diorama" && this.focus) {
+      const sphere = this.atlasBounds.getBoundingSphere(new THREE.Sphere())
+      const pivot = sphere.center
+      const sign = this.side==="A"?1:-1
+      const axis = {oblique:[.82*sign,.65,sign],front:[0,0,sign],plan:[0,1,.001*sign]}[this.aspect]
+      const eye = pivot.clone().addScaledVector(vector(axis).normalize(),Math.max(3,sphere.radius*2.92))
+      return [eye.toArray(),pivot.toArray()]
+    }
     if (this.section === "on-on") return this.side === "A" ? [[7,4.8,4], [3,2,-1.05]] : [[-1,4.8,4],[3,2,-1.05]]
     if (this.section === "coiling") return this.nativeCoil ? [[3,1.4,3.8], [0,-1.3,0]] : [[6.9,4.7,5.2], [3,2,0.45]]
     if (this.section === "successor") return this.side === "A" ? [[10,8,9], [3.5,4.2,-2]] : [[3.7,0,3],[3,6,-2]]
@@ -154,6 +287,7 @@ export class RecursiveRegarding {
     this.group.add(...this.cornerObjects)
     if (this.corner !== null)
       for (const entry of this.source.chronology) this.group.add(marker(entry.point, color.active, .04))
+    if (this.focus) this.drawAtlas()
     if (this.seat) {
       const seat = this.seatReading ?? this.source.seat_back
       const trial = this.wallTrial
@@ -461,6 +595,7 @@ export class RecursiveRegarding {
       corner: corner && {location: corner.location, office: corner.office, point: corner[this.side.toLowerCase()]},
       chronology: ordered.map(entry => ({...entry, regard_point: entry[pointKey]})),
       chronologyOrder: this.reverseCourse ? "reverse" : "forward",
+      atlas: this.atlasRead(),
       infrastructure: this.source.infrastructure,
       seat: this.seat ? seat : null, purchasing, table, gauge,
       seventh: this.source.seventh[this.side],

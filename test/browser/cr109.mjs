@@ -117,6 +117,36 @@ try {
     const read = () => aperture.evaluate(el=>JSON.parse(el.dataset.architectureReading))
     await press("open","framing")
     await press("framing-panel","diorama")
+    if (!recall) {
+      const atlas = async () => (await read()).atlas
+      await press("atlas-focus","house")
+      assert.equal((await atlas()).focus,"house")
+      for (const aspect of ["plan","front","oblique"]) {
+        await press("atlas-view",aspect)
+        assert.equal((await atlas()).aspect,aspect)
+      }
+      for (const name of ["body","optics","cloth","course"]) {
+        await press("atlas-focus",name)
+        assert.ok((await atlas()).bindings.every(b=>b.source && b.point.length===3))
+      }
+      await press("atlas-focus","doors")
+      await press("atlas-step","-1")
+      assert.equal((await atlas()).door,"ROOMING/08")
+      await press("atlas-step","1")
+      assert.equal((await atlas()).door,"ROOMING/01")
+      await press("atlas-focus","cards")
+      assert.equal((await atlas()).index,9)
+      assert.ok(await panel.locator('[data-architecture="atlas-step"][data-value="1"]').isDisabled())
+      await press("atlas-step","-1")
+      const first = await atlas()
+      assert.equal(first.index,8)
+      await press("side")
+      assert.notEqual((await atlas()).face,first.face)
+      await press("atlas-return")
+      assert.equal((await read()).side,first.chart)
+      assert.equal(await atlas(),null)
+      assert.deepEqual(await other.snapshot(),untouched)
+    }
     await press("framing-seat")
     const initial = (await read()).seat
     assert.equal(initial.reference,null)
