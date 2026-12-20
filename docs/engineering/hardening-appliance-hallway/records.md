@@ -820,3 +820,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · SEVENTH, Groundward purchases and elected Receiver](bill-xxii-janusite-atlas/seventh-xxv.md)
 
 [XXV · Observationing Annex, independent origins and paired Sail Cloth](bill-xxii-janusite-atlas/annex-xxv.md)
+
+[XXV · Two Tuple Ships, room calibration and RE-Membering](bill-xxii-janusite-atlas/remembering-xxv.md)
