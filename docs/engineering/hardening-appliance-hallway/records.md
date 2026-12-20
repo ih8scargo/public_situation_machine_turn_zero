@@ -852,3 +852,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Final Engineering Return · TWO-finger Fashioning FOR PRETENDING](gobbs-groundward-standing/paired-bar.md#final-engineering-return) · [Hallway](returns/gobbs-paired-bar.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-paired-bar/return.json) · connected passed, two baseline IA-03 failures, release held.
 - Gobbs · [Receiving Return · XXV B-owned Hailing and furnished extent](gobbs-groundward-standing/b-side-inspection.md)
 - Gobbs · [Interim Engineering Return · prepared Screen and elected interval](gobbs-groundward-standing/b-side-inspection.md#interim-engineering-return)
+- Gobbs · [Final Engineering Return · B prepared Screen, J06 and exact Return](gobbs-groundward-standing/b-side-inspection.md#final-engineering-return)
