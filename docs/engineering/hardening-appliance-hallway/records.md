@@ -870,3 +870,9 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 [XXVI · CR-125 Receiving Return](bill-xxii-janusite-atlas/slide-xxvi-receiving.md)
 
 [XXVI · CR-125 Square OVER Circle · Signed Return](bill-xxii-janusite-atlas/slide-xxvi.md) · [Continuous plate](bill-xxii-janusite-atlas/slide-xxvi.svg)
+
+## Bill Green XXV · CR-125 · Closure TOWARD HERE · 20 December 2026
+
+[The same dot can return through a different Seat interval](bill-xxii-janusite-atlas/closure-xxv.md) · [Signed tables](bill-xxii-janusite-atlas/closure-xxv.json) · [Replay](bill-xxii-janusite-atlas/closure-xxv.py)
+
+Keep placed sample 96 at the returning Chair. Of 49 pairs, 37 change Seat intersection. World SIX translation bound, reciprocal glass and receipt controls. XXVI retains the Flag. AT REST YELLOW.
