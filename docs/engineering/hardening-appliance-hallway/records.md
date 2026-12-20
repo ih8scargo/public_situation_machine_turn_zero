@@ -547,3 +547,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline B SIDE · XXV FROM HERE current Sounding](earline-b-side-xxv.md)
 - [Earline A SIDE · Leading and trailing Toes · XXV](earline-toes-xxv.md)
 - [Earline B SIDE · Wall, Motor Cards and reciprocal calibration · XXV](earline-wall-b-xxv.md)
+- [Earline A SIDE · SEVENTH seam and elected Receiver](earline-seam-xxv.md)

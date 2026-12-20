@@ -1,0 +1,5 @@
+# Earline A SIDE · SEVENTH seam and elected Receiver
+
+## Receiving Return
+
+Human delivery of [ZEROETH and FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e1be8500c76b8f4cd30074b248595a332d55b69d/docs/correspondencing/conjoint-addendum-xxv-seventh-seam-four-point-receiver-sail-cloth-2026-12-20.md) appoints A SIDE FROM HERE FOR HERE. B SIDE held. Recovered [B SIDE Wall Sounding](earline-wall-b-xxv.md) at 3543b063859e2a5addb82a423135f902815f78c5 through d09da727, development 4d312b22, CR-002 and Current Standing at aafb22f1 and issues 35–37. Bill's Wall ed645a4e and subsequent receipt are distinct. Gobbs Wall 158299f8 and paired follow-up 5cb6765d designate a4e3de4949b311f24e4541232dbca8bfd24ec422 for inspection. [Entry](../../architecture/constitutional-invariants/rounds/earline-seam-xxv/entry.json) passed preflight. Preserve signed and adverse controls, both IA-03 objections and material holds. No integration inferred. Receiver election and finite framing remain open. AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
