@@ -1,0 +1,789 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-near/entry.json",
+    "commit": "c184489f8bb3d3e0ad660fbe9ce0eae445e2ec8c"
+  },
+  "candidate": "c753f62d343cbf229933099e0c822cb39d632909",
+  "executable": {
+    "commit": "a2006bb575f2b500abe1bc83b9865e386a3af422",
+    "profile": "Python source and SVG inspection of 4574b666 with f9f1c914 and 0fc288dd controls."
+  },
+  "register": {
+    "commit": "c753f62d343cbf229933099e0c822cb39d632909",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-near/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/near-xxvi.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/near-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/near-xxvi.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/near-xxvi.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.html",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/ring-xxvi.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning · Surveyed boundaries only. No new election, material receipt or change in ownership."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND · Prepared span and owner views kept distinct from FOUR and independent signed supports. No Road arrival or custody transfer."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye · Same source frame for the finite comparison. No fitted relocation, widened opening or changed bearing."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE · Offline Atlas and corrected labels only. No change to native state, operation order, custody or acceptance."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Eight source records, finite dual courses, both owner transforms, Bar refusals, Seat stock, deterministic regeneration, 192 drawings and three Chromium layouts.",
+      "evidence": {
+        "commit": "c753f62d343cbf229933099e0c822cb39d632909",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/near-xxvi.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No native operation or Human Furnishing."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No deployment or hosted operation."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Side readings retained without independent candidate qualification."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Local range only, no independent archive qualification."
+    }
+  }
+}
