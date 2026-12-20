@@ -894,3 +894,4 @@ Four contact transitions, two underside limits and the 36/132 wrong-winding cont
 [What locks on the way back to the Chair?](bill-xxii-janusite-atlas/lock-xxv.md) · [Plate](bill-xxii-janusite-atlas/lock-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/lock-xxv.json) · [Replay](bill-xxii-janusite-atlas/lock-xxv.py)
 
 Equal and opposed stations, a false Gauge coincidence and chart B ONE-Z pitch. Source comparisons only. AT REST YELLOW.
+- [CR-127 · XXVI · What meets at H?](bill-xxii-janusite-atlas/lock-xxvi.md)

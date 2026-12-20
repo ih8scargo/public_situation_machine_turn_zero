@@ -2,6 +2,10 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-127 · [What meets at H?](lock-xxvi.md)
+
+Full Gauge endpoint, signed Window and A04 plan.
+
 ## CR-126 · One plan, two heights
 
 [Dimensioned plate](pairs-xxvi.svg) · [Offline inspector](pairs-xxvi.html) · [Signed Return](pairs-xxvi.md) · [XXV Closure](twelve-xxv.md)

@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 2040" width="960" height="3060">
+<title>CR-127 · Shared endpoint and ordered windows</title>
+<rect width="640" height="2040" fill="#fcfaf4"/>
+<text x="26" y="43" font-family="DejaVu Sans" font-size="19" fill="#007460" font-weight="700" text-anchor="start">BILL XXVI    /    XXXVI    /    CR–127</text>
+<text x="26" y="103" font-family="DejaVu Sans" font-size="42" fill="#132f47" font-weight="700" text-anchor="start">What meets at H?</text>
+<text x="26" y="146" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">Two synthetic Files share a Road and a point.</text>
+<text x="26" y="176" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">Their material and revision records differ.</text>
+<polyline points="26.000,217.000 614.000,217.000" fill="none" stroke="#c6d7d9" stroke-width="2" stroke-dasharray="none"/>
+<text x="26" y="257" font-family="DejaVu Sans" font-size="26" fill="#132f47" font-weight="700" text-anchor="start">01    Gauge and held end    /    X, Z</text>
+<polyline points="80.000,503.000 127.278,450.518 180.825,399.519 236.534,353.914 290.084,317.298 337.331,292.456" fill="none" stroke="#3258b0" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="80.0" cy="503.0" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="127.27838261666159" cy="450.5176947814581" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="180.82488649722148" cy="399.5192060508783" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="236.53425802942127" cy="353.9140627866881" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="290.08352766979397" cy="317.2977374950634" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="337.3312155619573" cy="292.4562781765803" r="6" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<polyline points="80.000,497.414 127.278,475.904 180.825,441.666 236.534,397.324 290.084,346.253 337.331,292.456" fill="none" stroke="#526b76" stroke-width="1.6" stroke-dasharray="6 5"/>
+<polyline points="80.000,385.253 127.278,332.541 180.825,294.656 236.534,274.503 290.084,273.791 337.331,292.456" fill="none" stroke="#526b76" stroke-width="1.6" stroke-dasharray="6 5"/>
+<polyline points="319.342,301.914 337.331,292.456" fill="none" stroke="#007460" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="319.34212120743763" cy="301.91442047984157" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="322.9399400783416" cy="300.0227920191893" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="326.5377589492456" cy="298.1311635585371" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="330.1355778201494" cy="296.2395350978848" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="333.7333966910534" cy="294.34790663723254" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="337.3312155619573" cy="292.4562781765803" r="4" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="337.3312155619573" cy="292.4562781765803" r="7" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="30" y="305" font-family="DejaVu Sans" font-size="19" fill="#b44425" font-weight="700" text-anchor="start">H   full q</text>
+<polyline points="130.000,296.000 337.331,292.456" fill="none" stroke="#b44425" stroke-width="1" stroke-dasharray="none"/>
+<text x="34" y="476" font-family="DejaVu Sans" font-size="17" fill="#3258b0" font-weight="700" text-anchor="start">FROM</text>
+<text x="352" y="405" font-family="DejaVu Sans" font-size="18" fill="#3258b0" font-weight="400" text-anchor="start">Road in blue</text>
+<text x="352" y="434" font-family="DejaVu Sans" font-size="18" fill="#526b76" font-weight="400" text-anchor="start">TOWARD held at H</text>
+<text x="26" y="535" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">Dashed   ±45° turns about H. Green   last</text>
+<text x="26" y="564" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">0.273512 EX-TENTS of the original Road.</text>
+<polyline points="26.000,606.000 614.000,606.000" fill="none" stroke="#c6d7d9" stroke-width="2" stroke-dasharray="none"/>
+<text x="26" y="646" font-family="DejaVu Sans" font-size="26" fill="#132f47" font-weight="700" text-anchor="start">02    Ordered cuts    /    fixed I → H</text>
+<polyline points="61.000,737.000 571.000,737.000" fill="none" stroke="#526b76" stroke-width="1.4" stroke-dasharray="none"/>
+<polyline points="351.245,737.000 310.784,737.000" fill="none" stroke="#b44425" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="351.2448451898125" cy="737" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310.7844663192928" cy="737" r="7" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="15" y="743" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">−3</text>
+<text x="61" y="726" font-family="DejaVu Sans" font-size="18" fill="#b44425" font-weight="700" text-anchor="start">−0.224630</text>
+<polyline points="61.000,815.000 571.000,815.000" fill="none" stroke="#526b76" stroke-width="1.4" stroke-dasharray="none"/>
+<polyline points="351.245,815.000 396.475,815.000" fill="none" stroke="#007460" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="351.2448451898125" cy="815" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="396.4753839157734" cy="815" r="7" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="15" y="821" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">−2</text>
+<text x="61" y="804" font-family="DejaVu Sans" font-size="18" fill="#007460" font-weight="700" text-anchor="start">+0.251113</text>
+<polyline points="61.000,893.000 571.000,893.000" fill="none" stroke="#526b76" stroke-width="1.4" stroke-dasharray="none"/>
+<polyline points="351.245,893.000 483.424,893.000" fill="none" stroke="#007460" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="351.2448451898125" cy="893" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="483.4241522804182" cy="893" r="7" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="15" y="899" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">−1</text>
+<text x="61" y="882" font-family="DejaVu Sans" font-size="18" fill="#007460" font-weight="700" text-anchor="start">+0.733839</text>
+<polyline points="61.000,971.000 571.000,971.000" fill="none" stroke="#526b76" stroke-width="1.4" stroke-dasharray="none"/>
+<polyline points="351.245,971.000 571.000,971.000" fill="none" stroke="#b44425" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="351.2448451898125" cy="971" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="571.0000000000001" cy="971" r="7" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="15" y="977" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">0</text>
+<text x="61" y="960" font-family="DejaVu Sans" font-size="18" fill="#b44425" font-weight="700" text-anchor="start">+1.220046</text>
+<text x="61" y="690" font-family="DejaVu Sans" font-size="19" fill="#132f47" font-weight="700" text-anchor="start">I</text>
+<text x="351.2448451898125" y="690" font-family="DejaVu Sans" font-size="19" fill="#3258b0" font-weight="700" text-anchor="middle">upper</text>
+<text x="567" y="690" font-family="DejaVu Sans" font-size="19" fill="#132f47" font-weight="700" text-anchor="start">H</text>
+<text x="26" y="1019" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">Signed length from upper cut to receiver.</text>
+<text x="26" y="1050" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">−3 reverses order. Zero ends on the face.</text>
+<text x="26" y="1081" font-family="DejaVu Sans" font-size="20" fill="#b44425" font-weight="400" text-anchor="start">Lower Wall misses. Pivot refused in fixture.</text>
+<polyline points="26.000,1126.000 614.000,1126.000" fill="none" stroke="#c6d7d9" stroke-width="2" stroke-dasharray="none"/>
+<text x="26" y="1166" font-family="DejaVu Sans" font-size="26" fill="#132f47" font-weight="700" text-anchor="start">03    Ordered edges    /    stations L, R</text>
+<circle cx="60" cy="1468" r="8" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1468" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1443" r="8" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1443" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1418" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1418" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1393" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1393" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1368" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1368" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1343" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1343" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1318" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1318" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1293" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1293" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1268" r="8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1268" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1243" r="8" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1243" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="60" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="85" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="110" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="135" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="160" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="185" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="210" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="235" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="260" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="285" cy="1218" r="3" fill="#526b76" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="310" cy="1218" r="8" fill="#b44425" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="29" y="1205" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="700" text-anchor="start">L</text>
+<text x="20" y="1225" font-family="DejaVu Sans" font-size="16" fill="#132f47" font-weight="400" text-anchor="start">+5</text>
+<text x="20" y="1474" font-family="DejaVu Sans" font-size="16" fill="#132f47" font-weight="400" text-anchor="start">−5</text>
+<text x="60" y="1500" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="400" text-anchor="middle">−5</text>
+<text x="185" y="1500" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="400" text-anchor="middle">0</text>
+<text x="310" y="1500" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="400" text-anchor="middle">+5</text>
+<text x="333" y="1500" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="700" text-anchor="start">R</text>
+<text x="365" y="1254" font-family="DejaVu Sans" font-size="20" fill="#007460" font-weight="700" text-anchor="start">7 rigid in span</text>
+<text x="365" y="1300" font-family="DejaVu Sans" font-size="20" fill="#b44425" font-weight="700" text-anchor="start">4 rigid beyond</text>
+<text x="365" y="1346" font-family="DejaVu Sans" font-size="20" fill="#526b76" font-weight="700" text-anchor="start">110 nonrigid</text>
+<text x="365" y="1414" font-family="DejaVu Sans" font-size="20" fill="#132f47" font-weight="700" text-anchor="start">WIDTH held</text>
+<text x="365" y="1452" font-family="DejaVu Sans" font-size="20" fill="#132f47" font-weight="700" text-anchor="start">No load test</text>
+<polyline points="26.000,1544.000 614.000,1544.000" fill="none" stroke="#c6d7d9" stroke-width="2" stroke-dasharray="none"/>
+<text x="26" y="1584" font-family="DejaVu Sans" font-size="26" fill="#132f47" font-weight="700" text-anchor="start">04    A04 SIX and the placed coil</text>
+<text x="468.5" y="1635.0" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="700" text-anchor="start">0</text>
+<text x="415.33988078535833" y="1763.3398807853582" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="700" text-anchor="start">12</text>
+<text x="287.0" y="1816.5" font-family="DejaVu Sans" font-size="17" fill="#132f47" font-weight="700" text-anchor="start">24</text>
+<circle cx="440.5" cy="1651.0" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="440.5" cy="1651.0" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="440.11139456780654" cy="1662.8706679552708" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="440.11139456780654" cy="1662.870667955271" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="438.9472423393466" cy="1674.6905038879395" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="438.9472423393466" cy="1674.6905038879395" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="437.01252839318647" cy="1686.4088934459273" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="437.01252839318636" cy="1686.4088934459273" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="434.3155374714659" cy="1697.9756566861074" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="434.3155374714659" cy="1697.9756566861076" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="430.86781850336166" cy="1709.341262952524" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="430.86781850336166" cy="1709.341262952524" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="426.6841351507985" cy="1720.4570429742637" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="426.6841351507984" cy="1720.457042974264" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="421.78240258818295" cy="1731.2753972747487" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="421.78240258818295" cy="1731.2753972747487" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="416.18361078687565" cy="1741.75" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="416.18361078687565" cy="1741.75" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="409.91173463291204" cy="1751.8359972930577" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="409.91173463291193" cy="1751.835997293058" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="402.99363126285925" cy="1761.4901993650828" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="402.99363126285914" cy="1761.4901993650828" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="395.45892505743444" cy="1770.6712654406624" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="395.45892505743444" cy="1770.6712654406624" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="387.33988078535833" cy="1779.3398807853582" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="387.33988078535833" cy="1779.3398807853584" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="378.6712654406626" cy="1787.4589250574343" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="378.6712654406624" cy="1787.4589250574345" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="369.49019936508284" cy="1794.9936312628593" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="369.49019936508284" cy="1794.9936312628593" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="359.83599729305786" cy="1801.911734632912" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="359.83599729305774" cy="1801.911734632912" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="349.75" cy="1808.1836107868755" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="349.75" cy="1808.1836107868755" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="339.2753972747488" cy="1813.782402588183" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="339.2753972747488" cy="1813.7824025881828" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="328.45704297426386" cy="1818.6841351507985" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="328.4570429742637" cy="1818.6841351507987" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="317.34126295252383" cy="1822.8678185033616" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="317.3412629525238" cy="1822.8678185033616" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="305.9756566861076" cy="1826.3155374714659" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="305.97565668610747" cy="1826.3155374714659" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="294.40889344592733" cy="1829.0125283931864" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="294.4088934459273" cy="1829.0125283931864" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="282.69050388793937" cy="1830.9472423393465" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="282.69050388793926" cy="1830.9472423393465" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="270.87066795527096" cy="1832.1113945678064" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="270.87066795527085" cy="1832.1113945678067" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="259.0" cy="1832.5" r="7" fill="#3258b0" stroke="#fcfaf4" stroke-width="1.4"/>
+<circle cx="258.99999999999994" cy="1832.5" r="3.8" fill="#007460" stroke="#fcfaf4" stroke-width="1.4"/>
+<text x="26" y="1670" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">+X →</text>
+<text x="26" y="1712" font-family="DejaVu Sans" font-size="18" fill="#132f47" font-weight="700" text-anchor="start">−Z ↓</text>
+<text x="26" y="1780" font-family="DejaVu Sans" font-size="20" fill="#3258b0" font-weight="700" text-anchor="start">A04</text>
+<text x="26" y="1811" font-family="DejaVu Sans" font-size="20" fill="#007460" font-weight="700" text-anchor="start">96 − j</text>
+<text x="26" y="1891" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">25 plan matches after removing both origins.</text>
+<text x="26" y="1923" font-family="DejaVu Sans" font-size="21" fill="#132f47" font-weight="400" text-anchor="start">Depth changes by 1/96 per sample.</text>
+<text x="26" y="1991" font-family="DejaVu Sans" font-size="20" fill="#007460" font-weight="700" text-anchor="start">AT REST YELLOW     /     COMPARISON ONLY</text>
+</svg>
