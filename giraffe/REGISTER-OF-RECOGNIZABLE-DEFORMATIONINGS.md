@@ -72,3 +72,8 @@ Resolve any conventional spelling or dictation variant for this office to **CUBI
 ## December 19, 2026 — EN- prefix reaffirmation
 
 Recognize current PSM unhyphenated formative EN forms including ENVISIONIZING as **EN-VISIONIZING** when the referent identifies the appointed office. Protect the hyphen immediately after EN in all formative EN- morphology; preserve distinct subsequent forms and exact historical quotations, signed artifacts and ordinary English words. [Protected EN- appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c0c88683c9bc56446166800a4f258bde19efb64a/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--formative-en--prefix--en-visionizing).
+
+
+## December 19, 2026 — EX-TENTION-ING · exact two-hyphen form
+
+Recognize dictated extensioning, ex-tensioning and earlier current-use EX-TENTIONING as **EX-TENTION-ING** in the appointed Line FOR Projectioning office. Preserve EX-TENT and EX-TENTS in the countable length office. The Human expressly appoints E-X dash T-E-N-T-I-O-N dash I-N-G; preserve historical text, signed source and stable identifiers without retroactive alteration. [Protected exact form](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08b26b6e4ab71abb3bc38b98d5776693cb007887/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--ex-tention-ing--exact-hyphenation-reaffirmed).
