@@ -764,3 +764,7 @@ The inherited R12 coil, signed whole-Theatre extent and local TURN boundary cont
 ### Bill Green XXIV · ROOMING, Pocketing offset, Collar YT and Cubical Lettering Caging
 
 The signed Atlas follows the reliable locality and particular address through receiving FOUR and the native Cage source. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-rooming-collar-caging-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-rooming-collar-caging.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/rooming-collar-caging.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/rooming-collar-caging-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-rooming-collar-caging/return.json)
+
+### Bill Green XXIV · Workshop-first B fitment and ROUNDABOUT Gallery
+
+Historical fitting geometry and native ROUNDABOUT stationing are read through both signed owner-local courses. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-workshop-b-fitment-interim.md)
