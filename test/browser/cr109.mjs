@@ -156,12 +156,13 @@ try {
         await button(wall.locator("#at-rest-use-chair"))
         await field("unit").selectOption(actor===a?"ft":"m")
         const values = actor===a ?
-          {six:"6",chair:"0 1 0",offset:"0 .2 0",glass:"0 1.6 1",right:"1 0 0",height:"1"} :
+          {six:"6",chair:"0 1 0",offset:"0 .2 0",glass:"0 1.6 2",right:"1 0 0",height:"1.4"} :
           {six:"3",chair:"1 1 2",offset:"0 .1 0",glass:"1.5 1.415 2",right:"0 0 -1",height:".4"}
         for (const [name,val] of Object.entries({...values,normal:"0 1 0",x:values.right,
             y:"0 1 0",up:"0 1 0",width:"1",v:".77"})) await field(name).fill(val)
         await result(/Ordinary Glass interior/)
-        assert.match(await output.textContent(), actor===a?/on Glass · signed distance -1.00000/:
+        assert.match(await output.textContent(),actor===a?/coplanar and enclosed/:/different plane/)
+        assert.match(await output.textContent(), actor===a?/on Glass · signed distance -2.00000/:
           /outside Glass · signed distance -0.50000/)
         await field("u").fill("0")
         await field("v").fill("4")

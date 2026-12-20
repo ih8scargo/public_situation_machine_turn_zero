@@ -69,6 +69,19 @@ export function registerRoom(input,seat) {
     seatOffset:dot(sub(base,chair),normal),floorHeight:chair[1],unit:input.unit}
 }
 
+// A finite rectangular Glass is enclosed precisely when all its vertices
+// are coplanar and bounded. Projection alone cannot establish enclosure.
+export function enclosure([a,b,,d],edges) {
+  const u = sub(b,a), v = sub(d,a), n = unit(cross(u,v))
+  const coordinates = edges.map(p=>{
+    const delta = sub(p,a)
+    return [dot(delta,unit(u)),dot(delta,unit(v)),dot(delta,n)]
+  })
+  const coplanar = coordinates.every(p=>Math.abs(p[2])<=eps)
+  const within = coordinates.every(([x,y])=>x>=-eps && y>=-eps && x<=norm(u)+eps && y<=norm(v)+eps)
+  return {coordinates,coplanar,within,enclosed:coplanar && within}
+}
+
 export function sweep(seat,selection,layout) {
   const {wall:w,reference:ref} = seat
   const {surface,origin,u,v} = selection
@@ -92,7 +105,8 @@ export function sweep(seat,selection,layout) {
   if (Math.abs(det)<eps) throw Error("The Table frame has no unique inverse.")
   const signedHit = incidence(face.map(signed),signed(from),sub(signed(target),signed(from)))
   const table = w.table_poses[selection.table ?? "current"]
-  const result = {table,legs:w.circuits.A.legs,face,target,from,chosen,signedHit,reciprocal:signed(target),back,
+  const inherited = ray=>incidence(w.faces.reliable_four,ray.origin,ray.direction)
+  const result = {eye:inherited(w.rays.eye),light:inherited(w.rays.light),table,legs:w.circuits.A.legs,face,target,from,chosen,signedHit,reciprocal:signed(target),back,
     tableUp:dot(delta,cross(z,x))/det,tableOut:dot(delta,cross(x,y))/det,
     wall:hit(w.faces.reliable_four),crossing:hit(w.crossing.corners),
     stock:[hit(w.faces.monitor_near),hit(w.faces.monitor_far)],
@@ -105,8 +119,10 @@ export function sweep(seat,selection,layout) {
     const recovered = r.native(point)
     if (!finite(recovered) || norm(sub(recovered,target))>eps) throw Error("Room return failed.")
     const end = sign=>r.room(add(w.body.seat,mul(unit(direction),sign*3)))
-    result.room = {point,glass,foot:r.foot,inside:r.inside,distance:r.distance,
-      seatOffset:r.seatOffset,floorHeight:r.floorHeight,unit:r.unit,edges:r.edges.map(r.native),
+    const edges = r.edges.map(r.native)
+    const frame = enclosure(w.faces.reliable_four,edges)
+    result.room = {frame,point,glass,foot:r.foot,inside:r.inside,distance:r.distance,
+      seatOffset:r.seatOffset,floorHeight:r.floorHeight,unit:r.unit,edges,
       seat:r.base,eye:r.room(a.eye.origin),chair:r.chair,ruler:[end(-1),end(1)],recovered}
   }
   return result
@@ -122,6 +138,7 @@ export function describe(result,side) {
     "Address "+xyz(result.chosen.uv.map(x=>4*x))+" · "+result.chosen.state+
       (result.pitch===undefined ? "" : " · prepared swing "+result.pitch+"°"),
     "Reliable Wall "+incidence(result.wall)+" · Crossing "+incidence(result.crossing),
+    "Registered Eye "+incidence(result.eye)+" · independent Light "+incidence(result.light),
     "Native stock near / far "+result.stock.map(incidence).join(" / ")+" · seated datum "+incidence(result.shifted),
     "Crossing · "+result.legs.join(" → "),
     "Table "+result.table.degrees+"° · native pivot "+xyz(result.table.point)+" · axis "+xyz(result.table.axis),
@@ -132,6 +149,8 @@ export function describe(result,side) {
   if (r) {
     const between = ["boundary","interior"].includes(r.glass.state) && r.glass.t<1
     reading.push("Ordinary Glass "+incidence(r.glass)+(between ? " · intervening surface" : ""),
+      "Glass relative to FOUR · "+(r.frame.enclosed?"coplanar and enclosed":r.frame.coplanar?"extends outside":"different plane")+
+        " · corner depths "+xyz(r.frame.coordinates.map(p=>p[2])),
       "Chair perpendicular foot "+xyz(r.foot)+" · "+(r.inside?"on Glass":"outside Glass")+
       " · signed distance "+r.distance.toFixed(5)+" "+r.unit,
       "Chair height "+r.floorHeight+" · Seat offset along Chair normal "+r.seatOffset.toFixed(5),

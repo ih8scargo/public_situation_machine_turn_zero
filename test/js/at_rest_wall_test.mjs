@@ -1,6 +1,6 @@
 import test from "node:test"
 import assert from "node:assert/strict"
-import {registerRoom,incidence,sweep} from "../../assets/js/at-rest-wall.js"
+import {registerRoom,incidence,sweep,enclosure} from "../../assets/js/at-rest-wall.js"
 
 const layout = {chair:"1 1 2",normal:"0 1 0",offset:"0 .1 0",glass:"1.5 1.415 2",
   right:"0 0 -1",up:"0 1 0",x:"0 0 -1",y:"0 1 0",width:"1",height:".4",unit:"m",six:"3"}
@@ -26,7 +26,7 @@ test("finite forward, outside, edge, away, parallel and zero rays remain distinc
     assert.equal(incidence(face,eye,ray).state,state)
 })
 test("closed Wall sweep recovers the same address from distinct finite origins in both charts",()=>{
-  const packet={wall:{extent:4,poses:[],faces:{reliable_four:face,monitor_near:face,monitor_far:face},
+  const packet={wall:{extent:4,poses:[],rays:{eye:{origin:eye,direction:[0,0,1]},light:{origin:[3,3.63,-1],direction:[0,0,1]}},faces:{reliable_four:face,monitor_near:face,monitor_far:face},
     crossing:{corners:face},reciprocal:{origin:[3,5.02,.4],axes:[[1,0,0],[0,0,-1],[0,1,0]]},
     axes:{across:[1,0,0],up:[0,1,0],out:[0,Math.SQRT1_2,Math.SQRT1_2]},
     table:[6,3,-2],body:{seat},table_poses:{current:{}},circuits:{A:{legs:[]}}},
@@ -44,4 +44,13 @@ test("closed Wall sweep recovers the same address from distinct finite origins i
   assert.equal(read(2,.77).room.glass.state,"interior")
   assert.equal(read(0,4).room.glass.state,"outside")
   assert.throws(()=>read(4.001,0))
+})
+
+test("a smaller Glass can be coplanar and enclosed, displaced or partly outside",()=>{
+  const center = [[2,1,-1],[4,1,-1],[4,2,-1],[2,2,-1]]
+  assert.ok(enclosure(face,center).enclosed)
+  const offset = enclosure(face,center.map(([x,y,z])=>[x,y,z-.1]))
+  assert.ok(offset.within && !offset.enclosed)
+  assert.equal(enclosure(face,center.map(([x,y,z])=>[x,y+1,z])).enclosed,false)
+  assert.ok(enclosure(face,face).enclosed)
 })
