@@ -16,6 +16,28 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)
     t = atlas.tamping
+    [a, b] = Enum.sort_by(atlas.seating.excursion.xt, & &1["id"])
+    assert a["trial"] == nil and length(b["trial"]) == 8
+    assert a["points"] != b["points"]
+
+    for {point, q} <- Enum.zip(b["source_mesh"]["vertices"], b["trial"]) do
+      back =
+        PublicSituationMachineTurnZero.Workshop.CoBuildingGeometry.rotate_z(
+          q,
+          b["pivot"]["origin"],
+          90
+        )
+
+      assert norm(sub(back, point)) < 1.0e-10
+    end
+
+    assert t.planes.ground.eye == [nil, nil]
+    [l0, l1] = t.planes.inclined.light
+    refute l0.inside
+    assert l1.inside and l1.parameter > 1
+    assert_in_delta List.last(l0.uv) - List.last(l1.uv), 0.25, 1.0e-12
+    assert norm(sub(l0.point, l1.point)) < 1.0e-12
+    assert_in_delta norm(sub(hd(t.planes.inclined.eye).point, l1.point)), 3.141479897, 1.0e-9
     assert t.planes.ground.charts["A"].delta == [0, 0, -1]
     assert t.planes.ground.charts["B"].delta == [0, -1, 0]
     assert_in_delta Enum.at(t.planes.inclined.charts["A"].delta, 1), 0.5130441023, 1.0e-9

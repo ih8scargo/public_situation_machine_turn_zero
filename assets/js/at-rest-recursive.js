@@ -14,13 +14,15 @@ function tampReading(tamp, plane, side, i, wall) {
   const xyz=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
   const pair=p=>p.map(x=>x.toFixed(4)).join(" / ")
   const wedge=tamp.wedging
+  const reads=cuts=>cuts.map(h=>h ? (h.inside?"inside":"outside")+" V "+h.uv[1].toFixed(6)+" t "+h.parameter.toFixed(6) : "parallel").join(" → ")
   return plane.source+" · "+side+" · Square "+xyz(chart.from)+" → TAMP OUT "+xyz(chart.to)+
     ". V "+xyz(chart.delta)+" · inverse error "+plane.inverse_error.toExponential(1)+
     ". Along XT "+plane.along.toFixed(3)+" · L/R slide "+pair(wall.registration.slide)+
     " · V minus slide lengths "+pair(plane.residuals[i])+" EX-TENTS · fold "+wall.degrees.join("° / ")+"°. "+
+    "Eye "+reads(plane.eye)+". Light "+reads(plane.light)+". Plane cuts only. "+
     "Dashed square → aqua face. Gold Wall, fixed Slate and Letter Cage. Bow UP "+tamp.bow.rise.toFixed(3)+
     ". Monitor hinge "+wedge.degrees+"°, waist "+wedge.waist_degrees+"°, lip Δ "+wedge.lip_discrepancy.toFixed(9)+
-    ". Wedge A → B endpoint binding open. Need a shared support and signed transform. WIDTH unelected · no Window or A04 arrival."
+    ". XT stock · gold A, aqua B, coral B at 90° trial. Wedge A → B endpoint binding open. Need a shared support and signed transform. WIDTH unelected · no Window or A04 arrival."
 }
 
 function wallReading(reg, chart) {
@@ -495,7 +497,16 @@ export class RecursiveRegarding {
         const hits=a.gauge_return.forward
         if(hits) line(hits.map(h=>h.a),color.active)
       }
-      for(const part of e.xt) line(part.points,color.six,outlined)
+      for(const part of e.xt) {
+        line(part.points,color.six,outlined)
+        if (!plane) continue
+        const mesh=part.source_mesh
+        for (const indices of mesh.faces) {
+          line(indices.map(i=>mesh.vertices[i]),part.trial?color.six:color.four,outlined)
+          if (part.trial) line(indices.map(i=>part.trial[i]),color.blocked,outlined)
+        }
+        line([part.points[0],part.pivot.origin],color.blocked,comparison)
+      }
       if (!plane) {
         line(e.post,color.outer)
         line(e.halves.slice(0,2).flatMap(h=>[h.from,h.to]),color.active)

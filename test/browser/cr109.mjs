@@ -326,6 +326,8 @@ async function run() {
         await press("atlas-motion",mode)
         const reading=await atlas()
         assert.equal(reading.index,beyond.index)
+        assert.match(reading.note,mode==="ground"?/Eye parallel/:/Light outside V 1.217425.*inside V 0.967425/)
+        assert.match(reading.note,/coral B at 90° trial/)
         assert.match(reading.note,/TAMP OUT.*1\.8868.*Bow UP 0.120.*0.733052389.*WIDTH unelected/)
         await press("side")
         assert.notEqual((await atlas()).note,reading.note)

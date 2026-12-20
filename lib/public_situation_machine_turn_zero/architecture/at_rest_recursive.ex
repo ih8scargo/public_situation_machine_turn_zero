@@ -385,6 +385,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     initial = ReciprocalRegistration.initial()
     bow = ReciprocalRegistration.read(initial).bow
     wedge = AtRestWedgingNeedle.wedge()
+    optics = AtRestOnOn.instrument(sources)
+
+    cut = fn frame, ray ->
+      ProjectioningManifold.incidence(Enum.take(frame.boundary, 4), ray.origin, ray.direction)
+    end
+
     [a, b] = excursion.seam
     axis = V.unit(V.sub(b, a))
 
@@ -416,6 +422,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         {key,
          %{
            source: id,
+           eye: [cut.(square, optics.eye), cut.(tamp, optics.eye)],
+           light: [cut.(square, optics.light), cut.(tamp, optics.light)],
            square: square,
            out: tamp,
            charts: charts,

@@ -187,7 +187,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
             |> Jason.decode!()
             |> Map.fetch!("parts")
             |> Enum.filter(&(&1["id"] in ~w(cb:wedge-A cb:wedge-B)))
-            |> Enum.map(&Map.take(&1, ~w(id office points pivot)))
+            |> Enum.map(&Map.take(&1, ~w(id office points pivot source_mesh actual_mount_offset)))
+
+  # A fixed second outline from the historical rehearsal, never driven by a
+  # live station. Keep the nominal polygon separate from the offset mesh.
+  defp xt_stock do
+    alias PublicSituationMachineTurnZero.Workshop.CoBuildingGeometry
+
+    for part <- @xt_parts do
+      mesh = part["source_mesh"]
+
+      trial =
+        if part["id"] == "cb:wedge-B" do
+          Enum.map(
+            mesh["vertices"],
+            &CoBuildingGeometry.rotate_z(&1, part["pivot"]["origin"], -90)
+          )
+        end
+
+      Map.put(part, "trial", trial)
+    end
+  end
 
   # Historical polygons, the folded HALF course and the moving Wall each
   # keep their own datum. The placed field corner is never transformed again.
@@ -245,7 +265,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
         leg.("HALF home", knee, seat)
       ],
       post: inscriptions["six"],
-      xt: @xt_parts,
+      xt: xt_stock(),
       wall: poses,
       seam: wall.seam,
       bar: wall.bar,
