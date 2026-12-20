@@ -113,6 +113,78 @@ async function run() {
   const remembered = new Map()
   const annex = async (actor, other, baseline, untouched, order, recall=false) => {
     const {page,button} = actor
+    // Read the actual Three camera after painting, including the untouched peer.
+    const camera = actor => actor.hook.evaluate(async el => {
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const values = [...app.camera.matrixWorld.elements, ...app.camera.projectionMatrix.elements,
+        ...app.model.view.center.toArray()]
+      if (!values.every(Number.isFinite)) throw Error("Nonfinite native camera")
+      return values
+    })
+    const capture = async () => {
+      const pose = await camera(actor)
+      const box = await page.locator("#at-rest-canvas").evaluate(el => {
+        const {x,y,width,height} = el.getBoundingClientRect()
+        return {x,y,width,height,scrollX,scrollY,innerWidth,innerHeight}
+      })
+      assert.ok(box.x >= -1 && box.y >= -1 && box.width > 0 && box.height > 0 &&
+        box.x+box.width <= box.innerWidth+1 && box.y+box.height <= box.innerHeight+1,
+        "Canvas outside viewport "+JSON.stringify(box))
+      const {x,y,width,height} = box
+      // The WebGL compositor can present the previous draw for one frame.
+      // Compare only stable viewport pixels, without scrolling the locator.
+      const shot = () => page.screenshot({clip:{x,y,width,height}})
+      let prior = await shot()
+      for (let i=0;i<6;i++) {
+        const pixels = await shot()
+        if (pixels.equals(prior)) return {pose,box,pixels}
+        prior = pixels
+      }
+      throw Error("Diorama pixels did not settle")
+    }
+    if (!recall) {
+      const entering = await camera(actor)
+      const peer = await camera(other)
+      const viewport = page.viewportSize()
+      const scroll = () => page.evaluate(()=>[scrollX,scrollY])
+      const initialScroll = await scroll()
+      const flip = page.locator("#at-rest-ninth-switch")
+      const back = page.locator("#at-rest-ninth-back")
+      const chart = () => page.locator("#at-rest-aperture").getAttribute("data-regard-chart")
+      const rotate = async size => {
+        await page.setViewportSize(size)
+        await page.waitForFunction(() => {
+          const r=document.querySelector("#at-rest-canvas").getBoundingClientRect()
+          return r.top>=-1 && r.bottom<=innerHeight+1
+        })
+      }
+      await button(page.locator("#at-rest-draft-bearing"))
+      const across = await capture()
+      assert.equal(await chart(),"B")
+      await button(flip)
+      const home = await capture()
+      assert.equal(await chart(),null)
+      assert.deepEqual(home.pose,entering)
+      assert.ok(!home.pixels.equals(across.pixels))
+      if (actor===b) await rotate({width:viewport.height,height:viewport.width})
+      const rotated = await capture()
+      await button(flip)
+      const reverse = await capture()
+      assert.equal(await chart(),"B")
+      assert.ok(!reverse.pixels.equals(rotated.pixels))
+      if (actor===b) await rotate(viewport)
+      const restored = await capture()
+      assert.deepEqual(restored.pose,across.pose)
+      assert.ok(restored.pixels.equals(across.pixels),"NINTH pixels did not return")
+      await button(back)
+      assert.deepEqual(await camera(actor),entering)
+      assert.deepEqual(await scroll(),initialScroll)
+      assert.deepEqual(await actor.snapshot(),baseline)
+      assert.deepEqual(await camera(other),peer)
+      assert.deepEqual(await other.snapshot(),untouched)
+      console.log("NINTH returned",viewport,initialScroll,rotated.box,reverse.box)
+    }
     const panel = page.locator("#at-rest-architecture")
     if (await panel.getAttribute("open")===null) await button(panel.locator(":scope > summary"))
     const press = (action,value) => button(panel.locator(`[data-architecture="${action}"]` +
@@ -123,38 +195,8 @@ async function run() {
     await press("framing-panel","diorama")
     if (!recall) {
       const atlas = async () => (await read()).atlas
-      // Read the actual Three camera after painting, including the untouched peer.
-      const camera = actor => actor.hook.evaluate(async el => {
-        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
-        const app = window.liveSocket.owner(el).getHook(el).appliance
-        const values = [...app.camera.matrixWorld.elements, ...app.camera.projectionMatrix.elements,
-          ...app.model.view.center.toArray()]
-        if (!values.every(Number.isFinite)) throw Error("Nonfinite native camera")
-        return values
-      })
       const entering = await camera(actor)
       const peer = await camera(other)
-      const capture = async () => {
-        const pose = await camera(actor)
-        const box = await page.locator("#at-rest-canvas").evaluate(el => {
-          const {x,y,width,height} = el.getBoundingClientRect()
-          return {x,y,width,height,scrollX,scrollY,innerWidth,innerHeight}
-        })
-        assert.ok(box.x >= -1 && box.y >= -1 && box.width > 0 && box.height > 0 &&
-          box.x+box.width <= box.innerWidth+1 && box.y+box.height <= box.innerHeight+1,
-          "Canvas outside viewport "+JSON.stringify(box))
-        const {x,y,width,height} = box
-        // The WebGL compositor can present the previous draw for one frame.
-        // Compare only stable viewport pixels, without scrolling the locator.
-        const shot = () => page.screenshot({clip:{x,y,width,height}})
-        let prior = await shot()
-        for (let i=0;i<6;i++) {
-          const pixels = await shot()
-          if (pixels.equals(prior)) return {pose,box,pixels}
-          prior = pixels
-        }
-        throw Error("Diorama pixels did not settle")
-      }
       await press("atlas-focus","body")
       const body = await atlas()
       assert.match(body.note,/grounded-HERE.*G to F 0\.175 EX-TENT/)

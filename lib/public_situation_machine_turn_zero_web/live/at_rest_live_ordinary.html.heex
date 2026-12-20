@@ -873,6 +873,11 @@
             >
               Use the Thing list to Regard the registered Machine.
             </canvas>
+            <div :if={@succession} id="at-rest-ninth-navigation" hidden
+                 style="position:absolute;bottom:.5rem;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap">
+              <button type="button" id="at-rest-ninth-switch" style="min-height:44px">Show A</button>
+              <button type="button" id="at-rest-ninth-back" style="min-height:44px">Return to start</button>
+            </div>
             <button type="button" id="at-rest-atlas-back" data-architecture="atlas-back"
                     style="position:absolute;left:.5rem;top:.4rem;z-index:3;min-height:44px" hidden>
               Back to controls

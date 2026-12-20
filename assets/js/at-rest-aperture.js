@@ -1363,6 +1363,7 @@ class Aperture {
 
   select(id, fromSign = false, onReply) {
     if (!this.things.has(id)) return
+    if (this.ninthNavigation) this.finishNinthView()
     if (this.roomingRegard && id !== this.selected) {
       this.element("native-status").textContent = "Return to the Gallery before electing another Door."
       return
@@ -2058,6 +2059,15 @@ class Aperture {
     this.listen(this.element("draft-return"), "click", () => this.returnNinthDraft())
     if (this.conjoint) {
       this.listen(this.element("draft-bearing"), "click", () => this.regardReciprocalNinth())
+      this.listen(this.element("ninth-switch"), "click", () => this.regardReciprocalNinth())
+      this.listen(this.element("ninth-back"), "click", () => this.finishNinthView())
+      const under = this.element("understage")
+      this.listen(under, "toggle", () => {
+        this.ninthEntryScroll = under.open ? [window.scrollX, window.scrollY] : null
+      })
+      this.listen(window, "resize", () => {
+        if (this.ninthNavigation) requestAnimationFrame(() => this.centerNinthView())
+      })
       const editor = this.element("ninth-local-draft"), field = this.element("native-string")
       for (const id of ["draft-edit", "signed-editor-link"]) {
         this.listen(this.element(id), "click", () => {
@@ -2102,11 +2112,35 @@ class Aperture {
     })
   }
 
+  centerNinthView() {
+    if (!this.ninthNavigation || this.architecture) return
+    this.canvas.scrollIntoView({block:"center",inline:"nearest",behavior:"instant"})
+  }
+
+  finishNinthView() {
+    if (!this.ninthNavigation || this.contacts.size || this.ninthDrag) return
+    const {scroll,view} = this.ninthNavigation
+    if (this.reciprocalNinth) this.regardReciprocalNinth()
+    if (this.reciprocalNinth) return
+    this.model.view = view
+    this.ninthNavigation = null
+    this.element("ninth-navigation").hidden = true
+    this.canvas.focus({preventScroll:true})
+    window.scrollTo(...scroll)
+    this.invalidate()
+  }
+
   regardReciprocalNinth() {
     if (!this.context || this.contacts.size || this.ninthDrag || this.ninthDraftPrior ||
         this.architecture || this.ribbonPreview || this.groundwardBrowse) return
     this.conjointRegard?.close()
     this.twoOrigins?.shakeOff(false)
+    if (!this.ninthNavigation && this.selected==="ninth-perch") {
+      const view = this.model.view
+      this.ninthNavigation = {scroll:this.ninthEntryScroll ?? [window.scrollX,window.scrollY],
+        view:{...view,center:view.center.clone()}}
+      this.element("ninth-navigation").hidden = false
+    }
     if (!this.reciprocalNinth) {
       const perch = this.things.get("ninth-perch").registration.perch
       const {from, toward} = perch.optics.reciprocal_eye
@@ -2116,6 +2150,12 @@ class Aperture {
       this.model.view = this.reciprocalNinth
       this.reciprocalNinth = null
       delete this.aperture.dataset.regardChart
+    }
+    if (this.ninthNavigation) {
+      const toggle = this.element("ninth-switch")
+      toggle.textContent = this.reciprocalNinth ? "Show A" : "Show B"
+      toggle.focus({preventScroll:true})
+      this.centerNinthView()
     }
     this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
     if (this.element("signed-locality").open) this.readLocality()
@@ -2354,6 +2394,7 @@ class Aperture {
   architectureAction(action, value, initialSection, event, onOpen) {
     if (action === "return") return this.closeArchitecture()
     if (action === "open") {
+      if (this.ninthNavigation) this.finishNinthView()
       if (this.aperture.dataset.renderer !== "three") return
       const context = this.context
       const panel = this.element("architecture")
@@ -3593,6 +3634,7 @@ class Aperture {
       this.docenting?.clearGlass()
       if (this.docenting?.standEntering) return this.docenting.leaveStand(() => this.understageAction("return"))
       if (this.docenting?.entering) return this.docenting.leave(() => this.understageAction("return"))
+      if (this.ninthNavigation) this.finishNinthView()
       const prior = this.understagePrior
       this.understagePrior = null
       this.element("architecture").open = false
