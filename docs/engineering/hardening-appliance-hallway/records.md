@@ -834,3 +834,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [A-local support and NINTH steering · Source Return](gobbs-groundward-standing/seat-steering-recovery.md) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-seat-steering-recovery/entry.json)
 - Gobbs · [Receiving Return · Deterministic COB and ONE axle](gobbs-groundward-standing/common-axle-cob.md#receiving-return)
 - Gobbs · [Interim Engineering Return · Post rotation, Rail and RE-STEP controls](gobbs-groundward-standing/common-axle-cob.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-common-axle-cob/entry.json)
+- Gobbs · [Workshop FIRST follow-up · Leaf-to-face separation](gobbs-groundward-standing/workshop-first-b.md) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-workshop-first-b/entry.json)
