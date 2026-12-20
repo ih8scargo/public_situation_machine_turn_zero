@@ -1,0 +1,45 @@
+# Gobbs · XXV · Mobile NEAR and reciprocal Turning Sounding Cups
+
+## Receiving Return
+
+Received [supplementary PRINT §VII](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1938775ad848841d199b32519d738a2f38496215/docs/correspondencing/conjoint-recommissioning-xxv-earline-retitling-turning-sounding-cups-sail-cloth-mobile-near-2026-12-20.md) after the [Chair seal](chair.md) e8f7ea17 and [Hallway posting](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7892580880). Continue executable 8f9fae89. Entry e7175d29 passed preflight with 138 dependencies and the Hallway entry check. The two appointed titles are **EARLINE FROM HERE** and **EARLINE FROM HERE, FROM HERE**. No concurrent inspection, handoff or separate receipt inferred here.
+
+## Interim Engineering Return
+
+[Reproducible manual trial](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f170bd818e206b1a593a74f8f3032fdac6d27cab/test/js/mobile_near_test.mjs). Run ✔ manual NEAR in local frame 1 keeps four signed addresses separate (10.933324ms)
+✔ manual NEAR in local frame 2 keeps four signed addresses separate (2.113197ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.372797. Both synthetic room tests passed with the existing registerRoom and incidence functions. One room uses one metre per unit. The other uses half a metre per unit, a translated Chair and rotated axes. Each comparison runs independently. All positions are elected fixtures. No device, sensor, image, permission, account or physical calibration entered this test.
+
+In the A rendering frame, the optical center is [3.02,1,−2.49] and the ray direction is [.2,0,1]. The screen center is [3,1,−2.5]. Map points through the local frame before taking differences. For each face use the ordered first corner and edges to the second and fourth corners. Fractions below are local to that face.
+
+| Ordered face | Signed t | Result in both rooms |
+| --- | --- | --- |
+| Phone screen | −.01 | Behind the optical center. The independent seated Eye line toward the Wall address misses the screen. |
+| Ordinary Glass | .99 | Interior (.718,.5), native x = 3.218 |
+| Reliable FOUR | 1.49 | Interior (.5795,.35), native x = 3.318 |
+| Neutral lower FOUR | 1.49 | Interior (.5795,.025), same point, different seam |
+
+Parallel and reversed Glass rays refuse a forward address. Collinear room axes refuse registration. Even the two coplanar squares require different addresses. The assumed depth supplies a target for comparison only. The same display photograph cannot identify a unique native depth or locate COB.
+
+### Provisional connection ledger
+
+**TWO TURNING SOUNDING CUPS STANDING TOWARD ASCERTAINING-MENTING FROM HERE** remains provisional. [Movement Thirteen](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4d312b228fe9d5132b1a248e9a1bf01a7c4e0196/giraffe/video-one/GIRAFFE-VIDEO-ONE.md#L5460) supplies the occupied Cup and smaller forward Cup. The recalled Spoons wording remains unauthenticated. One Rod, one central square axle and the paired Cloth allow the tuning fork comparison. The existing TraversalingPurchase.medium → AtRestSeatBack.cup_reference calculation uses a single reference Cup. It supplies neither a second measured mount nor a resonant response.
+
+| Course | Existing source and consumer | Missing joint |
+| --- | --- | --- |
+| Originating Teacher | AtRestStringing.returned_section checks SameMaterialSource, Holding, RibbonSection, acquired Tail, confirmed or retained Fifth and filed Return. AtRestReceivingCourse.read takes the opening and Wall, binds the authored revision, phase and TURN and reads the Table Gauge. | Trace that same occurrence through the origin Table, Gallery, Screen and [ordered Cloth](four-point.md). A preview cannot authorize RE-STEPPING. |
+| Receiving Student | The [separate Hailing answer](remembering.md) can decline. AtRestSeatBack.elect reads the receiver's own Pocketing. AtRestWall supplies the signed faces and the existing Table comparison. | Match the offered source and a separately accepted receiver through SEVENTH to the receiver's own Groundward and sacral references. Keep the .10 miss and .254018 Valve gap. |
+| Reversed roles and Return | Re-elect the origin Table from the actual outgoing owner. Preserve the peer's HERE, Holding and answer. Invert each local pose independently. | A chart switch does not reverse authorship. Both connected directions and unchanged snapshots still need demonstration for this extension. |
+
+Next connected control must bind the manual comparison to owner, source, phase, layout, chosen face and address, pose, scale, origin and receiver. Clear on cancellation, source or pose change, tracking loss and reload. Require fresh election. Keep the native Camera, Eye, physical optical center and screen distinct. Optional camera feasibility depends on explicit consent, calibrated intrinsics, ordered known-size markers, camera-to-screen pose, ambiguity checks and bounded reprojection error. Keep processing local with visible stop. No camera path enabled.
+
+This is an opening trial. No new connected or physical result claimed. Carry all [Chair holds](chair.md), both IA-03 adverse controls, actual Cup and Receiver, loaded support, visiting NINTH, A04, next Toe, material and Light passage and independent Human acceptance.
+
+AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.

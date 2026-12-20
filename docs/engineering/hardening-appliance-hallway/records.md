@@ -872,3 +872,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Receiving Return · Chair and Wall](gobbs-groundward-standing/chair.md)
 - Gobbs · [Interim Engineering Return · Chair and Wall](gobbs-groundward-standing/chair.md#interim-engineering-return)
 - Gobbs · [Final Engineering Return · Chair and Wall](gobbs-groundward-standing/chair.md#final-engineering-return)
+- Gobbs · [Receiving and interim Engineering Return · mobile NEAR and reciprocal Cups](gobbs-groundward-standing/mobile.md)
