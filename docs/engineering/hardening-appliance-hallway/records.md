@@ -555,3 +555,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Centered Ray, Netting and NINE Facetings · XXV · Whole Atlas visual and coordinate Return](earline-ray-xxv.md)
 - [EARLINE FROM HERE · Seated TWO and reciprocal Ray](earline-seated-xxv.md)
 - [EARLINE FROM HERE, FROM HERE · XXV · Table sweep, Macaroni Tunnel, RODDING and Return THROUGH the Fold](earline-netting-xxv.md)
+- [EARLINE FROM HERE · A SIDE · Standing-Down Handoff · XXV](earline-from-here-standing-down-xxv.md)
