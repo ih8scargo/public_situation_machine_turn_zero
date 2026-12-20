@@ -17,15 +17,28 @@ for reverse <- [false,true] do
     1 = collar["openedAt"]
     transfer = collar["cupToCollar"]
     4 = length(transfer["transported"])
+    true = transfer["inverseResidual"] < 1.0e-9
+    stock = [[2.52,1.81,-3.49],[3.48,1.81,-3.49],[3.48,2.03,-3.49],[2.52,2.03,-3.49]]
+    true = transfer["purchases"] == Enum.map(stock,&CardRelationings.point(&1,side))
     IO.inspect(Map.take(transfer,~w(sailclothSource inverseResidual purchases)),label: side,limit: 16)
     for point <- Map.values(Map.take(TraversalingPurchase.medium(),~w(groundward sacral seat))) do
       restored = CardRelationings.native_point(CardRelationings.point(point,side),side)
       true = Enum.zip(point,restored) |> Enum.all?(fn {x,y} -> abs(x-y)<1.0e-9 end)
     end
   end
-  IO.inspect(Map.keys(receipt), label: "receipt")
-  IO.inspect(Map.keys(receipt.issuing), label: "issuing")
-  IO.inspect(Map.keys(receipt.receiving), label: "receiving")
+  alias PublicSituationMachineTurnZero.Architecture.{ReciprocalOptics,ResponsiveApproach}
+  1 = receipt.issuing.turn
+  0 = receipt.receiving.turn
+  nil = receipt.receiving.acquired_tail
+  true = receipt.prepared_screen.receiver.corners == receipt.receiving.screen
+  for {record,local} <- [{receipt.issuing,a},{receipt.receiving,b_before}] do
+    pose = ResponsiveApproach.restore(get_in(local,["native","A"]))
+    table = ReciprocalOptics.local(local,pose)
+    true = record.seams.table_pivot == CardRelationings.point(table.pivot,record.chart)
+    nil = record.seams.sail_cloth.reciprocal_mount
+    IO.inspect({record.turn,record.phase,record.chart,table.pivot,record.seams.projected_two.seam,
+      record.seams.readings["light"].table}, label: "local seam",limit: 15)
+  end
   IO.puts("independent receiver retained TURN 0")
   """)
 end
