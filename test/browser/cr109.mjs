@@ -303,6 +303,7 @@ try {
       }
       await press('[data-architecture="stringing-snapshot"]')
       assert.equal((await read()).snapshot.acquired,false)
+      assert.equal((await read()).snapshot.revision,filed.revision)
       assert.deepEqual((await read()).material.returned_section,filed)
     } else {
       assert.equal(filed,null)

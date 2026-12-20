@@ -29,6 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     seam = Computatorium.reference().seam
     valve = ClaspedSections.valve()
     receipt = receipt(cards)
+    returned = returned_section(cards, holding)
 
     %{
       draft: draft,
@@ -38,8 +39,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       turn: turn && turn["index"],
       pocket: receipt && receipt.pocket,
       section: section(cards, draft, seam),
-      acquired: acquired(cards, turn),
-      returned_section: returned_section(cards, holding),
+      acquired: acquired(cards, turn, returned),
+      returned_section: returned,
       terminal_transport: TerminalBearinging.read(cards),
       table: FurnishingSurface.ordinary_table(cards),
       mixing: sources["mixing-down-under"].shapes,
@@ -224,7 +225,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     end
   end
 
-  defp acquired(%{"piece" => %{"id" => id}}, %{"index" => index} = turn) do
+  defp acquired(%{"piece" => %{"id" => id}}, %{"index" => index} = turn, returned) do
     path =
       case turn["anchored"] do
         %{"fromFace" => face, "curvature" => %{"path" => points}} when face in ["A", "B"] ->
@@ -234,8 +235,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
           nil
       end
 
-    %{material: id, turn: index, source: turn["pocket"], revision: turn["revision"], path: path}
+    # The acquired revision belongs to the receipt, even after drafting again.
+    revision = if returned, do: returned.revision, else: turn["revision"]
+    %{material: id, turn: index, source: turn["pocket"], revision: revision, path: path}
   end
 
-  defp acquired(_, _), do: nil
+  defp acquired(_, _, _), do: nil
 end

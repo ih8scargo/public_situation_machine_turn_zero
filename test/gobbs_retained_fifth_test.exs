@@ -309,6 +309,13 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert first.charts["A"].filed_return == current(s.first)["return"]
     refute first.charts["A"].filed_return == first.charts["A"].terminal
     assert first.file["revision"] == "file-rev"
+
+    sources =
+      Map.new(PublicSituationMachineTurnZero.Architecture.AtRestScene.read().things, &{&1.id, &1})
+
+    material = AtRestStringing.read(s.draft, sources, @holding)
+    assert material.acquired.revision == first.revision
+    refute material.draft_revision == first.revision
     assert first.head == receipt(s.first)["authoredHead"]["identity"]
     refute first.next_origin || first.next_toe || first.landing_receipt || first.debit
     next = AtRestStringing.returned_section(s.held, @holding)
