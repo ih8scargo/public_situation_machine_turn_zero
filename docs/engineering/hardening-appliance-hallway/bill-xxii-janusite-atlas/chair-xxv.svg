@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010"><rect width="1600" height="1010" fill="#faf9f5"/>
+<text x="30" y="44" fill="#172f44" font-size="30" font-family="DejaVu Sans">XXV    /    The ordinary Chair and the whole OVER ACROSS</text>
+<text x="31" y="76" fill="#172f44" font-size="17" font-family="DejaVu Sans">One Snail House    •    two independent hypothetical rooms    /    native u after inverse registration    /    plan, section, face and oblique comparison</text>
+<rect x="24" y="103" width="1552" height="42" rx="4" fill="#172f44"/>
+<text x="42" y="131" fill="white" font-size="18" font-family="DejaVu Sans">α    6 ft   /   yaw 0°     •     Glass 540 × 320 mm     •     foot +600 mm     •     Eye 135 of 1089 Glass hits</text>
+<text x="34" y="174" fill="#172f44" font-size="17" font-family="DejaVu Sans">01   Plan    +X →   +Z ↑</text>
+<polyline points="188.00,356.00 104.00,272.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="188.00,356.00 272.00,272.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="104.00,272.00 272.00,272.00" stroke="#00776e" stroke-width="4" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="150.80,273.32 225.20,273.32" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="182.49,356.00 182.49,273.32" stroke="#c14c2b" stroke-width="2" stroke-dasharray="5 3" fill="none" fill-opacity=".11"/>
+<polyline points="148.89,356.00 216.09,356.00" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="284.60,314.00 343.40,314.00" stroke="#a06a10" stroke-width="3" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<circle cx="182.48818897637796" cy="356.0" r="4" fill="#c14c2b"/>
+<text x="126.48818897637796" y="369.0" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">Chair</text>
+<circle cx="182.48818897637796" cy="273.3228346456693" r="4" fill="#c14c2b"/>
+<text x="192.48818897637796" y="257.3228346456693" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">foot</text>
+<circle cx="188.0" cy="356.0" r="4" fill="#172f44"/>
+<text x="195.0" y="372.0" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye / Seat</text>
+<circle cx="188.0" cy="384.98" r="4" fill="#172f44"/>
+<text x="152.0" y="402.98" fill="#172f44" font-size="13" font-family="DejaVu Sans">Cup</text>
+<circle cx="314" cy="314" r="4" fill="#a06a10"/>
+<text x="286" y="338" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Table +X</text>
+<circle cx="188" cy="314" r="4" fill="#172f44"/>
+<text x="196" y="311" fill="#172f44" font-size="13" font-family="DejaVu Sans">ZERO</text>
+<text x="34" y="478" fill="#172f44" font-size="14" font-family="DejaVu Sans">Chair plane trace   /   normal to Glass</text>
+<text x="423" y="174" fill="#172f44" font-size="17" font-family="DejaVu Sans">02   Elevation    +Z →   +Y ↑</text>
+<polyline points="483.40,360.50 731.40,360.50" stroke="#81909c" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="695.08,414.08 519.72,238.72" stroke="#a06a10" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="519.72,414.08 695.08,238.72" stroke="#4560ab" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="607.40,450.40 607.40,202.40" stroke="#00776e" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,309.97 607.40,286.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,314.73 606.42,314.73" stroke="#c14c2b" stroke-width="2" stroke-dasharray="3 2" fill="none" fill-opacity=".11"/>
+<polyline points="606.42,302.75 606.42,270.20" stroke="#c14c2b" stroke-width="4" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,333.33 545.40,293.03" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<circle cx="545.4" cy="309.97" r="4" fill="#172f44"/>
+<text x="552.4" y="297.97" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye</text>
+<circle cx="524.01" cy="304.39" r="4" fill="#172f44"/>
+<text x="473.01" y="288.39" fill="#172f44" font-size="13" font-family="DejaVu Sans">Cup</text>
+<circle cx="545.4" cy="329.5" r="4" fill="#172f44"/>
+<text x="505.4" y="338.5" fill="#172f44" font-size="13" font-family="DejaVu Sans">Seat</text>
+<circle cx="539.975" cy="326.4" r="4" fill="#172f44"/>
+<text x="546.975" y="347.4" fill="#172f44" font-size="13" font-family="DejaVu Sans">P</text>
+<circle cx="576.4" cy="266.88" r="4" fill="#a06a10"/>
+<text x="540.4" y="256.88" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Table</text>
+<circle cx="607.4" cy="326.4" r="4" fill="#00776e"/>
+<text x="633.4" y="326.4" fill="#00776e" font-size="13" font-family="DejaVu Sans">seam</text>
+<circle cx="606.4236220472441" cy="314.73228346456693" r="4" fill="#c14c2b"/>
+<text x="591.4236220472441" y="326.73228346456693" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">F</text>
+<text x="423" y="478" fill="#172f44" font-size="14" font-family="DejaVu Sans">−45°   /   0°   /   +45°    •    floor Y = 0</text>
+<text x="812" y="174" fill="#172f44" font-size="17" font-family="DejaVu Sans">03   Transverse    +X →   +Y ↑</text>
+<polyline points="890.00,416.00 1094.00,416.00 1094.00,212.00 890.00,212.00 890.00,416.00" stroke="#00776e" stroke-width="3" stroke-dasharray="none" fill="#00776e" fill-opacity=".11"/>
+<polyline points="930.80,359.90 1053.20,359.90 1053.20,268.10 930.80,268.10 930.80,359.90" stroke="#81909c" stroke-width="2" stroke-dasharray="none" fill="#81909c" fill-opacity=".11"/>
+<polyline points="946.82,341.39 1037.18,341.39 1037.18,287.85 946.82,287.85 946.82,341.39" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="#c14c2b" fill-opacity=".11"/>
+<polyline points="890.00,416.00 1094.00,212.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="890.00,212.00 1094.00,416.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="890.00,380.30 1094.00,380.30" stroke="#a06a10" stroke-width="2" stroke-dasharray="4 4" fill="none" fill-opacity=".11"/>
+<circle cx="890" cy="416.0" r="4" fill="#00776e"/>
+<text x="866" y="420.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">LL</text>
+<circle cx="1094" cy="416.0" r="4" fill="#00776e"/>
+<text x="1102" y="420.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">LR</text>
+<circle cx="1094" cy="211.99999999999997" r="4" fill="#00776e"/>
+<text x="1102" y="215.99999999999997" fill="#00776e" font-size="13" font-family="DejaVu Sans">UR</text>
+<circle cx="890" cy="211.99999999999997" r="4" fill="#00776e"/>
+<text x="866" y="215.99999999999997" fill="#00776e" font-size="13" font-family="DejaVu Sans">UL</text>
+<circle cx="992" cy="314.0" r="4" fill="#172f44"/>
+<text x="998" y="308.0" fill="#172f44" font-size="13" font-family="DejaVu Sans">W</text>
+<circle cx="985.3070866141733" cy="361.1047244094488" r="4" fill="#c14c2b"/>
+<text x="991.3070866141733" y="374.1047244094488" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">F</text>
+<text x="812" y="478" fill="#172f44" font-size="14" font-family="DejaVu Sans">Stock grey   /   sacral seam dashed</text>
+<text x="1201" y="174" fill="#172f44" font-size="17" font-family="DejaVu Sans">04   Oblique    /    directed rays</text>
+<polyline points="1294.00,370.10 1430.00,370.10 1430.00,234.10 1294.00,234.10 1294.00,370.10" stroke="#00776e" stroke-width="2" stroke-dasharray="none" fill="#00776e" fill-opacity=".11"/>
+<polyline points="1355.97,390.55 1491.97,390.55 1416.09,282.25 1280.09,282.25 1355.97,390.55" stroke="#81909c" stroke-width="1" stroke-dasharray="4 3" fill="#81909c" fill-opacity=".11"/>
+<polyline points="1332.58,320.71 1392.81,320.71 1392.81,285.02 1332.58,285.02 1332.58,320.71" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="#c14c2b" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1294.00,370.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1294.00,302.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1294.00,234.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1362.00,370.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1362.00,302.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1362.00,234.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1430.00,370.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1430.00,302.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,350.72 1430.00,234.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1486.10,190.92 1362.00,302.10" stroke="#a06a10" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1317.80,279.66 1362.00,302.10" stroke="#c14c2b" stroke-width="2" stroke-dasharray="4 4" fill="none" fill-opacity=".11"/>
+<circle cx="1486.1" cy="190.92000000000002" r="4" fill="#a06a10"/>
+<text x="1491.1" y="203.92000000000002" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Camera</text>
+<circle cx="1406.2" cy="350.72" r="4" fill="#172f44"/>
+<text x="1418.2" y="369.72" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye</text>
+<circle cx="1362.0" cy="302.1" r="4" fill="#172f44"/>
+<text x="1368.0" y="296.1" fill="#172f44" font-size="13" font-family="DejaVu Sans">W</text>
+<circle cx="1317.8" cy="279.65999999999997" r="4" fill="#c14c2b"/>
+<text x="1253.8" y="273.65999999999997" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">probe</text>
+<text x="1201" y="478" fill="#172f44" font-size="14" font-family="DejaVu Sans">Historical HERE outline dashed</text>
+<rect x="24" y="508" width="1552" height="42" rx="4" fill="#172f44"/>
+<text x="42" y="536" fill="white" font-size="18" font-family="DejaVu Sans">β    3 m   /   yaw +90°     •     Glass 650 × 380 mm     •     foot +850 mm     •     Eye 84 of 1089 Glass hits</text>
+<text x="34" y="579" fill="#172f44" font-size="17" font-family="DejaVu Sans">01   Plan    +X →   +Z ↑</text>
+<polyline points="188.00,761.00 104.00,677.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="188.00,761.00 272.00,677.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="104.00,677.00 272.00,677.00" stroke="#00776e" stroke-width="4" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="167.42,689.60 222.02,689.60" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="184.64,761.00 184.64,689.60" stroke="#c14c2b" stroke-width="2" stroke-dasharray="5 3" fill="none" fill-opacity=".11"/>
+<polyline points="151.04,761.00 218.24,761.00" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="284.60,719.00 343.40,719.00" stroke="#a06a10" stroke-width="3" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<circle cx="184.64" cy="761.0" r="4" fill="#c14c2b"/>
+<text x="128.64" y="774.0" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">Chair</text>
+<circle cx="184.64" cy="689.6" r="4" fill="#c14c2b"/>
+<text x="194.64" y="673.6" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">foot</text>
+<circle cx="188.0" cy="761.0" r="4" fill="#172f44"/>
+<text x="195.0" y="777.0" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye / Seat</text>
+<circle cx="188.0" cy="789.98" r="4" fill="#172f44"/>
+<text x="152.0" y="807.98" fill="#172f44" font-size="13" font-family="DejaVu Sans">Cup</text>
+<circle cx="314" cy="719" r="4" fill="#a06a10"/>
+<text x="286" y="743" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Table +X</text>
+<circle cx="188" cy="719" r="4" fill="#172f44"/>
+<text x="196" y="716" fill="#172f44" font-size="13" font-family="DejaVu Sans">ZERO</text>
+<text x="34" y="883" fill="#172f44" font-size="14" font-family="DejaVu Sans">Chair plane trace   /   normal to Glass</text>
+<text x="423" y="579" fill="#172f44" font-size="17" font-family="DejaVu Sans">02   Elevation    +Z →   +Y ↑</text>
+<polyline points="483.40,765.50 731.40,765.50" stroke="#81909c" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="695.08,819.08 519.72,643.72" stroke="#a06a10" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="519.72,819.08 695.08,643.72" stroke="#4560ab" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="607.40,855.40 607.40,607.40" stroke="#00776e" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,714.97 607.40,691.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,734.50 598.10,734.50" stroke="#c14c2b" stroke-width="2" stroke-dasharray="3 2" fill="none" fill-opacity=".11"/>
+<polyline points="598.10,706.46 598.10,682.90" stroke="#c14c2b" stroke-width="4" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="545.40,753.10 545.40,712.80" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<circle cx="545.4" cy="714.97" r="4" fill="#172f44"/>
+<text x="552.4" y="702.97" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye</text>
+<circle cx="524.01" cy="709.39" r="4" fill="#172f44"/>
+<text x="473.01" y="693.39" fill="#172f44" font-size="13" font-family="DejaVu Sans">Cup</text>
+<circle cx="545.4" cy="734.5" r="4" fill="#172f44"/>
+<text x="505.4" y="743.5" fill="#172f44" font-size="13" font-family="DejaVu Sans">Seat</text>
+<circle cx="539.975" cy="731.4" r="4" fill="#172f44"/>
+<text x="546.975" y="752.4" fill="#172f44" font-size="13" font-family="DejaVu Sans">P</text>
+<circle cx="576.4" cy="671.88" r="4" fill="#a06a10"/>
+<text x="540.4" y="661.88" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Table</text>
+<circle cx="607.4" cy="731.4" r="4" fill="#00776e"/>
+<text x="633.4" y="731.4" fill="#00776e" font-size="13" font-family="DejaVu Sans">seam</text>
+<circle cx="598.1" cy="734.5" r="4" fill="#c14c2b"/>
+<text x="583.1" y="746.5" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">F</text>
+<text x="423" y="883" fill="#172f44" font-size="14" font-family="DejaVu Sans">−45°   /   0°   /   +45°    •    floor Y = 0</text>
+<text x="812" y="579" fill="#172f44" font-size="17" font-family="DejaVu Sans">03   Transverse    +X →   +Y ↑</text>
+<polyline points="890.00,821.00 1094.00,821.00 1094.00,617.00 890.00,617.00 890.00,821.00" stroke="#00776e" stroke-width="3" stroke-dasharray="none" fill="#00776e" fill-opacity=".11"/>
+<polyline points="930.80,764.90 1053.20,764.90 1053.20,673.10 930.80,673.10 930.80,764.90" stroke="#81909c" stroke-width="2" stroke-dasharray="none" fill="#81909c" fill-opacity=".11"/>
+<polyline points="967.01,744.27 1033.31,744.27 1033.31,705.51 967.01,705.51 967.01,744.27" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="#c14c2b" fill-opacity=".11"/>
+<polyline points="890.00,821.00 1094.00,617.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="890.00,617.00 1094.00,821.00" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="890.00,785.30 1094.00,785.30" stroke="#a06a10" stroke-width="2" stroke-dasharray="4 4" fill="none" fill-opacity=".11"/>
+<circle cx="890" cy="821.0" r="4" fill="#00776e"/>
+<text x="866" y="825.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">LL</text>
+<circle cx="1094" cy="821.0" r="4" fill="#00776e"/>
+<text x="1102" y="825.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">LR</text>
+<circle cx="1094" cy="617.0" r="4" fill="#00776e"/>
+<text x="1102" y="621.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">UR</text>
+<circle cx="890" cy="617.0" r="4" fill="#00776e"/>
+<text x="866" y="621.0" fill="#00776e" font-size="13" font-family="DejaVu Sans">UL</text>
+<circle cx="992" cy="719.0" r="4" fill="#172f44"/>
+<text x="998" y="713.0" fill="#172f44" font-size="13" font-family="DejaVu Sans">W</text>
+<circle cx="987.92" cy="790.4" r="4" fill="#c14c2b"/>
+<text x="993.92" y="803.4" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">F</text>
+<text x="812" y="883" fill="#172f44" font-size="14" font-family="DejaVu Sans">Stock grey   /   sacral seam dashed</text>
+<text x="1201" y="579" fill="#172f44" font-size="17" font-family="DejaVu Sans">04   Oblique    /    directed rays</text>
+<polyline points="1294.00,775.10 1430.00,775.10 1430.00,639.10 1294.00,639.10 1294.00,775.10" stroke="#00776e" stroke-width="2" stroke-dasharray="none" fill="#00776e" fill-opacity=".11"/>
+<polyline points="1355.97,795.55 1491.97,795.55 1416.09,687.25 1280.09,687.25 1355.97,795.55" stroke="#81909c" stroke-width="1" stroke-dasharray="4 3" fill="#81909c" fill-opacity=".11"/>
+<polyline points="1351.97,727.31 1396.17,727.31 1396.17,701.47 1351.97,701.47 1351.97,727.31" stroke="#c14c2b" stroke-width="2" stroke-dasharray="none" fill="#c14c2b" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1294.00,775.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1294.00,707.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1294.00,639.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1362.00,775.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1362.00,707.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1362.00,639.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1430.00,775.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1430.00,707.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1406.20,755.72 1430.00,639.10" stroke="#4560ab" stroke-width="1" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1486.10,595.92 1362.00,707.10" stroke="#a06a10" stroke-width="2" stroke-dasharray="none" fill="none" fill-opacity=".11"/>
+<polyline points="1317.80,684.66 1362.00,707.10" stroke="#c14c2b" stroke-width="2" stroke-dasharray="4 4" fill="none" fill-opacity=".11"/>
+<circle cx="1486.1" cy="595.92" r="4" fill="#a06a10"/>
+<text x="1491.1" y="608.92" fill="#a06a10" font-size="13" font-family="DejaVu Sans">Camera</text>
+<circle cx="1406.2" cy="755.72" r="4" fill="#172f44"/>
+<text x="1418.2" y="774.72" fill="#172f44" font-size="13" font-family="DejaVu Sans">Eye</text>
+<circle cx="1362.0" cy="707.1" r="4" fill="#172f44"/>
+<text x="1368.0" y="701.1" fill="#172f44" font-size="13" font-family="DejaVu Sans">W</text>
+<circle cx="1317.8" cy="684.66" r="4" fill="#c14c2b"/>
+<text x="1253.8" y="678.66" fill="#c14c2b" font-size="13" font-family="DejaVu Sans">probe</text>
+<text x="1201" y="883" fill="#172f44" font-size="14" font-family="DejaVu Sans">Historical HERE outline dashed</text>
+<text x="34" y="940" fill="#00776e" font-size="17" font-family="DejaVu Sans">Projected FOUR / rest</text>
+<text x="423" y="940" fill="#c14c2b" font-size="17" font-family="DejaVu Sans">Trial Glass / foot F</text>
+<text x="812" y="940" fill="#4560ab" font-size="17" font-family="DejaVu Sans">Eye rays / +45°</text>
+<text x="1201" y="940" fill="#a06a10" font-size="17" font-family="DejaVu Sans">Table / −45°</text>
+<text x="34" y="982" fill="#172f44" font-size="17" font-family="DejaVu Sans">W  (3, 2.4, −1)     •     P  (3, 1.1, −3.175)     •     PRETEND comparisons only     /     no mounted hinge, passage or bodily contact</text>
+</svg>

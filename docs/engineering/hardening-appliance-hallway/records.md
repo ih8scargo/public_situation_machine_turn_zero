@@ -822,3 +822,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Observationing Annex, independent origins and paired Sail Cloth](bill-xxii-janusite-atlas/annex-xxv.md)
 
 [XXV · Two Tuple Ships, room calibration and RE-Membering](bill-xxii-janusite-atlas/remembering-xxv.md)
+
+[XXV · Ordinary Chair and whole transverse Wall sweep](bill-xxii-janusite-atlas/chair-xxv.md)
