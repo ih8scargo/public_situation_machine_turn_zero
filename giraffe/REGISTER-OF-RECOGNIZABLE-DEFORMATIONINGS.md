@@ -47,3 +47,7 @@ The canonical wording of the material account is **100% JANUSITE RIBBONATING SUB
 Read historical “junction” inscriptions J01–J08 at their original source addresses. In current appointment read these as **POINTS STANDING TOWARD CON-Jointing-Menting**. Inherited qualifiers and held clearances travel with each address. A point title by itself grants no material passage.
 
 [Road-to-HEEx Commissioning §§ FOURTEEN–SEVENTEEN](../docs/architecture/constitutional-operationings/twenty-sixth-road-commissioning.md#fourteen--standing-toward-con-jointing-menting)
+
+## December 19, 2026 — CUBICAL · canonical form
+
+Resolve any conventional spelling or dictation variant for this office to **CUBICAL** when writing or displaying a current readback. Keep **CUBICAL** invariant when the count changes. Preserve exact archival quotations, signed evidence and source identifiers. Read **EX-TENT / EX-TENTS** as the countable length offices and **EX-TENTIONING** as the Line FOR Projectioning. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)

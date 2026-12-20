@@ -281,7 +281,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.GobbsOrdinaryPairedHereWitnes
     end
   end
 
-  test "antecedent Cubicle, prepared Camera and JANUSITE source keep their own limits" do
+  test "antecedent CUBICAL, prepared Camera and JANUSITE source keep their own limits" do
     alias PublicSituationMachineTurnZero.Architecture.{
       CardMotor,
       CardRelationings,
@@ -300,18 +300,18 @@ defmodule PublicSituationMachineTurnZero.Grounding.GobbsOrdinaryPairedHereWitnes
 
     import MaterialRibbon, only: [norm: 1, sub: 2]
 
-    cubicle = CubicalConstruction.model()
-    assert [lower, upper] = cubicle.footings
+    cubical = CubicalConstruction.model()
+    assert [lower, upper] = cubical.footings
     assert lower.minimum == [0, 0, 0] and upper.maximum == [6, 6, 6]
     assert lower.maximum == [6, 3, 6] and upper.minimum == [0, 3, 0]
     assert lower.entrance_reference == [3.0, 3.0, 0.0]
 
-    assert CubicalConstruction.inscription(cubicle, "footing-one-floor").id !=
-             CubicalConstruction.inscription(cubicle, "footing-one-ceiling").id
+    assert CubicalConstruction.inscription(cubical, "footing-one-floor").id !=
+             CubicalConstruction.inscription(cubical, "footing-one-ceiling").id
 
-    assert cubicle.actual_footings == [] and cubicle.circuit.ceiling_passage == :unproved
-    assert Enum.all?(cubicle.footings, &(is_nil(&1.actual_entrance) and not &1.acquired))
-    assert cubicle.inherited_janusite.transfer_to_new_wedges == nil
+    assert cubical.actual_footings == [] and cubical.circuit.ceiling_passage == :unproved
+    assert Enum.all?(cubical.footings, &(is_nil(&1.actual_entrance) and not &1.acquired))
+    assert cubical.inherited_janusite.transfer_to_new_wedges == nil
 
     initial = CardMotor.initial()
     assert {:error, _} = CardMotor.command(initial, :ft, "apron", %{})
@@ -351,11 +351,11 @@ defmodule PublicSituationMachineTurnZero.Grounding.GobbsOrdinaryPairedHereWitnes
 
     if destination = System.get_env("PSM_GOBBS_ORDINARY_PAIRED_ANTECEDENT") do
       evidence = %{
-        historical_cubicle: %{
+        historical_cubical: %{
           whole_dimensions: [6, 6, 6],
           lower: lower,
           upper: upper,
-          actual_footings: cubicle.actual_footings
+          actual_footings: cubical.actual_footings
         },
         ordinary_apron: %{
           reversible_presentation: true,

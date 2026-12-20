@@ -78,9 +78,9 @@ continuity. A mature Spooling Gallery or numbered future station trace is not bu
 `Architecture.Extent` holds an explicit 3D domain object: radius 4.5, top 0,
 bottom -2.5, and bounded X/Y/Z ranges. These are rehearsal coordinates, not claimed
 terrestrial dimensions. CUBICAL here is genuinely volumetric; its first top/end-on
-Regarding can look disc-like. It is not a cubicle, a flat SVG, or a little container
-for the entire machine. Fountaining and the underlying course stand through the
-page beyond this differentiated extent.
+Regarding can look disc-like. The CUBICAL retains its bounded, three-dimensional
+geometry in this view. Fountaining and the underlying course extend through the
+page beyond this differentiated EX-TENT.
 
 The renderer projects the same top, bottom and side surfaces in CSS 3D. Its 24
 side facets approximate the continuous cylindrical boundary; they are not 24
