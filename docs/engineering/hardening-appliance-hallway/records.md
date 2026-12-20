@@ -856,3 +856,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occurrence through the seated Monitor, NINTH, phone rotation and Return. XXVI retains construction. AT REST YELLOW.
 
 [Bill XXVI · CR-122 Received · conjoint SEALING](bill-xxii-janusite-atlas/seal-xxvi-receiving.md)
+
+[Bill XXVI · CR-122 conjoint Snail House](bill-xxii-janusite-atlas/seal-xxvi.svg) · [Gallery SEAM, Pillars and signed joints](bill-xxii-janusite-atlas/seal-xxvi.md) · [Replay](bill-xxii-janusite-atlas/seal-xxvi.py) · [Measurements](bill-xxii-janusite-atlas/seal-xxvi.json)

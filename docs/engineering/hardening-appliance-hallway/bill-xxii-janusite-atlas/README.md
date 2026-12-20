@@ -2,6 +2,16 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+[CR-122 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4bee776c8cc2c0646aafacc23bcd6ab02dc1a48/docs/correspondencing/conjoint-recommissioning-xxxvi-sealing-groundward-four-pillars-eight-by-four-bumps-gallery-seam-2026-12-20.md) · [Receiving Return](seal-xxvi-receiving.md) · [Signed joint register](seal-xxvi.md) · [Coordinates](seal-xxvi.json) · [Replay](seal-xxvi.py)
+
+**Start at Tube 08.** Follow the green line through the red overlap to Floor center 09, then up to Door center 11. Compare the two cuts beneath P. Return to your Chair in panel 12.
+
+[![Conjoint Snail House from Ground to NINTH](seal-xxvi.svg)](seal-xxvi.svg)
+
+## Seven predecessor controls · CR-121
+
+The [original Atlas](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1658f3de3d36a23268c67e0e1ddfe239ae9c590c/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md) remains available. The upper EIGHT-by-FOUR rises from one Groundward FOUR. The flat extra rear FOUR is retired. Earlier illustrations below preserve the comparisons that led here.
+
 [Commission CR-121](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb4282f292fab750de5b3bc3c916bff91d71d29f/docs/correspondencing/conjoint-recommissioning-xxxvi-snail-house-machine-atlas-roundabout-siphoning-mobile-aperture-2026-12-20.md) · [Receiving Return](house-xxvi-receiving.md) · [Joint register](house-xxvi-joints.md) · [Plate register and archive](house-xxvi-register.md) · [Numerical record](house-xxvi.json) · [Replay](house-xxvi.py)
 
 Begin at your own Chair. Locate the Monitor, the phone and the red line from seated Eye S to the issued cross W. The Table and the other room remain in place as you change your view. Each room has its own Holding, scale, File and receiver. The shared geometry is in EX-TENTS. Room coordinates are in metres. Both rooms are synthetic.
@@ -14,11 +24,11 @@ Begin at your own Chair. Locate the Monitor, the phone and the red line from sea
 
 G is the Post foot. ONE is the elected Seat reference above it. The separate Chair marks preserve the freedom to sit elsewhere. The rooms share neither an origin nor a physical registration. The second Tuple Ship is an independent participant. Either participant may look through either chart.
 
-## 02 · HERE, THERE and the Long Leg
+## 02 · Historical rear-square test and the Long Leg
 
 [![Two FOUR squares and Groundward receivers](house-xxvi-frame.svg)](house-xxvi-frame.svg)
 
-Reliable HERE lowered 2.4 overlays grounded-HERE corner for corner. The native prepared THERE from Pocketing ONE is vertical. Its center is 1.160936 to the side of G. It cannot be used as the horizontal FOUR directly behind the Seat without another registration. The rear face, its separation and its Folder attachment remain open.
+Reliable HERE lowered 2.4 overlays grounded-HERE. Pocketing ONE THERE remains vertical. The older rear-square test above has no installation authority.
 
 ## 03 · From the Seat to the roof
 
@@ -50,6 +60,6 @@ The Eye ray meets four sections. Only the first lies on the finite S → W segme
 
 The same glass marker can be reconstructed from each drawing. In the trial grip, turning the phone about its screen center moves the Eye line outside the short edge. Screen direction, view motion and permission to operate must be checked separately. These drawings demonstrate signed projections. The [later native gesture comparison](house-xxvi-joints.md#later-executable) confirms both upright signs and refuses both landscape poses. Live pairing and physical calibration remain unverified.
 
-**Reproduction.** Run `python docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.py` with NumPy and Node 24 in this checkout. The script reads Git objects 161fc1ba and 31801b00 plus the later gesture comparison a9d6f7df, tests both room frames, and rebuilds the drawings, data and register. [The previous entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31801b00e2541320d36f0da3fda59480fb7d1d6a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md) remains available with its control history.
+**Historical reproduction.** In a separate checkout of 1658f3de run `python docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.py` with NumPy and Node 24 in this checkout. The script reads Git objects 161fc1ba and 31801b00 plus the later gesture comparison a9d6f7df, tests both room frames, and rebuilds the drawings, data and register. [The previous entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31801b00e2541320d36f0da3fda59480fb7d1d6a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md) remains available with its control history.
 
 Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.

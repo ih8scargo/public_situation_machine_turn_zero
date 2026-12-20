@@ -1,8 +1,10 @@
-# Current plate register · 20 December 2026
+# Historical CR-121 plates · 20 December 2026
 
-The [Atlas](README.md) opens on seven signed comparisons. The [old entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31801b00e2541320d36f0da3fda59480fb7d1d6a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md) and all 66 prior pictures retain their original bytes. Replaced means a new plate now answers the named question. Retired means omitted from the current sequence. Retained controls remain available for the narrower question shown. None supplies mounted acceptance.
+[Current conjoint plate](seal-xxvi.svg) · [CR-122 joint register](seal-xxvi.md) · [Immutable prior index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1658f3de3d36a23268c67e0e1ddfe239ae9c590c/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-register.md). The flat rear FOUR comparison is retired.
 
-|Current plate|Source and control|
+The [Atlas](README.md) retains seven signed comparisons. The [old entrance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31801b00e2541320d36f0da3fda59480fb7d1d6a/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md) and all 66 prior pictures retain their original bytes. Replaced means a new plate now answers the named question. Retired means omitted from the current sequence. Retained controls remain available for the narrower question shown. None supplies mounted acceptance.
+
+|Historical plate|Source and control|
 |---|---|
 |[01 · Independent rooms](house-xxvi-rooms.svg)|[Replay](house-xxvi.py) · [signed data](house-xxvi.json) · Synthetic plan and elevation, Chair offset and fixed peer|
 |[02 · Two FOUR receivers](house-xxvi-frame.svg)|[Replay](house-xxvi.py) · [signed data](house-xxvi.json) · Prepared THERE fails the rear Ground test|
