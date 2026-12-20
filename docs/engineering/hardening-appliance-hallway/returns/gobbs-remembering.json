@@ -1,0 +1,91 @@
+{
+  "office": "Gobbs · XXV RE-Membering",
+  "entry": {
+    "commit": "d8436cba76b0ef3662acf8a66d78ee569b4ba193",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-remembering.json"
+  },
+  "candidate": "3ec878c980960026b01c45b19451530493448bb3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Chart selection preserves receiver evidence and restores the view."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The Seat-back status distinguishes a chosen point from underdetermined Monitor depth."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmations keep their own event identities."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft changes preserve filed opening readback."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Snapshot and Return have no new acquisition."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Retain the issued RibbonSection interval and refuse a new debit."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Retained TURN inherits the opening across distinct material revisions."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Foreign Holding, stale confirmation and unknown receiver refuse. No TURN is needed for PRETEND."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "39 of 41 scoped tests passed. Both existing IA-03 adverse witnesses persist. 307 JS tests passed.",
+      "evidence": {
+        "commit": "5da74b8339e332c1b71c21656bd352d0192f918f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/remembering.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic owners on loopback. Independent pre-Hailing scales in each owner order, reload and exact recall, foreign owner and stale packet refusals, two signed charts, decline, absent TURN refusal, exact Return and resumed readback without acquisition.",
+      "evidence": {
+        "commit": "5da74b8339e332c1b71c21656bd352d0192f918f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/remembering.md"
+      },
+      "served": "3ec878c980960026b01c45b19451530493448bb3",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-18",
+        "AC-21",
+        "AC-25",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
