@@ -1,0 +1,79 @@
+{
+  "office": "Gobbs · XXV leading and trailing Toes",
+  "entry": {
+    "commit": "c1f84566707ef38f9028bef36eb850b908a3fc2d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-toes.json"
+  },
+  "candidate": "fe2348ca2ee281e7fb3397cbdad27a81ad27d1a9",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Reciprocal signed readings preserve the source and Bearing on Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Existing Stringing status distinguishes section end, filed return and terminal."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "TURN zero cannot inherit the sender’s purchase. Pocketing and accepted comparison persist."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Acquired File identity and revision stay bound during later drafting."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "One registered source interval and directed Toes with no stock debit."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Altered order, predecessor, Holding and revision refuse. Landinging remains nil."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "30 scoped native tests with two inherited morphology failures. 307 JavaScript passes. Paired Bar, acquired revision after redraft, ordered Toes, distinct section end and terminal inheritance. No protected edits.",
+      "evidence": {
+        "commit": "f44a3f9ee5b2df314eedd2da2ee61c4f4df98a95",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/toes.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic profiles on loopback through NINTH and Understage. Read signed acquired A/B charts, decline advancement, snapshot, exact Return, unacquired refusal and private B comparison.",
+      "evidence": {
+        "commit": "f44a3f9ee5b2df314eedd2da2ee61c4f4df98a95",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/toes.md"
+      },
+      "served": "fe2348ca2ee281e7fb3397cbdad27a81ad27d1a9",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-18",
+        "AC-25",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
