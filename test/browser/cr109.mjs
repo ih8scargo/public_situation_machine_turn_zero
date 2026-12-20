@@ -32,8 +32,7 @@ async function approach(profile, [width,height,input]) {
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
-  await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
-    button(form.locator('[name="profile[action]"][value="return"]'))])
+  await form.locator('[name="profile[action]"][value="return"]').press("Enter")
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
   await open(page.locator("#at-rest-things"))
@@ -209,7 +208,13 @@ try {
     await a.act("outcome",/recorded separately/)
     assert.match(await a.field("status").textContent(),/returned/)
     await b.field("invitation").fill(invitation)
-    assert.deepEqual(await b.act("metadata",receipt),record)
+    const answered=await b.act("metadata",receipt)
+    if(record.seam_accounts) {
+      assert.equal(record.seam_accounts.disposition,"Hailing received · prepared seam comparison")
+      assert.deepEqual(answered,{...record,seam_accounts:{
+        ...record.seam_accounts,disposition:"Hailing returned · prepared seam comparison"
+      }})
+    } else assert.deepEqual(answered,record)
     evidence.separateAnswer=true
   }
   const left=record.issuing, right=record.receiving
