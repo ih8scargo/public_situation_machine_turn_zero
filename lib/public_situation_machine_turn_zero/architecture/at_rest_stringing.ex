@@ -3,8 +3,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AnchoredProjectioning,
     AtRestNativeIII,
+    CardMotor,
     CardRelationings,
+    CardThreshold,
+    ClaspedPassage,
     ClaspedSections,
     ClosingFraming,
     Computatorium,
@@ -18,10 +22,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     SeamContacts,
     SeatEqualization,
     TerminalBearinging,
-    TheatreStanding
+    TheatreMotor,
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Grounding
+  alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
 
   def read(cards, sources, holding) do
     draft = FurnishingSurface.read(cards)["text"]
@@ -41,6 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       section: section(cards, draft, seam),
       acquired: acquired(cards, turn, returned),
       returned_section: returned,
+      wall_election: wall_election(cards, holding),
       terminal_transport: TerminalBearinging.read(cards),
       table: FurnishingSurface.ordinary_table(cards),
       mixing: sources["mixing-down-under"].shapes,
@@ -217,6 +225,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
 
       %{
         section: frame.registration,
+        wall_calibration:
+          wall_calibration(cards, t, road, r["headTail"]["carrier"]["projectedToes"]),
         holding: holding,
         file: b.file,
         pocket: b.pocket,
@@ -247,6 +257,118 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
       _ -> nil
     end
   end
+
+  # A Theatre election belongs to the next prospective office. Never infer one
+  # from an acquired anchor, an ordinary saved TWO or the other owner's FOUR.
+  def wall_election(cards, holding) when is_binary(holding) do
+    with true <- cards["developed_pretend"],
+         %{"ship" => ^holding, "index" => index, "anchored" => %{"index" => anchor}} <-
+           TheatreStanding.current_turn(cards),
+         %{
+           "from" => ^index,
+           "preceding" => ^anchor,
+           "surface" => "table",
+           "wall" => "wall",
+           "pocket" => id,
+           "address" => [_, _] = address,
+           "origin" => origin,
+           "fraction" => f
+         } = e <-
+           get_in(cards, ~w(theatre_standing election)),
+         [%{"key" => ^id} = pocket | _] <- ClaspedPassage.elected_pockets(cards),
+         true <-
+           cards["pocket"] == pocket and
+             cards["pocket_reference"] == %{"pocket" => id, "address" => address},
+         true <- SeventeenthReference.bounded_address?(address),
+         true <- Enum.any?(CardThreshold.source()["material"], &(&1["fraction"] == f)),
+         %{"point" => ^origin, "reciprocal" => other} <-
+           CardThreshold.pocket_reference(pocket, address, "A"),
+         %{"ready" => true, "election" => ^e} <- TheatreMotor.read_rule(cards),
+         :ok <- TheatreMotor.qualify(cards, %{"id" => id}) do
+      %{
+        from: index,
+        preceding: anchor,
+        pocket: id,
+        address: address,
+        fraction: f,
+        origin: %{"A" => origin, "B" => other},
+        acquired: false
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def wall_election(_, _), do: nil
+
+  # A retained tunnel carries its opening's calibration. Replaying it as a
+  # fresh aperture from the last terminal would change the departure frame.
+  defp wall_calibration(cards, turn, road, projected_toes) do
+    turns = cards["traversaling_purchase"]["turns"]
+    index = turn["index"]
+    pocket = turn["aperture"]
+    address = turn["address"]
+    wall = CardMotor.source()["wall"]
+
+    with %{"openedAt" => n, "pocket" => ^pocket} when is_integer(n) and n > 0 and n <= index <-
+           turn["succession"]["tunnel"],
+         %{"index" => ^n, "ship" => ship, "plane" => plane, "regarding" => regarding} = opening <-
+           Enum.at(turns, n - 1),
+         true <- ship == turn["ship"] and plane == turn["plane"],
+         previous = if(n > 1, do: Enum.at(turns, n - 2)),
+         base = AnchoredProjectioning.registration(n, previous, plane, regarding),
+         true <- base == opening["anchored"],
+         true <- turn["anchored"] == carried_anchor(base, turn, Enum.at(turns, -2)),
+         true <- base["developed"] == road["developed"] and base["six"] == road["chord"],
+         true <- turn["groundwardZero"] == TraversalingPurchase.medium()["zero"],
+         true <- turn["sacral"] == CardRelationings.continuing()["pivot"]["sacral"],
+         true <- base["index"] == [n, pocket, address],
+         [lead, trail] <- projected_toes do
+      anchor = turn["anchored"]
+
+      signed =
+        for chart <- ~w(A B), into: %{} do
+          point = &CardRelationings.point(&1, chart)
+
+          {chart,
+           %{
+             card: CardMotor.face(6, chart)["id"],
+             path: Enum.map(wall["path"], point),
+             projected_leading: point.(lead),
+             projected_trailing: point.(trail),
+             inherited: point.(anchor["inheritedProjectioning"]),
+             zero: point.(turn["groundwardZero"]),
+             sacral: point.(turn["sacral"])
+           }}
+        end
+
+      %{
+        wall: Map.take(wall, ~w(id bearing legs source alignment)),
+        charts: signed,
+        index: [index, pocket, address],
+        preceding: anchor["preceding"],
+        opened_at: n,
+        from_face: anchor["fromFace"],
+        calibration: anchor["calibrationing"],
+        developed: anchor["developed"],
+        chord: anchor["six"],
+        seven: anchor["seven"]
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp carried_anchor(base, %{"succession" => %{"office" => "retained-tunnel"}} = turn, prior)
+       when is_map(prior) do
+    Map.merge(base, %{
+      "index" => [turn["index"], turn["aperture"], turn["address"]],
+      "preceding" => [prior["index"], prior["aperture"], prior["address"]],
+      "office" => "Accumulationing ALONG the acquired tunnel"
+    })
+  end
+
+  defp carried_anchor(base, _, _), do: base
 
   defp acquired(%{"piece" => %{"id" => id}}, %{"index" => index} = turn, returned) do
     path =

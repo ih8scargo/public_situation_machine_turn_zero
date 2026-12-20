@@ -295,9 +295,24 @@ try {
         assert.deepEqual(reading.material.returned_section,filed)
         const text=await status.textContent()
         assert.ok(text.includes(filed.occurrence) && text.includes(filed.file.revision))
+        const calibration=filed.wall_calibration
+        assert.deepEqual(calibration.index,[filed.turn,filed.pocket,filed.address])
+        assert.equal(calibration.opened_at,1)
+        assert.equal(calibration.preceding,null)
+        assert.equal(calibration.wall.id,"tuple:re-step-wall")
+        assert.equal(calibration.wall.alignment,null)
+        assert.equal(reading.material.wall_election,null)
+        assert.match(text,/No qualified prospective Wall election/)
+        const face=calibration.charts[side]
+        assert.ok(text.includes("Wall · Card SIX · "+face.card))
+        assert.equal(face.card,"eighteenth:configuration/"+(side==="A"?"here":"across")+"/6")
+        near(calibration.developed-calibration.chord,calibration.seven.available)
+        near(calibration.seven.three.projected,calibration.seven.four.return)
         const chart=filed.charts[side]
         const xyz=p=>p.map(n=>n.toFixed(6)).join(", ")
         assert.ok(text.includes("Leading Toe ["+xyz(chart.leading)+"] TOWARD trailing Toe ["+xyz(chart.trailing)+"]"))
+        assert.ok(text.includes("Projected Toes ["+xyz(face.projected_leading)+"] → ["+xyz(face.projected_trailing)+"]"))
+        assert.ok(text.includes("Inherited point ["+xyz(face.inherited)+"]"))
         assert.ok(text.includes("Section end ["+xyz(chart.section_end)+"]"))
         assert.ok(text.includes("Tail direction ["+xyz(chart.direction)+"]"))
         assert.ok(text.includes("Next purchase reference at Tail ["+xyz(chart.terminal)+"]"))
@@ -309,6 +324,7 @@ try {
       assert.deepEqual((await read()).material.returned_section,filed)
     } else {
       assert.equal(filed,null)
+      assert.match(await status.textContent(),/No verified Wall calibration/)
       assert.match(await status.textContent(),/No qualified returned section/)
     }
     await press('[data-architecture="return"]')

@@ -380,6 +380,21 @@ export class RecursiveRegarding {
         `Filed return [${point(signed.filed_return)}]. Next purchase reference at Tail [${point(signed.terminal)}]. ` +
         "Landinging and next physical Toe held. No material taken." :
         " No qualified returned section. Next purchase held."
+      const calibration = returned?.wall_calibration
+      const face = calibration?.charts[this.side]
+      const wall = face ?
+        ` Wall · Card SIX · ${face.card} · first leg ${calibration.wall.legs[0].knownExtent.toFixed(6)}. ` +
+        `Anchor TURN ${calibration.index[0]} · opened ${calibration.opened_at} · ` +
+        `chord ${calibration.chord.toFixed(6)} · developed ${calibration.developed.toFixed(6)} · ` +
+        `SEVEN remaining ${calibration.seven.remaining.toFixed(6)} · fraction ${calibration.seven.humanFraction ?? "unelected"}. ` +
+        `Projected Toes [${point(face.projected_leading)}] → [${point(face.projected_trailing)}]. ` +
+        `Inherited point [${point(face.inherited)}]. Wall alignment held.` :
+        " No verified Wall calibration for this occurrence."
+      const election = material.wall_election
+      const prospective = election ?
+        ` Prospective Wall from TURN ${election.from} · ${election.pocket} [${election.address}] · ` +
+        `fraction ${election.fraction} · origin [${point(election.origin[this.side])}]. No acquisition.` :
+        " No qualified prospective Wall election."
       const transfer = material.terminal_transport
       const native = material.acquired ? `TURN ${material.acquired.turn}` : "Prepared material account"
       return {mode: "framing", section: this.section, source, side: this.side,
@@ -389,7 +404,7 @@ export class RecursiveRegarding {
           (this.snapshot ? ` Snapshot ${this.snapshot.source} elected.` : "") +
           (transfer ? ` Terminal Bearinging · TURN ${transfer.terminal.turn} → ${transfer.head.turn} · ` +
             `${transfer.charts[this.side].signed_degrees.toFixed(6)}° · computational receipt.` : "") +
-          " Installed Valve and receiving fit remain open." + reference}
+          " Installed Valve and receiving fit remain open." + reference + wall + prospective}
     }
     const corner = this.source.corners[this.corner]
     const receiver = seat.receivers.find(item => item.key === seat.pocket)

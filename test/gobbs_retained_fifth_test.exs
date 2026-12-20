@@ -375,6 +375,102 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     refute AtRestStringing.returned_section(changed, @holding)
   end
 
+  test "one Wall carries distinct calibrated TURNs and ordered projections", s do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestStringing
+    first = AtRestStringing.returned_section(s.first, @holding)
+    second = AtRestStringing.returned_section(s.held, @holding)
+    a = first.wall_calibration
+    b = second.wall_calibration
+    assert a.wall == b.wall
+    assert b.preceding == a.index
+    assert b.index == [2, second.pocket, second.address]
+    assert a.opened_at == b.opened_at and b.opened_at == 1
+    assert b.charts == a.charts
+    assert b.calibration == a.calibration
+    assert b.seven["humanFraction"] == nil
+    assert b.seven["particular"] == nil
+    assert_in_delta b.seven["remaining"], b.developed - b.chord, 1.0e-12
+    assert [known, nil, nil] = Enum.map(a.wall["legs"], & &1["knownExtent"])
+    assert_in_delta known, 4 * :math.sqrt(2), 1.0e-12
+    assert a.wall["alignment"] == nil
+    refute a.charts["A"].card == a.charts["B"].card
+
+    for chart <- ~w(A B) do
+      signed = b.charts[chart]
+      point = &CardRelationings.point(&1, chart)
+      assert signed.path == Enum.map(CardMotor.source()["wall"]["path"], point)
+
+      assert [signed.projected_leading, signed.projected_trailing] ==
+               Enum.map(receipt(s.held)["headTail"]["carrier"]["projectedToes"], point)
+
+      assert signed.zero == point.([3, 0, -2])
+      assert signed.sacral == point.(current(s.held)["sacral"])
+    end
+
+    for {key, value} <- [
+          {~w(anchored preceding), nil},
+          {~w(anchored seven remaining), -1},
+          {~w(anchored fromFace), "B"},
+          {~w(groundwardZero), [0, 0, 0]},
+          {~w(sacral), [0, 0, 0]}
+        ] do
+      changed = put_in(s.held, ["traversaling_purchase", "turns", Access.at(-1)] ++ key, value)
+      refute AtRestStringing.returned_section(changed, @holding).wall_calibration
+    end
+
+    refute AtRestStringing.wall_election(s.held, @holding)
+  end
+
+  test "a prospective Theatre Wall requires the exact election and both Lanterning Bugs" do
+    alias PublicSituationMachineTurnZero.Architecture.{AtRestStringing, CardThreshold}
+    [first, second] = CardThreshold.source()["pockets"]
+
+    setup =
+      CardMotor.initial()
+      |> Map.put("developed_pretend", true)
+      |> command("originate_rooming", %{"name" => "PRETEND", "door" => "ROOMING/01"})
+      |> command("take_seat")
+
+    prior =
+      for {p, i} <- Enum.with_index([first, second, first, second, first, second, first]),
+          reduce: setup do
+        c ->
+          c
+          |> command("puff_seat")
+          |> command("elect_pocket", %{"id" => p["key"]})
+          |> command("open_pocket", %{"id" => p["key"], "preceding" => i})
+      end
+
+    made =
+      prior
+      |> command("puff_seat")
+      |> command("fashion", %{"text" => "G · continuing at SEVEN", "door" => "ROOMING/01"})
+
+    pending =
+      made
+      |> command("regard_posture", %{"posture" => "CLASPING"})
+      |> command("stage_clasped", %{"id" => made["piece"]["id"]})
+      |> command("theatre_elect", %{"u" => "0.12", "v" => "-0.08", "index" => 2})
+
+    refute AtRestStringing.wall_election(pending, @holding)
+    poised = command(pending, "theatre_rule", %{"condition" => "seated", "effect" => "footing"})
+
+    assert %{from: 7, fraction: 0.5, address: [0.12, -0.08], acquired: false} =
+             e = AtRestStringing.wall_election(poised, @holding)
+
+    assert e.origin["B"] == CardRelationings.point(e.origin["A"], "B")
+    assert current(poised) == current(prior)
+    refute AtRestStringing.wall_election(poised, "foreign")
+
+    for {key, value} <- [
+          {~w(theatre_standing election preceding), nil},
+          {~w(views A interpolation), 0.75},
+          {~w(pocket_reference address), [0, 0]}
+        ] do
+      refute AtRestStringing.wall_election(put_in(poised, key, value), @holding)
+    end
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 
