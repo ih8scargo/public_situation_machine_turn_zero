@@ -397,12 +397,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
           "door" => ^door,
           "source" => ^pocket,
           "address" => assigned,
-          "receiver" => ^lock,
+          "receiver" => signed,
           "placement" => "from-within",
           "materialReceipt" => nil,
           "predecessor" => prior
         } = successor
-        when assigned == address ->
+        when assigned == address and signed == lock ->
           with %{"reference" => reference, "reading" => ^first} <-
                  Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")),
                true <-
