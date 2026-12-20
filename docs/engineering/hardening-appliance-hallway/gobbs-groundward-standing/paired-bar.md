@@ -18,7 +18,7 @@ Seven focused ExUnit tests passed on the compiled development build, including p
 
 ### Ordinary use
 
-With a signed draft and finite directed Tail in the current Holding, select NINTH Perch. Open Understage, Architecture, Framing and the ON-ON Bar. Place one fingertip on each half of the gold Bar. Slide along the Bar. Both touches stay associated with the halves they first held. The caption shows L, R, common motion and Δ. The status includes the chart, Pocketing address and TURN. Lift either finger to discard the preview. No save, sound, material acquisition or RE-STEP is part of the paired operation.
+With a signed draft and finite directed Tail in the current Holding, select NINTH Perch. Open **Understage**, then **Registered architecture → Recursive framing → NINTH · ON-ON**. Place one fingertip on each half of the gold Bar. Slide along the Bar. Both touches stay associated with the halves they first held. The caption shows L, R, common motion and Δ. The status includes the chart, Pocketing address and TURN. Lift either finger to discard the preview. No save, sound, material acquisition or RE-STEP is part of the paired operation.
 
 ### Connected results
 
@@ -37,3 +37,18 @@ Each contact uses the existing six steps per projected Bar span. L drives the fi
 Chromium dispatched touch through the rendered canvas at 1280×920 and 390×844. Both passed all five comparisons, cancellation and deliberate loss of capture on each side. The tests compared the complete architecture reading, caption, Standing, receiver revision and Camera view after release. A single mouse drag then reached station 1 and keyboard Return restored the view. No page errors were recorded. These are browser-generated contacts, not a physical touchscreen trial.
 
 The first replay exposed an absent pair field before entry versus null after release. Initialization now sets null on both sides. The fix is confined to the ON-ON readback. The earlier Pointing prospect-key difference remains scoped to that separate operation.
+
+## Final Engineering Return
+
+Implemented on the existing [Bar and Pocketing path](https://github.com/ih8scargo/public_situation_machine_turn_zero/compare/87a3b18fbf8fe533c28d549d6a4a0be51a7c9960...1aaea2ece7d92fbe1f4bbf5487b280bffcb32ecd). [Interim notification](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7885298934) · [Connected notification](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7885383676) · [Hallway disposition](../returns/gobbs-paired-bar.json) · [Invariants Return](../../../architecture/constitutional-invariants/rounds/gobbs-paired-bar/return.json)
+
+The application changes are confined to AtRestOnOn, the ON-ON LiveView event, the aperture dispatcher and RecursiveRegarding. The separate SeventhBar stage writer remains unchanged. Releasing either contact discards the pair rather than converting the remaining touch into a single move. The ordered FOUR is drawn from the actual draft receiver. The native pose is a reversible comparison only. This work supplies no authority to advance a TURN, alter a File, qualify a physical joint or operate a visiting Screen.
+
+### Verification and limits
+
+- Seven focused native tests passed against the test build. The 307 JavaScript tests passed separately. Both connected synthetic touch layouts passed on the exact executable above.
+- The first full run started before the disposable test database existed. I created and migrated it, then reran verification separately from the browser database.
+- The baseline morphology check expects a registered pair of document digests. [Earlier CUBICAL source revision](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/26f844d81b1b1920e1707c1a72a438ec1956bb11) changed both giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md and giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md. The baseline and candidate have identical copies. I reproduced the same two failures at lines 86 and 127 of morphological_inspectioning_test.exs using the archived baseline's inspection modules, test and source records. I left the protected expectations and documents intact.
+- The completed scripts/codex-development verify rerun passed the local architecture checks and reached 710 ExUnit tests with 707 passed, 2 failed and 1 skipped. Only the two reproduced IA-03 morphology checks failed. The aggregate local lane is recorded as failed. Connected paired PRETEND passed within the scope above.
+
+**Disposition · implementation published, release held.** AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. No production deployment.
