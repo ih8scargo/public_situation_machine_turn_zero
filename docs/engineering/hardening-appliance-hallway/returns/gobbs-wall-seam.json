@@ -1,0 +1,79 @@
+{
+  "office": "Gobbs · XXV Wall paired seam follow-up",
+  "entry": {
+    "commit": "1d380bccc9907ddcfd4383fa2c56e85e1d8724f6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-wall-seam.json"
+  },
+  "candidate": "a4e3de4949b311f24e4541232dbca8bfd24ec422",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Each preview recomputes the prior face and ordered edges."
+    },
+    {
+      "id": "AC-03",
+      "disposition": "continuing",
+      "account": "Opposite-half contacts still use the actual elected Bar."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Existing paired status and exact Return preserved."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Holding, receiver revision and current subject rechecked."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Preview remains disposable and single movement is preserved."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Missing preparation, stale tokens, bounds and foreign controls refuse."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "39 scoped tests with two inherited IA-03 failures. Separate matched event comparison and 307 earlier JS passes on the identical asset tree.",
+      "evidence": {
+        "commit": "831e7cf691d9158310f3c86ddc84375f32f6c1d1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall-seam.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic profiles on loopback through NINTH and Understage. Exact connected paired preview on both synthetic touch layouts. Release, lost capture, single contact and exact Return.",
+      "evidence": {
+        "commit": "831e7cf691d9158310f3c86ddc84375f32f6c1d1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall-seam.md"
+      },
+      "served": "a4e3de4949b311f24e4541232dbca8bfd24ec422",
+      "check": "test/browser/gobbs_paired_bar.mjs",
+      "covers": [
+        "AC-02",
+        "AC-03",
+        "AC-05",
+        "AC-14",
+        "AC-21",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
