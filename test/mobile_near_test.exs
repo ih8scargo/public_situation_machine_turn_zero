@@ -16,6 +16,38 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)
     assert length(atlas.bearings) == 8
+    r = atlas.seating
+    assert r.eye == [3, 1.63, -3]
+    assert r.issuing == [3, 2.4, -1]
+    assert r.screen_residual < 1.0e-9
+    assert_in_delta r.outward.extent, 2.143105224, 1.0e-9
+    assert_in_delta r.outward.signed_angle, 68.943294409, 1.0e-9
+    assert r.returning.signed_angle == -r.outward.signed_angle
+    assert r.outward.signed_b == Enum.reverse(r.returning.signed_b)
+    assert length(r.binding.squares) == 4
+    assert is_nil(r.binding.installed)
+
+    for square <- r.binding.squares do
+      assert square.placed != square.original == (square.id == "field-side")
+      assert_in_delta square.from_two.parameter + square.toward_two.parameter, 1, 1.0e-9
+      assert norm(sub(sub(square.center, r.binding.table), square.table)) < 1.0e-9
+
+      for {point, b} <- Enum.zip(square.placed, square.b),
+          do: assert(norm(sub(point, CardRelationings.native_point(b, "B"))) < 1.0e-9)
+    end
+
+    for node <- r.point_course do
+      assert_in_delta norm(sub(node.tip, r.issuing)), 6, 1.0e-9
+      assert norm(sub(node.a, CardRelationings.native_point(node.b, "B"))) < 1.0e-9
+    end
+
+    [base, half, raised, neutral, down, up] = atlas.scissors
+    assert base == neutral
+    assert [base.tilt, half.tilt, raised.tilt] == [0, 45, 90]
+    assert half.lower == base.lower and raised.lower == base.lower
+    assert down.table == base.table and up.table == base.table
+    assert down.seam == up.seam
+    assert down.lower != up.lower
 
     for {id, ref} <- atlas.public_sources do
       assert ref.source == sources[id].source

@@ -51,6 +51,9 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       wall = AtRestWall.bind(%{}, cards, sources, @holding)
       assert wall.cob.turn == current(cards)["index"]
       assert wall.cob.pin == receipt(cards)["pinning"]
+      assert_in_delta wall.cob.net.hit.parameter, -4.929110, 1.0e-6
+      refute wall.cob.net.hit.inside
+      assert is_nil(wall.cob.net.mounted)
       assert wall.cob.phase.carried == current(cards)["deformation"]["fraction"]
       assert is_nil(AtRestWall.bind(%{}, cards, sources, "foreign").cob)
 

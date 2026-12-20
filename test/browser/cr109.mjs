@@ -129,6 +129,17 @@ try {
         await press("atlas-focus",name)
         assert.ok((await atlas()).bindings.every(b=>b.source && b.point.length===3))
       }
+      for (const [name,count] of [["seated",2],["squares",4],["scissors",6],["pointer",null]]) {
+        await press("atlas-focus",name)
+        const atStart = await atlas()
+        if(count) assert.equal(atStart.count,count)
+        else assert.ok(atStart.count>=44)
+        if(name==="seated")assert.match(atStart.note,/2.143105/)
+        await press("atlas-step","-1")
+        assert.equal((await atlas()).index,atStart.count-1)
+        await press("atlas-step","1")
+        assert.deepEqual(await atlas(),atStart)
+      }
       await press("atlas-focus","doors")
       await press("atlas-step","-1")
       assert.equal((await atlas()).door,"ROOMING/08")
@@ -201,6 +212,11 @@ try {
         assert.equal(seat.wall.facet_assignment,null)
         assert.equal(new Set(seat.wall.cards.flatMap(card=>Object.values(card.charts))).size,20)
         assert.equal(seat.wall.tamping.tamp.length,4)
+        await field("anchor").selectOption("issuing")
+        await field("aim").selectOption("two")
+        await result(/civic-registration.json/)
+        assert.match(await output.textContent(),/monitor-FOUR-projected-HERE/)
+        await field("anchor").selectOption("four")
         await field("aim").selectOption("polar")
         await field("mobile").selectOption("regard")
         const pose = actor===a ?

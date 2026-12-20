@@ -168,6 +168,7 @@ export function describe(result,side) {
       ...ray.hits.map(h=>h.name+" · "+hit(h)),
       ray.cob?"Local COB · TURN "+ray.cob.turn+" · "+ray.cob.phase.office+" · carried "+ray.cob.phase.carried+" · pin A "+xyz(ray.cob.pin):"No acquired COB reference",
       "Provisional Turning Sounding Cups · origin Table / receiving sacral reference only",
+      ...(ray.cob?.net?.hit ? ["W → civic COB · prospective receiver "+ray.cob.net.receiver+" · t "+ray.cob.net.hit.parameter.toFixed(6)+" · "+(ray.cob.net.hit.parameter<0?"behind":"compare finite bounds")]:[]),
       "NINTH Card face "+ray.cards[9].charts[side]+" · Facet NEXT held for signed SEAM mapping")
   }
   if (result.mobile) {
@@ -188,7 +189,7 @@ export function readPanel(panel,seat) {
   const w = seat.wall
   if (fields.aim) {
     result.ray = roundabout(w,fields,result.target)
-    result.ray.source = w.screen_source
+    result.ray.source = fields.anchor==="issuing" ? "civic-registration.json#/cross · W" : w.screen_source
     result.ray.cob = w.cob
     result.ray.cards = w.cards
     result.ray.pocket = seat.reference.pocket
@@ -205,8 +206,8 @@ export function readPanel(panel,seat) {
 export function roundabout(w,input,address) {
   const face = w.faces.reliable_four
   const [right,down,forward] = basis(sub(face[1],face[0]),sub(face[3],face[0]))
-  const center = w.screen
-  if (norm(sub(at(face,.5,.5),center))>eps) throw Error("Screen registration changed.")
+  const center = input.anchor==="issuing" ? w.seating.issuing : w.screen
+  if (norm(sub(at(face,.5,.5),w.screen))>eps) throw Error("Screen registration changed.")
   let target
   if (input.aim==="polar") {
     const angle = (number(input.angle)%360)*Math.PI/180
@@ -218,6 +219,8 @@ export function roundabout(w,input,address) {
     target = add(center,mul(sub(mul(horizontal,Math.cos(tilt)),mul(down,Math.sin(tilt))),depth))
   } else if (input.aim==="point") target = vector(input.point)
   else if (input.aim==="address") target = address
+  else if (input.aim==="two") target = w.seating.eye
+  else if (input.aim==="civic") target = w.seating.civic
   else if (input.aim==="pin" && w.cob?.pin) target = w.cob.pin
   else throw Error("No acquired COB pin for this source. Choose a free target.")
   const direction = sub(target,center)
@@ -231,6 +234,7 @@ export function roundabout(w,input,address) {
     faces["lower "+p.degrees] = p.lower
     faces["upper "+p.degrees] = p.upper
   }
+  for (const square of w.seating?.binding.squares ?? []) faces[square.id]=square.placed
   if (w.cage) faces.letter_cage = w.cage
   Object.assign(faces,w.doors)
   if (w.cob) faces.seventh = w.cob.reference

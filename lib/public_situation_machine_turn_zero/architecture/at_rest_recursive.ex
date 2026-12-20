@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleSection,
+    AtRestWall,
     AtRestBodilySection,
     AtRestFootings,
     AtRestHarbor,
@@ -104,6 +105,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       end
 
     %{
+      seating: AtRestWall.seated(sources),
+      scissors: AtRestWall.scissoring(),
       screen: screen["corners"],
       center: screen["center"],
       seat: medium["seat"],

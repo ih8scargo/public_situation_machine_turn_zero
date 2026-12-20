@@ -17,6 +17,7 @@ export class RecursiveRegarding {
     this.source = source
     this.group = new THREE.Group()
     this.section = "diorama"
+    this.stage = 0
     this.focus = null
     this.aspect = "oblique"
     this.door = 0
@@ -52,9 +53,14 @@ export class RecursiveRegarding {
   }
 
   control(action, value) {
-    if (action === "atlas-focus") this.focus = value
+    if (action === "atlas-focus") {
+      this.focus=value
+      this.stage=0
+    }
     if (action === "atlas-view") this.aspect = value
     if (action === "atlas-step") {
+      const count=this.atlasRead().count
+      if(count) this.stage=(this.stage+Number(value)+count)%count
       if (this.focus==="doors") this.door=(this.door+Number(value)+8)%8
       if (this.focus==="cards") this.card=Math.min(9,Math.max(0,this.card+Number(value)))
     }
@@ -147,7 +153,25 @@ export class RecursiveRegarding {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
     const d = a.bearings[this.door], face = a.cards[this.card][this.side]
+    const r=a.seating, idx=this.stage
+    const square=r.binding.squares[idx%4], step=a.scissors[idx%a.scissors.length], node=r.point_course[idx%r.point_course.length]
+    const ray=idx===0?r.outward:r.returning
+    const fmt=p=>"["+p.map(v=>v.toFixed(3)).join(", ")+"]"
+    const signed=this.side==="A"?[ray.from,ray.toward]:ray.signed_b
+    const finite=h=>!h?"parallel":(Math.abs(h.parameter)<1e-9?"at origin":h.parameter<0?"behind":
+      h.parameter>1+1e-9?"beyond":h.inside?"inside":"rim or outside")+" · t "+h.parameter.toFixed(4)
+    const special={seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
+    const net=this.seatReading?.wall?.cob?.net
     const joints = {
+      seated:[idx===0?"Seated TWO → Screen W":"Screen W → seated TWO",["seat","regarding-eye","projectioning-cross","seated-human","rail","projectioning-light"],
+        signed.map(fmt).join(" → ")+" · extent "+ray.extent.toFixed(6)+" · signed plane "+ray.signed_angle.toFixed(3)+"° · normal "+ray.normal_angle.toFixed(3)+"° · Δ normal "+ray.normal.toFixed(3)+". Sacral triangle to candidate upper corners · limbs "+fmt(r.limbs)+". Dashed XT through sacral is a reference. No measured cylinder or body mount."],
+      squares:[square.id,["here","table","projectioning-crossing","working-seam"],
+        r.binding.source+" · placed center "+fmt(square.center)+" (A) · S → W "+finite(square.from_two)+" · W → S "+finite(square.toward_two)+". "+(square.id==="field-side"?"Dashed coral shows the unplaced source. ":"")+r.binding.legs.join(" → ")+". Common coordinates verified for Regarding only."],
+      scissors:["Table "+step.tilt+"° · lower Wall "+step.degrees+"°",["table","working-seam","prepared-pinning","reciprocal-five","groundward-cylinder"],
+        "Structural Table "+fmt(r.binding.table)+" · pivot "+fmt(step.pivot)+" · seam "+fmt(step.seam[0])+" (A). One change from neutral. The dashed comparison to Groundward supplies no mechanical coupling."],
+      pointer:["W → "+node.name,["pointingable","projectioning-cross","regarding-eye"],
+        "Target "+fmt(node[this.side.toLowerCase()])+" · distance "+node.extent.toFixed(4)+" · "+(node.extent<=6?"within SIX":"beyond SIX")+" · gold tip at SIX. Return along the same line. No stock clearance inferred."],
+
       house:["Whole assembly",["here","table","seat","ninth-perch","bodily-cob","tunneling-reference"],
         "Aqua marks registered geometry. Gold marks the selected course. Coral marks a miss or unresolved connection."],
       body:["Groundward → Seat → Table",["groundward-cylinder","seat-axle","seat","seated-human","seat-back","table"],
@@ -168,8 +192,8 @@ export class RecursiveRegarding {
       const ref = a.public_sources[id]
       return {id,source:ref.source,point:ref[this.side.toLowerCase()]}
     })
-    const index = this.focus==="doors"?this.door:this.focus==="cards"?this.card:null
-    return {title,bindings,note,index,focus:this.focus,aspect:this.aspect,chart:this.side,
+    const index = this.focus==="doors"?this.door:this.focus==="cards"?this.card:special[this.focus]?this.stage:null
+    return {title,bindings,note,count:special[this.focus],index,focus:this.focus,aspect:this.aspect,chart:this.side,
       face:this.focus==="cards"?face.id:null,door:this.focus==="doors"?d.id:null,
       receiver:seat.pocket,turn:chronology.at(-1)?.turn??null}
   }
@@ -189,6 +213,58 @@ export class RecursiveRegarding {
       group.add(new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:ink,side:THREE.DoubleSide,
         transparent:true,opacity:.15,depthWrite:false})))
     }
+    const r=a.seating
+    if (all || this.focus==="seated") {
+      const ray=this.stage===0?r.outward:r.returning
+      const screen=r.binding.squares.find(q=>q.id==="monitor-FOUR-projected-HERE")
+      line(screen.placed,color.six,outlined)
+      line(r.triangle,color.four,outlined)
+      line(r.sacral_axis,color.blocked,comparison)
+      line([r.sacral_axis[1],r.eye],color.outer,comparison)
+      mark(a.center,color.six)
+      if(!all) line(a.screen,color.outer,outlined)
+      line([r.post,a.seat,r.eye],color.six)
+      line([ray.from,ray.toward])
+      mark(ray.from,color.six)
+      mark(ray.toward)
+      const arrow=new THREE.ArrowHelper(vector(ray.unit),vector(ray.from),ray.extent,color.active,.22,.14)
+      // ArrowHelper shares geometry internally. Dispose only local copies.
+      arrow.line.geometry=arrow.line.geometry.clone()
+      arrow.cone.geometry=arrow.cone.geometry.clone()
+      group.add(arrow)
+      mark(r.light,color.blocked)
+      line([r.light,vector(r.light).add(vector(on.light.direction)).toArray()],color.blocked,comparison)
+    }
+    if (this.focus==="squares") {
+      for(const q of r.binding.squares) line(q.placed,color.outer,outlined)
+      const q=r.binding.squares[this.stage]
+      panel(q.placed,color.four)
+      if(q.id==="field-side") line(q.original,color.blocked,{closed:true,dashed:true})
+      line([r.binding.ground,q.center,r.binding.table],color.six,comparison)
+      line([r.eye,r.issuing])
+      line(r.binding.circuit,color.six)
+      mark(q.center)
+      for(const half of Object.values(r.binding.halves))
+        for(const h of half.halves) line([h.from,h.toward],color.outer,comparison)
+    }
+    if (this.focus==="scissors") {
+      const step=a.scissors[this.stage]
+      line(step.table,color.active)
+      panel(step.lower,color.four)
+      panel(step.upper)
+      line(step.seam)
+      mark(step.pivot)
+      line([r.binding.ground,r.binding.table,step.pivot],color.six,comparison)
+      line([step.pivot,vector(step.pivot).add(vector(step.axis)).toArray()],color.blocked)
+    }
+    if (this.focus==="pointer") {
+      const node=r.point_course[this.stage]
+      line([r.issuing,node.tip])
+      if(node.extent>6) line([node.tip,node.a],color.blocked,comparison)
+      mark(node.a,color.six)
+      mark(node.tip)
+      mark(r.issuing,color.outer)
+    }
     if (all || this.focus==="body") {
       for(const p of [seat.groundward,a.seat,a.sacral,seat.table]) mark(p)
       line([seat.groundward,a.seat,a.sacral,seat.table],color.active,comparison)
@@ -199,6 +275,9 @@ export class RecursiveRegarding {
       panel(a.screen)
       panel(on.crossing.corners,color.four)
       line(a.pivot,color.outer,outlined)
+      line([r.issuing,r.civic],color.blocked,comparison)
+      const net=this.seatReading?.wall?.cob?.net
+      if(net) panel(net.corners,color.four)
       line([a.hinge,a.screen[0]],color.blocked,comparison)
       line(on.bar.endpoints)
       mark(a.center)

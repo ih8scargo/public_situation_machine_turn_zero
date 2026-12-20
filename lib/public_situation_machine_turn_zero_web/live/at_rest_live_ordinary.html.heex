@@ -1877,7 +1877,7 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
+                <button :for={{key,label} <- [{"house","Whole assembly"},{"seated","Seated TWO"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
                         type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
@@ -1968,13 +1968,21 @@
                   <label>Across <input data-wall="u" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
                   <label>Along <input data-wall="v" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
                 </div>
-                <label>From reliable FOUR center · native A
+                <label>Center in native A
+                  <select data-wall="anchor">
+                    <option value="four">Reliable FOUR</option>
+                    <option value="issuing">Issuing Screen W</option>
+                  </select>
+                </label>
+                <label>Centered ray
                   <select data-wall="aim">
                     <option value="">Keep original ray</option>
                     <option value="address">To selected address</option>
                     <option value="polar">Roundabout</option>
                     <option value="point">To native point</option>
                     <option value="pin">To acquired COB pin</option>
+                    <option value="two">To seated TWO</option>
+                    <option value="civic">To civic COB reference</option>
                   </select>
                 </label>
                 <p>Roundabout starts along −Z and turns toward +X around −Y. Elevation rises toward +Y. Choose any signed angle. A point uses X Y Z.</p>
