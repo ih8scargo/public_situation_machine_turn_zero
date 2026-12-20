@@ -12,6 +12,40 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "one filed Machine Piece and Table return through both charts without coupling" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    m = AtRestRecursive.atlas(sources).sweep
+    source = CardRelationings.source()["piece"]
+    assert m.piece == Map.take(source, ~w(id lower upper))
+    assert [m.tube] == source["fixed"]["tube"]
+    assert is_nil(m.coupling)
+    assert Enum.map(m.poses, & &1.tilt) == [0, 45, 90, 90, 45, 0]
+    assert Enum.map(m.wedges, & &1.id) == Enum.map(1..8, &"ROOMING/0#{&1}")
+    assert Enum.map(m.sections, & &1.angle) == [0, 12, 24, 36]
+    assert Enum.map(m.sections, & &1.opening_hit.inside) == [true, true, false, false]
+    assert Enum.map(m.sections, &(&1.section_hit.parameter <= 1)) == [true, false, false, false]
+
+    for {pose, i} <- Enum.with_index(m.poses) do
+      assert pose.source["entry"] == "table"
+      assert pose.axis == [1, 0, 0]
+      assert pose.a == if(i < 3, do: [0, 0, 0], else: [-3, -2.02, -1])
+      assert norm(sub(pose.sample, CardRelationings.native_point(pose.sample_b, "B"))) < 1.0e-9
+      assert length(pose.rims) == 4
+
+      for {rim, original} <- Enum.zip(pose.rims, source["fixed"]["table"]),
+          {point, start} <- Enum.zip(rim, original) do
+        back =
+          PublicSituationMachineTurnZero.Workshop.RoomRibbon.rotate(
+            sub(point, pose.center),
+            pose.axis,
+            -pose.tilt * :math.pi() / 180
+          )
+
+        assert norm(sub(back, sub(start, hd(m.poses).center))) < 1.0e-9
+      end
+    end
+  end
+
   test "Diorama binds the scene, all eight Bearing witnesses and every signed Card face" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)

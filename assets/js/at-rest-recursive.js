@@ -160,9 +160,29 @@ export class RecursiveRegarding {
     const signed=this.side==="A"?[ray.from,ray.toward]:ray.signed_b
     const finite=h=>!h?"parallel":(Math.abs(h.parameter)<1e-9?"at origin":h.parameter<0?"behind":
       h.parameter>1+1e-9?"beyond":h.inside?"inside":"rim or outside")+" · t "+h.parameter.toFixed(4)
-    const special={seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
+    const sw=a.sweep, side=this.side.toLowerCase()
+    const pose=sw.poses[idx%sw.poses.length], wedge=sw.wedges[idx%sw.wedges.length]
+    const section=sw.sections[idx%sw.sections.length], end=idx<sw.sections.length?0:sw.poses.length-1
+    const receiver=seat.receivers[idx%seat.receivers.length]
+    const standing=end===0?"finished Table":"Seat ONE"
+    const special={sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
+      rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const joints = {
+      piece:["Constitutioning Human Machine Piece",["seat","seat-axle","seated-human","regarding-eye","ninth-perch"],
+        sw.piece.id+" · lawful-relationings.json#/piece · lower and upper paths at Seat ONE. Regard from NINTH. Seated TWO is a reference. Human, ordinary chair and Camera remain independent."],
+      sweep:["ONE Table · "+(idx<sw.poses.length/2?"original":"at Seat ONE")+" · "+pose.tilt+"°",["table","seat","working-seam","groundward-cylinder"],
+        "responsive-registration.json#/table · Δ from finished "+fmt(pose[side])+" · rim[24] "+fmt(side==="a"?pose.sample:pose.sample_b)+
+        ". Gold is the selected pose. Dashes trace the sampled rim. Tip about the local axis, translate raised, then lower. Previous reverses. Cylinder coupling open."],
+      gallery:[wedge.id+" · Gallery Wedging",["gallery-floor","seat-axle","six","projectioning-cross"],
+        "civic-registration.json#/wedgings/"+idx+" · W → opening Δ "+fmt(wedge[side])+" · A azimuth from −Z "+wedge.azimuth.toFixed(3)+"°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock."],
+      macaroni:["Macaroni Tunnel · "+section.angle+"° · "+standing,["tunneling-reference","projectioning-cross","regarding-eye"],
+        "Observationary Netting · twentieth-c-relationings.json#/bellows/"+section.index+" · center "+fmt(section[side])+
+        " · Δ from "+standing+" "+fmt(section.offsets[end][side])+" · TWO → W section "+finite(section.section_hit)+" · aperture "+finite(section.opening_hit)+
+        ". Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
+      rodding:["RODDING · "+receiver.key,["table","seat-back","prepared-pinning","groundward-cylinder"],
+        "Table → Pocketing target "+fmt(side==="a"?receiver.target:receiver.target_b)+" · Seat face "+finite(receiver.seat_forward)+
+        " · TOWARD File File → Groundward Folder File remains provisional. Dashed comparison only. Grounding FROM DOWN UNDER stays separate. No PINNING or transfer."],
       seated:[idx===0?"Seated TWO → Screen W":"Screen W → seated TWO",["seat","regarding-eye","projectioning-cross","seated-human","rail","projectioning-light"],
         signed.map(fmt).join(" → ")+" · extent "+ray.extent.toFixed(6)+" · signed plane "+ray.signed_angle.toFixed(3)+"° · normal "+ray.normal_angle.toFixed(3)+"° · Δ normal "+ray.normal.toFixed(3)+". Sacral triangle to candidate upper corners · limbs "+fmt(r.limbs)+". Dashed XT through sacral is a reference. No measured cylinder or body mount."],
       squares:[square.id,["here","table","projectioning-crossing","working-seam"],
@@ -214,6 +234,60 @@ export class RecursiveRegarding {
         transparent:true,opacity:.15,depthWrite:false})))
     }
     const r=a.seating
+    const sw=a.sweep
+    if(all || this.focus==="piece" || this.focus==="seated" || this.focus==="sweep") {
+      for(const path of [...sw.stock.seat,...sw.stock.axle]) line(path,color.six)
+      for(const path of [...sw.piece.lower,...sw.piece.upper]) line(path)
+      line([r.eye,r.issuing],color.four,comparison)
+    }
+    if(this.focus==="sweep") {
+      const pose=sw.poses[this.stage]
+      for(const rim of pose.rims) line(rim)
+      const axis=vector(pose.axis), p=vector(pose.center)
+      line([p.clone().sub(axis).toArray(),p.add(axis).toArray()],color.blocked)
+      for(let i=0;i<pose.rims[0].length-1;i+=4)
+        line(sw.poses.map(step=>step.rims[0][i]),color.outer,comparison)
+      line([r.binding.ground,r.binding.table,sw.poses[0].center,a.seat],color.six,comparison)
+      line(sw.cylinder,color.six,outlined)
+      mark(pose.center)
+      mark(pose.sample,color.blocked)
+    }
+    if(all || this.focus==="gallery") {
+      for(const q of sw.wedges) line(q.floor,color.outer)
+      if(!all) {
+        const q=sw.wedges[this.stage]
+        line(q.floor)
+        panel(q.opening)
+        line([r.issuing,q.center],color.active,comparison)
+        mark(q.center)
+        for(const path of [...sw.stock.axle,...sw.stock.landinging]) line(path,color.six)
+      }
+    }
+    if(all || this.focus==="macaroni" || this.focus==="sweep") {
+      line(sw.tube,color.six)
+      for(const frame of sw.sections) line(frame.section,color.outer)
+      for(let i=0;i<4;i++) line(sw.sections.map(frame=>frame.section[i]),color.outer,comparison)
+      if(this.focus==="macaroni") {
+        const frame=sw.sections[this.stage%sw.sections.length]
+        const pose=this.stage<sw.sections.length?sw.poses[0]:sw.poses.at(-1)
+        line(pose.rims[0],color.six)
+        line([pose.center,frame.a],color.outer,comparison)
+        panel(frame.section,color.active)
+        line(frame.opening,color.active)
+        line([r.eye,r.issuing])
+        for(const hit of [frame.section_hit,frame.opening_hit])
+          if(hit) mark(hit.point,hit.inside && hit.parameter>=0 && hit.parameter<=1?color.active:color.blocked)
+      }
+    }
+    if(this.focus==="rodding") {
+      const pocket=seat.receivers[this.stage]
+      panel(pocket.corners)
+      line(sw.cylinder,color.outer,outlined)
+      line([seat.table,pocket.target,seat.groundward],color.blocked,comparison)
+      line([seat.from_here,pocket.target])
+      mark(pocket.target)
+      mark(seat.groundward,color.six)
+    }
     if (all || this.focus==="seated") {
       const ray=this.stage===0?r.outward:r.returning
       const screen=r.binding.squares.find(q=>q.id==="monitor-FOUR-projected-HERE")

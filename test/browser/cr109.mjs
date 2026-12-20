@@ -125,15 +125,26 @@ try {
         await press("atlas-view",aspect)
         assert.equal((await atlas()).aspect,aspect)
       }
-      for (const name of ["body","optics","cloth","course"]) {
+      for (const name of ["piece","body","optics","cloth","course"]) {
         await press("atlas-focus",name)
         assert.ok((await atlas()).bindings.every(b=>b.source && b.point.length===3))
       }
-      for (const [name,count] of [["seated",2],["squares",4],["scissors",6],["pointer",null]]) {
+      for (const [name,count] of [["sweep",6],["gallery",8],["macaroni",8],["rodding",0],["seated",2],["squares",4],["scissors",6],["pointer",null]]) {
         await press("atlas-focus",name)
         const atStart = await atlas()
         if(count) assert.equal(atStart.count,count)
-        else assert.ok(atStart.count>=44)
+        else assert.ok(atStart.count>=(name==="rodding"?1:44))
+        if(["sweep","gallery","macaroni","rodding"].includes(name)) {
+          for(let i=1;i<atStart.count;i++) {
+            await press("atlas-step","1")
+            assert.equal((await atlas()).index,i)
+          }
+          await press("side")
+          assert.notEqual((await atlas()).chart,atStart.chart)
+          await press("side")
+          await press("atlas-step","1")
+          assert.deepEqual(await atlas(),atStart)
+        }
         if(name==="seated")assert.match(atStart.note,/2.143105/)
         await press("atlas-step","-1")
         assert.equal((await atlas()).index,atStart.count-1)

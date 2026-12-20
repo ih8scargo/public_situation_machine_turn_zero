@@ -51,3 +51,11 @@ Read historical “junction” inscriptions J01–J08 at their original source a
 ## December 19, 2026 — CUBICAL · canonical form
 
 Resolve any conventional spelling or dictation variant for this office to **CUBICAL** when writing or displaying a current readback. Keep **CUBICAL** invariant when the count changes. Preserve exact archival quotations, signed evidence and source identifiers. Read **EX-TENT / EX-TENTS** as the countable length offices and **EX-TENTIONING** as the Line FOR Projectioning. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)
+
+## XXV · [Human corrective](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eb7a295e3cd9a6aa8d7c8528abeb5ec5c6c0575/docs/correspondencing/conjoint-recommissioning-xxv-em-bodying-menting-table-sweep-macaroni-netting-rodding-2026-12-20.md)
+
+| Received | Reading and disposition |
+| --- | --- |
+| EM-BODYING-MENTING INHABITATIONING FROM HERE | Contemporary appointment. Retain historical EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE verbatim. |
+| R-O-D-D-I-N-G | RODDING. Preserve RODDING–PINNING as provisional. TOWARD File File, Groundward Folder File and Grounding EN-Standing-Menting Folder retain separate offices. |
+| Macaroni Tunnel · Observationary Netting | Same curved office. The registered flat section remains a separate finite witness. Neither naming nor comparison establishes capture. |

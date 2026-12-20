@@ -105,6 +105,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       end
 
     %{
+      sweep: sweep(medium, sources),
       seating: AtRestWall.seated(sources),
       scissors: AtRestWall.scissoring(),
       screen: screen["corners"],
@@ -121,6 +122,98 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         Map.new(sources, fn {id, t} ->
           {id, %{source: t.source, a: t.origin, b: reciprocal(t.origin)}}
         end)
+    }
+  end
+
+  # Two placements of the filed Table. Re-evaluate each pose from the
+  # original rim so neither a chart change nor a reverse step adds drift.
+  defp sweep(medium, sources) do
+    alias PublicSituationMachineTurnZero.Architecture.{ResponsiveApproach, CivicInstrument}
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    piece = medium["machinePiece"]
+    fixed = piece["fixed"]
+    civic = CivicInstrument.source()
+    table = ResponsiveApproach.source()["table"]
+    f = table["point"]
+    seat = medium["seat"]
+    w = sources["projectioning-cross"].origin
+    s = sources["regarding-eye"].origin
+    base = ResponsiveApproach.initial()
+
+    poses =
+      for {center, tilt} <- [{f, 0}, {f, 45}, {f, 90}, {seat, 90}, {seat, 45}, {seat, 0}] do
+        state =
+          ResponsiveApproach.command(base, "tip-table", %{"delta" => tilt - base.table_tilt})
+
+        room = %{table_point: center, table: hd(table["paths"])}
+        rims = ResponsiveApproach.table_boundaries(state, room)
+        axis = ResponsiveApproach.table_section(state, nil).axis
+        paths = [rims.upper.outer, rims.upper.inner, rims.lower.outer, rims.lower.inner]
+
+        %{
+          center: center,
+          tilt: tilt,
+          rims: paths,
+          axis: axis,
+          source: rims.source,
+          a: V.sub(center, f),
+          b: V.sub(reciprocal(center), reciprocal(f)),
+          sample: Enum.at(hd(paths), 24),
+          sample_b: reciprocal(Enum.at(hd(paths), 24))
+        }
+      end
+
+    wedges =
+      for wedge <- civic["wedgings"] do
+        [left, _, right | _] = wedge["opening"]
+        center = V.scale(V.add(left, right), 0.5)
+        [x, _, z] = offset = V.sub(center, w)
+
+        %{
+          id: wedge["id"],
+          floor: wedge["floor"],
+          opening: wedge["opening"],
+          center: center,
+          a: offset,
+          b: V.sub(reciprocal(center), reciprocal(w)),
+          azimuth: :math.atan2(x, -z) * 180 / :math.pi()
+        }
+      end
+
+    sections =
+      for frame <- CardThreshold.source()["bellows"] do
+        hit = fn key ->
+          ProjectioningManifold.incidence(Enum.take(frame[key], 4), s, V.sub(w, s))
+        end
+
+        p = frame["reference"]
+
+        %{
+          index: frame["index"],
+          angle: frame["angle"],
+          section: frame["section"],
+          opening: frame["opening"],
+          basis: frame["basis"],
+          a: p,
+          b: reciprocal(p),
+          section_hit: hit.("section"),
+          opening_hit: hit.("opening"),
+          offsets:
+            Enum.map(poses, fn pose ->
+              %{a: V.sub(p, pose.center), b: V.sub(reciprocal(p), reciprocal(pose.center))}
+            end)
+        }
+      end
+
+    %{
+      piece: Map.take(piece, ~w(id lower upper)),
+      stock: Map.take(fixed, ~w(seat axle landinging)),
+      tube: hd(civic["card"]["paths"]),
+      poses: poses,
+      wedges: wedges,
+      sections: sections,
+      cylinder: ResponsiveApproach.source()["cylinder"]["points"],
+      coupling: nil
     }
   end
 
