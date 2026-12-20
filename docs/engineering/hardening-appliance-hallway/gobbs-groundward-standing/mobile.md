@@ -53,3 +53,13 @@ CR109 on loopback passed fresh and resumed with reversed owner order. Both owner
 The source supplies Card faces and signed adjacent endpoints. The SEAM assignment for NINE is still outstanding. No Card step promoted to a Facet. Physical occupation, optical clearance and consequential CATCH remain held. Continuing with live Card and Bearing verification.
 
 AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
+
+## Interim Engineering Return · whole Diorama and seated TWO
+
+Continue the same mobile entry through the [whole Atlas corrective](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/636db03d8a5c3312675852f3bcc28dce6f1ce69d/docs/correspondencing/conjoint-addendum-xxv-whole-atlas-complete-wiring-stand-up-diorama-2026-12-20.md) and [seated TWO §VIII](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d5b5abf9f822128d8d57e932b2688b2bd0a667f/docs/correspondencing/conjoint-recommissioning-xxv-seated-two-reciprocal-ray-xt-cylinder-common-square-scissoring-2026-12-20.md). The [native candidate](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/3b91328248b6e95f027510aac851210c862480c4) is available for inspection.
+
+**Enter** /machine/at-rest → NINTH Perch → Understage → Architecture → Recursive framing → Common Diorama → Whole assembly. Select a joint, Plan, Elevation or Oblique. Open Source and signed positions. Seated TWO reverses at Next. Four Squares separates the displaced field from its source. Scissoring returns through neutral. The SIX pointer visits finite targets. These controls require no physical measurements.
+
+Both owner orders passed on 060e017c with the integrated assembly. [Bill's return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7892984770) and [Earline's adverse observations](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/975393a651fcbee5b6c89d18f5355906349fa224/docs/engineering/hardening-appliance-hallway/earline-ray-xxv.md) led to the additional field, centered-line, grazing and target framing controls. At 3b913282 all 317 JS controls passed, with 50 of 52 scoped native tests passing. IA-03 remains adverse. Final connected check pending.
+
+AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
