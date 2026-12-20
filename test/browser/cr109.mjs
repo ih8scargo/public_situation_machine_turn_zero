@@ -153,7 +153,10 @@ try {
         }
         await button(wall.locator(":scope > summary"))
         await result(/Reliable Wall interior/)
-        await button(wall.locator("#at-rest-use-chair"))
+        const consent = wall.locator("#at-rest-use-chair")
+        if (resume && actor===b) await consent.press("Space")
+        else await button(consent)
+        assert.ok(await consent.isChecked())
         await field("unit").selectOption(actor===a?"ft":"m")
         const values = actor===a ?
           {six:"6",chair:"0 1 0",offset:"0 .2 0",glass:"0 1.6 2",right:"1 0 0",height:"1.4"} :
