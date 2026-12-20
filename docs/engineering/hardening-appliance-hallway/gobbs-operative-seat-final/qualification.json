@@ -1,0 +1,342 @@
+{
+  "authority": {
+    "commit": "6ac218cfef41ada75d329c795e3e79c47adce151",
+    "path": "docs/correspondencing/conjoint-approved-shared-traversaling-seat-operative-seam-at-rest-2026-12-18.md"
+  },
+  "live_regarding": {
+    "commit": "667babdfeaf4b04b973b18d795bcd48025268f56",
+    "entry": "CR-002",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "supersedes_interim_executable": "4332ba1984b9e8af80a65b6846b9941750f0cdd5",
+  "native_comparison": {
+    "approval": {
+      "office": "Stewardly Co-Occupancyingship",
+      "cob": "The existing COB stands AS the CH Machine Piece alongside the Human.",
+      "locality": "each independently constituted owner locality",
+      "perch": "The Human occupies the Perch in embodied PRETEND.",
+      "beholding": "COB stands FOR the Human’s BE-holding. The Human elects Regarding.",
+      "commit": "6ac218cfef41ada75d329c795e3e79c47adce151"
+    },
+    "same_owner_local_card_count": 20,
+    "card_ids": [
+      "eighteenth:configuration/here/0",
+      "eighteenth:configuration/here/1",
+      "eighteenth:configuration/here/2",
+      "eighteenth:configuration/here/3",
+      "eighteenth:configuration/here/4",
+      "eighteenth:configuration/here/5",
+      "eighteenth:configuration/here/6",
+      "eighteenth:configuration/here/7",
+      "eighteenth:configuration/here/8",
+      "eighteenth:configuration/here/9",
+      "eighteenth:configuration/across/0",
+      "eighteenth:configuration/across/1",
+      "eighteenth:configuration/across/2",
+      "eighteenth:configuration/across/3",
+      "eighteenth:configuration/across/4",
+      "eighteenth:configuration/across/5",
+      "eighteenth:configuration/across/6",
+      "eighteenth:configuration/across/7",
+      "eighteenth:configuration/across/8",
+      "eighteenth:configuration/across/9"
+    ],
+    "exact_seat_and_zero_material_change": true,
+    "native_roots": {
+      "b": {
+        "center_and_up": {
+          "required": "Oriented opening and signed embodied-to-axial transform.",
+          "lower_axle_order": [
+            [
+              5.9399999999999995,
+              1.9599999999999995,
+              0.2799999999999998
+            ],
+            [
+              6.0600000000000005,
+              1.9599999999999995,
+              0.2799999999999998
+            ],
+            [
+              6.0600000000000005,
+              2.0799999999999996,
+              0.2799999999999998
+            ],
+            [
+              5.9399999999999995,
+              2.0799999999999996,
+              0.2799999999999998
+            ]
+          ],
+          "signed_up": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up_axle_order": [
+            [
+              5.9399999999999995,
+              2.0799999999999996,
+              0.2799999999999998
+            ],
+            [
+              6.0600000000000005,
+              2.0799999999999996,
+              0.2799999999999998
+            ],
+            [
+              6.0600000000000005,
+              1.9599999999999995,
+              0.2799999999999998
+            ],
+            [
+              5.9399999999999995,
+              1.9599999999999995,
+              0.2799999999999998
+            ]
+          ],
+          "pure_up_forward_inside": {
+            "flat": false,
+            "inscribed": false,
+            "monitor": false,
+            "two": false
+          },
+          "cob_above_finished": 0.98,
+          "cob_up_one": [
+            9.0,
+            3.0199999999999996,
+            -3.6
+          ],
+          "disposition": "REGISTERED comparison · operative bridge GENUINELY YELLOW",
+          "finished_center": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ],
+          "structural_center": [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ]
+        },
+        "optics": {
+          "required": "Same-occurrence Glass-centered Regard and independent following Light through finite stock.",
+          "common_forward_light": null,
+          "local_plane": null,
+          "disposition": "GENUINELY YELLOW"
+        },
+        "road_and_gauge": {
+          "required": "Signed Road-to-A04 transform, elected station and finite Scissoring support.",
+          "realized_arrival": null,
+          "local_road_registered": false,
+          "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "disposition": "GENUINELY YELLOW"
+        },
+        "receiving": {
+          "required": "Supported WIDTH, finite common receiving and elected local material PINNING.",
+          "accepted_interval": null,
+          "disposition": "GENUINELY YELLOW",
+          "local_occurrence": "unelected",
+          "material_action": "LAWFULLY NIL in this read"
+        },
+        "mounting": {
+          "required": "Signed B-owned upright joint, supported center path and named finite Groundward faces.",
+          "disposition": "GENUINELY YELLOW",
+          "axle_origin": [
+            6.0,
+            2.0199999999999996,
+            0.2799999999999998
+          ],
+          "axle_width": 0.1200000000000001,
+          "bore_width": 0.2
+        }
+      },
+      "a": {
+        "center_and_up": {
+          "required": "Oriented opening and signed embodied-to-axial transform.",
+          "lower_axle_order": [
+            [
+              2.94,
+              0.12,
+              -3.06
+            ],
+            [
+              3.06,
+              0.12,
+              -3.06
+            ],
+            [
+              3.06,
+              0.12,
+              -2.94
+            ],
+            [
+              2.94,
+              0.12,
+              -2.94
+            ]
+          ],
+          "signed_up": [
+            0,
+            1,
+            0
+          ],
+          "up_axle_order": [
+            [
+              2.94,
+              0.12,
+              -2.94
+            ],
+            [
+              3.06,
+              0.12,
+              -2.94
+            ],
+            [
+              3.06,
+              0.12,
+              -3.06
+            ],
+            [
+              2.94,
+              0.12,
+              -3.06
+            ]
+          ],
+          "pure_up_forward_inside": {
+            "flat": false,
+            "inscribed": false,
+            "monitor": false,
+            "two": false
+          },
+          "cob_above_finished": 0.98,
+          "cob_up_one": [
+            6,
+            4,
+            -2
+          ],
+          "disposition": "REGISTERED comparison · operative bridge GENUINELY YELLOW",
+          "finished_center": [
+            6,
+            3.02,
+            -2
+          ],
+          "structural_center": [
+            6,
+            3,
+            -2
+          ]
+        },
+        "optics": {
+          "required": "Same-occurrence Glass-centered Regard and independent following Light through finite stock.",
+          "common_forward_light": null,
+          "local_plane": null,
+          "disposition": "GENUINELY YELLOW"
+        },
+        "road_and_gauge": {
+          "required": "Signed Road-to-A04 transform, elected station and finite Scissoring support.",
+          "realized_arrival": null,
+          "local_road_registered": false,
+          "gauge": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+          "disposition": "GENUINELY YELLOW"
+        },
+        "receiving": {
+          "required": "Supported WIDTH, finite common receiving and elected local material PINNING.",
+          "accepted_interval": null,
+          "disposition": "GENUINELY YELLOW",
+          "local_occurrence": "unelected",
+          "material_action": "LAWFULLY NIL in this read"
+        },
+        "mounting": {
+          "required": "Signed B-owned upright joint, supported center path and named finite Groundward faces.",
+          "disposition": "GENUINELY YELLOW",
+          "axle_origin": [
+            3,
+            0.12,
+            -3
+          ],
+          "axle_width": 0.1200000000000001,
+          "bore_width": 0.2
+        }
+      }
+    },
+    "synthetic_prepare": {
+      "plane": "current prepared plane",
+      "realized_arrival": null,
+      "accepted_interval": null,
+      "local_road": true,
+      "common_light": null
+    },
+    "retained_local_receipt": {
+      "plane": "retained local receipt plane",
+      "accepted_interval": null,
+      "common_light": null,
+      "wrong_material_refused": true
+    },
+    "prepared_plane_refusals": [
+      "stale TURN",
+      "foreign TERM",
+      "prepared A plane in B chart"
+    ],
+    "detached_stock_control": {
+      "scope": "hypothetical upright FOUR envelope on filed center path",
+      "axle_top_ydatum": 0.9399999969066233,
+      "upper_floor_ydatum": 0.1600000065673166,
+      "ground_ydatum": -9.521228250264357e-11,
+      "endpoint": -0.10000000000000009
+    },
+    "prepared_coil": {
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "stations": 17,
+      "intervals": 16
+    }
+  },
+  "ordinary_browser": {
+    "build": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+    "faces": 20,
+    "order": "A ZERO → NINTH, B NINTH → ZERO",
+    "reciprocalIdentities": true,
+    "unchangedStanding": true,
+    "exactReturn": true,
+    "pageErrors": []
+  },
+  "native_tests": {
+    "precommit": {
+      "tests": 709,
+      "failures": 0,
+      "skipped": 1
+    },
+    "focused": {
+      "tests": 35,
+      "failures": 0,
+      "skipped": 0
+    },
+    "protected_quarry": {
+      "tests": 1,
+      "failures": 0,
+      "skipped": 0
+    }
+  },
+  "independent_replays": {
+    "earline_initial_discrepancies": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7878084955",
+    "earline_corrected_native_roads_and_windings": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7878118967",
+    "earline_corrected_focused_tests": 116,
+    "earline_sealed_final": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7878138077",
+    "earline_seal": "8d1fd8911ac37537cb4943f9fc9365909f5116f4",
+    "bill_final_signed_atlas": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7878080354",
+    "bill_focused_tests": 66,
+    "bill_focused_executable": "40d32ff28275e680af154ab4f9b3079889667c20"
+  },
+  "dispositions": {
+    "seat_and_navigational_seam": "REGISTERED",
+    "operative_seam": "GENUINELY YELLOW",
+    "first_missing_operand": "B-owned supported attachment and center path for elected stock, with intended finite Groundward face, permitted purchase and signed reverse clearance",
+    "actual_material_receiving": null,
+    "realized_gauge_arrival": null,
+    "common_forward_light": null,
+    "accepted_interval": null,
+    "outside_floor": "FOR PRETENDING",
+    "human_furnishing": "suspended"
+  }
+}
