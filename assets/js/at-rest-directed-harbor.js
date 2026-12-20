@@ -87,6 +87,11 @@ export function receiptLines(r) {
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
+    ...(r.prepared_screen ? [
+      "B · prepared Screen "+r.prepared_screen.reference+" · "+r.prepared_screen.pocket+
+      " · address "+r.prepared_screen.address.join(", ")+" · offered marks "+r.prepared_screen.extent.join("–")+
+      ". Available for comparison only. Visiting NINTH pivot unconfirmed."
+    ] : []),
     ...(wharf ? [
       `${wharf.invitation} furnishes invitation · ${wharf.offered_return} furnishes offered Return · ` +
       `${wharf.office} is the common receiving office for the ${wharf.locality}. Signed material receiving held.`
@@ -365,6 +370,7 @@ export class DirectedHarbor {
           part("choice").textContent="Receipt of Hailing · use my saved TWO at TURN "+b.turn+
             " · "+b.pocket+" · address "+b.address.join(", ")+" · prepared SEVENTH "+b.phase.prepared+
             " · revision "+b.term+". Record this one receipt and compare the finite sections. No return Hailing, material receipt or rights transfer."
+          if (b.screen_reference) part("choice").textContent += " B · prepared Screen "+b.screen_reference+"."
           if (b.standing) part("choice").textContent += " " + b.standing.readiness.office +
             " · " + b.standing.readiness.receiver + " · Hailing " + b.standing.furnished.hailing +
             ". B material acquisition and Tail PINNING " + b.standing.acquisition.standing + "."

@@ -159,6 +159,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
   def local_receiver(_, _, _, _), do: nil
 
+  defp signed_screen(b) do
+    sign = &CardRelationings.point(&1, "B")
+    direction = &sub(sign.(&1), sign.([0, 0, 0]))
+
+    %{
+      origin: sign.(b.plane["center"]),
+      basis: Enum.map(b.plane["basis"], direction),
+      corners: Enum.map(b.plane["corners"], sign)
+    }
+  end
+
+  # The same grant, ordered faces, two sources and purchase are sealed in r.id.
+  # Never promote an ancillary preview or the local Table pivot into a visit.
+  defp screen_reference(r), do: DirectedHarbor.seal({:prepared_screen, r.id})
+
+  defp prepared_readback(r, b) do
+    [low, high] = r.issuing.section.bounds
+
+    %{
+      reference: screen_reference(r),
+      receiver: signed_screen(b),
+      address: b.address,
+      pocket: b.pocket,
+      extent: [low + 1, high],
+      visiting_pivot: nil
+    }
+  end
+
   defp prepared_receiver(b, frame, plan, grant) do
     sign = &CardRelationings.point(&1, "B")
     direction = &sub(sign.(&1), sign.([0, 0, 0]))
@@ -176,11 +204,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         normal: direction.(normal),
         source: plan["bearingSource"]
       },
-      receiver: %{
-        origin: sign.(b.plane["center"]),
-        basis: Enum.map(b.plane["basis"], direction),
-        corners: Enum.map(b.plane["corners"], sign)
-      },
+      receiver: signed_screen(b),
       first_monitor: %{
         source: "ProjectioningManifold.reliable/0 · seam",
         seam: Enum.map(reliable["seam"], sign),
@@ -337,6 +361,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       frame: b.frame,
       elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
       prepared_receiver: r[:prepared_receiver],
+      screen_reference: screen_reference(r),
       standing: standing(r, "awaiting election"),
       wharf_receiving: AtRestRestep.wharf_receiving(),
       signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
@@ -401,6 +426,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
           mounted_width: nil
         },
         registration: r.id,
+        prepared_screen: prepared_readback(r, b),
         particular: r.particular,
         bounds: a.section.bounds,
         order: DirectedHarbor.seal(a.section.identities),

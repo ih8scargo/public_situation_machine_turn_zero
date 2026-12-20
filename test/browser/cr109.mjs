@@ -124,13 +124,22 @@ try {
       await a.act("hail",issued)
       return a.field("invitation").inputValue()
     }
+    const references=new Map()
     const read=async token=>{
+      const {review}=await b.send({action:"metadata",invitation:token})
+      assert.match(review.screen_reference,/^[a-f0-9]{64}$/)
+      if(references.has(token)) assert.equal(references.get(token),review.screen_reference)
+      else assert.ok(![...references.values()].includes(review.screen_reference))
+      references.set(token,review.screen_reference)
       await b.field("invitation").fill(token)
       const m=await b.act("metadata",received)
       assert.equal(m.metadata.particular,"repeated")
       assert.deepEqual(m.order,["light","eye"])
       assert.ok(await b.control("ex-receive-hailing").isVisible())
-      assert.match(await b.field("choice").textContent(),/TURN 0/)
+      const choice=await b.field("choice").textContent()
+      assert.match(choice,/TURN 0/)
+      assert.ok(choice.includes(review.screen_reference))
+      return review
     }
     const reject=async(token,extra={})=>{
       assert.ok((await b.send({action:"respond",answer:"receive-hailing",invitation:token,...extra})).refusal)
@@ -166,8 +175,15 @@ try {
     await a.act("outcome",/unreturned/)
     assert.doesNotMatch(await a.field("status").textContent(),/recorded separately/)
     await b.enter()
-    await read(invitation)
+    const pending=await read(invitation)
     record=await b.act("receive-hailing",receipt)
+    assert.deepEqual(record.prepared_screen,{
+      reference:pending.screen_reference,receiver:pending.prepared_receiver.receiver,
+      address:pending.address,pocket:pending.pocket,extent:[3,10],visiting_pivot:null
+    })
+    assert.equal(record.particular,pending.reference)
+    assert.deepEqual(record.receiving.phase,pending.phase)
+    assert.equal(record.receiving_term,pending.term)
     await a.act("outcome",/recorded separately/)
     assert.match(await a.field("status").textContent(),/unreturned/)
     await b.leave()
@@ -197,6 +213,12 @@ try {
     evidence.separateAnswer=true
   }
   const left=record.issuing, right=record.receiving
+  assert.deepEqual(record.prepared_screen.receiver.corners,right.screen)
+  const comparison=await b.field("comparison").textContent()
+  assert.ok(comparison.includes(record.prepared_screen.reference))
+  assert.match(comparison,/offered marks 3–10.*Visiting NINTH pivot unconfirmed/)
+  assert.equal(record.finite_receiving.through_selected_span,false)
+  assert.equal(record.finite_receiving.mounted_width,null)
   assert.equal(right.turn,0)
   assert.equal(left.turn,1)
   assert.notEqual(left.provenance,right.provenance)
