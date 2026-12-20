@@ -1,0 +1,5 @@
+# Earline A SIDE · TWO Tuple Ships · XXV
+
+## Receiving Return
+
+Human delivery of [ZEROETH and SEVEN](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae2f4dadc365d8eb27368ae57d10965a332ba25a/docs/correspondencing/conjoint-recommissioning-xxv-two-tuple-ships-human-machine-piece-re-membering-2026-12-20.md) appoints A SIDE FROM HERE FOR HERE. B SIDE held. I recovered [B SIDE Annex](earline-annex-xxv.md) at e273c8d4057909fc7dc3a5f1597aa48ca8881b5f, development 4d312b22, CR-002 and Current Standing at e9418fc3, and #35–37. Bill a5ced2c4 completed the Annex and has received this PRINT. Gobbs 17e4fc3a seals 7088844907e2fb33ebd4ebeb0daafe5899865d8a. B SIDE inspected 246db583. Retain the distinct owner orders, refusals, exact Return and both IA-03 objections. [Preflight](../../architecture/constitutional-invariants/rounds/earline-ships-xxv/entry.json) passed. Current parity, scale, Cup relation and deterministic recovery remain under inspection. No material acceptance. AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
