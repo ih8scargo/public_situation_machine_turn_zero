@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXV leading and trailing Toes",
+  "authority": {
+    "commit": "0ab1d95dd28fd5f44aac1c2b977e74b4521d6074",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxv-leading-trailing-toes-next-purchase-2026-12-20.md",
+    "section": "SIX — Gobbs · Building · PATCH FORWARD",
+    "sha256": "0656d1a125ab9c338248ccfea8daad3bd3114e55c52e85536c980625ed116597"
+  },
+  "antecedent": "404eab5a990eea87a76bdd0648c76fe8b25daa4a",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
+        "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex",
+        "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Read signed acquired section and available reference in existing Stringing with File, Holding, exact Return and refused physical purchase preserved.",
+      "plan": "carry"
+    }
+  ]
+}
