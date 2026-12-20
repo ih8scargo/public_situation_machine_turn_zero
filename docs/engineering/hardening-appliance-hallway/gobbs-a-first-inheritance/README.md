@@ -1,0 +1,57 @@
+# Gobbs · Final Return · A-first constitutional inheritance and invariant Approaching Twist
+
+**REGISTERED.** XT left, YT right, one originally furnished Approaching Twist and one Projectioning Law govern. A’s historical Workshop opening has a signed hinge, fixed support and finite unit route. The registered A→B chart map preserves the signed opening and its inverse. A’s authored /02 Road, B’s independently elected Facing and the exact [3,9] informational Return remain in their owner-local Cards. [Human PRINT][print] · [Receiving Return](receiving.md) · [Native witness](witness.exs)
+
+**LAWFULLY NIL.** Neither owner elected a new TURN, material receipt, mounted PINNING or RE-SOUNDING in the retained Hailing. The exact Return preserves both Cards, offered order, B’s Facing and both optical provenances.
+
+**GENUINELY YELLOW.** The first missing operand is **the signed A-local supported attachment linking the historical Stage opening course to A’s current finite aperture in the elected occurrence**. The historical entrance and downstream port are both sourced in v13. The current A aperture and Road have independent native registrations. The producer chain supplies no common supported occurrence joining them. B’s corresponding inherited mount and consequential 180° motion stay held at that A-originating break. [Prior NEAR Return](../gobbs-b-near-pivotings/README.md) · [Qualification](qualification.json)
+
+## Antecedent register
+
+| Source | Recovered office and scope |
+| --- | --- |
+| SnailBody arc and Layering ZERO | The November 10 arc and November 19 placed sampling retain the ordered helical source. On the active `HelicalNext` read, indices 0–16 are available for prepared comparison. From station 0 to 1 the signed A step is (−.439339828, .125, −1.060660172). In B it is (−.439339828, −1.060660172, −.125). One winding raises +1 A Y / −1 B Z′. The station signs and inverse survive chart expression. The wheel mount, Gauge station binding and acquired YT TO YT remain open. [Arc and placement][coil-history] · [Native helical stations][helical] |
+| XT LEFT, YT RIGHT and equal-unit diagonal | The helical NEXT appointment retains the seated ZERO,ZERO and the signed reciprocal charts. The exact Hailing’s native unit-corner NEAR probe measures √2 and lands inside the finite face from each owner’s Eye. Its scope is the probe. The earlier UP ONE THROUGHBY OUT ONE and 4√2 transverse Crossing retain their own sourced origins. [XT/YT appointment][xtyt] · [Equal-unit antecedent][equal] · [Crossing witness](../gobbs-final-seams/README.md) |
+| Established Projectioning Law | The December 12 sealing authority and native catalogue agree on 25 ordered Letters, the 26-to-25 Bar obligation and N18/M19. `ProjectioningLaw` retains a single 180° requirement. The opened signed faces, moving axis, intermediate normal, same-Letter assent and Gallery Cage mount remain unqualified. [Sealing appointment][law] · [Native Law][law-code] |
+| Ribbon and Horn | The same-day Horn appointment binds the intended 180° Ribbon bend and twist to the same identified asymmetric Letter, receiving face and steering-column placement. Native release refuses either unsupported hand. The preset Horn trials have comparison scope. [Ribbon and Horn appointment][horn] · [Native release][law-code] |
+
+These witnesses locate distinct earlier sources. The inspected records do not identify the Human’s original **four or more discrete Transformationing occasions as one ordered, source-keyed chain** through the current A aperture. The Workshop’s exact trace → select → place → open is independently recovered and retained as its v13 rehearsal. ROUNDABOUT carries the established laws and does not require a duplicate Twist or a new acquisition.
+
+## A first and signed reciprocal readback
+
+The A-coordinate v13 source gives the fixed hinge at (3.65, 5.02, −4.78) on +Y. The upstream Stage frame is centered at (3.65, 5.02, −4.20), and the receiving side port at (4.94, 5.02, −2.05). Each clear opening is **1.2 × 1.2 u** with normal +X. The fixed square axle, rear Table and its support, COB brace, receiving arches, hinge and aperture rings retain their original points. The historical +90° Leaf carries its own source geometry from +X toward −Z. The inherited 17 historical route legs, .94 u Leaf-to-arches comparator and .07 u first-lane clearance remain within the original unit rehearsal. A’s current authored Road provides no key tying the historical gate or port to its supported aperture. [v13 constructor][door] · [Historical and finite witnesses](../gobbs-sleeve-leaf-correction/README.md) · [Bill’s previous signed plates][bill-near]
+
+For the inherited chart representation, the native point map is (R(X,Y,Z)=(X+3,Z+5.02,.4-Y)). Its linear part has determinant **+1** and its inverse restores each registered fixed support point. Using the full affine map, (R L_mathrm{A} R^{-1}) was compared with independent rotation of the ordered finite Leaf in B about **(6.65, .24, −4.62)** along **−Z′**. The transformed normal runs +X′ to −Y′. At 0°, +45° and +90°, the maximum vertex difference was **8.89 × 10⁻¹⁶ u**. Applying the negative angle in the same chart restores the original vertices. The two sampled intermediate hands differ on the same finite Leaf. Earline independently verified the historical hinge overlap with the Stage frame and Leaf at all three sampled poses and the adverse of rotating about World origin. This binds the signed representation of the known historical opening, with its fixed support in both charts. The chart map carries no authenticated A-to-B physical seating movement or mounting. [Chart map][charts] · [Independent hinge and reciprocal test][ear-stage] · [Executable witness](witness.exs)
+
+The **operating 180° Approaching Twist** at the current [3,9] occurrence still has nil receiving axis, signed intermediate handoff and supported Cup on both owner Cards. `TerminalBearinging` only emits operative comparison inputs when its ordered originating and receiving frames resolve. `ResoundingReadiness` reads that transfer. `ProjectioningLaw.horn_release/2` refuses both unsupported hands under the single established law. `ReceivedHailing` and `AtRestGlass` reach B’s saved finite SEVENTH, elected Facing and optical comparison with mounted E3 and independent Receiver nil. The old detached Tail and Screen pivots and the historical Stage hinge each keep their own axis and occurrence. [Transfer producer][terminal] · [Native Twist][twist] · [Prior receiver-chain evidence](../gobbs-b-near-pivotings/README.md)
+
+## TWELVE and both Regardings at the retained [3,9]
+
+`ConjointReferenceBar` preserves **SIX HERE + SIX OVER ACROSS = TWELVE** as the appointed measure. The actual comparison reads one placed six-unit Collar in both owner charts. Neither the independently sourced partial endpoint pair nor the common mounted junction has resolved. A’s TURN 1 /02 Road and B’s prepared TURN 0 remain independently identified. The screens’ registered center chord is zero with normal dot **.629499959604**. Each owner’s own Eye directed to the other registered center still misses the finite NEAR pane. Neither coincidence supplies a body pose after a 180° Tail ROUNDABOUT or relocates a Camera. The independent native Eye, Bearing, Camera WITH Eye and following Light witnesses stay with the owner Cards. [Prior TWELVE appointment][twelve] · [Native TWELVE producer][bar] · [Both own Camera and ray readbacks](../gobbs-b-near-pivotings/qualification.json)
+
+The prior NEAR, NINTH, Wall and fixed-SEVENTH adverses retain their measured scopes. In the current Hailing, common forward address is false, finite following remains nil, and A’s directed **YT TOWARD YT FROM OVER ACROSS THERE TOWARD HERE** has no mounted material passage. Replaying the exact authorized Return retains A’s authenticated Road, B’s elected Facing, source order and both local Cards. Stale and duplicate Hailing guards refuse. [Native witness](witness.exs) · [Previous finite incidence](../gobbs-b-near-pivotings/README.md)
+
+**One question for Human adjudication.** Which already-furnished signed **A-local support and attachment** connects A’s actual aperture to the route through the historical **upstream Stage entrance** or the **downstream receiving side port** in this elected occurrence? Please point to the originating record so the B inheritance can be traced from A without a separate construction.
+
+Verification on unchanged executable **57d3c424** passed **85 focused tests** across two runs, **two A-first exact witnesses**, and **protected FOUR A Quarry**. The previous connected exact Return remains the browser witness. CR-002 and current Standing were rechecked at **232c5140**. [Qualification](qualification.json) · [Invariants entry](../../../architecture/constitutional-invariants/rounds/gobbs-a-first-inheritance/entry.json)
+
+**ONE Machine. ONE constitutional appointmenting. Independently seated Constitutioning Humans.**
+
+**AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Favorable PRETEND OVER ACROSS stands. Outside-Floor FOR PRETENDING.**
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/21f96e0386de12752d3947fc486e860988c50828/docs/correspondencing/conjoint-a-first-constitutional-inheritance-invariant-approaching-twist-2026-12-19.md
+[coil-history]: ../../../architecture/inspectioning/machine-atlas/third/coiling-inheritance.md
+[helical]: ../../../../lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29
+[xtyt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f2622a589a46f949cfd800ef1a151e66e1d6a2b3/docs/correspondencing/bill-sixteenth-helical-next-operative-recommissioning.md#two--common-origin-handedness-three-us-and-two-is
+[equal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7598a618671b688f605b8ddb76b2115d5257cc23/docs/architecture/inspectioning/nine-tunneling-spiraling.md#L29
+[law]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/37c049fd798ce9bf1016d5070f3accc5de9d3247/docs/correspondencing/bill-sixteenth-projectioning-law-sealing-addendum-2026-12-12.md
+[law-code]: ../../../../lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex
+[horn]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bcd4d0180da2cafabc1685317a598f3e92c5944/docs/correspondencing/gobbs-ribbon-resounding-horn-wiring-addendum-2026-12-12.md
+[door]: ../../../../lib/public_situation_machine_turn_zero/workshop/one_cubical_doorway.ex#L369
+[bill-near]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bc9684a46b3f374699c6da19a3528e0260c26860/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/b-near-aperture.svg
+[charts]: ../../../../lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63
+[terminal]: ../../../../lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex#L35
+[twist]: ../../../../lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L88
+[twelve]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aec777ce233c592400fd166e21e23a73f6764f34/docs/correspondencing/conjoint-twelve-extent-reference-bar-independent-at-rest-bow-coiling-2026-12-18.md
+[bar]: ../../../../lib/public_situation_machine_turn_zero/architecture/conjoint_reference_bar.ex
+[ear-stage]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7880365014

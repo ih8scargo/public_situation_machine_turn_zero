@@ -1,0 +1,169 @@
+{
+  "authority": "21f96e0386de12752d3947fc486e860988c50828",
+  "standing_readback": "232c51403031b8d75432a52798220dec16517ed1",
+  "executable": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+  "constitutional_language": {
+    "left": "XT",
+    "right": "YT",
+    "invariant_approaching_twists": 1,
+    "projectioning_laws": 1
+  },
+  "ordered_original_occasions": {
+    "human_appoints_at_least": 4,
+    "authenticated_sequence": null
+  },
+  "recovered_source_authorities": {
+    "helical_arc": "4b30976ed29e6a439f74ae3355d5b7345db33a71",
+    "placed_coiling": "448ee16c7c2d900b6601d6893bda05ced0f9f921",
+    "equal_unit": "7598a618671b688f605b8ddb76b2115d5257cc23",
+    "xt_left_yt_right": "f2622a589a46f949cfd800ef1a151e66e1d6a2b3",
+    "law": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+    "ribbon_horn": "4bcd4d0180da2cafabc1685317a598f3e92c5944"
+  },
+  "historical_native_comparison": {
+    "registered_chart": {
+      "columns": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "translation": [
+        3.0,
+        5.02,
+        0.3999999999999999
+      ],
+      "determinant": 1.0
+    },
+    "historical_stage": {
+      "degrees": [
+        0,
+        45,
+        90
+      ],
+      "pivot_a": [
+        3.65,
+        5.02,
+        -4.78
+      ],
+      "direction_a": [
+        0,
+        1,
+        0
+      ],
+      "pivot_b": [
+        6.65,
+        0.23999999999999932,
+        -4.619999999999999
+      ],
+      "direction_b": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "conjugation_residual": {
+        "0": 0.0,
+        "45": 8.886119947416683E-16,
+        "90": 8.881784197001252E-16
+      },
+      "first_vertex_plus_45_b": [
+        6.642928932188135,
+        0.24707106781186464,
+        -4.040000000000001
+      ],
+      "first_vertex_minus_45_b": [
+        6.642928932188135,
+        0.232928932188134,
+        -4.040000000000001
+      ]
+    },
+    "source_station_reference": {
+      "b": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "signed_step": [
+          -0.43933982822017903,
+          -1.0606601717798214,
+          -0.125
+        ],
+        "pitch": [
+          0.0,
+          4.440892098500626E-16,
+          -1.0
+        ],
+        "up_from_here": 0.12499999999999953
+      },
+      "a": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "signed_step": [
+          -0.43933982822017903,
+          0.125,
+          -1.0606601717798214
+        ],
+        "pitch": [
+          0.0,
+          1,
+          4.440892098500626E-16
+        ],
+        "up_from_here": 0.12499999999999953
+      }
+    }
+  },
+  "exact_hailing": {
+    "bounds": [
+      3,
+      9
+    ],
+    "a_turn": 1,
+    "a_pocket": "/02",
+    "b_prepared_turn": 0,
+    "authorized_return_retains_both_cards_order_road_and_facing": true,
+    "independent_optical_provenance": true,
+    "eye_to_other_center_both_miss_near": true,
+    "native_unit_diagonal": "sqrt(2) u",
+    "here_extent": 6,
+    "over_across_extent": 6,
+    "appointed_conjoint_extent": 12,
+    "shared_collar_reference_extent": 6,
+    "independent_partial_sources": null,
+    "common_junction": null,
+    "center_chord": 0,
+    "screen_normal_dot": 0.629499959604,
+    "bodily_roundabout": null,
+    "mounted_approaching_twist": null,
+    "receiving_axis": null,
+    "signed_handoff": null,
+    "supported_cup": null,
+    "mounted_e3": null,
+    "mounted_independent_receiver": null
+  },
+  "first_missing_operand": "Signed A-local supported attachment from the filed Stage entrance or downstream receiving port to A current aperture in the elected occurrence",
+  "verification": {
+    "focused_runs": [
+      66,
+      19
+    ],
+    "exact_witnesses": 2,
+    "protected_four_a": 1,
+    "failures": 0,
+    "prior_connected_checkpoint": "115b775d404e02b44dee3f1c402f0badd04311dd",
+    "independent_hinge_test": 7880365014
+  },
+  "standing": [
+    "AT REST YELLOW",
+    "Human Furnishing suspended",
+    "RE-SOUNDING PENDING UN-BUTTONING",
+    "Favorable PRETEND OVER ACROSS stands",
+    "Outside-Floor FOR PRETENDING"
+  ]
+}
