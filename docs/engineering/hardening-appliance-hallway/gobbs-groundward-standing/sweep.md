@@ -7,3 +7,7 @@ The [supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero
 Recovered lawful-relationings.json#/piece with its lower and upper paths, responsive-registration.json#/table and its four rims, civic-registration.json#/wedgings and #/card/paths, and twentieth-c-relationings.json#/bellows. The eight filed ROOMING wedges have ordered floor and opening boundaries. The four Bellows frames at 0°, 12°, 24°, 36° have separate finite openings. Neither count appoints spikes. I will compare the same Table at its finished datum and at Seat ONE, keeping the working pivot and the structural center separately visible. The RODDING–PINNING tail remains provisional.
 
 AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
+
+## Interim Engineering Return · swept limits
+
+[Served candidate c61b1868](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/c61b18683288638d37da7343dda2e809bd099d94) adds Machine Piece, Table sweep, Gallery Wedgings, Curved Netting and RODDING. From **/machine/at-rest → NINTH Perch → Understage → Architecture → Recursive framing → Common Diorama**, select Table sweep and step forward three times. The gold outer rim at Seat ONE reaches y=−.5 at 90°. Curved Netting compares the two Table standings to the fixed Macaroni Bellows. The 24° and 36° openings miss the finite TWO → W line. No loaded installation or CATCH follows. 317 JavaScript checks passed. 51 of 53 scoped native checks passed with both inherited IA-03 objections. The two owner orders are running.
