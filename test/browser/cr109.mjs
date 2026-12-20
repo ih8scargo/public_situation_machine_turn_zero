@@ -208,6 +208,25 @@ async function run() {
       assert.match((await atlas()).note,/G to F 0\.175 EX-TENT/)
       await press("side")
       assert.deepEqual(await atlas(),body)
+      for (const focus of ["house","ground","seam","macaroni"]) {
+        await press("atlas-focus",focus)
+        const first = await atlas()
+        assert.equal(first.focus,focus)
+        await camera(actor)
+        if (focus==="house") continue
+        for (let i=0;i<4;i++) {
+          const reading=await atlas()
+          assert.equal(reading.index,i)
+          if (focus==="seam") assert.match(reading.note,[/-0\.015384615/,/behind origin/,/0\.243/,/Rear piece 2/][i])
+          if (focus==="macaroni") assert.match(reading.note,/Bump identity open/)
+          await press("side")
+          await camera(actor)
+          await press("side")
+          assert.deepEqual(await atlas(),reading)
+          await press("atlas-step","1")
+        }
+        if (focus!=="macaroni") assert.deepEqual(await atlas(),first)
+      }
       const frames = []
       await press("atlas-focus","fold")
       const original = await atlas()

@@ -202,10 +202,23 @@ export class RecursiveRegarding {
     const receiver=seat.receivers[idx%seat.receivers.length]
     const standing=end===0?"finished Table":"Seat ONE"
     const fold=this.focus==="fold"?this.foldRead():null
-    const special={fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
+    const seal=a.seal, trial=seal.trials[idx%seal.trials.length]
+    const bearing=section.reciprocal_trials[this.side]
+    const corner=seal.purchases[side][idx%4]
+    const special={ground:4,seam:seal.trials.length,fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const joints = {
+      ground:["grounded-HERE · purchase "+(idx+1)+" of 4",["here","seat","groundward-cylinder"],
+        "Ordered corner "+fmt(corner)+" · G "+fmt(ground.center)+" · F "+fmt(ground.foot)+
+        ". One Groundward FOUR. Upper EIGHT-by-FOUR appointed. Corner pairing, rise, widening stock and attachments unresolved."],
+      seam:["Gallery SEAM · "+trial.name,["seat","groundward-cylinder","projectioning-cross","seat-axle"],
+        trial[side].map(fmt).join(" → ")+" · Ground t "+trial.parameter.toFixed(6)+
+        (trial.parameter<0?" · behind origin. No forward hit.":" · margins HERE / Closure / World "+
+        [trial.margins.here,trial.margins.closure,trial.margins.world].map(v=>v.toFixed(9)).join(" / ")+
+        " · disk "+trial.disk.toFixed(6)+". "+
+        (trial.encounters.length?trial.encounters.map(e=>"Rear piece "+e.index+" · "+e[side].map(fmt).join(" → ")).join(" "):"No floor stock hit."))+
+        " Axle clearance per side "+seal.clearance.toFixed(3)+". No cut or passage."],
       fold:[fold?.title,["seat","regarding-eye","projectioning-cross","working-seam","seat-axle","table","tunneling-reference"],
         fold?.detail+" Coral gap from S stays open. Aqua field-side[2] and dashed sourceBoundary · cb:wedge-A/B are historical XT polygons. View A Wall and View B Purchase remain distinct. No fitted FIVE receiver or clear sight inferred."],
       piece:["Constitutioning Human Machine Piece",["seat","seat-axle","seated-human","regarding-eye","ninth-perch"],
@@ -218,7 +231,9 @@ export class RecursiveRegarding {
       macaroni:["Macaroni Tunnel · "+section.angle+"° · "+standing,["tunneling-reference","projectioning-cross","regarding-eye"],
         "Observationary Netting · twentieth-c-relationings.json#/bellows/"+section.index+" · center "+fmt(section[side])+
         " · Δ from "+standing+" "+fmt(section.offsets[end][side])+" · TWO → W section "+finite(section.section_hit)+" · aperture "+finite(section.opening_hit)+
-        ". Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
+        " · S → W Δ "+fmt(bearing.delta)+" · length "+bearing.extent.toFixed(6)+
+        " · signed plane "+bearing.angle.toFixed(3)+"° · W → S "+finite(bearing.reverse)+
+        ". Bump identity open. Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
       rodding:["RODDING · "+receiver.key,["table","seat-back","prepared-pinning","groundward-cylinder"],
         "Table → Pocketing target "+fmt(side==="a"?receiver.target:receiver.target_b)+" · Seat face "+finite(receiver.seat_forward)+
         " · TOWARD File File → Groundward Folder File remains provisional. Dashed comparison only. Grounding FROM DOWN UNDER stays separate. No PINNING or transfer."],
@@ -276,6 +291,34 @@ export class RecursiveRegarding {
     }
     const r=a.seating
     const sw=a.sweep
+    const seal=a.seal
+    if (all || this.focus==="ground") {
+      line(seal.purchases.a,color.six,outlined)
+      seal.purchases.a.forEach((point,i)=>mark(point,i===this.stage && !all?color.active:color.six))
+      line(this.source.infrastructure.groundward_to_ceiling,color.outer)
+      line(r.sacral_axis,color.active,comparison)
+      if (!all) {
+        line([r.binding.ground,seat.groundward,a.seat],color.six)
+        line([seat.groundward,r.sacral_axis[0]],color.blocked)
+      }
+    }
+    if (all || this.focus==="seam") {
+      const trial=seal.trials[this.stage%seal.trials.length]
+      for (const [i,box] of seal.stock.floor.entries())
+        group.add(envelope(box,trial.encounters.some(e=>e.index===i)?color.blocked:color.outer))
+      group.add(envelope(seal.stock.axle,color.six))
+      for (const encounter of trial.encounters) line(encounter.a,color.blocked)
+      if (!all && this.stage!==3) {
+        line(seal.purchases.a,color.six,outlined)
+        line(seal.closure,color.four,outlined)
+        line(seal.world,color.outer,outlined)
+      }
+      const [start,through,foot]=trial.a
+      line([start,through])
+      if (trial.parameter>1) line([through,foot],color.blocked,comparison)
+      if (trial.parameter<0) line([start,foot],color.blocked,comparison)
+      mark(foot,trial.parameter<0 || trial.margins.here<0?color.blocked:color.six)
+    }
     if(this.focus==="fold") {
       const e=r.excursion, {leg,wall,table,target}=this.foldRead()
       panel(e.placed,color.six)

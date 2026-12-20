@@ -104,9 +104,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         end)
       end
 
+    seating = AtRestWall.seated(sources)
+
     %{
       sweep: sweep(medium, sources),
-      seating: AtRestWall.seated(sources),
+      seating: seating,
+      seal: ground_section(seating),
       scissors: AtRestWall.scissoring(),
       screen: screen["corners"],
       center: screen["center"],
@@ -123,6 +126,125 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
           {id, %{source: t.source, a: t.origin, b: reciprocal(t.origin)}}
         end)
     }
+  end
+
+  # All stock clipping is in the native frame. Map the resulting points,
+  # never a pair of opposite bounding-box corners, into the reciprocal chart.
+  defp ground_section(seating) do
+    alias PublicSituationMachineTurnZero.Architecture.ClosingFraming
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    stock = AtRestAxleSection.read()
+    here = Enum.find(seating.binding.squares, &(&1.id == "grounded-HERE"))
+    ground = seating.ground_course["A"]
+    closure = hd(ClosingFraming.offices()).a.corners
+    [[x0, y, z0], [x1, _, z1]] = Computatorium.native_world()["six"]
+    world = [[x0, y, z1], [x1, y, z1], [x1, y, z0], [x0, y, z0]]
+    c = ProjectioningManifold.reliable()["monitor"]["center"]
+    p = ground.sacral
+
+    courses = [
+      {"W → P", seating.issuing, p},
+      {"C → P", c, p},
+      {"P → C", p, c},
+      {"P → F", p, ground.foot}
+    ]
+
+    trials =
+      for {name, start, through} <- courses do
+        hit = ProjectioningManifold.incidence(here.placed, start, V.sub(through, start))
+        [x, _, z] = hit.point
+
+        margins =
+          for {key, points} <- [here: here.placed, closure: closure, world: world], into: %{} do
+            {l, r} = Enum.min_max(Enum.map(points, &hd/1))
+            {b, t} = Enum.min_max(Enum.map(points, &List.last/1))
+            {key, Enum.min([x - l, r - x, z - b, t - z])}
+          end
+
+        encounters =
+          for {box, index} <- Enum.with_index(stock.floor),
+              hit.parameter >= 0,
+              segment = clip_stock(start, hit.point, box),
+              segment != nil do
+            %{index: index, a: segment, b: Enum.map(segment, &reciprocal/1)}
+          end
+
+        path = [start, through, hit.point]
+
+        %{
+          name: name,
+          a: path,
+          b: Enum.map(path, &reciprocal/1),
+          parameter: hit.parameter,
+          margins: margins,
+          disk:
+            (x1 - x0) / 2 -
+              :math.sqrt(:math.pow(x - (x0 + x1) / 2, 2) + :math.pow(z - (z0 + z1) / 2, 2)),
+          encounters: encounters
+        }
+      end
+
+    %{
+      purchases: %{a: here.placed, b: Enum.map(here.placed, &reciprocal/1)},
+      upper: %{extent: [8, 4], corners: nil, stock: nil, attachment: nil},
+      closure: closure,
+      world: world,
+      trials: trials,
+      stock: Map.take(stock, [:source, :floor, :axle]),
+      clearance: (stock.bore - stock.width) / 2
+    }
+  end
+
+  defp clip_stock(start, finish, [low, high]) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    delta = V.sub(finish, start)
+
+    interval =
+      Enum.zip([start, delta, low, high])
+      |> Enum.reduce_while({0.0, 1.0}, fn {s, d, l, h}, {a, b} ->
+        cond do
+          abs(d) < 1.0e-12 and (s < l or s > h) ->
+            {:halt, nil}
+
+          abs(d) < 1.0e-12 ->
+            {:cont, {a, b}}
+
+          true ->
+            {u, v} = Enum.min_max([(l - s) / d, (h - s) / d])
+            if max(a, u) > min(b, v), do: {:halt, nil}, else: {:cont, {max(a, u), min(b, v)}}
+        end
+      end)
+
+    if interval do
+      for t <- Tuple.to_list(interval), do: V.add(start, V.scale(delta, t))
+    end
+  end
+
+  defp bellows_trials(frame, s, w) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+
+    for chart <- ~w(A B), into: %{} do
+      place = &CardRelationings.point(&1, chart)
+      [a, b] = Enum.map([s, w], place)
+      [o, x, _, y] = corners = Enum.map(Enum.take(frame["opening"], 4), place)
+      normal = V.unit(V.cross(V.sub(x, o), V.sub(y, o)))
+      direction = V.sub(b, a)
+      signed = V.dot(direction, normal)
+      transverse = V.norm(V.sub(direction, V.scale(normal, signed)))
+
+      {chart,
+       %{
+         from: a,
+         toward: b,
+         delta: direction,
+         extent: V.norm(direction),
+         angle: :math.atan2(signed, transverse) * 180 / :math.pi(),
+         corners: corners,
+         forward: ProjectioningManifold.incidence(corners, a, direction),
+         reverse: ProjectioningManifold.incidence(corners, b, V.sub(a, b)),
+         bump: nil
+       }}
+    end
   end
 
   # Two placements of the filed Table. Re-evaluate each pose from the
@@ -196,6 +318,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
           basis: frame["basis"],
           a: p,
           b: reciprocal(p),
+          reciprocal_trials: bellows_trials(frame, s, w),
           section_hit: hit.("section"),
           opening_hit: hit.("opening"),
           offsets:

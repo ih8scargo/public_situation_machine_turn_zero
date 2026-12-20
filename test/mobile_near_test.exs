@@ -12,6 +12,51 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "Groundward FOUR, finite Gallery encounter and directed Bellows preserve both charts" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    atlas = AtRestRecursive.atlas(sources)
+    g = atlas.seal
+    assert length(g.purchases.a) == 4
+    assert g.upper == %{extent: [8, 4], corners: nil, stock: nil, attachment: nil}
+
+    for {p, q} <- Enum.zip(g.purchases.a, g.purchases.b) do
+      assert norm(sub(CardRelationings.native_point(q, "B"), p)) < 1.0e-9
+    end
+
+    [wp, cp, pc, pf] = g.trials
+    assert_in_delta wp.margins.here, -1 / 65, 1.0e-9
+    assert_in_delta wp.margins.closure, -1 / 65, 1.0e-9
+    assert_in_delta wp.margins.world, 63 / 130, 1.0e-9
+    assert_in_delta wp.disk, 0.071321, 1.0e-6
+    assert wp.encounters == []
+    assert cp.parameter < 0
+    assert pc.parameter > 1
+    assert_in_delta List.last(List.last(pc.a)), 0.242857, 1.0e-6
+    assert [%{index: 2, a: [[_, top, _], [_, bottom, _]], b: back}] = pf.encounters
+    assert_in_delta top, 0.16, 1.0e-9
+    assert_in_delta bottom, 0.12, 1.0e-9
+    assert_in_delta g.clearance, 0.04, 1.0e-9
+
+    for {q, p} <- Enum.zip(back, hd(pf.encounters).a) do
+      assert norm(sub(CardRelationings.native_point(q, "B"), p)) < 1.0e-9
+    end
+
+    for frame <- atlas.sweep.sections, chart <- ~w(A B) do
+      r = frame.reciprocal_trials[chart]
+      assert frame.section_hit.inside
+      assert r.forward.inside == frame.angle in [0, 12]
+      assert r.reverse.inside == r.forward.inside
+      assert_in_delta r.forward.parameter + r.reverse.parameter, 1, 1.0e-9
+      assert norm(sub(r.forward.point, r.reverse.point)) < 1.0e-9
+
+      assert norm(
+               sub(CardRelationings.native_point(r.forward.point, chart), frame.opening_hit.point)
+             ) < 1.0e-9
+
+      assert is_nil(r.bump)
+    end
+  end
+
   test "one filed Machine Piece and Table return through both charts without coupling" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     m = AtRestRecursive.atlas(sources).sweep
