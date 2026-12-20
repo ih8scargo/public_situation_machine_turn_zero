@@ -886,3 +886,5 @@ Keep placed sample 96 at the returning Chair. Of 49 pairs, 37 change Seat inters
 Four contact transitions, two underside limits and the 36/132 wrong-winding control. Source comparisons only. AT REST YELLOW.
 
 [Bill XXVI · CR-126 signed Atlas Return](bill-xxii-janusite-atlas/pairs-xxvi.md) · [Dimensioned plate](bill-xxii-janusite-atlas/pairs-xxvi.svg) · [Offline inspector](bill-xxii-janusite-atlas/pairs-xxvi.html)
+
+[Bill XXVI · CR-127 Receiving Return](bill-xxii-janusite-atlas/lock-xxvi-receiving.md)
