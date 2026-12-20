@@ -892,3 +892,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-124 Interim Engineering Return · seven receivers and owner-glass limits](gobbs-groundward-standing/forward.md#interim-engineering-return)
 - Gobbs · [CR-125 Receiving Return](gobbs-groundward-standing/circle.md#receiving-return)
 - Gobbs · [CR-125 Interim Engineering Return · Square OVER Circle and reciprocal misses](gobbs-groundward-standing/circle.md#interim-engineering-return)
+- Gobbs · [CR-126 Receiving Return](gobbs-groundward-standing/pairs.md#receiving-return)
