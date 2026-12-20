@@ -868,3 +868,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Final Engineering Return · Annex](gobbs-groundward-standing/annex.md#final-engineering-return)
 - Gobbs · [Receiving Return · Two Tuple Ships](gobbs-groundward-standing/remembering.md)
 - Gobbs · [Interim Engineering Return · Two Tuple Ships](gobbs-groundward-standing/remembering.md#interim-engineering-return)
+- Gobbs · [Final Engineering Return · Two Tuple Ships](gobbs-groundward-standing/remembering.md#final-engineering-return)
