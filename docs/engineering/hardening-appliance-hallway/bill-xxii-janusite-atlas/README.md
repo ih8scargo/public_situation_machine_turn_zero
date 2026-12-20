@@ -2,6 +2,16 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## Gallery decoder ring · CR-123
+
+[Open the signed register](ring-xxvi.md) · [Offline interactive HTML](ring-xxvi.html) · [Numerical record](ring-xxvi.json)
+
+Start parked at ROOMING/02. Compare 01, 02 and 03 from the same Eye. The upper probe on 02 separates source incidence from actual room glass. Download the HTML to dial all eight, inspect the six bearings and return to the saved point.
+
+[![Gallery decoder from the seated Eye](ring-xxvi.svg)](ring-xxvi.svg)
+
+## Predecessor · CR-122 SEAM
+
 [CR-122 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4bee776c8cc2c0646aafacc23bcd6ab02dc1a48/docs/correspondencing/conjoint-recommissioning-xxxvi-sealing-groundward-four-pillars-eight-by-four-bumps-gallery-seam-2026-12-20.md) · [Receiving Return](seal-xxvi-receiving.md) · [Signed joint register](seal-xxvi.md) · [Coordinates](seal-xxvi.json) · [Replay](seal-xxvi.py)
 
 **Start at Tube 08.** Follow the green line through the red overlap to Floor center 09, then up to Door center 11. Compare the two cuts beneath P. Return to your Chair in panel 12.

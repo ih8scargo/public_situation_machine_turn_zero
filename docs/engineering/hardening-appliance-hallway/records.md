@@ -860,3 +860,5 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 [Bill XXVI · CR-122 conjoint Snail House](bill-xxii-janusite-atlas/seal-xxvi.svg) · [Gallery SEAM, Pillars and signed joints](bill-xxii-janusite-atlas/seal-xxvi.md) · [Replay](bill-xxii-janusite-atlas/seal-xxvi.py) · [Measurements](bill-xxii-janusite-atlas/seal-xxvi.json)
 
 [Bill XXVI · CR-123 Receiving Return](bill-xxii-janusite-atlas/ring-xxvi-receiving.md)
+
+[Bill XXVI · CR-123 signed Gallery register](bill-xxii-janusite-atlas/ring-xxvi.md) · [Phone plate](bill-xxii-janusite-atlas/ring-xxvi.svg) · [Offline dial](bill-xxii-janusite-atlas/ring-xxvi.html)
