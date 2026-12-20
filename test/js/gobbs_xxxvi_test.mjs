@@ -41,3 +41,41 @@ test("No detent for a refusal, lock alone, stale source, peer or skipped TURN",(
     assert.equal(claspReceipt(before,params,{context},context),null)
   }
 })
+
+test("Finite glass cone retains a sliver of /02 even though both centers pass below stock",async()=>{
+  const {readFile}=await import("node:fs/promises")
+  const read=async path=>JSON.parse(await readFile(new URL("../../"+path,import.meta.url),"utf8"))
+  const {eye,stock}=await read("docs/architecture/inspectioning/machine-atlas/source-world.json")
+  const {registration,wedgings}=await read("priv/grounding/eighteenth/civic-registration.json")
+  assert.equal(registration.cob.registeredAddress,"eighteenth:configuration/here/9")
+  const glass=stock["cb:glass"].bounds
+  const [rear]=stock["cb:monitor"].bounds
+  const lerp=(a,b,t)=>a.map((x,i)=>x+t*(b[i]-x))
+  const edges=p=>p.map((a,i)=>[a,p[(i+1)%p.length]])
+  for (const [i,margin] of [[1,-.145885811],[2,-.169406375]]) {
+    let polygon=wedgings[i].opening.slice(0,4)
+    const target=lerp(polygon[0],polygon[2],.5)
+    const hit=lerp(eye,target,(rear[2]-eye[2])/(target[2]-eye[2]))
+    assert.ok(Math.abs(hit[1]-rear[1]-margin)<1e-9)
+    assert.ok(polygon.every(p=>p[2]>glass[0][2] && glass[0][2]>eye[2]))
+    // Lift the four front glass edges to half-spaces through S.
+    for (const axis of [0,1]) for (const side of [0,1]) {
+      const distance=p=>(1-2*side)*((p[axis]-eye[axis])*(glass[0][2]-eye[2])-
+        (glass[side][axis]-eye[axis])*(p[2]-eye[2]))
+      const clipped=[]
+      for (const [a,b] of edges(polygon)) {
+        const u=distance(a),v=distance(b)
+        if (u>=0) clipped.push(a)
+        if ((u<0)!==(v<0)) clipped.push(lerp(a,b,u/(u-v)))
+      }
+      polygon=clipped
+    }
+    if (i===2) assert.deepEqual(polygon,[])
+    else {
+      // Each filed Opening is vertical. Integrate y against signed run along its sill.
+      const area=Math.abs(edges(polygon).reduce((sum,[a,b])=>sum+
+        Math.sign(b[0]-a[0])*Math.hypot(b[0]-a[0],b[2]-a[2])*(a[1]+b[1])/2,0))
+      assert.ok(Math.abs(area-.109474123)<1e-9)
+    }
+  }
+})
