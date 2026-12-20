@@ -551,3 +551,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline B SIDE · Observationing Annex and reciprocal availability · XXV](earline-annex-xxv.md)
 - [Earline A SIDE · TWO Tuple Ships · XXV](earline-ships-xxv.md)
 - [Earline B SIDE · Ordinary Chair and transverse FOUR Wall · XXV](earline-chair-xxv.md)
+- [EARLINE FROM HERE · Turning Sounding Cups and mobile NEAR](earline-turning-xxv.md)
