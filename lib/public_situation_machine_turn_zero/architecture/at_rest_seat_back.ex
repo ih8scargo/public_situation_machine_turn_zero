@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     CardRelationings,
+    CardThreshold,
+    TraversalingPurchase,
     Computatorium,
     EmbodiedRegarding,
     FirstXtLineage,
@@ -14,7 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [norm: 1, sub: 2, dot: 2, cross: 2]
+    only: [add: 2, scale: 2, norm: 1, sub: 2, dot: 2, cross: 2]
 
   def read(cards, sources) do
     seat = sources["seat-back"]
@@ -98,6 +100,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
 
         {side,
          %{
+           cup_reference: cup_reference(approach.seated_plane, side),
            origin: origin,
            inverse: inverse,
            residual: norm(sub(inverse, elected.target)),
@@ -132,6 +135,92 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
         acquired: false
       }
     end
+  end
+
+  # The Human supplies the length of the entire SIX, never a guessed unit.
+  # Frame axes stay parallel to the native frame, with the Eye at room zero.
+  def measure(%{charts: %{"A" => a}} = ref, %{"unit" => unit, "six" => length, "range" => range})
+      when unit in ~w(m ft yd) do
+    with {:ok, six} <- positive(length),
+         scale = six / 6,
+         {:ok, distance} <-
+           if(range == "", do: {:ok, a.eye_range * scale}, else: positive(range)),
+         true <- distance <= a.eye_range * scale do
+      fraction = distance / (a.eye_range * scale)
+      native = add(a.eye["origin"], scale(sub(a.origin, a.eye["origin"]), fraction))
+      room = scale(sub(native, a.eye["origin"]), scale)
+      recovered = add(a.eye["origin"], scale(room, 1 / scale))
+
+      charts =
+        for side <- ~w(A B), into: %{} do
+          point = CardRelationings.point(native, side)
+          eye = ref.charts[side].eye["origin"]
+          local = scale(sub(point, eye), scale)
+          inverse = CardRelationings.native_point(add(eye, scale(local, 1 / scale)), side)
+
+          {side,
+           %{native: point, room: local, inverse: inverse, residual: norm(sub(inverse, native))}}
+        end
+
+      if norm(sub(recovered, native)) < 1.0e-9 and
+           Enum.all?(charts, fn {_, c} -> c.residual < 1.0e-9 end) do
+        {:ok,
+         %{
+           unit: unit,
+           six: six,
+           half: six / 2,
+           eight: scale * 8,
+           range: distance,
+           plane: range == "",
+           charts: charts
+         }}
+      else
+        {:error, "The signed inverse could not be recovered."}
+      end
+    else
+      _ ->
+        {:error,
+         "Use a positive SIX length and a positive Eye range no farther than the elected plane. Leave range empty for the plane."}
+    end
+  end
+
+  def measure(_, _), do: {:error, "Choose a unit and elect a finite Pocketing first."}
+
+  defp positive(value) when is_binary(value) and byte_size(value) <= 32 do
+    case Float.parse(value) do
+      {v, ""} when v > 0 and v / 6 > 0 and v * 8 > 0 -> {:ok, v}
+      _ -> :error
+    end
+  end
+
+  defp positive(_), do: :error
+
+  defp cup_reference(datum, side) do
+    medium = TraversalingPurchase.medium()
+    seat = medium["seat"]
+    cup = medium["soundCup"]
+    slate = CardThreshold.source()["slate"]
+    shift = [0, 0, slate[datum] - slate["monitorPlane"]]
+    corners = Enum.map(ProjectioningManifold.reliable()["monitor"]["corners"], &add(&1, shift))
+    delta = sub(cup, seat)
+    %{across: a, up: u, out: o} = Computatorium.axes()
+    volume = dot(a, cross(u, o))
+    signed = &CardRelationings.point(&1, side)
+
+    %{
+      seat: signed.(seat),
+      cup: signed.(cup),
+      monitor: Enum.map(corners, signed),
+      hit:
+        ProjectioningManifold.incidence(
+          Enum.map(corners, signed),
+          signed.(seat),
+          sub(signed.(cup), signed.(seat))
+        ),
+      up_by: dot(delta, cross(o, a)) / volume,
+      out_by: dot(delta, cross(a, u)) / volume,
+      placement: nil
+    }
   end
 
   defp receiver(pocket, seat, here, receipts, approach) do

@@ -420,12 +420,21 @@ export class RecursiveRegarding {
     const ref = seat.reference
     const signedRef = ref?.charts[this.side]
     const xyz = p => p.map(x => x.toFixed(6)).join(", ")
+    const measure = seat.measurement
+    const pose = measure?.charts[this.side]
+    const cup = signedRef?.cup_reference
+    const measured = pose ?
+      `SIX ${measure.six} ${measure.unit} · THREE ${measure.half} · EIGHT ${measure.eight}. ` +
+      `Eye range ${measure.range.toFixed(6)} ${measure.unit} · ${measure.plane ? "Pocketing plane" : "chosen range"}. ` +
+      `Room [${xyz(pose.room)}] ${measure.unit} · native [${xyz(pose.native)}] · inverse A [${xyz(pose.inverse)}]. ` : ""
     const annex = signedRef ?
+      measured +
       `NINTH Observationing Annex · whole Computatorium · ${this.side} · ${ref.source} [${ref.address}]. ` +
       `Origin [${xyz(signedRef.origin)}] · inverse [${xyz(signedRef.inverse)}]. ` +
       `FROM HERE · UP BY ${ref.up_by.toFixed(6)} · OUT BY ${ref.out_by.toFixed(6)}. ` +
       `Eye range ${signedRef.eye_range.toFixed(6)} · bearing ${signedRef.bearing.toFixed(6)}°. ` +
-      "Monitor alone gives no depth. PRETEND only. " : ""
+      `Seat to Cup · UP BY ${cup.up_by.toFixed(6)} · OUT BY ${cup.out_by.toFixed(6)}. ` +
+      "Monitor alone gives no depth. PRETEND only. No Cup placement. " : ""
     const ordered = this.reverseCourse ? chronology.slice().reverse() : chronology
     const pointKey = this.side === "A" ? "point" : "reciprocal_point"
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,

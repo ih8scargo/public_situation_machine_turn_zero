@@ -25,7 +25,10 @@ async function approach(profile, [width,height,input]) {
     if (await details.getAttribute("open") === null) await button(details.locator(":scope > summary"))
   }
 
-  assert.equal((await page.goto(entrance)).status(),200)
+  const arrive = async reload => {
+  assert.equal((await (reload ? page.reload() : page.goto(entrance))).status(),200)
+  await page.locator(".phx-connected #steward-profile,.phx-connected #steward-authenticated").first().waitFor({state:"attached"})
+  if (!await page.locator(".phx-connected #steward-authenticated").count()) {
   const profilePanel = page.locator(".phx-connected #steward-profile")
   await profilePanel.waitFor()
   await open(profilePanel)
@@ -33,6 +36,7 @@ async function approach(profile, [width,height,input]) {
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await form.locator('[name="profile[action]"][value="return"]').press("Enter")
+  }
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
   await open(page.locator("#at-rest-things"))
@@ -40,6 +44,8 @@ async function approach(profile, [width,height,input]) {
   await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
   await open(page.locator("#at-rest-understage"))
 
+  }
+  await arrive(false)
   const hook = page.locator("#at-rest-hook")
   const snapshot = () => hook.evaluate(el => {
     const app = window.liveSocket.owner(el).getHook(el).appliance
@@ -75,7 +81,7 @@ async function approach(profile, [width,height,input]) {
     const value=await field("result").textContent()
     return value && JSON.parse(value)
   }
-  return {field,act,enter,leave,control,send,page,context,part,snapshot,hook,button}
+  return {arrive,field,act,enter,leave,control,send,page,context,part,snapshot,hook,button}
 }
 
 const empty=/No particular/
@@ -100,7 +106,8 @@ try {
   assert.equal(start.standing.turn,1)
   assert.equal(landing.standing.turn,0)
   // Exercise both independent receivers before either owner opens Hailing.
-  const annex = async (actor, other, baseline, untouched, order) => {
+  const remembered = new Map()
+  const annex = async (actor, other, baseline, untouched, order, recall=false) => {
     const {page,button} = actor
     const panel = page.locator("#at-rest-architecture")
     if (await panel.getAttribute("open")===null) await button(panel.locator(":scope > summary"))
@@ -136,6 +143,50 @@ try {
         assert.match(status,/Monitor alone gives no depth/)
         await press("side")
       }
+      if (index === 0) {
+        const unit = actor===a ? "ft" : "m"
+        const room = page.locator("#at-rest-room-reference")
+        await button(room.locator(":scope > summary"))
+        const field = name => page.locator("#at-rest-room-"+name)
+        const status = page.locator("#at-rest-architecture-status")
+        if (!recall) {
+          await field("unit").selectOption(unit)
+          await field("six").fill(actor===a?"6":"3")
+          await field("range").fill("999")
+          await press("seat-keep")
+          await status.getByText(/no farther/).waitFor()
+          assert.equal((await read()).seat.measurement,undefined)
+          await field("range").fill(actor===a?"":"0.5")
+        }
+        await press(recall?"seat-recall":"seat-keep")
+        await page.waitForFunction(()=>JSON.parse(document.querySelector("#at-rest-aperture")
+          .dataset.architectureReading).seat?.measurement)
+        const measured = (await read()).seat.measurement
+        assert.equal(measured.unit,unit)
+        assert.equal(measured.plane,actor===a)
+        assert.match(await status.textContent(),/No Cup placement/)
+        for (const c of Object.values(measured.charts)) assert.ok(c.residual<1e-9)
+        if (recall) {
+          assert.deepEqual(measured,remembered.get(actor))
+          await press("seat-forget")
+          await page.waitForFunction(()=>!JSON.parse(document.querySelector("#at-rest-aperture")
+            .dataset.architectureReading).seat?.measurement)
+          await press("seat-recall")
+          await status.getByText(/No matching reference/).waitFor()
+        } else {
+          remembered.set(actor,measured)
+          const token = await page.evaluate(()=>sessionStorage.getItem(Object.keys(sessionStorage)
+            .find(k=>k.startsWith("at-rest:reference:"))))
+          assert.ok(token)
+          const attempt = (who,address,bookmark) => who.hook.evaluate((el,params)=>new Promise(resolve=>{
+            const app=window.liveSocket.owner(el).getHook(el).appliance
+            app.sendPreference("at-rest-seat-back",params,result=>resolve(Boolean(result.refusal)))
+          }),{address,bookmark,reference_action:"recall"})
+          assert.ok(await attempt(other,key,token))
+          assert.ok(await attempt(actor,initial.receivers[1].key,token))
+          assert.ok(await attempt(actor,key,"invalid"))
+        }
+      }
       results.push({index,elapsed,origin:ref.charts.A.origin,reciprocal:ref.charts.B.origin,
         up:ref.up_by,out:ref.out_by,range:ref.charts.A.eye_range,source:ref.source})
       assert.deepEqual(await other.snapshot(),untouched)
@@ -150,7 +201,15 @@ try {
     assert.deepEqual(await actor.snapshot(),baseline)
     return results
   }
-  evidence.annex = {visitor:await annex(b,a,landing,start,[0,1]),teacher:await annex(a,b,start,landing,[1,0])}
+  const visits = [[b,a,landing,start,[0,1]],[a,b,start,landing,[1,0]]]
+  if (resume) visits.reverse()
+  evidence.annex = {}
+  for (const args of visits) evidence.annex[args[0]===a?"teacher":"visitor"] = await annex(...args)
+  for (const [actor,other,baseline,untouched] of visits.reverse()) {
+    await actor.arrive(true)
+    await annex(actor,other,baseline,untouched,[0],true)
+  }
+  evidence.recovered = remembered.size
   await a.enter()
   await b.enter()
   await b.field("kind").selectOption("saved")

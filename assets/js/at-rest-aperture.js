@@ -2372,7 +2372,7 @@ class Aperture {
     }
     this.furnishingRequest = null
     if (this.furnishing) this.closeFurnishing(false, true)
-    if (action === "seat-receiver" || action === "seat-return") {
+    if (["seat-receiver","seat-return","seat-keep","seat-recall","seat-forget"].includes(action)) {
       this.regardSeat(action, value)
       return
     }
@@ -2656,17 +2656,47 @@ class Aperture {
       return
     }
 
-    const receiver = architecture.source.seat_back.receivers[Number(value)]
+    const choice = action === "seat-receiver"
+    const receiver = choice ? architecture.source.seat_back.receivers[Number(value)] : architecture.seatReading
+    if (!receiver || (!choice && !architecture.referenceSlot)) return
+    const fields = ["unit","six","range"]
+    const field = name => this.element("room-"+name)
+    const packet = {address: choice ? receiver.key : receiver.pocket}
+    const storage = slot => "at-rest:reference:"+slot
+    const unavailable = () => { architecture.seatRefusal = "Tab storage unavailable. Return to HERE or elect again." }
+    if (action === "seat-keep") {
+      packet.reference_action = "keep"
+      for (const name of fields) packet[name] = field(name).value.trim()
+    } else if (!choice) {
+      try {
+        const key = storage(architecture.referenceSlot)
+        if (action === "seat-forget") sessionStorage.removeItem(key)
+        else {
+          packet.reference_action = "recall"
+          packet.bookmark = sessionStorage.getItem(key)
+        }
+      } catch {
+        unavailable()
+        this.renderArchitecture()
+        return
+      }
+    }
     const request = this.seatRequest = Symbol()
     const context = this.context
     const view = {...this.model.view, center: this.model.view.center.clone()}
-    this.sendPreference("at-rest-seat-back", {address: receiver.key}, reply => {
+    this.sendPreference("at-rest-seat-back", packet, reply => {
       if (this.seatRequest !== request || this.context !== context || this.architecture !== architecture ||
           architecture.section !== "diorama" || !architecture.seat) return
       architecture.seatRefusal = reply.refusal ?? null
       if (reply.source) {
         architecture.seatPrior ??= view
         architecture.seatReading = reply.source
+        architecture.referenceSlot = reply.slot
+        for (const name of fields) field(name).value = reply.inputs?.[name] ?? ""
+        if (reply.bookmark && action === "seat-keep") {
+          try { sessionStorage.setItem(storage(reply.slot),reply.bookmark) }
+          catch { unavailable() }
+        }
       }
       architecture.draw()
       this.renderArchitecture()
@@ -2995,6 +3025,12 @@ class Aperture {
     if (reading.mode === "framing") {
       panel.querySelector('[data-architecture-tools="framing"] > [data-architecture="side"]')
         .setAttribute("aria-pressed", String(reading.side === "B"))
+      const room = this.element("room-reference")
+      room.hidden = !reading.seat?.reference
+      if (room.hidden) {
+        room.open = false
+        for (const name of ["unit","six","range"]) this.element("room-"+name).value = ""
+      }
       this.element("seat-receivers").hidden = !reading.seat || !this.context?.native_iii.receipt
       for (const choice of panel.querySelectorAll('[data-architecture="seat-receiver"]')) {
         const receiver = reading.seat?.receivers[Number(choice.dataset.value)]
@@ -3228,6 +3264,8 @@ class Aperture {
     group.removeFromParent()
     discard(group)
     this.architecture = null
+    this.element("room-reference").open = false
+    for (const name of ["unit","six","range"]) this.element("room-"+name).value = ""
     const prior = this.architecturePrior
     this.architecturePrior = null
     if (restorePresentation && prior.theatre !== "machine") this.showTheatre(prior.theatre)

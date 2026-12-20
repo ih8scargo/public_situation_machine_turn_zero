@@ -598,6 +598,40 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
                if(receiver.native_receipt, do: "locative address", else: "prepared center")
 
       refute ref.acquired or ref.mounted
+
+      for {unit, six, range} <- [{"ft", "6", ""}, {"m", "3", "0.5"}] do
+        assert {:ok, reading} =
+                 AtRestSeatBack.measure(ref, %{"unit" => unit, "six" => six, "range" => range})
+
+        assert reading.plane == (range == "")
+        assert reading.half * 2 == reading.six
+        assert reading.eight == reading.six * 4 / 3
+
+        for side <- ~w(A B) do
+          pose = reading.charts[side]
+          assert_in_delta norm(pose.room), reading.range, 1.0e-9
+          assert pose.residual < 1.0e-9
+          assert norm(sub(pose.inverse, reading.charts["A"].native)) < 1.0e-9
+          cup = ref.charts[side].cup_reference
+          assert cup.placement == nil
+          assert cup.seat == CardRelationings.point([3, 1, -3], side)
+          assert cup.cup == CardRelationings.point([3, 1.81, -3.69], side)
+          refute cup.hit && cup.hit.inside && cup.hit.parameter >= 0 && cup.hit.parameter <= 1
+        end
+      end
+
+      for {unit, six, range} <- [
+            {"", "6", ""},
+            {"m", "0", ""},
+            {"ft", "1e309", ""},
+            {"yd", "6", "-1"},
+            {"m", "6", "999"},
+            {"m", "6", "0"}
+          ] do
+        assert {:error, _} =
+                 AtRestSeatBack.measure(ref, %{"unit" => unit, "six" => six, "range" => range})
+      end
+
       assert is_nil(ref.monitor_depth)
       %{across: x, up: y, out: z} = Computatorium.axes()
 

@@ -1152,7 +1152,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     if current_packet?(socket, params) do
       case AtRestSeatBack.elect(cards, sources, holding, address) do
-        {:ok, source} -> {:reply, %{source: source}, socket}
+        {:ok, source} -> seat_reply(socket, source, params)
         {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
       end
     else
@@ -2851,6 +2851,83 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     else
       {:error, _} = error -> error
       _ -> {:error, "Recover the current signed station, draft and Tone before comparing."}
+    end
+  end
+
+  # A bookmark carries only the explicit inputs, encrypted for this owner's
+  # exact registered state. Re-elect and recompute before every read.
+  defp seat_reply(socket, source, params) do
+    %{owner: owner, holding: holding, context: context, cards: cards} = socket.assigns
+    ref = source.reference
+
+    with :recognized <- socket.assigns.identity,
+         owner_key when is_binary(owner_key) <- regard_scope(owner) do
+      digest = fn term ->
+        :crypto.hash(:sha256, :erlang.term_to_binary(term, [:deterministic]))
+        |> Base.url_encode64(padding: false)
+      end
+
+      key = digest.({owner_key, holding, ref.pocket})
+
+      binding =
+        digest.(
+          {key, context.geometry_revision, context.receiver_revision, ref, cards["sequence"],
+           cards["inaugural_coming_aboard"], cards["traversaling_purchase"],
+           cards["furnishing_surface"]}
+        )
+
+      salt = "at-rest/seat-reference/v1"
+
+      result =
+        case params["reference_action"] do
+          nil ->
+            :read
+
+          "keep" ->
+            {:ok, Map.take(params, ~w(unit six range))}
+
+          "recall" ->
+            with token when is_binary(token) and byte_size(token) < 4096 <- params["bookmark"],
+                 {:ok, {^binding, inputs}} <-
+                   Phoenix.Token.decrypt(socket, salt, token, max_age: :infinity) do
+              {:ok, inputs}
+            else
+              _ -> :stale
+            end
+
+          _ ->
+            :stale
+        end
+
+      case result do
+        :read ->
+          {:reply, %{source: source, slot: key}, socket}
+
+        {:ok, inputs} ->
+          case AtRestSeatBack.measure(ref, inputs) do
+            {:ok, reading} ->
+              saved = Phoenix.Token.encrypt(socket, salt, {binding, inputs})
+
+              {:reply,
+               %{
+                 source: Map.put(source, :measurement, reading),
+                 slot: key,
+                 bookmark: saved,
+                 inputs: inputs
+               }, socket}
+
+            {:error, reason} ->
+              {:reply, %{refusal: reason}, socket}
+          end
+
+        :stale ->
+          {:reply,
+           %{
+             refusal: "No matching reference for this owner, layout and occurrence. Elect again."
+           }, socket}
+      end
+    else
+      _ -> {:reply, %{refusal: "Recover the signed owner before measuring."}, socket}
     end
   end
 

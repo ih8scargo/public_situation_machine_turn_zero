@@ -1893,6 +1893,30 @@
                 data-value="1"
                 aria-pressed="false"
               >Regard Pocketing 2</button>
+              <details id="at-rest-room-reference" hidden>
+                <summary>Measure from HERE · optional PRETEND</summary>
+                <p>Use a known length. Keep the Eye at zero and the axes aligned with the diagram.
+                  No need to move anything. Leave the range blank to use the Pocketing plane.</p>
+                <label>Unit
+                  <select id="at-rest-room-unit" autocomplete="off">
+                    <option value="">Choose unit</option>
+                    <option value="m">Metres</option>
+                    <option value="ft">Feet</option>
+                    <option value="yd">Yards</option>
+                  </select>
+                </label>
+                <label>Full SIX length
+                  <input id="at-rest-room-six" inputmode="decimal" size="9" maxlength="32" autocomplete="off" />
+                </label>
+                <label>Eye range in same unit
+                  <input id="at-rest-room-range" inputmode="decimal" size="9" maxlength="32" autocomplete="off" />
+                </label>
+                <p>Keep saves only this reference in this tab. Return without keeping to decline.
+                  Re-elect the same Pocketing to recall or forget it.</p>
+                <button type="button" data-architecture="seat-keep">Keep in this tab</button>
+                <button type="button" data-architecture="seat-recall">Recall</button>
+                <button type="button" data-architecture="seat-forget">Forget</button>
+              </details>
               <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
             </div>
             <div id="at-rest-framing-course" hidden>
