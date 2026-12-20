@@ -1,0 +1,368 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-house/entry.json",
+    "commit": "76bd7748278c2057cc5609da414bcc81f4a71c0a"
+  },
+  "candidate": "d527c319f7650cc75ee61422a3e3fad4dbf5d867",
+  "executable": {
+    "commit": "bdc36e53bd0e3a4e6f5671972157ec69c9aaead5",
+    "profile": "Read-only signed Atlas. Python and NumPy against pinned 161fc1ba and 31801b00 sources."
+  },
+  "register": {
+    "commit": "d527c319f7650cc75ee61422a3e3fad4dbf5d867",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-house/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-devices.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-frame.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-joints.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-motion.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-register.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-roof.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-rooms.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-sweep.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi-views.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold · Sight and camera comparison only. No installed optical or owner registration."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW · Native chart and finite boundary checks only. Ground attachment and passage held."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW · Independent body, bearing and enclosure comparisons. No loaded drive or mounted coupling."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR · Read-only controls. No acquired TURN, Sounding or custody change."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING · Read-only controls. No acquired TURN, Sounding or custody change."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Python and NumPy replay of the seven plates and two rooms. Later a9d6f7df mobile tests 7/7 and 16 isolated gesture comparisons using Node. No changed output on replay.",
+      "evidence": {
+        "commit": "d527c319f7650cc75ee61422a3e3fad4dbf5d867",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No Phoenix or physical device session in this Office."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No application deployment. Review branch publication only."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earlier and contemporaneous independent Returns cited. No independent acceptance of this revision claimed."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Committed preflight passed. No historical postflight or IA-03 clearance."
+    }
+  }
+}
