@@ -532,6 +532,48 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     end
   end
 
+  test "confirmed FROM WITHIN address resolves to its filed numeric pair only with its event" do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestStringing
+    door = InauguralComingAboard.prepared()
+    [first, _] = InauguralComingAboard.pockets(door)
+
+    {:ok, lock} =
+      InauguralComingAboard.prospect(door, first["key"], [0, 0], ResponsiveApproach.initial())
+
+    ready =
+      CardMotor.initial()
+      |> command("inaugural_seat")
+      |> command("inaugural_within", %{"direction" => 1})
+      |> command("inaugural_rooming", %{"door" => door})
+      |> command("inaugural_confirm", %{"lock" => lock})
+      |> command("ordinary_aboard")
+
+    data =
+      Map.merge(InauguralComingAboard.successor_candidate(ready), %{
+        "address" => [0, 0],
+        "placement" => "from-within"
+      })
+
+    {:ok, next} = InauguralComingAboard.successor_prospect(ready, data)
+
+    cards =
+      ready
+      |> command("inaugural_successor", %{
+        "lock" => next,
+        "face" => "A",
+        "expected_sequence" => ready["sequence"],
+        "expected_holding" => @holding
+      })
+      |> draft("Successor File", 0)
+      |> open()
+
+    reading = AtRestStringing.returned_section(cards, @holding)
+    assert reading.wall_calibration.receiver.confirmation == ready["sequence"] + 1
+    assert reading.pocket == next["source"]
+    altered = put_in(cards, ~w(inaugural_coming_aboard successor address), [0, 1])
+    refute AtRestStringing.returned_section(altered, @holding).wall_calibration.receiver
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 
