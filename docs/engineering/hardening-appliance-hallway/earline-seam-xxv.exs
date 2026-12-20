@@ -58,3 +58,27 @@ extra = ~S"""
     IO.inspect({state.prepared_seam,state.subject.receiver["corners"]},label: "signed subject")
 """
 Code.compile_string(String.replace(fixture,marker,extra <> "\n" <> marker))
+
+# Separate synthetic identity checks of the local readback, with no acquired cards.
+alias PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts
+id = %{pocket: "P", address: [0,0], draft_revision: "r", preceding: 1}
+r = %{chart: "A", identity: id, phase: "prepared"}
+read = fn chart, turn, step, receiver ->
+  AtRestSeamAccounts.local_roots(chart,turn,step,receiver).optics.local_plane
+end
+step = %{prepared: id}
+"current prepared plane" = read.("A",1,step,r)
+nil = read.("B",1,step,%{r|chart: "B"})
+nil = read.("A",2,step,r)
+for bad <- [%{id|pocket: "X"},%{id|address: [1,0]},%{id|draft_revision: "old"}] do
+  nil = read.("A",1,step,%{r|identity: bad})
+end
+held = Map.merge(id,%{turn: 2,material: "M"})
+for chart <- ~w(A B) do
+  next = %{chart: chart, identity: held, phase: "acquired"}
+  prior = %{acquired: held}
+  "retained local receipt plane" = read.(chart,2,prior,next)
+  nil = read.(chart,2,prior,%{next|phase: "prepared"})
+  nil = read.(chart,2,prior,put_in(next,[:identity,:material],"foreign"))
+end
+IO.puts("Local phase and receiver controls passed")
