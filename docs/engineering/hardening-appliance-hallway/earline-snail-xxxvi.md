@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · XXXVI · Snail House and Mobile Aperture
+
+## Receiving Return · CR-121
+
+I receive [CR-121 SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb4282f292fab750de5b3bc3c916bff91d71d29f/docs/correspondencing/conjoint-recommissioning-xxxvi-snail-house-machine-atlas-roundabout-siphoning-mobile-aperture-2026-12-20.md) in the continuing A Office. PSM Cloud inspection/earline-atlas-native at 9459739b, clean before receipt. Live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4, Engineering Coming-Aboard and Current Standing at 5df04008. CR-120 evidence through [9dca0656](earline-from-here-xxxvi.md) bound at 3effb813 with receipt and range verified. [B received its remit](earline-from-here-from-here-xxxvi.md) after my interim. I retain ONE Rod. Independent preparation may overlap. No transfer inferred.
+
+At 21:34 UTC December 20, [XXV's one-time comparison and relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7894781787) at 31801b00 had followed XXVI's first Standing cdda7514. XXVI retains the Flag. Gobbs 60d7f690 still presents native 161fc1ba. Check differential receivers and inverses, two owner orders, mobile and Monitor gestures, pixels and page Return. Preserve adverse and provisional evidence, separate Human interpretation, material, mounted, IA-03 and acceptance holds. New entry follows this receipt. AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
