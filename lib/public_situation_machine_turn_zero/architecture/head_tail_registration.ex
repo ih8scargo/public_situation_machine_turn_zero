@@ -21,9 +21,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
   @epsilon 1.0e-9
 
   def read(proposal, road, preceding) do
+    register(proposal, road, preceding, RibbonSection.section(road))
+  end
+
+  @doc "Return the same prospective carrier used to register this particular Road."
+  def read_with_section(proposal, road, preceding) do
+    section = RibbonSection.section(road)
+    {register(proposal, road, preceding, section), section}
+  end
+
+  defp register(proposal, road, preceding, section) do
     receiver = proposal["plane"]
     head = RibbonSection.head(receiver["center"], nil)
-    section = RibbonSection.section(road)
     native = section["native"]
     directed = tail(road["path"], receiver)
     {tail, purchase, entry} = retained_tail(proposal, preceding, directed)

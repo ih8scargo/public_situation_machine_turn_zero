@@ -327,7 +327,13 @@ try {
       assert.match(await status.textContent(),/No verified Wall calibration/)
       assert.match(await status.textContent(),/No qualified returned section/)
     }
+    // closeArchitecture restores the model now. The next draw publishes its view.
+    const draws=await actor.page.locator("#at-rest-aperture").getAttribute("data-draws")
     await press('[data-architecture="return"]')
+    await actor.page.waitForFunction(previous=>{
+      const data=document.querySelector("#at-rest-aperture").dataset
+      return !data.architectureReading && Number(data.draws)>Number(previous)
+    },draws)
     assert.deepEqual(await actor.snapshot(),actor===a?start:landing)
   }
   evidence.stringing={reciprocal:true,exactReturn:true,unacquiredHeld:true}

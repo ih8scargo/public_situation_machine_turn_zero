@@ -471,6 +471,24 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     end
   end
 
+  test "reuse stays inside one prospective Road and preserves both Toe orders", s do
+    alias PublicSituationMachineTurnZero.Architecture.RibbonSection
+
+    for c <- [s.draft, s.pivot] do
+      proposal = FurnishingSurface.ordinary_proposal(c)
+      road = FurnishingSurface.road_registration(proposal)
+      prior = current(c)
+      {record, section} = HeadTailRegistration.read_with_section(proposal, road, prior)
+      assert record === HeadTailRegistration.read(proposal, road, prior)
+      assert section === RibbonSection.section(road)
+      assert record["carrier"]["identity"] == RibbonSection.identity(road)
+
+      for {key, face} <- [{"nativeToes", "native"}, {"projectedToes", "projection"}] do
+        assert record["carrier"][key] == Enum.map(~w(leadingToe trailingToe), &section[face][&1])
+      end
+    end
+  end
+
   defp current(cards), do: TheatreStanding.current_turn(cards)
   defp receipt(cards), do: current(cards)["reciprocalSuccession"]
 

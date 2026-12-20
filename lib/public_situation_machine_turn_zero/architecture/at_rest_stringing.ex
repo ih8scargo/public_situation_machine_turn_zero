@@ -148,9 +148,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
 
     case road do
       %{"path" => [_, _ | _] = path} ->
-        cage = RibbonSection.section(road)
+        {records, cage} =
+          HeadTailRegistration.read_with_section(
+            proposal,
+            road,
+            TheatreStanding.current_turn(cards)
+          )
+
         native = cage["native"]
-        records = HeadTailRegistration.read(proposal, road, TheatreStanding.current_turn(cards))
 
         %{
           road: road["identity"],
