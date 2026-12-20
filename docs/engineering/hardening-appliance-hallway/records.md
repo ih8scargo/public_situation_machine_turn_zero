@@ -593,3 +593,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-127 · Tail Return and relinquishment at 96](earline-tail-oag-xxxvi.md#tail-return--what-the-flaps-preserve)
 - [EARLINE FROM HERE · CR-127 · ONE Rod received from B at 96](earline-wall-xxxvi.md#rod-receipt-at-placed-96)
 - [EARLINE FROM HERE · CR-127 · Ordinary controls and Return from placed 96 to S · held into CR-128](earline-wall-xxxvi.md#return-of-one-rod-to-s)
+- [EARLINE FROM HERE · CR-128 · Receipt continuing at S](earline-tamp-xxxvi.md)
