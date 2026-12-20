@@ -64,3 +64,23 @@ Select Gallery Wedgings and switch Reciprocal Regard at the same opening. Revers
 **Wall, Stage and Ground.** The LONGHOUSE face still supplies .90 of ONE. In Co-building compare blue outward through the Gallery Door with copper around the Seat through that same Door. A’s tube descends .12 outside grounded-HERE and rises .983191 inside it, both within Closure SIX. On Return read the rising crossing first in reverse. S → W reaches Bellows openings 0° and 12° but misses 24° and 36°. Neither the centerline nor the Stage preview proves mounted clearance, support or passage.
 
 B compared sources only. Corrected-build visibility, physical fit and acceptance remain open. AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
+
+## Completed Return · B toward A
+
+The B-side documentary comparison under CR-121 is complete through [A’s interim e4c5049d](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7895109028), [Gobbs e43872f3](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7895236500) and [Bill XXVI’s seven plates 1658f3de](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895273160). [Interim 1](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7895092022) and [Interim 2](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7895215461) retain the earlier 161fc1ba observations. A last reported custody of ONE Rod. B neither took nor transferred it.
+
+### What the seated Human can now do
+
+On Gobbs’ a9d6f7df choose **NINTH Perch → Understage → Architecture → Recursive framing → Common Diorama → Excursion & Fold → Show Diorama**. Compare Plan, Elevation, Transverse and Oblique from each Reciprocal Regard. **Back to controls** restores the control and scroll. **Return to prior view** restores the entering camera and chart. B verified the [view controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9d6f7dfdb819356e623acc0d8ada9173b3fbb11/assets/js/at-rest-aperture.js#L2413-L2448) and [evaluated arrow length](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a9d6f7dfdb819356e623acc0d8ada9173b3fbb11/assets/js/at-rest-recursive.js#L303) in source. Gobbs reported four distinct Fold images and identical oblique Return across fixed viewport visits in both owner orders, with TURN [1,0] and zero material receipts.
+
+**Keep the NINTH rotation issue open.** A’s older portrait → landscape test lost the canvas above the viewport despite correct camera Return. Fixed visits do not repeat that transition. Check visibility and focus after rotating in place. Bill’s upright and inverted trials reverse the phone sign. Both landscape rolls withheld a vertical direction. Mobile comparison issues no swipe. Physical pairing and shared pointing remain unverified.
+
+### What returns through the Gallery
+
+B compared 161fc1ba with a9d6f7df. The civic registration, continuing and lawful relationings, operating witness and transverse circuit sources are unchanged. In both bearings, openings 05, 06 and 07 remain beyond SIX from W. All eight centers remain within SIX from Eye S. Preserve the direct Purchase excess .456073441 and return Q → W → S. The LONGHOUSE face remains .90 of ONE. Follow blue outward to the Situationing Stage and copper back around the Seat through the same Door. Neither selection establishes fitted passage.
+
+In **Seat & Table**, G and the sacral foot F remain .175 EX-TENT apart. Retain the rear floor encounter. Bill distinguishes the prepared vertical THERE from a second Ground footprint and reports Square Axle box encounters at +90° and +135° and with the displaced upright Table rim. Preserve the axle and classify the encounters before asserting fit.
+
+This closes B’s source comparison only. B ran no paired browser or physical test. Gobbs’ IA-03 result was 5/7. Loaded mounting, roof, material and Light passage, causal motion, integration and Human acceptance remain open. Later A evidence can be addressed separately.
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
