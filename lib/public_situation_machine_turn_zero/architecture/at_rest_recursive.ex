@@ -111,6 +111,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       sweep: sweep(medium, sources),
       seating: seating,
       seal: seal,
+      gauge_return: gauge_return(),
       pairs: seat_pairs(seating.eye, helix),
       circles: circle_trials(seating, seal, screen),
       scissors: AtRestWall.scissoring(),
@@ -368,6 +369,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       hit: not is_nil(forward),
       forward: forward,
       reverse: seat_cut(point, eye, bounds)
+    }
+  end
+
+  defp gauge_return do
+    %{section: [there, two], stock: stock, office: office} = AtRestTableGauge.gauge()
+
+    %{
+      office: office,
+      stock: stock["id"],
+      revision: stock["revision"],
+      forward: seat_cut(there, two, stock["bounds"]),
+      reverse: seat_cut(two, there, stock["bounds"])
     }
   end
 

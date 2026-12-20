@@ -225,19 +225,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
     poses =
       for {l, h} <- stations do
-        left = TransverseRegarding.move_section(wall, %{bar_scan: l}, [p, t])
-        right = TransverseRegarding.move_section(wall, %{bar_scan: h}, [q1, r])
-        [u, v] = left.points
-        [x, y] = right.points
-        [i, j] = left.inverse
-        [k, m] = right.inverse
-
-        %{
-          stations: [l, h],
-          degrees: [left.fold, right.fold],
-          corners: [u, x, y, v],
-          inverse: [i, k, m, j]
-        }
+        AtRestOnOn.wall_registration(wall, l, h, [p, q1, r, t])
       end
 
     %{

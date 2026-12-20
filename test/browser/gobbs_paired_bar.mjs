@@ -73,6 +73,10 @@ async function approach(profile, [width,height]) {
       return pair && pair.contacts[0].delta===l && pair.contacts[1].delta===r
     },[l,r],{timeout:8000})
     const {pair}=await read()
+    assert.equal(pair.registration.width,null)
+    assert.equal(pair.registration.station_arrival,null)
+    assert.ok(pair.registration.residual<1e-10)
+    assert.match(await el("architecture-status").textContent(),/Bar margin.*WIDTH unelected/)
     assert.equal(pair.common,(l+r)/2)
     assert.equal(pair.differential,(r-l)/2)
     assert.notEqual(pair.contacts[0].id,pair.contacts[1].id)

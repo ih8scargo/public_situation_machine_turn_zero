@@ -12,9 +12,51 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "signed Wall preview preserves the finite Bar and returns every ordered edge" do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      AtRestOnOn,
+      FurnishingSurface,
+      TransverseRegarding
+    }
+
+    ref = FurnishingSurface.geometry(0)
+    limit = TransverseRegarding.limit()
+    assert limit == 5
+
+    for l <- -limit..limit, r <- -limit..limit do
+      pose = AtRestOnOn.wall_registration(ref, l, r, ref.lower)
+      reg = pose.registration
+      assert reg.common - reg.differential == l
+      assert reg.common + reg.differential == r
+      assert pose.degrees == [9 * l, 9 * r]
+      assert Enum.all?(reg.span_change, &(abs(&1) < 1.0e-10)) == (l == r)
+      assert reg.residual < 1.0e-12
+      assert_in_delta reg.projected, 4 + 0.4 * (r - l), 1.0e-12
+      assert reg.chord + 1.0e-12 >= abs(reg.projected)
+      assert is_nil(reg.width) and is_nil(reg.station_arrival)
+
+      for {i, k} <- Enum.with_index([l, r]) do
+        assert_in_delta Enum.at(reg.slide, k), 0.4 * i, 1.0e-12
+        assert_in_delta Enum.at(reg.margins, k), 1.2 - 0.4 * abs(i), 1.0e-12
+        [x, y, z] = Enum.at(reg.grips.b, k)
+        assert_in_delta x, 6 + 0.4 * i, 1.0e-12
+        assert_in_delta y, 4.02, 1.0e-12
+        assert_in_delta z, -0.7, 1.0e-12
+      end
+    end
+  end
+
   test "paired winding rays clip finite Seat stock and return to the same indexed point" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
-    p = AtRestRecursive.atlas(sources).pairs
+    atlas = AtRestRecursive.atlas(sources)
+    [enter, leave] = atlas.gauge_return.forward
+    [back, out] = atlas.gauge_return.reverse
+    assert_in_delta enter.t, 9 / 49, 1.0e-12
+    assert_in_delta leave.t, 15 / 49, 1.0e-12
+    assert_in_delta out.t, 40 / 49, 1.0e-12
+    assert_in_delta back.t, 34 / 49, 1.0e-12
+    assert enter.faces == out.faces and leave.faces == back.faces
+    p = atlas.pairs
     assert p.eye.a == [3, 1.63, -3]
     assert p.stride == 96 and length(p.rows) == 49
     assert p.prepared_zero == hd(p.rows).lower.index

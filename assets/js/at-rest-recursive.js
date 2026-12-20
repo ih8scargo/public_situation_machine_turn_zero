@@ -7,6 +7,19 @@ const comparison = {dashed: true}
 const color = {outer: 0x889eb4, six: 0x73b3aa, four: 0xf2cc85, active: 0xffe3a1, blocked: 0xf58f7d}
 const coilingRelations = ["from", "through", "toward"]
 
+function wallReading(reg, chart) {
+  const fixed = x => Math.abs(x)<1e-9 ? "0.000" : x.toFixed(3)
+  const pair = values => values.map(fixed).join(" / ")
+  const grips = reg.grips[chart].map(p=>"["+p.map(fixed).join(", ")+"]").join(" → ")
+  const state = reg.margins.some(x=>x < -1e-9) ? "MISS beyond Bar" :
+    reg.margins.some(x=>Math.abs(x)<1e-9) ? "Bar end" : "inside Bar"
+  return "Flaps · common "+reg.common+" · differential "+reg.differential+" stations. "+
+    "Grip L/R "+chart.toUpperCase()+" "+grips+". Slide "+pair(reg.slide)+
+    " · Bar margin "+pair(reg.margins)+" ("+state+"). Projected span "+fixed(reg.original)+" → "+
+    fixed(reg.projected)+" · edge length changes "+pair(reg.span_change)+" EX-TENTS. "+
+    "Inverse error "+reg.residual.toExponential(1)+". WIDTH unelected · no Window or mounted lock."
+}
+
 // discard() disposes the whole local scene, so own both shared geometries.
 function localArrow(...args) {
   const arrow = new THREE.ArrowHelper(...args)
@@ -187,10 +200,14 @@ export class RecursiveRegarding {
     const count={reach:legs.length,wall:e.wall.length,half:e.halves.length,table:sweep.poses.length}[motion]
     const title={reach:"Purchasing Surfacing · reach",wall:"Flapping Wall · Bar stations",
       half:"Return through the Fold",table:"Table sweep · "+table.tilt+"°"}[motion]
+    const gauge=this.source.atlas.gauge_return
+    const cut=hits=>hits ? hits.map(h=>h.faces.join("/ ")+ " "+h.t.toFixed(9)).join(" → ") : "MISS"
     const detail=leg ? leg.name+" · Δ "+format(leg[chart])+" · "+leg.length.toFixed(9)+
       (motion==="half"?" · Computatorium HALF · separate from the far corner.":i===0?
         " · address "+(leg.length/6).toFixed(9)+" · refused by "+(leg.length-6).toFixed(9)+".":" · separately appointed SIX.") :
-      motion==="wall"?"L/R "+wall.stations.join(" / ")+" · "+wall.degrees.join("° / ")+"° · TransverseRegarding · working seam Y 1.10. Edge preview only.":
+      motion==="wall"?"L/R "+wall.stations.join(" / ")+" · "+wall.degrees.join("° / ")+"° · TransverseRegarding · working seam Y 1.10. Edge preview only. "+
+        wallReading(wall.registration,chart)+" OAG · "+gauge.office+" · "+gauge.stock+
+        " THERE → TWO t "+cut(gauge.forward)+" · reverse "+cut(gauge.reverse)+". Road arrival unbound.":
       "Table Δ "+format(table[chart])+" · below y=0 at Seat ONE when raised. Independent pivot."
     return {title:title+" · "+(i+1)+"/"+count,detail,count,wall,table,leg,
       target:leg?.to??(motion==="wall"?wall.corners[2]:table.sample)}
@@ -425,6 +442,17 @@ export class RecursiveRegarding {
       line(wall.corners,color.four,outlined)
       line(e.seam,color.blocked)
       line(e.bar)
+      if (this.motion==="wall") {
+        const reg=wall.registration
+        reg.grips.a.forEach((p,i)=>{
+          const ink=reg.margins[i]<-1e-9 ? color.blocked : i ? color.six : color.four
+          mark(p,ink)
+          line(i ? wall.corners.slice(1,3) : [wall.corners[0],wall.corners[3]],ink)
+        })
+        line(gauge.section,color.outer,comparison)
+        const hits=a.gauge_return.forward
+        if(hits) line(hits.map(h=>h.a),color.active)
+      }
       for(const part of e.xt) line(part.points,color.six,outlined)
       line(e.post,color.outer)
       line(e.halves.slice(0,2).flatMap(h=>[h.from,h.to]),color.active)
@@ -853,7 +881,7 @@ export class RecursiveRegarding {
       const pair = this.barPair
       const signed = n => n > 0 ? "+" + n : String(n)
       const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
-        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · Release either to return.`
+        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase())
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         scan: this.scan ?? null,

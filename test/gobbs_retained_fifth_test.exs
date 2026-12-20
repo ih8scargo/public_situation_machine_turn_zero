@@ -304,6 +304,11 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       assert {:ok, ^state, %{pair: pair}} =
                preview.(%{"side" => side, "contacts" => contacts.(l, r)})
 
+      assert pair.registration.residual < 1.0e-12
+      assert pair.registration.common == pair.station + (l + r) / 2
+      assert pair.registration.differential == (r - l) / 2
+      assert is_nil(pair.registration.width) and is_nil(pair.registration.station_arrival)
+      assert pair.subject.revision == state.subject.revision
       assert pair.side == side
       assert pair.common - pair.differential == l and pair.common + pair.differential == r
       assert pair.subject.pocket == state.subject.pocket

@@ -317,6 +317,19 @@ async function run() {
       }
       const frames = []
       await press("atlas-focus","fold")
+      await press("atlas-motion","wall")
+      const neutralWall = await atlas()
+      assert.match(neutralWall.note,/inside Bar.*WIDTH unelected.*A04.*0\.816326531/)
+      for (let step=1;step<=4;step++) await press("atlas-step","1")
+      const beyond=await atlas()
+      assert.match(beyond.note,/Bar margin -0\.400.*MISS beyond Bar/)
+      await press("side")
+      assert.notEqual((await atlas()).note,beyond.note)
+      await press("side")
+      assert.deepEqual(await atlas(),beyond)
+      for (let step=1;step<=4;step++) await press("atlas-step","-1")
+      assert.deepEqual(await atlas(),neutralWall)
+      await press("atlas-motion","reach")
       const original = await atlas()
       for (const aspect of ["oblique","front","plan","transverse","oblique"]) {
         await press("atlas-view",aspect)

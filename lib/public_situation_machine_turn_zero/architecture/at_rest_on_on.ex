@@ -146,6 +146,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     end
   end
 
+  @doc "Read ordered edge poses against the finite, unextended source Bar. No WIDTH election."
+  def wall_registration(%{seam: [a, b], bar: [u, v]} = ref, l, r, [p, q, s, t]) do
+    left = TransverseRegarding.move_section(ref, %{bar_scan: l}, [p, t])
+    right = TransverseRegarding.move_section(ref, %{bar_scan: r}, [q, s])
+    [p1, t1] = left.points
+    [q1, s1] = right.points
+    [p0, t0] = left.inverse
+    [q0, s0] = right.inverse
+    axis = scale(sub(b, a), 1 / norm(sub(b, a)))
+    along = fn x, y -> dot(sub(x, y), axis) end
+    grips = [left.grip, right.grip]
+    margins = for g <- grips, do: min(along.(g, u), along.(v, g))
+    center = midpoint(a, b)
+    inverse = [p0, q0, s0, t0]
+    residual = Enum.zip_with(inverse, [p, q, s, t], fn x, y -> norm(sub(x, y)) end) |> Enum.max()
+
+    %{
+      stations: [l, r],
+      degrees: [left.fold, right.fold],
+      corners: [p1, q1, s1, t1],
+      inverse: inverse,
+      registration: %{
+        grips: %{a: grips, b: Enum.map(grips, &CardRelationings.point(&1, "B"))},
+        slide: Enum.map(grips, &along.(&1, center)),
+        margins: margins,
+        common: (l + r) / 2,
+        differential: (r - l) / 2,
+        projected: along.(q1, p1),
+        original: along.(q, p),
+        chord: norm(sub(q1, p1)),
+        span_change: [norm(sub(q1, p1)) - norm(sub(q, p)), norm(sub(s1, t1)) - norm(sub(s, t))],
+        residual: residual,
+        width: nil,
+        station_arrival: nil
+      }
+    }
+  end
+
   @doc "Read two simultaneous Bar purchases without advancing either the held station or its token."
   def preview_pair(
         %{revision: revision, token: token, closure: nil, prepared_seam: [_, _] = seam} = state,
@@ -176,22 +214,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
          true <- dot(sub(a, mid), sub(right, left)) < 0,
          true <- dot(sub(b, mid), sub(right, left)) > 0,
          true <- abs(station + dl) <= limit and abs(station + dr) <= limit,
-         %{"corners" => [p, q, s, t] = face} <- state.subject.receiver do
+         %{"corners" => [_, _, _, _] = face} <- state.subject.receiver do
       # Apply the existing single-station pose to each ordered edge of FOUR.
       # Equal stations recover the ordinary rigid pose. No strain law is assumed.
       # Only the neutral seam survives from begin/4 in this socket. Never reuse a pose.
-      reference = %{seam: seam}
-
-      pose = fn delta, points ->
-        TransverseRegarding.move_section(
-          reference,
-          %{state.approach | bar_scan: station + delta},
-          points
-        ).points
-      end
-
-      [p1, t1] = pose.(dl, [p, t])
-      [q1, s1] = pose.(dr, [q, s])
+      reference = %{seam: seam, bar: [left, right]}
+      trial = wall_registration(reference, station + dl, station + dr, face)
+      prior = TransverseRegarding.move_section(reference, state.approach, face)
 
       preview = %{
         subject: Map.take(state.subject, [:source, :revision, :pocket, :address, :turn]),
@@ -201,8 +230,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         contacts: [%{id: l, point: a, delta: dl}, %{id: r, point: b, delta: dr}],
         common: (dl + dr) / 2,
         differential: (dr - dl) / 2,
-        prior: pose.(0, face),
-        corners: [p1, q1, s1, t1]
+        prior: prior.points,
+        registration: trial.registration,
+        corners: trial.corners
       }
 
       {:ok, state, %{pair: preview}}
