@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · XXXVI · SEALING
+
+## CR-122 Receiving Return
+
+Human delivery of [CR-122 SIX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4bee776c8cc2c0646aafacc23bcd6ab02dc1a48/docs/correspondencing/conjoint-recommissioning-xxxvi-sealing-groundward-four-pillars-eight-by-four-bumps-gallery-seam-2026-12-20.md) continues [A’s CR-121 course](earline-snail-xxxvi.md). One Groundward FOUR supports the appointed widening toward EIGHT-by-FOUR. Withdraw the additional rear horizontal square hypothesis. Recover the named Gallery Door–Gallery Floor SEAM, independent Bellows directions and actual NINTH rotation. Preserve both adverse openings and every mounted, material, TURN, IA-03 and acceptance hold.
+
+At 22:04 UTC December 20 the clean PSM Cloud inspection/earline-atlas-native baseline c2339b72 includes [B’s completed documentary evidence](earline-b-snail-xxxvi.md). ONE Rod retained by A. [XXVI’s seven plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895273160) at 1658f3de, [Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7895236500) at e43872f3 with executable a9d6f7df and [XXV’s subsequent advisory](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7895436073) through d0cf6f40 were available. XXVI retains the Flag. Live development AGENTS.md blob 288935767debde28f9240554b91e9c1c1cb30ce4, Engineering Coming-Aboard and Current Standing at cf6b9d55. Bounded entry follows. No new qualification.
