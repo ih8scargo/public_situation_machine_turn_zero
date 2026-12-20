@@ -848,3 +848,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Bilateral aperture and source Return · native witnesses](gobbs-groundward-standing/roundabout-tail.md#bilateral-aperture-and-source-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-roundabout-tail/entry.json)
 - Gobbs · [Receiving Return · TWO-finger Fashioning FOR PRETENDING](gobbs-groundward-standing/paired-bar.md)
 - Gobbs · [Interim Engineering Return · paired Bar native checks](gobbs-groundward-standing/paired-bar.md#interim-engineering-return)
+- Gobbs · [Connected Engineering Return · signed ON-ON replay](gobbs-groundward-standing/paired-bar.md#connected-engineering-return) · [Executable 1aaea2ec](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/1aaea2ece7d92fbe1f4bbf5487b280bffcb32ecd)
