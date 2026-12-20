@@ -166,7 +166,7 @@ export class RecursiveRegarding {
       seated:[idx===0?"Seated TWO → Screen W":"Screen W → seated TWO",["seat","regarding-eye","projectioning-cross","seated-human","rail","projectioning-light"],
         signed.map(fmt).join(" → ")+" · extent "+ray.extent.toFixed(6)+" · signed plane "+ray.signed_angle.toFixed(3)+"° · normal "+ray.normal_angle.toFixed(3)+"° · Δ normal "+ray.normal.toFixed(3)+". Sacral triangle to candidate upper corners · limbs "+fmt(r.limbs)+". Dashed XT through sacral is a reference. No measured cylinder or body mount."],
       squares:[square.id,["here","table","projectioning-crossing","working-seam"],
-        r.binding.source+" · placed center "+fmt(square.center)+" (A) · S → W "+finite(square.from_two)+" · W → S "+finite(square.toward_two)+". "+(square.id==="field-side"?"Dashed coral shows the unplaced source. ":"")+r.binding.legs.join(" → ")+". Common coordinates verified for Regarding only."],
+        r.binding.source+" · placed center "+fmt(square.center)+" · S → W against placement "+finite(square.from_two)+" · W → S "+finite(square.toward_two)+". "+(square.id==="field-side"?"Field placement is B(source). Dashed source · S → W "+finite(square.source_from_two)+". ":"")+r.binding.legs.join(" → ")+". Common coordinates verified for Regarding only."],
       scissors:["Table "+step.tilt+"° · lower Wall "+step.degrees+"°",["table","working-seam","prepared-pinning","reciprocal-five","groundward-cylinder"],
         "Structural Table "+fmt(r.binding.table)+" · pivot "+fmt(step.pivot)+" · seam "+fmt(step.seam[0])+" (A). One change from neutral. The dashed comparison to Groundward supplies no mechanical coupling."],
       pointer:["W → "+node.name,["pointingable","projectioning-cross","regarding-eye"],

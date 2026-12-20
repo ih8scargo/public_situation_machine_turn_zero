@@ -32,7 +32,12 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
       assert_in_delta square.from_two.parameter + square.toward_two.parameter, 1, 1.0e-9
       assert norm(sub(sub(square.center, r.binding.table), square.table)) < 1.0e-9
 
-      for {point, b} <- Enum.zip(square.placed, square.b),
+      if square.id == "field-side" do
+        for {b, placed} <- Enum.zip(square.b, square.placed),
+            do: assert(norm(sub(b, placed)) < 1.0e-9)
+      end
+
+      for {point, b} <- Enum.zip(square.original, square.b),
           do: assert(norm(sub(point, CardRelationings.native_point(b, "B"))) < 1.0e-9)
     end
 

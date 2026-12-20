@@ -103,7 +103,7 @@ export function sweep(seat,selection,layout) {
   const {across:x,up:y,out:z}=w.axes
   const det=dot(x,cross(y,z)), delta=sub(target,w.table)
   if (Math.abs(det)<eps) throw Error("The Table frame has no unique inverse.")
-  const signedHit = incidence(face.map(signed),signed(from),sub(signed(target),signed(from)))
+  const signedHit = incidence(face.map(signed),signed(from),resolve(axes,direction))
   const table = w.table_poses[selection.table ?? "current"]
   const inherited = ray=>incidence(w.faces.reliable_four,ray.origin,ray.direction)
   const result = {eye:inherited(w.rays.eye),light:inherited(w.rays.light),table,legs:w.circuits.A.legs,face,target,from,chosen,signedHit,reciprocal:signed(target),back,
@@ -227,21 +227,21 @@ export function roundabout(w,input,address) {
   if (!finite(direction) || norm(direction)<=eps) throw Error("Choose a target distinct from the Screen center.")
   const {origin,axes} = w.reciprocal
   const sign = p=>add(origin,resolve(axes,p))
-  const back = add(center,project(axes,sub(sign(target),sign(center))))
+  const back = add(center,project(axes,resolve(axes,direction)))
   if (!finite(back) || norm(sub(back,target))>eps) throw Error("Roundabout inverse failed.")
   const faces = {...w.faces,crossing:w.crossing.corners,here:w.here,staging:w.staging,...w.tamping}
   for (const p of w.poses) {
     faces["lower "+p.degrees] = p.lower
     faces["upper "+p.degrees] = p.upper
   }
-  for (const square of w.seating?.binding.squares ?? []) faces[square.id]=square.placed
+  for (const square of w.seating?.binding.squares ?? []) faces[square.id]=square.original
   if (w.cage) faces.letter_cage = w.cage
   Object.assign(faces,w.doors)
   if (w.cob) faces.seventh = w.cob.reference
   const hits = Object.entries(faces).map(([name,corners])=>{
     const alternate = corners.map(sign)
     const h = incidence(corners,center,direction)
-    const other = incidence(alternate,sign(center),sub(sign(target),sign(center)))
+    const other = incidence(alternate,sign(center),resolve(axes,direction))
     // A grazing comparison is local to one face. Preserve the elected ray
     // and all other faces even when this hit is too remote to locate.
     const residual = (f,r)=>norm(sub(at(f,...r.uv),r.point))
