@@ -95,6 +95,7 @@ async function inspect(actor,label) {
   console.log(label,JSON.stringify(report))
   assert.ok(report.attached&&report.body>0&&report.err!==null&&report.err<1e-5)
   if(report.witness.mode){
+    if(process.env.CONTROL)assert.ok(report.ndc.every(Number.isFinite))
     assert.equal(report.witness.installed,null)
     assert.ok(report.witness.marked && report.witness.inverse<1e-9)
     const [left,right]=report.witness.stations
@@ -133,7 +134,25 @@ add('await page.waitForFunction(v=>document.querySelector("#at-rest-aperture").d
 if(process.env.FOLD){
   const boundary=src.indexOf("  // Exercise both independent receivers")
   if(boundary<1)throw Error("Check receiver fixture")
-  src=src.slice(0,boundary)+`
+  // Optional local causal control. Change one argument in the disposable
+  // browser response only. Do not change the served assets or checkout.
+  if(process.env.CONTROL){
+    if(!process.env.COMBINED)throw Error("Use COMBINED for the control")
+    const anchor="  const page = await context.newPage()"
+    if(!src.slice(0,boundary).includes(anchor))throw Error(anchor)
+    src=src.replace(anchor,anchor+`
+    await page.route(/assets.*app.*[.]js/,async route=>{
+      const url=new URL(route.request().url())
+      assert.equal(url.hostname,"127.0.0.1")
+      const response=await route.fetch()
+      const body=await response.text()
+      const before="dir.length, color.active, 0.16, 0.09"
+      assert.equal(body.split(before).length,2)
+      console.log("BROWSER CONTROL ONLY")
+      await route.fulfill({response,body:body.replace(before,"dir.length(), color.active, 0.16, 0.09")})
+    })`)
+  }
+  src=src.slice(0,src.indexOf("  // Exercise both independent receivers"))+`
   for(const actor of (resume?[a,b]:[b,a])){
     const peer=actor===a?b:a
     const baseline=await actor.snapshot(),untouched=await peer.snapshot()
@@ -158,6 +177,7 @@ if(process.env.FOLD){
         const initial=await read()
         assert.equal(initial.motion,motion)
         assert.equal(initial.count,count)
+        if(process.env.CONTROL && !["reach","half"].includes(motion))continue
         const sign=resume?-1:1
         for(let j=0;j<count;j++){
           const k=(j*sign+count)%count
