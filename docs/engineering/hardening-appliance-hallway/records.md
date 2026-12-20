@@ -496,6 +496,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Live Harbor Tail RE-PINNING in A and B · Independent Return](earline-live-harbor-tail-readback.md)
 - [Earline · Ninth Flat, reciprocal HERE and B’s AT REST Files · Independent Return](earline-ninth-flat-b-at-rest-files.md)
 - [Earline · Incoming Correspondencing, differentiated Surfacing and reciprocal 180° · Independent Return](earline-incoming-correspondencing-half-twist.md)
+- [Earline · ROOMING, Collar YT and Letter Caging Receiving Return](earline-collar-receiving.md)
 - [Earline · Little ROUNDING Footing · discrete TURN · whole Theatre · Independent Return](earline-rounding-footing.md)
 - [Earline · Little ROUNDING Footing Receiving Return](earline-rounding-receiving.md)
 - [Earline · Human Pointing-Menting · two EIGHTHs and remaining FOURTH · Independent Return](earline-pointing-eighths.md)
