@@ -584,4 +584,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-125 · Interim 1 · One turn back from below](earline-tail-xxxvi.md#interim-1--one-turn-back-from-below)
 - [EARLINE FROM HERE · CR-125 · Outward Return and relinquishment for B](earline-head-xxxvi.md#outward-return-and-relinquishment-for-b)
 - [EARLINE FROM HERE, FROM HERE · CR-125 · Rod receipt at S](earline-tail-return-xxxvi.md#rod-receipt-at-s)
+- [EARLINE FROM HERE · CR-126 · FORTY-NINE](earline-seat-xxxvi.md)
 - [EARLINE FROM HERE, FROM HERE · CR-125 · Tail Return and relinquishment for A](earline-tail-return-xxxvi.md#tail-return-and-relinquishment-for-a)
