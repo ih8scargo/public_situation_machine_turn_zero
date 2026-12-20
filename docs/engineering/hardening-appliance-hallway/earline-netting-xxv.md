@@ -1,0 +1,9 @@
+# EARLINE FROM HERE, FROM HERE · XXV · Table sweep, Macaroni Tunnel and RODDING
+
+## Receiving Return
+
+Received [Human PRINT §EIGHT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eb7a295e3cd9a6aa8d7c8528abeb5ec5c6c0575/docs/correspondencing/conjoint-recommissioning-xxv-em-bodying-menting-table-sweep-macaroni-netting-rodding-2026-12-20.md). Verified [seated TWO](earline-seated-xxv.md), [#37 final](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7893054526), branch ab53db008abb92eb1a1839174a84118b2a735d06, receipt and range. EARLINE FROM HERE held. ONE Rod taken up. [Preflight](../../architecture/constitutional-invariants/rounds/earline-netting-xxv/entry.json) passed. Recovered [CR-002, CR-118 and CR-119](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c24f36142799480f3443b6811be29281bc37bf75/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md), both current morphology registers there, [Bill's seated Atlas](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c149e856d9cd92e2af4849a6ae7e62bbf6fa8465/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/seated-xxv.md) and [Gobbs's entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/96b1a8dee3cca554380b573c13ff5680466e9113/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/mobile.md).
+
+EM-BODYING-MENTING INHABITATIONING FROM HERE. Macaroni Tunnel is Observationary Netting. Preserve historical wording, provisional RODDING–PINNING, the far field beyond SIX, the local inverse, the viewport and angular objections and IA-03. Inspect 3b91328248b6e95f027510aac851210c862480c4 in independent synthetic owner orders. No application edits, bodily requirement, capture or material election.
+
+AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
