@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs · CR-121 · Snail House Machine",
+  "entry": {
+    "commit": "d00dd20d5b5e9cd3d946245ba059fd77ea2a3c26",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-snail.json"
+  },
+  "candidate": "a9d6f7dfdb819356e623acc0d8ada9173b3fbb11",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Receiver and chart restored after changing aspect."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Manual Eye projection compares both signs only inside registered faces."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmation logic unchanged."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "No change to draft or filed opening."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Camera Return left owner snapshots and peer intact."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "No Ribbon debit or acquisition requested."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Independent TURN values 1 and 0 remained unchanged."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "No new cross-owner permission. Foreign and stale exchange checks remain outside this focused run."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "318 JavaScript tests, 24 focused native tests, assets build and local Constructioning gate passed. IA-03 passed 5/7 with inherited failures at lines 76 and 107. Full precommit and postflight remain open.",
+      "evidence": {
+        "commit": "aabbd50bd0005d89aa3b68b1842471d16c84edd9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/snail.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Camera-only CR-109 on separate synthetic owners in both orders. Four distinct Fold views, exact oblique pixel Return, camera and peer, scroll, Groundward offset, TURN [1,0] and zero material receipts. No device pairing or full exchange claim.",
+      "evidence": {
+        "commit": "aabbd50bd0005d89aa3b68b1842471d16c84edd9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/snail.md"
+      },
+      "served": "a9d6f7dfdb819356e623acc0d8ada9173b3fbb11",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-21",
+        "AC-46"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
