@@ -804,3 +804,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Observationing Harbor, TWO elbows and Gauge refusal](bill-xxii-janusite-atlas/harbor-xxv.md)
 
 [XXV · Computatorium, Janusite Collar and Harbor PANE](bill-xxii-janusite-atlas/pane-xxv.md)
+
+[XXV · Drafting, Bobbining and TWO-finger comparisons](bill-xxii-janusite-atlas/drafting-xxv.md)
