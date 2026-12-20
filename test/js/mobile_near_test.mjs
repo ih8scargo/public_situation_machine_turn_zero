@@ -43,3 +43,43 @@ for (const [index,layout] of layouts.entries()) {
       y:layout.x,right:layout.x,up:"0 1 0",unit:"m"},seat),/perpendicular/)
   })
 }
+
+import {roundabout,mobile} from "../../assets/js/at-rest-wall.js"
+const w = {faces:{reliable_four:wall},screen:[3,.4,-1],body:{seat},
+  reciprocal:{origin:[3,3.02,3],axes:[[1,0,0],[0,0,-1],[0,1,0]]},
+  axes:{across:[1,0,0],up:[0,1,0],out:[0,0,1]},
+  here:wall,staging:wall,crossing:{corners:wall},poses:[],
+  rays:{eye:{origin:[3,1.63,-3]},light:{origin:[3,3.63,-1]}}}
+const polar = (angle,elevation=0,depth=2)=>roundabout(w,{aim:"polar",angle:String(angle),
+  elevation:String(elevation),depth:String(depth)})
+test("signed Screen sweep closes both orders without changing Eye or Light",()=>{
+  for(let n=-360;n<=360;n++) {
+    const a = polar(n), b = polar(n+360)
+    for(let i=0;i<3;i++){
+      close(a.target[i],b.target[i])
+      close(a.target[i],a.back[i])
+    }
+    close(Math.hypot(...delta(a.target,w.screen)),2)
+  }
+  close(polar(90).target[0],5)
+  close(polar(-90).target[0],1)
+  close(polar(17,90).target[1],2.4)
+  assert.throws(()=>polar(0,91))
+  assert.throws(()=>polar(0,0,0))
+  assert.throws(()=>roundabout(w,{aim:"address"},w.screen))
+  assert.throws(()=>roundabout(w,{aim:"pin"}))
+  assert.throws(()=>roundabout({...w,screen:seat},{aim:"point",point:"3 0 1"}))
+})
+test("same ray can cross Net with no acquired COB. A qualified pin is reference only",()=>{
+  const input = {...layouts[0],unit:"m",offset:"0 0 0",normal:"0 1 0",y:"0 1 0",
+    right:"1 0 0",up:"0 1 0",viewer:"0 1 0",optical:"0 1 .51",
+    phone:"0 1 .5",phoneX:"1 0 0",phoneY:"0 1 0",phoneW:".2",phoneH:".3",
+    net:"0 1 1",netX:"1 0 0",netY:"0 1 0",netW:"1",netH:"1",aim:"pin",mobile:"catch"}
+  const pin = [3,1,-1], registered = {...w,cob:{pin}}
+  assert.match(mobile(w,input,pin).verdict,/Refused/)
+  assert.match(mobile(registered,input,pin).verdict,/CATCH held/)
+  assert.match(mobile(registered,{...input,net:"1 1 1"},pin).verdict,/outside/)
+  assert.match(mobile(registered,{...input,viewer:"2 1 0"},pin).verdict,/Eye/)
+  assert.match(mobile(registered,input,[3,1,0]).verdict,/changed/)
+  assert.throws(()=>mobile(w,{...input,optical:"0 1 2"},pin))
+})

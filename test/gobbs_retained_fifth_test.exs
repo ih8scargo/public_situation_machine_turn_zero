@@ -3,6 +3,9 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AtRestWall,
+    AtRestScene,
+    SituatedCamera,
     CardMotor,
     CardRelationings,
     FurnishingSurface,
@@ -39,6 +42,40 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     drafted = draft(needle, "Later File · retained opening", 1)
 
     %{first: first, draft: drafted, held: open(drafted), pivot: point(drafted, 30)}
+  end
+
+  test "mobile comparison inherits only the current local occurrence", s do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+
+    for cards <- [s.first, s.held] do
+      wall = AtRestWall.bind(%{}, cards, sources, @holding)
+      assert wall.cob.turn == current(cards)["index"]
+      assert wall.cob.pin == receipt(cards)["pinning"]
+      assert wall.cob.phase.carried == current(cards)["deformation"]["fraction"]
+      assert is_nil(AtRestWall.bind(%{}, cards, sources, "foreign").cob)
+
+      stale =
+        update_in(cards, ["traversaling_purchase", "turns", Access.at(-1)], fn turn ->
+          put_in(turn, ~w(reciprocalSuccession tailLink current), "stale")
+        end)
+
+      assert is_nil(AtRestWall.bind(%{}, stale, sources, @holding).cob)
+      assert is_nil(wall.facet_assignment)
+
+      for side <- ~w(A B), n <- 0..9 do
+        assert Enum.at(wall.cards, n).charts[side] == CardMotor.face(n, side)["id"]
+      end
+
+      tamp = SituatedCamera.tamping_reference(cards, sources, @holding)
+      assert {:ok, "tamp"} = SituatedCamera.tamping_step(tamp, "square", "away")
+      assert {:ok, "square"} = SituatedCamera.tamping_step(tamp, "tamp", "toward")
+      assert {:error, _} = SituatedCamera.tamping_step(tamp, "tamp", "away")
+
+      for side <- ~w(A B), name <- ~w(tamp square) do
+        assert length(wall.tamping[name]) == 4
+        assert is_map(SituatedCamera.tamping_comparison(tamp, name, side))
+      end
+    end
   end
 
   test "inaugural receipt uses the signed origin and the same Needle is sufficient for held advance",
