@@ -767,4 +767,4 @@ The signed Atlas follows the reliable locality and particular address through re
 
 ### Bill Green XXIV · Workshop-first B fitment and ROUNDABOUT Gallery
 
-Historical fitting geometry and native ROUNDABOUT stationing are read through both signed owner-local courses. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-workshop-b-fitment-interim.md)
+Historical fitting geometry, ROUNDABOUT stationing, and the Moving Leaf addendum are read through both signed owner-local courses. [Moving Leaf interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7879529699). [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-workshop-b-fitment-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-workshop-b-fitment.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/workshop-b-fitment.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/workshop-b-fitment-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-workshop-b-fitment/return.json)
