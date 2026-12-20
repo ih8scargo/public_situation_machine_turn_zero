@@ -841,3 +841,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Interim Engineering Return · First touch, Harbor and bilateral controls](gobbs-groundward-standing/harbor-elbows.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-harbor-elbows/entry.json)
 - Gobbs · [Receiving Return · Computatorium, JANUSITE Collar and Harbor pane](gobbs-groundward-standing/janusite-pane.md#receiving-return)
 - Gobbs · [Interim Engineering Return · Collar and finite pane](gobbs-groundward-standing/janusite-pane.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-janusite-pane/entry.json)
+- Gobbs · [Receiving Return · Drafting, Bobbining and two-finger Pocketing](gobbs-groundward-standing/drafting-pocketing.md)
