@@ -756,3 +756,7 @@ One COB stands through the inherited framings. The round traces signed displacem
 ### Bill Green XXIV · Human Pointing-Menting, two EIGHTHs and remaining FOURTH
 
 The continuing signed Atlas distinguishes the four angular offices and their actual source operands from a compound mounted motion. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-pointing-two-eighths-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-pointing-two-eighths.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/pointing-two-eighths.svg) · [Numerical witness](bill-xxii-janusite-atlas/reciprocal-workshop/pointing-two-eighths-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-pointing-two-eighths/return.json)
+
+### Bill Green XXIV · Little ROUNDING Footing and whole Theatre
+
+The inherited R12 coil, signed whole-Theatre extent and local TURN boundary continue through the existing Atlas. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-little-rounding-footing-interim.md)
