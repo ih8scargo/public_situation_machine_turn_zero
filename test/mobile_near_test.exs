@@ -12,6 +12,40 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2]
 
+  test "Square and TAMP OUT retain both frames alongside the same 25 Wall poses" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    atlas = AtRestRecursive.atlas(sources)
+    t = atlas.tamping
+    assert t.planes.ground.charts["A"].delta == [0, 0, -1]
+    assert t.planes.ground.charts["B"].delta == [0, -1, 0]
+    assert_in_delta Enum.at(t.planes.inclined.charts["A"].delta, 1), 0.5130441023, 1.0e-9
+    assert_in_delta t.bow.rise, 0.12, 1.0e-12
+    assert t.bow.native_mid != t.bow.up
+    assert_in_delta t.wedging.lip_discrepancy, 0.733052389, 1.0e-9
+    assert t.wedging.waist_seam == atlas.seating.excursion.seam
+    assert t.cage == Enum.take(hd(sources["letter-cage"].shapes).points, 4)
+    assert t.slate != t.wedging.monitor
+
+    for {_, plane} <- t.planes do
+      assert Map.take(plane.square, [:u, :v, :normal]) == Map.take(plane.out, [:u, :v, :normal])
+      assert_in_delta plane.extent, 1, 1.0e-12
+      assert plane.along == 0 and plane.inverse_error < 1.0e-12
+      assert length(plane.residuals) == 25
+
+      for {row, pose} <- Enum.zip(plane.residuals, atlas.seating.excursion.wall),
+          {d, k} <- Enum.zip(row, pose.stations) do
+        assert_in_delta d, :math.sqrt(1 + 0.16 * k * k), 1.0e-12
+      end
+
+      for {side, c} <- plane.charts do
+        assert norm(sub(CardRelationings.native_point(c.to, side), plane.out.where)) < 1.0e-12
+      end
+    end
+
+    for key <- [:endpoint_binding, :bar_joint, :width, :window, :arrival],
+        do: assert(Map.fetch!(t, key) == nil)
+  end
+
   test "signed Wall preview preserves the finite Bar and returns every ordered edge" do
     alias PublicSituationMachineTurnZero.Architecture.{
       AtRestOnOn,

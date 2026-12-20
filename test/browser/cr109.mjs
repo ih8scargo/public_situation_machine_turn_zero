@@ -322,6 +322,18 @@ async function run() {
       assert.match(neutralWall.note,/inside Bar.*center shift 0.000000.*reversed face.*WIDTH unelected.*A04.*0\.816326531/)
       for (let step=1;step<=4;step++) await press("atlas-step","1")
       const beyond=await atlas()
+      for (const mode of ["ground","inclined"]) {
+        await press("atlas-motion",mode)
+        const reading=await atlas()
+        assert.equal(reading.index,beyond.index)
+        assert.match(reading.note,/TAMP OUT.*1\.8868.*Bow UP 0.120.*0.733052389.*WIDTH unelected/)
+        await press("side")
+        assert.notEqual((await atlas()).note,reading.note)
+        await press("side")
+        assert.deepEqual(await atlas(),reading)
+      }
+      await press("atlas-motion","wall")
+      assert.deepEqual(await atlas(),beyond)
       assert.match(beyond.note,/Bar margin -0\.400.*MISS beyond Bar/)
       await press("side")
       assert.notEqual((await atlas()).note,beyond.note)

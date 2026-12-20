@@ -111,6 +111,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       sweep: sweep(medium, sources),
       seating: seating,
       seal: seal,
+      tamping: tamping(sources, seating.excursion),
       gauge_return: gauge_return(),
       pairs: seat_pairs(seating.eye, helix),
       circles: circle_trials(seating, seal, screen),
@@ -369,6 +370,80 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       hit: not is_nil(forward),
       forward: forward,
       reverse: seat_cut(point, eye, bounds)
+    }
+  end
+
+  # Use the registered producer for both poses. Neither chart nor station
+  # changes the elected plane or installs a Bar on its boundary.
+  defp tamping(sources, excursion) do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      AtRestWedgingNeedle,
+      ReciprocalRegistration
+    }
+
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    initial = ReciprocalRegistration.initial()
+    bow = ReciprocalRegistration.read(initial).bow
+    wedge = AtRestWedgingNeedle.wedge()
+    [a, b] = excursion.seam
+    axis = V.unit(V.sub(b, a))
+
+    planes =
+      for {key, id} <- [ground: "grounded-HERE", inclined: "constitutional:HERE"], into: %{} do
+        origin = ReciprocalRegistration.command(initial, "plane", %{"plane" => id})
+        square = ReciprocalRegistration.read(origin).tamping
+
+        tamp =
+          origin
+          |> ReciprocalRegistration.command("pose", %{"pose" => "tamp"})
+          |> ReciprocalRegistration.read()
+          |> Map.fetch!(:tamping)
+
+        delta = V.sub(tamp.where, square.where)
+
+        returned =
+          Enum.zip_with(square.boundary, tamp.boundary, fn p, q ->
+            V.norm(V.sub(p, V.sub(q, delta)))
+          end)
+
+        charts =
+          for side <- ~w(A B), into: %{} do
+            from = CardRelationings.point(square.where, side)
+            to = CardRelationings.point(tamp.where, side)
+            {side, %{from: from, to: to, delta: V.sub(to, from)}}
+          end
+
+        {key,
+         %{
+           source: id,
+           square: square,
+           out: tamp,
+           charts: charts,
+           extent: V.norm(delta),
+           inverse_error: Enum.max(returned),
+           along: V.dot(delta, axis),
+           residuals:
+             for(
+               pose <- excursion.wall,
+               do:
+                 Enum.map(pose.registration.slide, fn shift ->
+                   V.norm(V.sub(delta, V.scale(axis, shift)))
+                 end)
+             )
+         }}
+      end
+
+    %{
+      planes: planes,
+      bow: bow,
+      wedging: wedge,
+      slate: CardThreshold.source()["slate"]["native"] |> hd() |> Enum.take(4),
+      cage: Enum.take(hd(sources["letter-cage"].shapes).points, 4),
+      endpoint_binding: nil,
+      bar_joint: nil,
+      width: nil,
+      window: nil,
+      arrival: nil
     }
   end
 

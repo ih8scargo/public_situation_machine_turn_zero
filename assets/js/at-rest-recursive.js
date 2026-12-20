@@ -7,6 +7,22 @@ const comparison = {dashed: true}
 const color = {outer: 0x889eb4, six: 0x73b3aa, four: 0xf2cc85, active: 0xffe3a1, blocked: 0xf58f7d}
 const coilingRelations = ["from", "through", "toward"]
 
+const edgeModes = ["wall", "ground", "inclined"]
+
+function tampReading(tamp, plane, side, i, wall) {
+  const chart=plane.charts[side]
+  const xyz=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+  const pair=p=>p.map(x=>x.toFixed(4)).join(" / ")
+  const wedge=tamp.wedging
+  return plane.source+" · "+side+" · Square "+xyz(chart.from)+" → TAMP OUT "+xyz(chart.to)+
+    ". V "+xyz(chart.delta)+" · inverse error "+plane.inverse_error.toExponential(1)+
+    ". Along XT "+plane.along.toFixed(3)+" · L/R slide "+pair(wall.registration.slide)+
+    " · V minus slide lengths "+pair(plane.residuals[i])+" EX-TENTS · fold "+wall.degrees.join("° / ")+"°. "+
+    "Dashed square → aqua face. Gold Wall, fixed Slate and Letter Cage. Bow UP "+tamp.bow.rise.toFixed(3)+
+    ". Monitor hinge "+wedge.degrees+"°, waist "+wedge.waist_degrees+"°, lip Δ "+wedge.lip_discrepancy.toFixed(9)+
+    ". Wedge A → B endpoint binding open. Need a shared support and signed transform. WIDTH unelected · no Window or A04 arrival."
+}
+
 function wallReading(reg, chart) {
   const fixed = x => Math.abs(x)<1e-9 ? "0.000" : x.toFixed(3)
   const pair = values => values.map(fixed).join(" / ")
@@ -91,8 +107,8 @@ export class RecursiveRegarding {
       this.stage=0
     }
     if (action==="atlas-motion" && this.focus==="fold") {
+      if (!edgeModes.includes(value) || !edgeModes.includes(this.motion)) this.stage=0
       this.motion=value
-      this.stage=0
       this.zoomTarget=false
     }
     if (action==="atlas-target" && this.focus==="fold") this.zoomTarget=!this.zoomTarget
@@ -202,22 +218,25 @@ export class RecursiveRegarding {
     const i=this.stage, chart=this.side.toLowerCase()
     const format=p=>"["+p.map(n=>n.toFixed(4)).join(", ")+"]"
     const legs=[e.direct,...e.legs], motion=this.motion
-    const wall=e.wall[motion==="wall"?i:0], table=sweep.poses[motion==="table"?i:0]
+    const tamp=this.source.atlas.tamping
+    const plane=tamp.planes[motion]
+    const wall=e.wall[edgeModes.includes(motion)?i:0], table=sweep.poses[motion==="table"?i:0]
     const leg=motion==="half"?e.halves[i]:motion==="reach"?legs[i]:null
-    const count={reach:legs.length,wall:e.wall.length,half:e.halves.length,table:sweep.poses.length}[motion]
-    const title={reach:"Purchasing Surfacing · reach",wall:"Flapping Wall · Bar stations",
+    const count=plane ? e.wall.length : {reach:legs.length,wall:e.wall.length,half:e.halves.length,table:sweep.poses.length}[motion]
+    const title=plane ? "TAMPING · "+plane.source : {reach:"Purchasing Surfacing · reach",wall:"Flapping Wall · Bar stations",
       half:"Return through the Fold",table:"Table sweep · "+table.tilt+"°"}[motion]
     const gauge=this.source.atlas.gauge_return
     const cut=hits=>hits ? hits.map(h=>h.faces.join("/ ")+ " "+h.t.toFixed(9)).join(" → ") : "MISS"
     const detail=leg ? leg.name+" · Δ "+format(leg[chart])+" · "+leg.length.toFixed(9)+
       (motion==="half"?" · Computatorium HALF · separate from the far corner.":i===0?
         " · address "+(leg.length/6).toFixed(9)+" · refused by "+(leg.length-6).toFixed(9)+".":" · separately appointed SIX.") :
+      plane?tampReading(tamp,plane,this.side,i,wall):
       motion==="wall"?"L/R "+wall.stations.join(" / ")+" · "+wall.degrees.join("° / ")+"° · TransverseRegarding · working seam Y 1.10. Edge preview only. "+
         wallReading(wall.registration,chart)+" OAG · "+gauge.office+" · "+gauge.stock+
         " THERE → TWO t "+cut(gauge.forward)+" · reverse "+cut(gauge.reverse)+". Road arrival unbound.":
       "Table Δ "+format(table[chart])+" · below y=0 at Seat ONE when raised. Independent pivot."
     return {title:title+" · "+(i+1)+"/"+count,detail,count,wall,table,leg,
-      target:leg?.to??(motion==="wall"?wall.corners[2]:table.sample)}
+      target:plane?plane.out.where:leg?.to??(motion==="wall"?wall.corners[2]:table.sample)}
   }
 
   pairedRead(pairs, side) {
@@ -290,7 +309,7 @@ export class RecursiveRegarding {
         " F to bore lip / axle rear along native +Z "+seal.foot_offsets.bore.toFixed(3)+" / "+seal.foot_offsets.axle.toFixed(3)+
         ". Axle clearance per side "+seal.clearance.toFixed(3)+". No cut or passage."],
       fold:[fold?.title,["seat","regarding-eye","projectioning-cross","working-seam","seat-axle","table","tunneling-reference"],
-        fold?.detail+" Coral gap from S stays open. Aqua field-side[2] and dashed sourceBoundary · cb:wedge-A/B are historical XT polygons. View A Wall and View B Purchase remain distinct. No fitted FIVE receiver or clear sight inferred."],
+        fold && a.tamping.planes[this.motion] ? fold.detail : fold?.detail+" Coral gap from S stays open. Aqua field-side[2] and dashed sourceBoundary · cb:wedge-A/B are historical XT polygons. View A Wall and View B Purchase remain distinct. No fitted FIVE receiver or clear sight inferred."],
       piece:["Constitutioning Human Machine Piece",["seat","seat-axle","seated-human","regarding-eye","ninth-perch"],
         sw.piece.id+" · lawful-relationings.json#/piece · lower and upper paths at Seat ONE. Regard from NINTH. Seated TWO is a reference. Human, ordinary chair and Camera remain independent."],
       sweep:["ONE Table · "+(idx<sw.poses.length/2?"original":"at Seat ONE")+" · "+pose.tilt+"°",["table","seat","working-seam","groundward-cylinder"],
@@ -436,20 +455,34 @@ export class RecursiveRegarding {
     }
     if(this.focus==="fold") {
       const e=r.excursion, {leg,wall,table,target}=this.foldRead()
-      panel(e.placed,color.six)
-      line(e.original,color.outer,{closed:true,dashed:true})
-      line([r.eye,e.direct.tip],color.four)
-      line([e.direct.tip,e.direct.to],color.blocked,comparison)
-      mark(e.direct.tip,color.blocked)
-      mark(e.direct.to)
-      line([r.eye,r.issuing,e.direct.to],color.six,comparison)
-      for(const p of [r.eye,r.issuing,r.binding.ground]) mark(p,color.six)
-      line(e.upper,color.outer,outlined)
-      line(e.wall[0].corners,color.outer,{closed:true,dashed:true})
+      const tamp=a.tamping, plane=tamp.planes[this.motion]
+      if (plane) {
+        line(plane.square.boundary,color.outer,{closed:true,dashed:true})
+        panel(plane.out.boundary.slice(0,4),color.six)
+        line([plane.square.where,plane.out.where],color.six)
+        mark(plane.square.where,color.outer)
+        line(tamp.slate,color.active,outlined)
+        line(tamp.cage,color.active,outlined)
+        line(tamp.bow.sample,color.outer)
+        line([tamp.bow.center,tamp.bow.up],color.active)
+        line(tamp.wedging.seam,color.six)
+        line(tamp.wedging.waist_lower,color.outer,{closed:true,dashed:true})
+      } else {
+        panel(e.placed,color.six)
+        line(e.original,color.outer,{closed:true,dashed:true})
+        line([r.eye,e.direct.tip],color.four)
+        line([e.direct.tip,e.direct.to],color.blocked,comparison)
+        mark(e.direct.tip,color.blocked)
+        mark(e.direct.to)
+        line([r.eye,r.issuing,e.direct.to],color.six,comparison)
+        for(const p of [r.eye,r.issuing,r.binding.ground]) mark(p,color.six)
+        line(e.upper,color.outer,outlined)
+        line(e.wall[0].corners,color.outer,{closed:true,dashed:true})
+      }
       line(wall.corners,color.four,outlined)
       line(e.seam,color.blocked)
       line(e.bar)
-      if (this.motion==="wall") {
+      if (edgeModes.includes(this.motion)) {
         const reg=wall.registration
         reg.grips.a.forEach((p,i)=>{
           const ink=reg.margins[i]<-1e-9 ? color.blocked : i ? color.six : color.four
@@ -463,15 +496,17 @@ export class RecursiveRegarding {
         if(hits) line(hits.map(h=>h.a),color.active)
       }
       for(const part of e.xt) line(part.points,color.six,outlined)
-      line(e.post,color.outer)
-      line(e.halves.slice(0,2).flatMap(h=>[h.from,h.to]),color.active)
-      line(table.rims[0],color.six)
-      line([table.center,r.binding.ground,a.seat],color.outer,comparison)
-      if(leg) {
-        if(this.motion==="reach" && leg!==e.direct) line([leg.from,leg.tip],color.outer,comparison)
-        const path=leg===e.direct?[leg.from,leg.tip]:[leg.from,leg.to]
-        const dir=vector(path[1]).sub(vector(path[0]))
-        group.add(localArrow(dir.clone().normalize(),vector(path[0]),dir.length(),color.active,.16,.09))
+      if (!plane) {
+        line(e.post,color.outer)
+        line(e.halves.slice(0,2).flatMap(h=>[h.from,h.to]),color.active)
+        line(table.rims[0],color.six)
+        line([table.center,r.binding.ground,a.seat],color.outer,comparison)
+        if(leg) {
+          if(this.motion==="reach" && leg!==e.direct) line([leg.from,leg.tip],color.outer,comparison)
+          const path=leg===e.direct?[leg.from,leg.tip]:[leg.from,leg.to]
+          const dir=vector(path[1]).sub(vector(path[0]))
+          group.add(localArrow(dir.clone().normalize(),vector(path[0]),dir.length(),color.active,.16,.09))
+        }
       }
       mark(target)
     }
@@ -891,7 +926,9 @@ export class RecursiveRegarding {
       const pair = this.barPair
       const signed = n => n > 0 ? "+" + n : String(n)
       const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
-        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · IDs ${pair.contacts.map(c=>c.id).join("/")} · receiver ${pair.receiver_revision} · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase())
+        `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · IDs ${pair.contacts.map(c=>c.id).join("/")} · receiver ${pair.receiver_revision} · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase()) +
+        " · Same grip references on "+(pair.side==="A"?"B":"A")+" "+
+        pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ")
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         scan: this.scan ?? null,

@@ -76,7 +76,7 @@ async function approach(profile, [width,height]) {
     assert.equal(pair.registration.width,null)
     assert.equal(pair.registration.station_arrival,null)
     assert.ok(pair.registration.residual<1e-10)
-    assert.match(await el("architecture-status").textContent(),/Bar margin.*WIDTH unelected/)
+    assert.match(await el("architecture-status").textContent(),/Bar margin.*WIDTH unelected.*Same grip references/)
     assert.equal(pair.common,(l+r)/2)
     assert.equal(pair.differential,(r-l)/2)
     assert.notEqual(pair.contacts[0].id,pair.contacts[1].id)
