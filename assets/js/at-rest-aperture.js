@@ -446,6 +446,7 @@ class Aperture {
     this.listen(this.canvas, "wheel", event => {
       if (event.ctrlKey) return
       event.preventDefault()
+      if (this.onOnDrag) return
       this.moveRange(wheelOrbitFactor(event.deltaY))
       this.invalidate()
     }, {passive: false})
@@ -2714,6 +2715,7 @@ class Aperture {
           this.cancelOnOnDrag("Hold opposite halves of the gold Bar.")
           return true
         }
+        drag.caption = this.element("caption").textContent
         drag.pair = [drag.first, contact].sort((a,b) => a.half - b.half)
         architecture.onOnPreview = null
       }
@@ -2770,6 +2772,8 @@ class Aperture {
         return this.previewBarPair(drag)
       }
       if (!reply.pair) return this.cancelOnOnDrag("Recover the current signed Bar.")
+      const {contacts, common, differential} = reply.pair
+      this.element("caption").textContent = `PRETEND · L ${contacts[0].delta} · R ${contacts[1].delta} · Common ${common} · Δ ${differential}`
       architecture.barPair = reply.pair
       architecture.draw()
       this.renderArchitecture()
@@ -2783,6 +2787,7 @@ class Aperture {
     for (const {id} of drag.pair ?? [drag.first]) {
       if (this.aperture.hasPointerCapture(id)) this.aperture.releasePointerCapture(id)
     }
+    if (drag.pair) this.element("caption").textContent = drag.caption
     const {architecture} = drag
     architecture.onOnPreview = null
     architecture.barPair = null

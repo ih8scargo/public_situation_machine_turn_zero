@@ -41,6 +41,7 @@ export class RecursiveRegarding {
     this.onOn = null
     this.onOnRefusal = null
     this.onOnPreview = null
+    this.barPair = null
     this.closure = null
     this.ray = new THREE.Raycaster()
     this.draw()
