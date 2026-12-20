@@ -878,3 +878,9 @@ Advisory reading of XXVI and both E-A-R-L-I-N-E returns. Follow one elected occu
 Keep placed sample 96 at the returning Chair. Of 49 pairs, 37 change Seat intersection. World SIX translation bound, reciprocal glass and receipt controls. XXVI retains the Flag. AT REST YELLOW.
 
 [XXVI · CR-126 Receiving Return](bill-xxii-janusite-atlas/pairs-xxvi-receiving.md)
+
+## Bill Green XXV · CR-126 · Returning Seat faces · 20 December 2026
+
+[Why the Seat catches three rays, then nine](bill-xxii-janusite-atlas/twelve-xxv.md) · [Plate](bill-xxii-janusite-atlas/twelve-xxv.svg) · [Signed pairs](bill-xxii-janusite-atlas/twelve-xxv.json) · [Replay](bill-xxii-janusite-atlas/twelve-xxv.py)
+
+Four contact transitions, two underside limits and the 36/132 wrong-winding control. Source comparisons only. AT REST YELLOW.
