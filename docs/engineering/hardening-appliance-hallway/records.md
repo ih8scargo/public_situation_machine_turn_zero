@@ -810,3 +810,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Clasping at the receiving FOUR](bill-xxii-janusite-atlas/clasp-xxv.md)
 
 [XXV · Independent B Screen pivot and finite attachment replay](bill-xxii-janusite-atlas/pivot-xxv.md)
+
+[XXV · THERE–HERE and B’s elected FOUR](bill-xxii-janusite-atlas/engage-xxv.md)
