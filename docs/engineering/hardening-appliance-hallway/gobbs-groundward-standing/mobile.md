@@ -43,3 +43,13 @@ Next connected control must bind the manual comparison to owner, source, phase, 
 This is an opening trial. No new connected or physical result claimed. Carry all [Chair holds](chair.md), both IA-03 adverse controls, actual Cup and Receiver, loaded support, visiting NINTH, A04, next Toe, material and Light passage and independent Human acceptance.
 
 AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
+
+## Supplemental interim Engineering Return · centered ray and Observationary Netting
+
+Received [Human §IX](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/56a918cdb866976f71320f6ea2fef4ffb8994e76/docs/correspondencing/conjoint-recommissioning-xxv-centered-ray-roundabout-deformationing-observationary-netting-nine-facetings-2026-12-20.md) at 214fa5a9. The open mobile round continues within its entered source paths. [Connected patch](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/95c7776a4ccda2c14dafbd1f0d8c8e242ff6f5c0) adds the reliable center, free signed sweep, finite mobile and Net poses and separate pin eligibility checks to the existing Seat-back. No capture, automatic motion or material action.
+
+CR109 on loopback passed fresh and resumed with reversed owner order. Both owners compared their own synthetic phone, viewing point, optical center, Glass and Net. Both refused zero depth and a CATCH request without the elected local pin. Both cleared the trial and preserved the other owner's snapshot. TURN counts stayed 1/0 and receipts stayed zero. Local controls passed for original and retained pin, stale Tail and foreign Holding. All 315 JS tests passed. 41/43 scoped native tests passed with both inherited IA-03 adverse findings.
+
+The source supplies Card faces and signed adjacent endpoints. The SEAM assignment for NINE is still outstanding. No Card step promoted to a Facet. Physical occupation, optical clearance and consequential CATCH remain held. Continuing with live Card and Bearing verification.
+
+AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
