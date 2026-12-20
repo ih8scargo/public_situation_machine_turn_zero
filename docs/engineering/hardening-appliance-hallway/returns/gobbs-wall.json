@@ -1,0 +1,85 @@
+{
+  "office": "Gobbs · XXV common Wall calibration",
+  "entry": {
+    "commit": "688235fafffcf856ac0b50187d009fa06852c67c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-wall.json"
+  },
+  "candidate": "d09da72757bab88b5edfd98557426873295cafef",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Reciprocal signed readings preserve the source and Bearing on Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Existing Stringing status distinguishes section end, filed return and terminal."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "TURN zero cannot inherit the sender’s purchase. Pocketing and accepted comparison persist."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Acquired File identity and revision stay bound during later drafting."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Prospective Theatre election requires the matching rule. A snapshot does not acquire stock."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "One registered source interval and directed Toes with no stock debit."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Altered order, predecessor, Holding and revision refuse. Landinging remains nil."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "39 scoped native tests with two inherited morphology failures. 307 JavaScript passes. Signed calibration across retained TURNs, matched carrier reuse, stale election controls and paired preview. No protected edits.",
+      "evidence": {
+        "commit": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic profiles on loopback through NINTH and Understage. Card SIX Wall readback, projected Toes and signed A/B views. Exact Return, unacquired refusal and private B comparison.",
+      "evidence": {
+        "commit": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall.md"
+      },
+      "served": "d09da72757bab88b5edfd98557426873295cafef",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-18",
+        "AC-21",
+        "AC-25",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-wall/entry.json",
+    "commit": "688235fafffcf856ac0b50187d009fa06852c67c"
+  },
+  "candidate": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+  "executable": {
+    "commit": "d09da72757bab88b5edfd98557426873295cafef",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-recursive.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-wall/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-wall.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall.md",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+    "test/browser/cr109.mjs",
+    "test/gobbs_retained_fifth_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-001. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-002. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-003. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-004. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-005. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-007. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-010. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-011. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-013. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-014. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-015. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-018. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-021. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-023. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-024. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-025. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-026. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-028. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-031. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-034. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-036. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-037. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-038. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-039. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-040. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-041. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-042. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-043. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-044. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-046. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-047. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-048. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-049. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-051. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-052. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-053. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-054. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-055. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-057. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-059. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-063. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-064. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-065. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-068. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-069. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-070. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-071. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-073. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-074. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-076. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-077. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-078. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-081. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-083. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-085. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-086. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-087. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-088. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-092. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-093. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-096. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-105. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-106. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-118. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-119. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-123. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-126. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-127. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-129. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-130. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-131. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-132. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-133. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-134. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-137. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-138. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-139. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-142. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-143. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-144. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Stringing preserves CI-145. Read existing shared Wall reference, signed acquired section, anchored calibration and qualified prospective election. No writer, new origin, physical support or material advancement."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "failed",
+      "account": "39 scoped native tests with two inherited morphology failures. 307 JavaScript passes. Signed calibration across retained TURNs, matched carrier reuse, stale election controls and paired preview. No protected edits.",
+      "evidence": {
+        "commit": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated synthetic profiles on loopback through NINTH and Understage. Card SIX Wall readback, projected Toes and signed A/B views. Exact Return, unacquired refusal and private B comparison.",
+      "evidence": {
+        "commit": "eef6cf13224546eaa969407f0f56ca7961f1760b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/wall.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Separate Office evidence remains with its authors. No independent execution of this candidate claimed."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Local private browser only. No production release."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "No protected archive changes or FOUR A execution. IA-03 failures retained in local results."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-wall.json"
+}
