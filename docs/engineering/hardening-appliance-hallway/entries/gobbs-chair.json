@@ -1,0 +1,169 @@
+{
+  "office": "Gobbs · XXV Chair and FOUR Wall",
+  "authority": {
+    "commit": "063e25ac0bcc2ab8197d3d97e80f81eac71f7f77",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxv-ordinary-chair-four-by-four-re-stepping-wall-regarding-sweep-2026-12-20.md",
+    "section": "SEVEN — GOBBS · patch forward SAME executable succession",
+    "sha256": "ad3a5aa14d8944aef2c5c3c9d8c237bdc66b768d9a73139df5f70c03556c6043"
+  },
+  "antecedent": "7981acb1800429f81542a3ba657eec918ab2e334",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve signed Standing, exact Return and receiver authority through separate Wall and Glass readback.",
+      "plan": "carry"
+    }
+  ]
+}
