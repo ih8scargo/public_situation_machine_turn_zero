@@ -846,3 +846,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [The same dot from another bearing · Storybooking, signed measurements and recommendations](bill-xxii-janusite-atlas/second-xxv.md) · [Plate](bill-xxii-janusite-atlas/second-xxv.svg) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7894605602). Temporary witness relinquished on publication. XXVI retains the Flag.
 
 [XXVI · CR-121 · Snail House Receiving Return](bill-xxii-janusite-atlas/house-xxvi-receiving.md)
+
+[XXVI · CR-121 · Snail House Machine Atlas](bill-xxii-janusite-atlas/README.md) · [Joint register](bill-xxii-janusite-atlas/house-xxvi-joints.md) · [Plate register](bill-xxii-janusite-atlas/house-xxvi-register.md)
