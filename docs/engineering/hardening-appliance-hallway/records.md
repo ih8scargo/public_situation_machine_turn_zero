@@ -544,3 +544,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · STEADY PLUS STEADY, two OVER ACROSS Relationings and the Return Line · Independent Return](earline-steady-return-line-seventh.md)
 - [Earline FROM HERE FOR HERE · XXV Receiving Return](earline-roundabout-xxv.md)
 - [Earline TOWARD NEXT · XXV historical Sounding and reconciliation](earline-toward-next-clasping-xxv.md)
+- [Earline B SIDE · XXV FROM HERE current Sounding](earline-b-side-xxv.md)
