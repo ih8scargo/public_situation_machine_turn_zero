@@ -1,0 +1,82 @@
+{
+  "office": "Gobbs · XXV B-owned Hailing and furnished extent",
+  "authority": {
+    "commit": "0746745486b5c69df0237dc43aa38bf95b74a7c1",
+    "path": "docs/correspondencing/conjoint-inspectioning-xxv-b-side-earline-completed-returns-2026-12-20.md",
+    "section": "GOBBS — Inspectioning AND bounded existing Building",
+    "sha256": "91fd6a4921ca07d9e0c8dc56616eb1571c4cef116b00abf9ebb301b0157781be"
+  },
+  "antecedent": "f7cf8ccf97140004db9e7785c3fef501f5a29559",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-en-furnishing.js"
+      ],
+      "affordmenting": "Preserve authorized saved TWO, scoped excerpt, signed read and explicit Return with no material advancement.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-en-furnishing.js"
+      ],
+      "affordmenting": "Preserve authorized saved TWO, scoped excerpt, signed read and explicit Return with no material advancement.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-en-furnishing.js"
+      ],
+      "affordmenting": "Preserve authorized saved TWO, scoped excerpt, signed read and explicit Return with no material advancement.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-en-furnishing.js"
+      ],
+      "affordmenting": "Preserve authorized saved TWO, scoped excerpt, signed read and explicit Return with no material advancement.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-en-furnishing.js"
+      ],
+      "affordmenting": "Preserve authorized saved TWO, scoped excerpt, signed read and explicit Return with no material advancement.",
+      "plan": "carry"
+    }
+  ]
+}
