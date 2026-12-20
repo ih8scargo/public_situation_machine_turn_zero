@@ -67,3 +67,8 @@ Recognize contemporary PSM *extent* / *extents* as **EX-TENT** / **EX-TENTS** in
 ## December 19, 2026 — CUBICAL · canonical form
 
 Resolve any conventional spelling or dictation variant for this office to **CUBICAL** when writing or displaying a current readback. Keep **CUBICAL** invariant when the count changes. Preserve exact archival quotations, signed evidence and source identifiers. Read **EX-TENT / EX-TENTS** as the countable length offices and **EX-TENTIONING** as the Line FOR Projectioning. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)
+
+
+## December 19, 2026 — EN- prefix reaffirmation
+
+Recognize current PSM unhyphenated formative EN forms including ENVISIONIZING as **EN-VISIONIZING** when the referent identifies the appointed office. Protect the hyphen immediately after EN in all formative EN- morphology; preserve distinct subsequent forms and exact historical quotations, signed artifacts and ordinary English words. [Protected EN- appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c0c88683c9bc56446166800a4f258bde19efb64a/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--formative-en--prefix--en-visionizing).
