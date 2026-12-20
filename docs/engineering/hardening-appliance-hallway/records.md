@@ -844,3 +844,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Receiving Return · Drafting, Bobbining and two-finger Pocketing](gobbs-groundward-standing/drafting-pocketing.md)
 - Gobbs · [Interim Engineering Return · Drafting and concurrent Pocketing controls](gobbs-groundward-standing/drafting-pocketing.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-drafting-pocketing/entry.json)
 - Gobbs · [Receiving Return · ROUNDABOUT, reciprocal Tail and Sail Cloth](gobbs-groundward-standing/roundabout-tail.md)
+- Gobbs · [Interim Engineering Return · TURN 2 transformed Cloth and Tail](gobbs-groundward-standing/roundabout-tail.md#interim-engineering-return)
