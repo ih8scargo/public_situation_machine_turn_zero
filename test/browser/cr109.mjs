@@ -196,7 +196,8 @@ try {
         await result(/Reliable Wall interior/)
         const consent = wall.locator("#at-rest-use-chair")
         if (resume && actor===b) await consent.press("Space")
-        else await button(consent)
+        else await button(wall.locator("label").filter({has:page.locator("#at-rest-use-chair")}))
+        await page.waitForFunction(()=>document.querySelector("#at-rest-use-chair").checked)
         assert.ok(await consent.isChecked())
         await field("unit").selectOption(actor===a?"ft":"m")
         const values = actor===a ?
