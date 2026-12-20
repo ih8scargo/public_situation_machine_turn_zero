@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     Computatorium,
     ConjointDiorama,
     ConstitutionalAlignment,
+    FirstXtLineage,
     FurnishingSurface,
     HeadTailRegistration,
     RetainedFifth,
@@ -369,6 +370,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
     end
   end
 
+  # A FROM WITHIN successor changes the pocket, never the issuing Seat.
+  defp opening_lock(cards, ship, pocket, address, origin) do
+    first = cards["inaugural_coming_aboard"]["evidence"]
+    door = first["door"]
+
+    approach =
+      ResponsiveApproach.restore(%{
+        yaw: first["regarding"],
+        human_pivot: first["pivot"],
+        seated_plane: first["monitor"]
+      })
+
+    with {:ok, lock} <- InauguralComingAboard.prospect(door, pocket, address, approach) do
+      case cards["inaugural_coming_aboard"]["successor"] do
+        nil when lock == first ->
+          {lock, origin["confirmation"]}
+
+        %{
+          "holding" => ^ship,
+          "door" => ^door,
+          "source" => ^pocket,
+          "address" => ^address,
+          "receiver" => ^lock,
+          "placement" => "from-within",
+          "materialReceipt" => nil,
+          "predecessor" => prior
+        } = successor ->
+          with %{"reference" => reference, "reading" => ^first} <-
+                 Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")),
+               true <-
+                 prior == %{
+                   "occasion" => origin["confirmation"],
+                   "reference" => reference,
+                   "pocket" => first["pocket"],
+                   "commitment" =>
+                     FurnishingSurface.digest(:erlang.term_to_binary(first, [:deterministic]))
+                 },
+               %{"reading" => ^successor, "occasion" => n, "side" => "A"} = event <-
+                 Enum.find(cards["events"], &(&1["operation"] == "inaugural_successor")),
+               sequence when is_integer(sequence) <- successor["sequence"],
+               true <-
+                 n > origin["confirmation"] and n == sequence + 1 and n <= cards["sequence"],
+               ^event <- Enum.at(cards["events"], cards["sequence"] - n) do
+            {lock, n}
+          else
+            _ -> nil
+          end
+
+        _ ->
+          nil
+      end
+    else
+      _ -> nil
+    end
+  end
+
   # The first Door lock can only attest its own opening. A retained TURN
   # inherits that registration, never another Cup placement or Screen mount.
   defp opening_receiver(
@@ -376,21 +433,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStringing do
          turns,
          %{"index" => 1, "ship" => ship, "aperture" => pocket, "address" => address} = opening
        ) do
-    with %{
-           "holding" => ^ship,
-           "evidence" => %{"door" => door, "pocket" => ^pocket, "address" => ^address} = lock
-         } <- cards["inaugural_coming_aboard"],
-         %{"reading" => ^lock, "occasion" => occasion} <-
-           Enum.find(cards["events"], &(&1["operation"] == "inaugural_confirm")),
-         approach =
-           ResponsiveApproach.restore(%{
-             yaw: lock["regarding"],
-             human_pivot: lock["pivot"],
-             seated_plane: lock["monitor"]
-           }),
-         {:ok, ^lock} <- InauguralComingAboard.prospect(door, pocket, address, approach),
-         %{"inaugural" => %{"confirmation" => ^occasion}, "receiver" => [^pocket, ^address]} =
+    with %{} = origin <- FirstXtLineage.issuing_origin(cards, ship),
+         %{"inaugural" => ^origin, "receiver" => [^pocket, ^address]} =
            purchase <- get_in(opening, ~w(reciprocalSuccession fifth purchase)),
+         {%{"door" => door} = lock, occasion} <-
+           opening_lock(cards, ship, pocket, address, origin),
+         true <- occasion < purchase["establishedAt"],
          %{"cupToCollar" => cup} = collar <- CollarRegistration.acquired(turns, opening, "A"),
          true <-
            purchase["cloth"] == cup["transported"] and
