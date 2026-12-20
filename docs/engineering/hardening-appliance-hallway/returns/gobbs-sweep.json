@@ -1,0 +1,91 @@
+{
+  "office": "Gobbs · XXV · ONE Table and Macaroni Tunnel",
+  "entry": {
+    "commit": "826eae749c6a07e3278b8132c11ea2af4f287702",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-sweep.json"
+  },
+  "candidate": "161fc1ba5b164e5d2e5464a97fbd65eea2c830d5",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Chart selection preserves receiver evidence and restores the view."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The Seat-back status distinguishes finite Glass incidence from Wall addressing."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Origin and successor confirmations keep their own event identities."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft changes preserve filed opening readback."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Snapshot and Return have no new acquisition."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Retain the issued RibbonSection interval and refuse a new debit."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Retained TURN inherits the opening across distinct material revisions."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Foreign Holding, stale confirmation and unknown receiver refuse. No TURN is needed for PRETEND."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "52 of 54 scoped tests passed. Both existing IA-03 adverse witnesses persist. 317 JS tests passed.",
+      "evidence": {
+        "commit": "c2f24239eff93ecf936dc43b16bfb03cbf6eaa5d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/sweep.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Authenticated synthetic owners on loopback. Common Diorama with seated return, ONE Table, Curved Netting, RODDING, Machine Piece, Gallery, direct refusal, separate reappointment, paired Wall, folded HALF return, transverse view and target framing, single pivot previews, signed mobile and Net trials, grazing faces and target framing, signed Chair offsets, Glass hit and miss, Wall boundary, reciprocal chart, Table preview, clear and independent pre-Hailing scales in each owner order, reload and exact recall, foreign owner and stale packet refusals, two signed charts, decline, absent TURN refusal, exact Return and resumed readback without acquisition.",
+      "evidence": {
+        "commit": "c2f24239eff93ecf936dc43b16bfb03cbf6eaa5d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/sweep.md"
+      },
+      "served": "161fc1ba5b164e5d2e5464a97fbd65eea2c830d5",
+      "check": "test/browser/cr109.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-18",
+        "AC-21",
+        "AC-25",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
