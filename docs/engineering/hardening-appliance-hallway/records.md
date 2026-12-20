@@ -748,3 +748,7 @@ All twenty inherited Motor Card facings preserve the signed source and current C
 ### Bill Green XXIV · Approved shared Seat and operative SEAM
 
 The owner-local Seat approval carries the twenty facings forward into signed A–E qualification. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-approved-seat-operative-seam-interim.md) · [Final Return](bill-xxii-janusite-atlas/bill-xxiv-approved-seat-operative-seam.md) · [Signed Atlas](bill-xxii-janusite-atlas/reciprocal-workshop/approved-seat-operative-seam.svg) · [Finite witness](bill-xxii-janusite-atlas/reciprocal-workshop/approved-seat-operative-seam-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxiv-approved-seat-operative-seam/return.json)
+
+### Bill Green XXIV · Projectioning Crossing and signed UP BY / OUT BY
+
+One COB stands through the inherited framings. The round traces signed displacement and the finite extent appointed to each discrete TURN. [Interim Return](bill-xxii-janusite-atlas/bill-xxiv-crossing-up-by-out-by-interim.md)
