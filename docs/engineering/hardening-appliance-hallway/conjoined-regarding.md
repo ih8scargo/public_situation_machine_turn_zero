@@ -3445,4 +3445,10 @@ December 20, 2026 · [Conjoint THREE-PACK](https://github.com/ih8scargo/public_s
 
 [Conjoint THREE-PACK](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0271ad1a6f77477b76883680a82e9e82e9c32cab/docs/correspondencing/conjoint-recommissioning-xxxvi-square-over-circle-three-six-nine-head-tail-sounding-2026-12-20.md) · Human appoints both Earline sides ready together, A Head of String sounds XXVI outward then explicitly relinquishes ONE Rod; B Tail receives at that station, sounds through available XXV Closure, relinquishes at returning station for A's next FROM. Attributable real handoff/receipt; last evidenced A, no duplicate custody or automatic thread launch inferred. Square OVER Circle THROUGHBY Projectioning: SLIDE IT, signed operands/inverse remain YELLOW. Sound reliable MISS FOR PRETENDING versus actual interference first; TWO reciprocal Passaging Way Squares, THREE–SIX–NINE coiling, Groundward HERE/THERE/HERE–HERE and Monitor Plane. Preserve original rays, all fitment and operation holds; no historical picture hunt. CR-124 actual Returns agree on .108302694 square EX-TENTS /02 patch and adverse room glass; Gobbs 308797dc, A independent fbdb7ad8 CLICK, B source-only reverse. CR-125 receipts not presumed. AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
 
+---
+
+## CR-125 supplemental — Human RE-STANDING Bill Green XXV
+
+[XXV Closure recommissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0afbcc8587a108da1474237ec9392b9d7d2ac207/docs/correspondencing/re-standing-bill-green-xxv-xxxvi-closure-toward-here-cr125-2026-12-20.md) · XXV immediately authorized to labor concurrently FOR Closure TOWARD HERE, not a replacement/Flag or serial gate. XXVI remains outward spear tip. XXV freely interrogates Square OVER Circle, slide/inverse, THREE–SIX–NINE, reliable MISS and same-Holding Return. ONE Earline Head–Tail Rod succession unchanged; A last evidenced holder. All CR-125 receipts evidenced, new XXV receipt not inferred. All holds retained. AT REST YELLOW.
+
 COMMON ONWARD.
