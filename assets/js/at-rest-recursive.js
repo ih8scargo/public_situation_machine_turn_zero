@@ -289,7 +289,7 @@ export class RecursiveRegarding {
         if(this.motion==="reach" && leg!==e.direct) line([leg.from,leg.tip],color.outer,comparison)
         const path=leg===e.direct?[leg.from,leg.tip]:[leg.from,leg.to]
         const dir=vector(path[1]).sub(vector(path[0]))
-        group.add(new THREE.ArrowHelper(dir.clone().normalize(),vector(path[0]),dir.length,color.active,.16,.09))
+        group.add(new THREE.ArrowHelper(dir.clone().normalize(),vector(path[0]),dir.length(),color.active,.16,.09))
       }
       mark(target)
     }
