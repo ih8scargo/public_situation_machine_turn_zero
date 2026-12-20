@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 1250"><rect width="1260" height="1250" fill="#102237"/><g font-family="sans-serif">
+<text x="35" y="46" fill="#eef6fc" font-size="26">XXV     /     Computatorium     •     Sight from the inherited upper opening O</text>
+<text x="42" y="85" fill="#60dfc4" font-size="18">Pan</text>
+<text x="242" y="85" fill="#ffcd77" font-size="18">Sail Cloth</text>
+<text x="442" y="85" fill="#ff9191" font-size="18">Collar</text>
+<text x="642" y="85" fill="#93baff" font-size="18">R59 Wall</text>
+<text x="842" y="85" fill="#9fb9cc" font-size="18">Table</text>
+<text x="1042" y="85" fill="#eef6fc" font-size="18">Gauge / axis</text>
+<text x="42" y="132" fill="#eef6fc" font-size="19">01    A plan    +X right, +Z up</text>
+<polyline points="275.700,259.000 521.700,259.000 521.700,415.000 275.700,415.000 275.700,259.000" stroke="#9fb9cc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="124.000,370.800 181.400,370.800 181.400,407.200 124.000,407.200 124.000,370.800" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="147.780,385.880 157.620,385.880 157.620,392.120 147.780,392.120 147.780,385.880" stroke="#eef6fc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="275.700,389.000 262.580,389.000" stroke="#eef6fc" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<polyline points="167.460,390.040 167.460,390.040 167.460,390.040" stroke="#ff9191" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<polyline points="91.200,307.100 75.859,311.964" stroke="#ff9191" stroke-width="4" fill="none" stroke-dasharray="none"/>
+<polyline points="152.700,389.000 398.700,337.000 470.081,321.911 505.772,314.367" stroke="#9fb9cc" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<polyline points="437.795,258.560 502.367,301.260 502.367,385.263 437.795,342.562 437.795,258.560" stroke="#93baff" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="113.340,414.480 192.060,414.480 113.340,414.480" stroke="#ffcd77" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<circle cx="152.7" cy="398.1" r="4" fill="#60dfc4"/>
+<circle cx="167.46000000000004" cy="390.03999999999996" r="4" fill="#ff9191"/>
+<circle cx="262.58" cy="389" r="4" fill="#eef6fc"/>
+<circle cx="275.70000000000005" cy="389" r="4" fill="#eef6fc"/>
+<circle cx="275.70000000000005" cy="155.0" r="4" fill="#eef6fc"/>
+<circle cx="398.7" cy="337" r="4" fill="#9fb9cc"/>
+<circle cx="152.7" cy="155.0" r="4" fill="#ffcd77"/>
+<text x="290" y="171" fill="#eef6fc" font-size="16">O</text>
+<text x="109" y="182" fill="#ffcd77" font-size="16">COB</text>
+<text x="50" y="340" fill="#ff9191" font-size="16">Collar</text>
+<text x="192" y="382" fill="#ff9191" font-size="16">Valve</text>
+<text x="535" y="242" fill="#93baff" font-size="16">Wall</text>
+<text x="264" y="459" fill="#eef6fc" font-size="16">Floor rim → Door</text>
+<text x="322" y="302" fill="#9fb9cc" font-size="16">Table</text>
+<text x="654" y="132" fill="#eef6fc" font-size="19">02    B elevation    +X′ right, −Z′ up</text>
+<polyline points="887.700,302.200 1133.700,302.200 1133.700,303.800 887.700,303.800 887.700,302.200" stroke="#9fb9cc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="736.000,379.000 793.400,379.000 793.400,381.400 736.000,381.400 736.000,379.000" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="759.780,385.400 769.620,385.400 769.620,423.000 759.780,423.000 759.780,385.400" stroke="#eef6fc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="887.700,435.800 874.580,398.200" stroke="#eef6fc" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<polyline points="779.460,386.200 779.460,375.400 779.460,364.200" stroke="#ff9191" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<polyline points="703.200,372.000 687.859,360.775" stroke="#ff9191" stroke-width="4" fill="none" stroke-dasharray="none"/>
+<polyline points="764.700,357.800 1010.700,303.000 1082.081,287.099 1117.772,279.148" stroke="#9fb9cc" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<polyline points="1049.795,241.016 1114.367,286.016 1114.367,333.182 1049.795,288.182 1049.795,241.016" stroke="#93baff" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="725.340,341.800 804.060,341.800 804.060,350.600 725.340,350.600 725.340,341.800" stroke="#ffcd77" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<circle cx="764.6999999999999" cy="379.0" r="4" fill="#60dfc4"/>
+<circle cx="779.4599999999999" cy="375.4" r="4" fill="#ff9191"/>
+<circle cx="874.5799999999999" cy="398.2" r="4" fill="#eef6fc"/>
+<circle cx="887.6999999999999" cy="435.8" r="4" fill="#eef6fc"/>
+<circle cx="887.6999999999999" cy="163.0" r="4" fill="#eef6fc"/>
+<circle cx="1010.7" cy="303.0" r="4" fill="#9fb9cc"/>
+<circle cx="764.6999999999999" cy="177.79999999999995" r="4" fill="#ffcd77"/>
+<text x="902" y="171" fill="#eef6fc" font-size="16">O</text>
+<text x="721" y="182" fill="#ffcd77" font-size="16">COB</text>
+<text x="662" y="360" fill="#ff9191" font-size="16">Collar</text>
+<text x="804" y="382" fill="#ff9191" font-size="16">Valve</text>
+<text x="1147" y="242" fill="#93baff" font-size="16">Wall</text>
+<text x="876" y="459" fill="#eef6fc" font-size="16">Floor rim → Door</text>
+<text x="934" y="278" fill="#9fb9cc" font-size="16">Table</text>
+<polyline points="35.000,482.000 1225.000,482.000" stroke="#9fb9cc" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="40" y="520" fill="#eef6fc" font-size="20">03    NINTH sections    /    from O toward the two finite cuts</text>
+<text x="45" y="558" fill="#9fb9cc" font-size="16">A Z = -1.00    /    B Y′ = 4.02</text>
+<polyline points="45.000,592.480 466.600,592.480 466.600,776.000 45.000,776.000 45.000,592.480" stroke="#9fb9cc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="185.868,597.311 305.147,597.311 305.147,624.645 185.868,624.645 185.868,597.311" stroke="#ffcd77" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="155.494,848.667 195.385,732.229 284.870,732.229 284.870,739.899 260.073,857.631 155.494,857.631 155.494,848.667" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<circle cx="225.2133333333333" cy="712.8977777777778" r="4" fill="#eef6fc"/>
+<circle cx="232.94951871657753" cy="758.069732620321" r="4" fill="#60dfc4"/>
+<circle cx="59.88000000000001" cy="753.6800000000001" r="4" fill="#93baff"/>
+<circle cx="245.507254509018" cy="610.9781162324648" r="4" fill="#ffcd77"/>
+<text x="305" y="682" fill="#eef6fc" font-size="16">Eye</text>
+<text x="305" y="724" fill="#60dfc4" font-size="16">P</text>
+<text x="58" y="735" fill="#93baff" font-size="16">Light</text>
+<text x="345" y="621" fill="#ffcd77" font-size="16">Cloth</text>
+<text x="305" y="775" fill="#60dfc4" font-size="16">Pan</text>
+<text x="655" y="558" fill="#9fb9cc" font-size="16">A Z = -0.88    /    B Y′ = 4.14</text>
+<polyline points="655.000,592.480 1076.600,592.480 1076.600,776.000 655.000,776.000 655.000,592.480" stroke="#9fb9cc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="807.677,570.652 921.230,570.652 921.230,596.675 807.677,596.675 807.677,570.652" stroke="#ffcd77" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="778.761,809.943 816.737,699.094 901.926,699.094 901.926,706.396 878.320,818.477 778.761,818.477 778.761,809.943" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<circle cx="845.1333333333334" cy="680.6908444444445" r="4" fill="#eef6fc"/>
+<circle cx="852.4981818181818" cy="723.6945454545455" r="4" fill="#60dfc4"/>
+<circle cx="687.736" cy="719.51552" r="4" fill="#93baff"/>
+<circle cx="864.4531462925852" cy="583.6633266533065" r="4" fill="#ffcd77"/>
+<text x="915" y="682" fill="#eef6fc" font-size="16">Eye</text>
+<text x="915" y="724" fill="#60dfc4" font-size="16">P</text>
+<text x="668" y="735" fill="#93baff" font-size="16">Light</text>
+<text x="955" y="621" fill="#ffcd77" font-size="16">Cloth</text>
+<text x="915" y="775" fill="#60dfc4" font-size="16">Pan</text>
+<text x="45" y="874" fill="#9fb9cc" font-size="16">Below sill = clipped pan. Above header = clipped Cloth. Both cuts must pass. Reverse path uses the same points.</text>
+<polyline points="35.000,884.000 1225.000,884.000" stroke="#9fb9cc" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="42" y="915" fill="#eef6fc" font-size="19">04    Projectioning Crossing    /    signed width and up</text>
+<polyline points="52.500,958.180 257.500,958.180 257.500,993.820 52.500,993.820 52.500,958.180" stroke="#eef6fc" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="299.763,971.969 531.143,1074.366 531.143,1094.463 299.763,987.025 299.763,971.969" stroke="#ffcd77" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="258.268,1083.750 313.877,1054.050 481.470,1146.236 481.470,1151.572 427.545,1198.418 258.268,1088.391 258.268,1083.750" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<circle cx="155" cy="976" r="4" fill="#93baff"/>
+<text x="44" y="1031" fill="#eef6fc" font-size="16">Gate 1 × .33</text>
+<text x="430" y="1004" fill="#ffcd77" font-size="16">Cloth</text>
+<text x="423" y="1152" fill="#60dfc4" font-size="16">Pan</text>
+<text x="610" y="934" fill="#eef6fc" font-size="19">05    Signed section    /    +Z right, +Y up</text>
+<polyline points="1134.140,964.500 705.000,1124.800" stroke="#ffcd77" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+<polyline points="1134.140,964.500 732.090,1153.500" stroke="#60dfc4" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+<polyline points="1134.140,964.500 747.140,1134.950" stroke="#eef6fc" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+<polyline points="1134.140,964.500 919.140,1064.950" stroke="#93baff" stroke-width="1.6" fill="none" stroke-dasharray="none"/>
+<polyline points="919.140,1068.100 919.140,1042.200" stroke="#ff9191" stroke-width="4" fill="none" stroke-dasharray="none"/>
+<polyline points="929.460,1068.100 929.460,1042.200" stroke="#ff9191" stroke-width="4" fill="none" stroke-dasharray="none"/>
+<polyline points="717.040,1153.500 777.240,1153.500 777.240,1155.600 717.040,1155.600 717.040,1153.500" stroke="#60dfc4" stroke-width="2.6" fill="none" stroke-dasharray="none"/>
+<polyline points="705.000,1128.650 705.000,1120.950" stroke="#ffcd77" stroke-width="4" fill="none" stroke-dasharray="none"/>
+<text x="1150" y="967" fill="#eef6fc" font-size="16">O</text>
+<text x="607" y="1127" fill="#ffcd77" font-size="16">Cloth</text>
+<text x="732" y="1224" fill="#60dfc4" font-size="16">Pan</text>
+<text x="928" y="1132" fill="#ff9191" font-size="16">NINTH cuts</text>
+</g></svg>
