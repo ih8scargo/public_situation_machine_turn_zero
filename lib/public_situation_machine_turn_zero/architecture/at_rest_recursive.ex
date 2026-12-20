@@ -184,7 +184,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         }
       end
 
+    [r0, r1, r2, _] = supports = Computatorium.table_support_marks()
+    [rear, front] = Enum.at(stock.floor, 2)
+    [axle, _] = stock.axle
+
     %{
+      supports: %{
+        a: supports,
+        b: Enum.map(supports, &reciprocal/1),
+        edge: V.norm(V.sub(r1, r0)),
+        diagonal: V.norm(V.sub(r2, r0))
+      },
+      foot_offsets: %{
+        rear: List.last(rear) - List.last(ground.foot),
+        bore: List.last(front) - List.last(ground.foot),
+        axle: List.last(axle) - List.last(ground.foot)
+      },
       purchases: %{a: here.placed, b: Enum.map(here.placed, &reciprocal/1)},
       upper: %{extent: [8, 4], corners: nil, stock: nil, attachment: nil},
       closure: closure,
@@ -229,6 +244,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       [o, x, _, y] = corners = Enum.map(Enum.take(frame["opening"], 4), place)
       normal = V.unit(V.cross(V.sub(x, o), V.sub(y, o)))
       direction = V.sub(b, a)
+      forward = ProjectioningManifold.incidence(corners, a, direction)
+
+      margins =
+        Enum.zip_with(forward.uv, [x, y], fn fraction, edge ->
+          min(fraction, 1 - fraction) * V.norm(V.sub(edge, o))
+        end)
+
       signed = V.dot(direction, normal)
       transverse = V.norm(V.sub(direction, V.scale(normal, signed)))
 
@@ -240,7 +262,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
          extent: V.norm(direction),
          angle: :math.atan2(signed, transverse) * 180 / :math.pi(),
          corners: corners,
-         forward: ProjectioningManifold.incidence(corners, a, direction),
+         forward: forward,
+         margins: margins,
          reverse: ProjectioningManifold.incidence(corners, b, V.sub(a, b)),
          bump: nil
        }}

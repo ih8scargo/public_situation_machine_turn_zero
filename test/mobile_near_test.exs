@@ -17,6 +17,10 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
     atlas = AtRestRecursive.atlas(sources)
     g = atlas.seal
     assert length(g.purchases.a) == 4
+    assert_in_delta g.supports.diagonal, 3, 1.0e-9
+    assert_in_delta g.supports.edge, 3 / :math.sqrt(2), 1.0e-9
+    assert_in_delta g.foot_offsets.bore, 0.075, 1.0e-9
+    assert_in_delta g.foot_offsets.axle, 0.115, 1.0e-9
     assert g.upper == %{extent: [8, 4], corners: nil, stock: nil, attachment: nil}
 
     for {p, q} <- Enum.zip(g.purchases.a, g.purchases.b) do
@@ -53,6 +57,7 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
                sub(CardRelationings.native_point(r.forward.point, chart), frame.opening_hit.point)
              ) < 1.0e-9
 
+      assert Enum.all?(r.margins, &(&1 > 0)) == r.forward.inside
       assert is_nil(r.bump)
     end
   end

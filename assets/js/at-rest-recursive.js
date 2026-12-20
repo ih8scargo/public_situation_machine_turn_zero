@@ -211,14 +211,16 @@ export class RecursiveRegarding {
     const joints = {
       ground:["grounded-HERE · purchase "+(idx+1)+" of 4",["here","seat","groundward-cylinder"],
         "Ordered corner "+fmt(corner)+" · G "+fmt(ground.center)+" · F "+fmt(ground.foot)+
-        ". One Groundward FOUR. Upper EIGHT-by-FOUR appointed. Corner pairing, rise, widening stock and attachments unresolved."],
+        ". Upper EIGHT-by-FOUR appointed. Pairing, rise, stock and attachments open. "+
+        "Coral Table supports · edge "+seal.supports.edge.toFixed(6)+" · diagonal "+seal.supports.diagonal.toFixed(3)+". Rigid placement cannot span EIGHT."],
       seam:["Gallery SEAM · "+trial.name,["seat","groundward-cylinder","projectioning-cross","seat-axle"],
         trial[side].map(fmt).join(" → ")+" · Ground t "+trial.parameter.toFixed(6)+
         (trial.parameter<0?" · behind origin. No forward hit.":" · margins HERE / Closure / World "+
         [trial.margins.here,trial.margins.closure,trial.margins.world].map(v=>v.toFixed(9)).join(" / ")+
         " · disk "+trial.disk.toFixed(6)+". "+
         (trial.encounters.length?trial.encounters.map(e=>"Rear piece "+e.index+" · "+e[side].map(fmt).join(" → ")).join(" "):"No floor stock hit."))+
-        " Axle clearance per side "+seal.clearance.toFixed(3)+". No cut or passage."],
+        " F to bore lip / axle rear along native +Z "+seal.foot_offsets.bore.toFixed(3)+" / "+seal.foot_offsets.axle.toFixed(3)+
+        ". Axle clearance per side "+seal.clearance.toFixed(3)+". No cut or passage."],
       fold:[fold?.title,["seat","regarding-eye","projectioning-cross","working-seam","seat-axle","table","tunneling-reference"],
         fold?.detail+" Coral gap from S stays open. Aqua field-side[2] and dashed sourceBoundary · cb:wedge-A/B are historical XT polygons. View A Wall and View B Purchase remain distinct. No fitted FIVE receiver or clear sight inferred."],
       piece:["Constitutioning Human Machine Piece",["seat","seat-axle","seated-human","regarding-eye","ninth-perch"],
@@ -233,7 +235,7 @@ export class RecursiveRegarding {
         " · Δ from "+standing+" "+fmt(section.offsets[end][side])+" · TWO → W section "+finite(section.section_hit)+" · aperture "+finite(section.opening_hit)+
         " · S → W Δ "+fmt(bearing.delta)+" · length "+bearing.extent.toFixed(6)+
         " · signed plane "+bearing.angle.toFixed(3)+"° · W → S "+finite(bearing.reverse)+
-        ". Bump identity open. Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
+        ". Window margins "+bearing.margins.map(m=>m.toFixed(6)).join(" / ")+". Bump identity open. Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
       rodding:["RODDING · "+receiver.key,["table","seat-back","prepared-pinning","groundward-cylinder"],
         "Table → Pocketing target "+fmt(side==="a"?receiver.target:receiver.target_b)+" · Seat face "+finite(receiver.seat_forward)+
         " · TOWARD File File → Groundward Folder File remains provisional. Dashed comparison only. Grounding FROM DOWN UNDER stays separate. No PINNING or transfer."],
@@ -293,6 +295,7 @@ export class RecursiveRegarding {
     const sw=a.sweep
     const seal=a.seal
     if (all || this.focus==="ground") {
+      for (const point of seal.supports.a) mark(point,color.blocked)
       line(seal.purchases.a,color.six,outlined)
       seal.purchases.a.forEach((point,i)=>mark(point,i===this.stage && !all?color.active:color.six))
       line(this.source.infrastructure.groundward_to_ceiling,color.outer)
