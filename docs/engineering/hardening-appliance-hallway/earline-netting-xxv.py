@@ -67,3 +67,48 @@ for item in r['bellows']:
     shift=(hit-center)@np.array([u,v]).T
     print('Bellows',angle,k,shift,'inside',max(abs(shift))<.31,'native block',item['nativeOcclusion'])
     eq(inverse(chart(hit)),hit)
+    window=np.array(item['opening'][:4])
+    for name,line in [('center',center-S),('issuing',W-S)]:
+        crossing=S+line*(window[0,2]-S[2])/line[2]
+        margin=min(np.minimum(crossing-window.min(0),window.max(0)-crossing)[:2])
+        print('window',angle,name,margin)
+        assert (margin>0)==(name=='center' or angle<24)
+        if name=='center' and angle:
+            eq(item['nativeOcclusion'],crossing)
+
+# Minimize y over every filed straight rim edge and the continuous rotation.
+# At fixed angle the edge minimum is at an endpoint.
+for origin in [F,H,Q]:
+    lows=[]
+    for x,y,z in (paths[0]-Q).reshape(-1,3):
+        t=np.arctan2(z,-y)
+        for a in [0,np.pi/2,np.clip(t,0,np.pi/2)]:
+            lows.append((origin[1]+y*np.cos(a)-z*np.sin(a),np.degrees(a)))
+    print('minimum',origin,min(lows))
+def read(path):
+    with open('priv/grounding/'+path+'.json') as f:return json.load(f)
+law=read('twentieth/lawful-relationings')
+piece=law['piece']
+civic=read('eighteenth/civic-registration')
+responsive=read('eighteenth/responsive-registration')
+eq(piece['fixed']['table'],responsive['table']['paths'])
+eq(piece['fixed']['table'],paths[0]-Q+F)
+eq(piece['fittings']['human-bearing'][0][0],S)
+eq(law['pivot'],[3,1.1,-3.175])
+print('piece',len(piece['lower']),len(piece['upper']))
+eq(responsive['origin'],G)
+apex=np.array(civic['wedgings'][0]['floor'][0])
+print('apex shift',apex-G,'pivot shift',(apex-G)/3)
+assert len(civic['wedgings'])==len(responsive['doors'])==8
+for i,(w,door) in enumerate(zip(civic['wedgings'],responsive['doors'])):
+    assert w['id']==door['id']
+    eq(w['opening'][:4],door['points'])
+    eq(w['floor'],[apex,*responsive['floor'][i:i+2],apex])
+    b=np.array(w['floor'][1])-apex
+    h=door['bearing']
+    print(w['id'],'floor start, door',np.degrees(np.arctan2([b[0],h[0]],[b[2],h[2]])))
+    for p in [w['opening'],w['floor']]:
+        eq(inverse(chart(np.array(p))),p)
+path=np.array(civic['card']['paths'][0])
+eq(inverse(chart(path)),path)
+print('civic tunnel',len(path),path.min(0),path.max(0))
