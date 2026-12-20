@@ -56,3 +56,54 @@ if len(sys.argv) > 2:
 """
     with Path(sys.argv[2]).open("x") as output:
         output.write(theatre.replace(anchor, control+anchor))
+
+# For each successor, compare deterministic complete Stringing terms in separate
+# VMs. Count calls only in the serial test process, with the source already loaded.
+if len(sys.argv) > 3:
+    point = '    assert next.section == first.section'
+    comparison = """
+    alias PublicSituationMachineTurnZero.Architecture.RibbonSection
+    mfa = {RibbonSection, :section, 1}
+    stale = put_in(s.held, ["traversaling_purchase","turns",Access.at(-1),
+                           "reciprocalSuccession","ribbonSection","revision"], "stale")
+    for {label, cards, holding} <- [
+      {"draft",s.draft,@holding}, {"pivot",s.pivot,@holding},
+      {"held",s.held,@holding}, {"foreign",s.held,"foreign"}, {"stale",stale,@holding}
+    ] do
+      1 = :erlang.trace_pattern(mfa, true, [:call_count])
+      result = AtRestStringing.read(cards,sources,holding)
+      {:call_count, count} = :erlang.trace_info(mfa,:call_count)
+      :erlang.trace_pattern(mfa,false,[:call_count])
+      if label in ["foreign","stale"], do: assert(is_nil(result.returned_section))
+      digest = :crypto.hash(:sha256,:erlang.term_to_binary(result, [:deterministic]))
+      IO.puts("WITNESS #{label} #{count} #{Base.encode16(digest)}")
+    end
+"""
+    with Path(sys.argv[3]).open("x") as output:
+        output.write(source.replace(point, comparison+point))
+
+# Optional isolated seam-only arm. The production module remains loaded unchanged.
+if len(sys.argv) > 4:
+    original = Path("lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex").read_text()
+    rename = "PublicSituationMachineTurnZero.Architecture.AtRestOnOn"
+    assert original.count(rename) == 1
+    prefix, body = original.split("  def preview_pair(", 1)
+    assert body.count("      reference = Computatorium.reference()\n") == 1
+    altered = prefix.replace(rename, "EarlineSeamOnly") + "  def preview_pair(" + body.replace(
+        "      reference = Computatorium.reference()\n",
+        "      reference = %{seam: Process.get(:earline_test_seam)}\n")
+    sample = source.replace("AtRestOnOn.preview_pair(", "compare_preview(")
+    helper = """
+  defp compare_preview(state, revision, cards, holding, data) do
+    alias PublicSituationMachineTurnZero.Architecture.{AtRestOnOn,Computatorium}
+    unless Process.get(:earline_test_seam), do: Process.put(:earline_test_seam, Computatorium.reference().seam)
+    actual = AtRestOnOn.preview_pair(state, revision, cards, holding, data)
+    trial = EarlineSeamOnly.preview_pair(state, revision, cards, holding, data)
+    assert actual === trial
+    IO.puts(if elem(actual,0) == :ok, do: "MATCH ok", else: "MATCH refused")
+    actual
+  end
+"""
+    at = sample.rindex("\nend")
+    with Path(sys.argv[4]).open("x") as output:
+        output.write(altered + "\n" + sample[:at] + helper + sample[at:])

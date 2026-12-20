@@ -29,3 +29,25 @@ On TURNs 1 and 2 I measured the same Road length D=3.592112571239 and chord C=3.
 [TerminalBearinging](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2348ca2ee281e7fb3397cbdad27a81ad27d1a9/lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex#L73-L137) returned A (5.498361316,1.63,−.955886196) and B (8.498361316,4.064113804,−1.23) as the inherited FROM on TURN 2. Maximum return residual 8.89e−16. Wrong ship, predecessor, FROM point and revision refused. The Human introduces the Head. A leading Toe, the filed Return and the directed terminal retain different identities. Successive occurrences on one Road do not imply a second debit. Actual next Toe and mounted landing remain open.
 
 The focused baseline gave 39 passes and the two inherited morphology failures in 41 tests. Both augmented native files passed 11 tests. No source or expected digest changed.
+
+## Signed reuse and refusal comparison
+
+[Bill XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7891443193) recommended reusing only the fixed seam in paired preview. Against fe2348ca I generated a separately named, test-only copy of AtRestOnOn. It supplied the original seam once per test process to the pose calculation. Both paths performed every native control. Exact Elixir term equality held for **8 accepted and 15 refused** calls, including differential and unilateral moves, token reuse after movement, wrong owner, station bounds and reversed contacts. The fixed seam survives this witness. Neither the transformed edges nor an authorization decision can be retained on that basis. No change to the appliance.
+
+The [first Wall implementation](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/523b598e44dd0be66c8c187cb86a5341486a0e5c/lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex#L304-L365) replays the original departure at opening 1. TURN 2 carries its calibration and replaces the anchored index and predecessor. A newly computed departure from the latest Tail would answer a different question. The native witness distinguishes projected and native Toes in both charts, rejects substituted anchors and keeps the ordinary filed section separate from a developed Theatre election.
+
+[The following revision](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d09da72757bab88b5edfd98557426873295cafef/lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex#L22-L39) shares one section inside a prospective read. I counted RibbonSection.section/1 calls over complete AtRestStringing.read/3 invocations in isolated test VMs. Deterministically encoded result hashes matched across revisions in every row. This includes the signed records and absent returns for refused inputs.
+
+| Synthetic case | 523b598e calls | d09da727 calls | Common SHA-256 prefix |
+|---|---:|---:|---|
+| Later draft | 4 | 3 | 7F3BA7DB |
+| Pivot | 4 | 3 | EAA44F1D |
+| Held | 2 | 2 | 93739541 |
+| Foreign Holding | 0 | 0 | CA3EF4A4 |
+| Stale ribbon revision | 0 | 0 | D3D6D095 |
+
+The observed saving is one section calculation on each prospective read. I measured no browser speedup, network saving or cross-owner reuse. The focused seed-0 runs gave 41 passes of 43 and 42 passes of 44, respectively. Only the same two IA-03 cases failed on both. No full-suite qualification.
+
+### Reproduction
+
+Use the exact detached trees with test dependencies and disposable databases. From the native root, run the companion .exs via MIX_ENV=test mix run --no-start. Pass four new temporary filenames ending in _test.exs to the Python companion, in order for terminal, Theatre, comparison and seam. Run the first two files together with mix test --seed 0. Run comparison separately at line 299 with --max-cases 1 --seed 0 for each successor. For the seam arm on fe2348ca select the line beginning test "paired Bar" in the generated file. Keep that isolated module out of the application. The main focused run covers anchored_projectioning, card_motor, theatre_standing, morphological_inspectioning, ribbon_section, gobbs_retained_fifth and CR109/124/130.
