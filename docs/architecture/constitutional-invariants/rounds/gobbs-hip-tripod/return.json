@@ -1,0 +1,486 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-hip-tripod/entry.json",
+    "commit": "0d2bec09e2aaf6525ae9c3002e280c238f65cd75"
+  },
+  "candidate": "fd877417fcf46af94a32fa6ed320a14068e570c1",
+  "executable": {
+    "commit": "57d3c4242f37fb153e5391dbdfae5ad990d25495",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "fd877417fcf46af94a32fa6ed320a14068e570c1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-hip-tripod/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/hip-tripod.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-001. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-002. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-003. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-004. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-005. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-007. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-010. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-011. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-013. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-014. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-015. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-018. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-021. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-025. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-026. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-028. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-031. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-034. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-036. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-037. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-038. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-039. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-040. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-041. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-042. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-043. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-044. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-046. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-047. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-048. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-049. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-051. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-052. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-055. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-057. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-059. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-063. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-064. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-068. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-069. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-070. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-071. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-073. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-074. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-076. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-077. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-078. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-081. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-085. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-086. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-088. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-092. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-093. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-096. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-105. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-106. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-118. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-119. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-123. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-126. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-127. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-129. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-130. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-131. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-132. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-133. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-134. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-138. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-139. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-142. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-143. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-144. No new tripod mount, actual material acquisition, executive election or source modification."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Source comparison preserves CI-145. No new tripod mount, actual material acquisition, executive election or source modification."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Reproduced seated pivot, ordered triangle and four Footing mode returns. Tested source revision, identity, offset and finite stock controls in isolated native calculations. Bellows mount remains open.",
+      "evidence": {
+        "commit": "fd877417fcf46af94a32fa6ed320a14068e570c1",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/hip-tripod.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Documentary comparison only. No application change or browser claim."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Separate Office runtime witnesses remain with their authors. This comparison is by Gobbs."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted execution outside source comparison. GitHub branch readback follows sealing."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Only documents changed. No new FOUR A execution."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
