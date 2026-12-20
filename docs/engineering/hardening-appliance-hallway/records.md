@@ -496,6 +496,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Earline · Live Harbor Tail RE-PINNING in A and B · Independent Return](earline-live-harbor-tail-readback.md)
 - [Earline · Ninth Flat, reciprocal HERE and B’s AT REST Files · Independent Return](earline-ninth-flat-b-at-rest-files.md)
 - [Earline · Incoming Correspondencing, differentiated Surfacing and reciprocal 180° · Independent Return](earline-incoming-correspondencing-half-twist.md)
+- [Earline · Standing-Down Handoff · December 20, 2026 Pacific](earline-standing-down-2026-12-20.md)
 - [Earline · XXV · Drafting, Bobbining and TWO fingers](earline-drafting-pocketing-xxv.md)
 - [Earline · XXV · Computatorium, Janusite Collar and Harbor PANE](earline-computatorium-pane-xxv.md)
 - [Earline · XXV · Harbor Mouthing, elbows, Slate and Table](earline-harbor-elbows-xxv.md)
