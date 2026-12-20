@@ -157,6 +157,24 @@ export function describe(result,side) {
       "Registered Seat "+xyz(r.seat)+" · Eye "+xyz(r.eye)+" · room target "+xyz(r.point)+" "+r.unit,
       "SIX through registered Seat, parallel to ray · "+r.ruler.map(xyz).join(" → "))
   } else reading.push("Ordinary Glass unregistered.")
+  const ray = result.ray
+  const hit = h=>incidence(h)+(h.uv?" · uv "+xyz(h.uv):"")
+  if (ray) {
+    reading.push("Centered ray · "+ray.source+" · "+ray.pocket,
+      xyz(side==="A"?ray.center:ray.centerB)+" → "+xyz(side==="A"?ray.target:ray.b)+" · inverse A "+xyz(ray.back),
+      "From Screen · UP BY "+ray.up.toFixed(5)+" · OUT BY "+ray.out.toFixed(5),
+      "Eye / Light origin distances from elected line "+xyz(ray.offsets),
+      ...ray.hits.map(h=>h.name+" · "+hit(h)),
+      ray.cob?"Local COB · TURN "+ray.cob.turn+" · "+ray.cob.phase.office+" · carried "+ray.cob.phase.carried+" · pin A "+xyz(ray.cob.pin):"No acquired COB reference",
+      "Provisional Turning Sounding Cups · origin Table / receiving sacral reference only",
+      "NINTH Card face "+ray.cards[9].charts[side]+" · Facet NEXT held for signed SEAM mapping")
+  }
+  if (result.mobile) {
+    const m = result.mobile
+    reading.push("Manual mobile · optical center toward elected point",
+      ...m.hits.map((h,i)=>["Phone","Wider Glass","Observationary Net"][i]+" · "+hit(h)),
+      "Viewing point through phone · "+hit(m.through),m.verdict)
+  }
   return reading.concat("Geometric comparison only. Visibility, Light passage and Table hinge unverified.").join("\n")
 }
 
@@ -164,5 +182,99 @@ export function readPanel(panel,seat) {
   const fields = Object.fromEntries(Array.from(panel.querySelectorAll("[data-wall]"),
     el=>[el.dataset.wall,el.value]))
   const selection = {table:fields.table,surface:fields.surface,origin:fields.origin,u:number(fields.u),v:number(fields.v)}
-  return sweep(seat,selection,panel.querySelector("input[type=checkbox]").checked ? fields : null)
+  const local = panel.querySelector("input[type=checkbox]").checked
+  const result = sweep(seat,selection,local ? fields : null)
+  const w = seat.wall
+  if (fields.aim) {
+    result.ray = roundabout(w,fields,result.target)
+    result.ray.source = w.screen_source
+    result.ray.cob = w.cob
+    result.ray.cards = w.cards
+    result.ray.pocket = seat.reference.pocket
+  }
+  if (local && fields.mobile) {
+    if (!result.ray) throw Error("Choose a centered ray for mobile comparison.")
+    result.mobile = mobile(w,fields,result.ray.target)
+  }
+  return result
+}
+
+// Native A is the input frame. Project back through the reciprocal chart
+// before accepting a target. The signed angle is a choice, never a Motor step.
+export function roundabout(w,input,address) {
+  const face = w.faces.reliable_four
+  const [right,down,forward] = basis(sub(face[1],face[0]),sub(face[3],face[0]))
+  const center = w.screen
+  if (norm(sub(at(face,.5,.5),center))>eps) throw Error("Screen registration changed.")
+  let target
+  if (input.aim==="polar") {
+    const angle = (number(input.angle)%360)*Math.PI/180
+    const elevation = number(input.elevation)
+    const depth = number(input.depth)
+    if (depth<=eps || Math.abs(elevation)>90) throw Error("Choose positive depth and elevation within ±90°.")
+    const tilt = elevation*Math.PI/180
+    const horizontal = add(mul(forward,Math.cos(angle)),mul(right,Math.sin(angle)))
+    target = add(center,mul(sub(mul(horizontal,Math.cos(tilt)),mul(down,Math.sin(tilt))),depth))
+  } else if (input.aim==="point") target = vector(input.point)
+  else if (input.aim==="address") target = address
+  else if (input.aim==="pin" && w.cob?.pin) target = w.cob.pin
+  else throw Error("No acquired COB pin for this source. Choose a free target.")
+  const direction = sub(target,center)
+  if (!finite(direction) || norm(direction)<=eps) throw Error("Choose a target distinct from the Screen center.")
+  const {origin,axes} = w.reciprocal
+  const sign = p=>add(origin,resolve(axes,p))
+  const back = add(center,project(axes,sub(sign(target),sign(center))))
+  if (!finite(back) || norm(sub(back,target))>eps) throw Error("Roundabout inverse failed.")
+  const faces = {...w.faces,crossing:w.crossing.corners,here:w.here,staging:w.staging,...w.tamping}
+  for (const p of w.poses) {
+    faces["lower "+p.degrees] = p.lower
+    faces["upper "+p.degrees] = p.upper
+  }
+  if (w.cob) faces.seventh = w.cob.reference
+  const hits = Object.entries(faces).map(([name,corners])=>{
+    const h = incidence(corners,center,direction)
+    const other = incidence(corners.map(sign),sign(center),sub(sign(target),sign(center)))
+    if (!!h.uv!==!!other.uv || (h.uv && (norm(sub(h.uv,other.uv))>eps || Math.abs(h.t-other.t)>eps)))
+      throw Error("Unstable face inverse. Choose another direction.")
+    return {name,...h}
+  })
+  const {across:x,up:y,out:z} = w.axes
+  const det = dot(x,cross(y,z))
+  if (Math.abs(det)<=eps) throw Error("No signed OAG basis.")
+  const line = unit(direction)
+  const offsets = [w.rays.eye,w.rays.light].map(ray=>norm(cross(sub(ray.origin,center),line)))
+  return {center,target,back,b:sign(target),centerB:sign(center),hits,offsets,
+    up:dot(direction,cross(z,x))/det,out:dot(direction,cross(x,y))/det}
+}
+
+// A separate finite Net, phone and optical center. No sensor or storage.
+function rectangle(input,key) {
+  const [x,y] = basis(vector(input[key+"X"]),vector(input[key+"Y"]))
+  const c = vector(input[key]), width = number(input[key+"W"]), height = number(input[key+"H"])
+  if (Math.min(width,height)<=eps) throw Error("Use positive phone and Net dimensions.")
+  return [[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>add(c,add(mul(x,u*width/2),mul(y,v*height/2))))
+}
+
+export function mobile(w,input,target) {
+  const room = registerRoom(input,w.body.seat)
+  const screen = rectangle(input,"phone"), net = rectangle(input,"net")
+  const camera = vector(input.optical), point = room.room(target)
+  const direction = sub(point,camera)
+  if (!finite(direction) || norm(direction)<=eps || norm(sub(room.native(point),target))>eps)
+    throw Error("No unique mobile depth. Re-elect pose and target.")
+  const eye = vector(input.viewer)
+  const hits = [screen,room.edges,net].map(face=>incidence(face,camera,direction))
+  const through = incidence(screen,eye,sub(point,eye))
+  const within = h=>h.state==="interior" && h.t<=1+eps
+  const pin = w.cob?.pin
+  let verdict = "Regard only"
+  if (input.mobile==="catch") {
+    if (!pin || input.aim!=="pin") verdict="Refused · elect an acquired local COB pin"
+    else if (norm(sub(pin,target))>eps) verdict="Refused · changed COB target"
+    else if (!within(hits[2])) verdict="Refused · outside receiving Net"
+    else if (!within(through) || !within(hits[1])) verdict="Refused · check Eye through phone and optical line through Glass"
+    else verdict="Registered COB pin reference only · CATCH held for occupied body and optical clearance"
+  }
+  return {screen:screen.map(room.native),net:net.map(room.native),camera:room.native(camera),
+    eye:room.native(eye),through,hits,verdict}
 }

@@ -77,6 +77,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeatBack do
                sources,
                reference,
                ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+             )
+             |> PublicSituationMachineTurnZero.Architecture.AtRestWall.bind(
+               cards,
+               sources,
+               holding
              ),
            here_here: elected.target,
            toward_wedgings: triangles(elected.corners)

@@ -1947,6 +1947,21 @@
                   <label>Across <input data-wall="u" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
                   <label>Along <input data-wall="v" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
                 </div>
+                <label>From reliable FOUR center · native A
+                  <select data-wall="aim">
+                    <option value="">Keep original ray</option>
+                    <option value="address">To selected address</option>
+                    <option value="polar">Roundabout</option>
+                    <option value="point">To native point</option>
+                    <option value="pin">To acquired COB pin</option>
+                  </select>
+                </label>
+                <p>Roundabout starts along −Z and turns toward +X around −Y. Elevation rises toward +Y. Choose any signed angle. A point uses X Y Z.</p>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem">
+                  <label :for={{key,label} <- [{"angle","Angle °"},{"elevation","Elevation °"},{"depth","Native distance"},{"point","Native point"}]}>
+                    {label}<input data-wall={key} autocomplete="off" maxlength="96" style="display:block;width:100%" />
+                  </label>
+                </div>
                 <label><input type="checkbox" id="at-rest-use-chair" /> Include an optional local Chair trial</label>
                 <section id="at-rest-chair-fields" hidden>
                   <p>Use known or synthetic values only. No movement needed. These inputs stay on this page and clear on Return. The trial does not change a kept reference.</p>
@@ -1961,6 +1976,19 @@
                     <label :for={{key, label} <- [{"six","Full SIX length"},{"chair","Chair point"},{"normal","Chair plane normal"},{"offset","Seat offset"},{"x","Native +X in room"},{"y","Native +Y in room"},{"glass","Glass center"},{"right","Glass right direction"},{"up","Glass up direction"},{"width","Glass width"},{"height","Glass height"}]}>
                       {label}
                       <input data-wall={key} autocomplete="off" spellcheck="false" maxlength="96" style="display:block;width:100%" />
+                    </label>
+                  </div>
+                  <label>Manual mobile trial
+                    <select data-wall="mobile">
+                      <option value="">Decline</option>
+                      <option value="regard">Regard</option>
+                      <option value="catch">Check CATCHING COB</option>
+                    </select>
+                  </label>
+                  <p>Choose a centered ray above. Use the same room units. Enter independent phone and Net poses, the optical center and a viewing point. No camera access. Re-elect after movement.</p>
+                  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem">
+                    <label :for={{key,label} <- [{"viewer","Viewing point"},{"optical","Optical center"},{"phone","Phone center"},{"phoneX","Phone right"},{"phoneY","Phone up"},{"phoneW","Phone width"},{"phoneH","Phone height"},{"net","Net center"},{"netX","Net right"},{"netY","Net up"},{"netW","Net width"},{"netH","Net height"}]}>
+                      {label}<input data-wall={key} autocomplete="off" maxlength="96" style="display:block;width:100%" />
                     </label>
                   </div>
                 </section>

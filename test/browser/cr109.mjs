@@ -167,6 +167,34 @@ try {
         assert.match(await output.textContent(),actor===a?/coplanar and enclosed/:/different plane/)
         assert.match(await output.textContent(), actor===a?/on Glass · signed distance -2.00000/:
           /outside Glass · signed distance -0.50000/)
+        assert.equal(seat.wall.cards.length,10)
+        assert.equal(seat.wall.facet_assignment,null)
+        assert.equal(new Set(seat.wall.cards.flatMap(card=>Object.values(card.charts))).size,20)
+        assert.equal(seat.wall.tamping.tamp.length,4)
+        await field("aim").selectOption("polar")
+        await field("mobile").selectOption("regard")
+        const pose = actor===a ?
+          {viewer:"0 1.6 0",optical:"0 1.6 .51",phone:"0 1.6 .5",net:"0 1.6 1"} :
+          {viewer:"1 1.415 2",optical:"1.21 1.415 2",phone:"1.2 1.415 2",net:"1.4 1.415 2"}
+        for (const [k,val] of Object.entries({...pose,phoneX:values.right,phoneY:"0 1 0",
+          netX:values.right,netY:"0 1 0",phoneW:".2",phoneH:".3",netW:"1",netH:"1",
+          angle:"-360",elevation:"0",depth:"0"})) await field(k).fill(val)
+        await result(/positive depth/)
+        await field("depth").fill("1")
+        await result(/Centered ray/)
+        await field("aim").selectOption("address")
+        await result(/Observationary Net · interior/)
+        assert.match(await output.textContent(),/Phone · behind/)
+        assert.match(await output.textContent(),/Viewing point through phone · interior/)
+        await press("side")
+        assert.match(await output.textContent(),/B target/)
+        await press("side")
+        await field("mobile").selectOption("catch")
+        await result(/Refused · elect an acquired local COB pin/)
+        await field("aim").selectOption("pin")
+        await result(seat.wall.cob ? /Local COB/ : /No acquired COB pin/)
+        await field("mobile").selectOption("")
+        await field("aim").selectOption("")
         await field("u").fill("0")
         await field("v").fill("4")
         await result(/Reliable Wall boundary/)
@@ -184,6 +212,7 @@ try {
         await field("width").fill("0")
         await result(/positive Glass dimensions/)
         await press("wall-clear")
+        assert.equal(await field("optical").inputValue(),"")
         assert.equal(await field("chair").inputValue(),"")
         assert.equal(await output.textContent(),"")
         assert.deepEqual((await read()).seat,seat)

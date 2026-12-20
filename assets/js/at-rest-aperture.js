@@ -2731,6 +2731,7 @@ class Aperture {
       architecture.seatRefusal = reply.refusal ?? null
       if (reply.source) {
         architecture.seatPrior ??= view
+        this.clearWall()
         architecture.seatReading = reply.source
         architecture.referenceSlot = reply.slot
         for (const name of fields) field(name).value = reply.inputs?.[name] ?? ""

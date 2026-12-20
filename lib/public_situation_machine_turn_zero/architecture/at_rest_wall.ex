@@ -3,6 +3,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestOnOn,
+    AtRestStorybooking,
+    SameMaterialSource,
+    EncompassingCards,
+    SituatedCamera,
     CardRelationings,
     Computatorium,
     EmbodiedRegarding,
@@ -13,6 +17,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+
+  # Invoked only after the signed owner and finite Pocketing election.
+  def bind(wall, cards, sources, holding) do
+    tamp = SituatedCamera.tamping_reference(cards, sources, holding)
+
+    acquired =
+      with %{turn: %{"ship" => ^holding}, binding: %{turn: turn}} <-
+             SameMaterialSource.read(cards),
+           %{turn: ^turn, phase: %{}} = cob <- AtRestStorybooking.cob(cards, "A") do
+        Map.take(cob, [:turn, :opening, :phase, :pin, :head, :tail, :reference, :yt_toward_yt])
+      else
+        _ -> nil
+      end
+
+    Map.merge(wall, %{
+      cob: acquired,
+      tamping: Map.new(tamp.frames, fn {name, frame} -> {name, Enum.take(frame.boundary, 4)} end),
+      pointing: tamp.pointingable,
+      bar: AtRestOnOn.instrument(sources).bar.endpoints,
+      cards: EncompassingCards.index(),
+      facet_assignment: nil
+    })
+  end
 
   def read(sources, reference, approach) do
     instrument = AtRestOnOn.instrument(sources)
@@ -56,6 +83,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
     %{
       axes: Computatorium.axes(),
+      screen: reliable["monitor"]["center"],
+      screen_source: "ProjectioningManifold.reliable/0#/monitor",
+      face_sources: Map.new(widths.faces, fn {key, face} -> {key, face.source} end),
       extent: Computatorium.measures().contiguous_square,
       faces: Map.new(widths.faces, fn {key, face} -> {key, face.corners} end),
       crossing: instrument.crossing,

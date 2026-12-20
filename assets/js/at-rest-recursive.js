@@ -164,6 +164,15 @@ export class RecursiveRegarding {
           stroke([a,c],color.six,comparison),stroke([b,d],color.six,comparison),
           stroke([trial.from,trial.target],color.active),marker(trial.target,color.active,.075),
           stroke(seat.wall.seam,color.outer),stroke(seat.wall.faces.monitor_near,color.outer,outlined))
+        if (trial.ray) {
+          const {center,target} = trial.ray
+          this.group.add(stroke([center,target],color.six),marker(center,color.outer,.045),marker(target,color.six,.05))
+          if (trial.mobile) {
+            const {screen,net,camera,eye} = trial.mobile
+            this.group.add(stroke(screen,color.active,outlined),stroke(net,color.outer,outlined),
+              stroke([camera,target],color.active,comparison),stroke([eye,target],color.outer,comparison))
+          }
+        }
         if (trial.upper) this.group.add(stroke(trial.upper,color.four,outlined))
         if (trial.room) this.group.add(stroke(trial.room.edges,color.six,outlined))
       }
