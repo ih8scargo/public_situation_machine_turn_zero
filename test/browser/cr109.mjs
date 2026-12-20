@@ -121,7 +121,7 @@ try {
       const atlas = async () => (await read()).atlas
       await press("atlas-focus","house")
       assert.equal((await atlas()).focus,"house")
-      for (const aspect of ["plan","front","oblique"]) {
+      for (const aspect of ["plan","front","transverse","oblique"]) {
         await press("atlas-view",aspect)
         assert.equal((await atlas()).aspect,aspect)
       }
@@ -150,6 +150,23 @@ try {
         assert.equal((await atlas()).index,atStart.count-1)
         await press("atlas-step","1")
         assert.deepEqual(await atlas(),atStart)
+      }
+      await press("atlas-focus","fold")
+      assert.match((await atlas()).note,/6.456073441/)
+      for(const [mode,count] of [["reach",5],["half",4],["wall",25],["table",6]]) {
+        await press("atlas-motion",mode)
+        const start=await atlas()
+        assert.equal(start.motion,mode)
+        assert.equal(start.count,count)
+        await press("atlas-step","1")
+        await press("atlas-target")
+        assert.equal((await atlas()).zoomTarget,true)
+        await press("atlas-target")
+        await press("side")
+        assert.notEqual((await atlas()).chart,start.chart)
+        await press("side")
+        await press("atlas-step","-1")
+        assert.deepEqual(await atlas(),start)
       }
       await press("atlas-focus","doors")
       await press("atlas-step","-1")

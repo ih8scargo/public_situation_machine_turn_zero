@@ -1877,15 +1877,22 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery Wedgings"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
+                <button :for={{key,label} <- [{"house","Whole assembly"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery Wedgings"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
                         type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
                 <strong id="at-rest-atlas-title"></strong>
+                <div id="at-rest-atlas-motions" hidden>
+                  <div class="at-rest-theatre-controls">
+                    <button :for={{key,label} <- [{"reach","SIX & excursion"},{"wall","Flapping Wall"},{"half","Fold & Return"},{"table","ONE Table"}]}
+                            type="button" data-architecture="atlas-motion" data-value={key} aria-pressed="false">{label}</button>
+                    <button type="button" data-architecture="atlas-target">Frame target</button>
+                  </div>
+                </div>
                 <div class="at-rest-theatre-controls">
                   <button type="button" data-architecture="atlas-step" data-value="-1">Previous</button>
                   <button type="button" data-architecture="atlas-step" data-value="1">Next · Regard</button>
-                  <button :for={{key,label} <- [{"oblique","Oblique"},{"plan","Plan"},{"front","Elevation"}]}
+                  <button :for={{key,label} <- [{"oblique","Oblique"},{"plan","Plan"},{"front","Elevation"},{"transverse","Transverse"}]}
                           type="button" data-architecture="atlas-view" data-value={key} aria-pressed="false">{label}</button>
                   <button type="button" data-architecture="atlas-return">Return to prior view</button>
                 </div>

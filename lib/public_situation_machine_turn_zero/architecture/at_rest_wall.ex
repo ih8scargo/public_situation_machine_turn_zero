@@ -91,6 +91,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
         legs: circuit.legs,
         halves: circuit.diagonals
       },
+      excursion: excursion(s, w, squares),
       outward: measure.(s, w),
       returning: measure.(w, s),
       triangle: [p, d, c],
@@ -141,6 +142,95 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
         seam: wall.seam
       }
     end
+  end
+
+  @xt_file Path.expand(
+             "../../../docs/architecture/geometry/diagrams/co-building-v7-witness.json",
+             __DIR__
+           )
+  @external_resource @xt_file
+  @xt_parts @xt_file
+            |> File.read!()
+            |> Jason.decode!()
+            |> Map.fetch!("parts")
+            |> Enum.filter(&(&1["id"] in ~w(cb:wedge-A cb:wedge-B)))
+            |> Enum.map(&Map.take(&1, ~w(id office points pivot)))
+
+  # Historical polygons, the folded HALF course and the moving Wall each
+  # keep their own datum. The placed field corner is never transformed again.
+  defp excursion(s, w, squares) do
+    alias PublicSituationMachineTurnZero.Architecture.TransverseRegarding
+    q = Enum.find(squares, &(&1.id == "field-side"))
+    corner = Enum.at(q.placed, 2)
+    inscriptions = Map.new(Computatorium.registration().inscriptions, &{&1.id, &1.points})
+    [seat, knee] = inscriptions["half-here"]
+    [^knee, finish] = inscriptions["half-across"]
+
+    leg = fn name, from, to ->
+      v = sub(to, from)
+
+      %{
+        name: name,
+        from: from,
+        to: to,
+        length: norm(v),
+        a: v,
+        b: sub(CardRelationings.point(to, "B"), CardRelationings.point(from, "B")),
+        tip: add(from, scale(unit(v), 6))
+      }
+    end
+
+    wall = FurnishingSurface.geometry(0)
+    [p, q1, r, t] = wall.lower
+    limit = TransverseRegarding.limit()
+
+    travel =
+      Enum.map(1..limit, &{&1, &1}) ++
+        Enum.map((limit - 1)..-limit, &{&1, &1}) ++ Enum.map((-limit + 1)..0, &{&1, &1})
+
+    stations = [{0, 0}] ++ travel ++ [{-1, 0}, {-1, 1}, {0, 1}, {0, 0}]
+
+    poses =
+      for {l, h} <- stations do
+        left = TransverseRegarding.move_section(wall, %{bar_scan: l}, [p, t])
+        right = TransverseRegarding.move_section(wall, %{bar_scan: h}, [q1, r])
+        [u, v] = left.points
+        [x, y] = right.points
+        [i, j] = left.inverse
+        [k, m] = right.inverse
+
+        %{
+          stations: [l, h],
+          degrees: [left.fold, right.fold],
+          corners: [u, x, y, v],
+          inverse: [i, k, m, j]
+        }
+      end
+
+    %{
+      direct: leg.("S → corner", s, corner),
+      placed: q.placed,
+      original: q.original,
+      legs: [
+        leg.("S → W", s, w),
+        leg.("W → corner", w, corner),
+        leg.("corner → W", corner, w),
+        leg.("W → S", w, s)
+      ],
+      halves: [
+        leg.("HALF here", seat, knee),
+        leg.("HALF across", knee, finish),
+        leg.("HALF back", finish, knee),
+        leg.("HALF home", knee, seat)
+      ],
+      post: inscriptions["six"],
+      xt: @xt_parts,
+      wall: poses,
+      seam: wall.seam,
+      bar: wall.bar,
+      upper: wall.upper,
+      installed: nil
+    }
   end
 
   defp degrees(y, x), do: :math.atan2(y, x) * 180 / :math.pi()

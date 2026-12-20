@@ -54,9 +54,17 @@ export class RecursiveRegarding {
 
   control(action, value) {
     if (action === "atlas-focus") {
+      this.motion="reach"
+      this.zoomTarget=false
       this.focus=value
       this.stage=0
     }
+    if (action==="atlas-motion" && this.focus==="fold") {
+      this.motion=value
+      this.stage=0
+      this.zoomTarget=false
+    }
+    if (action==="atlas-target" && this.focus==="fold") this.zoomTarget=!this.zoomTarget
     if (action === "atlas-view") this.aspect = value
     if (action === "atlas-step") {
       const count=this.atlasRead().count
@@ -149,6 +157,25 @@ export class RecursiveRegarding {
 
   // Draw into the existing Three scene. Native A is the common render space.
   // The opposite chart only changes the signed readback and Card traversal.
+  foldRead() {
+    const {seating:{excursion:e},sweep} = this.source.atlas
+    const i=this.stage, chart=this.side.toLowerCase()
+    const format=p=>"["+p.map(n=>n.toFixed(4)).join(", ")+"]"
+    const legs=[e.direct,...e.legs], motion=this.motion
+    const wall=e.wall[motion==="wall"?i:0], table=sweep.poses[motion==="table"?i:0]
+    const leg=motion==="half"?e.halves[i]:motion==="reach"?legs[i]:null
+    const count={reach:legs.length,wall:e.wall.length,half:e.halves.length,table:sweep.poses.length}[motion]
+    const title={reach:"Purchasing Surfacing · reach",wall:"Flapping Wall · Bar stations",
+      half:"Return through the Fold",table:"Table sweep · "+table.tilt+"°"}[motion]
+    const detail=leg ? leg.name+" · Δ "+format(leg[chart])+" · "+leg.length.toFixed(9)+
+      (motion==="half"?" · Computatorium HALF · separate from the far corner.":i===0?
+        " · address "+(leg.length/6).toFixed(9)+" · refused by "+(leg.length-6).toFixed(9)+".":" · separately appointed SIX.") :
+      motion==="wall"?"L/R "+wall.stations.join(" / ")+" · "+wall.degrees.join("° / ")+"° · TransverseRegarding · working seam Y 1.10. Edge preview only.":
+      "Table Δ "+format(table[chart])+" · below y=0 at Seat ONE when raised. Independent pivot."
+    return {title:title+" · "+(i+1)+"/"+count,detail,count,wall,table,leg,
+      target:leg?.to??(motion==="wall"?wall.corners[2]:table.sample)}
+  }
+
   atlasRead() {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
@@ -165,10 +192,13 @@ export class RecursiveRegarding {
     const section=sw.sections[idx%sw.sections.length], end=idx<sw.sections.length?0:sw.poses.length-1
     const receiver=seat.receivers[idx%seat.receivers.length]
     const standing=end===0?"finished Table":"Seat ONE"
-    const special={sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
+    const fold=this.focus==="fold"?this.foldRead():null
+    const special={fold:fold?.count,sweep:sw.poses.length,gallery:sw.wedges.length,macaroni:2*sw.sections.length,
       rodding:seat.receivers.length,seated:2,squares:4,scissors:a.scissors.length,pointer:r.point_course.length}
     const net=this.seatReading?.wall?.cob?.net
     const joints = {
+      fold:[fold?.title,["seat","regarding-eye","projectioning-cross","working-seam","seat-axle","table","tunneling-reference"],
+        fold?.detail+" Coral gap from S stays open. Aqua field-side[2] and dashed sourceBoundary · cb:wedge-A/B are historical XT polygons. View A Wall and View B Purchase remain distinct. No fitted FIVE receiver or clear sight inferred."],
       piece:["Constitutioning Human Machine Piece",["seat","seat-axle","seated-human","regarding-eye","ninth-perch"],
         sw.piece.id+" · lawful-relationings.json#/piece · lower and upper paths at Seat ONE. Regard from NINTH. Seated TWO is a reference. Human, ordinary chair and Camera remain independent."],
       sweep:["ONE Table · "+(idx<sw.poses.length/2?"original":"at Seat ONE")+" · "+pose.tilt+"°",["table","seat","working-seam","groundward-cylinder"],
@@ -213,7 +243,7 @@ export class RecursiveRegarding {
       return {id,source:ref.source,point:ref[this.side.toLowerCase()]}
     })
     const index = this.focus==="doors"?this.door:this.focus==="cards"?this.card:special[this.focus]?this.stage:null
-    return {title,bindings,note,count:special[this.focus],index,focus:this.focus,aspect:this.aspect,chart:this.side,
+    return {motion:fold?this.motion:null,zoomTarget:!!fold && this.zoomTarget,title,bindings,note,count:special[this.focus],index,focus:this.focus,aspect:this.aspect,chart:this.side,
       face:this.focus==="cards"?face.id:null,door:this.focus==="doors"?d.id:null,
       receiver:seat.pocket,turn:chronology.at(-1)?.turn??null}
   }
@@ -235,7 +265,35 @@ export class RecursiveRegarding {
     }
     const r=a.seating
     const sw=a.sweep
-    if(all || this.focus==="piece" || this.focus==="seated" || this.focus==="sweep") {
+    if(this.focus==="fold") {
+      const e=r.excursion, {leg,wall,table,target}=this.foldRead()
+      panel(e.placed,color.six)
+      line(e.original,color.outer,{closed:true,dashed:true})
+      line([r.eye,e.direct.tip],color.four)
+      line([e.direct.tip,e.direct.to],color.blocked,comparison)
+      mark(e.direct.tip,color.blocked)
+      mark(e.direct.to)
+      line([r.eye,r.issuing,e.direct.to],color.six,comparison)
+      for(const p of [r.eye,r.issuing,r.binding.ground]) mark(p,color.six)
+      line(e.upper,color.outer,outlined)
+      line(e.wall[0].corners,color.outer,{closed:true,dashed:true})
+      line(wall.corners,color.four,outlined)
+      line(e.seam,color.blocked)
+      line(e.bar)
+      for(const part of e.xt) line(part.points,color.six,outlined)
+      line(e.post,color.outer)
+      line(e.halves.slice(0,2).flatMap(h=>[h.from,h.to]),color.active)
+      line(table.rims[0],color.six)
+      line([table.center,r.binding.ground,a.seat],color.outer,comparison)
+      if(leg) {
+        if(this.motion==="reach" && leg!==e.direct) line([leg.from,leg.tip],color.outer,comparison)
+        const path=leg===e.direct?[leg.from,leg.tip]:[leg.from,leg.to]
+        const dir=vector(path[1]).sub(vector(path[0]))
+        group.add(new THREE.ArrowHelper(dir.clone().normalize(),vector(path[0]),dir.length,color.active,.16,.09))
+      }
+      mark(target)
+    }
+    if(all || this.focus==="fold" || this.focus==="piece" || this.focus==="seated" || this.focus==="sweep") {
       for(const path of [...sw.stock.seat,...sw.stock.axle]) line(path,color.six)
       for(const path of [...sw.piece.lower,...sw.piece.upper]) line(path)
       line([r.eye,r.issuing],color.four,comparison)
@@ -263,7 +321,7 @@ export class RecursiveRegarding {
         for(const path of [...sw.stock.axle,...sw.stock.landinging]) line(path,color.six)
       }
     }
-    if(all || this.focus==="macaroni" || this.focus==="sweep") {
+    if(all || this.focus==="fold" || this.focus==="macaroni" || this.focus==="sweep") {
       line(sw.tube,color.six)
       for(const frame of sw.sections) line(frame.section,color.outer)
       for(let i=0;i<4;i++) line(sw.sections.map(frame=>frame.section[i]),color.outer,comparison)
@@ -407,10 +465,11 @@ export class RecursiveRegarding {
   view() {
     if (this.section==="diorama" && this.focus) {
       const sphere = this.atlasBounds.getBoundingSphere(new THREE.Sphere())
-      const pivot = sphere.center
+      const zoom=this.focus==="fold" && this.zoomTarget
+      const pivot = zoom?vector(this.foldRead().target):sphere.center
       const sign = this.side==="A"?1:-1
-      const axis = {oblique:[.82*sign,.65,sign],front:[0,0,sign],plan:[0,1,.001*sign]}[this.aspect]
-      const eye = pivot.clone().addScaledVector(vector(axis).normalize(),Math.max(3,sphere.radius*2.92))
+      const axis = {oblique:[.82*sign,.65,sign],front:[0,0,sign],transverse:[sign,0,0],plan:[0,1,.001*sign]}[this.aspect]
+      const eye = pivot.clone().addScaledVector(vector(axis).normalize(),zoom?3:Math.max(3,sphere.radius*2.92))
       return [eye.toArray(),pivot.toArray()]
     }
     if (this.section === "on-on") return this.side === "A" ? [[7,4.8,4], [3,2,-1.05]] : [[-1,4.8,4],[3,2,-1.05]]

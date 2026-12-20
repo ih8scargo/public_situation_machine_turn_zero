@@ -46,6 +46,37 @@ defmodule PublicSituationMachineTurnZero.MobileNearTest do
     end
   end
 
+  test "straight refusal, sequential appointments, historical polygons and reversible paired edges" do
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    r = AtRestRecursive.atlas(sources).seating
+    f = r.excursion
+    assert f.direct.from == r.eye
+    assert f.direct.to == Enum.at(f.placed, 2)
+    assert_in_delta f.direct.length, 6.456073441, 1.0e-9
+    assert_in_delta f.direct.length / 6, 1.076012240, 1.0e-9
+    assert Enum.map(f.xt, & &1["id"]) == ["cb:wedge-A", "cb:wedge-B"]
+    assert hd(f.legs).to == r.issuing
+    assert Enum.all?(f.legs, &(&1.length < 6))
+    assert Enum.all?(f.halves, &(&1.length == 0.5))
+
+    for course <- [f.legs, f.halves] do
+      for {leg, back} <- Enum.zip(course, Enum.reverse(course)) do
+        assert leg.from == back.to and leg.to == back.from
+        assert_in_delta norm(leg.b), leg.length, 1.0e-9
+        assert_in_delta norm(sub(leg.tip, leg.from)), 6, 1.0e-9
+      end
+    end
+
+    assert hd(f.wall) == List.last(f.wall)
+    assert length(Enum.uniq_by(f.wall, & &1.stations)) == 14
+
+    for step <- f.wall,
+        {p, q} <- Enum.zip(step.inverse, hd(f.wall).corners),
+        do: assert(norm(sub(p, q)) < 1.0e-9)
+
+    assert is_nil(f.installed)
+  end
+
   test "Diorama binds the scene, all eight Bearing witnesses and every signed Card face" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     atlas = AtRestRecursive.atlas(sources)

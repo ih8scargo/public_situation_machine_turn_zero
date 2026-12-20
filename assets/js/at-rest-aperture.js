@@ -3133,6 +3133,11 @@ class Aperture {
           const el=this.element("atlas-"+name)
           if(el.textContent!==value) el.textContent=value
         }
+        const motions=this.element("atlas-motions")
+        motions.hidden=!atlas.motion
+        for (const b of motions.querySelectorAll('[data-architecture="atlas-motion"]'))
+          b.setAttribute("aria-pressed",String(b.dataset.value===atlas.motion))
+        motions.querySelector('[data-architecture="atlas-target"]').textContent=atlas.zoomTarget?"Frame assembly":"Frame target"
         set("title",atlas.title+" · Chart "+atlas.chart)
         set("note",atlas.note)
         set("sources",atlas.bindings.map(b=>b.id+" ["+b.point.map(n=>n.toFixed(3)).join(", ")+"] · "+b.source).join("\n"))
