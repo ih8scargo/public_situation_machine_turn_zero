@@ -808,3 +808,5 @@ The canonical morphology and visible labels carry forward. The paired signed rea
 [XXV · Drafting, Bobbining and TWO-finger comparisons](bill-xxii-janusite-atlas/drafting-xxv.md)
 
 [XXV · Clasping at the receiving FOUR](bill-xxii-janusite-atlas/clasp-xxv.md)
+
+[XXV · Independent B Screen pivot and finite attachment replay](bill-xxii-janusite-atlas/pivot-xxv.md)
