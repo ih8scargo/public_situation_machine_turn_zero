@@ -838,3 +838,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [Receiving Return · Hip PITTONINGs and Bellows tripod](gobbs-groundward-standing/hip-tripod.md#receiving-return)
 - Gobbs · [Interim Engineering Return · Sacral references, lean and TWO-to-FOUR](gobbs-groundward-standing/hip-tripod.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-hip-tripod/entry.json)
 - Gobbs · [Receiving Return · Observationing Harbor, elbows and Slate](gobbs-groundward-standing/harbor-elbows.md#receiving-return)
+- Gobbs · [Interim Engineering Return · First touch, Harbor and bilateral controls](gobbs-groundward-standing/harbor-elbows.md#interim-engineering-return) · [Entry](../../architecture/constitutional-invariants/rounds/gobbs-harbor-elbows/entry.json)
