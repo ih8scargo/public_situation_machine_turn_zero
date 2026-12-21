@@ -662,3 +662,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-142 Receiving Return](earline-head-cr142-receiving.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-142 B-first Source Return](earline-tail-cr142-macaroni.md#b-first-source-return) · Bellows/Monitor finite interference, Door and Tamping bounds, Wall/PITON and glove provenance.
 - [EARLINE FROM HERE · Head A · XXXVI · CR-142 Independent Sounding Return](earline-head-cr142-sounding.md)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-143 Receiving Return](earline-tail-cr143-projectioning.md#receiving-return)
