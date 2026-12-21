@@ -1359,3 +1359,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-155 Reciprocal Regarding Return
 
 - [Signed XXV Return](bill-xxii-janusite-atlas/registration-cr155-xxv.md) · [Eight replayable SVG views and source ledger](bill-xxii-janusite-atlas/registration-cr155-xxv.md#reciprocal-authority-readback) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr155-reciprocal-registration/return.json). Gobbs `fe65816a` / `f5f4847e`. Reproduced the exact A/B export and signed source reverse, private Hailing source review, finite Ribbon and FOUR/FIFTH adverse controls. Supported contact, scoped Human release and TURN held.
+
+## Bill Green XXVI · CR-156 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr156-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr156-receiving/return.json). ZEROETH receipt at continuing Bill locality. Warranted executable fe65816a, seal f5f4847e. FOUR, PANE, Square Axle and helical Bobbining source inquiry received.
