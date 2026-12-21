@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-154 · N│E Crossing and OAG azimuth",
+  "authority": {
+    "commit": "1782ba199180b277d5523bf4a90ac797ee473cd5",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-cr154-ne-crossing-pivoting-bar-azimuth-2026-12-21.md",
+    "section": "Gobbs — Constructioning and Bobbining",
+    "sha256": "f30f78e010092a72234a491d50f4dadd7073495e8b7133a6f8b9fdcb3535dd16"
+  },
+  "antecedent": "0f9fc5e8dc5794f81a89a0bc559dc405c7db316a",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the source Bar, directed XT/YT and unelected azimuth comparisons in the existing ordinary conjoint Diorama at exact settled Return.",
+      "plan": "carry"
+    }
+  ]
+}
