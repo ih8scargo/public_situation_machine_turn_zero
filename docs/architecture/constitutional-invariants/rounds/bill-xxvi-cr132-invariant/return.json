@@ -1,0 +1,250 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr132-invariant/entry.json",
+    "commit": "5d496f96c4f1a9415057adfd7c6bec07277576fb"
+  },
+  "candidate": "736b5cf0034de8daadf5a22d88c58935799bb6a4",
+  "executable": {
+    "commit": "0bae2f27e7c36bfa28bf8a93078ba5128947d714",
+    "profile": "Signed source geometry and exact IA-03 source succession readback against Gobbs acc4916a"
+  },
+  "register": {
+    "commit": "736b5cf0034de8daadf5a22d88c58935799bb6a4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr132-invariant/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/invariant-cr132-xxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "held",
+      "account": "Retain ordered XT references and carry the signed finite root while second XT stock assignment is held."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Retain the fixed sacral purchase and both finite Seat refusals."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Carry prepared geometry and actual RE-STEPPING as distinct phases."
+    },
+    "CI-072": {
+      "standing": "held",
+      "account": "The authenticated second N retains the shaft and finite MISS. Load remains held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Retain the original TURN, predecessor and exact elected occurrence."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "Read exact protected source succession and both inherited IA-03 failures. Candidate independent qualification remains held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Reconstruct the signed reciprocal chart inverse while retaining independent receiving."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Retain the native conditional closure and the detached relief refusal."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Recover the exact contemporary scope, historical wording and paired UP BY / OUT BY readback."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Apply the nonorthogonal OAG metric and recover the native vector by its signed inverse."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Keep prepared motions distinct from the actual binding that enables load."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Keep ONE motor Directioning and the ordered RE-STEPPING condition."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Carry reciprocal chart geometry with the same occurrence and separately held owner receipt."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Carry CR-131 SIX and the inherited CR-130 holds, including supported passage, WIDTH and PINNING, paired .01 mounting, A04 arrival, load, IA-03, full precommit and postflight, and Human acceptance.",
+    "Preserve independent receiver custody, one COB, one motor Directioning, and the exact elected occurrence.",
+    "Preserve IA-01, the bounded IA-02 exception, IA-03 independent qualification and all CR-132 SEVEN holds."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recomputed OAG coupling, native inverse and Bar bounds. Reproduced both IA-03 source/decision failures, historical positive control, four IA-01 inputs and exact mixed, omitted and altered-source refusals.",
+      "evidence": {
+        "commit": "736b5cf0034de8daadf5a22d88c58935799bb6a4",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/invariant-cr132-xxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The current ordinary browser route and mounted support were not exercised in this Bill numerical/source witness."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Public readback follows the committed Return."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "XXV peer review, Gobbs candidate execution and Earline loaded Sounding remain independent."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed preflight passed with 137 dependencies.",
+      "evidence": {
+        "commit": "5d496f96c4f1a9415057adfd7c6bec07277576fb",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr132-invariant/entry.json"
+      }
+    }
+  }
+}
