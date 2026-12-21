@@ -1287,3 +1287,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-150 Standing-Down Handoff
 
 [Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr150.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-standing-down/return.json). Latest Bill, Gobbs and Earline checkpoints, exact trial refusal, unsettled mounted evidence and continuing holds. Writing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW.
+
+## Bill Green XXV · CR-150 Standing-Down Handoff
+
+[Successor handoff · Closure TOWARD HERE](bill-xxii-janusite-atlas/standing-down-xxv-cr150.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr150-standing-down/return.json). Exact XXV checkpoint, reciprocal evidence, later cross-Office readback and open U13 placement carried. Outgoing XXV writing custody ends on verified publication. Human appointment remains pending. AT REST YELLOW.
