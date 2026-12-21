@@ -1,0 +1,372 @@
+{
+  "entry": {
+    "commit": "cfbd5d4ce35ffd5a81f90983944e4906cdc02d73",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr146-audit/entry.json"
+  },
+  "candidate": "1fec9926bbbbcab523f6db96ff659c5e994bfbfb",
+  "executable": {
+    "commit": "881e7d9871863f66054798ab7c5fccaa981b6624",
+    "profile": "Read-only Bill review source, signed source comparisons and focused native replay at the published Gobbs NINTH TERM executable 80571e14 and inherited source controls."
+  },
+  "register": {
+    "commit": "1fec9926bbbbcab523f6db96ff659c5e994bfbfb",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr146-audit/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.svg",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Carry the registered office The ZEROETH BEARINGING THROUGH the center of each Square and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE LAWFUL QUADRANGLING MENTING and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Carry the registered office The rigid SIX CUBICAL framing and its differentiated Groundward Standing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Carry the registered office The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Carry the registered office The differentiated 45° Bearing and its particular constitutional office and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Carry the registered office Sail Cloth and the continuing acquired Projectioning surface and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant Camera locality at the ceiling of the Snail House and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant Camera THREE UP FROM the Table and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Carry the registered office The Projectioning Crossing and its inherited TURN succession and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Carry the registered office The FOUR-extent constitutional span of the transverse SEAM and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Carry the registered office The originating Theatre Groundward Standing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Carry the registered office The particular HERE-to-THERE Pocketing Standing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Carry the registered office YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Carry the registered office THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Carry the registered office The Snail House and its inherited curvature and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Carry the registered office The native RE-Surfacing Table and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Carry the registered office The COB's UP ONE Standing FROM the Table reference and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Carry the registered office The continuing Globular and Square COB and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Carry the registered office The inherited articulated points of the COB and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Carry the registered office The COB's proximate WEDGING Presentationing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "Carry the registered office THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Carry the registered office THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Carry the registered office Local ZERO TO ONE XT TO XT and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Carry the registered office Qualified RE-STEP and consequential Standing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Carry the registered office RE-SOUNDING and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Carry the registered office The Groundward Folder File and GROUNDING EN-STANDING-MENTING and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "Carry the registered office Continuing authored material, identity, revision and provenance and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Carry the registered office Observationary Netting and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Carry the registered office Authorized returning and continuing Situationing and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "Carry the registered office External authority and constitutional permission and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant aperture and its shared projected picking and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Carry the registered office Reciprocal UP ONE THROUGHBY OUT ONE and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Carry the registered office SIXTH · appointed Landinging holds AT REST material FOR Resolutioning and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Carry the registered office SEVENTH absorbs the particular variance from the SIXTH AT REST geometry and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Carry the registered office Conjoint fixed Table and particular Snail House Camera offices and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Carry the registered office Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "Carry the registered office THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Carry the registered office One registered conjoint PRETEND and accountable Fold and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE PROJECTIONING LAW and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE ENABLING-MENTING LAW and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE LAW OF SUCCESSION THROUGH THE MOTOR and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE LAW OF RECIPROCAL PRESENTATIONING and its previously filed witnesses. CR-146 retains the corresponding published holds."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Verified the signed geometry and source matrix on pinned inputs and exercised matched and adverse controls.",
+      "evidence": {
+        "commit": "1fec9926bbbbcab523f6db96ff659c5e994bfbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "29 focused tests passed on 80571e14, including two ordinary authenticated synthetic owners. Numerical planes, reciprocal ray validity, adverse supported-joint checks and exact ordinary lineage passed their scoped replay. Mounted support and exact moved election are held.",
+      "evidence": {
+        "commit": "1fec9926bbbbcab523f6db96ff659c5e994bfbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Role issue sources read. This receipt or source audit carries no installed independent Sounding."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify public delivery after sealing."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Unchanged Invariants preflight passed against the inherited Register.",
+      "evidence": {
+        "commit": "1fec9926bbbbcab523f6db96ff659c5e994bfbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "RE-SOUNDING PENDING UN-BUTTONING. Preserve all CR-131 SIX dispositions, including IA-03, full postflight and precommit, and the distinction between staging, supported load and acquired Standing.",
+    "CR-146 retains actual fitted support, Valve→Collar, WIDTH, PINNING, second XT, TWELVE, Road-to-OAG arrival, supported LOAD and Human acceptance. ONE Flag XXVI and ONE Rod Head A."
+  ]
+}
