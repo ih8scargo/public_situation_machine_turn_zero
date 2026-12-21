@@ -926,3 +926,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-140 Receiving Return](gobbs-groundward-standing/pulling-from-five-xxxvi.md#receiving-return)
 - Gobbs · [CR-140 Interim Engineering Return · Pulling through ZERO and Purchasing FROM FIVE](gobbs-groundward-standing/pulling-from-five-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-141 Receiving Return](gobbs-groundward-standing/native-succession-xxxvi.md#receiving-return)
+- Gobbs · [CR-141 Interim Engineering Return · Native address and source-keyed succession](gobbs-groundward-standing/native-succession-xxxvi.md#interim-engineering-return)
