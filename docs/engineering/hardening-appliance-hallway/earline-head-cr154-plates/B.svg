@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="979.2pt" height="518.4pt" viewBox="0 0 979.2 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Earline Head A</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4
+L 979.2 518.4
+L 979.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 269.824 393.784615
+C 302.079225 393.784615 333.017702 380.969479 355.82559 358.16159
+C 378.633479 335.353702 391.448615 304.415225 391.448615 272.16
+C 391.448615 239.904775 378.633479 208.966298 355.82559 186.15841
+C 333.017702 163.350521 302.079225 150.535385 269.824 150.535385
+C 237.568775 150.535385 206.630298 163.350521 183.82241 186.15841
+C 161.014521 208.966298 148.199385 239.904775 148.199385 272.16
+C 148.199385 304.415225 161.014521 335.353702 183.82241 358.16159
+C 206.630298 380.969479 237.568775 393.784615 269.824 393.784615
+L 269.824 393.784615
+z
+" clip-path="url(#p1036f1da0d)" style="fill: none; stroke: #a8bac4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 271.826939 272.16
+Q 325.164741 272.16 376.713689 272.16
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 372.313689 269.96
+L 376.713689 272.16
+L 372.313689 274.36
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="377.182048" y="257.565046" transform="rotate(-0 377.182048 257.565046)">+X</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="363.90064" y="294.052431" transform="rotate(-0 363.90064 294.052431)">native 0° / preview 90°</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 269.824 270.157061
+Q 269.824 216.819259 269.824 165.270311
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 267.624 169.670311
+L 269.824 165.270311
+L 272.024 169.670311
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="269.824" y="143.773056" transform="rotate(-0 269.824 143.773056)">−Z</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="269.824" y="178.08336" transform="rotate(-0 269.824 178.08336)">native 270° / preview 0°</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 267.821061 272.16
+Q 214.483259 272.16 162.934311 272.16
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 167.334311 274.36
+L 162.934311 272.16
+L 167.334311 269.96
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="162.465952" y="257.565046" transform="rotate(-0 162.465952 257.565046)">−X</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="175.74736" y="294.052431" transform="rotate(-0 175.74736 294.052431)">native 180° / preview 270°</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 269.824 274.162939
+Q 269.824 327.500741 269.824 379.049689
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 272.024 374.649689
+L 269.824 379.049689
+L 267.624 374.649689
+" style="fill: none; stroke: #146c78; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="269.824" y="400.546944" transform="rotate(-0 269.824 400.546944)">+Z</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="269.824" y="366.23664" transform="rotate(-0 269.824 366.23664)">native 90° / preview 180°</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 357.94332 217.979981
+Q 334.886829 189.828115 298.479378 187.226675
+" style="fill: none; stroke: #a64d29; stroke-linecap: round"/>
+    <path d="M 301.941934 189.278676
+L 298.479378 187.226675
+L 302.198512 185.687831
+" style="fill: none; stroke: #a64d29; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a64d29" x="318.473846" y="228.375138" transform="rotate(-0 318.473846 228.375138)">Physical +Y rotation</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17344c" x="269.824" y="262.430031" transform="rotate(-0 269.824 262.430031)">Eye</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17344c" x="577.456" y="145.17894" transform="rotate(-0 577.456 145.17894)">Proper A → B transport</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 195.897645)">A +X → B +X  ·  A −Z → B −Y</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 209.33502)">A +Y → B −Z  ·  det Q = +1</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 222.772395)"/>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 236.20977)">Native plan: atan2(z,x)</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 249.647145)">Preview compass: atan2(dx,−dz)</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 263.08452)"/>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 276.521895)">+90° physical rotation about A +Y</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 289.95927)">from +X reaches −Z.</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 303.396645)"/>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 316.83402)">Reverse changes horizontal angle by 180°</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(577.456 330.271395)">when defined, and reverses elevation.</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17344c" x="68.544" y="31.104" transform="rotate(-0 68.544 31.104)">CR-154   /   B     Seated OAG angular conventions</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 11.8px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(68.544 69.100556)">The polar marks compare directions about the seated source. N=−Z and E=+X are candidates; UP has no horizontal</text>
+   <text style="font-size: 11.8px; font-family: 'DejaVu Sans'; fill: #17344c" transform="translate(68.544 82.313975)">azimuth.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42576a" x="68.544" y="479.52" transform="rotate(-0 68.544 479.52)">Bearingings.signed_angle/3 · ProjectioningManifold.reliable guide · BearingRegistrationStudy atan2(z,x)</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42576a" x="68.544" y="497.664" transform="rotate(-0 68.544 497.664)">EARLINE FROM HERE · Head A   |   d2e4bf4334f8ccfe37e24fb7ff2422c680fa65b4   |   Seal d2648068   |   EX-TENTS / degrees</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1036f1da0d">
+   <rect x="99.549538" y="114.048" width="340.548923" height="316.224"/>
+  </clipPath>
+ </defs>
+</svg>

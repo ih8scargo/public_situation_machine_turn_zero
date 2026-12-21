@@ -1,0 +1,2210 @@
+{
+  "executable": "d2e4bf4334f8ccfe37e24fb7ff2422c680fa65b4",
+  "seal": "d2648068f3155675586c791e994a4cff24d8177a",
+  "basis": {
+    "A": {
+      "guide": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "candidateN": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "UP": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "B": {
+      "guide": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "candidateN": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "UP": [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    },
+    "pointTransform": "(x+3,z+5.02,.4\u2212y)",
+    "vectorTransform": "(x,z,\u2212y)",
+    "determinant": 1,
+    "native": "atan2(z,x) wrapped in local A plane",
+    "preview": "atan2(x,\u2212z) wrapped in same transported basis",
+    "nativeSignedRotationPlusXToMinusZ": {
+      "A": 90.0,
+      "B": 90.0
+    }
+  },
+  "angleControls": {
+    "+X": {
+      "A": {
+        "localEastNorthUp": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "nativePlanAzimuth": 0.0,
+        "previewCompassAzimuth": 90.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 0.0
+      },
+      "B": {
+        "localEastNorthUp": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "nativePlanAzimuth": 0.0,
+        "previewCompassAzimuth": 90.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 0.0
+      }
+    },
+    "\u2212Z": {
+      "A": {
+        "localEastNorthUp": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "nativePlanAzimuth": 270.0,
+        "previewCompassAzimuth": 0.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 90.0
+      },
+      "B": {
+        "localEastNorthUp": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "nativePlanAzimuth": 270.0,
+        "previewCompassAzimuth": 0.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 90.0
+      }
+    },
+    "+Z": {
+      "A": {
+        "localEastNorthUp": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "nativePlanAzimuth": 90.0,
+        "previewCompassAzimuth": 180.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": -90.0
+      },
+      "B": {
+        "localEastNorthUp": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "nativePlanAzimuth": 90.0,
+        "previewCompassAzimuth": 180.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": -90.0
+      }
+    },
+    "\u2212X": {
+      "A": {
+        "localEastNorthUp": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "nativePlanAzimuth": 180.0,
+        "previewCompassAzimuth": 270.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 180.0
+      },
+      "B": {
+        "localEastNorthUp": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "horizontalProjection": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "nativePlanAzimuth": 180.0,
+        "previewCompassAzimuth": 270.0,
+        "elevation": 0.0,
+        "signedRightHandedYawFromBar": 180.0
+      }
+    },
+    "UP": {
+      "A": {
+        "localEastNorthUp": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "horizontalProjection": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nativePlanAzimuth": null,
+        "previewCompassAzimuth": null,
+        "elevation": 90.0,
+        "signedRightHandedYawFromBar": null
+      },
+      "B": {
+        "localEastNorthUp": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "horizontalProjection": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nativePlanAzimuth": null,
+        "previewCompassAzimuth": null,
+        "elevation": 90.0,
+        "signedRightHandedYawFromBar": null
+      }
+    }
+  },
+  "directions": [
+    {
+      "name": "ON-ON Bar",
+      "source": "Computatorium.reference/0 \u00b7 bar",
+      "A": {
+        "points": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "forward": [
+          2.4000000000000004,
+          0.0,
+          0.0
+        ],
+        "reverse": [
+          -2.4000000000000004,
+          -0.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 0.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            -2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -2.4000000000000004,
+            -0.0,
+            -0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 180.0
+        }
+      },
+      "B": {
+        "points": [
+          [
+            4.8,
+            4.02,
+            -0.6999999999999998
+          ],
+          [
+            7.2,
+            4.02,
+            -0.6999999999999998
+          ]
+        ],
+        "forward": [
+          2.4000000000000004,
+          0.0,
+          0.0
+        ],
+        "reverse": [
+          -2.4000000000000004,
+          -0.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 0.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            -2.4000000000000004,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -2.4000000000000004,
+            -0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 180.0
+        }
+      },
+      "extent": 2.4000000000000004,
+      "barSpatialSeparationDegrees": 0.0,
+      "maxChartInverse": 2.220446049250313e-16,
+      "physicalAttachment": null
+    },
+    {
+      "name": "ZEROETH guide",
+      "source": "Bearingings.zeroeth/1",
+      "A": {
+        "points": [
+          [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          [
+            4.0,
+            2.4,
+            -1.0
+          ]
+        ],
+        "forward": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "reverse": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 0.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -1.0,
+            -0.0,
+            -0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 180.0
+        }
+      },
+      "B": {
+        "points": [
+          [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          [
+            7.0,
+            4.02,
+            -2.0
+          ]
+        ],
+        "forward": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "reverse": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 0.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -1.0,
+            -0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 180.0
+        }
+      },
+      "extent": 1.0,
+      "barSpatialSeparationDegrees": 0.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "Historical U13 fixed Bearing",
+      "source": "u-bearing",
+      "A": {
+        "points": [
+          [
+            15.0,
+            3.0,
+            0.0
+          ],
+          [
+            15.0,
+            3.0,
+            2.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "reverse": [
+          -0.0,
+          -0.0,
+          -2.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "nativePlanAzimuth": 90.0,
+          "previewCompassAzimuth": 180.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": -90.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            2.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            -0.0,
+            -2.0
+          ],
+          "nativePlanAzimuth": 270.0,
+          "previewCompassAzimuth": 0.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 90.0
+        }
+      },
+      "B": {
+        "points": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            7.02,
+            -2.6
+          ]
+        ],
+        "forward": [
+          0.0,
+          2.0,
+          0.0
+        ],
+        "reverse": [
+          -0.0,
+          -2.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            2.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 90.0,
+          "previewCompassAzimuth": 180.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": -90.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            2.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            -2.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 270.0,
+          "previewCompassAzimuth": 0.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 90.0
+        }
+      },
+      "extent": 2.0,
+      "barSpatialSeparationDegrees": 90.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "Historical N18\u2192U13 comparison",
+      "source": "ProjectioningLawU13.read/2",
+      "A": {
+        "points": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -3.0,
+            3.0,
+            0.0
+          ]
+        ],
+        "forward": [
+          -3.0,
+          3.0,
+          0.0
+        ],
+        "reverse": [
+          3.0,
+          -3.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            -3.0,
+            0.0,
+            3.0
+          ],
+          "horizontalProjection": [
+            -3.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 45.0,
+          "signedRightHandedYawFromBar": 180.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "horizontalProjection": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": -45.0,
+          "signedRightHandedYawFromBar": 0.0
+        }
+      },
+      "B": {
+        "points": [
+          [
+            3.0,
+            5.02,
+            0.4
+          ],
+          [
+            0.0,
+            5.02,
+            -2.6
+          ]
+        ],
+        "forward": [
+          -3.0,
+          0.0,
+          -3.0
+        ],
+        "reverse": [
+          3.0,
+          -0.0,
+          3.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            -3.0,
+            0.0,
+            3.0
+          ],
+          "horizontalProjection": [
+            -3.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 180.0,
+          "previewCompassAzimuth": 270.0,
+          "elevation": 45.0,
+          "signedRightHandedYawFromBar": 180.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "horizontalProjection": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 0.0,
+          "previewCompassAzimuth": 90.0,
+          "elevation": -45.0,
+          "signedRightHandedYawFromBar": 0.0
+        }
+      },
+      "extent": 4.242640687119285,
+      "barSpatialSeparationDegrees": 135.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "XT TO XT",
+      "source": "source-world.json#/fixed/zero_one/0\u20131",
+      "A": {
+        "points": [
+          [
+            3.0,
+            0.0,
+            -2.0
+          ],
+          [
+            3.0,
+            0.0,
+            -3.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "reverse": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "nativePlanAzimuth": 270.0,
+          "previewCompassAzimuth": 0.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 90.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "nativePlanAzimuth": 90.0,
+          "previewCompassAzimuth": 180.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": -90.0
+        }
+      },
+      "B": {
+        "points": [
+          [
+            6.0,
+            3.0199999999999996,
+            0.4
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.4
+          ]
+        ],
+        "forward": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "reverse": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 270.0,
+          "previewCompassAzimuth": 0.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": 90.0
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "nativePlanAzimuth": 90.0,
+          "previewCompassAzimuth": 180.0,
+          "elevation": 0.0,
+          "signedRightHandedYawFromBar": -90.0
+        }
+      },
+      "extent": 1.0,
+      "barSpatialSeparationDegrees": 90.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "XT TOWARD YT",
+      "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt",
+      "A": {
+        "points": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.0,
+            8.4,
+            -3.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          6.0,
+          0.0
+        ],
+        "reverse": [
+          -0.0,
+          -6.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "B": {
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "reverse": [
+          -0.0,
+          -0.0,
+          6.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "extent": 6.0,
+      "barSpatialSeparationDegrees": 90.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "YT TOWARD YT \u00b7 COMMON ONWARD",
+      "source": "CollarRegistration.prospective/3 \u00b7 ytTowardYt",
+      "A": {
+        "points": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "forward": [
+          0.0,
+          6.0,
+          0.0
+        ],
+        "reverse": [
+          -0.0,
+          -6.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "B": {
+        "points": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.2299999999999995
+          ]
+        ],
+        "forward": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "reverse": [
+          -0.0,
+          -0.0,
+          6.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "extent": 6.0,
+      "barSpatialSeparationDegrees": 90.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    },
+    {
+      "name": "YT TO XT",
+      "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+      "A": {
+        "points": [
+          [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          -6.0,
+          0.0
+        ],
+        "reverse": [
+          -0.0,
+          6.0,
+          -0.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "B": {
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        ],
+        "forward": [
+          0.0,
+          0.0,
+          6.0
+        ],
+        "reverse": [
+          -0.0,
+          -0.0,
+          -6.0
+        ],
+        "angles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "horizontalProjection": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": -90.0,
+          "signedRightHandedYawFromBar": null
+        },
+        "reverseAngles": {
+          "localEastNorthUp": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "horizontalProjection": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "nativePlanAzimuth": null,
+          "previewCompassAzimuth": null,
+          "elevation": 90.0,
+          "signedRightHandedYawFromBar": null
+        }
+      },
+      "extent": 6.0,
+      "barSpatialSeparationDegrees": 90.0,
+      "maxChartInverse": 0.0,
+      "physicalAttachment": null
+    }
+  ],
+  "authored": [
+    {
+      "text": "THE PUBLIC SITUATION MACHINE",
+      "centering": [
+        "THEPUBLICSIT",
+        "U",
+        "ATIONMACHINE"
+      ],
+      "letters": 25,
+      "spaces": 3,
+      "linearOrdinal": 13,
+      "physicalNECrossing": null
+    },
+    {
+      "text": "THIS ONE MACHINE FOR EVERY ONE",
+      "centering": [
+        "THISONEMACHI",
+        "N",
+        "EFOREVERYONE"
+      ],
+      "letters": 25,
+      "spaces": 5,
+      "linearOrdinal": 13,
+      "physicalNECrossing": null
+    },
+    {
+      "text": "THIS ONE MACHINE FOUR EVERY ONE",
+      "centering": [
+        "THISONEMACHIN",
+        "",
+        "EFOUREVERYONE"
+      ],
+      "letters": 26,
+      "spaces": 5,
+      "linearOrdinal": null,
+      "physicalNECrossing": null
+    }
+  ],
+  "lexicalBoundary": {
+    "left": "N13",
+    "right": "E14",
+    "added": "U17 \u00b7 grapheme 20",
+    "physicalBinding": null
+  },
+  "bar": {
+    "source": "Computatorium.reference/0 \u00b7 bar",
+    "I11": [
+      0.4,
+      0.44
+    ],
+    "I16": [
+      0.6,
+      0.64
+    ],
+    "stationLimit": 5,
+    "sections": [
+      {
+        "fold": -45.0,
+        "inverse": [
+          [
+            1.0,
+            0.7239117953136978,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136978,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.370775503697917
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.370775503697917
+          ]
+        ],
+        "station": -5,
+        "points": [
+          [
+            -1.0,
+            -1.1488206771625917,
+            -2.716951637446675
+          ],
+          [
+            3.0,
+            -1.1488206771625917,
+            -2.716951637446675
+          ],
+          [
+            3.0,
+            2.730102243624363,
+            -1.7402444271765778
+          ],
+          [
+            -1.0,
+            2.730102243624363,
+            -1.7402444271765778
+          ]
+        ],
+        "grip": [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "inverseResidual": 2.220446049250313e-16
+      },
+      {
+        "fold": 0.0,
+        "inverse": [
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "station": 0,
+        "points": [
+          [
+            1.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "grip": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "fold": 45.0,
+        "inverse": [
+          [
+            1.0,
+            0.7239117953136978,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            0.7239117953136978,
+            -3.8042244963020826
+          ],
+          [
+            5.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1.0,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "station": 5,
+        "points": [
+          [
+            3.0,
+            2.8169516374466745,
+            -3.248820677162592
+          ],
+          [
+            7.0,
+            2.8169516374466745,
+            -3.248820677162592
+          ],
+          [
+            7.0,
+            1.840244427176578,
+            0.6301022436243628
+          ],
+          [
+            3.0,
+            1.840244427176578,
+            0.6301022436243628
+          ]
+        ],
+        "grip": [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "inverseResidual": 2.220446049250313e-16
+      }
+    ],
+    "mount": null,
+    "finiteGripMargins": [
+      {
+        "station": -5,
+        "offsetAlongBar": -2.0,
+        "margin": -0.8,
+        "withinFiniteBar": false
+      },
+      {
+        "station": -4,
+        "offsetAlongBar": -1.6,
+        "margin": -0.40000000000000013,
+        "withinFiniteBar": false
+      },
+      {
+        "station": -3,
+        "offsetAlongBar": -1.2000000000000002,
+        "margin": -2.220446049250313e-16,
+        "withinFiniteBar": true
+      },
+      {
+        "station": -2,
+        "offsetAlongBar": -0.8,
+        "margin": 0.3999999999999999,
+        "withinFiniteBar": true
+      },
+      {
+        "station": -1,
+        "offsetAlongBar": -0.4,
+        "margin": 0.7999999999999999,
+        "withinFiniteBar": true
+      },
+      {
+        "station": 0,
+        "offsetAlongBar": 0.0,
+        "margin": 1.2,
+        "withinFiniteBar": true
+      },
+      {
+        "station": 1,
+        "offsetAlongBar": 0.4,
+        "margin": 0.7999999999999999,
+        "withinFiniteBar": true
+      },
+      {
+        "station": 2,
+        "offsetAlongBar": 0.8,
+        "margin": 0.3999999999999999,
+        "withinFiniteBar": true
+      },
+      {
+        "station": 3,
+        "offsetAlongBar": 1.2000000000000002,
+        "margin": -2.220446049250313e-16,
+        "withinFiniteBar": true
+      },
+      {
+        "station": 4,
+        "offsetAlongBar": 1.6,
+        "margin": -0.40000000000000013,
+        "withinFiniteBar": false
+      },
+      {
+        "station": 5,
+        "offsetAlongBar": 2.0,
+        "margin": -0.8,
+        "withinFiniteBar": false
+      }
+    ],
+    "stationLaw": "4-EX-TENT prepared SEAM and scan limit 5 yield .40 per station; 2.4-EX-TENT Bar gives finite \u00b11.20."
+  },
+  "crossing": {
+    "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+    "orderedCornersA": [
+      [
+        1.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5.0,
+        0.7239117953136975,
+        -3.8042244963020826
+      ],
+      [
+        5.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ],
+      [
+        1.0,
+        2.7760882046863022,
+        -0.37077550369791723
+      ]
+    ],
+    "normalA": [
+      0.0,
+      -0.8583622481510416,
+      0.5130441023431512
+    ],
+    "normalB": [
+      0.0,
+      0.5130441023431512,
+      0.8583622481510416
+    ],
+    "signedDirectedProjections": {
+      "ON-ON Bar": 0.0,
+      "ZEROETH guide": 0.0,
+      "Historical U13 fixed Bearing": 0.5130441023431512,
+      "Historical N18\u2192U13 comparison": -0.6069537663821316,
+      "XT TO XT": -0.5130441023431512,
+      "XT TOWARD YT": -0.8583622481510416,
+      "YT TOWARD YT \u00b7 COMMON ONWARD": -0.8583622481510416,
+      "YT TO XT": 0.8583622481510416
+    },
+    "Eye": {
+      "origin": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "hit": {
+        "signed": 0.5130441023431512,
+        "parameter": 0.7117307692307696,
+        "point": [
+          3.0,
+          1.63,
+          -2.2882692307692305
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      }
+    },
+    "Light": {
+      "origin": [
+        3,
+        3.63,
+        -1
+      ],
+      "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/main-projection",
+      "direction": [
+        -0.32103687352042604,
+        -0.2691058017993423,
+        0.9080294011088863
+      ],
+      "hit": {
+        "signed": 0.6968493900160698,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      }
+    },
+    "mountedNEIncidence": null,
+    "clearance": null
+  },
+  "road": {
+    "aperture": {
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "id": "un-vanishing-aperture",
+      "status": "candidate_physical_registration",
+      "relation": "REGISTERED OPENING TOWARD REGARDING",
+      "frame": "exploration-six-v1",
+      "points": [
+        [
+          3.4,
+          3.0,
+          0
+        ],
+        [
+          3.392314112161292,
+          3.0780361288064513,
+          0
+        ],
+        [
+          3.369551813004515,
+          3.153073372946036,
+          0
+        ],
+        [
+          3.3325878449210182,
+          3.222228093207841,
+          0
+        ],
+        [
+          3.282842712474619,
+          3.282842712474619,
+          0
+        ],
+        [
+          3.222228093207841,
+          3.3325878449210182,
+          0
+        ],
+        [
+          3.153073372946036,
+          3.369551813004515,
+          0
+        ],
+        [
+          3.0780361288064513,
+          3.392314112161292,
+          0
+        ],
+        [
+          3.0,
+          3.4,
+          0
+        ],
+        [
+          2.9219638711935487,
+          3.392314112161292,
+          0
+        ],
+        [
+          2.846926627053964,
+          3.369551813004515,
+          0
+        ],
+        [
+          2.777771906792159,
+          3.3325878449210182,
+          0
+        ],
+        [
+          2.717157287525381,
+          3.282842712474619,
+          0
+        ],
+        [
+          2.6674121550789818,
+          3.222228093207841,
+          0
+        ],
+        [
+          2.630448186995485,
+          3.153073372946036,
+          0
+        ],
+        [
+          2.607685887838708,
+          3.0780361288064513,
+          0
+        ],
+        [
+          2.6,
+          3.0,
+          0
+        ],
+        [
+          2.607685887838708,
+          2.9219638711935487,
+          0
+        ],
+        [
+          2.630448186995485,
+          2.846926627053964,
+          0
+        ],
+        [
+          2.6674121550789818,
+          2.777771906792159,
+          0
+        ],
+        [
+          2.717157287525381,
+          2.717157287525381,
+          0
+        ],
+        [
+          2.777771906792159,
+          2.6674121550789818,
+          0
+        ],
+        [
+          2.8469266270539637,
+          2.630448186995485,
+          0
+        ],
+        [
+          2.9219638711935487,
+          2.607685887838708,
+          0
+        ],
+        [
+          3.0,
+          2.6,
+          0
+        ],
+        [
+          3.0780361288064513,
+          2.607685887838708,
+          0
+        ],
+        [
+          3.153073372946036,
+          2.630448186995485,
+          0
+        ],
+        [
+          3.222228093207841,
+          2.6674121550789818,
+          0
+        ],
+        [
+          3.282842712474619,
+          2.717157287525381,
+          0
+        ],
+        [
+          3.3325878449210182,
+          2.777771906792159,
+          0
+        ],
+        [
+          3.369551813004515,
+          2.8469266270539637,
+          0
+        ],
+        [
+          3.392314112161292,
+          2.9219638711935483,
+          0
+        ],
+        [
+          3.4,
+          3.0,
+          0
+        ]
+      ],
+      "center": [
+        3,
+        3,
+        0
+      ],
+      "radius": 0.4,
+      "correspondence": "Crossing THREE center reference; distinct from monitor and material aperture",
+      "physical_passage": "unproved"
+    },
+    "separatePriorAuthoredRoadToBarGap": 1.319541336,
+    "separatePriorRoadToGaugeGap": 0.756992307,
+    "actualEMergingMentingBinding": null,
+    "separateXXVIDefaultRoadComparison": {
+      "issue": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7924708750",
+      "nativePlan": 39.289406863,
+      "elevation": -27.172941147,
+      "neutralRoadToBarGap": 1.1763082
+    }
+  },
+  "seam": {
+    "monitor": 0.02,
+    "glass": 0.009,
+    "axialSpace": 0.015,
+    "ribbon": 0.04,
+    "fullEdge": 0.04,
+    "halfExtentAlternative": 0.08,
+    "fullEdgeToGlass": 0.005,
+    "halfExtentGlassOverlap": 0.009,
+    "mountedClearance": null,
+    "inheritedDetachedBearingStudy": [
+      {
+        "return": [
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "id": "face",
+        "label": "A \u00b7 45\u00b0 face elevation",
+        "run": 3.0,
+        "turn": 144.73561031724535,
+        "bearing": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ]
+        ],
+        "elevation": 45.0,
+        "azimuth": 0.0,
+        "blue_fits": false,
+        "end_match": false,
+        "exact_endpoint": "[3, 3, 0]",
+        "exact_length": "3\u221a2",
+        "face_hit": null,
+        "footprints": [
+          false,
+          false
+        ],
+        "gap": 3.0,
+        "newest_nearest": true,
+        "normal_dot": 0.8660254037844386,
+        "overlap": false,
+        "plane_hit": null,
+        "point_match": false,
+        "stock_volume": 0.06040827590288587,
+        "tangent_dot": -0.816496580927726,
+        "trial_aperture": [
+          "misses_plane",
+          "clear"
+        ],
+        "trial_combined_aperture": false,
+        "workshop_aperture": "outside_radius",
+        "yellow_fits": false
+      },
+      {
+        "return": [
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "id": "transverse",
+        "label": "B \u00b7 45\u00b0 transverse",
+        "run": 2.9999999999999996,
+        "turn": 114.09484255211072,
+        "bearing": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2.1213203435596424,
+            3,
+            2.1213203435596424
+          ]
+        ],
+        "elevation": 45.00000000000001,
+        "azimuth": 45.0,
+        "blue_fits": false,
+        "end_match": false,
+        "exact_endpoint": "[3/\u221a2, 3, 3/\u221a2]",
+        "exact_length": "3\u221a2",
+        "face_hit": null,
+        "footprints": [
+          false,
+          false
+        ],
+        "gap": 1.2426406871192854,
+        "newest_nearest": true,
+        "normal_dot": 0.5773502691896256,
+        "overlap": false,
+        "plane_hit": [
+          3.0,
+          4.242640687119286,
+          3.0
+        ],
+        "point_match": false,
+        "stock_volume": 0.06040827590288587,
+        "tangent_dot": -0.408248290463863,
+        "trial_aperture": [
+          "misses_plane",
+          "clear"
+        ],
+        "trial_combined_aperture": false,
+        "workshop_aperture": "outside_radius",
+        "yellow_fits": false
+      },
+      {
+        "return": [
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "id": "historical",
+        "label": "Historical \u00b7 body diagonal",
+        "run": 4.242640687119285,
+        "turn": 109.47122063449069,
+        "bearing": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "elevation": 35.264389682754654,
+        "azimuth": 45.0,
+        "blue_fits": false,
+        "end_match": false,
+        "exact_endpoint": "[3, 3, 3]",
+        "exact_length": "3\u221a3",
+        "face_hit": [
+          3.0,
+          3.0,
+          3.0
+        ],
+        "footprints": [
+          false,
+          false
+        ],
+        "gap": 0.0,
+        "newest_nearest": false,
+        "normal_dot": 0.6666666666666665,
+        "overlap": true,
+        "plane_hit": [
+          3.0,
+          3.0,
+          3.0
+        ],
+        "point_match": true,
+        "stock_volume": 0.0665107510106449,
+        "tangent_dot": -0.3333333333333333,
+        "trial_aperture": [
+          "clear",
+          "clear"
+        ],
+        "trial_combined_aperture": false,
+        "workshop_aperture": "outside_radius",
+        "yellow_fits": false
+      }
+    ]
+  },
+  "folderComparisons": [
+    {
+      "source": "Bill XXVI",
+      "edge": 0.8,
+      "offsetA": [
+        0,
+        0,
+        -0.052
+      ],
+      "offsetB": [
+        0.0,
+        -0.052,
+        0.0
+      ],
+      "reverseA": [
+        -0.0,
+        -0.0,
+        0.052
+      ],
+      "reverseB": [
+        0.0,
+        0.052,
+        0.0
+      ],
+      "actualPIN": null
+    },
+    {
+      "source": "Gobbs native preview",
+      "edge": 2.1213203435596424,
+      "offsetA": [
+        0,
+        0,
+        1
+      ],
+      "offsetB": [
+        0,
+        1,
+        0
+      ],
+      "reverseA": [
+        0,
+        0,
+        -1
+      ],
+      "reverseB": [
+        0,
+        -1,
+        0
+      ],
+      "actualPIN": null
+    },
+    {
+      "source": "Tail B HALF/HALF",
+      "edge": 0.5,
+      "offsetA": [
+        0.25,
+        1,
+        -0.25
+      ],
+      "offsetB": [
+        0.25,
+        -0.25,
+        -1.0
+      ],
+      "reverseA": [
+        -0.25,
+        -1.0,
+        0.25
+      ],
+      "reverseB": [
+        -0.25,
+        0.25,
+        1.0
+      ],
+      "actualPIN": null
+    }
+  ],
+  "ordinaryOwners": [
+    {
+      "syntheticWitness": 1,
+      "chartOrder": [
+        "A",
+        "B"
+      ],
+      "input": "pointer",
+      "seamPlateCounts": [
+        16,
+        16
+      ],
+      "nativeReadouts": {
+        "forward": "View B \u00b7 Left end of ACROSS [7.500000, 3.020000, -2.620000] \u00b7 source-world.json#/stock/cb:table/bounds \u2192 Right end of ACROSS [10.500000, 3.020000, -2.620000] \u00b7 source-world.json#/stock/cb:table/bounds. ACROSS 3.000000 \u00b7 UP BY 0.000000 \u00b7 OUT BY 0.000000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "reverse": "View B \u00b7 Right end of ACROSS [10.500000, 3.020000, -2.620000] \u00b7 source-world.json#/stock/cb:table/bounds \u2192 Left end of ACROSS [7.500000, 3.020000, -2.620000] \u00b7 source-world.json#/stock/cb:table/bounds. ACROSS -3.000000 \u00b7 UP BY 0.000000 \u00b7 OUT BY 0.000000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "bar": "Computatorium.reference/0 \u00b7 bar. Eye within face at 3 \u00b7 1.63 \u00b7 -2.288269 \u00b7 t 0.711731. Projectioning Light outside face at 2.513602 \u00b7 3.222282 \u00b7 0.375741 \u00b7 t 1.515084. Table HALF -0.5. Footing coil-candidate-1:segment-0 meets coil-candidate-2:segment-0. The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered. PITTONING PIVOTING ON-ON BAR \u00b7 What-FOR upon What-FOUR \u00b7 25/26 \u00b7 middle U13 at 3 \u00b7 1.1 \u00b7 -1 \u00b7 ordered Bar-to-Letter measure and PITON mount remain YELLOW."
+      },
+      "tableForwardOffset": {
+        "across": 3,
+        "out_by": 0,
+        "up_by": 0
+      },
+      "tableReverseOffset": {
+        "across": -3,
+        "out_by": 0,
+        "up_by": 0
+      },
+      "tableChartDisplacements": {
+        "A": [
+          3,
+          0,
+          0
+        ],
+        "B": [
+          3,
+          0,
+          0
+        ]
+      },
+      "inSessionBReentry": {
+        "pivotExact": true,
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "after": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "ordinaryReturnExact": true,
+      "reloadExactState": true,
+      "turn": 0,
+      "material": null,
+      "FileChange": false
+    },
+    {
+      "syntheticWitness": 2,
+      "chartOrder": [
+        "B",
+        "A"
+      ],
+      "input": "touch",
+      "seamPlateCounts": [
+        16,
+        16
+      ],
+      "nativeReadouts": {
+        "forward": "View A \u00b7 Left end of ACROSS [4.500000, 3.020000, -2.000000] \u00b7 source-world.json#/stock/cb:table/bounds \u2192 Right end of ACROSS [7.500000, 3.020000, -2.000000] \u00b7 source-world.json#/stock/cb:table/bounds. ACROSS 3.000000 \u00b7 UP BY 0.000000 \u00b7 OUT BY 0.000000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "reverse": "View A \u00b7 Right end of ACROSS [7.500000, 3.020000, -2.000000] \u00b7 source-world.json#/stock/cb:table/bounds \u2192 Left end of ACROSS [4.500000, 3.020000, -2.000000] \u00b7 source-world.json#/stock/cb:table/bounds. ACROSS -3.000000 \u00b7 UP BY 0.000000 \u00b7 OUT BY 0.000000 EX-TENTS. Current File and TERM could not be read together. A persistent Table mark address in the authored TERM remains unregistered.",
+        "bar": "Computatorium.reference/0 \u00b7 bar. Eye within face at 3 \u00b7 1.63 \u00b7 -2.288269 \u00b7 t 0.711731. Projectioning Light outside face at 2.513602 \u00b7 3.222282 \u00b7 0.375741 \u00b7 t 1.515084. Table HALF -0.5. Footing coil-candidate-1:segment-0 meets coil-candidate-2:segment-0. The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered. PITTONING PIVOTING ON-ON BAR \u00b7 What-FOR upon What-FOUR \u00b7 25/26 \u00b7 middle U13 at 3 \u00b7 1.1 \u00b7 -1 \u00b7 ordered Bar-to-Letter measure and PITON mount remain YELLOW."
+      },
+      "tableForwardOffset": {
+        "across": 3,
+        "out_by": 0,
+        "up_by": 0
+      },
+      "tableReverseOffset": {
+        "across": -3,
+        "out_by": 0,
+        "up_by": 0
+      },
+      "tableChartDisplacements": {
+        "A": [
+          3,
+          0,
+          0
+        ],
+        "B": [
+          3,
+          0,
+          0
+        ]
+      },
+      "inSessionBReentry": {
+        "pivotExact": false,
+        "before": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": -0.09026159689382252,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            2.572432781299808,
+            6.5,
+            1.7241069286684212
+          ]
+        },
+        "after": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "ordinaryReturnExact": true,
+      "reloadExactState": true,
+      "turn": 0,
+      "material": null,
+      "FileChange": false
+    }
+  ],
+  "databaseUnchanged": true,
+  "pageErrors": [],
+  "verification": {
+    "focusedNative": 45,
+    "javascript": 325,
+    "fullNativeAggregate": "unexecuted"
+  }
+}
