@@ -263,6 +263,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a.rotary.mounted_axes_and_degrees_of_freedom == nil
     assert length(a.through.sections) == 49
     assert a.through.forward == Enum.reverse(a.through.reciprocal)
+    assert length(a.through.eighth_half_sections) == 5
+    assert Enum.all?(a.through.eighth_half_sections, &(&1.boundary != []))
     assert_in_delta a.through.shortfall, 0.025, 1.0e-9
     assert a.through.seventh_receiver == nil
     assert a.through.occupied_sweep == nil

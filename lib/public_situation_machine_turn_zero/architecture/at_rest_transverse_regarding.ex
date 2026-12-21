@@ -77,8 +77,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
         archived_opening: tuple.cubical.stock.open_axial,
         compared_stock_thickness: tuple.cubical.stock.ribbon_thickness,
         shortfall: tuple.cubical.stock.ribbon_thickness - tuple.cubical.stock.open_axial,
-        eighth_half_sections:
-          CardThreshold.source()["seam"]["halfSections"] |> Enum.map(&Map.take(&1, ~w(id source))),
+        eighth_half_sections: eighth_half_sections(sign),
         seventh_receiver: nil,
         mounted_stock_thickness: nil,
         occupied_sweep: nil,
@@ -95,6 +94,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
       },
       motor_advanced: false
     }
+  end
+
+  defp eighth_half_sections(sign) do
+    CardThreshold.source()["seam"]["halfSections"]
+    |> Enum.with_index()
+    |> Enum.map(fn {section, index} ->
+      %{
+        source: "CardThreshold.source/0#/seam/halfSections/#{index}",
+        extent: section["extent"],
+        boundary: Enum.map(section["path"], sign)
+      }
+    end)
   end
 
   defp rotations(chart) do
