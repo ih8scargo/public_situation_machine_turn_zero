@@ -946,3 +946,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-149 Receiving Return](gobbs-groundward-standing/u13-projectioning-law-xxxvi.md#receiving-return)
 - Gobbs · [CR-149 Interim Engineering Return · U13 and Constitutional Projectioning Law](gobbs-groundward-standing/u13-projectioning-law-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-149 mounting follow-through Receiving Return](gobbs-groundward-standing/u13-mounting-xxxvi.md#receiving-return)
+- Gobbs · [CR-149 mounting follow-through · U13 tines and finite HERE](gobbs-groundward-standing/u13-mounting-xxxvi.md#interim-engineering-return)
