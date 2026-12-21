@@ -993,3 +993,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-156 eight OAG Gagings](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#eight-oag-gagings) · [Vector Plates](gobbs-groundward-standing/square-axle-cr156-plates.svg) · [A/B replay](gobbs-groundward-standing/square-axle-cr156-a-b.json)
 - [CR-156 interim Engineering checkpoint](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#interim-engineering-checkpoint)
 - [CR-156 Verified Engineering Return](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr156-square-axle-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr156-square-axle-xxxvi/return.json)
+
+### Gobbs · CR-157 Entrances to ONE TupleShip
+
+- [CR-157 Receiving Return](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr157-tupleship-xxxvi.json)
