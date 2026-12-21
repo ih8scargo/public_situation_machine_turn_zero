@@ -1347,3 +1347,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-154 reciprocal OAG Regarding Return
 
 [Signed Return and Views B–G](bill-xxii-janusite-atlas/ne-crossing-cr154-xxv.md) · [Replay evidence](bill-xxii-janusite-atlas/cr154-xxv-plates/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr154-reciprocal-oag/return.json). B-first transported angles, native +X Bar pivot, archived Road/Bar and finite Glass refusals, and differentiated Folder returns. The ordered E14 receiving section and actual swept fit remain NIL.
+
+## Bill Green XXVI · CR-155 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr155-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr155-receiving/return.json). ZEROETH receipt at continuing Bill locality. Warranted executable 09eae29b, seal 3eec4e1f. Bounded synthetic Registrationing and signed FIFTH inquiry received.
