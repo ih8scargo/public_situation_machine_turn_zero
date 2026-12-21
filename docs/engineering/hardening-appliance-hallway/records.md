@@ -1311,3 +1311,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-151 ONE CENTER signed source Return
 
 [Signed source Return](bill-xxii-janusite-atlas/one-center-cr151-xxvi.md) · [Orthographic plate](bill-xxii-janusite-atlas/one-center-cr151-xxvi.svg) · [Sixteen-slot matrix](bill-xxii-janusite-atlas/one-center-cr151-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr151-source-audit/return.json). Both chart orders replay all filed corners on 2b04a114. Historical +Z has a minimum 7 EX-TENT X separation from the closest comparator. All sixteen operative slots and actual finite Return remain NIL. AT REST YELLOW.
+
+## Bill Green XXVI · CR-152 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr152-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr152-receiving/return.json). ONE Flag OVER ACROSS. Human whole-Motor charge received against verified CR-151 executable and seal. Actual loaded fit and consequential TURN remain held.
