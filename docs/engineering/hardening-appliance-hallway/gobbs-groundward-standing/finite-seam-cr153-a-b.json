@@ -1,0 +1,6672 @@
+{
+  "build": "d2e4bf4334f8ccfe37e24fb7ff2422c680fa65b4",
+  "charts": {
+    "A": {
+      "chart": "A",
+      "authority": "965ea23c8471204e9d227e8a707cfc08084e40bd",
+      "mounted": null,
+      "plates": [
+        {
+          "id": 1,
+          "title": "Whole Diorama",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  1.8,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -0.99
+                ]
+              ],
+              "center": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  4.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -0.5
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "folder": {
+              "reverse": [
+                0,
+                0,
+                -1
+              ],
+              "origin": [
+                3,
+                0,
+                -2
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0,
+                0,
+                1
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "corners": [
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -3.060660171779821
+                ],
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -3.060660171779821
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "eye": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "foot": [
+              3,
+              0,
+              -3
+            ],
+            "computers": {
+              "real_pretend": {
+                "standing": "Source Filing apparatus through its little lateral Door.",
+                "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "signed": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              },
+              "pretend_pretend": {
+                "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+                "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "signed": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 2,
+          "title": "Seat TOWARD Groundward",
+          "evidence": {
+            "zero": {
+              "upper": [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              "lower": [
+                3,
+                1.568,
+                -2.9570000000000003
+              ],
+              "comparison": {
+                "prepared": 45,
+                "difference": -9.735610317000003,
+                "reciprocal": 9.735610317000003,
+                "sixth": "invariant SIXTH",
+                "appointed_seventh": 35.264389683,
+                "material_head_confirmation": null,
+                "material_tail_pinning": null
+              }
+            },
+            "optics": {
+              "native": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "center": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "projectioning": [
+                  3,
+                  3.63,
+                  -1
+                ]
+              },
+              "signed": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "center": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "projectioning": [
+                  3,
+                  3.63,
+                  -1
+                ]
+              },
+              "source": "TraversalingPurchase.medium/0 · continuing-relationings.json#/wedging",
+              "native_delta": [
+                0,
+                2.0,
+                2
+              ],
+              "native_elevation": 45.0,
+              "offsets": {
+                "eye": 0.6299999999999999,
+                "projectioning": 0.6299999999999999
+              },
+              "signed_delta": [
+                0,
+                2.0,
+                2
+              ]
+            },
+            "foot": [
+              3,
+              0,
+              -3
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "title": "Grounding Folder PRETEND Square",
+          "evidence": {
+            "square": {
+              "reverse": [
+                0,
+                0,
+                -1
+              ],
+              "origin": [
+                3,
+                0,
+                -2
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0,
+                0,
+                1
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "corners": [
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -3.060660171779821
+                ],
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -3.060660171779821
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "origin": [
+                3,
+                0,
+                -3
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "boundary": [
+                [
+                  1,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -1
+                ],
+                [
+                  5,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -5
+                ],
+                [
+                  1,
+                  0,
+                  -1
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 4,
+          "title": "Two Computer Standings",
+          "evidence": {
+            "computers": {
+              "real_pretend": {
+                "standing": "Source Filing apparatus through its little lateral Door.",
+                "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "signed": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              },
+              "pretend_pretend": {
+                "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+                "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "signed": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              }
+            },
+            "physical_support": null,
+            "source_square": "grounded-HERE"
+          }
+        },
+        {
+          "id": 5,
+          "title": "Monitor frontal",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  1.8,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -0.99
+                ]
+              ],
+              "center": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "glass": {
+              "source": "cb:glass",
+              "corners": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ]
+              ],
+              "center": [
+                3.0,
+                2.4,
+                -1.0295
+              ],
+              "dimensions": [
+                1.5999999999999996,
+                1.2999999999999998,
+                0.009000000000000119
+              ]
+            },
+            "projected_here": {
+              "id": "monitor-FOUR-projected-HERE",
+              "origin": [
+                3,
+                2.4,
+                -1
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "boundary": [
+                [
+                  1,
+                  0.3999999999999999,
+                  -1
+                ],
+                [
+                  5,
+                  0.3999999999999999,
+                  -1
+                ],
+                [
+                  5,
+                  4.4,
+                  -1
+                ],
+                [
+                  1,
+                  4.4,
+                  -1
+                ],
+                [
+                  1,
+                  0.3999999999999999,
+                  -1
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 6,
+          "title": "Finite SEAM edge section",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  1.8,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  1.8,
+                  3.3,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  1.5,
+                  -0.99
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -1.01
+                ],
+                [
+                  4.2,
+                  3.3,
+                  -0.99
+                ]
+              ],
+              "center": [
+                3.0,
+                2.4,
+                -1.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  4.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -0.5
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "glass": {
+              "source": "cb:glass",
+              "corners": [
+                [
+                  2.2,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  2.2,
+                  3.05,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  1.75,
+                  -1.025
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.034
+                ],
+                [
+                  3.8,
+                  3.05,
+                  -1.025
+                ]
+              ],
+              "center": [
+                3.0,
+                2.4,
+                -1.0295
+              ],
+              "dimensions": [
+                1.5999999999999996,
+                1.2999999999999998,
+                0.009000000000000119
+              ]
+            },
+            "depth_controls": [
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.02,
+                    0.02
+                  ],
+                  "axial_overlap": 0,
+                  "mounted_clearance": null,
+                  "signed_gap": 0.004999999999999893
+                },
+                "edge": 0.04
+              },
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.04,
+                    0.04
+                  ],
+                  "axial_overlap": 0.009000000000000119,
+                  "mounted_clearance": null,
+                  "signed_gap": -0.015000000000000124
+                },
+                "edge": 0.08
+              }
+            ]
+          }
+        },
+        {
+          "id": 7,
+          "title": "Cube and sensitivity comparison",
+          "evidence": {
+            "cubes": [
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.02,
+                    0.02
+                  ],
+                  "axial_overlap": 0,
+                  "mounted_clearance": null,
+                  "signed_gap": 0.004999999999999893
+                },
+                "vertices": [
+                  [
+                    2.98,
+                    2.38,
+                    -1.02
+                  ],
+                  [
+                    3.02,
+                    2.38,
+                    -1.02
+                  ],
+                  [
+                    3.02,
+                    2.42,
+                    -1.02
+                  ],
+                  [
+                    2.98,
+                    2.42,
+                    -1.02
+                  ],
+                  [
+                    2.98,
+                    2.38,
+                    -0.98
+                  ],
+                  [
+                    3.02,
+                    2.38,
+                    -0.98
+                  ],
+                  [
+                    3.02,
+                    2.42,
+                    -0.98
+                  ],
+                  [
+                    2.98,
+                    2.42,
+                    -0.98
+                  ]
+                ],
+                "edge": 0.04,
+                "edges": 12,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "center": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ],
+                "inverse_residual": 3.004629197474319e-17,
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "area": 0.0016,
+                "signed_offsets": [
+                  -0.02,
+                  0.02
+                ],
+                "volume": 6.400000000000001e-5
+              },
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.04,
+                    0.04
+                  ],
+                  "axial_overlap": 0.009000000000000119,
+                  "mounted_clearance": null,
+                  "signed_gap": -0.015000000000000124
+                },
+                "vertices": [
+                  [
+                    2.96,
+                    2.36,
+                    -1.04
+                  ],
+                  [
+                    3.04,
+                    2.36,
+                    -1.04
+                  ],
+                  [
+                    3.04,
+                    2.44,
+                    -1.04
+                  ],
+                  [
+                    2.96,
+                    2.44,
+                    -1.04
+                  ],
+                  [
+                    2.96,
+                    2.36,
+                    -0.96
+                  ],
+                  [
+                    3.04,
+                    2.36,
+                    -0.96
+                  ],
+                  [
+                    3.04,
+                    2.44,
+                    -0.96
+                  ],
+                  [
+                    2.96,
+                    2.44,
+                    -0.96
+                  ]
+                ],
+                "edge": 0.08,
+                "edges": 12,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "center": [
+                  3.0,
+                  2.4,
+                  -1.0
+                ],
+                "inverse_residual": 6.009258394948638e-17,
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "area": 0.0064,
+                "signed_offsets": [
+                  -0.04,
+                  0.04
+                ],
+                "volume": 5.120000000000001e-4
+              }
+            ],
+            "dimensional_election": null
+          }
+        },
+        {
+          "id": 8,
+          "title": "Four lateral faces and two ends",
+          "evidence": {
+            "faces": [
+              {
+                "edge": 0.04,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": 0.08,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "operative_receiver": null
+          }
+        },
+        {
+          "id": 9,
+          "title": "Weddinging Ring",
+          "evidence": {
+            "opening": null,
+            "antecedent": "CR-123 Gallery decoder ring, retained separate from the Weddinging Ring",
+            "clearance": null,
+            "matched_section": null,
+            "registered_center": null,
+            "separate_table_annulus": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  4.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -0.5
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            }
+          }
+        },
+        {
+          "id": 10,
+          "title": "Ribbon Passaging Way",
+          "evidence": {
+            "source": "MaterialRibbon.new/0 · finite stock reference",
+            "thickness": 0.04,
+            "depth_controls": [
+              {
+                "glass": [
+                  -0.03400000000000003,
+                  -0.02499999999999991
+                ],
+                "cube": [
+                  -0.02,
+                  0.02
+                ],
+                "axial_overlap": 0,
+                "mounted_clearance": null,
+                "signed_gap": 0.004999999999999893
+              },
+              {
+                "glass": [
+                  -0.03400000000000003,
+                  -0.02499999999999991
+                ],
+                "cube": [
+                  -0.04,
+                  0.04
+                ],
+                "axial_overlap": 0.009000000000000119,
+                "mounted_clearance": null,
+                "signed_gap": -0.015000000000000124
+              }
+            ],
+            "earliest_collision": null,
+            "mounted_passage": null
+          }
+        },
+        {
+          "id": 11,
+          "title": "Appointed tip and U13",
+          "evidence": {
+            "center": [
+              15,
+              3,
+              0
+            ],
+            "tines": [
+              {
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ]
+              },
+              {
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "actual_return": {
+              "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+              "origin": null,
+              "target": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "direction": null,
+              "finite_line": null
+            },
+            "faces": [
+              {
+                "id": "grounded-HERE",
+                "origin": [
+                  3,
+                  0,
+                  -3
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      0,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        3,
+                        1
+                      ],
+                      "forward": [
+                        -14,
+                        -3,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      0,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        3,
+                        1
+                      ],
+                      "forward": [
+                        -10,
+                        -3,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.0,
+                      -5.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      0,
+                      -5
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        3,
+                        5
+                      ],
+                      "forward": [
+                        -10,
+                        -3,
+                        -5
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.0,
+                      -5.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      0,
+                      -5
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        3,
+                        5
+                      ],
+                      "forward": [
+                        -14,
+                        -3,
+                        -5
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "FROM OUT OF THE GROUND FROM HERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    -0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "boundary": [
+                  [
+                    1,
+                    0,
+                    -1
+                  ],
+                  [
+                    5,
+                    0,
+                    -1
+                  ],
+                  [
+                    5,
+                    0,
+                    -5
+                  ],
+                  [
+                    1,
+                    0,
+                    -5
+                  ],
+                  [
+                    1,
+                    0,
+                    -1
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12,
+                    3,
+                    3
+                  ],
+                  "forward": [
+                    -12,
+                    -3,
+                    -3
+                  ],
+                  "residual": 0.0,
+                  "face_forward": [
+                    -12.0,
+                    3.0,
+                    -3.0
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    -3.0,
+                    3.0
+                  ],
+                  "restored_center": [
+                    15.0,
+                    3.0,
+                    0.0
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "constitutional:HERE",
+                "origin": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      2.220446049250313e-16
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.7239117953136973,
+                      -3.804224496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      0.7239117953136975,
+                      -3.8042244963020826
+                    ],
+                    "residual": 4.965068306494546e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        2.2760882046863022,
+                        3.8042244963020826
+                      ],
+                      "forward": [
+                        -14,
+                        -2.2760882046863022,
+                        -3.8042244963020826
+                      ],
+                      "residual": 4.458393312621918e-16,
+                      "face_forward": [
+                        -14.0,
+                        -4.433136320944238,
+                        0.0019732465474737726
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        4.433136320944238,
+                        -0.0019732465474737726
+                      ],
+                      "restored_center": [
+                        15.0,
+                        2.9999999999999996,
+                        3.946495907847236e-17
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      2.220446049250313e-16
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.7239117953136973,
+                      -3.804224496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      0.7239117953136975,
+                      -3.8042244963020826
+                    ],
+                    "residual": 4.965068306494546e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        2.2760882046863022,
+                        3.8042244963020826
+                      ],
+                      "forward": [
+                        -10,
+                        -2.2760882046863022,
+                        -3.8042244963020826
+                      ],
+                      "residual": 4.458393312621918e-16,
+                      "face_forward": [
+                        -10.0,
+                        -4.433136320944238,
+                        0.0019732465474737726
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        4.433136320944238,
+                        -0.0019732465474737726
+                      ],
+                      "restored_center": [
+                        15.0,
+                        2.9999999999999996,
+                        3.946495907847236e-17
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      1.9999999999999998,
+                      -1.1102230246251565e-16
+                    ],
+                    "inverse": [
+                      5.0,
+                      2.7760882046863022,
+                      -0.37077550369791706
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      2.7760882046863022,
+                      -0.37077550369791723
+                    ],
+                    "residual": 1.6653345369377348e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        0.22391179531369776,
+                        0.37077550369791723
+                      ],
+                      "forward": [
+                        -10,
+                        -0.22391179531369776,
+                        -0.37077550369791723
+                      ],
+                      "residual": 3.946495907847236e-17,
+                      "face_forward": [
+                        -10.0,
+                        -0.43313632094423854,
+                        0.0019732465474737726
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        0.43313632094423854,
+                        -0.0019732465474737726
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        3.946495907847236e-17
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      1.9999999999999998,
+                      -1.1102230246251565e-16
+                    ],
+                    "inverse": [
+                      1.0,
+                      2.7760882046863022,
+                      -0.37077550369791706
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      2.7760882046863022,
+                      -0.37077550369791723
+                    ],
+                    "residual": 1.6653345369377348e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        0.22391179531369776,
+                        0.37077550369791723
+                      ],
+                      "forward": [
+                        -14,
+                        -0.22391179531369776,
+                        -0.37077550369791723
+                      ],
+                      "residual": 3.946495907847236e-17,
+                      "face_forward": [
+                        -14.0,
+                        -0.43313632094423854,
+                        0.0019732465474737726
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        0.43313632094423854,
+                        -0.0019732465474737726
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        3.946495907847236e-17
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "UP OVER ACROSS FROM HERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.5130441023431512,
+                    0.8583622481510416
+                  ],
+                  [
+                    0.0,
+                    -0.8583622481510416,
+                    0.5130441023431512
+                  ]
+                ],
+                "boundary": [
+                  [
+                    1,
+                    0.7239117953136975,
+                    -3.8042244963020826
+                  ],
+                  [
+                    5,
+                    0.7239117953136975,
+                    -3.8042244963020826
+                  ],
+                  [
+                    5,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                  ],
+                  [
+                    1,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                  ],
+                  [
+                    1,
+                    0.7239117953136975,
+                    -3.8042244963020826
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12,
+                    1.25,
+                    2.0875
+                  ],
+                  "forward": [
+                    -12,
+                    -1.25,
+                    -2.0875
+                  ],
+                  "residual": 4.83554168928535e-16,
+                  "face_forward": [
+                    -12.0,
+                    -2.4331363209442385,
+                    0.0019732465474737726
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    2.4331363209442385,
+                    -0.0019732465474737726
+                  ],
+                  "restored_center": [
+                    15.0,
+                    3.0,
+                    4.83554168928535e-16
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "monitor-FOUR-projected-HERE",
+                "origin": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.3999999999999999,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      0.3999999999999999,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        2.6,
+                        1
+                      ],
+                      "forward": [
+                        -14,
+                        -2.6,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        -2.6,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        2.6,
+                        1.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.3999999999999999,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      0.3999999999999999,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        2.6,
+                        1
+                      ],
+                      "forward": [
+                        -10,
+                        -2.6,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        -2.6,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        2.6,
+                        1.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0000000000000004,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      4.4,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      5,
+                      4.4,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10,
+                        -1.4000000000000004,
+                        1
+                      ],
+                      "forward": [
+                        -10,
+                        1.4000000000000004,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        1.4000000000000004,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -1.4000000000000004,
+                        1.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0000000000000004,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      4.4,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      1,
+                      4.4,
+                      -1
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14,
+                        -1.4000000000000004,
+                        1
+                      ],
+                      "forward": [
+                        -14,
+                        1.4000000000000004,
+                        -1
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        1.4000000000000004,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -1.4000000000000004,
+                        1.0
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        0.0
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "HERE HERE · transverse purchase",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                ],
+                "boundary": [
+                  [
+                    1,
+                    0.3999999999999999,
+                    -1
+                  ],
+                  [
+                    5,
+                    0.3999999999999999,
+                    -1
+                  ],
+                  [
+                    5,
+                    4.4,
+                    -1
+                  ],
+                  [
+                    1,
+                    4.4,
+                    -1
+                  ],
+                  [
+                    1,
+                    0.3999999999999999,
+                    -1
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12,
+                    0.6000000000000001,
+                    1
+                  ],
+                  "forward": [
+                    -12,
+                    -0.6000000000000001,
+                    -1
+                  ],
+                  "residual": 0.0,
+                  "face_forward": [
+                    -12.0,
+                    -0.6000000000000001,
+                    -1.0
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    0.6000000000000001,
+                    1.0
+                  ],
+                  "restored_center": [
+                    15.0,
+                    3.0,
+                    0.0
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "field-side",
+                "origin": [
+                  6,
+                  3.9324999999999997,
+                  -2.35
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      4.0,
+                      2.906411795313697,
+                      -4.066724496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4,
+                      2.906411795313697,
+                      -4.066724496302083
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        11,
+                        0.09358820468630302,
+                        4.066724496302083
+                      ],
+                      "forward": [
+                        -11,
+                        -0.09358820468630302,
+                        -4.066724496302083
+                      ],
+                      "residual": 1.5543122344752192e-15,
+                      "face_forward": [
+                        -11.0,
+                        -3.5387376577199596,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        11.0,
+                        3.5387376577199596,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        1.5543122344752192e-15
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      8.0,
+                      2.906411795313697,
+                      -4.066724496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8,
+                      2.906411795313697,
+                      -4.066724496302083
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        7,
+                        0.09358820468630302,
+                        4.066724496302083
+                      ],
+                      "forward": [
+                        -7,
+                        -0.09358820468630302,
+                        -4.066724496302083
+                      ],
+                      "residual": 1.5543122344752192e-15,
+                      "face_forward": [
+                        -7.0,
+                        -3.5387376577199596,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        7.0,
+                        3.5387376577199596,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        15.0,
+                        3.0,
+                        1.5543122344752192e-15
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      8.0,
+                      4.958588204686302,
+                      -0.633275503697917
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8,
+                      4.958588204686302,
+                      -0.6332755036979174
+                    ],
+                    "residual": 4.440892098500626e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        7,
+                        -1.9585882046863023,
+                        0.6332755036979174
+                      ],
+                      "forward": [
+                        -7,
+                        1.9585882046863023,
+                        -0.6332755036979174
+                      ],
+                      "residual": 9.155133597044475e-16,
+                      "face_forward": [
+                        -7.0,
+                        0.4612623422800408,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        7.0,
+                        -0.4612623422800408,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        15.0,
+                        2.999999999999999,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      4.0,
+                      4.958588204686302,
+                      -0.633275503697917
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4,
+                      4.958588204686302,
+                      -0.6332755036979174
+                    ],
+                    "residual": 4.440892098500626e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        11,
+                        -1.9585882046863023,
+                        0.6332755036979174
+                      ],
+                      "forward": [
+                        -11,
+                        1.9585882046863023,
+                        -0.6332755036979174
+                      ],
+                      "residual": 9.155133597044475e-16,
+                      "face_forward": [
+                        -11.0,
+                        0.4612623422800408,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        11.0,
+                        -0.4612623422800408,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        15.0,
+                        2.999999999999999,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.5130441023431515,
+                    0.8583622481510416
+                  ],
+                  [
+                    0.0,
+                    -0.8583622481510416,
+                    0.5130441023431515
+                  ]
+                ],
+                "boundary": [
+                  [
+                    4,
+                    2.906411795313697,
+                    -4.066724496302083
+                  ],
+                  [
+                    8,
+                    2.906411795313697,
+                    -4.066724496302083
+                  ],
+                  [
+                    8,
+                    4.958588204686302,
+                    -0.6332755036979174
+                  ],
+                  [
+                    4,
+                    4.958588204686302,
+                    -0.6332755036979174
+                  ],
+                  [
+                    4,
+                    2.906411795313697,
+                    -4.066724496302083
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    9,
+                    -0.9324999999999997,
+                    2.35
+                  ],
+                  "forward": [
+                    -9,
+                    0.9324999999999997,
+                    -2.35
+                  ],
+                  "residual": 6.661338147750939e-16,
+                  "face_forward": [
+                    -9.0,
+                    -1.5387376577199592,
+                    -2.006076436907252
+                  ],
+                  "face_reverse": [
+                    9.0,
+                    1.5387376577199592,
+                    2.006076436907252
+                  ],
+                  "restored_center": [
+                    15.0,
+                    3.0,
+                    6.661338147750939e-16
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "point": [
+                    15,
+                    3,
+                    0
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              }
+            ],
+            "fixed_bearing": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        },
+        {
+          "id": 12,
+          "title": "Reciprocal Return to the source Square",
+          "evidence": {
+            "folder": {
+              "reverse": [
+                0,
+                0,
+                -1
+              ],
+              "origin": [
+                3,
+                0,
+                -2
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0,
+                0,
+                1
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "corners": [
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -0.9393398282201788
+                ],
+                [
+                  4.060660171779821,
+                  0.0,
+                  -3.060660171779821
+                ],
+                [
+                  1.9393398282201788,
+                  0.0,
+                  -3.060660171779821
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "source_frame": {
+              "origin": [
+                3,
+                0,
+                -3
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  -0.0,
+                  1.0,
+                  0.0
+                ]
+              ]
+            },
+            "reverse_controls": [
+              {
+                "edge": 0.04,
+                "inverse_residual": 3.004629197474319e-17
+              },
+              {
+                "edge": 0.08,
+                "inverse_residual": 6.009258394948638e-17
+              }
+            ]
+          }
+        },
+        {
+          "id": 13,
+          "title": "Table and lower apparatus",
+          "evidence": {
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  4.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -0.5
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "ground": {
+              "foot": [
+                3,
+                0,
+                -3
+              ],
+              "gap": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "through_sacral_comparison": [
+                [
+                  3,
+                  1.568,
+                  -2.9570000000000003
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  3,
+                  0,
+                  -3
+                ]
+              ],
+              "world_zero": [
+                3,
+                0,
+                -2
+              ]
+            },
+            "xt": {
+              "first": {
+                "source": "InauguralComingAboard.seat",
+                "phase": "rest",
+                "mounted": null,
+                "filed_terrestrial_comparison": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "lateral_door_reference": [
+                  3,
+                  0.5215,
+                  -2.6087876341103406
+                ],
+                "seat_taken": false,
+                "signed_seat": [
+                  3,
+                  1,
+                  -3
+                ]
+              },
+              "second": {
+                "source": "InauguralComingAboard · exact Door/Pocketing",
+                "receipt": null,
+                "mounted": null
+              },
+              "mounted_joint": null
+            }
+          }
+        },
+        {
+          "id": 14,
+          "title": "Sacral PITTONING",
+          "evidence": {
+            "body": {
+              "probe": {
+                "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+                "parameter": 1.1636363636363638,
+                "point": [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                "grounding_line": [
+                  [
+                    3,
+                    0,
+                    -3
+                  ],
+                  [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                ],
+                "three_native_pittons": [
+                  [
+                    3.187101451878825,
+                    1.18,
+                    -3.121679772085675
+                  ],
+                  [
+                    2.842418738324553,
+                    1.18,
+                    -3.0609029099022496
+                  ],
+                  [
+                    3,
+                    1.0999999999999999,
+                    -3.175
+                  ]
+                ],
+                "projected_support": [
+                  [
+                    3.187101451878825,
+                    1.28,
+                    -3.121679772085675
+                  ],
+                  [
+                    2.842418738324553,
+                    1.28,
+                    -3.0609029099022496
+                  ],
+                  [
+                    3,
+                    1.28,
+                    -3.175
+                  ]
+                ],
+                "actual_contact": null,
+                "inside_cushion_face": true,
+                "inside_projected_support": false,
+                "pressure_law": null,
+                "support_edge_margins": [
+                  0.11320131292716785,
+                  -0.02319473953894334,
+                  -0.027539882582141254
+                ],
+                "support_minimum": -0.027539882582141254
+              },
+              "occupied_travel": null,
+              "landmarks": {
+                "sacral": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                "left_hip": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ],
+                "right_hip": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ]
+              },
+              "pan": {
+                "margin": -0.1499999999999999,
+                "occupiedPassageAvailable": false,
+                "point": [
+                  3.18,
+                  1.04,
+                  -3.02
+                ],
+                "source": "operating-witness.json#/route/native/refusals/0"
+              }
+            },
+            "transmission": {
+              "inverse_residual": 0.0,
+              "signed_relations": {
+                "xtToXt": [
+                  [
+                    3,
+                    0,
+                    -3
+                  ],
+                  [
+                    6.799426741543576,
+                    0.0,
+                    -7.643743795219926
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    3,
+                    0,
+                    -3
+                  ],
+                  [
+                    3.0,
+                    6.0,
+                    -3.0
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    3.0,
+                    6.0,
+                    -3.0
+                  ],
+                  [
+                    3,
+                    0,
+                    -3
+                  ]
+                ]
+              },
+              "xt": {
+                "first": {
+                  "source": "InauguralComingAboard.seat",
+                  "phase": "rest",
+                  "mounted": null,
+                  "filed_terrestrial_comparison": [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  "lateral_door_reference": [
+                    3,
+                    0.5215,
+                    -2.6087876341103406
+                  ],
+                  "seat_taken": false,
+                  "signed_seat": [
+                    3,
+                    1,
+                    -3
+                  ]
+                },
+                "second": {
+                  "source": "InauguralComingAboard · exact Door/Pocketing",
+                  "receipt": null,
+                  "mounted": null
+                },
+                "mounted_joint": null
+              },
+              "cloth": {
+                "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+                "appointed_seventh_elevation": 35.264389683,
+                "loaded_deformation": null,
+                "prepared_elevation": 45,
+                "ordered_purchases": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "signed_elevation_difference": -9.735610317000003,
+                "width_and_height": [
+                  0.96,
+                  0.22
+                ]
+              },
+              "radius_limit": 0.004400869393409299,
+              "trial_forward": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "trial_reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 15,
+          "title": "Whole Motor ledger",
+          "evidence": {
+            "provenance": {
+              "acquired_file": null,
+              "folder": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              }
+            },
+            "interfaces": [
+              {
+                "relation": "Signed geometry",
+                "source": "ProjectioningLawU13.read/2 · AtRestOutreading.face_references/2",
+                "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+                "from": "Appointed tip and EX-TENT",
+                "toward": "U13 CENTER and four faces",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Differentiated reference",
+                "source": "ConjointZero.regard/6 · Human two-ZERO addendum",
+                "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+                "from": "Upper ZERO Ray",
+                "toward": "Lower ZERO Voicing Boxing",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Physical support",
+                "source": "ConjointZero.cushion_probe/2 · WorkshopNeedleCollar.read/3",
+                "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+                "from": "Sacral PITTONING and two hips",
+                "toward": "Seat, Pan and Cushion",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Signed transmission",
+                "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT · WorkshopNeedleCollar.read/3",
+                "required": "Loaded Needle support, two physical XT attachments, Valve–Collar coupling and measured Cloth travel.",
+                "from": "Voice, Needle and Valve",
+                "toward": "Collar, Cloth and ordered XT/YT",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Physical support",
+                "source": "AtRestBodilySection.read/0 · source-world.json#/fixed/zero_one/0 · ConjointZero.regard/6",
+                "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+                "from": "Sacral support",
+                "toward": "Groundward Standing",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Provenance",
+                "source": "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+                "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+                "from": "Groundward Standing",
+                "toward": "Groundward Folder and File",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Lawful succession",
+                "source": "CardMotor.command/4 · ConjointTurnRegard.read/4",
+                "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+                "from": "Entering Card Motor Standing",
+                "toward": "Next FROM upon qualified RE-STEP",
+                "fitted_joint": null
+              }
+            ],
+            "continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            }
+          }
+        },
+        {
+          "id": 16,
+          "title": "Ordinary Regarding and Return",
+          "evidence": {
+            "read_only": true,
+            "entering_turn": 0,
+            "authored_receiver": null
+          }
+        }
+      ],
+      "units": "EX-TENT",
+      "regard_from": [
+        3.0,
+        1.63,
+        -3.0
+      ]
+    },
+    "B": {
+      "chart": "B",
+      "authority": "965ea23c8471204e9d227e8a707cfc08084e40bd",
+      "mounted": null,
+      "plates": [
+        {
+          "id": 1,
+          "title": "Whole Diorama",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  4.8,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -2.9
+                ]
+              ],
+              "center": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.62
+                ]
+              ],
+              "center": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "folder": {
+              "reverse": [
+                -0.0,
+                -1.0,
+                -0.0
+              ],
+              "origin": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "corners": [
+                [
+                  4.939339828220179,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ],
+                [
+                  4.939339828220179,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "eye": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "foot": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "computers": {
+              "real_pretend": {
+                "standing": "Source Filing apparatus through its little lateral Door.",
+                "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "signed": [
+                    6.0,
+                    1.9680000000000004,
+                    -0.06199999999999983
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                  "inverse_residual": 1.1102230246251565e-16
+                }
+              },
+              "pretend_pretend": {
+                "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+                "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "signed": [
+                    9.0,
+                    3.0199999999999996,
+                    -1.1
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 2,
+          "title": "Seat TOWARD Groundward",
+          "evidence": {
+            "zero": {
+              "upper": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              "lower": [
+                6.0,
+                2.0629999999999993,
+                -1.1680000000000001
+              ],
+              "comparison": {
+                "prepared": 45,
+                "difference": -9.735610317000003,
+                "reciprocal": 9.735610317000003,
+                "sixth": "invariant SIXTH",
+                "appointed_seventh": 35.264389683,
+                "material_head_confirmation": null,
+                "material_tail_pinning": null
+              }
+            },
+            "optics": {
+              "native": {
+                "eye": [
+                  3,
+                  1.63,
+                  -3
+                ],
+                "center": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "projectioning": [
+                  3,
+                  3.63,
+                  -1
+                ]
+              },
+              "signed": {
+                "eye": [
+                  6.0,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                "center": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "projectioning": [
+                  6.0,
+                  4.02,
+                  -3.23
+                ]
+              },
+              "source": "TraversalingPurchase.medium/0 · continuing-relationings.json#/wedging",
+              "native_delta": [
+                0,
+                2.0,
+                2
+              ],
+              "native_elevation": 45.0,
+              "offsets": {
+                "eye": 0.6299999999999999,
+                "projectioning": 0.6299999999999999
+              },
+              "signed_delta": [
+                0.0,
+                2.0,
+                -2.0
+              ]
+            },
+            "foot": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "title": "Grounding Folder PRETEND Square",
+          "evidence": {
+            "square": {
+              "reverse": [
+                -0.0,
+                -1.0,
+                -0.0
+              ],
+              "origin": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "corners": [
+                [
+                  4.939339828220179,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ],
+                [
+                  4.939339828220179,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "grounded_here": {
+              "id": "grounded-HERE",
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "boundary": [
+                [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 4,
+          "title": "Two Computer Standings",
+          "evidence": {
+            "computers": {
+              "real_pretend": {
+                "standing": "Source Filing apparatus through its little lateral Door.",
+                "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    3,
+                    0.46199999999999986,
+                    -3.051999999999999
+                  ],
+                  "signed": [
+                    6.0,
+                    1.9680000000000004,
+                    -0.06199999999999983
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                  "inverse_residual": 1.1102230246251565e-16
+                }
+              },
+              "pretend_pretend": {
+                "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+                "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+                "point": {
+                  "native": [
+                    6,
+                    1.5,
+                    -2
+                  ],
+                  "signed": [
+                    9.0,
+                    3.0199999999999996,
+                    -1.1
+                  ],
+                  "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                  "inverse_residual": 0.0
+                }
+              }
+            },
+            "physical_support": null,
+            "source_square": "grounded-HERE"
+          }
+        },
+        {
+          "id": 5,
+          "title": "Monitor frontal",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  4.8,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -2.9
+                ]
+              ],
+              "center": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "glass": {
+              "source": "cb:glass",
+              "corners": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -2.65
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -2.65
+                ]
+              ],
+              "center": [
+                6.0,
+                3.9904999999999995,
+                -2.0
+              ],
+              "dimensions": [
+                1.5999999999999996,
+                1.2999999999999998,
+                0.009000000000000119
+              ]
+            },
+            "projected_here": {
+              "id": "monitor-FOUR-projected-HERE",
+              "origin": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ],
+              "boundary": [
+                [
+                  4.0,
+                  4.02,
+                  0.0
+                ],
+                [
+                  8.0,
+                  4.02,
+                  0.0
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.0
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.0
+                ],
+                [
+                  4.0,
+                  4.02,
+                  0.0
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 6,
+          "title": "Finite SEAM edge section",
+          "evidence": {
+            "monitor": {
+              "source": "cb:monitor",
+              "corners": [
+                [
+                  4.8,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  4.8,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  4.8,
+                  4.029999999999999,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -1.1
+                ],
+                [
+                  7.2,
+                  4.01,
+                  -2.9
+                ],
+                [
+                  7.2,
+                  4.029999999999999,
+                  -2.9
+                ]
+              ],
+              "center": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "dimensions": [
+                2.4000000000000004,
+                1.7999999999999998,
+                0.020000000000000018
+              ]
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.62
+                ]
+              ],
+              "center": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "glass": {
+              "source": "cb:glass",
+              "corners": [
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  5.2,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  5.2,
+                  3.9949999999999997,
+                  -2.65
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -1.35
+                ],
+                [
+                  6.8,
+                  3.9859999999999998,
+                  -2.65
+                ],
+                [
+                  6.8,
+                  3.9949999999999997,
+                  -2.65
+                ]
+              ],
+              "center": [
+                6.0,
+                3.9904999999999995,
+                -2.0
+              ],
+              "dimensions": [
+                1.5999999999999996,
+                1.2999999999999998,
+                0.009000000000000119
+              ]
+            },
+            "depth_controls": [
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.02,
+                    0.02
+                  ],
+                  "axial_overlap": 0,
+                  "mounted_clearance": null,
+                  "signed_gap": 0.004999999999999893
+                },
+                "edge": 0.04
+              },
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.04,
+                    0.04
+                  ],
+                  "axial_overlap": 0.009000000000000119,
+                  "mounted_clearance": null,
+                  "signed_gap": -0.015000000000000124
+                },
+                "edge": 0.08
+              }
+            ]
+          }
+        },
+        {
+          "id": 7,
+          "title": "Cube and sensitivity comparison",
+          "evidence": {
+            "cubes": [
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.02,
+                    0.02
+                  ],
+                  "axial_overlap": 0,
+                  "mounted_clearance": null,
+                  "signed_gap": 0.004999999999999893
+                },
+                "vertices": [
+                  [
+                    5.98,
+                    3.9999999999999996,
+                    -1.98
+                  ],
+                  [
+                    6.02,
+                    3.9999999999999996,
+                    -1.98
+                  ],
+                  [
+                    6.02,
+                    3.9999999999999996,
+                    -2.02
+                  ],
+                  [
+                    5.98,
+                    3.9999999999999996,
+                    -2.02
+                  ],
+                  [
+                    5.98,
+                    4.039999999999999,
+                    -1.98
+                  ],
+                  [
+                    6.02,
+                    4.039999999999999,
+                    -1.98
+                  ],
+                  [
+                    6.02,
+                    4.039999999999999,
+                    -2.02
+                  ],
+                  [
+                    5.98,
+                    4.039999999999999,
+                    -2.02
+                  ]
+                ],
+                "edge": 0.04,
+                "edges": 12,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "center": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "inverse_residual": 6.037535533326008e-16,
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "area": 0.0016,
+                "signed_offsets": [
+                  -0.02,
+                  0.02
+                ],
+                "volume": 6.400000000000001e-5
+              },
+              {
+                "depth": {
+                  "glass": [
+                    -0.03400000000000003,
+                    -0.02499999999999991
+                  ],
+                  "cube": [
+                    -0.04,
+                    0.04
+                  ],
+                  "axial_overlap": 0.009000000000000119,
+                  "mounted_clearance": null,
+                  "signed_gap": -0.015000000000000124
+                },
+                "vertices": [
+                  [
+                    5.96,
+                    3.9799999999999995,
+                    -1.96
+                  ],
+                  [
+                    6.04,
+                    3.9799999999999995,
+                    -1.96
+                  ],
+                  [
+                    6.04,
+                    3.9799999999999995,
+                    -2.04
+                  ],
+                  [
+                    5.96,
+                    3.9799999999999995,
+                    -2.04
+                  ],
+                  [
+                    5.96,
+                    4.06,
+                    -1.96
+                  ],
+                  [
+                    6.04,
+                    4.06,
+                    -1.96
+                  ],
+                  [
+                    6.04,
+                    4.06,
+                    -2.04
+                  ],
+                  [
+                    5.96,
+                    4.06,
+                    -2.04
+                  ]
+                ],
+                "edge": 0.08,
+                "edges": 12,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "center": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "inverse_residual": 6.009258394948638e-17,
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ],
+                "area": 0.0064,
+                "signed_offsets": [
+                  -0.04,
+                  0.04
+                ],
+                "volume": 5.120000000000001e-4
+              }
+            ],
+            "dimensional_election": null
+          }
+        },
+        {
+          "id": 8,
+          "title": "Four lateral faces and two ends",
+          "evidence": {
+            "faces": [
+              {
+                "edge": 0.04,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "edge": 0.08,
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "faces": [
+                  {
+                    "normal": [
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    "order": [
+                      1,
+                      4,
+                      3,
+                      2
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      1.0,
+                      0.0
+                    ],
+                    "order": [
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      1.0
+                    ],
+                    "order": [
+                      1,
+                      2,
+                      6,
+                      5
+                    ]
+                  },
+                  {
+                    "normal": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      2,
+                      3,
+                      7,
+                      6
+                    ]
+                  },
+                  {
+                    "normal": [
+                      0.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "order": [
+                      3,
+                      4,
+                      8,
+                      7
+                    ]
+                  },
+                  {
+                    "normal": [
+                      -1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "order": [
+                      4,
+                      1,
+                      5,
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "operative_receiver": null
+          }
+        },
+        {
+          "id": 9,
+          "title": "Weddinging Ring",
+          "evidence": {
+            "opening": null,
+            "antecedent": "CR-123 Gallery decoder ring, retained separate from the Weddinging Ring",
+            "clearance": null,
+            "matched_section": null,
+            "registered_center": null,
+            "separate_table_annulus": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.62
+                ]
+              ],
+              "center": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            }
+          }
+        },
+        {
+          "id": 10,
+          "title": "Ribbon Passaging Way",
+          "evidence": {
+            "source": "MaterialRibbon.new/0 · finite stock reference",
+            "thickness": 0.04,
+            "depth_controls": [
+              {
+                "glass": [
+                  -0.03400000000000003,
+                  -0.02499999999999991
+                ],
+                "cube": [
+                  -0.02,
+                  0.02
+                ],
+                "axial_overlap": 0,
+                "mounted_clearance": null,
+                "signed_gap": 0.004999999999999893
+              },
+              {
+                "glass": [
+                  -0.03400000000000003,
+                  -0.02499999999999991
+                ],
+                "cube": [
+                  -0.04,
+                  0.04
+                ],
+                "axial_overlap": 0.009000000000000119,
+                "mounted_clearance": null,
+                "signed_gap": -0.015000000000000124
+              }
+            ],
+            "earliest_collision": null,
+            "mounted_passage": null
+          }
+        },
+        {
+          "id": 11,
+          "title": "Appointed tip and U13",
+          "evidence": {
+            "center": [
+              18.0,
+              5.02,
+              -2.6
+            ],
+            "tines": [
+              {
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    16.8,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    16.8,
+                    5.02,
+                    -3.8000000000000003
+                  ]
+                ]
+              },
+              {
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    19.2,
+                    5.02,
+                    -1.4000000000000001
+                  ],
+                  [
+                    19.2,
+                    5.02,
+                    -3.8000000000000003
+                  ]
+                ]
+              }
+            ],
+            "actual_return": {
+              "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+              "origin": null,
+              "target": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "direction": null,
+              "finite_line": null
+            },
+            "faces": [
+              {
+                "id": "grounded-HERE",
+                "origin": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      4.02,
+                      0.3999999999999999
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "forward": [
+                        -14.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.0,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      4.02,
+                      0.3999999999999999
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "forward": [
+                        -10.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        1.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -1.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.0,
+                      -5.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      0.019999999999999574,
+                      0.3999999999999999
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "forward": [
+                        -10.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.0,
+                      -5.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      0.019999999999999574,
+                      0.3999999999999999
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "forward": [
+                        -14.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        5.0,
+                        -3.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -5.0,
+                        3.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "FROM OUT OF THE GROUND FROM HERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    -1.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ]
+                ],
+                "boundary": [
+                  [
+                    4.0,
+                    4.02,
+                    0.3999999999999999
+                  ],
+                  [
+                    8.0,
+                    4.02,
+                    0.3999999999999999
+                  ],
+                  [
+                    8.0,
+                    0.019999999999999574,
+                    0.3999999999999999
+                  ],
+                  [
+                    4.0,
+                    0.019999999999999574,
+                    0.3999999999999999
+                  ],
+                  [
+                    4.0,
+                    4.02,
+                    0.3999999999999999
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12.0,
+                    3.0,
+                    -3.0
+                  ],
+                  "forward": [
+                    -12.0,
+                    -3.0,
+                    3.0
+                  ],
+                  "residual": 0.0,
+                  "face_forward": [
+                    -12.0,
+                    3.0,
+                    -3.0
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    -3.0,
+                    3.0
+                  ],
+                  "restored_center": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  "point": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "constitutional:HERE",
+                "origin": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -1.9999999999999998,
+                      -4.440892098500626e-16
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.7239117953136984,
+                      -3.804224496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      1.215775503697917,
+                      -0.3239117953136976
+                    ],
+                    "residual": 9.930136612989092e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        3.8042244963020826,
+                        -2.2760882046863022
+                      ],
+                      "forward": [
+                        -14.0,
+                        -3.8042244963020826,
+                        2.2760882046863022
+                      ],
+                      "residual": 1.9860273225978185e-15,
+                      "face_forward": [
+                        -14.0,
+                        -4.433136320944238,
+                        0.0019732465474724403
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        4.433136320944238,
+                        -0.0019732465474724403
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.0200000000000005,
+                        -2.5999999999999983
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -1.9999999999999998,
+                      -4.440892098500626e-16
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.7239117953136984,
+                      -3.804224496302083
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      1.215775503697917,
+                      -0.3239117953136976
+                    ],
+                    "residual": 9.930136612989092e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        3.8042244963020826,
+                        -2.2760882046863022
+                      ],
+                      "forward": [
+                        -10.0,
+                        -3.8042244963020826,
+                        2.2760882046863022
+                      ],
+                      "residual": 1.9860273225978185e-15,
+                      "face_forward": [
+                        -10.0,
+                        -4.433136320944238,
+                        0.0019732465474724403
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        4.433136320944238,
+                        -0.0019732465474724403
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.0200000000000005,
+                        -2.5999999999999983
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      1.9999999999999996,
+                      5.551115123125783e-16
+                    ],
+                    "inverse": [
+                      5.0,
+                      2.7760882046863014,
+                      -0.37077550369791723
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      4.649224496302082,
+                      -2.3760882046863023
+                    ],
+                    "residual": 8.881784197001252e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        0.37077550369791723,
+                        -0.22391179531369776
+                      ],
+                      "forward": [
+                        -10.0,
+                        -0.37077550369791723,
+                        0.22391179531369776
+                      ],
+                      "residual": 4.440892098500626e-16,
+                      "face_forward": [
+                        -10.0,
+                        -0.4331363209442385,
+                        0.001973246547473634
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        0.4331363209442385,
+                        -0.001973246547473634
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.5999999999999996
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      1.9999999999999996,
+                      5.551115123125783e-16
+                    ],
+                    "inverse": [
+                      1.0,
+                      2.7760882046863014,
+                      -0.37077550369791723
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      4.649224496302082,
+                      -2.3760882046863023
+                    ],
+                    "residual": 8.881784197001252e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        0.37077550369791723,
+                        -0.22391179531369776
+                      ],
+                      "forward": [
+                        -14.0,
+                        -0.37077550369791723,
+                        0.22391179531369776
+                      ],
+                      "residual": 4.440892098500626e-16,
+                      "face_forward": [
+                        -14.0,
+                        -0.4331363209442385,
+                        0.001973246547473634
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        0.4331363209442385,
+                        -0.001973246547473634
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.5999999999999996
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "UP OVER ACROSS FROM HERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.8583622481510416,
+                    -0.5130441023431511
+                  ],
+                  [
+                    0.0,
+                    0.5130441023431516,
+                    0.8583622481510416
+                  ]
+                ],
+                "boundary": [
+                  [
+                    4.0,
+                    1.215775503697917,
+                    -0.3239117953136976
+                  ],
+                  [
+                    8.0,
+                    1.215775503697917,
+                    -0.3239117953136976
+                  ],
+                  [
+                    8.0,
+                    4.649224496302082,
+                    -2.3760882046863023
+                  ],
+                  [
+                    4.0,
+                    4.649224496302082,
+                    -2.3760882046863023
+                  ],
+                  [
+                    4.0,
+                    1.215775503697917,
+                    -0.3239117953136976
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12.0,
+                    2.0875,
+                    -1.25
+                  ],
+                  "forward": [
+                    -12.0,
+                    -2.0875,
+                    1.25
+                  ],
+                  "residual": 8.881784197001252e-16,
+                  "face_forward": [
+                    -12.0,
+                    -2.433136320944238,
+                    0.0019732465474731065
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    2.433136320944238,
+                    -0.0019732465474731065
+                  ],
+                  "restored_center": [
+                    18.0,
+                    5.02,
+                    -2.599999999999999
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  "point": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "monitor-FOUR-projected-HERE",
+                "origin": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      0.3999999999999999,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      4.02,
+                      0.0
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        1.0,
+                        -2.6
+                      ],
+                      "forward": [
+                        -14.0,
+                        -1.0,
+                        2.6
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        -2.6,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        2.6,
+                        1.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      0.3999999999999999,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      4.02,
+                      0.0
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        1.0,
+                        -2.6
+                      ],
+                      "forward": [
+                        -10.0,
+                        -1.0,
+                        2.6
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        -2.6,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        2.6,
+                        1.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      5.0,
+                      4.4,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      8.0,
+                      4.02,
+                      -4.0
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        10.0,
+                        1.0,
+                        1.4
+                      ],
+                      "forward": [
+                        -10.0,
+                        -1.0,
+                        -1.4
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -10.0,
+                        1.4,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        10.0,
+                        -1.4,
+                        1.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0,
+                      0.0
+                    ],
+                    "inverse": [
+                      1.0,
+                      4.4,
+                      -1.0
+                    ],
+                    "receiver": null,
+                    "point": [
+                      4.0,
+                      4.02,
+                      -4.0
+                    ],
+                    "residual": 0.0,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        14.0,
+                        1.0,
+                        1.4
+                      ],
+                      "forward": [
+                        -14.0,
+                        -1.0,
+                        -1.4
+                      ],
+                      "residual": 0.0,
+                      "face_forward": [
+                        -14.0,
+                        1.4,
+                        -1.0
+                      ],
+                      "face_reverse": [
+                        14.0,
+                        -1.4,
+                        1.0
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "HERE HERE · transverse purchase",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    -1.0
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    0.0
+                  ]
+                ],
+                "boundary": [
+                  [
+                    4.0,
+                    4.02,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    4.02,
+                    0.0
+                  ],
+                  [
+                    8.0,
+                    4.02,
+                    -4.0
+                  ],
+                  [
+                    4.0,
+                    4.02,
+                    -4.0
+                  ],
+                  [
+                    4.0,
+                    4.02,
+                    0.0
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    12.0,
+                    1.0,
+                    -0.6000000000000001
+                  ],
+                  "forward": [
+                    -12.0,
+                    -1.0,
+                    0.6000000000000001
+                  ],
+                  "residual": 0.0,
+                  "face_forward": [
+                    -12.0,
+                    -0.6000000000000001,
+                    -1.0
+                  ],
+                  "face_reverse": [
+                    12.0,
+                    0.6000000000000001,
+                    1.0
+                  ],
+                  "restored_center": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  "point": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              },
+              {
+                "id": "field-side",
+                "origin": [
+                  9.0,
+                  2.6699999999999995,
+                  -3.5324999999999998
+                ],
+                "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+                "candidates": [
+                  {
+                    "local": [
+                      -2.0,
+                      -2.0000000000000004,
+                      -2.220446049250313e-16
+                    ],
+                    "inverse": [
+                      4.0,
+                      2.9064117953136965,
+                      -4.066724496302084
+                    ],
+                    "receiver": null,
+                    "point": [
+                      7.0,
+                      0.9532755036979168,
+                      -2.506411795313697
+                    ],
+                    "residual": 9.930136612989092e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        11.0,
+                        4.066724496302083,
+                        -0.09358820468630302
+                      ],
+                      "forward": [
+                        -11.0,
+                        -4.066724496302083,
+                        0.09358820468630302
+                      ],
+                      "residual": 1.7763568394002505e-15,
+                      "face_forward": [
+                        -11.0,
+                        -3.5387376577199596,
+                        -2.0060764369072523
+                      ],
+                      "face_reverse": [
+                        11.0,
+                        3.5387376577199596,
+                        2.0060764369072523
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.020000000000001,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 1
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      -2.0000000000000004,
+                      -2.220446049250313e-16
+                    ],
+                    "inverse": [
+                      8.0,
+                      2.9064117953136965,
+                      -4.066724496302084
+                    ],
+                    "receiver": null,
+                    "point": [
+                      11.0,
+                      0.9532755036979168,
+                      -2.506411795313697
+                    ],
+                    "residual": 9.930136612989092e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        7.0,
+                        4.066724496302083,
+                        -0.09358820468630302
+                      ],
+                      "forward": [
+                        -7.0,
+                        -4.066724496302083,
+                        0.09358820468630302
+                      ],
+                      "residual": 1.7763568394002505e-15,
+                      "face_forward": [
+                        -7.0,
+                        -3.5387376577199596,
+                        -2.0060764369072523
+                      ],
+                      "face_reverse": [
+                        7.0,
+                        3.5387376577199596,
+                        2.0060764369072523
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.020000000000001,
+                        -2.6
+                      ]
+                    },
+                    "boundary_index": 2
+                  },
+                  {
+                    "local": [
+                      2.0,
+                      2.0,
+                      5.551115123125783e-16
+                    ],
+                    "inverse": [
+                      8.0,
+                      4.958588204686302,
+                      -0.6332755036979165
+                    ],
+                    "receiver": null,
+                    "point": [
+                      11.0,
+                      4.386724496302082,
+                      -4.558588204686302
+                    ],
+                    "residual": 8.881784197001252e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        7.0,
+                        0.6332755036979174,
+                        1.958588204686302
+                      ],
+                      "forward": [
+                        -7.0,
+                        -0.6332755036979174,
+                        -1.958588204686302
+                      ],
+                      "residual": 1.3322676295501878e-15,
+                      "face_forward": [
+                        -7.0,
+                        0.4612623422800408,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        7.0,
+                        -0.4612623422800408,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.5999999999999988
+                      ]
+                    },
+                    "boundary_index": 3
+                  },
+                  {
+                    "local": [
+                      -2.0,
+                      2.0,
+                      5.551115123125783e-16
+                    ],
+                    "inverse": [
+                      4.0,
+                      4.958588204686302,
+                      -0.6332755036979165
+                    ],
+                    "receiver": null,
+                    "point": [
+                      7.0,
+                      4.386724496302082,
+                      -4.558588204686302
+                    ],
+                    "residual": 8.881784197001252e-16,
+                    "resolutioning": null,
+                    "center_comparison": {
+                      "reverse": [
+                        11.0,
+                        0.6332755036979174,
+                        1.958588204686302
+                      ],
+                      "forward": [
+                        -11.0,
+                        -0.6332755036979174,
+                        -1.958588204686302
+                      ],
+                      "residual": 1.3322676295501878e-15,
+                      "face_forward": [
+                        -11.0,
+                        0.4612623422800408,
+                        -2.006076436907252
+                      ],
+                      "face_reverse": [
+                        11.0,
+                        -0.4612623422800408,
+                        2.006076436907252
+                      ],
+                      "restored_center": [
+                        18.0,
+                        5.02,
+                        -2.5999999999999988
+                      ]
+                    },
+                    "boundary_index": 4
+                  }
+                ],
+                "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+                "basis": [
+                  [
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.8583622481510416,
+                    -0.5130441023431516
+                  ],
+                  [
+                    0.0,
+                    0.5130441023431516,
+                    0.8583622481510416
+                  ]
+                ],
+                "boundary": [
+                  [
+                    7.0,
+                    0.9532755036979168,
+                    -2.506411795313697
+                  ],
+                  [
+                    11.0,
+                    0.9532755036979168,
+                    -2.506411795313697
+                  ],
+                  [
+                    11.0,
+                    4.386724496302082,
+                    -4.558588204686302
+                  ],
+                  [
+                    7.0,
+                    4.386724496302082,
+                    -4.558588204686302
+                  ],
+                  [
+                    7.0,
+                    0.9532755036979168,
+                    -2.506411795313697
+                  ]
+                ],
+                "center_comparison": {
+                  "reverse": [
+                    9.0,
+                    2.35,
+                    0.9324999999999997
+                  ],
+                  "forward": [
+                    -9.0,
+                    -2.35,
+                    -0.9324999999999997
+                  ],
+                  "residual": 1.2560739669470201e-15,
+                  "face_forward": [
+                    -9.0,
+                    -1.538737657719959,
+                    -2.0060764369072523
+                  ],
+                  "face_reverse": [
+                    9.0,
+                    1.538737657719959,
+                    2.0060764369072523
+                  ],
+                  "restored_center": [
+                    18.0,
+                    5.0200000000000005,
+                    -2.599999999999999
+                  ]
+                },
+                "historical_center": {
+                  "id": "inscription-letter-13",
+                  "source": "u-bearing",
+                  "bearing": [
+                    0.0,
+                    1.0,
+                    0.0
+                  ],
+                  "point": [
+                    18.0,
+                    5.02,
+                    -2.6
+                  ]
+                },
+                "mounted_receiver": null,
+                "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+              }
+            ],
+            "fixed_bearing": [
+              0.0,
+              1.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": 12,
+          "title": "Reciprocal Return to the source Square",
+          "evidence": {
+            "folder": {
+              "reverse": [
+                -0.0,
+                -1.0,
+                -0.0
+              ],
+              "origin": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              "source": "GroundwardUpstanding.plate/2#/circle · source-world.json#/fixed/zero_one",
+              "forward": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "edge": 2.1213203435596424,
+              "standing": "PRETEND comparison",
+              "descriptor": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              },
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ],
+              "corners": [
+                [
+                  4.939339828220179,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  4.0806601717798205,
+                  0.3999999999999999
+                ],
+                [
+                  7.060660171779821,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ],
+                [
+                  4.939339828220179,
+                  1.9593398282201784,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "actual_descriptor_point": null,
+              "actual_support": null,
+              "authorized_acquired_file": null
+            },
+            "source_frame": {
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "basis": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              ]
+            },
+            "reverse_controls": [
+              {
+                "edge": 0.04,
+                "inverse_residual": 6.037535533326008e-16
+              },
+              {
+                "edge": 0.08,
+                "inverse_residual": 6.009258394948638e-17
+              }
+            ]
+          }
+        },
+        {
+          "id": 13,
+          "title": "Table and lower apparatus",
+          "evidence": {
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.62
+                ]
+              ],
+              "center": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "ground": {
+              "foot": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "gap": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  5.513602075535627,
+                  5.395741082975283,
+                  -2.822282026605916
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "through_sacral_comparison": [
+                [
+                  6.0,
+                  2.0629999999999993,
+                  -1.1680000000000001
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "world_zero": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            },
+            "xt": {
+              "first": {
+                "source": "InauguralComingAboard.seat",
+                "phase": "rest",
+                "mounted": null,
+                "filed_terrestrial_comparison": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "lateral_door_reference": [
+                  6.0,
+                  2.411212365889659,
+                  -0.12150000000000016
+                ],
+                "seat_taken": false,
+                "signed_seat": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              },
+              "second": {
+                "source": "InauguralComingAboard · exact Door/Pocketing",
+                "receipt": null,
+                "mounted": null
+              },
+              "mounted_joint": null
+            }
+          }
+        },
+        {
+          "id": 14,
+          "title": "Sacral PITTONING",
+          "evidence": {
+            "body": {
+              "probe": {
+                "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+                "parameter": 1.1636363636363638,
+                "point": [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ],
+                "grounding_line": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                  ],
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                ],
+                "three_native_pittons": [
+                  [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.78
+                  ],
+                  [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.78
+                  ],
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.7
+                  ]
+                ],
+                "projected_support": [
+                  [
+                    6.187101451878825,
+                    1.8983202279143248,
+                    -0.8800000000000001
+                  ],
+                  [
+                    5.842418738324553,
+                    1.95909709009775,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.8800000000000001
+                  ]
+                ],
+                "actual_contact": null,
+                "inside_cushion_face": true,
+                "inside_projected_support": false,
+                "pressure_law": null,
+                "support_edge_margins": [
+                  0.11320131292716785,
+                  -0.02319473953894334,
+                  -0.027539882582141254
+                ],
+                "support_minimum": -0.027539882582141254
+              },
+              "occupied_travel": null,
+              "landmarks": {
+                "sacral": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                "left_hip": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ],
+                "right_hip": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ]
+              },
+              "pan": {
+                "margin": -0.1499999999999999,
+                "occupiedPassageAvailable": false,
+                "point": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.6400000000000001
+                ],
+                "source": "operating-witness.json#/route/native/refusals/0"
+              }
+            },
+            "transmission": {
+              "inverse_residual": 4.440892098500626e-16,
+              "signed_relations": {
+                "xtToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                  ],
+                  [
+                    9.799426741543577,
+                    -2.6237437952199265,
+                    0.3999999999999999
+                  ]
+                ],
+                "xtTowardYt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -5.6
+                  ]
+                ],
+                "ytToXt": [
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    -5.6
+                  ],
+                  [
+                    6.0,
+                    2.0199999999999996,
+                    0.3999999999999999
+                  ]
+                ]
+              },
+              "xt": {
+                "first": {
+                  "source": "InauguralComingAboard.seat",
+                  "phase": "rest",
+                  "mounted": null,
+                  "filed_terrestrial_comparison": [
+                    6.0,
+                    4.02,
+                    -2.0
+                  ],
+                  "lateral_door_reference": [
+                    6.0,
+                    2.411212365889659,
+                    -0.12150000000000016
+                  ],
+                  "seat_taken": false,
+                  "signed_seat": [
+                    6.0,
+                    2.0199999999999996,
+                    -0.6000000000000001
+                  ]
+                },
+                "second": {
+                  "source": "InauguralComingAboard · exact Door/Pocketing",
+                  "receipt": null,
+                  "mounted": null
+                },
+                "mounted_joint": null
+              },
+              "cloth": {
+                "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+                "appointed_seventh_elevation": 35.264389683,
+                "loaded_deformation": null,
+                "prepared_elevation": 45,
+                "ordered_purchases": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "signed_elevation_difference": -9.735610317000003,
+                "width_and_height": [
+                  0.96,
+                  0.22
+                ]
+              },
+              "radius_limit": 0.004400869393409299,
+              "trial_forward": [
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "trial_reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "id": 15,
+          "title": "Whole Motor ledger",
+          "evidence": {
+            "provenance": {
+              "acquired_file": null,
+              "folder": {
+                "id": "synthetic-plate-root",
+                "label": "Synthetic Grounding Folder"
+              }
+            },
+            "interfaces": [
+              {
+                "relation": "Signed geometry",
+                "source": "ProjectioningLawU13.read/2 · AtRestOutreading.face_references/2",
+                "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+                "from": "Appointed tip and EX-TENT",
+                "toward": "U13 CENTER and four faces",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Differentiated reference",
+                "source": "ConjointZero.regard/6 · Human two-ZERO addendum",
+                "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+                "from": "Upper ZERO Ray",
+                "toward": "Lower ZERO Voicing Boxing",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Physical support",
+                "source": "ConjointZero.cushion_probe/2 · WorkshopNeedleCollar.read/3",
+                "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+                "from": "Sacral PITTONING and two hips",
+                "toward": "Seat, Pan and Cushion",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Signed transmission",
+                "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT · WorkshopNeedleCollar.read/3",
+                "required": "Loaded Needle support, two physical XT attachments, Valve–Collar coupling and measured Cloth travel.",
+                "from": "Voice, Needle and Valve",
+                "toward": "Collar, Cloth and ordered XT/YT",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Physical support",
+                "source": "AtRestBodilySection.read/0 · source-world.json#/fixed/zero_one/0 · ConjointZero.regard/6",
+                "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+                "from": "Sacral support",
+                "toward": "Groundward Standing",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Provenance",
+                "source": "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+                "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+                "from": "Groundward Standing",
+                "toward": "Groundward Folder and File",
+                "fitted_joint": null
+              },
+              {
+                "relation": "Lawful succession",
+                "source": "CardMotor.command/4 · ConjointTurnRegard.read/4",
+                "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+                "from": "Entering Card Motor Standing",
+                "toward": "Next FROM upon qualified RE-STEP",
+                "fitted_joint": null
+              }
+            ],
+            "continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            }
+          }
+        },
+        {
+          "id": 16,
+          "title": "Ordinary Regarding and Return",
+          "evidence": {
+            "read_only": true,
+            "entering_turn": 0,
+            "authored_receiver": null
+          }
+        }
+      ],
+      "units": "EX-TENT",
+      "regard_from": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ]
+    }
+  },
+  "fixture": "Unoccupied synthetic source comparison. No acquired File or mounting."
+}

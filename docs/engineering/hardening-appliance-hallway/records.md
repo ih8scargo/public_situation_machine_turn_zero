@@ -967,3 +967,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-152 Receiving Return](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr152-one-motor-xxxvi.json)
 - [CR-152 whole-course interface ledger and plate](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#whole-course-interface-ledger)
 - [CR-152 Verified Engineering Return](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr152-one-motor-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr152-one-motor-xxxvi/return.json)
+
+### Gobbs · CR-153 finite SEAM and Grounding Square
+
+- [CR-153 Receiving Return](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr153-finite-seam-xxxvi.json)
+- [CR-153 sixteen Regarding Plates](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#sixteen-regarding-plates) · [A/B source export](gobbs-groundward-standing/finite-seam-cr153-a-b.json)
+- [CR-153 Verified Engineering Return](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr153-finite-seam-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr153-finite-seam-xxxvi/return.json)
