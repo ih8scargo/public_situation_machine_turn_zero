@@ -1447,3 +1447,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr159-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr159-receiving/entry.json). Continuing ONE Flag through the appointed COB endpoint, reliable Crossing and signed Body Model from the sealed CR-158 transverse warrant.
 
 [Signed COB PINNING and Projectioning Crossing Return](bill-xxii-janusite-atlas/cob-pinning-cr159-xxvi.md) · [Exact native evidence](bill-xxii-janusite-atlas/cr159-cob/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr159-cob-pinning/return.json). Exact 63e6b8f6 / 33b6c752. Ordered PRETEND P is A (3,8.40,−3), while the retained /01 continuation terminal stays 6.934183441 away. Registered ONE, paired 1.50, Near/Far finite apertures, bodily √2, ordered ARC and writing/mark scopes. Actual mounted joint and integrated accessible CR-159 verification remain due.
+
+## Bill Green XXVI · CR-160 reciprocal Tuple Ships
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr160-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr160-receiving/entry.json). Opposed NINTH and Screen, prepared Head, acquired Tail and Purchasing Angle from exact Gobbs 9e304f0a / 14f4c77a.
