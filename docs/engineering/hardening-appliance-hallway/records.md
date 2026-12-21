@@ -787,3 +787,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Gallery PLAN DOOR Receiving Return](earline-tail-cr162-reciprocal-gallery/receiving.md) · predecessor 22b1508e and exact entering 55581d3d / 058a9e0e.
 - CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [B-first reciprocal Gallery, face and retained TURN Return](earline-tail-cr162-reciprocal-gallery/README.md) · [Signed invariant, owner-local and material evidence](earline-tail-cr162-reciprocal-gallery/evidence.json) · exact entering 55581d3d / 058a9e0e, 66 focused tests, independent B-first informational approach and no new retained detent.
+
+- CR-162 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-receiving.md) · [B-first invariant Gallery and reciprocal originating Sounding](earline-head-cr162.md) · [Exact signed and connected evidence](earline-head-cr162.json) · [Two-view plan](earline-head-cr162-gallery.svg) · exact 55581d3d at 058a9e0e, 35 native tests, two independent originating guards and two same-source visiting Returns.
