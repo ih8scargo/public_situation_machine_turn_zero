@@ -1,5 +1,6 @@
 import {Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
+import {pretendMissRows} from "./at-rest-directed-harbor"
 
 const view = camera => ({...camera, center: camera.center.clone()})
 const extent = value => Number.isFinite(value) ? value.toFixed(9) : "YELLOW"
@@ -316,6 +317,23 @@ export class AtRestRoomingFashion {
           `Collar inverse residual ${extent(fitment.collar_residual)} · Needle correspondence residual ${extent(fitment.needle_residual)}.`])
       }
     }
+    const wedging = reading.inaugural_wedging
+    if (wedging) {
+      const signed = wedging.charts[chart]
+      const successor = wedging.succeeding_confirmation
+      rows.push(
+        ["Inaugural WEDGING · signed ancestry", `Inherited HERE triangle ${pair(signed.triangle)} · prism thickness ${extent(wedging.trial.thickness)}. ` +
+          `Seat ${point(signed.seat)} · posterior stock edge ${pair(signed.posterior_edge)} · hip references ${pair(signed.hips)}. ` +
+          `Sacral PITTONING ${describe(signed.pittoning)} · Gallery threshold ${point(signed.threshold)} · ` +
+          `Sounding Cup ${point(signed.cup)}. Mounted ancestry held.`],
+        ["Ordered locative confirmation", `First occasion ${wedging.first_confirmation}. ` +
+          (successor ? `Successor ${successor.source} ${point(successor.address)} · occasion ${successor.occasion}.` : "Succeeding confirmation held.")])
+    }
+    const setoff = reading.projectioning_setoff
+    rows.push(["Table Projectioning reference", `Faces ${point(setoff.table_interval)} · thickness ${extent(setoff.table_thickness)} · ` +
+      `shortfalls ${point(setoff.shortfalls)} · midpoint ${extent(setoff.midpoint)} · offsets ${point(setoff.offsets)} · ` +
+      `intermediate level ${extent(setoff.intermediate_level)}. Mounted centerline held.`])
+    rows.push(...pretendMissRows(reading.pretend_miss, chart, {point, extent, describe}))
     this.renderMeasureRows(rows)
     this.drawMeasure()
   }

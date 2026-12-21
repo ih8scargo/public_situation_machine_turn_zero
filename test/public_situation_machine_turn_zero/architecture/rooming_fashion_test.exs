@@ -174,6 +174,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert settings.receiving_fitment.collar_residual < 1.0e-12
     assert settings.receiving_fitment.needle_residual < 1.0e-12
 
+    wedging = reading.inaugural_wedging
+    assert wedging.frame == settings.frame
+    assert wedging.trial.thickness == 0.04
+    assert wedging.succeeding_confirmation["source"] == settings.receiver
+    assert wedging.succeeding_confirmation["address"] == address
+    assert wedging.first_confirmation < wedging.succeeding_confirmation["occasion"]
+    assert is_nil(wedging.mounted)
+    triangle = wedging.charts["A"].triangle
+    assert triangle == [[3, 0, -4], [3, 1, -4], [3, 1, -3]]
+    assert wedging.charts["B"].triangle == Enum.map(triangle, &CardRelationings.point(&1, "B"))
+    assert wedging.charts["A"].seat == reading.two_froms.charts["A"].seat.from
+
+    setoff = reading.projectioning_setoff
+    assert_vectors(setoff.table_interval, [2.98, 3.02])
+    assert_in_delta setoff.table_thickness, 0.04, 1.0e-12
+    assert_vectors(setoff.shortfalls, [0.30, 0.32])
+    assert_in_delta setoff.midpoint, 0.31, 1.0e-12
+    assert_vectors(setoff.offsets, [-0.01, 0.01])
+    assert_in_delta setoff.intermediate_level, 3.01, 1.0e-12
+    assert is_nil(setoff.mounted_centerline)
+
+    miss = reading.pretend_miss
+
+    assert {miss.frame, miss.road, miss.pocket, miss.address, miss.revision} ==
+             {settings.frame, settings.road, settings.receiver, address, settings.revision}
+
+    assert is_nil(miss.consequential)
+    assert miss.interval == [[-0.15, 0.15], [-0.10, 0.10]]
+    eye = miss.charts["A"].rays.eye
+    light = miss.charts["A"].rays.light
+    refute eye.received
+    assert eye.aimed_received
+    assert light.aimed_received
+    refute eye.origin == light.origin
+    reciprocal_eye = miss.charts["B"].rays.eye
+    assert eye.deviation == reciprocal_eye.deviation
+    assert eye.offset.from == a.elected_address.toward
+    assert reciprocal_eye.offset.toward == CardRelationings.point(eye.offset.toward, "B")
+    assert eye.offset.return_from == eye.offset.toward
+    assert eye.offset.return_toward == eye.offset.from
+    assert_in_delta eye.offset.length, reciprocal_eye.offset.length, 1.0e-12
+
     a_courses =
       [a.reliable, a.elected_address, a.pointing, a.collar] ++
         Enum.map(a.table ++ a.settings, & &1.step)

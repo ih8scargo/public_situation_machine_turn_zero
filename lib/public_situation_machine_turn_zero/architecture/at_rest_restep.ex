@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestHarbor,
     AtRestNativeIII,
     CardRelationings,
     CardThreshold,
@@ -25,6 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     TraversalingPurchase
   }
 
+  alias PublicSituationMachineTurnZero.Workshop.HereWedging
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective."
@@ -244,6 +246,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       references = Computatorium.ordinary_road_measures(road)
       opening = references.opening
       zero = string["circle"]
+      froms = two_froms(cards, holding, frame, plan, road)
 
       {:ok,
        %{
@@ -266,8 +269,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            prepared_fraction: get_in(plan, ["ordinaryInterpolation", "fraction"]),
            supported_accommodation: nil
          },
-         two_froms: two_froms(cards, holding, frame, plan, road),
+         two_froms: froms,
          out_by_settings: out_by_settings(frame, plan, road, string),
+         inaugural_wedging: inaugural_wedging(cards, holding, frame, froms),
+         pretend_miss: pretend_miss(cards, frame, plan, road, string, froms),
+         projectioning_setoff: projectioning_setoff(references.cob),
          charts:
            Map.new(["A", "B"], fn chart ->
              {chart,
@@ -346,6 +352,141 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         error
     end
   end
+
+  defp projectioning_setoff(%{rise: [[_, structure, _], [_, cob, _]], source: source}) do
+    table = ResponsiveApproach.source()["table"]
+    [upper, _, lower, _] = table["paths"]
+    [_, top, _] = hd(upper)
+    [_, bottom, _] = hd(lower)
+    from = FurnishingSurface.geometry(0).seam_center
+    toward = ProjectioningManifold.reliable()["guide"]["origin"]
+    length = norm(sub(toward, from))
+    shortfalls = [length - (cob - structure), length - (cob - top)]
+    midpoint = Enum.sum(shortfalls) / 2
+
+    %{
+      source: source,
+      table_source: table["filing"],
+      table_interval: [bottom, top],
+      table_thickness: top - bottom,
+      shortfalls: shortfalls,
+      midpoint: midpoint,
+      offsets: Enum.map(shortfalls, &(&1 - midpoint)),
+      intermediate_level: cob - (length - midpoint),
+      mounted_centerline: nil
+    }
+  end
+
+  defp pretend_miss(
+         cards,
+         %{"anchor" => %{"door" => door}},
+         plan,
+         road,
+         string,
+         %{pocket: pocket, address: address} = froms
+       ) do
+    elected = Enum.find(InauguralComingAboard.pockets(door), &(&1["key"] == pocket))
+
+    with %{} <- elected,
+         %{} = reference <- CardThreshold.pocket_reference(elected, address, "A"),
+         %{} = miss <- AtRestHarbor.pretend_miss(plan, elected, reference) do
+      %{
+        office: miss.office,
+        source: miss.source,
+        frame: froms.frame,
+        rooming: froms.rooming,
+        opening_slice: froms.opening_slice,
+        road: road["registration"],
+        file:
+          Map.take(
+            get_in(FurnishingSurface.read(cards), ["draftSource", "descriptor"]),
+            ~w(id source revision)
+          ),
+        turn: plan["from"],
+        revision: plan["draftDigest"],
+        pocket: pocket,
+        address: address,
+        phase: elected["phaseIndex"],
+        interval: miss.interval,
+        preceding_bend: string["tail"]["precedingBendDegrees"],
+        consequential: nil,
+        charts: Map.new(["A", "B"], &{&1, miss_chart(miss, &1)})
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp pretend_miss(_, _, _, _, _, _), do: nil
+
+  defp miss_chart(miss, chart) do
+    %{
+      axle_source: miss.axle.source,
+      centerline: directed_read(miss.axle.origin, miss.center, chart),
+      axle_basis: Enum.map(miss.axle.basis, &signed_vector(&1, chart)),
+      face: signed_pair(miss.face, chart),
+      rays:
+        Map.new(miss.rays, fn {office, ray} ->
+          {office,
+           %{
+             origin: signed_point(ray.origin, chart),
+             direction: signed_vector(ray.direction, chart),
+             parameter: ray.hit && ray.hit.parameter,
+             forward: ray.forward,
+             received: ray.received,
+             aimed_received: match?(%{"inside" => true, "parameter" => t} when t > 0, ray.aimed),
+             deviation: ray.deviation,
+             offset: if(ray.hit, do: directed_read(miss.center, ray.hit.point, chart))
+           }}
+        end)
+    }
+  end
+
+  defp inaugural_wedging(cards, holding, %{"anchor" => %{"door" => door}}, %{} = froms) do
+    with %{"seat" => seat, "sacral" => sacral, "zeroToOne" => rail} = issuance <-
+           FirstXtLineage.issuing_origin(cards, holding),
+         %{"floorSource" => floor, "threshold" => threshold} <- ResponsiveApproach.rooming(door) do
+      %{wedge: trial} = HereWedging.model()
+      medium = TraversalingPurchase.medium()
+      [a, b] = rail
+      %{"left" => left, "right" => right} = medium["hips"]
+      [aft, forward] = Computatorium.native_world()["stock"]["cb:seat"]["bounds"]
+      [x_min, _, z_min] = aft
+      [x_max, top, _] = forward
+      posterior_edge = [[x_min, top, z_min], [x_max, top, z_min]]
+      successor = AtRestNativeIII.locative_receipts(cards).successor
+
+      %{
+        frame: froms.frame,
+        seat_occasion: issuance["seatOccasion"],
+        first_confirmation: issuance["confirmation"],
+        succeeding_confirmation:
+          successor && Map.take(successor, ~w(source address occasion predecessor)),
+        trial: %{source: trial.source, thickness: trial.thickness, inherited: trial.id},
+        floor_source: floor,
+        cup_source: "TraversalingPurchase.medium/0 · Sounding Cup and filed Sail Cloth",
+        mounted: nil,
+        charts:
+          Map.new(["A", "B"], fn chart ->
+            {chart,
+             %{
+               triangle: signed_pair(trial.points, chart),
+               seat: signed_point(seat, chart),
+               posterior_edge: signed_pair(posterior_edge, chart),
+               hips: signed_pair([left, right], chart),
+               pittoning: directed_read(seat, sacral, chart),
+               rail: directed_read(a, b, chart),
+               threshold: signed_point(threshold, chart),
+               cup: signed_point(medium["soundCup"], chart)
+             }}
+          end)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp inaugural_wedging(_, _, _, _), do: nil
 
   defp out_by_settings(
          %{"anchor" => %{"door" => door}, "one" => %{"source" => first}} = frame,

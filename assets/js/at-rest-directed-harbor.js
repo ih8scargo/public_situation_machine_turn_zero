@@ -37,6 +37,26 @@ export function traceLabel(trace, bounds) {
     " ("+finite+") · depth "+depth.toFixed(5)
 }
 
+export function pretendMissRows(read, chart, {point, extent, describe}) {
+  if (!read) return []
+  const signed = read.charts[chart]
+  const ray = (office, course) => {
+    const standing = course.received ? "finite comparison reaches the face" : "PRETEND MISS"
+    const offset = course.offset ? describe(course.offset) : "No transverse plane intersection."
+    const aimed = course.aimed_received ? "Elected aim reaches the finite face." : "Elected aim held."
+    return [office, `${standing} · from ${point(course.origin)} along ${point(course.direction)} · ` +
+      `parameter ${extent(course.parameter)} · receiver-local deviation ${point(course.deviation)} · ${offset} ${aimed}`]
+  }
+  return [
+    [read.office, `${read.pocket} ${point(read.address)} · phase ${read.phase} · TURN ${read.turn} · ` +
+      `finite local intervals ${read.interval.map(point).join(" / ")}. ` +
+      `Preceding Road bend ${extent(read.preceding_bend)}°. Consequential passage held.`],
+    ["Square Axle to elected reference", `${describe(signed.centerline)} · ${signed.axle_source}`],
+    ray("Filed Eye · PRETEND Regarding", signed.rays.eye),
+    ray("Independent Light · PRETEND Projectioning", signed.rays.light)
+  ]
+}
+
 function incidence(label, cut) {
   if (!cut) return label + " · no transverse centered Screen / SEVENTH cut"
   const point = p => p.map(x => x.toFixed(6)).join(", ")

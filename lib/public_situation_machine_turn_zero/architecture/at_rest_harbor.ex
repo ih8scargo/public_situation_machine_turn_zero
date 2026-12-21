@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
   @moduledoc "Signed Harbor, Bellows and Knotting Rail comparisons for the ordinary aperture."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
@@ -63,6 +64,52 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       local: local,
       face: Enum.map(local, &add(&1, origin)),
       half_width: width
+    }
+  end
+
+  @doc "Regard the filed Eye and Light against the same finite Pocketing as the elected aim."
+  def pretend_miss(
+        %{"pocket" => key, "address" => address, "plane" => %{"center" => center}} = plan,
+        %{"key" => key, "footprint" => face, "basis" => basis, "halfSpans" => spans},
+        %{"source" => key, "sourceAddress" => address, "point" => point}
+      ) do
+    with %{"pocket" => ^key, "address" => ^address, "face" => "A", "target" => target} = aim <-
+           plan["opticalPurchase"],
+         true <- norm(sub(target, center)) < 1.0e-9 and norm(sub(point, center)) < 1.0e-9 do
+      body = EmbodiedRegarding.read(aim["pivot"], aim["monitorDatum"], nil, "A")
+      axle = AtRestAxleSection.read()
+
+      %{
+        office: "Oscillationing Airiness Gauge · Observationing Harbor",
+        source: aim["source"],
+        axle: Map.take(axle, [:source, :origin, :basis]),
+        center: center,
+        face: face,
+        interval: Enum.map(spans, &[-&1, &1]),
+        rays: %{
+          eye: miss_ray(body["eye"], aim["eye"], face, center, basis),
+          light: miss_ray(body["light"], aim["projection"], face, center, basis)
+        },
+        physical_passage: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def pretend_miss(_, _, _), do: nil
+
+  defp miss_ray(%{"origin" => origin, "direction" => direction}, aimed, face, center, basis) do
+    hit = ProjectioningManifold.incidence(face, origin, direction)
+
+    %{
+      origin: origin,
+      direction: direction,
+      hit: hit,
+      forward: match?(%{parameter: t} when t > 0, hit),
+      received: match?(%{inside: true, parameter: t} when t > 0, hit),
+      deviation: hit && CardThreshold.chart(hit.point, center, basis),
+      aimed: aimed["receiving"]
     }
   end
 
