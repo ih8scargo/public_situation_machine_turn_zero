@@ -693,3 +693,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-149 Independent Sounding Return](earline-head-cr149-sounding.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-149 Registry readback addendum](earline-tail-cr149-registry-readback.md#b-first-source-return-addendum) · latest PRINT check and exact declared-versus-expanded Projectioning Law ancestry.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-149 forward U13 Return addendum](earline-tail-cr149-forward-u13.md#b-first-source-return-addendum) · CR-150 publication check, exact forward U13 guard and the separate finite HERE endpoint.
+- [EARLINE FROM HERE · Head A · XXXVI Standing-Down Handoff](earline-head-standing-down-xxxvi-cr149.md) · CR-149 U13, ONE Rod custody, exact executable and successor audition.
