@@ -741,3 +741,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-157 reciprocal witness and carried CR-156 exact re-anchor](earline-tail-cr157/README.md) · exact 08831383 / 51f9349e. Both ordinary Returns and all eight CR-156 exact Gagings verified, 67 focused tests, source-to-native Civic, helix and Pathway inquiry. First absent source join and same-occurrence reciprocal authority filed separately.
 
 - CR-157 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr157-sounding.md) · [Source and connected replay](earline-head-cr157-evidence.json)
+
+- CR-158 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr158-receiving.md)
