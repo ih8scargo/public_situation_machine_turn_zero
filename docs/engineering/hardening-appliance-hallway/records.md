@@ -1381,3 +1381,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-157 Closure TOWARD HERE
 
 - [CR-157 Receiving Return](bill-xxii-janusite-atlas/tupleship-cr157-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr157-reciprocal-readiness/entry.json). Independent reciprocal Card, Cage, helix, Flat and exact owner-local Return witness.
+
+## Bill Green XXVI · CR-157 Three Entrances signed source Return
+
+[December 7 recovery and signed three-entrance Return](bill-xxii-janusite-atlas/three-entrances-cr157-xxvi.md) · [Native replay evidence](bill-xxii-janusite-atlas/cr157-entrances/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr157-source-audit/return.json). Exact Gobbs 08831383. The inherited Voicing/Cage, paired Flats, indexed helix and surveyed Door readers provide bounded ordinary operands. The next composed wire needs the current source/material/station-to-Door receipt and differentiated owner-local authority. The actual globular envelope, mounted Elevator, reciprocal release and TURN remain held.
