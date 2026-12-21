@@ -146,12 +146,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
         }
       },
       "table" => table_comparison(cards, proposal),
-      "inscriptions" =>
-        Enum.map(
-          ["THIS ONE MACHINE FOR EVERY ONE", "THIS ONE MACHINE FOUR EVERY ONE"],
-          &inscription/1
-        ),
-      "inscriptionAncestry" => inscription("THE PUBLIC SITUATION MACHINE"),
+      "inscriptions" => inscription_references(),
+      "inscriptionAncestry" => inscription_ancestry(),
       "additionalU" => %{"office" => "U · ZERO WITH BEARINGING", "signedBarCorrespondence" => nil}
     }
   end
@@ -322,13 +318,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhReference do
     [u, cross(n, u), n]
   end
 
+  @doc "Read the paired Bar inscriptions as lexical references in their filed order."
+  def inscription_references do
+    Enum.map(
+      ["THIS ONE MACHINE FOR EVERY ONE", "THIS ONE MACHINE FOUR EVERY ONE"],
+      &inscription/1
+    )
+  end
+
+  def inscription_ancestry, do: inscription("THE PUBLIC SITUATION MACHINE")
+
   defp inscription(text) do
-    counts = text |> String.split() |> Enum.map(&String.length/1)
+    letters = text |> String.replace(" ", "") |> String.graphemes()
+    count = length(letters)
+    middle = div(count, 2)
+    center_length = rem(count, 2)
+    words = String.split(text)
+
+    word_addresses =
+      words
+      |> Enum.with_index(1)
+      |> Enum.map_reduce(1, fn {word, ordinal}, first ->
+        last = first + String.length(word) - 1
+        {%{"word" => word, "ordinal" => ordinal, "letters" => [first, last]}, last + 1}
+      end)
+      |> elem(0)
+
+    counts = Enum.map(words, &String.length/1)
 
     %{
       "text" => text,
       "wordCounts" => counts,
-      "letters" => Enum.sum(counts),
+      "letters" => count,
+      "spaces" => Enum.count(String.graphemes(text), &(&1 == " ")),
+      "wordAddresses" => word_addresses,
+      "centering" => [
+        letters |> Enum.take(middle) |> Enum.join(),
+        letters |> Enum.slice(middle, center_length) |> Enum.join(),
+        letters |> Enum.drop(middle + center_length) |> Enum.join()
+      ],
+      "geometry" => nil,
       "source" => @appointment
     }
   end

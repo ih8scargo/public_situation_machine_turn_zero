@@ -411,6 +411,34 @@ export class RecursiveRegarding {
       ],focus:this.focus,aspect:this.aspect,chart:this.side,index:null,
         embodying:{input,plane,line,diagonal:body.unit_diagonal,placement:body.sacral_to_monitor}}
     }
+    if (this.focus==="braining-stemming") {
+      const {charts, inscriptions}=a.outreading.braining_stemming
+      const squares=charts[this.side]
+      const square=squares[this.stage]
+      const count=squares.length+inscriptions.length
+      const options={count,index:this.stage,focus:this.focus,aspect:this.aspect,chart:this.side}
+      if (square) {
+        const fmt=point=>"["+point.map(value=>value.toFixed(6)).join(", ")+"]"
+        const ordered=square.candidates.map(row=>row.boundary_index+" "+fmt(row.local)).join(" · ")
+        const residual=Math.max(...square.candidates.map(row=>row.residual))
+        const center=a.outreading.u13.charts?.[this.side]?.center
+        const note="Filed "+square.office+" · local origin "+fmt(square.origin)+
+          (center ? " · appointed U13 CENTER "+fmt(center) : "")+
+          ". Ordered boundary vertices "+ordered+". Maximum chart inverse residual "+
+          residual.toExponential(2)+". Four Resolutionings and their mounted receiver remain YELLOW."
+        return {...options,title:square.id,note,bindings:square.candidates.map(row=>({
+          id:square.id+" / "+row.boundary_index,source:square.source,point:row.point
+        })),face_reference:square}
+      }
+      const inscription=inscriptions[this.stage-squares.length]
+      const [left,middle,right]=inscription.centering
+      const centering=middle ? [left,middle,right].join(" │ ") : [left,right].join(" │ ")
+      const words=inscription.wordAddresses.map(row=>row.ordinal+" "+row.word+" "+
+        row.letters.join("–")).join(" · ")
+      return {...options,title:inscription.text,note:centering+" · "+inscription.letters+
+        " letters · "+inscription.spaces+" spaces. Letter positions "+words+
+        ". Signed geometry remains YELLOW.",bindings:[],inscription}
+    }
     if (this.focus==="u13-mount") {
       const model=a.outreading.u13
       const mount=model.charts?.[this.side]?.mounting
@@ -661,6 +689,16 @@ export class RecursiveRegarding {
         this.embodyingFace = panel(plane.corners)
         for (const foot of input.feet) mark(plane.corners[foot-1],color.blocked)
         line(previewLine(plane,input).points,color.active)
+      }
+    }
+    if (this.focus==="braining-stemming") {
+      const square=a.outreading.braining_stemming.charts.A[this.stage]
+      if (square) {
+        panel(square.boundary.slice(0,4))
+        for (const row of square.candidates) mark(row.point,color.four)
+        mark(square.origin,color.outer)
+        const center=a.outreading.u13.charts?.A?.center
+        if (center) mark(center,color.active)
       }
     }
     if (this.focus==="u13-mount") {

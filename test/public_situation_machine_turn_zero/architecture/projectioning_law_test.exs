@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestHarbor,
+    AtRestOutreading,
     AtRestScene,
     BoundedStageOne,
     CardMotor,
@@ -12,7 +13,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     InscriptionResolution,
     ProjectioningLaw,
     ProjectioningLawU13,
-    RoundaboutRegarding
+    RoundaboutRegarding,
+    SeventhReference
   }
 
   test "the available Cage and signed phase observations keep integrated qualification closed" do
@@ -128,6 +130,81 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert %{letters: [_ | _]} = ProjectioningLaw.catalogue(relabelled)
     assert %{refusal: word_refusal} = ProjectioningLaw.u13(relabelled)
     assert word_refusal =~ "U13 CENTER"
+  end
+
+  test "catalogue identity preserves its office while altered native geometry refuses registration" do
+    phase = %{opened_yt_toward_yt: nil}
+    letters = InscriptionResolution.letters()
+    assert ProjectioningLaw.catalogue(letters).geometry == %{standing: "REGISTERED", refused: []}
+
+    for {index, field, value} <- [
+          {4, "tangent", [0, 0, -1]},
+          {17, "point", [3, 3, 3]},
+          {18, "left", [0, 0, 0]}
+        ] do
+      changed = put_in(letters, [Access.at(index), "samples", Access.at(0), field], value)
+      id = "inscription-letter-#{index + 1}"
+      law = ProjectioningLaw.read(phase, changed)
+
+      assert length(law.catalogue.letters) == 25
+      assert law.catalogue.geometry == %{standing: "REFUSED", refused: [id]}
+      assert {:error, [refusal]} = ProjectioningLaw.require_integrated(law)
+      assert refusal =~ id
+    end
+  end
+
+  test "four ordered native squares reciprocate without electing the proposed Resolutionings" do
+    a = AtRestOutreading.face_references("A")
+    b = AtRestOutreading.face_references("B")
+
+    assert Enum.map(a, & &1.id) ==
+             ~w(grounded-HERE constitutional:HERE monitor-FOUR-projected-HERE field-side)
+
+    for {here, across} <- Enum.zip(a, b) do
+      assert here.id == across.id
+      assert across.origin == CardRelationings.point(here.origin, "B")
+      assert across.boundary == Enum.map(here.boundary, &CardRelationings.point(&1, "B"))
+      assert here.mounted_receiver == nil
+      assert across.mounted_receiver == nil
+
+      for {left, right} <- Enum.zip(here.candidates, across.candidates) do
+        assert left.boundary_index == right.boundary_index
+        assert right.point == CardRelationings.point(left.point, "B")
+        assert left.resolutioning == nil
+        assert right.resolutioning == nil
+        assert left.residual < 1.0e-12
+        assert right.residual < 1.0e-12
+
+        Enum.zip_with(left.local, right.local, fn x, y -> assert_in_delta x, y, 1.0e-12 end)
+      end
+    end
+  end
+
+  test "source inscriptions distinguish centered Letter, crossing, spaces and fourth word" do
+    [for_read, four_read] = SeventhReference.inscription_references()
+    ancestry = SeventhReference.inscription_ancestry()
+
+    assert ancestry["centering"] == ["THEPUBLICSIT", "U", "ATIONMACHINE"]
+    assert for_read["centering"] == ["THISONEMACHI", "N", "EFOREVERYONE"]
+    assert four_read["centering"] == ["THISONEMACHIN", "", "EFOUREVERYONE"]
+    assert for_read["letters"] == 25
+    assert four_read["letters"] == 26
+    assert for_read["spaces"] == four_read["spaces"] and four_read["spaces"] == 5
+
+    assert Enum.at(for_read["wordAddresses"], 3) == %{
+             "word" => "FOR",
+             "ordinal" => 4,
+             "letters" => [15, 17]
+           }
+
+    assert Enum.at(four_read["wordAddresses"], 3) == %{
+             "word" => "FOUR",
+             "ordinal" => 4,
+             "letters" => [15, 18]
+           }
+
+    assert for_read["geometry"] == nil
+    assert four_read["geometry"] == nil
   end
 
   test "both U13 tines reciprocate and native finite HERE remains distinct from the mounting and LOCKING" do

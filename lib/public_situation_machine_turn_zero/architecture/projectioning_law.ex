@@ -64,9 +64,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   def require_integrated(%{catalogue: %{letters: [_ | _]}, u13: %{refusal: refusal}}),
     do: {:error, [refusal]}
 
-  def require_integrated(%{catalogue: %{letters: [_ | _]}, u13: u13}) do
+  def require_integrated(%{catalogue: %{letters: [_ | _]} = catalogue, u13: u13}) do
     if ProjectioningLawU13.registered?(u13) do
-      integrated_requirements()
+      require_catalogue_geometry(catalogue)
     else
       {:error,
        [
@@ -77,6 +77,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
 
   def require_integrated(%{catalogue: %{letters: [_ | _]}}),
     do: {:error, ["The appointed U13 geometric offices are unregistered."]}
+
+  defp require_catalogue_geometry(%{geometry: %{refused: []}}), do: integrated_requirements()
+
+  defp require_catalogue_geometry(%{geometry: %{refused: [_ | _] = ids}}),
+    do: {:error, ["The authored Cage geometry differs at " <> Enum.join(ids, ", ") <> "."]}
+
+  defp require_catalogue_geometry(_),
+    do: {:error, ["The authored Cage geometry registration is required."]}
 
   defp integrated_requirements do
     {:error,
@@ -248,6 +256,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   def u13(source_letters) when is_list(source_letters),
     do: ProjectioningLawU13.read(catalogue(source_letters), source_letters)
 
+  defp catalogue_geometry(source_letters) do
+    fields = ~w(id index letter word relations samples)
+
+    refused =
+      Enum.zip(source_letters, InscriptionResolution.letters())
+      |> Enum.reject(fn {submitted, filed} ->
+        Map.take(submitted, fields) == Map.take(filed, fields)
+      end)
+      |> Enum.map(fn {_, filed} -> filed["id"] end)
+
+    %{standing: if(refused == [], do: "REGISTERED", else: "REFUSED"), refused: refused}
+  end
+
   def catalogue(source_letters) when is_list(source_letters) do
     identities =
       source_letters
@@ -275,7 +296,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
       %{
         inscription: @inscription,
         source: "civic-registration.json#/registration/inscription/letters",
-        letters: identities
+        letters: identities,
+        geometry: catalogue_geometry(source_letters)
       }
     else
       %{

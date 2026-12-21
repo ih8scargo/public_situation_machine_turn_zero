@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
     InscriptionResolution,
     OrdinaryFraming,
     SeatEqualization,
+    SeventhReference,
     TerminalBearinging,
     TheatreStanding,
     TraversalingPurchase
@@ -71,7 +72,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEncompassing do
       },
       held: Map.take(election.subject, [:revision, :pocket, :address, :turn]),
       tail: election.subject.tail["point"],
-      inscriptions: ["THIS ONE MACHINE FOR EVERY ONE", "THIS ONE MACHINE FOUR EVERY ONE"],
+      inscriptions: Enum.map(SeventhReference.inscription_references(), & &1["text"]),
       inherited_entry: entry(cards),
       mount: nil,
       scan_receipt: nil,

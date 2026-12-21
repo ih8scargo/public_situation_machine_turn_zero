@@ -240,6 +240,34 @@ async function furnish(actor, firstChart) {
     assert.deepEqual(await camera(),entryCamera)
     assert.deepEqual(await state(),beforeAtlas)
     console.log("U13 ZEROETH exact Return",firstChart,"·",build)
+    await press("atlas-focus","braining-stemming")
+    const squares=[]
+    for (let i=0;i<4;i++) {
+      const here=(await atlas()).face_reference
+      squares.push(here.id)
+      assert.equal(here.candidates.length,4)
+      assert.equal(here.mounted_receiver,null)
+      assert.ok(here.candidates.every(row=>row.resolutioning===null && row.residual<1e-12))
+      await press("side")
+      const across=(await atlas()).face_reference
+      assert.equal(across.id,here.id)
+      assert.ok(across.candidates.every(row=>row.residual<1e-12))
+      await press("side")
+      await press("atlas-step","1")
+    }
+    assert.deepEqual(squares,["grounded-HERE","constitutional:HERE","monitor-FOUR-projected-HERE","field-side"])
+    assert.equal((await atlas()).inscription.centering[1],"U")
+    await press("atlas-step","1")
+    assert.deepEqual((await atlas()).inscription.centering,["THISONEMACHI","N","EFOREVERYONE"])
+    await press("atlas-step","1")
+    const four=(await atlas()).inscription
+    assert.deepEqual(four.centering,["THISONEMACHIN","","EFOUREVERYONE"])
+    assert.equal(four.spaces,5)
+    assert.equal(four.geometry,null)
+    await press("atlas-return")
+    assert.deepEqual(await camera(),entryCamera)
+    assert.deepEqual(await state(),beforeAtlas)
+    console.log("CR-150 signed square and inscription exact Return",firstChart,"·",build)
     await press("atlas-focus","outreading")
     const outreading = await atlas()
     assert.match(outreading.note, /18\/25 = \.72.*\.75 bodily/)

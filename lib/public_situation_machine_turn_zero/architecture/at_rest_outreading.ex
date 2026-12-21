@@ -4,15 +4,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestTableGauge,
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     Computatorium,
     InscriptionResolution,
     ProjectioningLaw,
-    RoundaboutRegarding
+    RoundaboutRegarding,
+    SeventhReference
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @intervals [10, 12, 16, 24]
   @law "ac8d5a5bcce9098ab2936f61fbe6bc67d41e536d · Projectioning Law · N18/M19"
@@ -29,6 +31,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
       law: @law,
       lettering: lettering,
       u13: u13,
+      braining_stemming: %{
+        inscriptions: [
+          SeventhReference.inscription_ancestry() | SeventhReference.inscription_references()
+        ],
+        charts: Map.new(~w(A B), &{&1, face_references(&1)})
+      },
       boundaries:
         Enum.map(@intervals, fn count ->
           for index <- 0..count, do: boundary(count, index)
@@ -67,6 +75,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
            }}
         end)
     }
+  end
+
+  @doc "Read the Card Motor's four filed square boundaries in their own signed frames."
+  def face_references(chart) when chart in ~w(A B) do
+    project = &CardRelationings.point(&1, chart)
+
+    Enum.map(CardRelationings.source()["squares"], fn %{
+                                                        "id" => id,
+                                                        "office" => office,
+                                                        "center" => center,
+                                                        "boundary" => [a, b, _, d, a] = boundary
+                                                      } ->
+      origin = project.(center)
+      u = unit(sub(b, a))
+      v = unit(sub(d, a))
+      basis = Enum.map([u, v, cross(u, v)], &ClaspedSections.vector(&1, chart))
+
+      candidates =
+        for {corner, index} <- Enum.with_index(Enum.take(boundary, 4), 1) do
+          signed = project.(corner)
+          local = CardThreshold.chart(signed, origin, basis)
+          restored = CardThreshold.resolve(local, origin, basis)
+          inverse = CardRelationings.native_point(restored, chart)
+
+          %{
+            boundary_index: index,
+            point: signed,
+            local: local,
+            inverse: inverse,
+            residual: norm(sub(inverse, corner)),
+            resolutioning: nil
+          }
+        end
+
+      %{
+        id: id,
+        office: office,
+        source: "priv/grounding/twentieth/lawful-relationings.json#/squares",
+        origin: origin,
+        basis: basis,
+        boundary: Enum.map(boundary, project),
+        candidates: candidates,
+        mounted_receiver: nil
+      }
+    end)
   end
 
   @doc "Keep the zero-based inherited boundary address and give it a signed centered reference."
