@@ -1315,3 +1315,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-152 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr152-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr152-receiving/return.json). ONE Flag OVER ACROSS. Human whole-Motor charge received against verified CR-151 executable and seal. Actual loaded fit and consequential TURN remain held.
+
+## Bill Green XXVI · CR-152 ONE Motor signed source Return
+
+[Signed source Return](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.md) · [Orthographic plate](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.svg) · [Interface ledger](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr152-source-audit/return.json). Native 4ce6a3dc reference read preserves both ZERO offices and the separate Folder relation. Two negative support margins at the sacral-through-Groundward trial. Actual load, originating and Groundward support, and consequential TURN remain held.
