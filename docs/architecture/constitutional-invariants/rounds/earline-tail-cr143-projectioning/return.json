@@ -1,0 +1,422 @@
+{
+  "entry": {
+    "commit": "c46f19ca08a2d7a36e7f8fc05dc91428df257936",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr143-projectioning/entry.json"
+  },
+  "candidate": "9c0f624554144b5d37c365d9ba8236b7165a2265",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr143-projectioning/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr143-projectioning.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "3e2f8cd36ec313f851faf15b5ea2c3dcad3c47b1",
+    "profile": "Earline documentary and independent controlled source diagnostics on separately named native executable. Head A retains operative Sounding custody."
+  },
+  "register": {
+    "commit": "9c0f624554144b5d37c365d9ba8236b7165a2265",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-026": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-027": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-030": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-037": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-047": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-055": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Preserve signed source, receiver, appointment, scope and custody across the read-only pair and exact informational Return."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Keep the inherited hold and filed adverse comparisons. The signed preview, cancellation and computational antecedent supply no release."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The entry preflight covered 138 dependencies. Exact native 340ffc02 passed 39 focused tests and the two independent signed paired-Bar source matrices.",
+      "evidence": {
+        "commit": "9c0f624554144b5d37c365d9ba8236b7165a2265",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr143-projectioning.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "This round ran native source fixtures. Connected UI and any new consequential event remain with the separately witnessed qualified path."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Reconstructed the finite Door-plane miss, R62 and SEAM source distinctions, same-reference changing geometry, exact Return, prepared Closure refusal and stable separate accounts.",
+      "evidence": {
+        "commit": "9c0f624554144b5d37c365d9ba8236b7165a2265",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr143-projectioning.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back the published Return, Hallway index and issue #37 pointer after publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "The scoped documentary round changes no protected archive."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Head A retains the ONE Sounding Rod at S. Tail B source Regarding only.",
+    "Carry bounded IA-03 GREEN, N18 MISS and Station 24 negative. Hold actual /03, fitted Seat/Axle/Monitor, matched attachment, installed Wall/PITON/FIVE, P1/P5, K-to-W, SEAM/Cage, WIDTH/PINNING, second XT, TWELVE, Road-to-OAG, physical balances/LOAD, full assurance and Human acceptance."
+  ]
+}
