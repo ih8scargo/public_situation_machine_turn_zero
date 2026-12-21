@@ -292,7 +292,7 @@ export class RecursiveRegarding {
       const plane = rows[this.stage]
       const fmt = p => "["+p.map(n=>n.toFixed(6)).join(", ")+"]"
       const cut = ({hit}) => !hit ? "no rectangular cut" :
-        `t ${hit.parameter.toFixed(6)} · UV ${fmt(hit.uv)} · ${hit.inside && hit.parameter >= 0 ? "forward finite face" : "MISS"}`
+        `n·d ${hit.signed.toFixed(6)} · t ${hit.parameter.toFixed(6)} · UV ${fmt(hit.uv)} · ${hit.inside && hit.parameter >= 0 ? "forward finite face" : "MISS"}`
       const frame = plane.frame
       const note = frame ?
         `n = ${fmt(frame.equation.normal)} · n·x = ${frame.equation.constant.toFixed(6)} · finite bounds ${fmt(frame.widths)}. Eye ${cut(plane.rays.eye)}. Light ${cut(plane.rays.light)}. Mounted coupling held.` :
@@ -456,6 +456,7 @@ export class RecursiveRegarding {
       if (current.frame) panel(current.frame.corners)
       if (next?.frame) line(next.frame.corners,color.outer,{closed:true,dashed:true})
       line(a.planes.bar,color.four)
+      line(a.planes.seam,color.six,comparison)
       mark(a.planes.eighth_reference,color.six)
       for (const [name,ray] of Object.entries(current.rays)) {
         const ink = name==="eye"?color.active:color.blocked

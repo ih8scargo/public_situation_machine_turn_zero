@@ -7,7 +7,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlanes do
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
-    NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     TransverseCircuit,
@@ -42,6 +41,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlanes do
 
     %{
       eighth_reference: perch.eighth_reference,
+      seam: ProjectioningManifold.reliable()["seam"],
       bar: Computatorium.reference().bar,
       charts: Map.new(~w(A B), &{&1, rows(book, rays, &1)})
     }
