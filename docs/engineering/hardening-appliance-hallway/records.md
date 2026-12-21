@@ -1381,3 +1381,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-157 Closure TOWARD HERE
 
 - [CR-157 Receiving Return](bill-xxii-janusite-atlas/tupleship-cr157-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr157-reciprocal-readiness/entry.json). Independent reciprocal Card, Cage, helix, Flat and exact owner-local Return witness.
+
+- [Verified CR-157 entering-build Return](bill-xxii-janusite-atlas/tupleship-cr157-xxv.md#verified-entering-build-return) · [Signed evidence](bill-xxii-janusite-atlas/cr157-xxv-witness/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr157-reciprocal-readiness/return.json). Exact Gobbs `08831383` / `51f9349e`. Native source reversal, connected station preview, both synthetic owner-local chart cycles and settled Return/reload; integrated station-to-Door and reciprocal transfer witness pending.
