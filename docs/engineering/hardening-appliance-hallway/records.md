@@ -973,3 +973,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-153 Receiving Return](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr153-finite-seam-xxxvi.json)
 - [CR-153 sixteen Regarding Plates](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#sixteen-regarding-plates) · [A/B source export](gobbs-groundward-standing/finite-seam-cr153-a-b.json)
 - [CR-153 Verified Engineering Return](gobbs-groundward-standing/finite-seam-cr153-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr153-finite-seam-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr153-finite-seam-xxxvi/return.json)
+
+### Gobbs · CR-154 N│E Crossing and Pivoting Bar
+
+- [CR-154 Receiving Return](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr154-ne-azimuth-xxxvi.json)
+- [CR-154 eight OAG Gagings](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#eight-oag-gagings-in-the-one-diorama) · [Vector Plates](gobbs-groundward-standing/ne-azimuth-cr154-plates.svg) · [A/B replay](gobbs-groundward-standing/ne-azimuth-cr154-a-b.json)
+- [CR-154 Verified Engineering Return](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr154-ne-azimuth-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr154-ne-azimuth-xxxvi/return.json)
