@@ -9,6 +9,72 @@ const coilingRelations = ["from", "through", "toward"]
 
 const edgeModes = ["wall", "ground", "inclined"]
 
+function outreadingReading(model, plane, chart, stage) {
+  const signed = model.charts[chart]
+  const {lettering, boundaries, termini} = model
+  const fmt = point => "[" + point.map(value => value.toFixed(6)).join(", ") + "]"
+  const references = [{id:"Table center · OAG",source:model.appointment,point:signed.table_center},
+    {id:"Fixed Seat",source:signed.coil_source,point:signed.fixed_seat}]
+  const body = ".75 bodily Relationing remains at the fixed Seat."
+  const boundary = boundaries[stage - 1]
+  const coil = signed.coil[stage - 8]
+  let title, note, bindings = references
+  if (stage === 0) {
+    title = ".72 OAG Regarding · fixed .75 bodily datum"
+    note = lettering.refusal ?? ("N18/M19 boundary 18/25 = .72 FOR Regarding. " + body +
+      " Difference .03. On a hypothetical common FOUR only, 2.88 and 3.00 differ by .12 EX-TENT." +
+      " Signed OAG axes: ACROSS " + fmt(signed.oag.across) + " · UP BY " + fmt(signed.oag.up) +
+      " · OUT BY " + fmt(signed.oag.out) + ". The drawn Table and Seat are the registered references.")
+  } else if (boundary) {
+    const {intervals,zero} = boundary[0]
+    title = "ZERO THROUGH center · " + intervals + " intervals"
+    note = (intervals + 1) + " boundary positions. Inherited center index " + zero +
+      " reads as ZERO. r = i − " + zero + " and Return i = r + " + zero +
+      ". Signed domain −" + zero + " through +" + zero +
+      ". Positions 0, " + zero + ", " + intervals +
+      " retain their original addresses. This chart gives ordinal offsets."
+  } else if (stage === 5) {
+    title = "THIRTEEN · reciprocal termini"
+    note = "Two 12-interval courses keep " + termini.separate_positions +
+      " distinct positions. " + termini.conditional_shared_positions +
+      " positions across " + termini.combined_intervals +
+      " intervals require a proven common endpoint. Three THIRTEENs give " + termini.three_counts +
+      ". The shared terminal is unelected."
+  } else if (stage === 6) {
+    title = "PRETEND Return Line · N–M"
+    note = "Regarding TOWARD U. Return FROM the appointed N18/M19 boundary .72 in the ordered Letter register." +
+      " Normalized reference only. COB makes no mark."
+  } else if (stage === 7) {
+    title = "Actual Return Line · U TOWARD HERE held"
+    const candidates = lettering.actual?.candidates.map(row =>
+      row.id + " " + row.word + " · conditional center " + row.center.toFixed(2) +
+      (row.cage_point ? " · prepared Cage " + fmt(row.cage_point) : "")).join(" and ")
+    const cuts = Object.entries(plane.rays).map(([name, ray]) =>
+      name + " " + fmt(ray.origin) + (ray.hit ? " · near-face t " + ray.hit.parameter.toFixed(6) : " · parallel"))
+    note = (candidates ?? lettering.refusal) +
+      ". The prepared Cage coordinates retain their source frame. Actual U requires an appointed same-occurrence spatial address and a finite directed cut toward seated HERE." +
+      " Light stands independently OVER ACROSS. Existing " + cuts.join(" · ") + "."
+  } else if (!coil) {
+    const gallery = signed.gallery
+    title = "ROUNDABOUT Gallery · prospective LANDINGING"
+    note = "Placed terminal " + fmt(gallery.placed_terminal) + " and Rail destination " +
+      fmt(gallery.rail_destination.point) + " retain separate FROMs and signed directions." +
+      " The intervening support and appointed finite receiver remain unregistered."
+    bindings = [{id:gallery.rail_destination.id,source:"RoundaboutRegarding.rail_destination/1",
+      point:gallery.rail_destination.point}]
+  } else {
+    title = "Helical Coiling · index " + coil.address + " of 16"
+    note = "Native neighbors " + coil.neighbors.join(" → ") + " · center ZERO offset " + coil.signed_address + " · chord weight " + coil.weight.toFixed(2) +
+      " · signed point " + fmt(coil.point) + " · reverse direction " + fmt(coil.reverse) +
+      " · inverse index " + coil.return_address.toFixed(6) + ". " +
+      coil.degrees.toFixed(1) + "° outgoing / " + (-coil.degrees).toFixed(1) +
+      "° reciprocal from the same origin. A 180° duty spans four inherited station steps." +
+      " Finite chord Regarding retains both termini. A receiving LANDINGING is held."
+    bindings = [{id:"Helical Coiling · " + coil.neighbors.join(" → "),source:signed.coil_source,point:coil.point}]
+  }
+  return {title,note,bindings,count:9+signed.coil.length,boundary,coil}
+}
+
 function macaroniReading(model, chart, station) {
   const signed = model.charts[chart]
   const frame = signed.frames[station]
@@ -157,7 +223,10 @@ export class RecursiveRegarding {
     if (action === "atlas-view") this.aspect = value
     if (action === "atlas-step") {
       const count=this.atlasRead().count
-      if(count) this.stage=(this.stage+Number(value)+count)%count
+      if (this.focus==="outreading") {
+        const next = this.stage+Number(value)
+        if (["1","-1"].includes(value) && next>=0 && next<count) this.stage=next
+      } else if (count) this.stage=(this.stage+Number(value)+count)%count
       if (this.focus==="doors") this.door=(this.door+Number(value)+8)%8
       if (this.focus==="cards") this.card=Math.min(9,Math.max(0,this.card+Number(value)))
     }
@@ -287,6 +356,10 @@ export class RecursiveRegarding {
   atlasRead() {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
+    if (this.focus==="outreading") {
+      const read = outreadingReading(a.outreading,a.planes.charts[this.side][0],this.side,this.stage)
+      return {...read,index:this.stage,focus:this.focus,aspect:this.aspect,chart:this.side}
+    }
     if (this.focus==="planes") {
       const rows = a.planes.charts[this.side]
       const plane = rows[this.stage]
@@ -449,6 +522,32 @@ export class RecursiveRegarding {
     const r=a.seating
     const sw=a.sweep
     const seal=a.seal
+    if (this.focus==="outreading") {
+      const native = a.outreading.charts.A
+      const sample = native.coil[this.stage-8]
+      if (sample) {
+        line(native.stations,color.outer)
+        line(sample.neighbors.map(index=>native.stations[index]),color.six)
+        mark(sample.point)
+      } else if (this.stage>=8) {
+        const gallery = native.gallery
+        line(native.stations,color.outer)
+        mark(gallery.placed_terminal,color.six)
+        mark(gallery.rail_destination.point)
+      } else {
+        line([native.table_from,native.table_toward],color.four)
+        mark(native.table_center)
+        mark(native.fixed_seat,color.six)
+        if (this.stage===7) {
+          const plane = a.planes.charts.A[0]
+          panel(plane.frame.corners)
+          for (const [name,ray] of Object.entries(plane.rays)) {
+            const end = vector(ray.origin).add(vector(ray.direction)).toArray()
+            line([ray.origin,end],name==="eye"?color.active:color.blocked,comparison)
+          }
+        }
+      }
+    }
     if (this.focus==="planes") {
       const rows = a.planes.charts.A
       const current = rows[this.stage]

@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     AtRestMacaroni,
     AtRestOnOn,
     AtRestPlanes,
+    AtRestOutreading,
     AtRestSeatBack,
     AtRestSuccessor,
     AtRestStringing,
@@ -101,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     %{
       sweep: sweep,
       planes: AtRestPlanes.read(owner_cards, NinthPerch.read()),
+      outreading: AtRestOutreading.read(helix),
       seating: seating,
       seal: seal,
       tamping: tamp,

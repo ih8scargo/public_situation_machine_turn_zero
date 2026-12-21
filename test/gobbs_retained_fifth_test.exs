@@ -90,6 +90,58 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert acquired.signed_corners == prepared.prepared.signed_corners
   end
 
+  test "center ZERO keeps every original boundary address and rejects foreign domains" do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestOutreading
+
+    for count <- [10, 12, 16, 24], index <- 0..count do
+      boundary = AtRestOutreading.boundary(count, index)
+      assert boundary.zero == div(count, 2)
+      assert boundary.signed == index - boundary.zero
+      assert AtRestOutreading.boundary_return(count, boundary.signed) == boundary
+    end
+
+    for count <- [10, 12, 16, 24] do
+      assert AtRestOutreading.boundary(count, -1) == nil
+      assert AtRestOutreading.boundary(count, count + 1) == nil
+      assert AtRestOutreading.boundary_return(count, -div(count, 2) - 1) == nil
+      assert AtRestOutreading.boundary_return(count, div(count, 2) + 1) == nil
+    end
+
+    assert AtRestOutreading.boundary(25, 12) == nil
+    assert AtRestOutreading.boundary(12, 6.0) == nil
+  end
+
+  test "Outreading retains the bodily datum, distinct U addresses and reciprocal finite chords" do
+    alias PublicSituationMachineTurnZero.Architecture.{AtRestOutreading, HelicalNext}
+    helix = HelicalNext.reference()
+    reading = AtRestOutreading.read(helix)
+    assert reading.lettering.appointed_reference == [18, 25]
+    assert reading.lettering.bodily_reference == [3, 4]
+    assert reading.lettering.pretend.mark == nil
+    assert reading.lettering.actual.elected == nil
+    assert reading.lettering.actual.finite_line == nil
+    assert reading.termini.shared_endpoint == nil
+    assert reading.charts["A"].fixed_seat == helix.seat
+
+    assert Enum.map(reading.lettering.actual.candidates, & &1.id) ==
+             ["inscription-letter-5", "inscription-letter-13"]
+
+    for {a, b} <- Enum.zip(reading.charts["A"].coil, reading.charts["B"].coil) do
+      assert b.point == CardRelationings.point(a.point, "B")
+      assert a.return_residual < 1.0e-12
+      assert b.return_residual < 1.0e-12
+      assert a.reverse == Enum.map(a.direction, &(-&1))
+      assert_in_delta a.return_weight + a.weight, 1, 1.0e-12
+    end
+
+    assert hd(reading.charts["A"].coil).point == hd(helix.stations).point
+    assert List.last(reading.charts["A"].coil).point == List.last(helix.stations).point
+    assert Enum.at(reading.charts["A"].coil, 8).degrees == 180
+    assert AtRestOutreading.interpolate(helix, -0.5, "A") == nil
+    assert AtRestOutreading.interpolate(helix, 16.5, "A") == nil
+    assert AtRestOutreading.interpolate(helix, 8, "foreign") == nil
+  end
+
   test "the adjoining registered planes preserve their signed faces and separate rays", s do
     alias PublicSituationMachineTurnZero.Architecture.{AtRestPlanes, NinthPerch}
     planes = AtRestPlanes.read(s.draft, NinthPerch.read())
