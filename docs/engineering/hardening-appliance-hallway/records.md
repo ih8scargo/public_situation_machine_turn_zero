@@ -979,3 +979,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-133 SIX and SIX through FOUR
 
 [Signed sectional Return](bill-xxii-janusite-atlas/six-four-six-cr133-xxvi.md) · TWO FROMs, finite FOUR controls, conditional LANDING and pinned IA-03 candidate replay.
+
+## Bill Green XXVI · CR-134 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr134-xxvi.md) · ONE Flag OVER ACROSS.
