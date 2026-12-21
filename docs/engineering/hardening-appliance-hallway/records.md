@@ -669,3 +669,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-144 Receiving Return](earline-tail-cr144-through-fold.md#receiving-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-144 B-first Source Return](earline-tail-cr144-through-fold.md#b-first-source-return) · reciprocal Wall Cards, Projectioning Law, station and grip bounds, no-mark and exact Return.
 - [EARLINE FROM HERE · Head A · XXXVI · CR-144 Receiving Return](earline-head-cr144-receiving.md)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-144 Independent Sounding Return](earline-head-cr144-sounding.md)
