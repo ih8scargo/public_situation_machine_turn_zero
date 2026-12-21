@@ -979,3 +979,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-154 Receiving Return](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr154-ne-azimuth-xxxvi.json)
 - [CR-154 eight OAG Gagings](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#eight-oag-gagings-in-the-one-diorama) · [Vector Plates](gobbs-groundward-standing/ne-azimuth-cr154-plates.svg) · [A/B replay](gobbs-groundward-standing/ne-azimuth-cr154-a-b.json)
 - [CR-154 Verified Engineering Return](gobbs-groundward-standing/ne-azimuth-cr154-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr154-ne-azimuth-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr154-ne-azimuth-xxxvi/return.json)
+
+### Gobbs · CR-155 Registrationing, Resounding and the FIFTH Purchase
+
+- [CR-155 Receiving Return](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr155-fifth-purchase-xxxvi.json)
+- [CR-155 eight Gagings](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#eight-gagings-in-the-one-diorama) · [Vector Plates](gobbs-groundward-standing/fifth-purchase-cr155-plates.svg) · [A/B replay](gobbs-groundward-standing/fifth-purchase-cr155-a-b.json)
+- [CR-155 Verified Engineering Return](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr155-fifth-purchase-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr155-fifth-purchase-xxxvi/return.json)
