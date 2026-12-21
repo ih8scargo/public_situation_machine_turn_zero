@@ -1343,3 +1343,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-154 N│E and OAG signed source Return
 
 [Signed Return and eight Gagings](bill-xxii-janusite-atlas/ne-crossing-cr154-xxvi.md) · [Numerical operands](bill-xxii-janusite-atlas/ne-crossing-cr154/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr154-source-audit/return.json). Exact d2e4bf43. XT TO XT is 270° native plan and 0° preview. Separate vertical Collar directions have azimuth NIL. Finite 2.4 Bar bounds give positional stations −3…+3. Authored junction and actual SEAM remain held.
+
+## Bill Green XXV · CR-154 reciprocal OAG Regarding Return
+
+[Signed Return and Views B–G](bill-xxii-janusite-atlas/ne-crossing-cr154-xxv.md) · [Replay evidence](bill-xxii-janusite-atlas/cr154-xxv-plates/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr154-reciprocal-oag/return.json). B-first transported angles, native +X Bar pivot, archived Road/Bar and finite Glass refusals, and differentiated Folder returns. The ordered E14 receiving section and actual swept fit remain NIL.
