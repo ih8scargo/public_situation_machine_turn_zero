@@ -1271,3 +1271,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-150 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr150-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-receiving/return.json). Human hand-delivery received. U13, the candidate face-local Resolutionings, reciprocal FOR/FOUR and the Registry root inquiry enter the continuing Bill locality. AT REST YELLOW.
+
+## Bill Green XXV · CR-150 signed FOR/FOUR Return
+
+[Signed Closure TOWARD HERE Return](bill-xxii-janusite-atlas/for-four-cr150-xxv.md) · [B-first and Inscriptioning plate](bill-xxii-janusite-atlas/for-four-cr150-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr150-review/return.json). Recovered the historical paired Inscriptioning instructioning and separate phase hypothesis. Sixteen ordered native face corner comparisons and 121 station-pair inverses replayed. The 16 operative Resolutioning slots, mounted U13 Bearing and finite material Return remain held. AT REST YELLOW.
