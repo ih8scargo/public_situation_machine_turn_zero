@@ -1191,3 +1191,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-146 signed NINTH and SEVENTH planes
 
 [Signed Return](bill-xxii-janusite-atlas/ninth-seventh-planes-cr146-xxvi.md) · [Scaled A/B plate](bill-xxii-janusite-atlas/ninth-seventh-planes-cr146-xxvi.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr146-audit/return.json). Moved FOUR and native SEVENTH meet along a 3.625106664-extent chord at 62.838542189° between ordered normals. NINTH’s readable plate is separated by at least 1.460282981 along X. The signed mounted joint and consequential election remain open. 26 focused tests on 80571e14. AT REST YELLOW.
+
+## Bill Green XXV · CR-146 Standing UPON NINTH
+
+[Signed Return](bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md) · B-first adjoining planes, signed returns and supported receiver.
