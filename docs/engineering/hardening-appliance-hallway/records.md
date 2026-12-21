@@ -942,7 +942,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 ## Bill Green XXVI · CR-131 First under-Seat binding
 
-[Signed Card 0 Return](bill-xxii-janusite-atlas/seat-cr131-xxvi.md) · ordered stock interference and the missing bearing or relief.
+[Signed Card 0 Return](bill-xxii-janusite-atlas/seat-cr131-xxvi.md) · ordered stock interference and the missing bearing or relief. [Same-elected-N Seat operand for Gobbs](bill-xxii-janusite-atlas/seat-cr131-xxvi.md#same-elected-n-seat-operand-for-gobbs).
 
 ## Bill Green XXV · CR-131 Reciprocal Fitment
 
