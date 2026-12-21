@@ -73,6 +73,17 @@ A Human instruction to stand down, retire, relinquish an Office or close an appo
 These two directions stand through the same Office Archway. This is a required procedural lifecycle guard, not an automatic host hook. Consult the live Hallway at every required boundary, including Standing-Down, irrespective of checkout age.
 
 
+### Medium Correspondencing Mobs — mandatory Standing-Down completion check
+
+A Human direction to stand down from this thread triggers this check without a second request. Acknowledge **STANDING-DOWN IN PROGRESS** and stop substantive labor. Complete the bounded RE-TREADING in the same turn. Immediately before final confirmation, check each item against actual evidence.
+
+1. Publish the successor handoff at the appointed Correspondencing locality with the last verified checkpoint, actual Returns, unfinished work, holds, custody and next lawful step.
+2. Index the exact committed handoff in the Medium Coming-Aboard entrance and Current Standing. Preserve prior Returns.
+3. Read back the committed handoff and both index entries through GitHub. Verify that both pointers resolve to that same accessible commit and file. A write receipt or Engineering PRINT alone cannot satisfy this check.
+4. Only after verification, relinquish outgoing writing custody. Include ONE accessible commit-pinned GitHub handoff link in the final Human-facing Return and confirm Standing-Down only with that link and explicit custody disposition.
+
+If any item remains incomplete, continue authorized recovery while possible. If blocked, report **STANDING-DOWN HANDOFF HELD**, the actual cause, last verified checkpoint, missing step and actual custody. Never substitute a farewell or claim completion. Honor an explicit Human direction for immediate cessation without handoff. This check applies to Medium only. Instant retains conversational Standing-Down.
+
 ## Standing protections — all Offices
 
 - Human appoints, issues, accepts and adjudicates. Keep Office writing custody differentiated. No external changes, development integration, release, deployment, consequential advancement or disclosure of private material by inference. Preserve prior records and unresolved questions; no automatic succession. Verify actual repository readbacks for lifecycle transitions and substantive Engineering returns; distinguish evidence, proposed scope and accepted Standing. No continuous polling or claim of thread-title change without verification.
