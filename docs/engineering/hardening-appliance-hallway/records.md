@@ -1027,3 +1027,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-136 Reciprocal Projectioning Purchases
 
 [Signed Return](bill-xxii-janusite-atlas/projectioning-purchases-cr136-xxv.md) · Two owner-local Returns, finite receiving and stock controls, conditional .04 and ordered Valve exit.
+
+## Bill Green XXVI · CR-137 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr137-xxvi.md) · ONE Flag OVER ACROSS.
