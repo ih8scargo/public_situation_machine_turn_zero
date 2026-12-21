@@ -1043,3 +1043,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-137 Seated Reference and Reciprocal SEAM
 
 [Signed Return](bill-xxii-janusite-atlas/seated-reference-cr137-xxv.md) · Seat-rooted B, finite gate and SEAM inventory, guarded RE-STEP and separate Stringing and Chaining accounts.
+
+## Bill Green XXV · CR-138 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr138-xxv.md) · Reciprocal Table, raised COB, YT Ray/Light and distinct SEAM offices.
