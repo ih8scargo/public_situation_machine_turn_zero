@@ -721,3 +721,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · CR-154 N│E and OAG Outward Sounding](earline-head-cr154-sounding.md) · eight signed source views, two-owner ordinary Table/Bar and settled Return, finite mounts held.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-154 N│E Crossing Reciprocal Return](earline-tail-cr154/README.md#ne-crossing-reciprocal-return) · eight OAG study views, signed B-first source inverse, finite SEAM controls and re-anchored sixteen native plates.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-154 exact native OAG follow-through](earline-tail-cr154/exact-oag.md#exact-candidate-follow-through) · eight native gaging packets, B intermediate camera adverse, exact closing Return and TURN 0.
+
+- CR-155 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr155-receiving.md)

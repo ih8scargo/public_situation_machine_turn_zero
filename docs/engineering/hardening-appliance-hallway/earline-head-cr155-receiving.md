@@ -1,0 +1,9 @@
+# EARLINE FROM HERE · Head A · CR-155 Receiving Return
+
+CR-155 was received by individual Human hand-delivery. The Head A Stationing Locality remains `inspection/earline-atlas-native`, with outward Sounding at [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7925068469). CR-154 is closed. The CR-155 entry passed preflight with 137 closed dependencies under the [Head A PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39ae83b03267b0f4552dd417918e2a01ab66e07c/docs/correspondencing/conjoint-recommissioning-xxxvi-cr155-invitationing-registrationing-resounding-fifth-purchase-2026-12-21.md#earline-from-here--head-a).
+
+ONE Rod is last evidenced with Head A at S, chart A (3, 1.63, −3) and chart B (6, 2.02, −1.23). Tail B's exact OAG follow-through records no acknowledgment. The Head A entry recovers the live Engineering Lanternings, protected Morphologies and #35–37. [Tail B follow-through](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cc566b5d0396a9de14cfcf87b1887ea1fba2f7c0/docs/engineering/hardening-appliance-hallway/earline-tail-cr154/exact-oag.md#exact-candidate-follow-through)
+
+The entry warrants independent read-only study on exact Gobbs executable `09eae29bd99b3e261cbacc5e82bdd23ef48ef1dd` and seal `3eec4e1f85d902caabc6a39ebc10be44b2111d19`. The scope is ordinary Bobbing, two disposable owner locals, exact connected Return, separation of Registrationing and disclosure, finite independent ray incidence, and the prospective source bounds of the FIFTH. Human Confirmation, source availability, possession and material succession retain their existing authority. [#35 warrant](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7924870340)
+
+**AT REST YELLOW · ONE ROD AT S · COMMON ONWARD.**
