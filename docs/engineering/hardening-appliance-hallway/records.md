@@ -985,3 +985,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-155 Receiving Return](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr155-fifth-purchase-xxxvi.json)
 - [CR-155 eight Gagings](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#eight-gagings-in-the-one-diorama) · [Vector Plates](gobbs-groundward-standing/fifth-purchase-cr155-plates.svg) · [A/B replay](gobbs-groundward-standing/fifth-purchase-cr155-a-b.json)
 - [CR-155 Verified Engineering Return](gobbs-groundward-standing/fifth-purchase-cr155-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr155-fifth-purchase-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr155-fifth-purchase-xxxvi/return.json)
+
+### Gobbs · CR-156 FOUR enclosure, reciprocal PANE and Square Axle
+
+- [CR-156 Receiving Return](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr156-square-axle-xxxvi.json)
