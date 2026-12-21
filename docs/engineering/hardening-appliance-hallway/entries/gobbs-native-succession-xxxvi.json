@@ -1,0 +1,129 @@
+{
+  "office": "Gobbs · XXXVI · CR-141 · Native address and source-keyed succession",
+  "authority": {
+    "commit": "a137c0124edabcc67de50597c3c17f67046e3201",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-native-succession-five-support-forward-2026-12-20.md",
+    "section": "Gobbs — Constructioning ROUNDABOUT",
+    "sha256": "9d029183c6a44fa0f0b256c9f14a5f88955a331dac80c38f604db8a8f1e33fb4"
+  },
+  "antecedent": "765d1f9a3a0485d7b193bdc0ed48b482075b8fd3",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-02 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-05 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-14 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-18 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-21 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-25 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-46 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-54 through owner-local signed Pocketing succession, exact numeric address and guarded Return.",
+      "plan": "carry"
+    }
+  ]
+}
