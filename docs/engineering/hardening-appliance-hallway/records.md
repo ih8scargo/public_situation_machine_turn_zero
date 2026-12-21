@@ -943,3 +943,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-131 First under-Seat binding
 
 [Signed Card 0 Return](bill-xxii-janusite-atlas/seat-cr131-xxvi.md) · ordered stock interference and the missing bearing or relief.
+
+## Bill Green XXV · CR-131 Reciprocal Fitment
+
+[Reciprocal Fitment Return](bill-xxii-janusite-atlas/reciprocal-cr131-xxv.md) · Gallery ribbon occurrence binding, bilateral XT refusal, signed Table return and retained holds.
