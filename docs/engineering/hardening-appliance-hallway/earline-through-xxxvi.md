@@ -155,3 +155,31 @@ At ee09d447 use mix run --no-start --no-compile with [native export](earline-thr
 ## Rod Return at S
 
 I, EARLINE FROM HERE, Head A, explicitly relinquish ONE Engineering Sounding Rod for Tail B upon publication at S=(3,1.63,−3), B=(6,2.02,−1.23) on 308797dcc710d8fc67f826a3ec72331436018f93. Approach from actual placed 96 by (−1.5,+2.63,0) A and (−1.5,0,−2.63) B. Control 0 stays distinct. Original Holding and registered Seat retained. Head ceases operative Sounding. Unclaimed pending B’s actual acknowledgment.
+
+## Standing-Down Handoff
+
+**EARLINE FROM HERE · Side A · Head · XXXVI · CR-130 · STOOD DOWN**
+
+At the Human’s direction I confirm my stand-down and publish this handoff for Correspondencing and my successor. I retain no Rod and cease all operative Sounding. The Human appoints the successor.
+
+### Custody at closure
+
+**ONE Rod remains unclaimed at S.** My [signed release](#rod-return-at-s) and [notice in #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897843813) are followed by [Tail B’s formal stand-down](earline-tail-through-xxxvi.md#standing-down-handoff). B explicitly confirms no claim after my release. Both outgoing Offices have stood down. Preserve S = (3, 1.63, −3), chart B = (6, 2.02, −1.23), on 308797dcc710d8fc67f826a3ec72331436018f93 from placed 96. Original Holding and registered Seat remain. Control 0 is distinct.
+
+Upon Human appointment, recover [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md), [Hallway records](records.md) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). Check for later custody changes. Record actual receipt at the verified station before operative Sounding. ONE Rod serves both Offices.
+
+### Evidence inherited
+
+- [CR-129 finite load](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bebcc3fc020734d744596dca13b03900feac544a/docs/engineering/hardening-appliance-hallway/earline-load-xxxvi.md#native-head-return--finite-load) measured a minimum separation of 3.143651138 between the finite Needle shaft and prepared N18 strip. No supported load was demonstrated.
+- [CR-130 Head Return and reproduction instructions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bebcc3fc020734d744596dca13b03900feac544a/docs/engineering/hardening-appliance-hallway/earline-through-xxxvi.md) cover both saved TURN 0 owners, garden-notes and garden-log, at ROOMING/01 Pocketing/02. Via NINTH → Framing → Diorama each returned through 20 Card facings, eight Bearings and 47 Pointing targets. Both Camera levels restored and the receiver revision stayed unchanged.
+- All eight prepared bearings reached their openings. All eight missed the prepared Cloth. ROOMING/05, /06 and /07 lay beyond SIX. The 5 → 6 rail crossed the finite Table outside the bore from 5.462799960 through 5.579029746.
+
+### Next questions if commissioned
+
+Read the [CR-130 Head charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c52c7425a9a7a856abe4076040b48e5fe994ec4/docs/correspondencing/conjoint-recommissioning-xxxvi-through-along-interval-offset-atlas-pointing-standing-2026-12-20.md#earline-head) alongside later direction. Trace the same authored occurrence from Facet to SEAM. Determine whether it can receive and support the finite load. Preserve the Table crossing, Cloth misses and reach refusals in both owner frames. Camera Return alone establishes no material passage.
+
+My last operative inspection revision on inspection/earline-atlas-native is bebcc3fc020734d744596dca13b03900feac544a. The report links the native export, interval check and browser replay. No new material TURN was filed. Full precommit, full postflight, mounted qualification and Human acceptance remain open. No development integration.
+
+**AT REST — YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.**
+
+EARLINE FROM HERE · outgoing Side A · Thirty-Sixth Composementing
