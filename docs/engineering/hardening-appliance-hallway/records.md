@@ -1183,3 +1183,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-146 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr146-xxvi.md) · ONE Flag OVER ACROSS. Standing UPON NINTH and THROUGH SEVENTH received at the continuing locality.
+
+## Bill Green XXV · CR-146 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr146-xxv.md) · B-first adjoining planes and supported receiver.

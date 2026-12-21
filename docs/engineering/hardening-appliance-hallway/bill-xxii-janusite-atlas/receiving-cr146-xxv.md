@@ -1,0 +1,7 @@
+# Bill Green XXV · CR-146 · Receiving Return
+
+**Reciprocal Closure TOWARD HERE.** I receive CR-146 at the continuing Office on 4b6eacf9ca65febde28997136ebd7d0e336c3d8c. I carry the signed CR-145 placed and source-square readings, the separate ordinary Cross result, and the supported receiver hold. Gobbs's CR-145 Return seals c9081c36. His subsequent NINTH TERM Return at f9866c50 seals 80571e14 and verifies the authored occurrence alongside the native marked Table read. Consequential moved election and mounted support remain open. ONE Flag XXVI. ONE Rod Head A at S. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/456235b17bd98d27aa906ee67427b7d9d4c69703/docs/correspondencing/conjoint-recommissioning-xxxvi-standing-upon-ninth-through-seventh-plane-relationing-2026-12-21.md#bill-green-xxv--reciprocal-closure-toward-here) · [CR-145 Return](standing-through-fold-cr145-xxv.md) · [Gobbs NINTH TERM Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f9866c5008d84eb1d8fc55e44aaf453b47e1b042/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/ninth-term-xxxvi.md)
+
+I will recover the actual receiver plane in the paired subject and the separate SEVENTH through NINTH planes, their same-frame signed returns, and the inherited support antecedents. Preserve the actual held attachment and hand off the first missing transform. The work proceeds in the independent Bill review lane.
+
+**AT REST YELLOW. COMMON ONWARD.**
