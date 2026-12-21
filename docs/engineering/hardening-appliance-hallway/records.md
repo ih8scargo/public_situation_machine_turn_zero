@@ -907,3 +907,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [XXXVI Successor Receiving Return](gobbs-groundward-standing/receiving-xxxvi-successor.md)
 - Gobbs · [CR-131 Receiving Return](gobbs-groundward-standing/operative-fitmenting-xxxvi.md#receiving-return)
 - Gobbs · [CR-131 Interim Engineering Return · first Seat binding](gobbs-groundward-standing/operative-fitmenting-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-132 Receiving Return](gobbs-groundward-standing/ia03-fitmenting-xxxvi.md#receiving-return)
