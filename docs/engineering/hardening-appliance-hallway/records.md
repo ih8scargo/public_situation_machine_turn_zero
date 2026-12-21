@@ -1171,3 +1171,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-145 Field Side and NINTH
 
 [Signed Return](bill-xxii-janusite-atlas/standing-through-fold-cr145-xxv.md) · B-first Field Side, finite minus-two pair and OAG reference.
+
+## Bill Green XXVI · CR-145 exact Cross LOCK Return
+
+[Signed Return](bill-xxii-janusite-atlas/cross-lock-cr145-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr145-cross-lock/return.json). Ordinary LOCK exact and moved pair refused. The saved /02 center stands +.748540921 EX-TENTS from the candidate plane. Signed receiving-frame binding remains open. 23 focused tests passed. AT REST YELLOW.
