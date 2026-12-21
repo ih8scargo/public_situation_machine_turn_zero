@@ -1251,3 +1251,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-149 signed U13 same-occurrence placement
 
 [Signed Return](bill-xxii-janusite-atlas/u13-same-occurrence-placement-cr149-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-u13-placement/return.json). The ordinary prepared Road places U13 at its half-address. Exact A/B chord and reciprocal Road prefix reach native HERE, while the prepared center lies 1.347042214 EX-TENTS outside the current material interval and the Guide misses HERE. Measured same-occurrence Bearing and operative Return remain YELLOW. 16 focused native tests passed.
+
+## Bill Green XXVI · CR-149 Standing-Down Handoff
+
+[Standing-Down Handoff for Bill Green the Twenty-Sixth](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr149.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-standing-down/return.json). Latest public checkpoints, prepared U13 operand, measured center/Bearing placement still open, and CR-131–149 continuity. Outgoing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW.
