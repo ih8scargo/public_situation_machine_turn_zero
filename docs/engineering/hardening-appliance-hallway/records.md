@@ -707,3 +707,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · XXXVI CR-150 forward Receiving Return](earline-tail-receiving-xxxvi-cr150.md#receiving-return) · successor stationing, exact connected predecessor and ONE Rod disposition.
 - [EARLINE FROM HERE · Head A · XXXVI CR-150 forward Receiving Return](earline-head-receiving-xxxvi-cr150-forward.md) · Human RE-APPOINTMENTING, ONE Rod at S, verified locality and exact independent Sounding still open.
 - [EARLINE FROM HERE · Head A · CR-151 Receiving Return](earline-head-cr151-receiving.md) · continuing Standing, ONE Rod at S, and exact independent witness entry.
+- [EARLINE FROM HERE · Head A · CR-151 Outward Sounding](earline-head-cr151-sounding.md) · exact-build connected A→B and B→A, signed sixteen-corner matrix, finite Bearing exclusions and zero-TURN exact Return.

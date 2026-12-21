@@ -1,0 +1,4117 @@
+{
+  "executable": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+  "classification": "Source comparison in the filed charts. An orthonormal inverse verifies arithmetic only.",
+  "historicalCenter": {
+    "A": [
+      15.0,
+      3.0,
+      0.0
+    ],
+    "B": [
+      18.0,
+      5.02,
+      -2.6
+    ],
+    "fixedBearingA": [
+      0,
+      0,
+      1
+    ],
+    "fixedBearingB": [
+      0,
+      1,
+      0
+    ]
+  },
+  "trialCenter": {
+    "A": [
+      6.0,
+      3.0,
+      -2.0
+    ],
+    "B": [
+      9.0,
+      3.0199999999999996,
+      -2.6
+    ]
+  },
+  "faces": [
+    {
+      "id": "grounded-HERE",
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/squares/0",
+      "charts": {
+        "A": {
+          "origin": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            -3.0,
+            3.0
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -3.0,
+            -3.0
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/0",
+              "point": [
+                1.0,
+                0.0,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -3.0,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                1.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -1.0,
+                3.0
+              ],
+              "inverseA": [
+                1.0,
+                0.0,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/1",
+              "point": [
+                5.0,
+                0.0,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -3.0,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                1.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -1.0,
+                3.0
+              ],
+              "inverseA": [
+                5.0,
+                0.0,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/2",
+              "point": [
+                5.0,
+                0.0,
+                -5.0
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -3.0,
+                -5.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                5.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -5.0,
+                3.0
+              ],
+              "inverseA": [
+                5.0,
+                0.0,
+                -5.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/3",
+              "point": [
+                1.0,
+                0.0,
+                -5.0
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -3.0,
+                -5.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                5.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -5.0,
+                3.0
+              ],
+              "inverseA": [
+                1.0,
+                0.0,
+                -5.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            0.4
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            -3.0,
+            3.0
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -3.0,
+            3.0
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/0",
+              "point": [
+                4.0,
+                4.02,
+                0.4
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -1.0,
+                3.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                1.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -1.0,
+                3.0
+              ],
+              "inverseA": [
+                1.0,
+                1.1102230246251565e-16,
+                -1.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/1",
+              "point": [
+                8.0,
+                4.02,
+                0.4
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -1.0,
+                3.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                1.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -1.0,
+                3.0
+              ],
+              "inverseA": [
+                5.0,
+                1.1102230246251565e-16,
+                -1.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/2",
+              "point": [
+                8.0,
+                0.019999999999999574,
+                0.4
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -5.0,
+                3.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                5.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -5.0,
+                3.0
+              ],
+              "inverseA": [
+                5.0,
+                1.1102230246251565e-16,
+                -5.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/0/boundary/3",
+              "point": [
+                4.0,
+                0.019999999999999574,
+                0.4
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -5.0,
+                3.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                5.0,
+                -3.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -5.0,
+                3.0
+              ],
+              "inverseA": [
+                1.0,
+                1.1102230246251565e-16,
+                -5.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "constitutional:HERE",
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/squares/1",
+      "charts": {
+        "A": {
+          "origin": [
+            3.0,
+            1.75,
+            -2.0875
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ],
+            [
+              0.0,
+              -0.8583622481510416,
+              0.5130441023431512
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            2.433136320944238,
+            -0.001973246547473803
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -1.25,
+            -2.0875
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/0",
+              "point": [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -1.9999999999999998,
+                1.7466174847370333e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -2.2760882046863022,
+                -3.8042244963020826
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -4.433136320944238,
+                0.0019732465474737557
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                4.433136320944238,
+                -0.0019732465474737557
+              ],
+              "inverseA": [
+                1.0,
+                0.7239117953136978,
+                -3.8042244963020826
+              ],
+              "inverseResidualExTents": 2.220446049250313e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.965068306494546e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.965068306494546e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/1",
+              "point": [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -1.9999999999999998,
+                1.7466174847370333e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -2.2760882046863022,
+                -3.8042244963020826
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -4.433136320944238,
+                0.0019732465474737557
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                4.433136320944238,
+                -0.0019732465474737557
+              ],
+              "inverseA": [
+                5.0,
+                0.7239117953136978,
+                -3.8042244963020826
+              ],
+              "inverseResidualExTents": 2.220446049250313e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.965068306494546e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.965068306494546e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/2",
+              "point": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                1.9999999999999998,
+                -6.363944601118768e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -0.22391179531369776,
+                -0.37077550369791723
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -0.43313632094423854,
+                0.001973246547473767
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                0.43313632094423854,
+                -0.001973246547473767
+              ],
+              "inverseA": [
+                5.0,
+                2.7760882046863022,
+                -0.3707755036979173
+              ],
+              "inverseResidualExTents": 5.551115123125783e-17,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 1.6653345369377348e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 1.6653345369377348e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/3",
+              "point": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                1.9999999999999998,
+                -6.363944601118768e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -0.22391179531369776,
+                -0.37077550369791723
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -0.43313632094423854,
+                0.001973246547473767
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                0.43313632094423854,
+                -0.001973246547473767
+              ],
+              "inverseA": [
+                1.0,
+                2.7760882046863022,
+                -0.3707755036979173
+              ],
+              "inverseResidualExTents": 5.551115123125783e-17,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 1.6653345369377348e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 1.6653345369377348e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "origin": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.8583622481510416,
+              -0.5130441023431512
+            ],
+            [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            2.433136320944238,
+            -0.001973246547473803
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -2.0875,
+            1.25
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/0",
+              "point": [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136975
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                4.658149127523924e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -3.8042244963020826,
+                2.2760882046863027
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -4.4331363209442385,
+                0.0019732465474742384
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                4.4331363209442385,
+                -0.0019732465474742384
+              ],
+              "inverseA": [
+                1.0,
+                0.723911795313697,
+                -3.8042244963020835
+              ],
+              "inverseResidualExTents": 1.047382306668854e-15,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/1",
+              "point": [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136975
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                4.658149127523924e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -3.8042244963020826,
+                2.2760882046863027
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -4.4331363209442385,
+                0.0019732465474742384
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                4.4331363209442385,
+                -0.0019732465474742384
+              ],
+              "inverseA": [
+                5.0,
+                0.723911795313697,
+                -3.8042244963020835
+              ],
+              "inverseResidualExTents": 1.047382306668854e-15,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/2",
+              "point": [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                1.9999999999999998,
+                -8.462550020587295e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -0.37077550369791723,
+                0.22391179531369776
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -0.43313632094423854,
+                0.0019732465474737713
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                0.43313632094423854,
+                -0.0019732465474737713
+              ],
+              "inverseA": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/1/boundary/3",
+              "point": [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                1.9999999999999998,
+                -8.462550020587295e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -0.37077550369791723,
+                0.22391179531369776
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -0.43313632094423854,
+                0.0019732465474737713
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                0.43313632094423854,
+                -0.0019732465474737713
+              ],
+              "inverseA": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "monitor-FOUR-projected-HERE",
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/squares/2",
+      "charts": {
+        "A": {
+          "origin": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            0.6000000000000001,
+            1.0
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -0.6000000000000001,
+            -1.0
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/0",
+              "point": [
+                1.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -2.6,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -2.6,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                2.6,
+                1.0
+              ],
+              "inverseA": [
+                1.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/1",
+              "point": [
+                5.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -2.6,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -2.6,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                2.6,
+                1.0
+              ],
+              "inverseA": [
+                5.0,
+                0.3999999999999999,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/2",
+              "point": [
+                5.0,
+                4.4,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                2.0000000000000004,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                1.4000000000000004,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                1.4000000000000004,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -1.4000000000000004,
+                1.0
+              ],
+              "inverseA": [
+                5.0,
+                4.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/3",
+              "point": [
+                1.0,
+                4.4,
+                -1.0
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                2.0000000000000004,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                1.4000000000000004,
+                -1.0
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                1.4000000000000004,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -1.4000000000000004,
+                1.0
+              ],
+              "inverseA": [
+                1.0,
+                4.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "origin": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            12.0,
+            0.6000000000000001,
+            1.0
+          ],
+          "sourceCenterToFaceOrigin": [
+            -12.0,
+            -1.0,
+            0.6000000000000001
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/0",
+              "point": [
+                4.0,
+                4.02,
+                1.1102230246251565e-16
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -1.0,
+                2.6
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                -2.6,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                2.6,
+                1.0
+              ],
+              "inverseA": [
+                1.0,
+                0.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/1",
+              "point": [
+                8.0,
+                4.02,
+                1.1102230246251565e-16
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -1.0,
+                2.6
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                -2.6,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                2.6,
+                1.0
+              ],
+              "inverseA": [
+                5.0,
+                0.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 1.1102230246251565e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/2",
+              "point": [
+                8.0,
+                4.02,
+                -4.0
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -10.0,
+                -1.0,
+                -1.4
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -10.0,
+                1.4,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                10.0,
+                -1.4,
+                1.0
+              ],
+              "inverseA": [
+                5.0,
+                4.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/2/boundary/3",
+              "point": [
+                4.0,
+                4.02,
+                -4.0
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                2.0,
+                0.0
+              ],
+              "fromHistoricalCenterVector": [
+                -14.0,
+                -1.0,
+                -1.4
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -14.0,
+                1.4,
+                -1.0
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                14.0,
+                -1.4,
+                1.0
+              ],
+              "inverseA": [
+                1.0,
+                4.4,
+                -1.0
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "field-side",
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/squares/3",
+      "charts": {
+        "A": {
+          "origin": [
+            6.0,
+            3.9324999999999997,
+            -2.35
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431515,
+              0.8583622481510415
+            ],
+            [
+              0.0,
+              -0.8583622481510415,
+              0.5130441023431515
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            9.0,
+            1.538737657719959,
+            2.006076436907252
+          ],
+          "sourceCenterToFaceOrigin": [
+            -9.0,
+            0.9324999999999997,
+            -2.35
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/0",
+              "point": [
+                4.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                -9.550536161030033e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -11.0,
+                -0.09358820468630302,
+                -4.066724496302083
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -11.0,
+                -3.5387376577199587,
+                -2.006076436907252
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                11.0,
+                3.5387376577199587,
+                2.006076436907252
+              ],
+              "inverseA": [
+                4.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/1",
+              "point": [
+                8.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                -9.550536161030033e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -7.0,
+                -0.09358820468630302,
+                -4.066724496302083
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -7.0,
+                -3.5387376577199587,
+                -2.006076436907252
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                7.0,
+                3.5387376577199587,
+                2.006076436907252
+              ],
+              "inverseA": [
+                8.0,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 0,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/2",
+              "point": [
+                8.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                2.0,
+                9.550536161030033e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -7.0,
+                1.9585882046863023,
+                -0.6332755036979174
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -7.0,
+                0.4612623422800409,
+                -2.0060764369072515
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                7.0,
+                -0.4612623422800409,
+                2.0060764369072515
+              ],
+              "inverseA": [
+                8.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.440892098500626e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.440892098500626e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/3",
+              "point": [
+                4.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                2.0,
+                9.550536161030033e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -11.0,
+                1.9585882046863023,
+                -0.6332755036979174
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -11.0,
+                0.4612623422800409,
+                -2.0060764369072515
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                11.0,
+                -0.4612623422800409,
+                2.0060764369072515
+              ],
+              "inverseA": [
+                4.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.440892098500626e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "A",
+                  "nativeInverseResidual": 4.440892098500626e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "origin": [
+            9.0,
+            2.6699999999999995,
+            -3.5324999999999998
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.8583622481510415,
+              -0.5130441023431515
+            ],
+            [
+              0.0,
+              0.5130441023431515,
+              0.8583622481510415
+            ]
+          ],
+          "historicalCenterInFaceFrame": [
+            9.0,
+            1.538737657719959,
+            2.006076436907252
+          ],
+          "sourceCenterToFaceOrigin": [
+            -9.0,
+            -2.35,
+            -0.9324999999999997
+          ],
+          "corners": [
+            {
+              "boundaryKey": "boundary",
+              "corner": "C1",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/0",
+              "point": [
+                7.0,
+                0.9532755036979168,
+                -2.506411795313697
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                -2.0,
+                -9.219297211157261e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -11.0,
+                -4.066724496302083,
+                0.09358820468630302
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -11.0,
+                -3.538737657719959,
+                -2.006076436907252
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                11.0,
+                3.538737657719959,
+                2.006076436907252
+              ],
+              "inverseA": [
+                4.0,
+                2.906411795313697,
+                -4.066724496302084
+              ],
+              "inverseResidualExTents": 8.881784197001252e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C2",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/1",
+              "point": [
+                11.0,
+                0.9532755036979168,
+                -2.506411795313697
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                -2.0,
+                -9.219297211157261e-17
+              ],
+              "fromHistoricalCenterVector": [
+                -7.0,
+                -4.066724496302083,
+                0.09358820468630302
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -7.0,
+                -3.538737657719959,
+                -2.006076436907252
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                7.0,
+                3.538737657719959,
+                2.006076436907252
+              ],
+              "inverseA": [
+                8.0,
+                2.906411795313697,
+                -4.066724496302084
+              ],
+              "inverseResidualExTents": 8.881784197001252e-16,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 9.930136612989092e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C3",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/2",
+              "point": [
+                11.0,
+                4.386724496302082,
+                -4.558588204686302
+              ],
+              "fromFaceOriginLocal": [
+                2.0,
+                1.9999999999999998,
+                4.73382384658092e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -7.0,
+                -0.6332755036979174,
+                -1.958588204686302
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -7.0,
+                0.4612623422800408,
+                -2.0060764369072515
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                7.0,
+                -0.4612623422800408,
+                2.0060764369072515
+              ],
+              "inverseA": [
+                8.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            },
+            {
+              "boundaryKey": "boundary",
+              "corner": "C4",
+              "address": "priv/grounding/twentieth/lawful-relationings.json#/squares/3/boundary/3",
+              "point": [
+                7.0,
+                4.386724496302082,
+                -4.558588204686302
+              ],
+              "fromFaceOriginLocal": [
+                -2.0,
+                1.9999999999999998,
+                4.73382384658092e-16
+              ],
+              "fromHistoricalCenterVector": [
+                -11.0,
+                -0.6332755036979174,
+                -1.958588204686302
+              ],
+              "fromHistoricalCenterInFaceFrame": [
+                -11.0,
+                0.4612623422800408,
+                -2.0060764369072515
+              ],
+              "faceFrameVectorBackToHistoricalCenter": [
+                11.0,
+                -0.4612623422800408,
+                2.0060764369072515
+              ],
+              "inverseA": [
+                4.0,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              "inverseResidualExTents": 0.0,
+              "operativeResolutioning": null,
+              "mountedReceiver": null,
+              "actualOccurrence": {
+                "owner": null,
+                "holding": null,
+                "file": null,
+                "slate": null,
+                "term": null,
+                "previousTurn": null,
+                "roadAddress": null,
+                "sourceRevision": null,
+                "receiverRevision": null,
+                "phase": null
+              },
+              "mountedOperands": {
+                "center": null,
+                "bearing": null,
+                "transverseAxis": null,
+                "tineContacts": null,
+                "faceToCenterTransform": null,
+                "inverse": null,
+                "clearance": null,
+                "traversal": null,
+                "lawfulPrecondition": null
+              },
+              "disposition": "No warranted same-occurrence mounted center, independent bearing, transverse axis, paired finite contacts or signed receiver registration.",
+              "connectedReads": [
+                {
+                  "syntheticOwner": 1,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                },
+                {
+                  "syntheticOwner": 2,
+                  "chart": "B",
+                  "nativeInverseResidual": 8.881784197001252e-16,
+                  "resolutioning": null,
+                  "receiver": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "adverse": {
+    "fieldSideMatchedOrdinalDistancesExTents": [
+      3.905037400396098,
+      3.905037400396098,
+      4.973440248108716,
+      4.973440248108716
+    ],
+    "fieldSideVAxisDot": -1.0160763728704413e-16,
+    "cardVsCrossingC2C4SubstitutionDistanceExTents": [
+      0.0,
+      5.656854249492381,
+      0.0,
+      5.656854249492381
+    ],
+    "actualCommonSquareBinding": null,
+    "fixedHistoricalBearingXClearanceToFiledBoundariesExTents": {
+      "grounded-HERE": 10,
+      "constitutional:HERE": 10,
+      "monitor-FOUR-projected-HERE": 10,
+      "field-side": 7
+    },
+    "fixedHistoricalBearingDisposition": "Both signs keep x=15 in A or x=18 in B. The filed finite comparators have disjoint X intervals."
+  },
+  "peakResidualExTents": 1.047382306668854e-15,
+  "connected": {
+    "view": "Registered architecture \u2192 Recursive framing \u2192 Common Diorama",
+    "build": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+    "pageErrors": [],
+    "owners": [
+      {
+        "syntheticOwner": 1,
+        "chartOrder": [
+          "A",
+          "B"
+        ],
+        "input": "pointer",
+        "charts": {
+          "A": {
+            "faceReferences": 16,
+            "peakNativeInverseResidualExTents": 4.965068306494546e-16,
+            "inscriptions": [
+              {
+                "text": "THE PUBLIC SITUATION MACHINE",
+                "centering": [
+                  "THEPUBLICSIT",
+                  "U",
+                  "ATIONMACHINE"
+                ],
+                "letters": 25,
+                "spaces": 3,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOR EVERY ONE",
+                "centering": [
+                  "THISONEMACHI",
+                  "N",
+                  "EFOREVERYONE"
+                ],
+                "letters": 25,
+                "spaces": 5,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOUR EVERY ONE",
+                "centering": [
+                  "THISONEMACHIN",
+                  "",
+                  "EFOUREVERYONE"
+                ],
+                "letters": 26,
+                "spaces": 5,
+                "geometry": null
+              }
+            ],
+            "fixedBearing": {
+              "line": [
+                [
+                  15,
+                  3,
+                  0
+                ],
+                [
+                  15,
+                  3,
+                  2
+                ]
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ]
+            },
+            "mountedTines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147004
+                  ],
+                  "extent": 2.3999999999999995,
+                  "endpoints": [
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ],
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ],
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147004
+                  ]
+                },
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    4.575924445457744,
+                    2.5229649792029303,
+                    -1.2097807874467343
+                  ],
+                  [
+                    6.665128916101845,
+                    3.4770350207970697,
+                    -0.5133792972320339
+                  ]
+                ],
+                "inverse_residual": 8.886119947416683e-16,
+                "restored": [
+                  [
+                    13.8,
+                    1.8000000000000003,
+                    5.551115123125783e-17
+                  ],
+                  [
+                    13.8,
+                    4.199999999999999,
+                    -2.7755575615628914e-17
+                  ]
+                ],
+                "placement_residual": 2.220446049250313e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147007
+                  ],
+                  "extent": 2.3999999999999995,
+                  "endpoints": [
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ],
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ],
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147007
+                  ]
+                },
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    5.334871083898155,
+                    2.5229649792029303,
+                    -3.486620702767966
+                  ],
+                  [
+                    7.424075554542256,
+                    3.4770350207970697,
+                    -2.790219212553265
+                  ]
+                ],
+                "inverse_residual": 8.899114524108741e-16,
+                "restored": [
+                  [
+                    16.2,
+                    1.8000000000000003,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.199999999999999,
+                    -5.551115123125783e-17
+                  ]
+                ],
+                "placement_residual": 0
+              }
+            ],
+            "mountedTrial": {
+              "direction": [
+                -0.3771292973461331,
+                0.9175895312557985,
+                -0.1257097657820444
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  6.2466,
+                  2.4,
+                  -1.9177999999999997
+                ],
+                "inside": false,
+                "uv": [
+                  1.31165,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "operativeLocking": null,
+            "actualFiniteLine": null
+          },
+          "B": {
+            "faceReferences": 16,
+            "peakNativeInverseResidualExTents": 9.930136612989092e-16,
+            "inscriptions": [
+              {
+                "text": "THE PUBLIC SITUATION MACHINE",
+                "centering": [
+                  "THEPUBLICSIT",
+                  "U",
+                  "ATIONMACHINE"
+                ],
+                "letters": 25,
+                "spaces": 3,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOR EVERY ONE",
+                "centering": [
+                  "THISONEMACHI",
+                  "N",
+                  "EFOREVERYONE"
+                ],
+                "letters": 25,
+                "spaces": 5,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOUR EVERY ONE",
+                "centering": [
+                  "THISONEMACHIN",
+                  "",
+                  "EFOUREVERYONE"
+                ],
+                "letters": 26,
+                "spaces": 5,
+                "geometry": null
+              }
+            ],
+            "fixedBearing": {
+              "line": [
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                [
+                  18,
+                  7.02,
+                  -2.6
+                ]
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ]
+            },
+            "mountedTines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147002,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "endpoints": [
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ],
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ],
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147002,
+                    -0.9540700415941394
+                  ]
+                },
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    7.575924445457744,
+                    3.8102192125532652,
+                    -2.1229649792029304
+                  ],
+                  [
+                    9.665128916101846,
+                    4.5066207027679654,
+                    -3.07703502079707
+                  ]
+                ],
+                "inverse_residual": 4.996003610813204e-16,
+                "restored": [
+                  [
+                    13.8,
+                    1.8,
+                    1.6653345369377348e-16
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    4.996003610813204e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147007,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "endpoints": [
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ],
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ],
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147007,
+                    -0.9540700415941394
+                  ]
+                },
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    8.334871083898154,
+                    1.5333792972320337,
+                    -2.1229649792029304
+                  ],
+                  [
+                    10.424075554542256,
+                    2.2297807874467344,
+                    -3.07703502079707
+                  ]
+                ],
+                "inverse_residual": 5.4672143489065705e-16,
+                "restored": [
+                  [
+                    16.2,
+                    1.7999999999999998,
+                    -4.996003610813204e-16
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    -1.1102230246251565e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              }
+            ],
+            "mountedTrial": {
+              "direction": [
+                -0.3771292973461331,
+                -0.1257097657820445,
+                -0.9175895312557985
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  9.2466,
+                  3.1022,
+                  -2
+                ],
+                "inside": false,
+                "uv": [
+                  1.3116500000000002,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "operativeLocking": null,
+            "actualFiniteLine": null
+          }
+        },
+        "exactCameraReturn": true,
+        "exactStateReturn": true,
+        "exactReload": true,
+        "turn": 0,
+        "material": null,
+        "prepared": null,
+        "receipt": null,
+        "lock": null
+      },
+      {
+        "syntheticOwner": 2,
+        "chartOrder": [
+          "B",
+          "A"
+        ],
+        "input": "touch",
+        "charts": {
+          "B": {
+            "faceReferences": 16,
+            "peakNativeInverseResidualExTents": 9.930136612989092e-16,
+            "inscriptions": [
+              {
+                "text": "THE PUBLIC SITUATION MACHINE",
+                "centering": [
+                  "THEPUBLICSIT",
+                  "U",
+                  "ATIONMACHINE"
+                ],
+                "letters": 25,
+                "spaces": 3,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOR EVERY ONE",
+                "centering": [
+                  "THISONEMACHI",
+                  "N",
+                  "EFOREVERYONE"
+                ],
+                "letters": 25,
+                "spaces": 5,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOUR EVERY ONE",
+                "centering": [
+                  "THISONEMACHIN",
+                  "",
+                  "EFOUREVERYONE"
+                ],
+                "letters": 26,
+                "spaces": 5,
+                "geometry": null
+              }
+            ],
+            "fixedBearing": {
+              "line": [
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                [
+                  18,
+                  7.02,
+                  -2.6
+                ]
+              ],
+              "direction": [
+                0,
+                1,
+                0
+              ]
+            },
+            "mountedTines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147002,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "endpoints": [
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ],
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ],
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147002,
+                    -0.9540700415941394
+                  ]
+                },
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    7.575924445457744,
+                    3.8102192125532652,
+                    -2.1229649792029304
+                  ],
+                  [
+                    9.665128916101846,
+                    4.5066207027679654,
+                    -3.07703502079707
+                  ]
+                ],
+                "inverse_residual": 4.996003610813204e-16,
+                "restored": [
+                  [
+                    13.8,
+                    1.8,
+                    1.6653345369377348e-16
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    4.996003610813204e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147007,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "endpoints": [
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ],
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ],
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147007,
+                    -0.9540700415941394
+                  ]
+                },
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    8.334871083898154,
+                    1.5333792972320337,
+                    -2.1229649792029304
+                  ],
+                  [
+                    10.424075554542256,
+                    2.2297807874467344,
+                    -3.07703502079707
+                  ]
+                ],
+                "inverse_residual": 5.4672143489065705e-16,
+                "restored": [
+                  [
+                    16.2,
+                    1.7999999999999998,
+                    -4.996003610813204e-16
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    -1.1102230246251565e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              }
+            ],
+            "mountedTrial": {
+              "direction": [
+                -0.3771292973461331,
+                -0.1257097657820445,
+                -0.9175895312557985
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  9.2466,
+                  3.1022,
+                  -2
+                ],
+                "inside": false,
+                "uv": [
+                  1.3116500000000002,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "operativeLocking": null,
+            "actualFiniteLine": null
+          },
+          "A": {
+            "faceReferences": 16,
+            "peakNativeInverseResidualExTents": 4.965068306494546e-16,
+            "inscriptions": [
+              {
+                "text": "THE PUBLIC SITUATION MACHINE",
+                "centering": [
+                  "THEPUBLICSIT",
+                  "U",
+                  "ATIONMACHINE"
+                ],
+                "letters": 25,
+                "spaces": 3,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOR EVERY ONE",
+                "centering": [
+                  "THISONEMACHI",
+                  "N",
+                  "EFOREVERYONE"
+                ],
+                "letters": 25,
+                "spaces": 5,
+                "geometry": null
+              },
+              {
+                "text": "THIS ONE MACHINE FOUR EVERY ONE",
+                "centering": [
+                  "THISONEMACHIN",
+                  "",
+                  "EFOUREVERYONE"
+                ],
+                "letters": 26,
+                "spaces": 5,
+                "geometry": null
+              }
+            ],
+            "fixedBearing": {
+              "line": [
+                [
+                  15,
+                  3,
+                  0
+                ],
+                [
+                  15,
+                  3,
+                  2
+                ]
+              ],
+              "direction": [
+                0,
+                0,
+                1
+              ]
+            },
+            "mountedTines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147004
+                  ],
+                  "extent": 2.3999999999999995,
+                  "endpoints": [
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ],
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ],
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147004
+                  ]
+                },
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    4.575924445457744,
+                    2.5229649792029303,
+                    -1.2097807874467343
+                  ],
+                  [
+                    6.665128916101845,
+                    3.4770350207970697,
+                    -0.5133792972320339
+                  ]
+                ],
+                "inverse_residual": 8.886119947416683e-16,
+                "restored": [
+                  [
+                    13.8,
+                    1.8000000000000003,
+                    5.551115123125783e-17
+                  ],
+                  [
+                    13.8,
+                    4.199999999999999,
+                    -2.7755575615628914e-17
+                  ]
+                ],
+                "placement_residual": 2.220446049250313e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147007
+                  ],
+                  "extent": 2.3999999999999995,
+                  "endpoints": [
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ],
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ]
+                  ],
+                  "reciprocal": [
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ],
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147007
+                  ]
+                },
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    5.334871083898155,
+                    2.5229649792029303,
+                    -3.486620702767966
+                  ],
+                  [
+                    7.424075554542256,
+                    3.4770350207970697,
+                    -2.790219212553265
+                  ]
+                ],
+                "inverse_residual": 8.899114524108741e-16,
+                "restored": [
+                  [
+                    16.2,
+                    1.8000000000000003,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.199999999999999,
+                    -5.551115123125783e-17
+                  ]
+                ],
+                "placement_residual": 0
+              }
+            ],
+            "mountedTrial": {
+              "direction": [
+                -0.3771292973461331,
+                0.9175895312557985,
+                -0.1257097657820444
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  6.2466,
+                  2.4,
+                  -1.9177999999999997
+                ],
+                "inside": false,
+                "uv": [
+                  1.31165,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "operativeLocking": null,
+            "actualFiniteLine": null
+          }
+        },
+        "exactCameraReturn": true,
+        "exactStateReturn": true,
+        "exactReload": true,
+        "turn": 0,
+        "material": null,
+        "prepared": null,
+        "receipt": null,
+        "lock": null
+      }
+    ],
+    "peakNativeInverseResidualExTents": 9.930136612989092e-16
+  },
+  "nativeControls": {
+    "native": [
+      {
+        "case": "changed height",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      },
+      {
+        "case": "reversed Bearing",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      },
+      {
+        "case": "missing tine",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      },
+      {
+        "case": "duplicated tine",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      },
+      {
+        "case": "reversed tine order",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      },
+      {
+        "case": "invented Return",
+        "integrated": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "nativeRegistered": false
+      }
+    ],
+    "finite": {
+      "A": {
+        "parallel": null,
+        "receiver": {
+          "center_uv": [
+            0.5,
+            0.5
+          ],
+          "signed_local": [
+            0.0,
+            2.0
+          ],
+          "inverse_local": [
+            0.0,
+            -2.0
+          ]
+        },
+        "trial": {
+          "direction": [
+            -0.3771292973461331,
+            0.9175895312557985,
+            -0.1257097657820444
+          ],
+          "hit": {
+            "signed": 0.9175895312557985,
+            "parameter": -0.6538871462263193,
+            "inside": false,
+            "point": [
+              6.2466,
+              2.4,
+              -1.9177999999999997
+            ],
+            "uv": [
+              1.31165,
+              0.22944999999999993
+            ]
+          },
+          "separation_from_here": 3.1401903862931206
+        },
+        "reversedTrial": {
+          "signed": -0.9175895312557985,
+          "parameter": 0.6538871462263193,
+          "inside": false,
+          "point": [
+            6.2466,
+            2.4,
+            -1.9177999999999997
+          ],
+          "uv": [
+            1.31165,
+            0.22944999999999993
+          ]
+        },
+        "actualFiniteLine": null
+      },
+      "B": {
+        "parallel": null,
+        "receiver": {
+          "center_uv": [
+            0.5,
+            0.5
+          ],
+          "signed_local": [
+            0.0,
+            2.0
+          ],
+          "inverse_local": [
+            0.0,
+            -2.0
+          ]
+        },
+        "trial": {
+          "direction": [
+            -0.3771292973461331,
+            -0.1257097657820445,
+            -0.9175895312557985
+          ],
+          "hit": {
+            "signed": 0.9175895312557985,
+            "parameter": -0.6538871462263193,
+            "inside": false,
+            "point": [
+              9.2466,
+              3.1022,
+              -2.0
+            ],
+            "uv": [
+              1.3116500000000002,
+              0.22944999999999993
+            ]
+          },
+          "separation_from_here": 3.1401903862931206
+        },
+        "reversedTrial": {
+          "signed": -0.9175895312557985,
+          "parameter": 0.6538871462263193,
+          "inside": false,
+          "point": [
+            9.2466,
+            3.1022,
+            -2.0
+          ],
+          "uv": [
+            1.3116500000000002,
+            0.22944999999999993
+          ]
+        },
+        "actualFiniteLine": null
+      }
+    },
+    "catalogue": [
+      {
+        "case": "U5 substituted at U13",
+        "catalogue": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required.",
+        "nativeU13Refusal": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required.",
+        "integrated": [
+          "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+        ]
+      },
+      {
+        "case": "displaced U13 source CENTER",
+        "catalogue": {
+          "standing": "REFUSED",
+          "refused": [
+            "inscription-letter-13"
+          ]
+        },
+        "nativeU13Refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "changed U13 edge sample",
+        "catalogue": {
+          "standing": "REFUSED",
+          "refused": [
+            "inscription-letter-13"
+          ]
+        },
+        "nativeU13Refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "altered U13 word",
+        "catalogue": {
+          "standing": "REFUSED",
+          "refused": [
+            "inscription-letter-13"
+          ]
+        },
+        "nativeU13Refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "collapsed U13 edge",
+        "catalogue": {
+          "standing": "REFUSED",
+          "refused": [
+            "inscription-letter-13"
+          ]
+        },
+        "nativeU13Refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      }
+    ],
+    "authoredIntegratedRequirements": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+      "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+    ]
+  },
+  "verification": {
+    "focusedNative": {
+      "tests": 34,
+      "failures": 0,
+      "seed": 151
+    },
+    "javascript": {
+      "tests": 325,
+      "failures": 0
+    },
+    "connected": {
+      "owners": 2,
+      "pageErrors": 0
+    },
+    "fullNativeAggregate": "unexecuted"
+  }
+}
