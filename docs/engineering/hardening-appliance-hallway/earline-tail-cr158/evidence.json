@@ -1,0 +1,5414 @@
+{
+  "executable": "0883138343057fff9e6e123442884e203354fca3",
+  "seal": "51f9349e76fa1f83e33270cb535f5bf28c758fed",
+  "studied_pose_owners": [
+    {
+      "owner": 2,
+      "input": "touch",
+      "charts": [
+        "B",
+        "A",
+        "B"
+      ],
+      "station_preview": [
+        {
+          "chart": "B",
+          "index": 8,
+          "address": 0,
+          "returned": 0,
+          "finite": 96
+        },
+        {
+          "chart": "B",
+          "index": 9,
+          "address": 0.5,
+          "returned": 2.220446049250313e-16,
+          "finite": 90
+        },
+        {
+          "chart": "B",
+          "index": 10,
+          "address": 1,
+          "returned": 0,
+          "finite": 84
+        }
+      ],
+      "two_zero_pivot": {
+        "lowerHeld": true,
+        "upperMoved": true
+      },
+      "independent_lower_pinning": null,
+      "matched_table_offset_read": {
+        "across": 1.060660171779821,
+        "out_by": 1.499999999999999,
+        "up_by": -1.1006601717798195
+      },
+      "edited_first_yaw": -0.09026159689382252,
+      "intermediate_return_yaw": 0.3217505543966422,
+      "edited_intermediate_view_retained": false,
+      "exact_settled_return": true,
+      "reload_equal": true,
+      "turn": 0
+    },
+    {
+      "owner": 1,
+      "input": "pointer",
+      "charts": [
+        "A",
+        "B",
+        "A"
+      ],
+      "station_preview": [
+        {
+          "chart": "A",
+          "index": 8,
+          "address": 0,
+          "returned": 0,
+          "finite": 96
+        },
+        {
+          "chart": "A",
+          "index": 9,
+          "address": 0.5,
+          "returned": 2.220446049250313e-16,
+          "finite": 90
+        },
+        {
+          "chart": "A",
+          "index": 10,
+          "address": 1,
+          "returned": 0,
+          "finite": 84
+        }
+      ],
+      "two_zero_pivot": {
+        "lowerHeld": true,
+        "upperMoved": true
+      },
+      "independent_lower_pinning": null,
+      "matched_table_offset_read": {
+        "across": 1.060660171779821,
+        "out_by": 1.499999999999999,
+        "up_by": -1.1006601717798195
+      },
+      "edited_first_yaw": -0.9870892009885308,
+      "intermediate_return_yaw": -0.9870892009885308,
+      "edited_intermediate_view_retained": true,
+      "exact_settled_return": true,
+      "reload_equal": true,
+      "turn": 0
+    }
+  ],
+  "frame_transport": {
+    "Q": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "translation": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ]
+  },
+  "center_comparison": {
+    "machine_plan_origin": {
+      "A": [
+        3,
+        0,
+        -3
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ]
+    },
+    "seated_eye_plan_anchor": {
+      "A": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ]
+    },
+    "human_chest_reference": {
+      "A": [
+        3.0,
+        1.43,
+        -2.96
+      ],
+      "B": [
+        6.0,
+        2.0599999999999996,
+        -1.03
+      ]
+    },
+    "lower_zero_voicing": {
+      "A": [
+        3.0,
+        1.568,
+        -2.9570000000000003
+      ],
+      "B": [
+        6.0,
+        2.0629999999999993,
+        -1.1680000000000001
+      ]
+    },
+    "table_reference": {
+      "A": [
+        6.0,
+        3.02,
+        -2.0
+      ],
+      "B": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ]
+    },
+    "source_basis": {
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "B": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "plan_boundary": {
+      "A": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "B": [
+        [
+          4.0,
+          4.02,
+          0.3999999999999999
+        ],
+        [
+          8.0,
+          4.02,
+          0.3999999999999999
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          0.3999999999999999
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          0.3999999999999999
+        ],
+        [
+          4.0,
+          4.02,
+          0.3999999999999999
+        ]
+      ]
+    },
+    "plan_zero_zero_under_parallel_reference_axes": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "station_height": 1.63,
+    "offset_machine_to_seated_reference": {
+      "A": [
+        0.0,
+        1.63,
+        0.0
+      ],
+      "B": [
+        0.0,
+        0.0,
+        -1.63
+      ]
+    },
+    "appointed_Human_to_Machine_transform": null,
+    "issued_human_basis": null,
+    "reference_controls": {
+      "up_over_reference": {
+        "parameter": 1.63,
+        "point": {
+          "A": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_outline": true,
+        "forward_finite": true
+      },
+      "down_under_reference": {
+        "parameter": 1.63,
+        "point": {
+          "A": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_outline": true,
+        "forward_finite": true
+      },
+      "wrong_sign": {
+        "parameter": -1.63,
+        "point": {
+          "A": [
+            3.0,
+            0.0,
+            -3.0
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside_outline": true,
+        "forward_finite": false
+      },
+      "off_center": {
+        "parameter": 1.63,
+        "point": {
+          "A": [
+            5.029999999999999,
+            0.0,
+            -3.0
+          ],
+          "B": [
+            8.03,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        },
+        "local": [
+          2.0299999999999994,
+          0.0,
+          0.0
+        ],
+        "inside_outline": false,
+        "forward_finite": false
+      },
+      "swapped_body_landmark_plan_coordinate": [
+        0.0,
+        -0.040000000000000036,
+        1.43
+      ],
+      "swapped_table_plan_coordinate": [
+        3.0,
+        -1.0,
+        3.02
+      ]
+    },
+    "independent_rays": {
+      "Eye": {
+        "origin": {
+          "A": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "B": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "direction": {
+          "A": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "B": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "ground_plane": {
+          "parameter": null,
+          "refusal": "parallel",
+          "forward_finite": false
+        }
+      },
+      "Light": {
+        "origin": {
+          "A": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "B": [
+            6.0,
+            4.02,
+            -3.23
+          ]
+        },
+        "direction": {
+          "A": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "B": [
+            -0.32103687352042604,
+            0.9080294011088863,
+            0.2691058017993423
+          ]
+        },
+        "ground_plane": {
+          "parameter": 13.489118316024623,
+          "point": {
+            "A": [
+              -1.3305043707236592,
+              0.0,
+              11.248516025986747
+            ],
+            "B": [
+              1.6694956292763408,
+              16.26851602598675,
+              0.3999999999999999
+            ]
+          },
+          "local": [
+            -4.330504370723659,
+            -14.248516025986747,
+            0.0
+          ],
+          "inside_outline": false,
+          "forward_finite": false
+        }
+      },
+      "Voicing first leg": {
+        "origin": {
+          "A": [
+            3.0,
+            1.568,
+            -2.9570000000000003
+          ],
+          "B": [
+            6.0,
+            2.0629999999999993,
+            -1.1680000000000001
+          ]
+        },
+        "direction": {
+          "A": [
+            0.0,
+            -0.06800000000000006,
+            -0.09799999999999986
+          ],
+          "B": [
+            0.0,
+            -0.09799999999999986,
+            0.06800000000000006
+          ]
+        },
+        "ground_plane": {
+          "parameter": 23.058823529411747,
+          "point": {
+            "A": [
+              3.0,
+              0.0,
+              -5.2167647058823485
+            ],
+            "B": [
+              6.0,
+              -0.19676470588234896,
+              0.3999999999999999
+            ]
+          },
+          "local": [
+            0.0,
+            2.2167647058823485,
+            0.0
+          ],
+          "inside_outline": false,
+          "forward_finite": false
+        }
+      }
+    }
+  },
+  "table": {
+    "offset": {
+      "across": 3.0,
+      "out_by": 0.0,
+      "up_by": 0.0
+    },
+    "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+    "phase": "Regarding",
+    "from": "table-left",
+    "toward": "table-right",
+    "preceding_turn": 0,
+    "inverse_residual": 0.0,
+    "authored_file": null,
+    "charts": {
+      "A": {
+        "from": [
+          4.5,
+          3.02,
+          -2
+        ],
+        "toward": [
+          7.5,
+          3.02,
+          -2
+        ],
+        "basis": {
+          "out": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "across": [
+            1,
+            0,
+            0
+          ]
+        },
+        "marks": [
+          {
+            "id": "table-center",
+            "label": "Finished Table center",
+            "source": "Computatorium.registration/0",
+            "point": [
+              6,
+              3.02,
+              -2
+            ]
+          },
+          {
+            "id": "table-left",
+            "label": "Left end of ACROSS",
+            "source": "source-world.json#/stock/cb:table/bounds",
+            "point": [
+              4.5,
+              3.02,
+              -2
+            ]
+          },
+          {
+            "id": "table-diameter-one",
+            "label": "ONE from left along diameter",
+            "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+            "point": [
+              5.5,
+              3.02,
+              -2
+            ]
+          },
+          {
+            "id": "table-diameter-two",
+            "label": "TWO from left along diameter",
+            "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+            "point": [
+              6.5,
+              3.02,
+              -2
+            ]
+          },
+          {
+            "id": "table-right",
+            "label": "Right end of ACROSS",
+            "source": "source-world.json#/stock/cb:table/bounds",
+            "point": [
+              7.5,
+              3.02,
+              -2
+            ]
+          },
+          {
+            "id": "table-support-1",
+            "label": "Table support 1",
+            "source": "composition.json#/things/table-supports/paths/0/0",
+            "point": [
+              7.060660171779821,
+              2.98,
+              -0.9393398282201788
+            ]
+          },
+          {
+            "id": "table-support-2",
+            "label": "Table support 2",
+            "source": "composition.json#/things/table-supports/paths/1/0",
+            "point": [
+              4.939339828220179,
+              2.98,
+              -0.9393398282201786
+            ]
+          },
+          {
+            "id": "table-support-3",
+            "label": "Table support 3",
+            "source": "composition.json#/things/table-supports/paths/2/0",
+            "point": [
+              4.939339828220179,
+              2.98,
+              -3.060660171779821
+            ]
+          },
+          {
+            "id": "table-support-4",
+            "label": "Table support 4",
+            "source": "composition.json#/things/table-supports/paths/3/0",
+            "point": [
+              7.060660171779821,
+              2.98,
+              -3.0606601717798214
+            ]
+          }
+        ],
+        "displacement": [
+          3.0,
+          0.0,
+          0
+        ],
+        "ninth": [
+          1.97,
+          3.91,
+          -1.0
+        ]
+      },
+      "B": {
+        "from": [
+          7.5,
+          3.0199999999999996,
+          -2.62
+        ],
+        "toward": [
+          10.5,
+          3.0199999999999996,
+          -2.62
+        ],
+        "basis": {
+          "out": [
+            0.0,
+            0.7071067811865479,
+            -0.707106781186547
+          ],
+          "up": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "across": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "marks": [
+          {
+            "id": "table-center",
+            "label": "Finished Table center",
+            "source": "Computatorium.registration/0",
+            "point": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          {
+            "id": "table-left",
+            "label": "Left end of ACROSS",
+            "source": "source-world.json#/stock/cb:table/bounds",
+            "point": [
+              7.5,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          {
+            "id": "table-diameter-one",
+            "label": "ONE from left along diameter",
+            "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+            "point": [
+              8.5,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          {
+            "id": "table-diameter-two",
+            "label": "TWO from left along diameter",
+            "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+            "point": [
+              9.5,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          {
+            "id": "table-right",
+            "label": "Right end of ACROSS",
+            "source": "source-world.json#/stock/cb:table/bounds",
+            "point": [
+              10.5,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          {
+            "id": "table-support-1",
+            "label": "Table support 1",
+            "source": "composition.json#/things/table-supports/paths/0/0",
+            "point": [
+              10.060660171779821,
+              4.0806601717798205,
+              -2.58
+            ]
+          },
+          {
+            "id": "table-support-2",
+            "label": "Table support 2",
+            "source": "composition.json#/things/table-supports/paths/1/0",
+            "point": [
+              7.939339828220179,
+              4.0806601717798205,
+              -2.58
+            ]
+          },
+          {
+            "id": "table-support-3",
+            "label": "Table support 3",
+            "source": "composition.json#/things/table-supports/paths/2/0",
+            "point": [
+              7.939339828220179,
+              1.9593398282201786,
+              -2.58
+            ]
+          },
+          {
+            "id": "table-support-4",
+            "label": "Table support 4",
+            "source": "composition.json#/things/table-supports/paths/3/0",
+            "point": [
+              10.060660171779821,
+              1.9593398282201782,
+              -2.58
+            ]
+          }
+        ],
+        "displacement": [
+          3.0,
+          0.0,
+          0.0
+        ],
+        "ninth": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ]
+      }
+    },
+    "from_ninth": {
+      "across": 5.53,
+      "out_by": -1.414213562373094,
+      "up_by": 0.10999999999999836
+    },
+    "inscription_binding": null,
+    "marks": [
+      {
+        "id": "table-center",
+        "label": "Finished Table center",
+        "source": "Computatorium.registration/0",
+        "point": [
+          6,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-left",
+        "label": "Left end of ACROSS",
+        "source": "source-world.json#/stock/cb:table/bounds",
+        "point": [
+          4.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-diameter-one",
+        "label": "ONE from left along diameter",
+        "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+        "point": [
+          5.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-diameter-two",
+        "label": "TWO from left along diameter",
+        "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived",
+        "point": [
+          6.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-right",
+        "label": "Right end of ACROSS",
+        "source": "source-world.json#/stock/cb:table/bounds",
+        "point": [
+          7.5,
+          3.02,
+          -2
+        ]
+      },
+      {
+        "id": "table-support-1",
+        "label": "Table support 1",
+        "source": "composition.json#/things/table-supports/paths/0/0",
+        "point": [
+          7.060660171779821,
+          2.98,
+          -0.9393398282201788
+        ]
+      },
+      {
+        "id": "table-support-2",
+        "label": "Table support 2",
+        "source": "composition.json#/things/table-supports/paths/1/0",
+        "point": [
+          4.939339828220179,
+          2.98,
+          -0.9393398282201786
+        ]
+      },
+      {
+        "id": "table-support-3",
+        "label": "Table support 3",
+        "source": "composition.json#/things/table-supports/paths/2/0",
+        "point": [
+          4.939339828220179,
+          2.98,
+          -3.060660171779821
+        ]
+      },
+      {
+        "id": "table-support-4",
+        "label": "Table support 4",
+        "source": "composition.json#/things/table-supports/paths/3/0",
+        "point": [
+          7.060660171779821,
+          2.98,
+          -3.0606601717798214
+        ]
+      }
+    ],
+    "mounted_gauge": null,
+    "versus_return": {
+      "across": -3.0,
+      "out_by": -0.0,
+      "up_by": -0.0
+    },
+    "why": "A persistent Table mark address in the authored TERM remains unregistered."
+  },
+  "invalid_registered_mark": "Elect two registered invariant Table marks at NINTH.",
+  "helical": {
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+    "placed_station_96": {
+      "A": [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      "B": [
+        7.5,
+        2.019999999999999,
+        1.4
+      ]
+    },
+    "nearby_native_samples": [
+      95,
+      96,
+      97
+    ],
+    "sample_96_world_intrinsic_curvature": 0.6592423264385472,
+    "sample_96_world_plane_curvature": 0.6666666666666894,
+    "reciprocal_intrinsic_curvature": 0.6592423264385473,
+    "native_radius": 0.85,
+    "native_analytic_length": 8.150282364316192,
+    "world_radius": 1.5,
+    "world_sampled_length": 14.214012619926491,
+    "prepared_indices": [
+      0,
+      1
+    ],
+    "prepared_samples": [
+      96,
+      84
+    ],
+    "mounted_wheel": null,
+    "elected_station_to_Door_Flat": null,
+    "underfold_trial_depths": [
+      1.5,
+      2.25,
+      2.625
+    ],
+    "actual_occupied_common_aperture": null
+  },
+  "bunting": {
+    "full_correspondence": null,
+    "installed_bunting_surface": null,
+    "steeling_to_trial_first_point_difference": 0.0,
+    "formal_B_case_required_inverse": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "display_projection": [
+      [
+        1.0,
+        0.0,
+        -0.65
+      ],
+      [
+        0.0,
+        -1.0,
+        -0.32
+      ]
+    ],
+    "glyphs": [
+      {
+        "index": 1,
+        "letter": "T",
+        "id": "inscription-letter-1",
+        "group": "THE",
+        "separate_steeling_address": "steeling-letter-1",
+        "separate_steeling_point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "purchase_interval": [
+          0.0,
+          1.0
+        ],
+        "source_trial": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.03490381605529779,
+            0.0,
+            0.0003807566721453881
+          ],
+          [
+            0.0697910197845376,
+            0.0,
+            0.0015228454690275229
+          ],
+          [
+            0.10464500676822891,
+            0.0,
+            0.0034257228182344337
+          ],
+          [
+            0.13944918839625306,
+            0.0,
+            0.006088483053207128
+          ],
+          [
+            0.17418699976314334,
+            0.0,
+            0.009509858844288566
+          ],
+          [
+            0.20884190755208254,
+            0.0,
+            0.01368822180190339
+          ],
+          [
+            0.2433974179038667,
+            0.0,
+            0.018621583251582943
+          ],
+          [
+            0.27783708426708853,
+            0.0,
+            0.02430759518046717
+          ]
+        ],
+        "tangents": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.9997620270799091,
+            0.0,
+            0.02181488503456112
+          ],
+          [
+            0.9990482215818578,
+            0.0,
+            0.043619387365336
+          ],
+          [
+            0.9978589232386035,
+            0.0,
+            0.06540312923014306
+          ],
+          [
+            0.9961946980917455,
+            0.0,
+            0.08715574274765817
+          ],
+          [
+            0.9940563382223196,
+            0.0,
+            0.10886687485196457
+          ],
+          [
+            0.9914448613738104,
+            0.0,
+            0.13052619222005157
+          ],
+          [
+            0.9883615104677607,
+            0.0,
+            0.1521233861899167
+          ],
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            0.13944918839625306,
+            -0.18,
+            0.006088483053207128
+          ],
+          [
+            0.13944918839625306,
+            0.18,
+            0.006088483053207128
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000202,
+        "curvature_projected_midpoint": 0.2408691759353428,
+        "sampled_developed_trial_extent": 0.2792471422510687,
+        "projected_endpoint_chord": 0.2621525712210403,
+        "formal_rotated_trial_shape_B": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.03490381605529779,
+            0.0003807566721453881,
+            0.0
+          ],
+          [
+            0.0697910197845376,
+            0.0015228454690275229,
+            0.0
+          ],
+          [
+            0.10464500676822891,
+            0.0034257228182344337,
+            0.0
+          ],
+          [
+            0.13944918839625306,
+            0.006088483053207128,
+            0.0
+          ],
+          [
+            0.17418699976314334,
+            0.009509858844288566,
+            0.0
+          ],
+          [
+            0.20884190755208254,
+            0.01368822180190339,
+            0.0
+          ],
+          [
+            0.2433974179038667,
+            0.018621583251582943,
+            0.0
+          ],
+          [
+            0.27783708426708853,
+            0.02430759518046717,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "letter": "H",
+        "id": "inscription-letter-2",
+        "group": "THE",
+        "separate_steeling_address": "steeling-letter-2",
+        "separate_steeling_point": [
+          0.138816,
+          0.35980799999999996,
+          0.0
+        ],
+        "purchase_interval": [
+          1.0,
+          2.0
+        ],
+        "source_trial": [
+          [
+            0.27783708426708853,
+            0.0,
+            0.02430759518046717
+          ],
+          [
+            0.3121445152258052,
+            0.0,
+            0.03074355135483131
+          ],
+          [
+            0.34630338230096464,
+            0.0,
+            0.037926388608106626
+          ],
+          [
+            0.38029742772187697,
+            0.0,
+            0.04585268829878171
+          ],
+          [
+            0.4141104721640332,
+            0.0,
+            0.054518677937490705
+          ],
+          [
+            0.4477264224495874,
+            0.0,
+            0.06392023298251406
+          ],
+          [
+            0.481129279206837,
+            0.0,
+            0.07405287880283691
+          ],
+          [
+            0.5143031444850585,
+            0.0,
+            0.0849117928078309
+          ],
+          [
+            0.54723222932107,
+            0.0,
+            0.09649180674254652
+          ]
+        ],
+        "tangents": [
+          [
+            0.984807753012208,
+            0.0,
+            0.17364817766693033
+          ],
+          [
+            0.9807852804032304,
+            0.0,
+            0.19509032201612825
+          ],
+          [
+            0.9762960071199334,
+            0.0,
+            0.21643961393810288
+          ],
+          [
+            0.9713420698132614,
+            0.0,
+            0.2376858923261731
+          ],
+          [
+            0.9659258262890683,
+            0.0,
+            0.25881904510252074
+          ],
+          [
+            0.9600498543859287,
+            0.0,
+            0.2798290140309921
+          ],
+          [
+            0.9537169507482269,
+            0.0,
+            0.3007057995042731
+          ],
+          [
+            0.9469301294951057,
+            0.0,
+            0.3214394653031616
+          ],
+          [
+            0.9396926207859084,
+            0.0,
+            0.3420201433256687
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            0.4141104721640332,
+            -0.18,
+            0.054518677937490705
+          ],
+          [
+            0.4141104721640332,
+            0.18,
+            0.054518677937490705
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999999774,
+        "curvature_projected_midpoint": 0.3878232821501837,
+        "sampled_developed_trial_extent": 0.2792471422510688,
+        "projected_endpoint_chord": 0.22367134001548022,
+        "formal_rotated_trial_shape_B": [
+          [
+            0.27783708426708853,
+            0.02430759518046717,
+            0.0
+          ],
+          [
+            0.3121445152258052,
+            0.03074355135483131,
+            0.0
+          ],
+          [
+            0.34630338230096464,
+            0.037926388608106626,
+            0.0
+          ],
+          [
+            0.38029742772187697,
+            0.04585268829878171,
+            0.0
+          ],
+          [
+            0.4141104721640332,
+            0.054518677937490705,
+            0.0
+          ],
+          [
+            0.4477264224495874,
+            0.06392023298251406,
+            0.0
+          ],
+          [
+            0.481129279206837,
+            0.07405287880283691,
+            0.0
+          ],
+          [
+            0.5143031444850585,
+            0.0849117928078309,
+            0.0
+          ],
+          [
+            0.54723222932107,
+            0.09649180674254652,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "letter": "E",
+        "id": "inscription-letter-3",
+        "group": "THE",
+        "separate_steeling_address": "steeling-letter-3",
+        "separate_steeling_point": [
+          0.522432,
+          1.074816,
+          0.0
+        ],
+        "purchase_interval": [
+          2.0,
+          3.0
+        ],
+        "source_trial": [
+          [
+            0.54723222932107,
+            0.0,
+            0.09649180674254652
+          ],
+          [
+            0.5799008612539226,
+            0.0,
+            0.10878740914752233
+          ],
+          [
+            0.6122934917841437,
+            0.0,
+            0.12179274798194123
+          ],
+          [
+            0.6443947037739797,
+            0.0,
+            0.13550163340888463
+          ],
+          [
+            0.6761892187851192,
+            0.0,
+            0.14990754074136012
+          ],
+          [
+            0.7076619043504021,
+            0.0,
+            0.1650036135476988
+          ],
+          [
+            0.7387977811760543,
+            0.0,
+            0.18078266691484526
+          ],
+          [
+            0.7695820302710202,
+            0.0,
+            0.19723719086798772
+          ],
+          [
+            0.7999999999999999,
+            0.0,
+            0.21435935394489808
+          ]
+        ],
+        "tangents": [
+          [
+            0.9396926207859084,
+            0.0,
+            0.3420201433256687
+          ],
+          [
+            0.9320078692827986,
+            0.0,
+            0.3624380382837016
+          ],
+          [
+            0.9238795325112867,
+            0.0,
+            0.3826834323650898
+          ],
+          [
+            0.9153114791194471,
+            0.0,
+            0.40274668985873724
+          ],
+          [
+            0.9063077870366499,
+            0.0,
+            0.42261826174069944
+          ],
+          [
+            0.8968727415326883,
+            0.0,
+            0.4422886902190013
+          ],
+          [
+            0.8870108331782217,
+            0.0,
+            0.4617486132350339
+          ],
+          [
+            0.8767267557075077,
+            0.0,
+            0.48098876891938763
+          ],
+          [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            0.6761892187851192,
+            -0.18,
+            0.14990754074136012
+          ],
+          [
+            0.6761892187851192,
+            0.18,
+            0.14990754074136012
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000175,
+        "curvature_projected_midpoint": 0.7423653932634685,
+        "sampled_developed_trial_extent": 0.2792471422510687,
+        "projected_endpoint_chord": 0.18014661429711357,
+        "formal_rotated_trial_shape_B": [
+          [
+            0.54723222932107,
+            0.09649180674254652,
+            0.0
+          ],
+          [
+            0.5799008612539226,
+            0.10878740914752233,
+            0.0
+          ],
+          [
+            0.6122934917841437,
+            0.12179274798194123,
+            0.0
+          ],
+          [
+            0.6443947037739797,
+            0.13550163340888463,
+            0.0
+          ],
+          [
+            0.6761892187851192,
+            0.14990754074136012,
+            0.0
+          ],
+          [
+            0.7076619043504021,
+            0.1650036135476988,
+            0.0
+          ],
+          [
+            0.7387977811760543,
+            0.18078266691484526,
+            0.0
+          ],
+          [
+            0.7695820302710202,
+            0.19723719086798772,
+            0.0
+          ],
+          [
+            0.7999999999999999,
+            0.21435935394489808,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 4,
+        "letter": "P",
+        "id": "inscription-letter-4",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-4",
+        "separate_steeling_point": [
+          1.251798,
+          2.033499,
+          0.0
+        ],
+        "purchase_interval": [
+          3.0,
+          4.0
+        ],
+        "source_trial": [
+          [
+            0.7999999999999999,
+            0.0,
+            0.21435935394489808
+          ],
+          [
+            0.8300372130568342,
+            0.0,
+            0.23214100692328543
+          ],
+          [
+            0.8596793733549183,
+            0.0,
+            0.25057368669938285
+          ],
+          [
+            0.8889123728313635,
+            0.0,
+            0.2696486203159276
+          ],
+          [
+            0.9177222981616737,
+            0.0,
+            0.2893567291376131
+          ],
+          [
+            0.9460954373817319,
+            0.0,
+            0.30968863317202794
+          ],
+          [
+            0.974018286413953,
+            0.0,
+            0.33063465553402377
+          ],
+          [
+            1.0014775554944946,
+            0.0,
+            0.3521848270513891
+          ],
+          [
+            1.0284601754984628,
+            0.0,
+            0.3743288910096352
+          ]
+        ],
+        "tangents": [
+          [
+            0.8660254037844387,
+            0.0,
+            0.49999999999999994
+          ],
+          [
+            0.8549118706729466,
+            0.0,
+            0.5187732581605213
+          ],
+          [
+            0.8433914458128857,
+            0.0,
+            0.5372996083468239
+          ],
+          [
+            0.8314696123025452,
+            0.0,
+            0.5555702330196022
+          ],
+          [
+            0.8191520442889918,
+            0.0,
+            0.573576436351046
+          ],
+          [
+            0.8064446042674825,
+            0.0,
+            0.5913096483635824
+          ],
+          [
+            0.7933533402912352,
+            0.0,
+            0.6087614290087207
+          ],
+          [
+            0.7798844830928818,
+            0.0,
+            0.6259234721840591
+          ],
+          [
+            0.766044443118978,
+            0.0,
+            0.6427876096865393
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            0.9177222981616737,
+            -0.18,
+            0.2893567291376131
+          ],
+          [
+            0.9177222981616737,
+            0.18,
+            0.2893567291376131
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000303,
+        "curvature_projected_midpoint": 1.7800336655392661,
+        "sampled_developed_trial_extent": 0.2792471422510688,
+        "projected_endpoint_chord": 0.13459460023231756,
+        "formal_rotated_trial_shape_B": [
+          [
+            0.7999999999999999,
+            0.21435935394489808,
+            0.0
+          ],
+          [
+            0.8300372130568342,
+            0.23214100692328543,
+            0.0
+          ],
+          [
+            0.8596793733549183,
+            0.25057368669938285,
+            0.0
+          ],
+          [
+            0.8889123728313635,
+            0.2696486203159276,
+            0.0
+          ],
+          [
+            0.9177222981616737,
+            0.2893567291376131,
+            0.0
+          ],
+          [
+            0.9460954373817319,
+            0.30968863317202794,
+            0.0
+          ],
+          [
+            0.974018286413953,
+            0.33063465553402377,
+            0.0
+          ],
+          [
+            1.0014775554944946,
+            0.3521848270513891,
+            0.0
+          ],
+          [
+            1.0284601754984628,
+            0.3743288910096352,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 5,
+        "letter": "U",
+        "id": "inscription-letter-5",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-5",
+        "separate_steeling_point": [
+          2.3552639999999996,
+          3.1000319999999997,
+          0.0
+        ],
+        "purchase_interval": [
+          4.0,
+          5.0
+        ],
+        "source_trial": [
+          [
+            1.0284601754984628,
+            0.0,
+            0.3743288910096352
+          ],
+          [
+            1.0549533041601102,
+            0.0,
+            0.39705630803363623
+          ],
+          [
+            1.0809443321850563,
+            0.0,
+            0.4203562611038015
+          ],
+          [
+            1.1064208892516312,
+            0.0,
+            0.44421766070439106
+          ],
+          [
+            1.131370849898476,
+            0.0,
+            0.4686291501015239
+          ],
+          [
+            1.1557823392956088,
+            0.0,
+            0.49357911074836897
+          ],
+          [
+            1.1796437388961987,
+            0.0,
+            0.5190556678149436
+          ],
+          [
+            1.2029436919663636,
+            0.0,
+            0.5450466958398897
+          ],
+          [
+            1.225671108990365,
+            0.0,
+            0.5715398245015371
+          ]
+        ],
+        "tangents": [
+          [
+            0.766044443118978,
+            0.0,
+            0.6427876096865393
+          ],
+          [
+            0.7518398074789774,
+            0.0,
+            0.6593458151000688
+          ],
+          [
+            0.7372773368101241,
+            0.0,
+            0.6755902076156601
+          ],
+          [
+            0.7223639620597556,
+            0.0,
+            0.6915130557822694
+          ],
+          [
+            0.7071067811865476,
+            0.0,
+            0.7071067811865475
+          ],
+          [
+            0.6915130557822694,
+            0.0,
+            0.7223639620597555
+          ],
+          [
+            0.6755902076156602,
+            0.0,
+            0.7372773368101241
+          ],
+          [
+            0.659345815100069,
+            0.0,
+            0.7518398074789773
+          ],
+          [
+            0.6427876096865394,
+            0.0,
+            0.766044443118978
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.131370849898476,
+            -0.18,
+            0.4686291501015239
+          ],
+          [
+            1.131370849898476,
+            0.18,
+            0.4686291501015239
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.625000000000014,
+        "curvature_projected_midpoint": 5.3021767017183015,
+        "sampled_developed_trial_extent": 0.2792471422510689,
+        "projected_endpoint_chord": 0.09352456923043971,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.0284601754984628,
+            0.3743288910096352,
+            0.0
+          ],
+          [
+            1.0549533041601102,
+            0.39705630803363623,
+            0.0
+          ],
+          [
+            1.0809443321850563,
+            0.4203562611038015,
+            0.0
+          ],
+          [
+            1.1064208892516312,
+            0.44421766070439106,
+            0.0
+          ],
+          [
+            1.131370849898476,
+            0.4686291501015239,
+            0.0
+          ],
+          [
+            1.1557823392956088,
+            0.49357911074836897,
+            0.0
+          ],
+          [
+            1.1796437388961987,
+            0.5190556678149436,
+            0.0
+          ],
+          [
+            1.2029436919663636,
+            0.5450466958398897,
+            0.0
+          ],
+          [
+            1.225671108990365,
+            0.5715398245015371,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 6,
+        "letter": "B",
+        "id": "inscription-letter-6",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-6",
+        "separate_steeling_point": [
+          4.067538000000001,
+          4.3233690000000005,
+          0.0
+        ],
+        "purchase_interval": [
+          5.0,
+          6.0
+        ],
+        "source_trial": [
+          [
+            1.225671108990365,
+            0.0,
+            0.5715398245015371
+          ],
+          [
+            1.2478151729486109,
+            0.0,
+            0.5985224445055055
+          ],
+          [
+            1.2693653444659763,
+            0.0,
+            0.625981713586047
+          ],
+          [
+            1.2903113668279722,
+            0.0,
+            0.6539045626182681
+          ],
+          [
+            1.310643270862387,
+            0.0,
+            0.6822777018383261
+          ],
+          [
+            1.3303513796840725,
+            0.0,
+            0.7110876271686364
+          ],
+          [
+            1.3494263133006172,
+            0.0,
+            0.7403206266450818
+          ],
+          [
+            1.3678589930767144,
+            0.0,
+            0.7699627869431656
+          ],
+          [
+            1.3856406460551018,
+            0.0,
+            0.7999999999999998
+          ]
+        ],
+        "tangents": [
+          [
+            0.6427876096865394,
+            0.0,
+            0.766044443118978
+          ],
+          [
+            0.6259234721840591,
+            0.0,
+            0.7798844830928817
+          ],
+          [
+            0.6087614290087207,
+            0.0,
+            0.7933533402912352
+          ],
+          [
+            0.5913096483635825,
+            0.0,
+            0.8064446042674825
+          ],
+          [
+            0.5735764363510462,
+            0.0,
+            0.8191520442889918
+          ],
+          [
+            0.5555702330196023,
+            0.0,
+            0.8314696123025452
+          ],
+          [
+            0.5372996083468239,
+            0.0,
+            0.8433914458128857
+          ],
+          [
+            0.5187732581605216,
+            0.0,
+            0.8549118706729465
+          ],
+          [
+            0.5000000000000001,
+            0.0,
+            0.8660254037844386
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.310643270862387,
+            -0.18,
+            0.6822777018383261
+          ],
+          [
+            1.310643270862387,
+            0.18,
+            0.6822777018383261
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000487,
+        "curvature_projected_midpoint": 10.68142895984166,
+        "sampled_developed_trial_extent": 0.2792471422510686,
+        "projected_endpoint_chord": 0.07400163178442985,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.225671108990365,
+            0.5715398245015371,
+            0.0
+          ],
+          [
+            1.2478151729486109,
+            0.5985224445055055,
+            0.0
+          ],
+          [
+            1.2693653444659763,
+            0.625981713586047,
+            0.0
+          ],
+          [
+            1.2903113668279722,
+            0.6539045626182681,
+            0.0
+          ],
+          [
+            1.310643270862387,
+            0.6822777018383261,
+            0.0
+          ],
+          [
+            1.3303513796840725,
+            0.7110876271686364,
+            0.0
+          ],
+          [
+            1.3494263133006172,
+            0.7403206266450818,
+            0.0
+          ],
+          [
+            1.3678589930767144,
+            0.7699627869431656,
+            0.0
+          ],
+          [
+            1.3856406460551018,
+            0.7999999999999998,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 7,
+        "letter": "L",
+        "id": "inscription-letter-7",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-7",
+        "separate_steeling_point": [
+          5.812145999999999,
+          5.224473,
+          0.0
+        ],
+        "purchase_interval": [
+          6.0,
+          7.0
+        ],
+        "source_trial": [
+          [
+            1.3856406460551018,
+            0.0,
+            0.7999999999999998
+          ],
+          [
+            1.4027628091320126,
+            0.0,
+            0.83041796972898
+          ],
+          [
+            1.4192173330851547,
+            0.0,
+            0.8612022188239454
+          ],
+          [
+            1.4349963864523014,
+            0.0,
+            0.892338095649598
+          ],
+          [
+            1.45009245925864,
+            0.0,
+            0.9238107812148808
+          ],
+          [
+            1.4644983665911155,
+            0.0,
+            0.9556052962260204
+          ],
+          [
+            1.478207252018059,
+            0.0,
+            0.9877065082158563
+          ],
+          [
+            1.4912125908524776,
+            0.0,
+            1.0200991387460774
+          ],
+          [
+            1.5035081932574534,
+            0.0,
+            1.0527677706789298
+          ]
+        ],
+        "tangents": [
+          [
+            0.5000000000000001,
+            0.0,
+            0.8660254037844386
+          ],
+          [
+            0.4809887689193876,
+            0.0,
+            0.8767267557075078
+          ],
+          [
+            0.4617486132350341,
+            0.0,
+            0.8870108331782216
+          ],
+          [
+            0.44228869021900125,
+            0.0,
+            0.8968727415326884
+          ],
+          [
+            0.42261826174069944,
+            0.0,
+            0.9063077870366499
+          ],
+          [
+            0.40274668985873724,
+            0.0,
+            0.9153114791194471
+          ],
+          [
+            0.38268343236508984,
+            0.0,
+            0.9238795325112867
+          ],
+          [
+            0.3624380382837017,
+            0.0,
+            0.9320078692827984
+          ],
+          [
+            0.3420201433256688,
+            0.0,
+            0.9396926207859083
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.45009245925864,
+            -0.18,
+            0.9238107812148808
+          ],
+          [
+            1.45009245925864,
+            0.18,
+            0.9238107812148808
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999998882,
+        "curvature_projected_midpoint": 5.346485817405693,
+        "sampled_developed_trial_extent": 0.2792471422510687,
+        "projected_endpoint_chord": 0.09326509979089498,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.3856406460551018,
+            0.7999999999999998,
+            0.0
+          ],
+          [
+            1.4027628091320126,
+            0.83041796972898,
+            0.0
+          ],
+          [
+            1.4192173330851547,
+            0.8612022188239454,
+            0.0
+          ],
+          [
+            1.4349963864523014,
+            0.892338095649598,
+            0.0
+          ],
+          [
+            1.45009245925864,
+            0.9238107812148808,
+            0.0
+          ],
+          [
+            1.4644983665911155,
+            0.9556052962260204,
+            0.0
+          ],
+          [
+            1.478207252018059,
+            0.9877065082158563,
+            0.0
+          ],
+          [
+            1.4912125908524776,
+            1.0200991387460774,
+            0.0
+          ],
+          [
+            1.5035081932574534,
+            1.0527677706789298,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 8,
+        "letter": "I",
+        "id": "inscription-letter-8",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-8",
+        "separate_steeling_point": [
+          7.741782,
+          5.854491,
+          0.0
+        ],
+        "purchase_interval": [
+          7.0,
+          8.0
+        ],
+        "source_trial": [
+          [
+            1.5035081932574534,
+            0.0,
+            1.0527677706789298
+          ],
+          [
+            1.515088207192169,
+            0.0,
+            1.0856968555149413
+          ],
+          [
+            1.5259471211971631,
+            0.0,
+            1.1188707207931632
+          ],
+          [
+            1.536079767017486,
+            0.0,
+            1.1522735775504125
+          ],
+          [
+            1.5454813220625094,
+            0.0,
+            1.185889527835967
+          ],
+          [
+            1.5541473117012183,
+            0.0,
+            1.2197025722781232
+          ],
+          [
+            1.5620736113918934,
+            0.0,
+            1.2536966176990356
+          ],
+          [
+            1.5692564486451688,
+            0.0,
+            1.2878554847741948
+          ],
+          [
+            1.5756924048195329,
+            0.0,
+            1.3221629157329113
+          ]
+        ],
+        "tangents": [
+          [
+            0.3420201433256688,
+            0.0,
+            0.9396926207859083
+          ],
+          [
+            0.3214394653031617,
+            0.0,
+            0.9469301294951056
+          ],
+          [
+            0.30070579950427306,
+            0.0,
+            0.9537169507482269
+          ],
+          [
+            0.2798290140309922,
+            0.0,
+            0.9600498543859286
+          ],
+          [
+            0.25881904510252074,
+            0.0,
+            0.9659258262890683
+          ],
+          [
+            0.2376858923261731,
+            0.0,
+            0.9713420698132614
+          ],
+          [
+            0.2164396139381029,
+            0.0,
+            0.9762960071199334
+          ],
+          [
+            0.19509032201612833,
+            0.0,
+            0.9807852804032304
+          ],
+          [
+            0.17364817766693041,
+            0.0,
+            0.984807753012208
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.5454813220625094,
+            -0.18,
+            1.185889527835967
+          ],
+          [
+            1.5454813220625094,
+            0.18,
+            1.185889527835967
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000001125,
+        "curvature_projected_midpoint": 1.7935425805776972,
+        "sampled_developed_trial_extent": 0.27924714225106884,
+        "projected_endpoint_chord": 0.13425579961599302,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.5035081932574534,
+            1.0527677706789298,
+            0.0
+          ],
+          [
+            1.515088207192169,
+            1.0856968555149413,
+            0.0
+          ],
+          [
+            1.5259471211971631,
+            1.1188707207931632,
+            0.0
+          ],
+          [
+            1.536079767017486,
+            1.1522735775504125,
+            0.0
+          ],
+          [
+            1.5454813220625094,
+            1.185889527835967,
+            0.0
+          ],
+          [
+            1.5541473117012183,
+            1.2197025722781232,
+            0.0
+          ],
+          [
+            1.5620736113918934,
+            1.2536966176990356,
+            0.0
+          ],
+          [
+            1.5692564486451688,
+            1.2878554847741948,
+            0.0
+          ],
+          [
+            1.5756924048195329,
+            1.3221629157329113,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 9,
+        "letter": "C",
+        "id": "inscription-letter-9",
+        "group": "PUBLIC",
+        "separate_steeling_address": "steeling-letter-9",
+        "separate_steeling_point": [
+          9.0,
+          6.0,
+          0.0
+        ],
+        "purchase_interval": [
+          8.0,
+          9.0
+        ],
+        "source_trial": [
+          [
+            1.5756924048195329,
+            0.0,
+            1.3221629157329113
+          ],
+          [
+            1.581378416748417,
+            0.0,
+            1.3566025820961332
+          ],
+          [
+            1.5863117781980967,
+            0.0,
+            1.3911580924479174
+          ],
+          [
+            1.5904901411557115,
+            0.0,
+            1.4258130002368568
+          ],
+          [
+            1.593911516946793,
+            0.0,
+            1.4605508116037467
+          ],
+          [
+            1.5965742771817657,
+            0.0,
+            1.4953549932317713
+          ],
+          [
+            1.5984771545309726,
+            0.0,
+            1.5302089802154626
+          ],
+          [
+            1.5996192433278547,
+            0.0,
+            1.5650961839447022
+          ],
+          [
+            1.6,
+            0.0,
+            1.5999999999999999
+          ]
+        ],
+        "tangents": [
+          [
+            0.17364817766693041,
+            0.0,
+            0.984807753012208
+          ],
+          [
+            0.1521233861899168,
+            0.0,
+            0.9883615104677607
+          ],
+          [
+            0.1305261922200517,
+            0.0,
+            0.9914448613738104
+          ],
+          [
+            0.10886687485196452,
+            0.0,
+            0.9940563382223196
+          ],
+          [
+            0.08715574274765836,
+            0.0,
+            0.9961946980917455
+          ],
+          [
+            0.06540312923014305,
+            0.0,
+            0.9978589232386035
+          ],
+          [
+            0.04361938736533601,
+            0.0,
+            0.9990482215818578
+          ],
+          [
+            0.02181488503456116,
+            0.0,
+            0.9997620270799091
+          ],
+          [
+            6.123233995736766e-17,
+            0.0,
+            1.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.593911516946793,
+            -0.18,
+            1.4605508116037467
+          ],
+          [
+            1.593911516946793,
+            0.18,
+            1.4605508116037467
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000001178,
+        "curvature_projected_midpoint": 0.7465967218078622,
+        "sampled_developed_trial_extent": 0.2792471422510687,
+        "projected_endpoint_chord": 0.1798056781338013,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.5756924048195329,
+            1.3221629157329113,
+            0.0
+          ],
+          [
+            1.581378416748417,
+            1.3566025820961332,
+            0.0
+          ],
+          [
+            1.5863117781980967,
+            1.3911580924479174,
+            0.0
+          ],
+          [
+            1.5904901411557115,
+            1.4258130002368568,
+            0.0
+          ],
+          [
+            1.593911516946793,
+            1.4605508116037467,
+            0.0
+          ],
+          [
+            1.5965742771817657,
+            1.4953549932317713,
+            0.0
+          ],
+          [
+            1.5984771545309726,
+            1.5302089802154626,
+            0.0
+          ],
+          [
+            1.5996192433278547,
+            1.5650961839447022,
+            0.0
+          ],
+          [
+            1.6,
+            1.5999999999999999,
+            0.0
+          ]
+        ]
+      },
+      {
+        "index": 10,
+        "letter": "S",
+        "id": "inscription-letter-10",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-10",
+        "separate_steeling_point": [
+          10,
+          5.5,
+          0
+        ],
+        "purchase_interval": [
+          9.0,
+          10.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.0,
+            1.5999999999999999
+          ],
+          [
+            1.6,
+            0.0003807566721453881,
+            1.634903816055298
+          ],
+          [
+            1.6,
+            0.0015228454690275229,
+            1.6697910197845378
+          ],
+          [
+            1.6,
+            0.0034257228182344337,
+            1.704645006768229
+          ],
+          [
+            1.6,
+            0.006088483053207128,
+            1.739449188396253
+          ],
+          [
+            1.6,
+            0.009509858844288566,
+            1.7741869997631434
+          ],
+          [
+            1.6,
+            0.01368822180190339,
+            1.8088419075520825
+          ],
+          [
+            1.6,
+            0.018621583251582943,
+            1.8433974179038668
+          ],
+          [
+            1.6,
+            0.02430759518046717,
+            1.8778370842670886
+          ]
+        ],
+        "tangents": [
+          [
+            6.123233995736766e-17,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.02181488503456112,
+            0.9997620270799091
+          ],
+          [
+            0.0,
+            0.043619387365336,
+            0.9990482215818578
+          ],
+          [
+            0.0,
+            0.06540312923014306,
+            0.9978589232386035
+          ],
+          [
+            0.0,
+            0.08715574274765817,
+            0.9961946980917455
+          ],
+          [
+            0.0,
+            0.10886687485196457,
+            0.9940563382223196
+          ],
+          [
+            0.0,
+            0.13052619222005157,
+            0.9914448613738104
+          ],
+          [
+            0.0,
+            0.1521233861899167,
+            0.9883615104677607
+          ],
+          [
+            0.0,
+            0.17364817766693033,
+            0.984807753012208
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            -0.17322656260330704,
+            1.7551372220908315
+          ],
+          [
+            1.6,
+            0.18540352870972132,
+            1.7237611547016747
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000052,
+        "curvature_projected_midpoint": 0.9101141546894574,
+        "sampled_developed_trial_extent": 0.27924714225106895,
+        "projected_endpoint_chord": 0.21314776927732212,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            1.5999999999999999,
+            0.0
+          ],
+          [
+            1.6,
+            1.634903816055298,
+            -0.0003807566721453881
+          ],
+          [
+            1.6,
+            1.6697910197845378,
+            -0.0015228454690275229
+          ],
+          [
+            1.6,
+            1.704645006768229,
+            -0.0034257228182344337
+          ],
+          [
+            1.6,
+            1.739449188396253,
+            -0.006088483053207128
+          ],
+          [
+            1.6,
+            1.7741869997631434,
+            -0.009509858844288566
+          ],
+          [
+            1.6,
+            1.8088419075520825,
+            -0.01368822180190339
+          ],
+          [
+            1.6,
+            1.8433974179038668,
+            -0.018621583251582943
+          ],
+          [
+            1.6,
+            1.8778370842670886,
+            -0.02430759518046717
+          ]
+        ]
+      },
+      {
+        "index": 11,
+        "letter": "I",
+        "id": "inscription-letter-11",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-11",
+        "separate_steeling_point": [
+          11.25,
+          5,
+          0
+        ],
+        "purchase_interval": [
+          10.0,
+          11.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.02430759518046717,
+            1.8778370842670886
+          ],
+          [
+            1.6,
+            0.03074355135483131,
+            1.9121445152258052
+          ],
+          [
+            1.6,
+            0.037926388608106626,
+            1.9463033823009646
+          ],
+          [
+            1.6,
+            0.04585268829878171,
+            1.980297427721877
+          ],
+          [
+            1.6,
+            0.054518677937490705,
+            2.0141104721640333
+          ],
+          [
+            1.6,
+            0.06392023298251406,
+            2.0477264224495872
+          ],
+          [
+            1.6,
+            0.07405287880283691,
+            2.0811292792068374
+          ],
+          [
+            1.6,
+            0.0849117928078309,
+            2.1143031444850586
+          ],
+          [
+            1.6,
+            0.09649180674254652,
+            2.14723222932107
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.17364817766693033,
+            0.984807753012208
+          ],
+          [
+            0.0,
+            0.19509032201612825,
+            0.9807852804032304
+          ],
+          [
+            0.0,
+            0.21643961393810288,
+            0.9762960071199334
+          ],
+          [
+            0.0,
+            0.2376858923261731,
+            0.9713420698132614
+          ],
+          [
+            0.0,
+            0.25881904510252074,
+            0.9659258262890683
+          ],
+          [
+            0.0,
+            0.2798290140309921,
+            0.9600498543859287
+          ],
+          [
+            0.0,
+            0.3007057995042731,
+            0.9537169507482269
+          ],
+          [
+            0.0,
+            0.3214394653031616,
+            0.9469301294951057
+          ],
+          [
+            0.0,
+            0.3420201433256687,
+            0.9396926207859084
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            -0.11934797079454157,
+            2.060697900282487
+          ],
+          [
+            1.6,
+            0.228385326669523,
+            1.9675230440455795
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000389,
+        "curvature_projected_midpoint": 0.6695590398566074,
+        "sampled_developed_trial_extent": 0.27924714225106867,
+        "projected_endpoint_chord": 0.23611439483990498,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            1.8778370842670886,
+            -0.02430759518046717
+          ],
+          [
+            1.6,
+            1.9121445152258052,
+            -0.03074355135483131
+          ],
+          [
+            1.6,
+            1.9463033823009646,
+            -0.037926388608106626
+          ],
+          [
+            1.6,
+            1.980297427721877,
+            -0.04585268829878171
+          ],
+          [
+            1.6,
+            2.0141104721640333,
+            -0.054518677937490705
+          ],
+          [
+            1.6,
+            2.0477264224495872,
+            -0.06392023298251406
+          ],
+          [
+            1.6,
+            2.0811292792068374,
+            -0.07405287880283691
+          ],
+          [
+            1.6,
+            2.1143031444850586,
+            -0.0849117928078309
+          ],
+          [
+            1.6,
+            2.14723222932107,
+            -0.09649180674254652
+          ]
+        ]
+      },
+      {
+        "index": 12,
+        "letter": "T",
+        "id": "inscription-letter-12",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-12",
+        "separate_steeling_point": [
+          13,
+          4,
+          0
+        ],
+        "purchase_interval": [
+          11.0,
+          12.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.09649180674254652,
+            2.14723222932107
+          ],
+          [
+            1.6,
+            0.10878740914752233,
+            2.179900861253923
+          ],
+          [
+            1.6,
+            0.12179274798194123,
+            2.212293491784144
+          ],
+          [
+            1.6,
+            0.13550163340888463,
+            2.2443947037739798
+          ],
+          [
+            1.6,
+            0.14990754074136012,
+            2.2761892187851194
+          ],
+          [
+            1.6,
+            0.1650036135476988,
+            2.307661904350402
+          ],
+          [
+            1.6,
+            0.18078266691484526,
+            2.3387977811760545
+          ],
+          [
+            1.6,
+            0.19723719086798772,
+            2.36958203027102
+          ],
+          [
+            1.6,
+            0.21435935394489808,
+            2.4000000000000004
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.3420201433256687,
+            0.9396926207859084
+          ],
+          [
+            0.0,
+            0.3624380382837016,
+            0.9320078692827986
+          ],
+          [
+            0.0,
+            0.3826834323650898,
+            0.9238795325112867
+          ],
+          [
+            0.0,
+            0.40274668985873724,
+            0.9153114791194471
+          ],
+          [
+            0.0,
+            0.42261826174069944,
+            0.9063077870366499
+          ],
+          [
+            0.0,
+            0.4422886902190013,
+            0.8968727415326883
+          ],
+          [
+            0.0,
+            0.4617486132350339,
+            0.8870108331782217
+          ],
+          [
+            0.0,
+            0.48098876891938763,
+            0.8767267557075077
+          ],
+          [
+            0.0,
+            0.49999999999999994,
+            0.8660254037844387
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            -0.013227860925236867,
+            2.352260505898445
+          ],
+          [
+            1.6,
+            0.3130429424079571,
+            2.2001179316717936
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000001351,
+        "curvature_projected_midpoint": 0.513996813724349,
+        "sampled_developed_trial_extent": 0.27924714225106906,
+        "projected_endpoint_chord": 0.2578701729436069,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            2.14723222932107,
+            -0.09649180674254652
+          ],
+          [
+            1.6,
+            2.179900861253923,
+            -0.10878740914752233
+          ],
+          [
+            1.6,
+            2.212293491784144,
+            -0.12179274798194123
+          ],
+          [
+            1.6,
+            2.2443947037739798,
+            -0.13550163340888463
+          ],
+          [
+            1.6,
+            2.2761892187851194,
+            -0.14990754074136012
+          ],
+          [
+            1.6,
+            2.307661904350402,
+            -0.1650036135476988
+          ],
+          [
+            1.6,
+            2.3387977811760545,
+            -0.18078266691484526
+          ],
+          [
+            1.6,
+            2.36958203027102,
+            -0.19723719086798772
+          ],
+          [
+            1.6,
+            2.4000000000000004,
+            -0.21435935394489808
+          ]
+        ]
+      },
+      {
+        "index": 13,
+        "letter": "U",
+        "id": "inscription-letter-13",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-13",
+        "separate_steeling_point": [
+          15,
+          3,
+          0
+        ],
+        "purchase_interval": [
+          12.0,
+          13.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.21435935394489808,
+            2.4000000000000004
+          ],
+          [
+            1.6,
+            0.23214100692328543,
+            2.4300372130568344
+          ],
+          [
+            1.6,
+            0.25057368669938285,
+            2.4596793733549185
+          ],
+          [
+            1.6,
+            0.2696486203159276,
+            2.4889123728313636
+          ],
+          [
+            1.6,
+            0.2893567291376131,
+            2.517722298161674
+          ],
+          [
+            1.6,
+            0.30968863317202794,
+            2.546095437381732
+          ],
+          [
+            1.6,
+            0.33063465553402377,
+            2.574018286413953
+          ],
+          [
+            1.6,
+            0.3521848270513891,
+            2.601477555494495
+          ],
+          [
+            1.6,
+            0.3743288910096352,
+            2.628460175498463
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.49999999999999994,
+            0.8660254037844387
+          ],
+          [
+            0.0,
+            0.5187732581605213,
+            0.8549118706729466
+          ],
+          [
+            0.0,
+            0.5372996083468239,
+            0.8433914458128857
+          ],
+          [
+            0.0,
+            0.5555702330196022,
+            0.8314696123025452
+          ],
+          [
+            0.0,
+            0.573576436351046,
+            0.8191520442889918
+          ],
+          [
+            0.0,
+            0.5913096483635824,
+            0.8064446042674825
+          ],
+          [
+            0.0,
+            0.6087614290087207,
+            0.7933533402912352
+          ],
+          [
+            0.0,
+            0.6259234721840591,
+            0.7798844830928818
+          ],
+          [
+            0.0,
+            0.6427876096865393,
+            0.766044443118978
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            0.1419093611655946,
+            2.6209660567048623
+          ],
+          [
+            1.6,
+            0.43680409710963164,
+            2.414478539618486
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000002417,
+        "curvature_projected_midpoint": 0.41756519574139356,
+        "sampled_developed_trial_extent": 0.2792471422510685,
+        "projected_endpoint_chord": 0.27636348966616503,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            2.4000000000000004,
+            -0.21435935394489808
+          ],
+          [
+            1.6,
+            2.4300372130568344,
+            -0.23214100692328543
+          ],
+          [
+            1.6,
+            2.4596793733549185,
+            -0.25057368669938285
+          ],
+          [
+            1.6,
+            2.4889123728313636,
+            -0.2696486203159276
+          ],
+          [
+            1.6,
+            2.517722298161674,
+            -0.2893567291376131
+          ],
+          [
+            1.6,
+            2.546095437381732,
+            -0.30968863317202794
+          ],
+          [
+            1.6,
+            2.574018286413953,
+            -0.33063465553402377
+          ],
+          [
+            1.6,
+            2.601477555494495,
+            -0.3521848270513891
+          ],
+          [
+            1.6,
+            2.628460175498463,
+            -0.3743288910096352
+          ]
+        ]
+      },
+      {
+        "index": 14,
+        "letter": "A",
+        "id": "inscription-letter-14",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-14",
+        "separate_steeling_point": [
+          16.2,
+          2.5,
+          0
+        ],
+        "purchase_interval": [
+          13.0,
+          14.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.3743288910096352,
+            2.628460175498463
+          ],
+          [
+            1.6,
+            0.39705630803363623,
+            2.6549533041601103
+          ],
+          [
+            1.6,
+            0.4203562611038015,
+            2.6809443321850566
+          ],
+          [
+            1.6,
+            0.44421766070439106,
+            2.7064208892516315
+          ],
+          [
+            1.6,
+            0.4686291501015239,
+            2.731370849898476
+          ],
+          [
+            1.6,
+            0.49357911074836897,
+            2.755782339295609
+          ],
+          [
+            1.6,
+            0.5190556678149436,
+            2.7796437388961985
+          ],
+          [
+            1.6,
+            0.5450466958398897,
+            2.802943691966364
+          ],
+          [
+            1.6,
+            0.5715398245015371,
+            2.825671108990365
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.6427876096865393,
+            0.766044443118978
+          ],
+          [
+            0.0,
+            0.6593458151000688,
+            0.7518398074789774
+          ],
+          [
+            0.0,
+            0.6755902076156601,
+            0.7372773368101241
+          ],
+          [
+            0.0,
+            0.6915130557822694,
+            0.7223639620597556
+          ],
+          [
+            0.0,
+            0.7071067811865475,
+            0.7071067811865476
+          ],
+          [
+            0.0,
+            0.7223639620597555,
+            0.6915130557822694
+          ],
+          [
+            0.0,
+            0.7372773368101241,
+            0.6755902076156602
+          ],
+          [
+            0.0,
+            0.7518398074789773,
+            0.659345815100069
+          ],
+          [
+            0.0,
+            0.766044443118978,
+            0.6427876096865394
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            0.34134992948794535,
+            2.8586500705120548
+          ],
+          [
+            1.6,
+            0.5959083707151025,
+            2.6040916292848975
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999998882,
+        "curvature_projected_midpoint": 0.3607589701800695,
+        "sampled_developed_trial_extent": 0.2792471422510689,
+        "projected_endpoint_chord": 0.2901682623753143,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            2.628460175498463,
+            -0.3743288910096352
+          ],
+          [
+            1.6,
+            2.6549533041601103,
+            -0.39705630803363623
+          ],
+          [
+            1.6,
+            2.6809443321850566,
+            -0.4203562611038015
+          ],
+          [
+            1.6,
+            2.7064208892516315,
+            -0.44421766070439106
+          ],
+          [
+            1.6,
+            2.731370849898476,
+            -0.4686291501015239
+          ],
+          [
+            1.6,
+            2.755782339295609,
+            -0.49357911074836897
+          ],
+          [
+            1.6,
+            2.7796437388961985,
+            -0.5190556678149436
+          ],
+          [
+            1.6,
+            2.802943691966364,
+            -0.5450466958398897
+          ],
+          [
+            1.6,
+            2.825671108990365,
+            -0.5715398245015371
+          ]
+        ]
+      },
+      {
+        "index": 15,
+        "letter": "T",
+        "id": "inscription-letter-15",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-15",
+        "separate_steeling_point": [
+          16.8,
+          1.8,
+          0
+        ],
+        "purchase_interval": [
+          14.0,
+          15.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.5715398245015371,
+            2.825671108990365
+          ],
+          [
+            1.6,
+            0.5985224445055055,
+            2.8478151729486108
+          ],
+          [
+            1.6,
+            0.625981713586047,
+            2.8693653444659764
+          ],
+          [
+            1.6,
+            0.6539045626182681,
+            2.8903113668279725
+          ],
+          [
+            1.6,
+            0.6822777018383261,
+            2.910643270862387
+          ],
+          [
+            1.6,
+            0.7110876271686364,
+            2.9303513796840726
+          ],
+          [
+            1.6,
+            0.7403206266450818,
+            2.9494263133006173
+          ],
+          [
+            1.6,
+            0.7699627869431656,
+            2.9678589930767147
+          ],
+          [
+            1.6,
+            0.7999999999999998,
+            2.985640646055102
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.766044443118978,
+            0.6427876096865394
+          ],
+          [
+            0.0,
+            0.7798844830928817,
+            0.6259234721840591
+          ],
+          [
+            0.0,
+            0.7933533402912352,
+            0.6087614290087207
+          ],
+          [
+            0.0,
+            0.8064446042674825,
+            0.5913096483635825
+          ],
+          [
+            0.0,
+            0.8191520442889918,
+            0.5735764363510462
+          ],
+          [
+            0.0,
+            0.8314696123025452,
+            0.5555702330196023
+          ],
+          [
+            0.0,
+            0.8433914458128857,
+            0.5372996083468239
+          ],
+          [
+            0.0,
+            0.8549118706729465,
+            0.5187732581605216
+          ],
+          [
+            0.0,
+            0.8660254037844386,
+            0.5000000000000001
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            0.5790339432951378,
+            3.058090638834406
+          ],
+          [
+            1.6,
+            0.7855214603815145,
+            2.7631959028903683
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999999019,
+        "curvature_projected_midpoint": 0.3318661501793567,
+        "sampled_developed_trial_extent": 0.2792471422510686,
+        "projected_endpoint_chord": 0.2983559004367094,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            2.825671108990365,
+            -0.5715398245015371
+          ],
+          [
+            1.6,
+            2.8478151729486108,
+            -0.5985224445055055
+          ],
+          [
+            1.6,
+            2.8693653444659764,
+            -0.625981713586047
+          ],
+          [
+            1.6,
+            2.8903113668279725,
+            -0.6539045626182681
+          ],
+          [
+            1.6,
+            2.910643270862387,
+            -0.6822777018383261
+          ],
+          [
+            1.6,
+            2.9303513796840726,
+            -0.7110876271686364
+          ],
+          [
+            1.6,
+            2.9494263133006173,
+            -0.7403206266450818
+          ],
+          [
+            1.6,
+            2.9678589930767147,
+            -0.7699627869431656
+          ],
+          [
+            1.6,
+            2.985640646055102,
+            -0.7999999999999998
+          ]
+        ]
+      },
+      {
+        "index": 16,
+        "letter": "I",
+        "id": "inscription-letter-16",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-16",
+        "separate_steeling_point": [
+          17.4,
+          0.9,
+          0
+        ],
+        "purchase_interval": [
+          15.0,
+          16.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            0.7999999999999998,
+            2.985640646055102
+          ],
+          [
+            1.6,
+            0.83041796972898,
+            3.0027628091320127
+          ],
+          [
+            1.6,
+            0.8612022188239454,
+            3.019217333085155
+          ],
+          [
+            1.6,
+            0.892338095649598,
+            3.0349963864523013
+          ],
+          [
+            1.6,
+            0.9238107812148808,
+            3.0500924592586403
+          ],
+          [
+            1.6,
+            0.9556052962260204,
+            3.0644983665911156
+          ],
+          [
+            1.6,
+            0.9877065082158563,
+            3.078207252018059
+          ],
+          [
+            1.6,
+            1.0200991387460774,
+            3.0912125908524777
+          ],
+          [
+            1.6,
+            1.0527677706789298,
+            3.1035081932574538
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.8660254037844386,
+            0.5000000000000001
+          ],
+          [
+            0.0,
+            0.8767267557075078,
+            0.4809887689193876
+          ],
+          [
+            0.0,
+            0.8870108331782216,
+            0.4617486132350341
+          ],
+          [
+            0.0,
+            0.8968727415326884,
+            0.44228869021900125
+          ],
+          [
+            0.0,
+            0.9063077870366499,
+            0.42261826174069944
+          ],
+          [
+            0.0,
+            0.9153114791194471,
+            0.40274668985873724
+          ],
+          [
+            0.0,
+            0.9238795325112867,
+            0.38268343236508984
+          ],
+          [
+            0.0,
+            0.9320078692827984,
+            0.3624380382837017
+          ],
+          [
+            0.0,
+            0.9396926207859083,
+            0.3420201433256688
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            0.8477394941015549,
+            3.213227860925237
+          ],
+          [
+            1.6,
+            0.9998820683282067,
+            2.8869570575920434
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000003816,
+        "curvature_projected_midpoint": 0.3250764685794871,
+        "sampled_developed_trial_extent": 0.2792471422510688,
+        "projected_endpoint_chord": 0.30041879085315715,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            2.985640646055102,
+            -0.7999999999999998
+          ],
+          [
+            1.6,
+            3.0027628091320127,
+            -0.83041796972898
+          ],
+          [
+            1.6,
+            3.019217333085155,
+            -0.8612022188239454
+          ],
+          [
+            1.6,
+            3.0349963864523013,
+            -0.892338095649598
+          ],
+          [
+            1.6,
+            3.0500924592586403,
+            -0.9238107812148808
+          ],
+          [
+            1.6,
+            3.0644983665911156,
+            -0.9556052962260204
+          ],
+          [
+            1.6,
+            3.078207252018059,
+            -0.9877065082158563
+          ],
+          [
+            1.6,
+            3.0912125908524777,
+            -1.0200991387460774
+          ],
+          [
+            1.6,
+            3.1035081932574538,
+            -1.0527677706789298
+          ]
+        ]
+      },
+      {
+        "index": 17,
+        "letter": "O",
+        "id": "inscription-letter-17",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-17",
+        "separate_steeling_point": [
+          17.7,
+          0.4,
+          0
+        ],
+        "purchase_interval": [
+          16.0,
+          17.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            1.0527677706789298,
+            3.1035081932574538
+          ],
+          [
+            1.6,
+            1.0856968555149413,
+            3.1150882071921693
+          ],
+          [
+            1.6,
+            1.1188707207931632,
+            3.125947121197163
+          ],
+          [
+            1.6,
+            1.1522735775504125,
+            3.136079767017486
+          ],
+          [
+            1.6,
+            1.185889527835967,
+            3.1454813220625093
+          ],
+          [
+            1.6,
+            1.2197025722781232,
+            3.154147311701218
+          ],
+          [
+            1.6,
+            1.2536966176990356,
+            3.1620736113918935
+          ],
+          [
+            1.6,
+            1.2878554847741948,
+            3.169256448645169
+          ],
+          [
+            1.6,
+            1.3221629157329113,
+            3.175692404819533
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.9396926207859083,
+            0.3420201433256688
+          ],
+          [
+            0.0,
+            0.9469301294951056,
+            0.3214394653031617
+          ],
+          [
+            0.0,
+            0.9537169507482269,
+            0.30070579950427306
+          ],
+          [
+            0.0,
+            0.9600498543859286,
+            0.2798290140309922
+          ],
+          [
+            0.0,
+            0.9659258262890683,
+            0.25881904510252074
+          ],
+          [
+            0.0,
+            0.9713420698132614,
+            0.2376858923261731
+          ],
+          [
+            0.0,
+            0.9762960071199334,
+            0.2164396139381029
+          ],
+          [
+            0.0,
+            0.9807852804032304,
+            0.19509032201612833
+          ],
+          [
+            0.0,
+            0.984807753012208,
+            0.17364817766693041
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            1.1393020997175132,
+            3.3193479707945417
+          ],
+          [
+            1.6,
+            1.2324769559544206,
+            2.971614673330477
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999999383,
+        "curvature_projected_midpoint": 0.3390506580754711,
+        "sampled_developed_trial_extent": 0.27924714225106884,
+        "projected_endpoint_chord": 0.2962334485914875,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            3.1035081932574538,
+            -1.0527677706789298
+          ],
+          [
+            1.6,
+            3.1150882071921693,
+            -1.0856968555149413
+          ],
+          [
+            1.6,
+            3.125947121197163,
+            -1.1188707207931632
+          ],
+          [
+            1.6,
+            3.136079767017486,
+            -1.1522735775504125
+          ],
+          [
+            1.6,
+            3.1454813220625093,
+            -1.185889527835967
+          ],
+          [
+            1.6,
+            3.154147311701218,
+            -1.2197025722781232
+          ],
+          [
+            1.6,
+            3.1620736113918935,
+            -1.2536966176990356
+          ],
+          [
+            1.6,
+            3.169256448645169,
+            -1.2878554847741948
+          ],
+          [
+            1.6,
+            3.175692404819533,
+            -1.3221629157329113
+          ]
+        ]
+      },
+      {
+        "index": 18,
+        "letter": "N",
+        "id": "inscription-letter-18",
+        "group": "SITUATION",
+        "separate_steeling_address": "steeling-letter-18",
+        "separate_steeling_point": [
+          18,
+          0,
+          0
+        ],
+        "purchase_interval": [
+          17.0,
+          18.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            1.3221629157329113,
+            3.175692404819533
+          ],
+          [
+            1.6,
+            1.3566025820961332,
+            3.1813784167484176
+          ],
+          [
+            1.6,
+            1.3911580924479174,
+            3.186311778198097
+          ],
+          [
+            1.6,
+            1.4258130002368568,
+            3.1904901411557116
+          ],
+          [
+            1.6,
+            1.4605508116037467,
+            3.193911516946793
+          ],
+          [
+            1.6,
+            1.4953549932317713,
+            3.1965742771817656
+          ],
+          [
+            1.6,
+            1.5302089802154626,
+            3.198477154530973
+          ],
+          [
+            1.6,
+            1.5650961839447022,
+            3.1996192433278545
+          ],
+          [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            0.984807753012208,
+            0.17364817766693041
+          ],
+          [
+            0.0,
+            0.9883615104677607,
+            0.1521233861899168
+          ],
+          [
+            0.0,
+            0.9914448613738104,
+            0.1305261922200517
+          ],
+          [
+            0.0,
+            0.9940563382223196,
+            0.10886687485196452
+          ],
+          [
+            0.0,
+            0.9961946980917455,
+            0.08715574274765836
+          ],
+          [
+            0.0,
+            0.9978589232386035,
+            0.06540312923014305
+          ],
+          [
+            0.0,
+            0.9990482215818578,
+            0.04361938736533601
+          ],
+          [
+            0.0,
+            0.9997620270799091,
+            0.02181488503456116
+          ],
+          [
+            0.0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6,
+            1.444862777909168,
+            3.373226562603307
+          ],
+          [
+            1.6,
+            1.4762388452983253,
+            3.014596471290279
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999999365,
+        "curvature_projected_midpoint": 0.3765571636748058,
+        "sampled_developed_trial_extent": 0.2792471422510687,
+        "projected_endpoint_chord": 0.28605219848227886,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            3.175692404819533,
+            -1.3221629157329113
+          ],
+          [
+            1.6,
+            3.1813784167484176,
+            -1.3566025820961332
+          ],
+          [
+            1.6,
+            3.186311778198097,
+            -1.3911580924479174
+          ],
+          [
+            1.6,
+            3.1904901411557116,
+            -1.4258130002368568
+          ],
+          [
+            1.6,
+            3.193911516946793,
+            -1.4605508116037467
+          ],
+          [
+            1.6,
+            3.1965742771817656,
+            -1.4953549932317713
+          ],
+          [
+            1.6,
+            3.198477154530973,
+            -1.5302089802154626
+          ],
+          [
+            1.6,
+            3.1996192433278545,
+            -1.5650961839447022
+          ],
+          [
+            1.6,
+            3.2,
+            -1.5999999999999999
+          ]
+        ]
+      },
+      {
+        "index": 19,
+        "letter": "M",
+        "id": "inscription-letter-19",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-19",
+        "separate_steeling_point": [
+          17.745441558772843,
+          0.2545584412271571,
+          0.0
+        ],
+        "purchase_interval": [
+          18.0,
+          19.0
+        ],
+        "source_trial": [
+          [
+            1.6,
+            1.5999999999999999,
+            3.2
+          ],
+          [
+            1.6006293977871153,
+            1.6448740100413906,
+            3.2
+          ],
+          [
+            1.6025170959714936,
+            1.6897127155795069,
+            3.2
+          ],
+          [
+            1.6056616094118092,
+            1.7344808398867961,
+            3.2
+          ],
+          [
+            1.6100604641708118,
+            1.7791431617652926,
+            3.2
+          ],
+          [
+            1.6157101994616871,
+            1.823664543256799,
+            3.2
+          ],
+          [
+            1.622606370370823,
+            1.8680099572875783,
+            3.2
+          ],
+          [
+            1.6307435513548314,
+            1.9121445152258052,
+            3.2
+          ],
+          [
+            1.6401153405090825,
+            1.956033494330103,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.0,
+            1.0,
+            6.123233995736766e-17
+          ],
+          [
+            0.028046256275868958,
+            0.9996066263830529,
+            0.0
+          ],
+          [
+            0.05607044723719179,
+            0.9984268150178166,
+            0.0
+          ],
+          [
+            0.08405052492924754,
+            0.9964614941176192,
+            0.0
+          ],
+          [
+            0.11196447610330786,
+            0.9937122098932426,
+            0.0
+          ],
+          [
+            0.13979033953549946,
+            0.9901811253364456,
+            0.0
+          ],
+          [
+            0.1675062233047364,
+            0.9858710185182359,
+            0.0
+          ],
+          [
+            0.19509032201612825,
+            0.9807852804032304,
+            0.0
+          ],
+          [
+            0.2225209339563144,
+            0.9749279121818236,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6100604641708118,
+            1.7791431617652926,
+            3.3800000000000003
+          ],
+          [
+            1.6100604641708118,
+            1.7791431617652926,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000288,
+        "curvature_projected_midpoint": 0.6250000000000288,
+        "sampled_developed_trial_extent": 0.3590273900431979,
+        "projected_endpoint_chord": 0.3582863235305852,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6,
+            3.2,
+            -1.5999999999999999
+          ],
+          [
+            1.6006293977871153,
+            3.2,
+            -1.6448740100413906
+          ],
+          [
+            1.6025170959714936,
+            3.2,
+            -1.6897127155795069
+          ],
+          [
+            1.6056616094118092,
+            3.2,
+            -1.7344808398867961
+          ],
+          [
+            1.6100604641708118,
+            3.2,
+            -1.7791431617652926
+          ],
+          [
+            1.6157101994616871,
+            3.2,
+            -1.823664543256799
+          ],
+          [
+            1.622606370370823,
+            3.2,
+            -1.8680099572875783
+          ],
+          [
+            1.6307435513548314,
+            3.2,
+            -1.9121445152258052
+          ],
+          [
+            1.6401153405090825,
+            3.2,
+            -1.956033494330103
+          ]
+        ]
+      },
+      {
+        "index": 20,
+        "letter": "A",
+        "id": "inscription-letter-20",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-20",
+        "separate_steeling_point": [
+          17.36360389693211,
+          0.6363961030678927,
+          0.0
+        ],
+        "purchase_interval": [
+          19.0,
+          20.0
+        ],
+        "source_trial": [
+          [
+            1.6401153405090825,
+            1.956033494330103,
+            3.2
+          ],
+          [
+            1.6507143646043816,
+            1.9996423650675632,
+            3.2
+          ],
+          [
+            1.6625322848878406,
+            2.042936818279759,
+            3.2
+          ],
+          [
+            1.675559803643366,
+            2.0858827921753837,
+            3.2
+          ],
+          [
+            1.6897866715066119,
+            2.1284464991282674,
+            3.2
+          ],
+          [
+            1.7052016955286406,
+            2.1705944522597007,
+            3.2
+          ],
+          [
+            1.7217927479819413,
+            2.212293491784144,
+            3.2
+          ],
+          [
+            1.73954677590189,
+            2.253510811097594,
+            3.2
+          ],
+          [
+            1.7584498113561295,
+            2.294213982588093,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.2225209339563144,
+            0.9749279121818236,
+            0.0
+          ],
+          [
+            0.24977647816722684,
+            0.9683035221222615,
+            0.0
+          ],
+          [
+            0.27683551142484936,
+            0.9609173219450996,
+            0.0
+          ],
+          [
+            0.30367674510961473,
+            0.9527751227228963,
+            0.0
+          ],
+          [
+            0.3302790619551671,
+            0.9438833303083676,
+            0.0
+          ],
+          [
+            0.356621532662313,
+            0.9342489402945998,
+            0.0
+          ],
+          [
+            0.3826834323650898,
+            0.9238795325112867,
+            0.0
+          ],
+          [
+            0.4084442569359961,
+            0.9127832650613189,
+            0.0
+          ],
+          [
+            0.4338837391175581,
+            0.9009688679024191,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.6897866715066119,
+            2.1284464991282674,
+            3.3800000000000003
+          ],
+          [
+            1.6897866715066119,
+            2.1284464991282674,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000003174,
+        "curvature_projected_midpoint": 0.6250000000003174,
+        "sampled_developed_trial_extent": 0.359027390043198,
+        "projected_endpoint_chord": 0.35828632353058515,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.6401153405090825,
+            3.2,
+            -1.956033494330103
+          ],
+          [
+            1.6507143646043816,
+            3.2,
+            -1.9996423650675632
+          ],
+          [
+            1.6625322848878406,
+            3.2,
+            -2.042936818279759
+          ],
+          [
+            1.675559803643366,
+            3.2,
+            -2.0858827921753837
+          ],
+          [
+            1.6897866715066119,
+            3.2,
+            -2.1284464991282674
+          ],
+          [
+            1.7052016955286406,
+            3.2,
+            -2.1705944522597007
+          ],
+          [
+            1.7217927479819413,
+            3.2,
+            -2.212293491784144
+          ],
+          [
+            1.73954677590189,
+            3.2,
+            -2.253510811097594
+          ],
+          [
+            1.7584498113561295,
+            3.2,
+            -2.294213982588093
+          ]
+        ]
+      },
+      {
+        "index": 21,
+        "letter": "C",
+        "id": "inscription-letter-21",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-21",
+        "separate_steeling_point": [
+          16.896913421348987,
+          1.1030865786510142,
+          0.0
+        ],
+        "purchase_interval": [
+          20.0,
+          21.0
+        ],
+        "source_trial": [
+          [
+            1.7584498113561295,
+            2.294213982588093,
+            3.2
+          ],
+          [
+            1.7784869824338043,
+            2.33437098314806,
+            3.2
+          ],
+          [
+            1.799642524945994,
+            2.3739502193683837,
+            3.2
+          ],
+          [
+            1.8218997948281457,
+            2.4129205523944472,
+            3.2
+          ],
+          [
+            1.8452412812347454,
+            2.4512513224245387,
+            3.2
+          ],
+          [
+            1.8696486203159275,
+            2.4889123728313636,
+            3.2
+          ],
+          [
+            1.8951026096651837,
+            2.5258740738876893,
+            3.2
+          ],
+          [
+            1.9215832234268015,
+            2.5621073460774495,
+            3.2
+          ],
+          [
+            1.9490696280511521,
+            2.5975836829739736,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.4338837391175581,
+            0.9009688679024191,
+            0.0
+          ],
+          [
+            0.45898186446753764,
+            0.8884456359788724,
+            0.0
+          ],
+          [
+            0.48371888710523975,
+            0.8752234219087537,
+            0.0
+          ],
+          [
+            0.5080753452465294,
+            0.861312628232409,
+            0.0
+          ],
+          [
+            0.5320320765153366,
+            0.8467241992282841,
+            0.0
+          ],
+          [
+            0.5555702330196022,
+            0.8314696123025452,
+            0.0
+          ],
+          [
+            0.5786712961798057,
+            0.8155608689592602,
+            0.0
+          ],
+          [
+            0.6013170912984058,
+            0.799010485358249,
+            0.0
+          ],
+          [
+            0.6234898018587335,
+            0.7818314824680298,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            1.8452412812347454,
+            2.4512513224245387,
+            3.3800000000000003
+          ],
+          [
+            1.8452412812347454,
+            2.4512513224245387,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6249999999999493,
+        "curvature_projected_midpoint": 0.6249999999999493,
+        "sampled_developed_trial_extent": 0.3590273900431974,
+        "projected_endpoint_chord": 0.35828632353058476,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.7584498113561295,
+            3.2,
+            -2.294213982588093
+          ],
+          [
+            1.7784869824338043,
+            3.2,
+            -2.33437098314806
+          ],
+          [
+            1.799642524945994,
+            3.2,
+            -2.3739502193683837
+          ],
+          [
+            1.8218997948281457,
+            3.2,
+            -2.4129205523944472
+          ],
+          [
+            1.8452412812347454,
+            3.2,
+            -2.4512513224245387
+          ],
+          [
+            1.8696486203159275,
+            3.2,
+            -2.4889123728313636
+          ],
+          [
+            1.8951026096651837,
+            3.2,
+            -2.5258740738876893
+          ],
+          [
+            1.9215832234268015,
+            3.2,
+            -2.5621073460774495
+          ],
+          [
+            1.9490696280511521,
+            3.2,
+            -2.5975836829739736
+          ]
+        ]
+      },
+      {
+        "index": 22,
+        "letter": "H",
+        "id": "inscription-letter-22",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-22",
+        "separate_steeling_point": [
+          16.302943725152286,
+          1.6970562748477145,
+          0.0
+        ],
+        "purchase_interval": [
+          21.0,
+          22.0
+        ],
+        "source_trial": [
+          [
+            1.9490696280511521,
+            2.5975836829739736,
+            3.2
+          ],
+          [
+            1.9775401986854282,
+            2.6322751736673404,
+            3.2
+          ],
+          [
+            2.0069725361869355,
+            2.6661545247232064,
+            3.2
+          ],
+          [
+            2.037343484745557,
+            2.6991950816558425,
+            3.2
+          ],
+          [
+            2.068629150101524,
+            2.731370849898476,
+            3.2
+          ],
+          [
+            2.1008049183441577,
+            2.7626565152544433,
+            3.2
+          ],
+          [
+            2.133845475276794,
+            2.7930274638130648,
+            3.2
+          ],
+          [
+            2.16772482633266,
+            2.8224598013145723,
+            3.2
+          ],
+          [
+            2.2024163170260262,
+            2.850930371948848,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.6234898018587335,
+            0.7818314824680298,
+            0.0
+          ],
+          [
+            0.6451719835420876,
+            0.7640373758216075,
+            0.0
+          ],
+          [
+            0.6663465779520039,
+            0.7456421648831656,
+            0.0
+          ],
+          [
+            0.6869969260349016,
+            0.7266603220340271,
+            0.0
+          ],
+          [
+            0.7071067811865475,
+            0.7071067811865476,
+            0.0
+          ],
+          [
+            0.7266603220340271,
+            0.6869969260349016,
+            0.0
+          ],
+          [
+            0.7456421648831656,
+            0.6663465779520039,
+            0.0
+          ],
+          [
+            0.7640373758216075,
+            0.6451719835420877,
+            0.0
+          ],
+          [
+            0.7818314824680298,
+            0.6234898018587336,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            2.068629150101524,
+            2.731370849898476,
+            3.3800000000000003
+          ],
+          [
+            2.068629150101524,
+            2.731370849898476,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000001138,
+        "curvature_projected_midpoint": 0.6250000000001138,
+        "sampled_developed_trial_extent": 0.35902739004319817,
+        "projected_endpoint_chord": 0.3582863235305856,
+        "formal_rotated_trial_shape_B": [
+          [
+            1.9490696280511521,
+            3.2,
+            -2.5975836829739736
+          ],
+          [
+            1.9775401986854282,
+            3.2,
+            -2.6322751736673404
+          ],
+          [
+            2.0069725361869355,
+            3.2,
+            -2.6661545247232064
+          ],
+          [
+            2.037343484745557,
+            3.2,
+            -2.6991950816558425
+          ],
+          [
+            2.068629150101524,
+            3.2,
+            -2.731370849898476
+          ],
+          [
+            2.1008049183441577,
+            3.2,
+            -2.7626565152544433
+          ],
+          [
+            2.133845475276794,
+            3.2,
+            -2.7930274638130648
+          ],
+          [
+            2.16772482633266,
+            3.2,
+            -2.8224598013145723
+          ],
+          [
+            2.2024163170260262,
+            3.2,
+            -2.850930371948848
+          ]
+        ]
+      },
+      {
+        "index": 23,
+        "letter": "I",
+        "id": "inscription-letter-23",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-23",
+        "separate_steeling_point": [
+          15.539268401470816,
+          2.4607315985291853,
+          0.0
+        ],
+        "purchase_interval": [
+          22.0,
+          23.0
+        ],
+        "source_trial": [
+          [
+            2.2024163170260262,
+            2.850930371948848,
+            3.2
+          ],
+          [
+            2.2378926539225508,
+            2.8784167765731987,
+            3.2
+          ],
+          [
+            2.2741259261123106,
+            2.9048973903348165,
+            3.2
+          ],
+          [
+            2.3110876271686367,
+            2.9303513796840726,
+            3.2
+          ],
+          [
+            2.3487486775754616,
+            2.954758718765255,
+            3.2
+          ],
+          [
+            2.387079447605553,
+            2.9781002051718546,
+            3.2
+          ],
+          [
+            2.4260497806316166,
+            3.000357475054006,
+            3.2
+          ],
+          [
+            2.46562901685194,
+            3.0215130175661957,
+            3.2
+          ],
+          [
+            2.505786017411907,
+            3.0415501886438707,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.7818314824680298,
+            0.6234898018587336,
+            0.0
+          ],
+          [
+            0.799010485358249,
+            0.6013170912984058,
+            0.0
+          ],
+          [
+            0.81556086895926,
+            0.5786712961798058,
+            0.0
+          ],
+          [
+            0.8314696123025452,
+            0.5555702330196023,
+            0.0
+          ],
+          [
+            0.8467241992282841,
+            0.5320320765153366,
+            0.0
+          ],
+          [
+            0.861312628232409,
+            0.5080753452465295,
+            0.0
+          ],
+          [
+            0.8752234219087537,
+            0.4837188871052398,
+            0.0
+          ],
+          [
+            0.8884456359788723,
+            0.4589818644675377,
+            0.0
+          ],
+          [
+            0.9009688679024191,
+            0.4338837391175582,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            2.3487486775754616,
+            2.954758718765255,
+            3.3800000000000003
+          ],
+          [
+            2.3487486775754616,
+            2.954758718765255,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000000405,
+        "curvature_projected_midpoint": 0.6249999999998509,
+        "sampled_developed_trial_extent": 0.3590273900431978,
+        "projected_endpoint_chord": 0.35828632353058537,
+        "formal_rotated_trial_shape_B": [
+          [
+            2.2024163170260262,
+            3.2,
+            -2.850930371948848
+          ],
+          [
+            2.2378926539225508,
+            3.2,
+            -2.8784167765731987
+          ],
+          [
+            2.2741259261123106,
+            3.2,
+            -2.9048973903348165
+          ],
+          [
+            2.3110876271686367,
+            3.2,
+            -2.9303513796840726
+          ],
+          [
+            2.3487486775754616,
+            3.2,
+            -2.954758718765255
+          ],
+          [
+            2.387079447605553,
+            3.2,
+            -2.9781002051718546
+          ],
+          [
+            2.4260497806316166,
+            3.2,
+            -3.000357475054006
+          ],
+          [
+            2.46562901685194,
+            3.2,
+            -3.0215130175661957
+          ],
+          [
+            2.505786017411907,
+            3.2,
+            -3.0415501886438707
+          ]
+        ]
+      },
+      {
+        "index": 24,
+        "letter": "N",
+        "id": "inscription-letter-24",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-24",
+        "separate_steeling_point": [
+          14.648313857175765,
+          3.3516861428242355,
+          0.0
+        ],
+        "purchase_interval": [
+          23.0,
+          24.0
+        ],
+        "source_trial": [
+          [
+            2.505786017411907,
+            3.0415501886438707,
+            3.2
+          ],
+          [
+            2.546489188902406,
+            3.06045322409811,
+            3.2
+          ],
+          [
+            2.5877065082158563,
+            3.078207252018059,
+            3.2
+          ],
+          [
+            2.6294055477402996,
+            3.0947983044713596,
+            3.2
+          ],
+          [
+            2.671553500871733,
+            3.1102133284933884,
+            3.2
+          ],
+          [
+            2.7141172078246165,
+            3.124440196356634,
+            3.2
+          ],
+          [
+            2.757063181720241,
+            3.1374677151121593,
+            3.2
+          ],
+          [
+            2.8003576349324373,
+            3.1492856353956187,
+            3.2
+          ],
+          [
+            2.843966505669897,
+            3.159884659490918,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.9009688679024191,
+            0.4338837391175582,
+            0.0
+          ],
+          [
+            0.9127832650613189,
+            0.4084442569359962,
+            0.0
+          ],
+          [
+            0.9238795325112867,
+            0.38268343236508984,
+            0.0
+          ],
+          [
+            0.9342489402945998,
+            0.35662153266231306,
+            0.0
+          ],
+          [
+            0.9438833303083676,
+            0.33027906195516715,
+            0.0
+          ],
+          [
+            0.9527751227228963,
+            0.3036767451096148,
+            0.0
+          ],
+          [
+            0.9609173219450995,
+            0.2768355114248494,
+            0.0
+          ],
+          [
+            0.9683035221222615,
+            0.2497764781672269,
+            0.0
+          ],
+          [
+            0.9749279121818236,
+            0.22252093395631445,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            2.671553500871733,
+            3.1102133284933884,
+            3.3800000000000003
+          ],
+          [
+            2.671553500871733,
+            3.1102133284933884,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000004233,
+        "curvature_projected_midpoint": 0.6250000000006326,
+        "sampled_developed_trial_extent": 0.3590273900431978,
+        "projected_endpoint_chord": 0.358286323530585,
+        "formal_rotated_trial_shape_B": [
+          [
+            2.505786017411907,
+            3.2,
+            -3.0415501886438707
+          ],
+          [
+            2.546489188902406,
+            3.2,
+            -3.06045322409811
+          ],
+          [
+            2.5877065082158563,
+            3.2,
+            -3.078207252018059
+          ],
+          [
+            2.6294055477402996,
+            3.2,
+            -3.0947983044713596
+          ],
+          [
+            2.671553500871733,
+            3.2,
+            -3.1102133284933884
+          ],
+          [
+            2.7141172078246165,
+            3.2,
+            -3.124440196356634
+          ],
+          [
+            2.757063181720241,
+            3.2,
+            -3.1374677151121593
+          ],
+          [
+            2.8003576349324373,
+            3.2,
+            -3.1492856353956187
+          ],
+          [
+            2.843966505669897,
+            3.2,
+            -3.159884659490918
+          ]
+        ]
+      },
+      {
+        "index": 25,
+        "letter": "E",
+        "id": "inscription-letter-25",
+        "group": "MACHINE",
+        "separate_steeling_address": "steeling-letter-25",
+        "separate_steeling_point": [
+          13.757359312880716,
+          4.242640687119286,
+          0.0
+        ],
+        "purchase_interval": [
+          24.0,
+          25.0
+        ],
+        "source_trial": [
+          [
+            2.843966505669897,
+            3.159884659490918,
+            3.2
+          ],
+          [
+            2.8878554847741946,
+            3.169256448645169,
+            3.2
+          ],
+          [
+            2.931990042712422,
+            3.1773936296291776,
+            3.2
+          ],
+          [
+            2.9763354567432008,
+            3.1842898005383127,
+            3.2
+          ],
+          [
+            3.0208568382347076,
+            3.1899395358291884,
+            3.2
+          ],
+          [
+            3.065519160113204,
+            3.1943383905881912,
+            3.2
+          ],
+          [
+            3.1102872844204934,
+            3.1974829040285067,
+            3.2
+          ],
+          [
+            3.1551259899586097,
+            3.199370602212885,
+            3.2
+          ],
+          [
+            3.2,
+            3.2,
+            3.2
+          ]
+        ],
+        "tangents": [
+          [
+            0.9749279121818236,
+            0.22252093395631445,
+            0.0
+          ],
+          [
+            0.9807852804032304,
+            0.19509032201612833,
+            0.0
+          ],
+          [
+            0.9858710185182359,
+            0.16750622330473647,
+            0.0
+          ],
+          [
+            0.9901811253364455,
+            0.13979033953549952,
+            0.0
+          ],
+          [
+            0.9937122098932426,
+            0.11196447610330791,
+            0.0
+          ],
+          [
+            0.9964614941176192,
+            0.0840505249292476,
+            0.0
+          ],
+          [
+            0.9984268150178166,
+            0.056070447237191845,
+            0.0
+          ],
+          [
+            0.9996066263830529,
+            0.028046256275869017,
+            0.0
+          ],
+          [
+            1.0,
+            6.123233995736766e-17,
+            0.0
+          ]
+        ],
+        "inherited_edges_at_midpoint": [
+          [
+            3.0208568382347076,
+            3.1899395358291884,
+            3.3800000000000003
+          ],
+          [
+            3.0208568382347076,
+            3.1899395358291884,
+            3.02
+          ]
+        ],
+        "curvature_intrinsic_midpoint": 0.6250000000001058,
+        "curvature_projected_midpoint": 0.6250000000005441,
+        "sampled_developed_trial_extent": 0.3590273900431979,
+        "projected_endpoint_chord": 0.3582863235305851,
+        "formal_rotated_trial_shape_B": [
+          [
+            2.843966505669897,
+            3.2,
+            -3.159884659490918
+          ],
+          [
+            2.8878554847741946,
+            3.2,
+            -3.169256448645169
+          ],
+          [
+            2.931990042712422,
+            3.2,
+            -3.1773936296291776
+          ],
+          [
+            2.9763354567432008,
+            3.2,
+            -3.1842898005383127
+          ],
+          [
+            3.0208568382347076,
+            3.2,
+            -3.1899395358291884
+          ],
+          [
+            3.065519160113204,
+            3.2,
+            -3.1943383905881912
+          ],
+          [
+            3.1102872844204934,
+            3.2,
+            -3.1974829040285067
+          ],
+          [
+            3.1551259899586097,
+            3.2,
+            -3.199370602212885
+          ],
+          [
+            3.2,
+            3.2,
+            -3.2
+          ]
+        ]
+      }
+    ],
+    "all_letters": "THEPUBLICSITUATIONMACHINE",
+    "renderer": {
+      "path_count": 25,
+      "vertices_per_letter": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "ordered_continuity": true,
+      "selected_return": [
+        18,
+        19
+      ],
+      "labels": [
+        {
+          "label": "U13",
+          "x": 36.18927071098559,
+          "y": 71.7793150012194
+        },
+        {
+          "label": "N18",
+          "x": 28.07307909346534,
+          "y": 46.156487981040684
+        },
+        {
+          "label": "M19",
+          "x": 28.185775616790558,
+          "y": 59.23741320603863
+        }
+      ],
+      "first_path": [
+        [
+          32.86363636363636,
+          97
+        ],
+        [
+          33.50359689607847,
+          96.99775007421006
+        ],
+        [
+          34.134112518445605,
+          96.99100136768303
+        ],
+        [
+          34.754883139450136,
+          96.97975709243771
+        ],
+        [
+          35.365613305897284,
+          96.96402260014014
+        ],
+        [
+          35.96601234330487,
+          96.94380537955647
+        ],
+        [
+          36.55579449424856,
+          96.91911505298876
+        ],
+        [
+          37.134679054367034,
+          96.88996337169519
+        ],
+        [
+          37.70239050596194,
+          96.85636421029724
+        ]
+      ]
+    }
+  },
+  "native_tests_passed": 48
+}
