@@ -1,0 +1,620 @@
+{
+  "exact_build": "a59491c6a1ca9e98c908e6ea491c9f9b56fffcae",
+  "verified_seal": "eeca8d10b00a8b4c999dbf3eab0b21ab49d4030b",
+  "focused_native_tests": 43,
+  "witnesses": [
+    {
+      "owner": 2,
+      "input": "touch",
+      "order": [
+        "B",
+        "A",
+        "B"
+      ],
+      "inside_outside": true,
+      "selected_sample_sequence": [
+        96,
+        97,
+        96,
+        120
+      ],
+      "prepared_sample_1": 84,
+      "selected_door": "ROOMING/04",
+      "exact_station_and_door_preview_returns": true,
+      "upper_moved_lower_held": true,
+      "card_preview": 9,
+      "prepared_cage_preview": 25,
+      "turn": 0,
+      "settled_and_reload": true,
+      "exact_signed_packets_match_warrant": true
+    },
+    {
+      "owner": 1,
+      "input": "pointer",
+      "order": [
+        "A",
+        "B",
+        "A"
+      ],
+      "inside_outside": true,
+      "selected_sample_sequence": [
+        96,
+        97,
+        96,
+        120
+      ],
+      "prepared_sample_1": 84,
+      "selected_door": "ROOMING/04",
+      "exact_station_and_door_preview_returns": true,
+      "upper_moved_lower_held": true,
+      "card_preview": 9,
+      "prepared_cage_preview": 25,
+      "turn": 0,
+      "settled_and_reload": true,
+      "exact_signed_packets_match_warrant": true
+    }
+  ],
+  "proper_chart_determinant": 1.0,
+  "station_count": 145,
+  "open_ribbon_sections": 49,
+  "source_cut_96": {
+    "A": {
+      "index": 96,
+      "a": [
+        4.5,
+        -1,
+        -3.0000000000000004
+      ],
+      "regarded": [
+        4.5,
+        -1,
+        -3.0000000000000004
+      ],
+      "degrees": 360.0,
+      "chord": 1.0,
+      "developed": 5.4335215762107945,
+      "axial_a": -1,
+      "seat_offset": [
+        1.5,
+        -2,
+        -4.440892098500626e-16
+      ]
+    },
+    "B": {
+      "index": 96,
+      "a": [
+        4.5,
+        -1,
+        -3.0000000000000004
+      ],
+      "regarded": [
+        7.5,
+        2.019999999999999,
+        1.4
+      ],
+      "degrees": 360.0,
+      "chord": 1.0,
+      "developed": 5.4335215762107945,
+      "axial_a": -1,
+      "seat_offset": [
+        1.5,
+        -4.440892098500626e-16,
+        2.0
+      ]
+    }
+  },
+  "basis_B": {
+    "origin": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ],
+    "axes": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "axes_scope": "Transport of the native A chart origin. The Human-OAG appointed center is a distinct held source relation.",
+  "glyph_count": 25,
+  "card_count_per_chart": 10,
+  "ordered_glyphs": [
+    {
+      "id": "inscription-letter-1",
+      "word": "THE",
+      "letter": "T",
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "signed_anchor": [
+        2.9945459542529096,
+        5.519970252500075,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-2",
+      "word": "THE",
+      "letter": "H",
+      "interval": [
+        0.04,
+        0.08
+      ],
+      "signed_anchor": [
+        3.185646974495757,
+        5.535735091013118,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-3",
+      "word": "THE",
+      "letter": "E",
+      "interval": [
+        0.08,
+        0.12
+      ],
+      "signed_anchor": [
+        3.3711072053604534,
+        5.584444770121209,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-4",
+      "word": "PUBLIC",
+      "letter": "P",
+      "interval": [
+        0.12,
+        0.16
+      ],
+      "signed_anchor": [
+        3.545291531579578,
+        5.664619270872937,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-5",
+      "word": "PUBLIC",
+      "letter": "U",
+      "interval": [
+        0.16,
+        0.2
+      ],
+      "signed_anchor": [
+        3.7029074505424893,
+        5.773822531633217,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-6",
+      "word": "PUBLIC",
+      "letter": "B",
+      "interval": [
+        0.2,
+        0.24
+      ],
+      "signed_anchor": [
+        3.839165882308996,
+        5.908736466583359,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-7",
+      "word": "PUBLIC",
+      "letter": "L",
+      "interval": [
+        0.24,
+        0.28
+      ],
+      "signed_anchor": [
+        3.949926683379971,
+        6.065261784079653,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-8",
+      "word": "PUBLIC",
+      "letter": "I",
+      "interval": [
+        0.28,
+        0.32
+      ],
+      "signed_anchor": [
+        4.03182444286254,
+        6.2386425415556035,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-9",
+      "word": "PUBLIC",
+      "letter": "C",
+      "interval": [
+        0.32,
+        0.36
+      ],
+      "signed_anchor": [
+        4.082370738777093,
+        6.423610652430204,
+        -0.10000000000000009
+      ]
+    },
+    {
+      "id": "inscription-letter-10",
+      "word": "SITUATION",
+      "letter": "S",
+      "interval": [
+        0.36,
+        0.4
+      ],
+      "signed_anchor": [
+        4.1,
+        6.614545954252909,
+        -0.09997025250007496
+      ]
+    },
+    {
+      "id": "inscription-letter-11",
+      "word": "SITUATION",
+      "letter": "I",
+      "interval": [
+        0.4,
+        0.44
+      ],
+      "signed_anchor": [
+        4.1,
+        6.805646974495756,
+        -0.11573509101311785
+      ]
+    },
+    {
+      "id": "inscription-letter-12",
+      "word": "SITUATION",
+      "letter": "T",
+      "interval": [
+        0.44,
+        0.48
+      ],
+      "signed_anchor": [
+        4.1,
+        6.9911072053604535,
+        -0.16444477012120995
+      ]
+    },
+    {
+      "id": "inscription-letter-13",
+      "word": "SITUATION",
+      "letter": "U",
+      "interval": [
+        0.48,
+        0.52
+      ],
+      "signed_anchor": [
+        4.1,
+        7.165291531579577,
+        -0.24461927087293622
+      ]
+    },
+    {
+      "id": "inscription-letter-14",
+      "word": "SITUATION",
+      "letter": "A",
+      "interval": [
+        0.52,
+        0.56
+      ],
+      "signed_anchor": [
+        4.1,
+        7.322907450542489,
+        -0.35382253163321686
+      ]
+    },
+    {
+      "id": "inscription-letter-15",
+      "word": "SITUATION",
+      "letter": "T",
+      "interval": [
+        0.56,
+        0.6
+      ],
+      "signed_anchor": [
+        4.1,
+        7.459165882308994,
+        -0.48873646658335734
+      ]
+    },
+    {
+      "id": "inscription-letter-16",
+      "word": "SITUATION",
+      "letter": "I",
+      "interval": [
+        0.6,
+        0.64
+      ],
+      "signed_anchor": [
+        4.1,
+        7.569926683379971,
+        -0.645261784079654
+      ]
+    },
+    {
+      "id": "inscription-letter-17",
+      "word": "SITUATION",
+      "letter": "O",
+      "interval": [
+        0.64,
+        0.68
+      ],
+      "signed_anchor": [
+        4.1,
+        7.65182444286254,
+        -0.818642541555604
+      ]
+    },
+    {
+      "id": "inscription-letter-18",
+      "word": "SITUATION",
+      "letter": "N",
+      "interval": [
+        0.68,
+        0.72
+      ],
+      "signed_anchor": [
+        4.1,
+        7.702370738777093,
+        -1.0036106524302082
+      ]
+    },
+    {
+      "id": "inscription-letter-19",
+      "word": "MACHINE",
+      "letter": "M",
+      "interval": [
+        0.72,
+        0.76
+      ],
+      "signed_anchor": [
+        4.100049174120213,
+        7.72,
+        -1.2070122537117796
+      ]
+    },
+    {
+      "id": "inscription-letter-20",
+      "word": "MACHINE",
+      "letter": "A",
+      "interval": [
+        0.76,
+        0.8
+      ],
+      "signed_anchor": [
+        4.154259698885606,
+        7.72,
+        -1.6741194609080159
+      ]
+    },
+    {
+      "id": "inscription-letter-21",
+      "word": "MACHINE",
+      "letter": "C",
+      "interval": [
+        0.8,
+        0.84
+      ],
+      "signed_anchor": [
+        4.311052184616447,
+        7.72,
+        -2.117452338583875
+      ]
+    },
+    {
+      "id": "inscription-letter-22",
+      "word": "MACHINE",
+      "letter": "H",
+      "interval": [
+        0.84,
+        0.88
+      ],
+      "signed_anchor": [
+        4.562564401369784,
+        7.72,
+        -2.5147803250557965
+      ]
+    },
+    {
+      "id": "inscription-letter-23",
+      "word": "MACHINE",
+      "letter": "I",
+      "interval": [
+        0.88,
+        0.92
+      ],
+      "signed_anchor": [
+        4.896184476374053,
+        7.72,
+        -2.8461797359849017
+      ]
+    },
+    {
+      "id": "inscription-letter-24",
+      "word": "MACHINE",
+      "letter": "N",
+      "interval": [
+        0.92,
+        0.96
+      ],
+      "signed_anchor": [
+        5.295183305992422,
+        7.72,
+        -3.0950328211037714
+      ]
+    },
+    {
+      "id": "inscription-letter-25",
+      "word": "MACHINE",
+      "letter": "E",
+      "interval": [
+        0.96,
+        1.0
+      ],
+      "signed_anchor": [
+        5.73955342283381,
+        7.72,
+        -3.2488610476045614
+      ]
+    }
+  ],
+  "gallery": {
+    "flat_source": "AtRestTableGauge.flats/0 \u00b7 ProjectioningManifold.reliable/0",
+    "inverse_residual": 0.0,
+    "native_retained": {
+      "native": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "signed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "dimensions": [
+        4.0,
+        4.0
+      ],
+      "edge_chords": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    "prepared": {
+      "native": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          3.4,
+          -5.0
+        ],
+        [
+          1.0,
+          3.4,
+          -5.0
+        ]
+      ],
+      "signed": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          3.4,
+          -5.0
+        ],
+        [
+          1.0,
+          3.4,
+          -5.0
+        ]
+      ],
+      "dimensions": [
+        4.0,
+        4.123105625617661
+      ],
+      "edge_chords": [
+        4.0,
+        4.123105625617661,
+        4.0,
+        4.123105625617661
+      ]
+    },
+    "station_to_Door": null,
+    "authored_content": null
+  },
+  "pathway": {
+    "source": "Grounding.situation_pathway/5 \u00b7 existing Situation Cartridge",
+    "share": null,
+    "readying": "Own ROOMING",
+    "separately_consented_return": null
+  },
+  "fitted_crystal_ball": null,
+  "authored_to_cage": null,
+  "mounted_transfer": null,
+  "fixed_bunting_to_caging_source": {
+    "letters": 25,
+    "pointwise_matched_centerline_samples": 225,
+    "all_matched": true,
+    "max_source_coordinate_residual": 0,
+    "proof": "InscriptionResolution.model/0 sample point equals InscriptionResolution.curved_cages/0 native centerline at each ordered address.",
+    "scope": "Same fixed filed order/source-local coordinates. No elected Human-authored substitution or central ordinary Bunting wire."
+  }
+}
