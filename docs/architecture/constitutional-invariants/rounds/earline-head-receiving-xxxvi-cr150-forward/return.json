@@ -1,0 +1,254 @@
+{
+  "entry": {
+    "commit": "8452ab73b7a52a9e49ccf2534d3c0c439a677bfe",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-receiving-xxxvi-cr150-forward/entry.json"
+  },
+  "candidate": "8cd6c7575a6fea9642f99a0a2e31fd7a67218b0d",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-receiving-xxxvi-cr150-forward/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-receiving-xxxvi-cr150-forward.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "67712391fb5e263cb3767d0f098cbdb97571acf2",
+    "profile": "Documentary readback on the Earline publication baseline. Gobbs executable 2b04a1142824c9583ad2324a80963d391bcd0feb is separately addressed for subsequent independent Sounding."
+  },
+  "register": {
+    "commit": "8cd6c7575a6fea9642f99a0a2e31fd7a67218b0d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Carry the existing lawful Quadranglingmenting source."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Carry the separate SIX CUBICAL framing and Groundward Standing."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Carry the exact seated Eye station and differentiated body references."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Retain the appointed Camera locality and entering-state witness."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Actual two-Toe stitching and signed native mount remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Keep signed JANUSITE material intervals and conservation in their exact scope."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Carry appointed U13, U5 contrary evidence and the physical mount hold."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve the N18/M19 and directed half-turn witnesses and outstanding integrated operands."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Retain the declared Registry gap and the existing consequential guard."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Acknowledge the ONE Sounding Rod with Head A at S and preserve the actual passage guard."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Preserve source references and the distinct open durable inscription binding."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Preserve fixed Table and particular Camera references."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Actual finite mounted CENTER→HERE Return remains NIL."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Preserve the existing guarded writer and no TURN during Regarding."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Documentary preflight and exact worktree, Register and scope readback.",
+      "evidence": {
+        "commit": "8cd6c7575a6fea9642f99a0a2e31fd7a67218b0d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-receiving-xxxvi-cr150-forward.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Documentary successor receipt. Independent Head A appliance Sounding of the newer sealed Gobbs executable remains open."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read the delivered appointment, exact public handoffs, live branches and corroborated Head A Rod custody.",
+      "evidence": {
+        "commit": "8cd6c7575a6fea9642f99a0a2e31fd7a67218b0d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-receiving-xxxvi-cr150-forward.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back the immutable Hallway Return and index and the role issue pointer after publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Documentary receipt and Hallway index only. Protected sources are outside the changed paths."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Sounding Rod with Head A at S. Future reciprocal passage requires explicit release and acknowledgment at the actual station.",
+    "Mounted U13 CENTER, two contacts, signed Bearing and transverse axis, maximum UP, actual CENTER→HERE, 135° LOCKING, physical stitching and integrated qualification held.",
+    "Carry the CR-150 and inherited holds. The newer independent exact-build Sounding is open and subject to its Engineering entry and preflight."
+  ]
+}
