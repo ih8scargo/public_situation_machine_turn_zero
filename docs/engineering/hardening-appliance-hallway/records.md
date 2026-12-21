@@ -954,3 +954,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-150 Conjoint source follow-through](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#conjoint-source-follow-through)
 - Gobbs · [CR-150 Verified Engineering Return · Braining Stemming](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#verified-cr-150-return) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr150-braining-stemming-xxxvi/return.json)
 - Gobbs · [XXXVI Standing-Down Handoff after CR-150](gobbs-groundward-standing/standing-down-xxxvi-cr150.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr150/return.json)
+- Gobbs · [XXXVI CR-150 Forward Successor Receiving Return](gobbs-groundward-standing/receiving-xxxvi-cr150-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-xxxvi-cr150/return.json)
