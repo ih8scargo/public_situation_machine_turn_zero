@@ -290,11 +290,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
       "direction" => ClaspedSections.vector(direction, face),
       "valveSection" => Enum.map(fitting.flap.outline, point),
       "collarSection" => Enum.map(section, point),
+      "collarNormal" => ClaspedSections.vector(normal, face),
       "planeSeparation" => separation,
       "signedIncidence" => dot(direction, normal),
       "parameter" => hit && hit.parameter,
       "localAddress" => hit && hit.uv,
       "intersection" => hit && point.(hit.point),
+      "finiteParallel" =>
+        parallel_offsets(section, exit, direction, fitting.route.toward, separation, point),
       "standing" => standing,
       "why" => why,
       "loadedSection" => nil,
@@ -305,6 +308,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
   end
 
   def ordered_comparison(_, _), do: nil
+
+  defp parallel_offsets(
+         [origin, width_edge, _, height_edge],
+         exit,
+         direction,
+         toward,
+         normal,
+         point
+       ) do
+    width = sub(width_edge, origin)
+    height = sub(height_edge, origin)
+    u = unit(width)
+    v = unit(height)
+    stretch = dot(direction, v)
+
+    if abs(dot(u, v)) < @tolerance and abs(dot(direction, u)) < @tolerance and
+         abs(abs(stretch) - 1) < @tolerance do
+      w = norm(width)
+      h = norm(height)
+      relative = sub(exit, origin)
+      x = dot(relative, u)
+      y = dot(relative, v)
+      span = norm(sub(toward, exit))
+      [entry, leave] = Enum.sort([-y / stretch, (h - y) / stretch])
+      first = min(max(entry, 0), span)
+      last = min(max(leave, 0), span)
+      lateral = x - min(max(x, 0), w)
+      vertical = y - min(max(y, 0), h)
+      local_end = y + first * stretch
+      closest_v = min(max(local_end, 0), h)
+      profile = :math.sqrt(normal * normal + lateral * lateral)
+      segment_gap = :math.sqrt(profile * profile + (local_end - closest_v) ** 2)
+      carrier = add(exit, scale(direction, first))
+      receiver = add(add(origin, scale(u, x - lateral)), scale(v, closest_v))
+
+      %{
+        "faceExtents" => [w, h],
+        "signedLateralExcess" => lateral,
+        "signedVerticalExcess" => vertical,
+        "pointDistance" => :math.sqrt(profile * profile + vertical * vertical),
+        "parallelLineDistance" => profile,
+        "segmentDistance" => segment_gap,
+        "segmentAddress" => [first, last],
+        "nearestSegment" => [point.(carrier), point.(receiver)],
+        "return" => [point.(receiver), point.(carrier)]
+      }
+    end
+  end
 
   defp residual(source, recovered),
     do: Enum.max(Enum.zip_with(source, recovered, &norm(sub(&1, &2))))

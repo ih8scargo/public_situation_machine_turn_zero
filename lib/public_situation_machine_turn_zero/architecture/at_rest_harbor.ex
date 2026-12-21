@@ -16,8 +16,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     FurnishingSurface,
     InauguralComingAboard,
     NinthPerch,
+    OriginatingStanding,
     ProjectioningManifold,
     ResponsiveApproach,
+    RetainedFifth,
     TheatreStanding,
     TransverseCircuit,
     TransverseRegarding,
@@ -323,6 +325,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     tail_contact = get_in(string, ["receiving", "finite", "contact"])
     ribbon = Enum.map(ClaspedSections.course("A").sections, & &1.center)
     ribbon_hits = seam_trace(ribbon, plan["plane"]["corners"])
+    neutral = neutral_collar(seat)
+    neutral_trial = CollarRegistration.ordered_comparison(neutral, "A")
+    claim = %{seat: seat, pose: pose, occurrence: occurrence, neutral: neutral, elected: collar}
+    pull = pulling_read(cards, plan, string, claim)
 
     %{
       frame: occurrence.frame,
@@ -333,6 +339,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       term: plan["draftDigest"],
       turn: plan["from"],
       material_contact: nil,
+      pulling: pull,
+      purchase_comparison: purchase_comparison(neutral_trial, radius),
       terminal_succession: locative,
       charts:
         Map.new(["A", "B"], fn chart ->
@@ -426,6 +434,115 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
                points: path.(eighth),
                returning: path.(Enum.reverse(eighth))
              }
+           }}
+        end)
+    }
+  end
+
+  defp neutral_collar(seat) do
+    [first | _] = InauguralComingAboard.pockets(InauguralComingAboard.prepared())
+
+    plane =
+      ProjectioningManifold.receiving(
+        first,
+        [0, 0],
+        0,
+        ProjectioningManifold.inherited_plane(nil)
+      )
+
+    CollarRegistration.prospective(%{"plane" => plane}, %{"nativePin" => seat}, "A")
+  end
+
+  defp purchase_comparison(%{"planeSeparation" => normal, "finiteParallel" => finite}, radius)
+       when is_map(finite) do
+    half = ResponsiveApproach.source()["pointer"]["extent"]
+    lateral = abs(finite["signedLateralExcess"])
+    reliable_lateral = :math.sqrt(radius * radius - half * half)
+    depth_shortfall = half - abs(normal)
+    transverse_shortfall = radius - finite["parallelLineDistance"]
+    change = transverse_shortfall - depth_shortfall
+    inclination = :math.atan2(abs(normal), lateral) * 180 / :math.pi()
+    reliable_inclination = :math.atan2(half, reliable_lateral) * 180 / :math.pi()
+
+    %{
+      one: %{reference: half, measured: abs(normal), shortfall: depth_shortfall, nominal: 0.01},
+      seventh: %{
+        reference: radius,
+        measured: finite["parallelLineDistance"],
+        shortfall: transverse_shortfall,
+        nominal: 0.07
+      },
+      difference: change,
+      nominal_difference: 0.06,
+      residual: change - 0.06,
+      lateral: lateral,
+      reliable_lateral: reliable_lateral,
+      inclination: inclination,
+      reliable_inclination: reliable_inclination,
+      inclination_difference: inclination - reliable_inclination
+    }
+  end
+
+  defp purchase_comparison(_, _), do: nil
+
+  defp pulling_read(cards, plan, string, claim) do
+    reference = Computatorium.reference()
+    waistband = TransverseRegarding.waistband(reference, claim.pose, plan)
+    pointable = OriginatingStanding.read()["pointing"]
+    guide = ProjectioningManifold.reliable()["guide"]["origin"]
+    frame = FurnishingSurface.geometry(0)
+    ray = plan["plane"]["materialTowardHERE"]
+    structural_five = NinthPerch.read().optics.five_control.from
+    finite = string["receiving"]["finite"]
+
+    gauge_purchase =
+      if finite["standing"] == "finite comparative contact", do: finite["contact"].point
+
+    pointing_purchase =
+      case claim.pose.pointer do
+        %{cob: from, tip: toward} -> [from, toward]
+        _ -> nil
+      end
+
+    turn = TheatreStanding.current_turn(cards)
+
+    %{
+      why:
+        "A same-occurrence supported Collar entry and a mounted FIVE-to-receiver coupling are required for an occupied pull.",
+      actual_pull: nil,
+      neutral_reference: Map.take(claim.neutral["pocket"], ~w(source sourceTurn sourceAddress)),
+      elected_reference:
+        claim.elected && Map.take(claim.elected["pocket"], ~w(source sourceTurn sourceAddress)),
+      grip_station: waistband.station,
+      grip_degrees: waistband.fold,
+      charts:
+        Map.new(["A", "B"], fn chart ->
+          point = &CardRelationings.point(&1, chart)
+          path = &Enum.map(&1, point)
+          mounted_five = RetainedFifth.read(cards, turn, chart)
+          [bar_a, bar_b] = reference.bar
+
+          {chart,
+           %{
+             neutral: CollarRegistration.ordered_comparison(claim.neutral, chart),
+             elected: CollarRegistration.ordered_comparison(claim.elected, chart),
+             zero: point.(claim.seat),
+             ground: claim.occurrence.charts[chart].ground.from,
+             toward_here: ray && path.(ray),
+             toward_here_return: ray && path.(Enum.reverse(ray)),
+             what_for_bar: path.([frame.seam_center, guide]),
+             transverse_bar: path.(reference.bar),
+             bar_extent: norm(sub(bar_b, bar_a)),
+             grip: point.(waistband.grip),
+             scissoring: Enum.map(waistband.squares, path),
+             structural_five: point.(structural_five),
+             filed_five: path.(TheatreStanding.five_reference()),
+             purchasing_five_reference: point.(frame.fifth),
+             gauge_purchase: gauge_purchase && point.(gauge_purchase),
+             pointable: path.(pointable["outComparison"]),
+             pointing_purchase: pointing_purchase && path.(pointing_purchase),
+             pointable_source: pointable["source"],
+             material_five: mounted_five && mounted_five.purchase["fifthPoint"]
            }}
         end)
     }

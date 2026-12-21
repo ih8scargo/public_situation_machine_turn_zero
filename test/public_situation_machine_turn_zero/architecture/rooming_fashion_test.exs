@@ -269,6 +269,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert is_nil(forward.attachment.matched)
     assert forward.attachment.transport_residual < 1.0e-12
 
+    pull = regarding.pulling
+    triangle = regarding.purchase_comparison
+    assert is_nil(pull.actual_pull)
+    assert pull.elected_reference["sourceAddress"] == address
+    assert pull.neutral_reference["sourceAddress"] == [0, 0]
+    assert_in_delta triangle.one.shortfall, 0.009766013, 1.0e-9
+    assert_in_delta triangle.seventh.shortfall, 0.069971861, 1.0e-9
+    assert_in_delta triangle.difference, 0.060205848, 1.0e-9
+    assert_in_delta triangle.residual, 0.000205848, 1.0e-9
+    assert_in_delta triangle.inclination, 20.048424860, 1.0e-8
+    assert_in_delta triangle.reliable_inclination, 19.471220634, 1.0e-9
+    p_a = pull.charts["A"]
+    p_b = pull.charts["B"]
+    assert_in_delta p_a.neutral["planeSeparation"], -0.490233987, 1.0e-9
+    n = p_a.neutral["finiteParallel"]
+    assert_in_delta abs(n["signedLateralExcess"]), 1.343373037, 1.0e-9
+    assert_in_delta n["signedVerticalExcess"], -0.085, 1.0e-9
+    assert_in_delta n["parallelLineDistance"], 1.430028139, 1.0e-9
+    assert_in_delta n["segmentDistance"], n["parallelLineDistance"], 1.0e-12
+    assert n["pointDistance"] > n["segmentDistance"]
+    assert_vectors(n["segmentAddress"], [0.085, 0.28])
+    assert p_a.elected["planeSeparation"] > 0
+
+    assert p_b.neutral["finiteParallel"]["return"] ==
+             Enum.map(n["return"], &CardRelationings.point(&1, "B"))
+
+    assert p_a.toward_here_return == Enum.reverse(p_a.toward_here)
+
+    assert p_b.toward_here_return ==
+             Enum.map(p_a.toward_here_return, &CardRelationings.point(&1, "B"))
+
+    assert p_b.zero == CardRelationings.point(p_a.zero, "B")
+    assert_in_delta p_a.bar_extent, 2.40, 1.0e-12
+    assert is_nil(p_a.material_five)
+
     locative = regarding.terminal_succession
     assert locative.standing == "registered locative comparison"
     assert locative.rooming["thresholdSource"] == settings.opening_slice
@@ -319,6 +354,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
              AtRestRestep.interpolation_read(pivoted, "personal", nil, current["frame"])
 
     pivoted_regarding = altered.reciprocal_regarding.charts["A"]
+    altered_pull = altered.reciprocal_regarding.pulling
+    assert altered_pull.grip_station == 2
+    assert altered_pull.grip_degrees == 18
+    refute altered_pull.charts["A"].grip == p_a.grip
+    assert altered.reciprocal_regarding.purchase_comparison == triangle
     assert_in_delta pivoted_regarding.transverse.degrees, 18, 1.0e-12
     assert pivoted_regarding.transverse.approaching != forward.transverse.approaching
     assert pivoted_regarding.table == forward.table
