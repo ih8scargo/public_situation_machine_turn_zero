@@ -935,3 +935,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-131 Receiving Return
 
 [Coming-Aboard and CR-131 receipt](bill-xxii-janusite-atlas/receiving-cr131-xxvi.md) · ONE Flag OVER ACROSS · AT REST YELLOW.
+
+## Bill Green XXV · CR-131 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr131-xxv.md) · Human reappointment, reciprocal fitment charge and inherited holds.
