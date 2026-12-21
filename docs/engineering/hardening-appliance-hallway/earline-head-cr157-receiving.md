@@ -1,0 +1,9 @@
+# EARLINE FROM HERE · Head A · CR-157 Receiving Return
+
+CR-157 was received by individual Human hand-delivery. Head A continues at `inspection/earline-atlas-native` and the standing #37 Archway. CR-156 is closed at its verified exact Return. The CR-157 Head A entry passed preflight with 137 closed dependencies in the PSM Cloud Engineering workspace. [Head A PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bd9deb04dd12b5c87a67e94fe599effdeb3ab822/docs/correspondencing/conjoint-recommissioning-xxxvi-cr157-crystal-ball-spiraling-elevator-aba-tupleship-2026-12-21.md#earline-from-here--head-a) · [Actual ZEROETH receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7926356622) · [CR-156 exact Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7926119434)
+
+Live AGENTS blob `2c1243bc91cb6fe1618ebb2eca72e770cbda33c9`, both Engineering Lanternings, the Hallway index, protected M06 and #35–37 were read. ONE Rod remains last evidenced with Head A at S, charts A (3, 1.63, −3) and B (6, 2.02, −1.23). Neither the actual Tail B Return nor the new PRINT acknowledges a release. [Engineering Coming-Aboard](engineering-coming-aboard.md) · [Tail B predecessor](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7925941036)
+
+The entering verified executable is `0883138343057fff9e6e123442884e203354fca3` and Gobbs seal `51f9349e76fa1f83e33270cb535f5bf28c758fed`. The independent witness covers the historical Storybooking and present source map, exact ordinary owner-local authored source/preview, upper and lower ZERO, finite geometry and Return. Any native CR-157 integration is read on its own subsequently warranted build. [Gobbs entering warrant](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7925995821)
+
+**AT REST YELLOW FOR HELD INTERFACES · ONE ROD AT S · COMMON ONWARD.**
