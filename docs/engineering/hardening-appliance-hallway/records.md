@@ -781,3 +781,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-161 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr161-receiving.md) · [Native HERE, Gallery and Handle Outward Sounding](earline-head-cr161.md) · [Signed evidence](earline-head-cr161.json) · [Paired survey plan](earline-head-cr161-gallery.svg) · exact entering successor b79ea5d7 at a163c3b5, 24 focused tests, one forward synthetic receipt.
 
 - Continuing CR-161 · EARLINE FROM HERE, FROM HERE, Tail B · [Cage, Longhouse and two-way Seam Receiving Return](earline-tail-cr161-cage-seam/receiving.md) · Tail B predecessor c806ad1d and sealed Gobbs Gallery edab6bbe / a524533e.
+
+- Continuing CR-161 · EARLINE FROM HERE, Head A · [Cage and two-way Ray Receiving Return](earline-head-cr161-ray-receiving.md) · [Slate, Longhouse and architectural TWO Outward Sounding](earline-head-cr161-ray.md) · [Exact signed evidence](earline-head-cr161-ray.json) · exact entering edab6bbe at a524533e, 26 native tests, one synthetic originating receipt.
