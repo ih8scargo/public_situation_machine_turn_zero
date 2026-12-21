@@ -180,6 +180,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     end
   end
 
+  test "historical CENTER offsets reciprocate without binding a finite receiver" do
+    u13 = ProjectioningLaw.u13(InscriptionResolution.letters())
+    source = CardRelationings.source()["squares"]
+    a = AtRestOutreading.face_references("A", u13)
+    b = AtRestOutreading.face_references("B", u13)
+
+    for {left, right} <- Enum.zip(a, b) do
+      assert left.historical_center.point == [15, 3, 0]
+      assert right.historical_center.point == [18, 5.02, -2.6]
+      assert left.historical_center.bearing == [0, 0, 1]
+      assert right.historical_center.bearing == [0, 1, 0]
+      assert left.center_comparison.residual < 1.0e-12
+      assert right.center_comparison.residual < 1.0e-12
+      assert left.mounting_refusal =~ "one owner-local finite receiver"
+
+      for {corner_a, corner_b} <- Enum.zip(left.candidates, right.candidates) do
+        assert corner_a.boundary_index == corner_b.boundary_index
+        assert corner_a.receiver == nil and corner_b.receiver == nil
+        assert corner_a.resolutioning == nil and corner_b.resolutioning == nil
+
+        for corner <- [corner_a, corner_b] do
+          comparison = corner.center_comparison
+          assert comparison.residual < 1.0e-12
+          assert comparison.reverse == Enum.map(comparison.forward, &(-&1))
+          assert comparison.face_reverse == Enum.map(comparison.face_forward, &(-&1))
+        end
+
+        [x, y, z] = corner_a.center_comparison.forward
+        expected = [x, z, -y]
+
+        Enum.zip_with(expected, corner_b.center_comparison.forward, fn x, y ->
+          assert_in_delta x, y, 1.0e-12
+        end)
+
+        Enum.zip_with(
+          corner_a.center_comparison.face_forward,
+          corner_b.center_comparison.face_forward,
+          fn x, y ->
+            assert_in_delta x, y, 1.0e-12
+          end
+        )
+      end
+    end
+
+    placed = List.last(a)
+    crossing = List.last(source)["sourceBoundary"]
+    candidate_points = Enum.map(placed.candidates, & &1.point)
+    assert candidate_points == Enum.take(List.last(source)["boundary"], 4)
+    assert candidate_points != Enum.take(crossing, 4)
+    refute Enum.at(candidate_points, 1) == Enum.at(candidate_points, 3)
+
+    assert Enum.all?(AtRestOutreading.face_references("A", %{refusal: "held"}), fn square ->
+             square.historical_center == nil and square.center_comparison == nil
+           end)
+  end
+
   test "source inscriptions distinguish centered Letter, crossing, spaces and fourth word" do
     [for_read, four_read] = SeventhReference.inscription_references()
     ancestry = SeventhReference.inscription_ancestry()

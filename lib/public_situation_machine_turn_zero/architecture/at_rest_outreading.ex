@@ -35,7 +35,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
         inscriptions: [
           SeventhReference.inscription_ancestry() | SeventhReference.inscription_references()
         ],
-        charts: Map.new(~w(A B), &{&1, face_references(&1)})
+        charts: Map.new(~w(A B), &{&1, face_references(&1, u13)})
       },
       boundaries:
         Enum.map(@intervals, fn count ->
@@ -78,8 +78,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
   end
 
   @doc "Read the Card Motor's four filed square boundaries in their own signed frames."
-  def face_references(chart) when chart in ~w(A B) do
+  def face_references(chart, u13 \\ %{}) when chart in ~w(A B) do
     project = &CardRelationings.point(&1, chart)
+    reference = historical_center(u13, chart)
 
     Enum.map(CardRelationings.source()["squares"], fn %{
                                                         "id" => id,
@@ -105,6 +106,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
             local: local,
             inverse: inverse,
             residual: norm(sub(inverse, corner)),
+            center_comparison: center_comparison(reference, signed, basis),
+            receiver: nil,
             resolutioning: nil
           }
         end
@@ -117,9 +120,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
         basis: basis,
         boundary: Enum.map(boundary, project),
         candidates: candidates,
-        mounted_receiver: nil
+        historical_center: reference,
+        center_comparison: center_comparison(reference, origin, basis),
+        mounted_receiver: nil,
+        mounting_refusal:
+          "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
       }
     end)
+  end
+
+  defp historical_center(%{id: id, charts: charts, zeroeth: %{source: source}}, chart) do
+    %{center: center, zeroeth: %{direction: bearing}} = Map.fetch!(charts, chart)
+    %{id: id, source: source, point: center, bearing: bearing}
+  end
+
+  defp historical_center(_, _), do: nil
+
+  defp center_comparison(nil, _, _), do: nil
+
+  defp center_comparison(%{point: center}, point, basis) do
+    forward = sub(point, center)
+    reverse = sub(center, point)
+    local_forward = CardThreshold.chart(point, center, basis)
+    local_reverse = CardThreshold.chart(center, point, basis)
+    restored = CardThreshold.resolve(local_reverse, point, basis)
+
+    %{
+      forward: forward,
+      reverse: reverse,
+      face_forward: local_forward,
+      face_reverse: local_reverse,
+      restored_center: restored,
+      residual: norm(sub(restored, center))
+    }
   end
 
   @doc "Keep the zero-based inherited boundary address and give it a signed centered reference."

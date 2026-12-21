@@ -421,11 +421,18 @@ export class RecursiveRegarding {
         const fmt=point=>"["+point.map(value=>value.toFixed(6)).join(", ")+"]"
         const ordered=square.candidates.map(row=>row.boundary_index+" "+fmt(row.local)).join(" · ")
         const residual=Math.max(...square.candidates.map(row=>row.residual))
-        const center=a.outreading.u13.charts?.[this.side]?.center
+        const center=square.historical_center
+        const comparison=square.center_comparison
+        const signed=({face_forward,face_reverse})=>fmt(face_forward)+" / "+fmt(face_reverse)
+        const centerNote=comparison ?
+          ". Historical U13 CENTER "+fmt(center.point)+" · fixed Bearing "+fmt(center.bearing)+
+          ". CENTER to face origin / reverse in U,V,N "+signed(comparison)+
+          ". CENTER to corners / reverse "+square.candidates.map(row=>
+            "C"+row.boundary_index+" "+signed(row.center_comparison)).join(" · ") : ""
         const note="Filed "+square.office+" · local origin "+fmt(square.origin)+
-          (center ? " · appointed U13 CENTER "+fmt(center) : "")+
           ". Ordered boundary vertices "+ordered+". Maximum chart inverse residual "+
-          residual.toExponential(2)+". Four Resolutionings and their mounted receiver remain YELLOW."
+          residual.toExponential(2)+centerNote+
+          ". Four Resolutionings and their mounted receiver remain YELLOW. "+square.mounting_refusal
         return {...options,title:square.id,note,bindings:square.candidates.map(row=>({
           id:square.id+" / "+row.boundary_index,source:square.source,point:row.point
         })),face_reference:square}
@@ -697,8 +704,8 @@ export class RecursiveRegarding {
         panel(square.boundary.slice(0,4))
         for (const row of square.candidates) mark(row.point,color.four)
         mark(square.origin,color.outer)
-        const center=a.outreading.u13.charts?.A?.center
-        if (center) mark(center,color.active)
+        const center=square.historical_center
+        if (center) mark(center.point,color.active)
       }
     }
     if (this.focus==="u13-mount") {

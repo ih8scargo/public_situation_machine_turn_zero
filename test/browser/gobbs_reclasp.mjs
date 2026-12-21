@@ -4,6 +4,7 @@ import {readFile} from "node:fs/promises"
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
+const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -121,19 +122,21 @@ async function furnish(actor, firstChart) {
     const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
     const locative = () =>
       actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.native_iii)
-    assert.equal((await state()).isolated,true)
+    assert.equal((await state()).isolated,!centerOnly)
     const before = await locative()
     assert.equal(before.successor_receipt.materialReceipt,null)
     assert.equal(before.successor_boundary.source,before.successor_receipt.source)
     assert.equal(await $("atlas-detail").evaluate(el => getComputedStyle(el).borderInlineStartStyle), "solid")
     assert.equal(await $("pair-counts").evaluate(el => getComputedStyle(el).fontWeight), "650")
-    const unavailable = await send("at-rest-native-iii",{action:"successor",
-      door:before.successor_receipt.door, source:before.successor_receipt.source.replace(/02$/, "03"),
-      placement:"from-within", address:[0,0]})
-    assert.match(unavailable.refusal,/appointed finite receiver.*confirmed predecessor/)
-    assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
-    assert.equal(await $("detent").textContent(),"")
-    await opticalRegard(9)
+    if (!centerOnly) {
+      const unavailable = await send("at-rest-native-iii",{action:"successor",
+        door:before.successor_receipt.door, source:before.successor_receipt.source.replace(/02$/, "03"),
+        placement:"from-within", address:[0,0]})
+      assert.match(unavailable.refusal,/appointed finite receiver.*confirmed predecessor/)
+      assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
+      assert.equal(await $("detent").textContent(),"")
+      await opticalRegard(9)
+    }
     const panel = $("architecture")
     const press = (action,value) => actor.button(panel.locator(`[data-architecture="${action}"]` +
       (value === undefined ? "" : `[data-value="${value}"]`)).filter({visible:true}))
@@ -150,6 +153,67 @@ async function furnish(actor, firstChart) {
     await press("framing-panel","diorama")
     if (firstChart === "B") await press("side")
     const entryCamera = await camera()
+    const regardCenter = async () => {
+      await press("atlas-focus","braining-stemming")
+      const squares=[]
+      for (let i=0;i<4;i++) {
+        const reading=await atlas()
+        assert.match(reading.note,/Historical U13 CENTER.*CENTER to face origin.*corners \/ reverse.*remain YELLOW/)
+        const here=reading.face_reference
+        squares.push(here.id)
+        assert.equal(here.candidates.length,4)
+        assert.equal(here.mounted_receiver,null)
+        assert.ok(here.candidates.every(row=>row.resolutioning===null && row.residual<1e-12))
+        await press("side")
+        const across=(await atlas()).face_reference
+        assert.equal(across.id,here.id)
+        assert.equal(across.mounted_receiver,null)
+        assert.ok(here.center_comparison.residual<1e-12 && across.center_comparison.residual<1e-12)
+        for (const [index,row] of here.candidates.entries()) {
+          const peer=across.candidates[index]
+          assert.equal(peer.boundary_index,row.boundary_index)
+          assert.equal(peer.receiver,null)
+          assert.equal(row.receiver,null)
+          assert.equal(peer.resolutioning,null)
+          assert.ok(peer.center_comparison.residual<1e-12 && row.center_comparison.residual<1e-12)
+          for (const [axis,value] of row.center_comparison.face_forward.entries()) {
+            assert.ok(Math.abs(value-peer.center_comparison.face_forward[axis])<1e-12)
+            assert.ok(Math.abs(value+row.center_comparison.face_reverse[axis])<1e-12)
+          }
+        }
+        await press("side")
+        await press("atlas-step","1")
+      }
+      assert.deepEqual(squares,["grounded-HERE","constitutional:HERE","monitor-FOUR-projected-HERE","field-side"])
+      assert.equal((await atlas()).inscription.centering[1],"U")
+      await press("atlas-step","1")
+      assert.deepEqual((await atlas()).inscription.centering,["THISONEMACHI","N","EFOREVERYONE"])
+      await press("atlas-step","1")
+      const four=(await atlas()).inscription
+      assert.deepEqual(four.centering,["THISONEMACHIN","","EFOUREVERYONE"])
+      assert.equal(four.spaces,5)
+      assert.equal(four.geometry,null)
+      await press("atlas-return")
+      assert.deepEqual(await camera(),entryCamera)
+      assert.deepEqual(await state(),beforeAtlas)
+      console.log("CR-151 historical CENTER, signed square and inscription exact Return",firstChart,"·",build)
+    }
+    if (centerOnly) {
+      await regardCenter()
+      assert.equal(await $("detent").textContent(),"")
+      await page.reload({waitUntil:"domcontentloaded"})
+      await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+      await page.locator('#at-rest-aperture[data-renderer="three"]').waitFor()
+      const reloaded=await state()
+      assert.equal(reloaded.acquired,null)
+      assert.equal(reloaded.elected_line,null)
+      assert.deepEqual(reloaded.prepared,beforeAtlas.prepared)
+      assert.equal((await locative()).successor_receipt.materialReceipt,null)
+      assert.equal(await $("detent").textContent(),"")
+      assert.deepEqual(errors,[])
+      console.log("CR-151 read-only reload with zero detents",firstChart,"·",build)
+      return
+    }
     await press("atlas-focus","embodying")
     const pad = $("embodying-focus")
     const snapshot = async () => (await atlas()).embodying
@@ -240,34 +304,7 @@ async function furnish(actor, firstChart) {
     assert.deepEqual(await camera(),entryCamera)
     assert.deepEqual(await state(),beforeAtlas)
     console.log("U13 ZEROETH exact Return",firstChart,"·",build)
-    await press("atlas-focus","braining-stemming")
-    const squares=[]
-    for (let i=0;i<4;i++) {
-      const here=(await atlas()).face_reference
-      squares.push(here.id)
-      assert.equal(here.candidates.length,4)
-      assert.equal(here.mounted_receiver,null)
-      assert.ok(here.candidates.every(row=>row.resolutioning===null && row.residual<1e-12))
-      await press("side")
-      const across=(await atlas()).face_reference
-      assert.equal(across.id,here.id)
-      assert.ok(across.candidates.every(row=>row.residual<1e-12))
-      await press("side")
-      await press("atlas-step","1")
-    }
-    assert.deepEqual(squares,["grounded-HERE","constitutional:HERE","monitor-FOUR-projected-HERE","field-side"])
-    assert.equal((await atlas()).inscription.centering[1],"U")
-    await press("atlas-step","1")
-    assert.deepEqual((await atlas()).inscription.centering,["THISONEMACHI","N","EFOREVERYONE"])
-    await press("atlas-step","1")
-    const four=(await atlas()).inscription
-    assert.deepEqual(four.centering,["THISONEMACHIN","","EFOUREVERYONE"])
-    assert.equal(four.spaces,5)
-    assert.equal(four.geometry,null)
-    await press("atlas-return")
-    assert.deepEqual(await camera(),entryCamera)
-    assert.deepEqual(await state(),beforeAtlas)
-    console.log("CR-150 signed square and inscription exact Return",firstChart,"·",build)
+    await regardCenter()
     await press("atlas-focus","outreading")
     const outreading = await atlas()
     assert.match(outreading.note, /18\/25 = \.72.*\.75 bodily/)
@@ -622,5 +659,5 @@ async function furnish(actor, firstChart) {
 }
 try {
   await furnish(await approach(fixture.teacher,layouts[0]),"A")
-  await furnish(await approach(fixture.pupil,layouts[2]),"B")
+  await furnish(await approach(fixture.pupil,layouts[centerOnly ? 1 : 2]),"B")
 } finally {await browser.close()}
