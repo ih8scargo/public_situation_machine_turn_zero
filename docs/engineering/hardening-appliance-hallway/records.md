@@ -1223,3 +1223,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-148 Embodiment and DIGITS
 
 [Signed Return](bill-xxii-janusite-atlas/embodying-digits-cr148-xxv.md) · B-first body geometry, reversible paired input, and finite remainders.
+
+## Bill Green XXVI · CR-148 signed embodied geometry
+
+[Signed Return](bill-xxii-janusite-atlas/embodied-hand-geometry-cr148-xxvi.md) · [Scaled A/B plan, elevation and transverse plate](bill-xxii-janusite-atlas/embodied-hand-geometry-cr148-xxvi.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr148-audit/return.json). Exact signed √2 leg, ordered Eye–Light pair, bounded Common/Differential inverse, four unbound Roller Feet, finite /02 PRETEND section, independent remainder sources and conditional reciprocal Return. Mounted handles and landing election remain open. AT REST YELLOW.
