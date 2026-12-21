@@ -1059,3 +1059,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-138 Reciprocal Table and transverse COB
 
 [Signed Return](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxvi.md) · [Common-scale plate](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxvi.svg) · Three Table extents, opposed Regardings, finite Ray/Light and separate SEVENTH/EIGHTH operands.
+
+## Bill Green XXV · CR-139 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr139-xxv.md) · B-first matched attachment, YT and ROOMING offsets, consequential NIL and Road interval correction.
