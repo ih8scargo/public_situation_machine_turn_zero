@@ -1421,3 +1421,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [AKIMBO Receiving Return](bill-xxii-janusite-atlas/akimbo-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-akimbo/entry.json). B-first Hip–Sacral THREE, Holding, Pointing and exact WHERE closure.
 
 - [AKIMBO independent Closure and exceptions](bill-xxii-janusite-atlas/akimbo-cr158-xxv.md) · [Signed witness](bill-xxii-janusite-atlas/akimbo-cr158-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-akimbo/return.json). Exact Every Plane re-anchor, B-first ordered hips, separate Pointings, one-sided rigid-section refusals and same-WHERE controls. Physical Handle and sourced one-of-two furnishing remain held.
+
+## Bill Green XXVI · continuing CR-158 AKIMBO Return
+
+[Signed ONE Handle and TWO Pointings Return](bill-xxii-janusite-atlas/akimbo-cr158-xxvi.md) · [Every Plane supplement](bill-xxii-janusite-atlas/cr158-akimbo/plane-supplement.csv) · [Exact native evidence](bill-xxii-janusite-atlas/cr158-akimbo/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-akimbo/return.json). Exact 60e0268d / 5d8e1a27. Ordered L/S/R, +X Table pivot and reciprocal rim, left/XT and right/YT view aliases, both one-edge Bar trials, appointed /02 WHERE and historical ordered FOUR. Same-Holding material election, bodily support and same-occurrence COB mark remain held.
