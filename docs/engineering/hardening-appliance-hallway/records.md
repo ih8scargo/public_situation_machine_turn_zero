@@ -1363,3 +1363,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-156 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr156-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr156-receiving/return.json). ZEROETH receipt at continuing Bill locality. Warranted executable fe65816a, seal f5f4847e. FOUR, PANE, Square Axle and helical Bobbining source inquiry received.
+
+## Bill Green XXV · CR-156 Closure TOWARD HERE
+
+- [CR-156 Receiving Return](bill-xxii-janusite-atlas/square-axle-cr156-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr156-reciprocal-bobbining/entry.json). B-first finite enclosure, PANE and same-occurrence Bobbining under the ONE Diorama.
