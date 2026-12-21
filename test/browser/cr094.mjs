@@ -8,7 +8,8 @@ const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "u
 const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
 const ninthCrossingOnly = process.env.PSM_CR159_NINTH_RESTEP === "1"
 const reseatingOnly = process.env.PSM_CR160_PURCHASE_RESTEP === "1"
-const galleryHandleOnly = process.env.PSM_CR161_INDEPENDENT_RESTEP === "1"
+const reciprocalGallery = process.env.PSM_CR162_GALLERY === "1"
+const galleryHandleOnly = process.env.PSM_CR161_INDEPENDENT_RESTEP === "1" || reciprocalGallery
 const isolatedWitness = akimboOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -164,7 +165,7 @@ async function regard(actor,face,reference="") {
   return story
 }
 
-async function furnish(actor) {
+async function furnish(actor, pivot = 9) {
     const {page,open}=actor
     const $ = name => page.locator("#at-rest-"+name)
     const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
@@ -212,7 +213,7 @@ async function furnish(actor) {
       assert.ok(foreign.refusal)
       assert.equal((await state()).acquired, null)
     }
-    await opticalRegard(9)
+    await opticalRegard(pivot)
     const saved=await savePending()
     await act("material-lock")
     await page.locator('[data-native-iii="material-unlock"]').waitFor()
@@ -268,6 +269,29 @@ async function furnish(actor) {
         const reciprocal = await read()
         assert.deepEqual(reciprocal.budget, original.budget)
         assert.deepEqual(reciprocal.section.receiver.corners, acquired.signed_corners.B)
+        assert.deepEqual((await state()).acquired, acquired)
+      }
+      if (reciprocalGallery) {
+        const conjoint = page.locator("#at-rest-conjoint")
+        const tuple = conjoint.locator("[data-conjoint-tupleship]")
+        const reading = () => actor.hook.evaluate(el => window.liveSocket.owner(el).getHook(el)
+          .appliance.conjointRegard.measurement?.tupleship?.reciprocal_gallery)
+        await open(conjoint)
+        await conjoint.and(page.locator('[data-chart="A"]')).waitFor()
+        await conjoint.locator('[data-conjoint-action="B"]').press("Enter")
+        await conjoint.and(page.locator('[data-chart="B"]')).waitFor()
+        await open(tuple)
+        await tuple.locator('[data-tuple-action="reciprocal-B-B"]').press("Enter")
+        await tuple.locator("[data-tuple-survey-details]").getByText(/Filed Tail.*Purchasing Angle.*TURN 1/).waitFor()
+        const filed = (await reading()).local.filed_tail
+        assert.equal(filed.turn, 1)
+        assert.equal(filed.locked_bearing, acquired.optical.bearing)
+        assert.deepEqual(filed.section.receiver.corners, acquired.signed_corners.B)
+        await conjoint.locator('[data-conjoint-action="A"]').press("Enter")
+        await conjoint.and(page.locator('[data-chart="A"]')).waitFor()
+        const same = (await reading()).local.filed_tail
+        assert.deepEqual(same.budget, filed.budget)
+        assert.deepEqual(same.section.receiver.corners, acquired.signed_corners.A)
         assert.deepEqual((await state()).acquired, acquired)
       }
       if (galleryHandleOnly && process.env.PSM_CR161_CAGE_RAY === "1") {
@@ -344,9 +368,38 @@ async function receive(actor,name,{token,id},source) {
 }
 
 try {
-  const a=await approach(fixture.teacher,layouts[0])
-  const b=await approach(fixture.pupil,layouts[0])
-  if (isolatedWitness) {
+  const first = await approach(reciprocalGallery ? fixture.pupil : fixture.teacher, layouts[0])
+  const second = await approach(reciprocalGallery ? fixture.teacher : fixture.pupil, layouts[0])
+  const [a, b] = reciprocalGallery ? [second, first] : [first, second]
+  if (reciprocalGallery) {
+    const panel = b.page.locator("#at-rest-conjoint")
+    await b.open(panel)
+    await panel.and(b.page.locator('[data-chart="A"]')).waitFor()
+    await panel.locator('[data-conjoint-action="B"]').press("Enter")
+    await panel.and(b.page.locator('[data-chart="B"]')).waitFor()
+    const tuple = panel.locator("[data-conjoint-tupleship]")
+    await b.open(tuple)
+    await tuple.locator('[data-tuple-action="reciprocal-B-B"]').press("Enter")
+    await tuple.locator("[data-tuple-survey-details]").getByText(/Purchasing Angle await/).waitFor()
+    await panel.locator('[data-conjoint-action="return"]').press("Enter")
+    const untouched = (await a.snapshot()).standing
+    const independent = await furnish(b, 10)
+    await a.page.reload()
+    await a.page.waitForFunction(() => window.liveSocket?.isConnected() &&
+      window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.standing)
+    assert.deepEqual((await a.snapshot()).standing, untouched)
+    const priorB = (await b.snapshot()).standing
+    await a.open(a.page.locator("#at-rest-things"))
+    await a.button(a.page.locator("#at-rest-choice-ninth-perch"))
+    await a.page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    const result = await furnish(a)
+    assert.deepEqual((await b.snapshot()).standing, priorB)
+    assert.notEqual(independent.marks.revision, result.marks.revision)
+    assert.notEqual(independent.optical.bearing, result.optical.bearing)
+    assert.deepEqual(errors,[])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result,independent}))
+    console.log("CR-162 B-first and A later independently authorized forward Road receipts ·", build)
+  } else if (isolatedWitness) {
     const other=await b.snapshot()
     const result=await furnish(a)
     await b.page.reload()

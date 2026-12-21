@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     AtRestGalleryHandle,
     AtRestNinthCrossing,
     AtRestPlaneRegister,
+    AtRestReciprocalGallery,
     AtRestReseatingPurchase,
     AtRestTableGauge,
     AtRestTransverseRegarding,
@@ -159,6 +160,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :reseating_purchase, AtRestReseatingPurchase.read(&1, cards)))
     |> then(&Map.put(&1, :gallery_handle, AtRestGalleryHandle.read(reading, &1)))
     |> then(&Map.put(&1, :cage_ray, AtRestCageRay.read(reading, &1)))
+    |> then(&Map.put(&1, :reciprocal_gallery, AtRestReciprocalGallery.read(reading, &1)))
   end
 
   defp draft_state(%{"text" => text}, phase) do

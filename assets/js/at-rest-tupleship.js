@@ -63,8 +63,10 @@ export class AtRestTupleship {
       } else if (field === this.crossingView || field === this.crossingTarget) {
         this.mode = "ninth-crossing"
       } else if (field === this.galleryDoor || field === this.galleryView) {
-        this.mode = "survey"
-        this.surveyOffice = "out"
+        if (this.mode !== "reciprocal-gallery") {
+          this.mode = "survey"
+          this.surveyOffice = "out"
+        }
       } else if (field === this.cubeAxis) {
         this.mode = "cubical"
       } else if (field === this.centerStation) {
@@ -164,6 +166,17 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action === "reciprocal-return") {
+      this.galleryPosition = null
+      this.mode = "elevator"
+      this.present()
+      this.output.textContent = "Returned to your own HERE. The Gallery, TURN and receipt stand."
+      return
+    } else if (action.startsWith("reciprocal-")) {
+      const [, originator, viewer] = action.split("-")
+      this.galleryPosition = this.reading.reciprocal_gallery.viewing_positions.find(position =>
+        position.originator === originator && position.viewer === viewer)
+      this.mode = "reciprocal-gallery"
     } else if (action.startsWith("survey-")) {
       this.mode = "survey"
       this.surveyOffice = action.slice("survey-".length)
@@ -553,13 +566,7 @@ export class AtRestTupleship {
     ]
   }
 
-  drawSurvey(gallery, bodies, handle, chart, selected, path, overlays) {
-    const perspective = this.galleryView.value
-    const chartAxes = {
-      A: {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]},
-      B: {plan: [0,1,1], elevation: [0,2,1], transverse: [1,2,1]}
-    }[chart][perspective]
-    const bodyAxes = {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]}[perspective]
+  galleryDrawing() {
     const svg = (tag, attrs, label) => {
       const node = document.createElementNS("http://www.w3.org/2000/svg", tag)
       for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value)
@@ -579,7 +586,100 @@ export class AtRestTupleship {
     }
     const line = (values, project, color, closed = false) => svg(closed ? "polygon" : "polyline",
       {points: values.map(point => project(point).join(",")).join(" "), fill: "none", stroke: color, "stroke-width": 1.8})
+    return {svg, fitted, line}
+  }
+
+  presentReciprocalGallery() {
+    const {views, letter, local, relationship_terms: terms, order} = this.reading.reciprocal_gallery
+    const {originator, viewer, role} = this.galleryPosition
+    const destination = originator === "B" ? "A" : "B"
+    const door = views[viewer].doors.find(row => row.id === this.galleryDoor.value)
+    const section = letter.charts[viewer]
+    const position = role === "originating" ? "from own HERE" : "regarding from the receiving HERE"
+    const format = point => point?.map(value => Number(value.toFixed(6))).join(", ") ?? "unregistered"
+    const head = views[viewer].prepared_head
+    const tail = local.filed_tail
+    const course = role === "originating" ? door.from_here : door.toward_here
+
+    this.output.textContent = `Tuple Ship ${originator} toward ${destination} · Tuple Ship ${viewer} ${position} · ${door.id} · TURN ${local.turn}`
+    this.galleryDetails.textContent = [
+      `${views.A.label}. ${views.B.label}. The two plans share the fixed survey, jambs, Table, Crossing, Handle and filed receiver references.`,
+      `${door.id} · ${door.source}. Ordered points ${course.map(format).join(" through ")}. The measured Door lies at ${door.extent_order[3].toFixed(2)} EX-TENTS from HERE.`,
+      `ROUNDABOUT Regard pivots at ${format(door.roundabout.pivot)} on ${format(door.roundabout.axis)} through ${door.roundabout.signed_degrees.toFixed(6)}° and returns through ${door.roundabout.return_degrees.toFixed(6)}°. The surveyed jamb holds.`,
+      `Registered locative prospects ${door.reception.native_prospects.join(", ") || "none"}. ${door.reception.reason}`,
+      `Same Letter ${letter.glyph} · ${letter.id} · ${letter.interval.join(" through ")}. Marked edge ${section.marked_edge.map(format).join(" toward ")}. Signed handedness ${section.handedness.toFixed(6)}.`,
+      `Near transverse Bearinging ${views[viewer].orientation.over_across.degrees}°. Separate outgoing material roll comparison ${views[viewer].orientation.roll.degrees}°. Both signed intermediate hands remain PRETEND. Fitted receiving face held.`,
+      `RE-SEATING Head comparison for this owner's authored occasion, Eye ${format(head.origin)} toward ${format(head.target)}, bearing ${head.bearing ?? "unregistered"}°. ${tail ? `Filed Tail in current chart ${this.reading.chart} at ${format(tail.section.tail.point)} ALONGSIDE WITH. Purchasing Angle ${tail.section.signed_degrees.toFixed(9)}° at TURN ${tail.turn}.` : "Tail and Purchasing Angle await the separately guarded forward RE-STEP."}`,
+      `${terms.join(" and ")} remain open for inquiry. Each owner uses the same ordinary native forward control in its own authenticated Holding.`
+    ].join("\n")
+
     this.galleryPlan.replaceChildren()
+    const {svg, fitted, line} = this.galleryDrawing()
+    for (const [index, key] of order.entries()) {
+      const view = views[key]
+      const selected = view.doors.find(row => row.id === door.id)
+      const axes = key === "A" ? [0, 2, 1] : [0, 1, 1]
+      const left = index * 445
+      const project = fitted(view.doors.flatMap(row => row.jamb).concat(
+        [view.here.eye, view.fixed.table, view.fixed.crossing], view.fixed.handle),
+      axes, {width: 445, left})
+      svg("text", {x: left + 16, y: 22, fill: "#f0eadf"}, `Tuple Ship ${key} · own HERE`)
+      svg("text", {x: left + 16, y: 42, fill: "#91beb0", "font-size": 13}, view.label)
+      svg("line", {x1: left, y1: 0, x2: left, y2: 255, stroke: "#567d80"})
+      for (const row of view.doors) {
+        line(row.floor, project, "#567d80")
+        line(row.jamb, project, "#91beb0", true)
+        const [x, y] = project(row.from_here[2])
+        svg("text", {x, y, fill: "#f0eadf", "font-size": 11}, row.id.slice(-2))
+      }
+      const fromHere = key === originator
+      const signedPath = fromHere ? selected.from_here : selected.toward_here
+      const highlight = key === viewer ? "#d4b4ff" : "#91beb0"
+      line(signedPath, project, highlight)
+      line(selected.roundabout.prepared_sightline_arc, project, "#f7c776")
+      for (const receiver of view.fixed.receivers) line(receiver.corners, project, "#7098af", true)
+      const marks = [[view.here.eye, "HERE"], [view.fixed.table, "Table"],
+        [view.fixed.crossing, "Crossing"], [view.fixed.handle[0], "Handle"]]
+      for (const [point, label] of marks) {
+        const [x, y] = project(point)
+        svg("circle", {cx: x, cy: y, r: 2.5, fill: "#f7c776"})
+        svg("text", {x: x + 5, y: y - 4, fill: "#f7c776", "font-size": 10}, label)
+      }
+      const [endX, endY] = project(signedPath.at(-1))
+      const [priorX, priorY] = project(signedPath.at(-2))
+      const angle = Math.atan2(endY - priorY, endX - priorX) * 180 / Math.PI
+      svg("path", {d: "M0 0L-8 -4L-8 4Z", transform: `translate(${endX} ${endY}) rotate(${angle})`, fill: highlight})
+      const material = letter.charts[key]
+      const [, right, up] = material.basis
+      const uv = point => {
+        const offset = point.map((value, axis) => value - material.origin[axis])
+        const dot = basis => offset.reduce((sum, value, axis) => sum + value * basis[axis], 0)
+        return [dot(right), dot(up)]
+      }
+      const original = material.face.map(uv)
+      const reversed = material.detached_rolls["180"].face.map(uv)
+      const extent = Math.max(0.01, ...original.concat(reversed).flat().map(Math.abs))
+      const drawSection = ([x, y]) => [left + 401 + 24 * x / extent, 220 - 24 * y / extent]
+      svg("rect", {x: left + 365, y: 180, width: 70, height: 70, rx: 4, fill: "#152c30", stroke: "#567d80"})
+      svg("text", {x: left + 373, y: 193, fill: "#f0eadf", "font-size": 11}, `Letter ${letter.glyph}`)
+      line(reversed, drawSection, "#7098af", true)
+      line(original, drawSection, "#91beb0", true)
+      line(material.marked_edge.map(uv), drawSection, "#f7c776")
+      line(material.detached_rolls["180"].marked_edge.map(uv), drawSection, "#d4b4ff")
+    }
+    this.galleryPlan.setAttribute("aria-label", `Fixed Gallery plans for both HEREs. ${this.output.textContent}`)
+  }
+
+  drawSurvey(gallery, bodies, handle, chart, selected, path, overlays) {
+    const perspective = this.galleryView.value
+    const chartAxes = {
+      A: {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]},
+      B: {plan: [0,1,1], elevation: [0,2,1], transverse: [1,2,1]}
+    }[chart][perspective]
+    const bodyAxes = {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]}[perspective]
+    const {svg, fitted, line} = this.galleryDrawing()
+    this.galleryPlan.replaceChildren()
+    this.galleryPlan.setAttribute("aria-label", "Signed surveyed Gallery and two separately rooted body comparisons")
     const geometry = gallery.surveyed.flatMap(row => [...row.floor, ...row.opening])
     const handleLine = [handle.ordered_line.from, handle.ordered_line.toward]
     const project = fitted([...geometry, ...handleLine, gallery.source_eye, ...overlays.flatMap(([line]) => line)], chartAxes, {left: 0, width: 430})
@@ -613,9 +713,16 @@ export class AtRestTupleship {
     this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo", "transverse"].includes(this.mode)
     this.crossingDetails.hidden = this.mode !== "ninth-crossing"
     this.reseatingDetails.hidden = this.mode !== "reseating"
-    this.galleryPlan.style.display = this.mode === "survey" ? "" : "none"
-    this.galleryDetails.hidden = this.mode !== "survey"
-    if (this.mode === "survey") {
+    const reciprocal = this.mode === "reciprocal-gallery"
+    this.galleryPlan.style.display = reciprocal || this.mode === "survey" ? "" : "none"
+    this.galleryDetails.hidden = !reciprocal && this.mode !== "survey"
+    for (const button of this.panel.querySelectorAll('[data-tuple-action^="reciprocal-"][aria-pressed]')) {
+      button.setAttribute("aria-pressed", reciprocal &&
+        button.dataset.tupleAction === `reciprocal-${this.galleryPosition.originator}-${this.galleryPosition.viewer}`)
+    }
+    if (reciprocal) {
+      this.presentReciprocalGallery()
+    } else if (this.mode === "survey") {
       this.presentSurvey()
     } else if (this.mode === "reseating") {
       this.presentReseating()

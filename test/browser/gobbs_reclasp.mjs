@@ -1091,6 +1091,47 @@ async function regardMotor(actor, firstChart) {
     await output.getByText(/no filed RE-STEP receipt/).waitFor()
     await pick("reciprocal").press("Enter")
     await output.getByText(/no filed RE-STEP receipt/).waitFor()
+
+    if (process.env.PSM_CR162_GALLERY === "1") {
+      const existing = (await snapshot()).tuple.reciprocal_gallery
+      assert.equal(existing.local.turn, 0)
+      assert.deepEqual(existing.order, ["B", "A"])
+      await detail.locator("[data-tuple-survey-door]").selectOption("ROOMING/01")
+      for (const [action, name] of [
+        ["B-B", /Tuple Ship B toward A · Tuple Ship B from own HERE/],
+        ["B-A", /Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE/],
+        ["A-A", /Tuple Ship A toward B · Tuple Ship A from own HERE/],
+        ["A-B", /Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE/]
+      ]) {
+        const control = detail.locator(`[data-tuple-action="reciprocal-${action}"]`)
+        await control.press("Enter")
+        await output.getByText(name).waitFor()
+        assert.equal(await control.getAttribute("aria-pressed"), "true")
+        assert.ok(await control.evaluate(node => document.activeElement === node))
+        await plan.getByText("View A · UP THROUGH TENTH", {exact: true}).waitFor()
+        await plan.getByText("View B · OUT FROM TENTH", {exact: true}).waitFor()
+        assert.deepEqual((await snapshot()).tuple.reciprocal_gallery.fixed, existing.fixed)
+      }
+      const details = detail.locator("[data-tuple-survey-details]")
+      for (let address = 2; address <= 8; address++) {
+        await detail.locator("[data-tuple-survey-door]").selectOption(`ROOMING/0${address}`)
+        await details.getByText(/no native Pocketing/).waitFor()
+        await output.getByText(`ROOMING/0${address}`, {exact: false}).waitFor()
+      }
+      const cdp = await page.context().newCDPSession(page)
+      try {
+        const {nodes} = await cdp.send("Accessibility.getFullAXTree")
+        assert.ok(nodes.some(node => node.role?.value === "button" && node.name?.value === "B furnishes toward A"))
+        assert.ok(nodes.some(node => node.name?.value?.includes("ROOMING/08 · TURN 0")))
+      } finally {
+        await cdp.detach()
+      }
+      await detail.locator('[data-tuple-action="reciprocal-return"]').press("Enter")
+      await output.getByText(/Returned to your own HERE/).waitFor()
+      assert.equal(await view(), pose)
+      assert.deepEqual((await snapshot()).state, entering)
+      await pick("out").press("Enter")
+    }
     await pick("return").press("Enter")
     await output.getByText(/Returned to your own HERE/).waitFor()
     assert.equal(await view(), pose)
@@ -1242,7 +1283,10 @@ async function regardMotor(actor, firstChart) {
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly) {
+  if (process.env.PSM_CR162_GALLERY === "1") {
+    await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
+    await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
+  } else if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

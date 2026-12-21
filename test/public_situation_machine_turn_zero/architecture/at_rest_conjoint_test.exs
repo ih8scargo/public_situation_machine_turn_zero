@@ -273,6 +273,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a.rays.elected_closure == nil
   end
 
+  test "the reciprocal Gallery uses one fixed plan, both originating courses and one ordered Letter" do
+    a = read(CardMotor.initial(), "A").tupleship.reciprocal_gallery
+    b = read(CardMotor.initial(), "B").tupleship.reciprocal_gallery
+    assert a.order == ["B", "A"]
+    assert a.viewing_positions == b.viewing_positions
+    assert length(a.viewing_positions) == 4
+
+    for chart <- ["A", "B"] do
+      assert a.views[chart].label == b.views[chart].label
+
+      for {first, next} <- Enum.zip(a.views[chart].doors, b.views[chart].doors) do
+        assert first.id == next.id
+
+        for {expected, actual} <- Enum.zip(first.from_here, next.from_here) do
+          for {x, y} <- Enum.zip(expected, actual), do: assert_in_delta(x, y, 1.0e-9)
+        end
+      end
+    end
+
+    assert a.local.turn == 0
+    assert a.local.filed_tail == nil
+    assert a.letter.id == "inscription-letter-18"
+    assert a.letter.applied_roll == nil
+    left = a.letter.charts["A"]
+    right = a.letter.charts["B"]
+    assert right.marked_edge == Enum.map(left.marked_edge, &CardRelationings.point(&1, "B"))
+    assert_in_delta left.handedness, right.handedness, 1.0e-9
+    assert left.detached_rolls["90"].marked_edge != left.detached_rolls["-90"].marked_edge
+
+    for view <- a.views |> Map.values() do
+      assert length(view.doors) == 8
+
+      assert Enum.map(view.doors, &length(&1.reception.native_prospects)) == [
+               2,
+               0,
+               0,
+               0,
+               0,
+               0,
+               0,
+               0
+             ]
+
+      for door <- view.doors do
+        assert door.from_here == Enum.reverse(door.toward_here)
+        assert door.roundabout.intersection.inside
+        assert_in_delta List.last(door.extent_order), 4.6, 1.0e-9
+        assert door.roundabout.return_degrees == -door.roundabout.signed_degrees
+        assert door.reception.cross_owner_acceptance == nil
+
+        if door.reception.native_prospects == [] do
+          assert {:error,
+                  "This surveyed Door has no directed receiver for ordinary inaugural ROOMING."} =
+                   PublicSituationMachineTurnZero.Architecture.AtRestNativeIII.operate(
+                     nil,
+                     CardMotor.initial(),
+                     nil,
+                     %{"action" => "door"},
+                     door.id
+                   )
+        end
+      end
+    end
+  end
+
   test "the appointed TWO and Longhouse office keep measured seams and finite faces distinct" do
     a = read(CardMotor.initial(), "A").tupleship.cage_ray
     b = read(CardMotor.initial(), "B").tupleship.cage_ray
