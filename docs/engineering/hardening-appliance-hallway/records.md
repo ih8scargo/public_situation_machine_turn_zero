@@ -991,3 +991,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-134 Reciprocal OUT BY Return
 
 [Reciprocal OUT BY settings and Return](bill-xxii-janusite-atlas/out-by-cr134-xxv.md) · Frame-specific measurements, signed Pocketing and Table offsets, and the held same-occurrence receiving assignment.
+
+## Bill Green XXVI · CR-134 Signed OUT BY Return
+
+[Table, Pocketing and Pointing settings](bill-xxii-janusite-atlas/out-by-cr134-xxvi.md) · Six Table poses, two source-bound Pocketings and exact reverse, SIX and local HALF, with the reliable 1.30 and open mounting contact chain.
