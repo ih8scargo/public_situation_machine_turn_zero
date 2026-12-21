@@ -698,3 +698,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI successor Receiving Return](earline-head-receiving-xxxvi-cr149.md) · CR-149 continuity, acknowledged ONE Rod at S and exact Gobbs executable pending independent Sounding.
 - [EARLINE FROM HERE, FROM HERE · Tail B · XXXVI successor Receiving Return](earline-tail-coming-aboard-xxxvi-cr149.md#receiving-return) · Human-delivered RE-APPOINTMENTING and CR-150, continuing locality and ONE Rod disposition.
 - [EARLINE FROM HERE · Head A · XXXVI · CR-150 Receiving Return](earline-head-cr150-receiving.md) · continuing Rod custody at S and exact independent executable scope.
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-150 interim source Return](earline-tail-cr150-source-interim.md#interim-source-return) · verified receipt, finite HERE, FOR/FOUR centering and declared Registry readback.
