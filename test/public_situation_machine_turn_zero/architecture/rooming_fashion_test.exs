@@ -8,6 +8,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     AtRestRestep,
     CardMotor,
     CardRelationings,
+    CardThreshold,
+    FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
     RoomingFashion,
@@ -88,6 +90,116 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
 
     assert {:error, _} =
              Grounding.rooming_fashion(owner, "personal", {:interpolation_read, stale}, nil)
+  end
+
+  test "interpolation reads the filed Table and Pocketing settings in the elected signed occurrence" do
+    owner = seat()
+    assert {:ok, _} = operate(owner, "ordinary_aboard", %{})
+    cards = Grounding.diorama_standing(owner).cards
+    address = [0.25, -0.25]
+    binding = InauguralComingAboard.successor_candidate(cards)
+
+    assert {:ok, prospect} =
+             InauguralComingAboard.successor_prospect(
+               cards,
+               Map.merge(binding, %{"address" => address, "placement" => "from-within"})
+             )
+
+    assert {:ok, _} =
+             operate(owner, "inaugural_successor", %{
+               "lock" => prospect,
+               "face" => "A",
+               "expected_sequence" => cards["sequence"],
+               "expected_holding" => "personal"
+             })
+
+    draft(owner, ["garden"], "garden-notes", "Measure the current signed receiver")
+    cards = Grounding.diorama_standing(owner).cards
+
+    assert {:ok, _} =
+             operate(owner, "ordinary_regarding", %{
+               "action" => "point",
+               "along" => 0,
+               "address" => address,
+               "pivot" => 9,
+               "occasion" => FurnishingSurface.ordinary_occasion(cards)
+             })
+
+    cards = Grounding.diorama_standing(owner).cards
+    current = read(owner)
+    request = %{"frame" => current["frame"]["identity"], "digest" => current["stringRevision"]}
+
+    assert {:ok, reading} =
+             Grounding.rooming_fashion(owner, "personal", {:interpolation_read, request}, nil)
+
+    settings = reading.out_by_settings
+    assert settings.frame == reading.two_froms.frame
+    assert settings.opening_slice == reading.two_froms.opening_slice
+    assert settings.road == reading.two_froms.road
+    assert settings.turn == reading.turn
+    assert settings.revision == reading.term
+    assert settings.address == address
+    assert settings.receiver == reading.two_froms.pocket
+    assert settings.native_ordinates == [0.075, -0.05, 0]
+    assert is_nil(settings.mounted)
+
+    a = settings.charts["A"]
+    b = settings.charts["B"]
+    [x, y, z] = a.reliable.from
+    assert {x, z} == {3, -1}
+    assert_in_delta y, 1.10, 1.0e-12
+    assert a.reliable.toward == [3, 2.40, -1]
+    assert_vectors(a.reliable.components, [0, 1.30, 0])
+    assert_vectors(b.reliable.components, [0, 1.30, -1.30 * :math.sqrt(2)])
+
+    assert Enum.map(a.table, &{&1.office, &1.tilt}) ==
+             [{"F", 0}, {"F", 45}, {"F", 90}, {"Seat ONE", 90}, {"Seat ONE", 45}, {"Seat ONE", 0}]
+
+    assert Enum.all?(a.table, &(abs(&1.radius - 1.5) < 1.0e-12))
+    assert_vectors(Enum.at(a.table, 3).step.components, [-3, -1.02, -:math.sqrt(2)])
+    assert_vectors(List.last(a.table).accumulated.components, [-3, -1.02, -:math.sqrt(2)])
+
+    [first, second] = CardThreshold.source()["pockets"]
+    assert Enum.map(a.settings, & &1.source) == [first["key"], second["key"]]
+    assert settings.receiver == second["key"]
+    [_, next] = a.settings
+    assert next.center == second["center"]
+    assert next.footprint == second["footprint"]
+    assert next.axes == second["basis"]
+    assert_vectors(next.step.components, [1.337425367, -1.094257119, 1.547513258])
+    assert_in_delta next.step.length, 1.728035085, 1.0e-9
+    assert a.elected_address.toward == reading.two_froms.charts["A"].seat.toward
+    assert a.pointing.toward == a.elected_address.toward
+    assert settings.receiving_fitment.collar_source
+    assert settings.receiving_fitment.collar_residual < 1.0e-12
+    assert settings.receiving_fitment.needle_residual < 1.0e-12
+
+    a_courses =
+      [a.reliable, a.elected_address, a.pointing, a.collar] ++
+        Enum.map(a.table ++ a.settings, & &1.step)
+
+    b_courses =
+      [b.reliable, b.elected_address, b.pointing, b.collar] ++
+        Enum.map(b.table ++ b.settings, & &1.step)
+
+    for {direct, reciprocal} <- Enum.zip(a_courses, b_courses) do
+      assert reciprocal.from == CardRelationings.point(direct.from, "B")
+      assert reciprocal.toward == CardRelationings.point(direct.toward, "B")
+      assert_in_delta direct.length, reciprocal.length, 1.0e-12
+
+      for course <- [direct, reciprocal] do
+        assert course.return_from == course.toward
+        assert course.return_toward == course.from
+        assert course.return_components == Enum.map(course.components, &(-&1))
+        assert course.inverse_residual < 1.0e-12
+      end
+    end
+
+    assert Grounding.diorama_standing(owner).cards == cards
+  end
+
+  defp assert_vectors(actual, expected) do
+    for {a, b} <- Enum.zip(actual, expected), do: assert_in_delta(a, b, 1.0e-9)
   end
 
   test "the one Groundward writer saves both localities, keeps distinct correspondence and refuses material Confirmationing" do

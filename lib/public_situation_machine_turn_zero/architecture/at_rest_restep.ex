@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     CardRelationings,
+    CardThreshold,
     ClaspedSections,
     Computatorium,
     FirstXtLineage,
@@ -14,6 +15,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     HeadTailRegistration,
     OperativeStringing,
     InauguralComingAboard,
+    ProjectioningManifold,
+    ResponsiveApproach,
     RetainedFifth,
     SeventhStaging,
     TerminalBearinging,
@@ -264,6 +267,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            supported_accommodation: nil
          },
          two_froms: two_froms(cards, holding, frame, plan, road),
+         out_by_settings: out_by_settings(frame, plan, road, string),
          charts:
            Map.new(["A", "B"], fn chart ->
              {chart,
@@ -343,6 +347,160 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     end
   end
 
+  defp out_by_settings(
+         %{"anchor" => %{"door" => door}, "one" => %{"source" => first}} = frame,
+         plan,
+         road,
+         string
+       ) do
+    case InauguralComingAboard.pockets(door) do
+      [%{"key" => ^first} | _] = pockets -> out_by_settings(frame, plan, road, string, pockets)
+      _ -> nil
+    end
+  end
+
+  defp out_by_settings(_, _, _, _), do: nil
+
+  defp out_by_settings(frame, plan, road, string, [first | _] = pockets) do
+    %{"receivingFrame" => %{"center" => receiver, "basis" => receiving_basis}} = road
+    %{"point" => head, "toward" => aimed_at} = string["head"]["projected"]
+    elected = Enum.find(pockets, &(&1["key"] == plan["pocket"]))
+    address = plan["address"]
+
+    reference =
+      with %{} <- elected,
+           %{"point" => point} = setting <- CardThreshold.pocket_reference(elected, address, "A"),
+           true <- norm(sub(point, receiver)) < 1.0e-9 do
+        setting
+      else
+        _ -> nil
+      end
+
+    waist = FurnishingSurface.geometry(0).seam_center
+    crossing = ProjectioningManifold.reliable()["guide"]["origin"]
+    table = table_preview()
+    fitment = signed_receiving_fitment(plan, receiver)
+
+    %{
+      source: "twentieth-c-relationings.json#/pockets",
+      frame: frame["identity"],
+      holding: frame["holding"],
+      opening_slice: frame["room"]["thresholdSource"],
+      origin: first["key"],
+      opening_address: frame["anchor"]["address"],
+      road: road["registration"],
+      turn: plan["from"],
+      revision: plan["draftDigest"],
+      bearing: plan["bearing"],
+      bearing_source: plan["bearingSource"],
+      receiver: plan["pocket"],
+      address: address,
+      native_ordinates: reference && reference["nativeOrdinates"],
+      finite_tail: string["receiving"]["finite"]["standing"],
+      receiving_fitment:
+        fitment && Map.take(fitment, [:collar_source, :collar_residual, :needle_residual]),
+      mounted: nil,
+      charts:
+        Map.new(["A", "B"], fn chart ->
+          {chart,
+           %{
+             reliable: directed_read(waist, crossing, chart),
+             table: table_rows(table, chart),
+             settings: pocketing_rows(pockets, first["center"], chart),
+             elected_address:
+               if(reference,
+                 do: directed_read(reference["pocketCenter"], reference["point"], chart)
+               ),
+             receiving_axes: Enum.map(receiving_basis, &signed_vector(&1, chart)),
+             pointing: directed_read(head, aimed_at, chart),
+             collar: if(fitment, do: directed_read(fitment.from, fitment.toward, chart))
+           }}
+        end)
+    }
+  end
+
+  defp signed_receiving_fitment(plan, center) do
+    address = [plan["pocket"], plan["address"]]
+
+    with %{
+           "needle" => %{"address" => ^address, "point" => target},
+           "collar" => %{"from" => %{"origin" => from}, "toward" => %{"origin" => toward}}
+         } = fitment <- plan["receivingFitment"],
+         true <- norm(sub(target, center)) < 1.0e-9 do
+      %{
+        from: from,
+        toward: toward,
+        collar_source: fitment["collar"]["source"],
+        collar_residual: fitment["collar"]["inverseResidual"],
+        needle_residual: fitment["receivingResidual"]
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp table_preview do
+    table = ResponsiveApproach.source()["table"]
+    filed = table["point"]
+    seat = TraversalingPurchase.medium()["seat"]
+    initial = ResponsiveApproach.initial()
+
+    # This is the ordered rim comparison in AtRestRecursive's sweep.
+    for {office, center, tilts} <- [{"F", filed, [0, 45, 90]}, {"Seat ONE", seat, [90, 45, 0]}],
+        tilt <- tilts do
+      state =
+        ResponsiveApproach.command(initial, "tip-table", %{"delta" => tilt - initial.table_tilt})
+
+      room = %{table_point: center, table: hd(table["paths"])}
+      rims = ResponsiveApproach.table_boundaries(state, room)
+      sample = Enum.at(rims.upper.outer, 24)
+
+      %{office: office, tilt: tilt, center: center, sample: sample, source: rims.source}
+    end
+  end
+
+  defp table_rows([first | _] = table, chart) do
+    {rows, _} =
+      Enum.map_reduce(table, first.sample, fn pose, preceding ->
+        {%{
+           office: pose.office,
+           tilt: pose.tilt,
+           source: pose.source,
+           center: signed_point(pose.center, chart),
+           radius: norm(sub(pose.sample, pose.center)),
+           step: directed_read(preceding, pose.sample, chart),
+           accumulated: directed_read(first.sample, pose.sample, chart)
+         }, pose.sample}
+      end)
+
+    rows
+  end
+
+  defp pocketing_rows(pockets, origin, chart) do
+    {settings, _} =
+      Enum.map_reduce(pockets, origin, fn pocket, preceding ->
+        center = pocket["center"]
+        footprint = Enum.map(pocket["footprint"], &signed_point(&1, chart))
+
+        {%{
+           source: pocket["key"],
+           road: pocket["road"],
+           ordinal: pocket["ordinal"],
+           phase: pocket["phaseIndex"],
+           source_turn: pocket["turn"],
+           center: signed_point(center, chart),
+           axes: Enum.map(pocket["basis"], &signed_vector(&1, chart)),
+           bearing: signed_vector(pocket["signedRay"], chart),
+           half_spans: pocket["halfSpans"],
+           footprint: footprint,
+           step: directed_read(preceding, center, chart),
+           accumulated: directed_read(origin, center, chart)
+         }, center}
+      end)
+
+    settings
+  end
+
   defp two_froms(cards, holding, %{"holding" => holding} = frame, plan, road) do
     with %{"seat" => seat, "seatOccasion" => occasion, "zeroToOne" => rail} <-
            FirstXtLineage.issuing_origin(cards, holding),
@@ -395,6 +553,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       from: first,
       toward: last,
       components: components,
+      return_from: last,
+      return_toward: first,
       return_components: Enum.map(components, &(-&1)),
       length: norm(restored),
       inverse_residual: norm(sub(restored, sub(last, first)))

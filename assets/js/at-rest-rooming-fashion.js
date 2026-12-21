@@ -258,7 +258,11 @@ export class AtRestRoomingFashion {
     const custody = reading.custody
     const landing = places.conditional_landing
     const froms = reading.two_froms
+    const settings = reading.out_by_settings
     const resolution = reading.resolutioning
+    const describe = course =>
+      `${point(course.from)} → ${point(course.toward)} · ACROSS / UP BY / OUT BY ${point(course.components)} · ` +
+      `Return ${point(course.return_from)} → ${point(course.return_toward)} ${point(course.return_components)} · physical length ${extent(course.length)}`
     const rows = [
       ["FROM STANDING · Road spatial chord", `${extent(reading.road.chord)} source extents · ${pair(places.road)}`],
       ["Developed String", `${extent(reading.road.developed)} sampled source extents · ${reading.road.source} · ${reading.road.registration}`],
@@ -285,11 +289,32 @@ export class AtRestRoomingFashion {
     ]
     if (froms) {
       const signed = froms.charts[chart]
-      const describe = (label, course) => [label,
-        `${point(course.from)} → ${point(course.toward)} · ACROSS / UP BY / OUT BY ${point(course.components)} · ` +
-        `Return ${point(course.return_components)} · physical length ${extent(course.length)} · ${course.source}`]
       rows.unshift(["ROOMING Opening Slice", `${froms.rooming} · ${froms.opening_slice} · ${froms.pocket} · ${point(froms.address)}`],
-        describe("FROM OUT OF Traversaling Seat", signed.seat), describe("FROM OUT OF Ground FROM HERE", signed.ground))
+        ["FROM OUT OF Traversaling Seat", `${describe(signed.seat)} · ${signed.seat.source}`],
+        ["FROM OUT OF Ground FROM HERE", `${describe(signed.ground)} · ${signed.ground.source}`])
+    }
+    if (settings) {
+      const signed = settings.charts[chart]
+      rows.push(
+        ["COB–Table reliable reference", `${describe(signed.reliable)} · Mounted purchase held.`],
+        ["Table WHERE · outer rim sample 24", `${signed.table[0].source} · Prepared PIVOTING · occupied sliding held.`],
+        ...signed.table.map(pose => [`Table ${pose.office} ${pose.tilt}°`,
+          `Center ${point(pose.center)} · radius ${extent(pose.radius)} · Successive ${describe(pose.step)} · ` +
+          `Accumulated ${point(pose.accumulated.components)} with Return ${point(pose.accumulated.return_components)}.`]),
+        ["Pocketing WHERE", `${settings.source} · Opening ${settings.origin} ${point(settings.opening_address)} · ${signed.settings.length} source settings in this ROOMING.`],
+        ...signed.settings.map(setting => [`Pocketing ${setting.ordinal} · phase ${setting.phase}`,
+          `${setting.source} · Center ${point(setting.center)} · approach ${point(setting.bearing)} · axes ${setting.axes.map(point).join(" / ")} · ` +
+          `finite local half spans ${point(setting.half_spans)} · Successive ${describe(setting.step)} · Accumulated ${point(setting.accumulated.components)} ` +
+          `with Return ${point(setting.accumulated.return_components)}.`]),
+        ["Elected address WHERE", `${settings.receiver} ${point(settings.address)} · local ${point(settings.native_ordinates)} · ` +
+          `${signed.elected_address ? describe(signed.elected_address) : "Native correspondence held."} · ` +
+          `Regarding ${settings.bearing}° · elected axes ${signed.receiving_axes.map(point).join(" / ")}.`],
+        ["Projected Pointing TOWARD WHERE", `${describe(signed.pointing)} · ${reading.head.source} · Tail at receiver ${settings.finite_tail ?? "held"} · Supported Needle held.`])
+      if (signed.collar) {
+        const fitment = settings.receiving_fitment
+        rows.push(["Collar to the elected Needle", `${describe(signed.collar)} · ${fitment.collar_source} · ` +
+          `Collar inverse residual ${extent(fitment.collar_residual)} · Needle correspondence residual ${extent(fitment.needle_residual)}.`])
+      }
     }
     this.renderMeasureRows(rows)
     this.drawMeasure()
