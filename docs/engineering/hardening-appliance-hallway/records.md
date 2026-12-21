@@ -1409,3 +1409,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · continuing CR-158 Every Plane
 
 - [Every Plane Receiving Return](bill-xxii-janusite-atlas/every-plane-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/entry.json). Signed Body Model plane inventory and independent B-first corner closure.
+
+- [Every Plane independent closure and exceptions](bill-xxii-janusite-atlas/every-plane-cr158-xxv.md) · [Signed register](bill-xxii-janusite-atlas/every-plane-cr158-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/return.json). Exact B-first plane registration, four Rail correspondence refusals, and the minimum missing Body Model and occupied sweep measurements.
