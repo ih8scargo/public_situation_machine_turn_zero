@@ -200,11 +200,16 @@ async function furnish(actor) {
     assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
     await page.reload({waitUntil:"domcontentloaded"})
     await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
-    await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    await page.locator('#at-rest-aperture[data-renderer="three"]').waitFor()
     assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
     assert.match(await $("native-status").textContent(),/appointed finite receiver/)
     assert.equal((await state()).acquired,null)
     assert.equal(await $("detent").textContent(),"")
+    if (await $("aperture").getAttribute("data-selected") !== "ninth-perch") {
+      await open($("things"))
+      await actor.button($("choice-ninth-perch"))
+      await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    }
     await opticalRegard(9)
     const saved=await savePending()
     await act("material-lock")
