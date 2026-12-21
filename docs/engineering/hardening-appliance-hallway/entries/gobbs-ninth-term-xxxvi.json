@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-145 continuation · NINTH mark and authored TERM",
+  "authority": {
+    "commit": "d3932d0242c309869fe6d3528679dbcab28e6d01",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-field-side-groundward-minus-two-oag-ninth-inscriptioning-2026-12-21.md",
+    "section": "TEN — Gobbs · forward native Constructioning",
+    "sha256": "1436754fb3c0dd5a8756344187cba30dea0b8a7b4c3a3fb29008a7f671e72560"
+  },
+  "antecedent": "266ca15d8fa31397e9fe49c4e484cd3f1eec2b89",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-02 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-05 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-14 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-18 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-21 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-25 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-46 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-54 through exact File, Slate and TERM readback alongside the elected NINTH Table mark.",
+      "plan": "carry"
+    }
+  ]
+}
