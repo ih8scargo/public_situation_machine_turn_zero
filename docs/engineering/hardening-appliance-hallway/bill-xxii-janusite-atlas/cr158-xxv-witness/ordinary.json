@@ -1,0 +1,44 @@
+{
+  "executable": "6ade4796f4df9cd747c0fe9d24fc82b7b48200a4",
+  "bunting_renderer": "assets/js/workshop/floatationing/bunting.js",
+  "native_consumer": "Floatationing.Diorama.build/0",
+  "sample_count": 225,
+  "ordered_strokes": 25,
+  "visible_source_labels": [
+    "U13",
+    "N18",
+    "M19"
+  ],
+  "axis_projection_signs_preserved": true,
+  "carried_cr157_ordinary_witness": {
+    "synthetic": true,
+    "independently_authenticated_profiles": 2,
+    "stations": "sampled and prepared",
+    "started_A_pointer": true,
+    "started_B_touch": true,
+    "keyboard_selection": true,
+    "held_lower_zero": true,
+    "separately_elected_door": true,
+    "opposite_ribbon_sides": true,
+    "settled_return_and_reload": true,
+    "motor_detents": 0,
+    "acquired_material": false,
+    "issued_new_pathway": false
+  },
+  "connected_cr158_center_wire": {
+    "synthetic": true,
+    "both_owner_starts": true,
+    "keyboard_reverse": true,
+    "measured_station": 84,
+    "rendered_bunting": true,
+    "directed_read_preserves_camera": true,
+    "settled_return_and_reload": true,
+    "elected_line": false,
+    "acquired_material": false,
+    "detents": 0,
+    "adverse_intermediate_B": [
+      -0.09026159689382252,
+      0.3217505543966422
+    ]
+  }
+}

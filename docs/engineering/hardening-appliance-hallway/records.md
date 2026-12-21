@@ -1395,3 +1395,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-158 Closure TOWARD HERE
 
 - [CR-158 Receiving Return](bill-xxii-janusite-atlas/center-bunting-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-center-bunting/entry.json). Independent B-first Human/COB centers, OAG source curvature, and ordered Bunting.
+
+- [CR-158 verified reciprocal Center and Bunting, Hourglass addendum and CR-157 follow-through](bill-xxii-janusite-atlas/center-bunting-cr158-xxv.md) · [Signed evidence](bill-xxii-janusite-atlas/cr158-xxv-witness/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-center-bunting/return.json). Exact 6ade4796 / daff7f3f. Both ordinary directed center/Bunting paths and owner-local Returns replayed. .04 dimensional face reversal passes; supported Hourglass and authored material fit held.
