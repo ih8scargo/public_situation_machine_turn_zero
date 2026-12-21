@@ -1275,3 +1275,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-150 signed FOR/FOUR Return
 
 [Signed Closure TOWARD HERE Return](bill-xxii-janusite-atlas/for-four-cr150-xxv.md) · [B-first and Inscriptioning plate](bill-xxii-janusite-atlas/for-four-cr150-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr150-review/return.json). Recovered the historical paired Inscriptioning instructioning and separate phase hypothesis. Sixteen ordered native face corner comparisons and 121 station-pair inverses replayed. The 16 operative Resolutioning slots, mounted U13 Bearing and finite material Return remain held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-150 signed Braining Stemming source Return
+
+[Signed Return](bill-xxii-janusite-atlas/braining-stemming-cr150-xxvi.md) · [Signed source matrix](bill-xxii-janusite-atlas/braining-stemming-cr150-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-source-audit/return.json). Sixteen source corner comparisons return exactly on both charts within floating-point tolerance. Inherited Bar Inscriptionings and declared versus expanded Registry dependencies read back. 33 focused native tests passed on c44b49b3. Measured same-occurrence mounting, operative Return and protected succession remain held. AT REST YELLOW.
