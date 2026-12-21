@@ -904,3 +904,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-130 Receiving Return](gobbs-groundward-standing/through.md#receiving-return)
 - Gobbs · [CR-130 Interim Engineering Return](gobbs-groundward-standing/through.md#interim-engineering-return)
 - Gobbs · [XXXVI Standing-Down Handoff](gobbs-groundward-standing/standing-down-xxxvi.md)
+- Gobbs · [XXXVI Successor Receiving Return](gobbs-groundward-standing/receiving-xxxvi-successor.md)
