@@ -1,0 +1,121 @@
+{
+  "office": "Gobbs · XXXVI · CR-137 · Seated ZERO, Stringing and Chaining",
+  "authority": {
+    "commit": "e922c0ce7ee4211afe2e56f52260947f38105f11",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-zero-seated-referencing-unclasp-reclasp-stringing-chaining-2026-12-20.md",
+    "section": "Gobbs — Native Constructioning",
+    "sha256": "4d98af0573d92b9c62ae1f5c893b58bfc10b636a862bb65fc4f2f18dd7e66f42"
+  },
+  "antecedent": "4fb487e5f3265863cc32d07e02cc77a2c9849d9f",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-02 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-05 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-14 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-18 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-21 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-25 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-46 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-54 through seated source re-reference, distinct budgets, finite support and exact guarded Return.",
+      "plan": "carry"
+    }
+  ]
+}
