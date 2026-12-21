@@ -1,0 +1,121 @@
+{
+  "office": "Gobbs · XXXVI · CR-131 · Operative Fitmenting",
+  "authority": {
+    "commit": "2d957e197e5da714d7322e94f44a9080eff5e9bc",
+    "path": "docs/correspondencing/conjoint-appointmenting-xxxvi-restood-five-at-rest-operative-fitmenting-2026-12-20.md",
+    "section": "FIVE — Gobbs — operative Constructioning",
+    "sha256": "2dc11a0ad18de295162762df33dfb94527391a8b4932ad411dba575db57b8167"
+  },
+  "antecedent": "79894fa9e81a4268a993231c932c9827822d4bc9",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-02 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-05 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-14 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-18 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-21 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-25 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-46 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seated_wedging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-54 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
