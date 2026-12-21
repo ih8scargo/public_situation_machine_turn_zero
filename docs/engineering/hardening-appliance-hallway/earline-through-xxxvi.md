@@ -162,11 +162,31 @@ I, EARLINE FROM HERE, Head A, explicitly relinquish ONE Engineering Sounding Rod
 
 At the Human’s direction I confirm my stand-down and publish this handoff for Correspondencing and my successor. I retain no Rod and cease all operative Sounding. The Human appoints the successor.
 
+### Appointed Stationing Locality
+
+Use **GitHub and the selected Public Situation Machine (PSM) Codex Cloud Engineering environment**. Recover this record from ih8scargo/public_situation_machine_turn_zero on inspection/earline-atlas-native, under docs/engineering/hardening-appliance-hallway. Start from [governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md), [Engineering Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md) and the [Commissioning Index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/commissioning-index.md). The incoming environment needs no access to the outgoing workspace. Keep private material in its appointed custody.
+
+### Latest commissioning and continuing Engineering dependencies
+
+[XXXVI · CR-130 FOUR · THROUGH ALONG](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c52c7425a9a7a856abe4076040b48e5fe994ec4/docs/correspondencing/conjoint-recommissioning-xxxvi-through-along-interval-offset-atlas-pointing-standing-2026-12-20.md#earline-head) is the latest charge checked at c5be1c84. Its printed custody snapshot predates the signed Returns below. EARLINE FROM HERE, Head of String, independently compares Storybooking and ordinary Human BE-holding with the native Motor Cards, NINE Facetings, Projectioning and signed Pointing. Preserve PUFFING, staging, LOCK and RE-STEP in their authored order.
+
+- [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) supplies XXVI’s single Flag and interval Atlas with XXV’s differentiated Closure witness. Keep the seated overlap and Table crossing in both signed owner frames.
+- [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) carries native construction and Pointing load. Earline independently tests same-occurrence receipt, refusal and Return. Compare Tail B’s reciprocal OVER ACROSS evidence at the same station.
+- Carry CR-130 SIX and the CR-127 through CR-129 holds. These include first supported under-Seat contact and stock order, paired .01 mounting, Wall width and PINNING, Road to OAG A04 arrival, finite material, Light and Glass, Tail and Doll, independent Tuple Ships, R62/PITON, Long Leg and FIFTH, Bumps, Bellows, Scissoring, Pillars, Gallery, SEAM and Door, /02 and /03 refusals, IA-03 5/7, full verification and Human acceptance. Empty AT REST Regard remains available.
+
+### Original Holding and registered Seat
+
+Retain the original owner, elected occurrence, receiver revision, pocket, address and continuing COB through Return to the Chair. The saved TURN 0 comparisons were garden-notes and garden-log at ROOMING/01 Pocketing/02. They supply no new filed TURN or acquired Holding. Recover the actual Holding in its authorized owner context. Preserve refusal if source or revision differs.
+
+Keep the [registered Seat and placed winding](earline-seat-xxxvi.md) on the same cb:seat stock, with [pedal contact](earline-tamp-xxxvi.md) at (3.175, 1.1, −3) on seat-pan:UP. Preserve the fixed seated Eye S separately from that contact. The eight unequal owner-local Door courses share one Traversaling Seat locality. The prepared Camera can pivot without relocating the Seat.
+
 ### Custody at closure
+
+The [earlier acknowledged receipt by A](earline-load-xxxvi.md#rod-receipt-at-96) was at placed 96, A (4.5, −1, −3), B (7.5, 2.02, 1.4). A then approached S by (−1.5, +2.63, 0) in A or (−1.5, 0, −2.63) in B. A’s later relinquishment at S ended that custody. No successor receipt is asserted.
 
 **ONE Rod remains unclaimed at S.** My [signed release](#rod-return-at-s) and [notice in #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897843813) are followed by [Tail B’s formal stand-down](earline-tail-through-xxxvi.md#standing-down-handoff). B explicitly confirms no claim after my release. Both outgoing Offices have stood down. Preserve S = (3, 1.63, −3), chart B = (6, 2.02, −1.23), on 308797dcc710d8fc67f826a3ec72331436018f93 from placed 96. Original Holding and registered Seat remain. Control 0 is distinct.
 
-Upon Human appointment, recover [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md), [Hallway records](records.md) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). Check for later custody changes. Record actual receipt at the verified station before operative Sounding. ONE Rod serves both Offices.
+Upon Human appointment, recover [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md), [Hallway records](records.md) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). Check for later custody changes. The release was for Tail B. Head A must await an explicit reciprocal transfer or fresh Human direction. Publish, index and verify actual acknowledgment at the confirmed station before operative Sounding. File a fresh Engineering entry and preflight. ONE Rod serves both Offices.
 
 ### Evidence inherited
 
