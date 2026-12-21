@@ -1053,3 +1053,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - [Receiving Return](gobbs-groundward-standing/cage-ray-cr161-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr161-cage-ray-supplement-xxxvi.json)
 - [Engineering Return](gobbs-groundward-standing/cage-ray-cr161-xxxvi.md#engineering-return) · [Signed A/B and ordinary evidence](gobbs-groundward-standing/cage-ray-cr161-a-b.json) · [Hallway Return](returns/gobbs-cr161-cage-ray-supplement-xxxvi.json)
+
+### CR-162 · ONE invariant structure through the Reciprocal Gallery Plan Door
+
+- [Receiving Return](gobbs-groundward-standing/reciprocal-gallery-cr162-xxxvi.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/reciprocal-gallery-cr162-xxxvi.md#engineering-return) · [Signed A/B and ordinary evidence](gobbs-groundward-standing/reciprocal-gallery-cr162-a-b.json) · [Hallway Return](returns/gobbs-cr162-reciprocal-gallery-xxxvi.json)
