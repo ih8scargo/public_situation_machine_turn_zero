@@ -963,3 +963,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-132 Invariant Fitment and IA-03
 
 [Invariant Fitment and IA-03 Return](bill-xxii-janusite-atlas/invariant-cr132-xxv.md) · Coupled signed arithmetic, first support holds and matched-source refusal controls.
+
+## Bill Green XXVI · CR-133 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr133-xxvi.md) · ONE Flag OVER ACROSS.
