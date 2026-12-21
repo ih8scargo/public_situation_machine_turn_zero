@@ -1,0 +1,44 @@
+{
+  "build": "0883138343057fff9e6e123442884e203354fca3",
+  "synthetic": true,
+  "two_profiles": true,
+  "distinct_loaded_authored_source": false,
+  "sessions": [
+    {
+      "chart_start": "A",
+      "input": "pointer",
+      "returned_chart": "A",
+      "measured_edited_yaw": -0.9870892009885308,
+      "measured_reentry_yaw": -0.9870892009885308,
+      "settled_view": true,
+      "held_owner_state": true,
+      "reloaded_lower_zero": true,
+      "reloaded_authored_readback_equal": true,
+      "reloaded_at_ninth": false,
+      "detents": 0,
+      "native_station_preview_returned": true,
+      "authored_source_present": true,
+      "candidate_packet_present": false,
+      "acquired_material": false,
+      "elected_line": false
+    },
+    {
+      "chart_start": "B",
+      "input": "touch",
+      "returned_chart": "B",
+      "measured_edited_yaw": -0.09026159689382252,
+      "measured_reentry_yaw": 0.3217505543966422,
+      "settled_view": true,
+      "held_owner_state": true,
+      "reloaded_lower_zero": true,
+      "reloaded_authored_readback_equal": true,
+      "reloaded_at_ninth": false,
+      "detents": 0,
+      "native_station_preview_returned": true,
+      "authored_source_present": true,
+      "candidate_packet_present": false,
+      "acquired_material": false,
+      "elected_line": false
+    }
+  ]
+}
