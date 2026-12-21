@@ -1474,3 +1474,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-161 Cage, Longhouse and two-way Ray
 
 - [Receiving Return](bill-xxii-janusite-atlas/cage-ray-cr161-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr161-cage-ray-addendum/entry.json). B-first Letter/Road provenance, Longhouse Near Aperture finite comparison and exploratory two-way Regard at architectural TWO.
+
+- [Independent Closure TOWARD HERE](bill-xxii-janusite-atlas/cage-ray-cr161-xxv.md#independent-closure-toward-here) · [Signed evidence](bill-xxii-janusite-atlas/cage-ray-cr161-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr161-cage-ray-addendum/return.json). Civic TWO Eye contact and exact mathematical return, separate Longhouse Light cut and 1.926221241 distance from regarded TWO, exact one Road receipt. Mounted Cage/Slate passage and independent optical/RE-CLASPING closure held.
