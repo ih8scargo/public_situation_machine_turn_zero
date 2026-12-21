@@ -1239,3 +1239,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-149 U WITHIN U and ZEROETH Bearing
 
 [Signed Return](bill-xxii-janusite-atlas/u-within-u-cr149-xxv.md) · B-first U13 CENTER, nested geometry, reciprocal Bearing and Return.
+
+## Bill Green XXVI · CR-149 signed U13 and Projectioning Law
+
+[Signed Return](bill-xxii-janusite-atlas/u13-projectioning-law-cr149-xxvi.md) · [Scaled source plate](bill-xxii-janusite-atlas/u13-projectioning-law-cr149-xxvi.svg) · [Registry sweep](bill-xxii-janusite-atlas/registry-sweep-cr149-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-audit/return.json). U13 appointed at .50. Four altered U13 geometry/source fields escape the native catalogue while integrated qualification continues to refuse. CI-088 lacks a recorded CI-085 path. Finite curvature, exact source reversals and three nested U outlines checked. Mounted U13, LOCKING and operative Return remain YELLOW.
