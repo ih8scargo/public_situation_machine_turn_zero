@@ -31,9 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodying do
     sacral = medium["sacral"]
     optical = [medium["eye"], medium["projectioning"]]
 
-    [[zero]] =
-      get_in(CardRelationings.source(), ~w(frozen groundward-foundations paths groundward-zero))
-
+    zero = medium["zero"]
     hands = Enum.map([{"L", "XT"}, {"R", "YT"}], &hand(&1, axes.across))
     arc = SnailBody.reference_arc()
     lily = Enum.map([{12, 24}, {36, 48}], &landing(arc.samples, &1))
