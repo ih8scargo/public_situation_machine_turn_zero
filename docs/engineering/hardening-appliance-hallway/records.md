@@ -784,3 +784,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-161 · EARLINE FROM HERE, FROM HERE, Tail B · [B-first Cage, Longhouse and two-way Ray Engineering Return](earline-tail-cr161-cage-seam/README.md) · [Signed finite faces, separate Ray and Light controls and retained ledger](earline-tail-cr161-cage-seam/evidence.json) · exact edab6bbe / a524533e, 63 focused tests and three ordinary Return courses, same retained TURN 1 B→A→B with zero new detents.
 
 - Continuing CR-161 · EARLINE FROM HERE, Head A · [Cage and two-way Ray Receiving Return](earline-head-cr161-ray-receiving.md) · [Slate, Longhouse and architectural TWO Outward Sounding](earline-head-cr161-ray.md) · [Exact signed evidence](earline-head-cr161-ray.json) · exact entering edab6bbe at a524533e, 26 native tests, one synthetic originating receipt.
+
+- CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Gallery PLAN DOOR Receiving Return](earline-tail-cr162-reciprocal-gallery/receiving.md) · predecessor 22b1508e and exact entering 55581d3d / 058a9e0e.
