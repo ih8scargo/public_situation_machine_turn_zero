@@ -919,3 +919,9 @@ Paired .01 return, signed OAG, eight prospective selections and finite shaft ref
 
 [XXV · CR-129 data supplement](bill-xxii-janusite-atlas/crossing-xxv.json) adds the TURN 2 SIX readback and individual Y gaps omitted in the first export at 4cfa823a. Replay verified against the amended export.
 - [CR-130 · Bill XXVI · THROUGH ALONG interval and offset Atlas](bill-xxii-janusite-atlas/interval-xxvi.md)
+
+## Bill Green XXV · CR-130 · THROUGH ALONG from seated B · 20 December 2026
+
+[What stands through the return from B?](bill-xxii-janusite-atlas/through-xxv.md) · [Plate](bill-xxii-janusite-atlas/through-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/through-xxv.json) · [Replay](bill-xxii-janusite-atlas/through-xxv.py)
+
+Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and successor eligibility. AT REST YELLOW.
