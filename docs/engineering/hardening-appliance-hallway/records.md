@@ -1227,3 +1227,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-148 signed embodied geometry
 
 [Signed Return](bill-xxii-janusite-atlas/embodied-hand-geometry-cr148-xxvi.md) · [Scaled A/B plan, elevation and transverse plate](bill-xxii-janusite-atlas/embodied-hand-geometry-cr148-xxvi.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr148-audit/return.json). Exact signed √2 leg, ordered Eye–Light pair, bounded Common/Differential inverse, four unbound Roller Feet, finite /02 PRETEND section, independent remainder sources and conditional reciprocal Return. Mounted handles and landing election remain open. AT REST YELLOW.
+
+## Bill Green XXVI · CR-149 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr149-xxvi.md) · ONE Flag OVER ACROSS. U13 already appointed. Registry, Projectioning Law, opening curvature and reciprocal arithmetic received. Exact mounting remains YELLOW.
