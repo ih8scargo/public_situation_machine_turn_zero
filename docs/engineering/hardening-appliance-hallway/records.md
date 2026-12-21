@@ -955,3 +955,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-132 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr132-xxv.md) · Continuing reciprocal fitment and IA-03 audit.
+
+## Bill Green XXVI · CR-132 Invariant EX-TENTS and IA-03
+
+[Signed fitmenting and source succession Return](bill-xxii-janusite-atlas/invariant-cr132-xxvi.md) · coupled UP BY and OUT BY, common Bar limits, exact IA-03 controls.
