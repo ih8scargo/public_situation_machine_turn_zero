@@ -931,3 +931,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Standing Down
 
 [Standing-Down Handoff · Closure TOWARD HERE](bill-xxii-janusite-atlas/handoff-xxv.md) · CR-130 checkpoint, later returns, open support and custody.
+
+## Bill Green XXVI · CR-131 Receiving Return
+
+[Coming-Aboard and CR-131 receipt](bill-xxii-janusite-atlas/receiving-cr131-xxvi.md) · ONE Flag OVER ACROSS · AT REST YELLOW.
