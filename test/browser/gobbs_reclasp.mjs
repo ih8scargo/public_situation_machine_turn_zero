@@ -196,6 +196,7 @@ async function furnish(actor, firstChart) {
     assert.equal(reference.toward,"table-support-1")
     assert.equal(reference.authored_file.id,beforeAtlas.prepared.documented_source.descriptor.id)
     assert.equal(reference.inscription_binding,null)
+    assert.deepEqual(reference.receiver_revision,await $("aperture").evaluate(el=>JSON.parse(el.dataset.receiverRevision)))
     assert.ok(reference.inverse_residual < 1e-12)
     await press("side")
     assert.match(await $("oag-reading").textContent(),new RegExp(`View ${otherChart}`))

@@ -1232,6 +1232,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["source"] == source,
          {:ok, reference} <-
            AtRestTableGauge.table_reference(cards, params["from"], params["toward"]) do
+      reference =
+        Map.merge(reference, %{perch_source: source, receiver_revision: context.receiver_revision})
+
       {:reply, %{table_reference: reference}, socket}
     else
       {:error, reason} -> {:reply, %{refusal: reason}, socket}
