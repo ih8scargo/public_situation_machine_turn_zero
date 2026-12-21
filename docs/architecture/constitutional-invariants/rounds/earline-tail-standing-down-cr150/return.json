@@ -1,0 +1,255 @@
+{
+  "entry": {
+    "commit": "821abcc2ee4197b5f28c43e09c62df4666ce4c83",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-standing-down-cr150/entry.json"
+  },
+  "candidate": "b3d6523b7affc0b9748b31adf650f139ec82dff6",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-standing-down-cr150/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr150.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "e3f1517c5de0639d64b437d3b7bbf0772046fc2a",
+    "profile": "Documentary Standing-Down. Last connected witness on Gobbs 2b04a1142824c9583ad2324a80963d391bcd0feb. No new appliance labor."
+  },
+  "register": {
+    "commit": "b3d6523b7affc0b9748b31adf650f139ec82dff6",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Preserve separately filed native, Doll and COB source witnesses and the physical two-Toe stitching hold."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Preserve appointed U13, U5 refusal and the exact mounted-geometry hold."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve historical N18/M19, directed half-turn and the four inherited integrated conditions."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Preserve the declared ancestry gap and conditioned RE-STEP authority under protected succession."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Preserve Head A custody at S and the actual release and acknowledgment guard."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Preserve File/Slate/TERM readback, source identity and the separate durable inscription hold."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its exact source and inherited qualification through the outgoing handoff."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Preserve the dedicated U13 source read and actual finite Return hold."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Preserve the existing guarded writer and the no-TURN rule during Regarding."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Verified clean outgoing baseline, connected predecessor receipt and scoped documentary Entry preflight.",
+      "evidence": {
+        "commit": "b3d6523b7affc0b9748b31adf650f139ec82dff6",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr150.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Standing-Down is documentary. Prior connected evidence remains pinned and scoped."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Read back live instructions, verified role and prior Returns, open holdings and exact Rod standing.",
+      "evidence": {
+        "commit": "b3d6523b7affc0b9748b31adf650f139ec82dff6",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-standing-down-cr150.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back committed handoff, index and exact issue pointer after publication and before relinquishing custody."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Changes are limited to the documentary handoff, index and its round records."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Sounding Rod last evidenced with Head A at S. Tail B source inquiry only pending evidenced release and acknowledgment at the actual station.",
+    "Preserve the CR-146 qualification list, including exact moved pairing/election and receipt, /03, R62 mounted FIVE, N18, Station 24, Bellows/Monitor, SIX-to-seated, P1/P5, WIDTH/PINNING, second XT, TWELVE, CI-085/086, both .01 purchases, separate THROUGH skin, conditional .04, Road-to-OAG, durable mark-to-Inscriptioning address, separate Stringing and Chaining, balance/LOAD, budgets, full assurance and Human acceptance.",
+    "CR-148 model and input proposals remain PRETEND. Current body placement, .75 datum, .72 Regarding scope, existing writer/turn guard and Rod custody carry.",
+    "U13 stands appointed. Complete U13 mounting, current ZEROETH Bearing and actual Return, physical maximum Projectioning height and tines, 135 degree LOCKING, physical stitching and integrated constitutional qualification remain held."
+  ]
+}
