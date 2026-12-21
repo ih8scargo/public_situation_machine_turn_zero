@@ -716,3 +716,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · CR-153 Receiving Return](earline-head-cr153-receiving.md) · continuing exact executable, ZEROETH receipt and ONE Rod at S.
 - [EARLINE FROM HERE · Head A · CR-153 Diorama and finite SEAM Outward Sounding](earline-head-cr153-sounding.md) · sixteen Regarding Plates, supported stock comparisons, two-owner seated Gallery and exact settled Return.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-153 Finite SEAM Reciprocal Return](earline-tail-cr153/README.md#finite-seam-reciprocal-return) · ten assigned plates, signed Folder-square comparison, separate depth controls and exact two-owner Return.
+- [EARLINE FROM HERE · Head A · CR-153 verified finite SEAM Return](earline-head-cr153-exact.md) · exact d2e4bf43 native sixteen-plate readback, finite Folder-square support refusal and two-owner settled Return.
