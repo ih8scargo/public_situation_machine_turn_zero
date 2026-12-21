@@ -389,6 +389,8 @@ class Aperture {
     this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
     this.listen(this.element("closure-letter"), "change", event =>
       this.requestOnOn("closure", {action: "letter", value: Number(event.target.value)}))
+    for (const address of ["oag-from", "oag-toward"])
+      this.listen(this.element(address), "change", () => this.readTableReference())
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -2544,6 +2546,14 @@ class Aperture {
     }
     if (action === "on-on-return") {
       if (this.onOnDrag?.pair) return this.cancelOnOnDrag()
+      if (this.architecture.tableReference || this.architecture.tableReferenceRequest) {
+        this.architecture.tableReference = null
+        this.architecture.tableReferenceRequest = null
+        this.architecture.tableReferenceRefusal = null
+        this.architecture.draw()
+        this.renderArchitecture()
+        return
+      }
       this.requestOnOn("return")
       return
     }
@@ -3009,6 +3019,56 @@ class Aperture {
     else this.requestOnOn("begin", {}, () => this.requestOnOn("move", input))
   }
 
+  readTableReference() {
+    const {architecture, context} = this
+    if (architecture?.section !== "on-on" || context?.selected?.id !== "ninth-perch") return
+    const request = architecture.tableReferenceRequest = Symbol()
+    const {selected} = context
+    const from = this.element("oag-from").value
+    const toward = this.element("oag-toward").value
+    this.sendPreference("at-rest-on-on", {operation: "table-reference", from, toward,
+      source: selected.source, holding: selected.groundward?.folder?.id}, reply => {
+      if (this.context !== context || this.architecture !== architecture || architecture.section !== "on-on" ||
+          architecture.tableReferenceRequest !== request) return
+      architecture.tableReferenceRequest = null
+      architecture.tableReferenceRefusal = reply.refusal ?? null
+      if (reply.table_reference) architecture.tableReference = reply.table_reference
+      architecture.draw()
+      this.renderArchitecture()
+    })
+  }
+
+  renderTableReference(reading) {
+    const panel = this.element("oag-table")
+    const marks = this.architecture.source.table_marks
+    const reference = reading.table_reference
+    panel.hidden = reading.section !== "on-on" || this.selected !== "ninth-perch" || !marks
+    if (panel.hidden) return
+    for (const name of ["from", "toward"]) {
+      const control = this.element("oag-"+name)
+      if (!control.options.length)
+        control.replaceChildren(...marks.map(mark=>new Option(mark.label, mark.id)))
+      if (!this.architecture.tableReferenceRequest)
+        control.value = reference?.[name] ?? "table-center"
+    }
+    const output = this.element("oag-reading")
+    if (!reference) {
+      output.textContent = this.architecture.tableReferenceRefusal ?? "Choose two invariant marks to read their signed offset."
+      return
+    }
+    const chart = reading.readback?.side ?? reading.side
+    const signed = reference.charts[chart]
+    const coordinate = p => "["+p.map(x=>x.toFixed(6)).join(", ")+"]"
+    const endpoints = [reference.from,reference.toward].map(id=>signed.marks.find(mark=>mark.id===id))
+    const {across, up_by, out_by} = reference.offset
+    const file = reference.authored_file
+    output.textContent = this.architecture.tableReferenceRefusal ??
+      `View ${chart} · ${endpoints.map(m=>m.label+" "+coordinate(m.point)+" · "+m.source).join(" → ")}. `+
+      `ACROSS ${across.toFixed(6)} · UP BY ${up_by.toFixed(6)} · OUT BY ${out_by.toFixed(6)} EX-TENTS. `+
+      (file ? `Current File ${file.name ?? file.id} · TURN ${reference.preceding_turn}. ` : "Originating File unelected. ")+
+      reference.why
+  }
+
   requestOnOn(operation, data = {}, then) {
     this.cancelOnOnDrag()
     if (operation === "return") {
@@ -3109,6 +3169,9 @@ class Aperture {
     this.closureViewPrior = null
     this.architecture.onOn = null
     this.architecture.onOnRefusal = null
+    this.architecture.tableReference = null
+    this.architecture.tableReferenceRequest = null
+    this.architecture.tableReferenceRefusal = null
     this.architecture.closure = null
     this.architecture.scan = null
   }
@@ -3255,7 +3318,8 @@ class Aperture {
         choice.setAttribute("aria-pressed", String(Boolean(receiver && reading.seat.pocket === receiver.key)))
       }
       panel.querySelector('[data-architecture="seat-return"]').disabled = !this.architecture.seatReading
-      this.element("on-on-return").disabled = !reading.readback && !reading.pair
+      this.renderTableReference(reading)
+      this.element("on-on-return").disabled = !reading.readback && !reading.pair && !reading.table_reference
       const reciprocal = this.element("on-on-reciprocal")
       reciprocal.disabled = !reading.readback || Boolean(reading.closure)
       reciprocal.textContent = reading.readback?.side === "B" ? "Regard FROM HERE" : "Regard FROM OVER ACROSS"

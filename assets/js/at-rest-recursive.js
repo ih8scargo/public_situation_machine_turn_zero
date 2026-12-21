@@ -880,16 +880,28 @@ export class RecursiveRegarding {
         marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
     }
     if (this.barPair) {
-      const {prior, corners, contacts, registration, line} = this.barPair
+      const {prior, corners, contacts, registration, line, directed} = this.barPair
       this.group.add(stroke(registration.fixed,color.outer,comparison),marker(registration.fixed[1],color.active,.045))
       this.group.add(stroke(prior, color.outer, comparison), stroke(corners, color.active, outlined))
       if (line?.ordinary && !line.comparison.ordered_equal)
         this.group.add(stroke([...line.ordinary, line.ordinary[0]], color.six, comparison))
+      if (directed) {
+        const {from_field, groundward, field_side} = directed.charts.A
+        this.group.add(stroke(field_side,color.outer,outlined),stroke(groundward,color.six,outlined),
+          stroke([from_field.from,from_field.toward],color.six,comparison))
+        if (from_field.point) this.group.add(marker(from_field.point,from_field.finite?color.six:color.blocked,.065))
+      }
       for (const [i, contact] of contacts.entries()) {
         const ink = i ? color.six : color.four
         this.group.add(marker(contact.point, ink, .065),
           stroke(i ? [corners[1], corners[2]] : [corners[0], corners[3]], ink))
       }
+    }
+    if (this.tableReference) {
+      const {marks, from, toward} = this.tableReference.charts.A
+      this.group.add(stroke([from,toward],color.six))
+      for (const mark of marks)
+        this.group.add(marker(mark.point,mark.id === this.tableReference.from?color.active:color.six,.052))
     }
     if (this.onOnPreview) this.group.add(marker(this.onOnPreview, color.active, .055))
   }
@@ -1016,6 +1028,13 @@ export class RecursiveRegarding {
       const signed = n => n > 0 ? "+" + n : String(n)
       const line = pair?.line
       const comparison = line?.comparison
+      const directed = pair?.directed?.charts[pair.side]
+      const xyz = p => "["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+      const field = directed?.from_field
+      const direction = field && ` · Field Side ${xyz(field.from)} → Groundward ${xyz(field.toward)}`+
+        ` · n·d ${field.incidence.toFixed(6)}`+
+        (field.point ? ` · t ${field.parameter.toFixed(9)} · UV ${xyz(field.uv)} · ${field.finite?"finite cut":"finite MISS"}` : " · parallel")+
+        ` · ${pair.directed.why}`
       const election = line && (comparison ?
         ` · Separately prepared ${line.source.pocket} [${line.source.address}] after TURN ${line.source.preceding} · ` +
           (comparison.ordered_equal ? "exact ordered corners" :
@@ -1027,9 +1046,11 @@ export class RecursiveRegarding {
           " · "+pair.wedging.binding.pocket+" · FOUR separation "+pair.wedging.separation.toFixed(6)+" · two contacts for Regarding only. XT stock coupling held." : "") +
         " · Same grip references on "+(pair.side==="A"?"B":"A")+" "+
         pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ") +
+        (direction ?? "") +
         (line ? election + ` · Signed stations ${line.ordered_stations.join(" / ")}. ${line.refusal}` : "")
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
+        table_reference: this.tableReference ?? null,
         scan: this.scan ?? null,
         occupied: this.source.coiling.interference,
         status: paired ?? this.onOnRefusal ?? (this.closure ? "Shared Ceiling and approaching Flooring · trial fit at the signed boundary." : reading ?

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
     AtRestClosure,
+    AtRestFieldSide,
     AtRestNativeIII,
     AtRestStringing,
     AtRestTableGauge,
@@ -277,7 +278,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
           preview
         )
 
-      {:ok, state, %{pair: Map.put(preview, :wedging, course)}}
+      {:ok, state,
+       %{pair: Map.merge(preview, %{wedging: course, directed: AtRestFieldSide.read(preview)})}}
     else
       {:error, _} = error -> error
       _ -> {:error, "Hold opposite halves of the same signed Bar within its station limits."}

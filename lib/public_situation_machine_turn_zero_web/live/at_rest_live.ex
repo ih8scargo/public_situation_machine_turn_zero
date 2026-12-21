@@ -1221,6 +1221,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
      }, socket}
   end
 
+  def handle_event("at-rest-on-on", %{"operation" => "table-reference"} = params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, cards: cards, identity: identity, holding: holding} = socket.assigns
+
+    with true <- current_packet?(socket, params),
+         :recognized <- identity,
+         true <- is_binary(holding) && holding == params["holding"],
+         %{selected: %{id: "ninth-perch", source: source}} <- context,
+         true <- params["source"] == source,
+         {:ok, reference} <-
+           AtRestTableGauge.table_reference(cards, params["from"], params["toward"]) do
+      {:reply, %{table_reference: reference}, socket}
+    else
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+      _ -> {:reply, %{refusal: "Recover the current signed NINTH Perch and Holding."}, socket}
+    end
+  end
+
   def handle_event("at-rest-on-on", params, socket) when is_map(params) do
     previous = socket.assigns.context
     socket = refresh_context(socket)

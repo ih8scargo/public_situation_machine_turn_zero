@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     CardMotor,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     Computatorium,
     ConjointZero,
     FurnishingSurface,
@@ -431,6 +432,96 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
       fixed: @gauge["referenceOffice"]
     }
   end
+
+  @doc "Fixed references from the filed Table and its separate support paths."
+  def table_marks do
+    center = Computatorium.registration().optics.finished_table
+    [_, y, z] = center
+    [[left, _, _], [right, _, _]] = Computatorium.native_world()["stock"]["cb:table"]["bounds"]
+    table = "source-world.json#/stock/cb:table/bounds"
+    supports = "composition.json#/things/table-supports/paths"
+
+    [
+      mark("table-center", "Finished Table center", center, "Computatorium.registration/0"),
+      mark("table-left", "Left end of ACROSS", [left, y, z], table),
+      mark(
+        "table-diameter-one",
+        "ONE from left along diameter",
+        [left + 1, y, z],
+        table <> " · derived"
+      ),
+      mark(
+        "table-diameter-two",
+        "TWO from left along diameter",
+        [left + 2, y, z],
+        table <> " · derived"
+      ),
+      mark("table-right", "Right end of ACROSS", [right, y, z], table)
+    ] ++
+      (Computatorium.table_support_marks()
+       |> Enum.with_index()
+       |> Enum.map(fn {point, i} ->
+         mark("table-support-#{i + 1}", "Table support #{i + 1}", point, "#{supports}/#{i}/0")
+       end))
+  end
+
+  @doc "Read a signed offset between two addressed marks without authoring or retaining a reference."
+  def table_reference(cards, from, toward) do
+    marks = table_marks()
+
+    with %{} = first <- Enum.find(marks, &(&1.id == from)),
+         %{} = last <- Enum.find(marks, &(&1.id == toward)) do
+      %{frame: frame, ordered: offset} = displacement_components(sub(last.point, first.point))
+      %{across: across, up_by: up, out_by: out} = offset
+
+      restored = add(scale(frame.across, across), add(scale(frame.up, up), scale(frame.out, out)))
+      read = FurnishingSurface.read(cards)
+      descriptor = get_in(read, ["draftSource", "descriptor"])
+      turn = TheatreStanding.current_turn(cards)
+      perch = NinthPerch.read().origin
+
+      {:ok,
+       %{
+         source: @office,
+         phase: "Regarding",
+         from: first.id,
+         toward: last.id,
+         marks: marks,
+         offset: offset,
+         from_ninth: displacement_components(sub(last.point, perch)).ordered,
+         versus_return: Map.new(offset, fn {axis, value} -> {axis, -value} end),
+         inverse_residual: norm(sub(add(first.point, restored), last.point)),
+         charts:
+           Map.new(~w(A B), fn chart ->
+             chart_points =
+               Enum.map(marks, &%{&1 | point: CardRelationings.point(&1.point, chart)})
+
+             [a, b] = Enum.map([first, last], &CardRelationings.point(&1.point, chart))
+
+             {chart,
+              %{
+                marks: chart_points,
+                from: a,
+                toward: b,
+                ninth: CardRelationings.point(perch, chart),
+                displacement: sub(b, a),
+                basis:
+                  Map.new(frame, fn {axis, v} -> {axis, ClaspedSections.vector(v, chart)} end)
+              }}
+           end),
+         authored_file: descriptor && Map.take(descriptor, ~w(id revision name)),
+         preceding_turn: (turn && turn["index"]) || 0,
+         inscription_binding: nil,
+         mounted_gauge: nil,
+         why:
+           "The selected marks are readable alongside the current File. A signed mark address in the existing authored TERM is unregistered."
+       }}
+    else
+      _ -> {:error, "Elect two registered invariant Table marks at NINTH."}
+    end
+  end
+
+  defp mark(id, label, point, source), do: %{id: id, label: label, point: point, source: source}
 
   def signed_half do
     origin = Computatorium.registration().optics.finished_table

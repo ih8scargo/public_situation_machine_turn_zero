@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     AtRestWall,
     AtRestRestep,
     AtRestScene,
+    AtRestTableGauge,
     SituatedCamera,
     CardMotor,
     CardRelationings,
@@ -87,6 +88,27 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     acquired = AtRestRestep.read(filed, @holding, nil).acquired
     assert acquired.turn == 2
     assert acquired.signed_corners == prepared.prepared.signed_corners
+  end
+
+  test "NINTH reads invariant Table marks and the exact inverse alongside the authored File", s do
+    assert {:ok, read} =
+             AtRestTableGauge.table_reference(s.draft, "table-center", "table-support-1")
+
+    assert {:ok, back} =
+             AtRestTableGauge.table_reference(s.draft, "table-support-1", "table-center")
+
+    assert read.marks == AtRestTableGauge.table_marks()
+    assert read.marks == back.marks
+    assert read.authored_file == @source["descriptor"]
+    assert read.preceding_turn == 1
+    assert read.inscription_binding == nil
+    assert read.mounted_gauge == nil
+    assert read.inverse_residual < 1.0e-12
+    assert read.versus_return == back.offset
+    assert read.charts["A"].from == [6, 3.02, -2]
+    assert read.charts["B"].from == CardRelationings.point(read.charts["A"].from, "B")
+    assert Enum.all?(~w(A B), &(read.charts[&1].toward == back.charts[&1].from))
+    assert {:error, _} = AtRestTableGauge.table_reference(s.draft, "unsupported", "table-center")
   end
 
   test "seated WEDGING follows only the ordered same-Holding receipt", s do
@@ -507,12 +529,23 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
                data
              )
 
-    for side <- ~w(A B), {l, r} <- [{0, 0}, {1, 1}, {-1, -1}, {1, -1}, {1, 2}, {0, 1}, {-1, 0}] do
+    for side <- ~w(A B),
+        {l, r} <- [{0, 0}, {1, 1}, {-1, -1}, {-2, -2}, {1, -1}, {1, 2}, {0, 1}, {-1, 0}] do
       assert {:ok, ^state, %{pair: pair}} =
                preview.(%{"side" => side, "contacts" => contacts.(l, r)})
 
       assert pair.receiver_revision == 7
       assert is_nil(pair.registration.cuts) == (l != r)
+      assert is_nil(pair.directed) == (l != r)
+
+      if pair.directed do
+        field = pair.directed.charts[side].from_field
+        back = pair.directed.charts[side].toward_field
+        assert field.from == back.toward and field.toward == back.from
+        assert_in_delta field.incidence + back.incidence, 0, 1.0e-12
+        assert is_nil(pair.directed.purchase)
+      end
+
       assert pair.registration.residual < 1.0e-12
       assert pair.registration.common == pair.station + (l + r) / 2
       assert pair.registration.differential == (r - l) / 2

@@ -56,6 +56,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       purchasing: AtRestTableGauge.flats(),
       seventh: SeventhReference.registered_zero(cards),
       gauge: AtRestTableGauge.gauge(),
+      table_marks: AtRestTableGauge.table_marks(),
       corners: corners(reference["here"]["corners"]),
       chronology: chronology(course),
       coiling: AtRestFootings.read(cards),
