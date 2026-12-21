@@ -271,6 +271,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     refute a.advances_on_regard or b.advances_on_regard
   end
 
+  test "Clasped Purchase is read only at its filed opening or from the explicitly carried successor" do
+    source = PublicSituationMachineTurnZero.Architecture.AtRestReseatingPurchase
+
+    purchase =
+      PublicSituationMachineTurnZero.Architecture.ClaspedSections.receiving_purchase(%{
+        "index" => 3,
+        "bearing" => 0,
+        "plane" => %{"basis" => [[0.633237790, 0, -0.773957299]]}
+      })
+
+    cards = %{
+      "clasped_passage" => [
+        %{
+          "standing" => "PROVISIONALLY PINNED",
+          "aperture" => %{"index" => 4},
+          "receivingPurchase" => purchase,
+          "purchaseTaken" => false
+        }
+      ]
+    }
+
+    assert source.clasped_purchase(cards, %{"index" => 3}, "A") == nil
+    assert source.clasped_purchase(cards, %{"index" => 5}, "A") == nil
+    a = source.clasped_purchase(cards, %{"index" => 4}, "A")
+    b = source.clasped_purchase(%{}, %{"index" => 5, "claspedPurchaseFrom" => purchase}, "B")
+    assert [a.turn, b.turn] == [4, 5]
+    refute a.taken
+    assert b.taken
+    assert a.chart["signedDegrees"] == -a.reverse_degrees
+    assert_in_delta a.chart["signedDegrees"], b.chart["signedDegrees"], 1.0e-10
+    assert a.through_fit == nil
+  end
+
   test "NINTH Crossing pins the appointed PRETEND continuation and preserves the native terminal" do
     a = read(CardMotor.initial(), "A").tupleship.ninth_crossing
     b = read(CardMotor.initial(), "B").tupleship.ninth_crossing

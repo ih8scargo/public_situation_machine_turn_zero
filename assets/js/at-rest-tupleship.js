@@ -402,11 +402,24 @@ export class AtRestTupleship {
   }
 
   presentReseating() {
-    const {prepared, acquired, body, correspondence, holding} = this.reading.reseating_purchase
+    const {prepared, acquired, clasped_purchase: clasped, body, correspondence, holding} =
+      this.reading.reseating_purchase
     const office = this.reseatingOffice
     const filed = office === "purchase" || office === "reciprocal"
     const current = filed ? acquired : prepared
     const reciprocal = office === "reciprocal"
+    if (filed && clasped) {
+      const angle = reciprocal ? clasped.reverse_degrees : clasped.chart.signedDegrees
+      const [from, toward] = [clasped.chart.fromHERE, clasped.chart.toward]
+      const order = reciprocal ? [toward, from] : [from, toward]
+      this.layer.add(stroke(order.map(point => this.native(point)), 0xf7c776))
+      this.output.textContent = `${reciprocal ? "Reciprocal Regard of" : "Filed"} TURN ${clasped.turn}. Clasped Purchasing Angle ${Number(angle.toFixed(6))} degrees.`
+      this.reseatingDetails.textContent =
+        `${clasped.standing}. Signed origin ${from.join(", ")}. Axis ${clasped.chart.axis.join(", ")}. ` +
+        `Ordered Table Toes ${clasped.ordered_toe_addresses.join(" then ")}. ` +
+        "Mounted support and physical material receipt remain held. Reciprocal Regard adds no expenditure."
+      return
+    }
     if (!current) {
       this.output.textContent = "Purchasing is held. This Standing has no filed RE-STEP receipt."
       this.reseatingDetails.textContent = correspondence.required
@@ -430,7 +443,7 @@ export class AtRestTupleship {
     this.output.textContent = office === "return"
       ? "Returned to your own HERE. Receipt, budget and TURN remained in place."
       : filed
-        ? `${reciprocal ? "Reciprocal Regard of" : "Filed"} TURN ${current.turn}. The native Purchasing Angle is a computational reading.`
+        ? `${reciprocal ? "Reciprocal Regard of" : "Filed"} TURN ${current.turn}. Ordinary Road Tail comparison. Clasped Purchase is unregistered here.`
         : `${held ? "Held" : "Prepared"} RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.`
     const angle = reciprocal ? section.reversed_degrees : section.signed_degrees
     const budget = held ? current.held_budget : current.budget

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReseatingPurchase do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStorybooking,
     CardRelationings,
+    ClaspedPassage,
     ClaspedSections,
     FurnishingSurface,
     HeadTailRegistration,
@@ -81,6 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReseatingPurchase do
         held_budget: budget(custody, road, :held)
       },
       acquired: acquired(cards, current, chart),
+      clasped_purchase: clasped_purchase(cards, current, chart),
       correspondence: %{
         source: "ReceivedHailing.bind_reseating/4 · authorized Observationing Harbor",
         approaching_role: "TF · elected Hailing",
@@ -93,6 +95,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReseatingPurchase do
           "Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence."
       },
       advances_on_regard: false
+    }
+  end
+
+  @doc "Read the filed Clasped Purchase or its explicitly carried successor."
+  def clasped_purchase(cards, %{"index" => turn} = current, chart) do
+    record = ClaspedPassage.active(cards)
+
+    case {get_in(record, ["aperture", "index"]), record && record["receivingPurchase"],
+          current["claspedPurchaseFrom"]} do
+      {^turn, %{} = purchase, _} ->
+        filed_clasped(purchase, chart, turn, record["standing"], record["purchaseTaken"])
+
+      {_, _, %{} = purchase} ->
+        filed_clasped(purchase, chart, turn, "Retained exact taken Purchase", true)
+
+      _ ->
+        nil
+    end
+  end
+
+  def clasped_purchase(_, _, _), do: nil
+
+  defp filed_clasped(purchase, chart, turn, standing, taken) do
+    bearings = get_in(purchase, ["charts", chart])
+
+    %{
+      source: "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+      turn: turn,
+      preceding: purchase["preceding"],
+      preceding_bearing: purchase["precedingBearing"],
+      standing: standing,
+      taken: taken,
+      chart: bearings,
+      reverse_degrees: reverse_angle(bearings["signedDegrees"]),
+      ordered_toe_addresses: [purchase["contact"], purchase["departure"]],
+      through_fit: purchase["throughFit"]
     }
   end
 
