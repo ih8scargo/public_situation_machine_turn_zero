@@ -1355,3 +1355,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-155 Registrationing and FIFTH signed source Return
 
 [Signed Return and eight Gagings](bill-xxii-janusite-atlas/fifth-purchase-cr155-xxvi.md) · [Signed public-source and synthetic replay evidence](bill-xxii-janusite-atlas/fifth-purchase-cr155/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr155-source-audit/return.json). Exact 09eae29b. Signed Bellows 0 and finite .50 OUT end before their respective compared receiver planes. Source coil curvature at 96 recovered. Human disclosure, actual FIFTH, swept mounting and consequential TURN remain held.
+
+## Bill Green XXV · CR-155 Reciprocal Regarding Return
+
+- [Signed XXV Return](bill-xxii-janusite-atlas/registration-cr155-xxv.md) · [Eight replayable SVG views and source ledger](bill-xxii-janusite-atlas/registration-cr155-xxv.md#reciprocal-authority-readback) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr155-reciprocal-registration/return.json). Gobbs `fe65816a` / `f5f4847e`. Reproduced the exact A/B export and signed source reverse, private Hailing source review, finite Ribbon and FOUR/FIFTH adverse controls. Supported contact, scoped Human release and TURN held.

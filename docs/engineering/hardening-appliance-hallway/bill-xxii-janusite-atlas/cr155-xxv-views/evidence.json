@@ -1,0 +1,1197 @@
+{
+  "build": "fe65816ac4ad4e86262f577ca2a6b9d3d23e5728",
+  "gobbs_exact_export": {
+    "seal": "f5f4847ed52a81f884732c63a7c5a0912d3b1b2e",
+    "sha256": "09be7daf8092bbc9b244caf2ea3e2d2144def8de07187c2eb3f6f9e38691713c",
+    "separate_chart_packets": [
+      8,
+      8
+    ],
+    "export_exactly_matches_local_native_read": true,
+    "structural_out_A": [
+      2.0000000000000004,
+      1.4142135623730951,
+      1.414213562373095
+    ],
+    "structural_out_B": [
+      2.0,
+      1.414213562373095,
+      -1.4142135623730951
+    ],
+    "eye_direction_A": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "light_direction_A": [
+      -0.32103687352042604,
+      -0.2691058017993423,
+      0.9080294011088863
+    ],
+    "prepared_cloth_difference_degrees": -9.735610317000003,
+    "curvature_stations": [
+      23,
+      24,
+      25
+    ],
+    "curvature_inverse_extents": 1.136607763766911
+  },
+  "source_sha256": {
+    "priv/grounding/twentieth/twentieth-c-relationings.json": "915312e1f1bcee59f4f1d711389828155c7e5d0b18a49c6203e69ab7bcbaa752",
+    "docs/architecture/inspectioning/machine-atlas/source-world.json": "005843413b5f5d04348e5b2a6e588db9235c458fc035eeae21412ee16ec1adc7"
+  },
+  "frame": {
+    "Q_A_to_B": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "offset_A_to_B": [
+      3.0,
+      5.02,
+      0.4
+    ],
+    "A": [
+      2,
+      1,
+      -3
+    ],
+    "B": [
+      5.0,
+      2.0199999999999996,
+      -0.6
+    ],
+    "direction_A": [
+      1,
+      0,
+      -1
+    ],
+    "direction_B": [
+      1,
+      -1,
+      0
+    ],
+    "confirmed_preview_deg": 45,
+    "unconfirmed_deg": null,
+    "vertical_deg": null,
+    "zero_deg": null,
+    "tangent_origin_m": [
+      20,
+      -10,
+      4
+    ],
+    "toy_yaw_deg": 30,
+    "meters_per_extent": 2,
+    "point_m": [
+      26.464101615137753,
+      -6.803847577293368,
+      6.0
+    ],
+    "vector_ENU": [
+      1.3660254037844386,
+      0.36602540378443876,
+      0.0
+    ],
+    "sample_validity_fixture": "epoch 10 through 15",
+    "sample_uncertainty_m": 0.25,
+    "synthetic_share_preview": {
+      "recipient": "synthetic/B",
+      "precision_m": 1,
+      "duration_ticks": 2,
+      "confirmed": false,
+      "includes_heading": false
+    },
+    "production_disclosure": null
+  },
+  "provenance": {
+    "A_square": "synthetic/A/original",
+    "B_square": "synthetic/B/original",
+    "A_source": "synthetic/A/Regarding-1",
+    "B_source": "synthetic/B/Regarding-2",
+    "receiving_only_return_square": "synthetic/A/original",
+    "without_resounding": "A-local Pocketings",
+    "new_confirmation_B_to_A": "required separately",
+    "adverse_expected_scope": [
+      "anonymous",
+      "missing consent",
+      "wrong recipient",
+      "wrong owner",
+      "forwarded or changed scope",
+      "expired or superseded",
+      "stale source",
+      "withdrawn",
+      "regard without acquisition",
+      "no separately elected reciprocal view"
+    ],
+    "evidence_type": "synthetic storyboard and committed guard source review"
+  },
+  "incidence": {
+    "lines": {
+      "Eye": [
+        [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "Light": [
+        [
+          3,
+          3.63,
+          -1
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "Voice 1": [
+        [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        [
+          3,
+          1.5,
+          -3.055
+        ]
+      ],
+      "Voice 2": [
+        [
+          3,
+          1.5,
+          -3.055
+        ],
+        [
+          3,
+          1.81,
+          -3.69
+        ]
+      ],
+      "Mouth→Slate": [
+        [
+          3,
+          1.568,
+          -2.9570000000000003
+        ],
+        [
+          3,
+          2.4,
+          -1.035
+        ]
+      ],
+      "Eye→Cross": [
+        [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -1.0
+        ]
+      ]
+    },
+    "finite": {
+      "Eye": {
+        "cb:glass": {
+          "faces": [
+            {
+              "t": 0.4368888888888889,
+              "reverse_parameter": 0.5631111111111111,
+              "point": [
+                3.655333333333333,
+                3.757648888888889,
+                -1.034
+              ],
+              "point_B": [
+                6.655333333333333,
+                3.9859999999999998,
+                -3.3576488888888885
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.707648888888889
+              ],
+              "directed": true,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": 0.4388888888888889,
+              "reverse_parameter": 0.5611111111111111,
+              "point": [
+                3.658333333333333,
+                3.7673888888888887,
+                -1.025
+              ],
+              "point_B": [
+                6.658333333333333,
+                3.9949999999999997,
+                -3.3673888888888883
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.7173888888888889
+              ],
+              "directed": true,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0030000000000001137,
+            0.00973999999999986,
+            0.009000000000000119
+          ],
+          "reverse_plane_delta_B": [
+            -0.0030000000000001137,
+            -0.008999999999999897,
+            0.00973999999999986
+          ]
+        },
+        "cb:monitor": {
+          "faces": [
+            {
+              "t": 0.44222222222222224,
+              "reverse_parameter": 0.5577777777777777,
+              "point": [
+                3.663333333333333,
+                3.783622222222222,
+                -1.01
+              ],
+              "point_B": [
+                6.663333333333333,
+                4.01,
+                -3.3836222222222223
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.4836222222222224
+              ],
+              "directed": true,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": 0.4466666666666666,
+              "reverse_parameter": 0.5533333333333333,
+              "point": [
+                3.67,
+                3.8052666666666664,
+                -0.9900000000000002
+              ],
+              "point_B": [
+                6.67,
+                4.029999999999999,
+                -3.405266666666666
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.5052666666666665
+              ],
+              "directed": true,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.006666666666666821,
+            0.021644444444444133,
+            0.019999999999999796
+          ],
+          "reverse_plane_delta_B": [
+            -0.006666666666666821,
+            -0.019999999999999574,
+            0.02164444444444369
+          ]
+        }
+      },
+      "Light": {
+        "cb:glass": {
+          "faces": [
+            {
+              "t": -0.013600000000000011,
+              "reverse_parameter": 1.0135999999999998,
+              "point": [
+                2.9796,
+                3.5909679999999997,
+                -1.034
+              ],
+              "point_B": [
+                5.9796000000000005,
+                3.9859999999999998,
+                -3.190968
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.5409679999999999
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": -0.009999999999999964,
+              "reverse_parameter": 1.01,
+              "point": [
+                2.985,
+                3.6013,
+                -1.025
+              ],
+              "point_B": [
+                5.984999999999999,
+                3.9949999999999997,
+                -3.2012999999999994
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.5513000000000003
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.005399999999999849,
+            0.010332000000000452,
+            0.009000000000000119
+          ],
+          "reverse_plane_delta_B": [
+            -0.005399999999998961,
+            -0.008999999999999897,
+            0.010331999999999564
+          ]
+        },
+        "cb:monitor": {
+          "faces": [
+            {
+              "t": -0.0040000000000000036,
+              "reverse_parameter": 1.004,
+              "point": [
+                2.9939999999999998,
+                3.6185199999999997,
+                -1.01
+              ],
+              "point_B": [
+                5.994,
+                4.01,
+                -3.2185199999999994
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.3185199999999999
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": 0.0040000000000000036,
+              "reverse_parameter": 0.9960000000000001,
+              "point": [
+                3.0060000000000002,
+                3.64148,
+                -0.99
+              ],
+              "point_B": [
+                6.006,
+                4.029999999999999,
+                -3.2414799999999993
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.34148000000000023
+              ],
+              "directed": true,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.012000000000000455,
+            0.022960000000000313,
+            0.020000000000000018
+          ],
+          "reverse_plane_delta_B": [
+            -0.012000000000000455,
+            -0.019999999999999574,
+            0.02295999999999987
+          ]
+        }
+      },
+      "Voice 1": {
+        "cb:glass": {
+          "faces": [
+            {
+              "t": -19.622448979591866,
+              "reverse_parameter": 20.62244897959187,
+              "point": [
+                3.0,
+                2.902326530612248,
+                -1.034
+              ],
+              "point_B": [
+                6.0,
+                3.9859999999999998,
+                -2.5023265306122484
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            },
+            {
+              "t": -19.714285714285744,
+              "reverse_parameter": 20.714285714285744,
+              "point": [
+                3.0,
+                2.908571428571432,
+                -1.0250000000000001
+              ],
+              "point_B": [
+                6.0,
+                3.9949999999999997,
+                -2.508571428571432
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            0.006244897959184037,
+            0.008999999999999897
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.008999999999999897,
+            0.006244897959183593
+          ]
+        },
+        "cb:monitor": {
+          "faces": [
+            {
+              "t": -19.86734693877554,
+              "reverse_parameter": 20.867346938775544,
+              "point": [
+                3.0,
+                2.918979591836738,
+                -1.01
+              ],
+              "point_B": [
+                6.0,
+                4.01,
+                -2.5189795918367386
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            },
+            {
+              "t": -20.0714285714286,
+              "reverse_parameter": 21.0714285714286,
+              "point": [
+                3.0,
+                2.932857142857146,
+                -0.99
+              ],
+              "point_B": [
+                6.0,
+                4.029999999999999,
+                -2.5328571428571465
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            0.013877551020407886,
+            0.020000000000000018
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.019999999999999574,
+            0.013877551020407886
+          ]
+        }
+      },
+      "Voice 2": {
+        "cb:glass": {
+          "faces": [
+            {
+              "t": -3.1826771653543315,
+              "reverse_parameter": 4.182677165354332,
+              "point": [
+                3.0,
+                0.513370078740157,
+                -1.0340000000000003
+              ],
+              "point_B": [
+                6.0,
+                3.9859999999999998,
+                -0.11337007874015703
+              ],
+              "face_miss_XY": [
+                0.0,
+                1.2366299212598428
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": -3.196850393700789,
+              "reverse_parameter": 4.196850393700789,
+              "point": [
+                3.0,
+                0.5089763779527553,
+                -1.025
+              ],
+              "point_B": [
+                6.0,
+                3.9949999999999997,
+                -0.10897637795275528
+              ],
+              "face_miss_XY": [
+                0.0,
+                1.2410236220472446
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            -0.004393700787401755,
+            0.009000000000000341
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.008999999999999897,
+            -0.004393700787401755
+          ]
+        },
+        "cb:monitor": {
+          "faces": [
+            {
+              "t": -3.220472440944883,
+              "reverse_parameter": 4.220472440944883,
+              "point": [
+                3.0,
+                0.5016535433070861,
+                -1.0100000000000002
+              ],
+              "point_B": [
+                6.0,
+                4.01,
+                -0.1016535433070862
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.9983464566929139
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            },
+            {
+              "t": -3.2519685039370096,
+              "reverse_parameter": 4.251968503937009,
+              "point": [
+                3.0,
+                0.49188976377952676,
+                -0.9899999999999998
+              ],
+              "point_B": [
+                6.0,
+                4.029999999999999,
+                -0.09188976377952707
+              ],
+              "face_miss_XY": [
+                0.0,
+                1.0081102362204732
+              ],
+              "directed": false,
+              "within_face": false,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            -0.009763779527559358,
+            0.020000000000000462
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.019999999999999574,
+            -0.009763779527559135
+          ]
+        }
+      },
+      "Mouth→Slate": {
+        "cb:glass": {
+          "faces": [
+            {
+              "t": 1.0005202913631632,
+              "reverse_parameter": -0.0005202913631635451,
+              "point": [
+                3.0,
+                2.400432882414152,
+                -1.0340000000000003
+              ],
+              "point_B": [
+                6.0,
+                3.9859999999999998,
+                -2.000432882414152
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            },
+            {
+              "t": 1.0052029136316336,
+              "reverse_parameter": -0.005202913631633834,
+              "point": [
+                3.0,
+                2.404328824141519,
+                -1.0250000000000001
+              ],
+              "point_B": [
+                6.0,
+                3.9949999999999997,
+                -2.004328824141519
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            0.0038959417273671804,
+            0.009000000000000119
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.008999999999999897,
+            0.0038959417273671804
+          ]
+        },
+        "cb:monitor": {
+          "faces": [
+            {
+              "t": 1.0130072840790842,
+              "reverse_parameter": -0.013007284079084469,
+              "point": [
+                3.0,
+                2.410822060353798,
+                -1.01
+              ],
+              "point_B": [
+                6.0,
+                4.01,
+                -2.010822060353798
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            },
+            {
+              "t": 1.0234131113423517,
+              "reverse_parameter": -0.023413111342351675,
+              "point": [
+                3.0,
+                2.4194797086368363,
+                -0.99
+              ],
+              "point_B": [
+                6.0,
+                4.029999999999999,
+                -2.019479708636837
+              ],
+              "face_miss_XY": [
+                0.0,
+                0.0
+              ],
+              "directed": false,
+              "within_face": true,
+              "result": "NIL"
+            }
+          ],
+          "forward_plane_delta": [
+            0.0,
+            0.008657648283038277,
+            0.020000000000000018
+          ],
+          "reverse_plane_delta_B": [
+            0.0,
+            -0.019999999999999574,
+            0.008657648283038721
+          ]
+        }
+      }
+    },
+    "seated_eye_to_cross_segment": {
+      "cb:glass": {
+        "faces": [
+          {
+            "t": 0.983,
+            "reverse_parameter": 0.016999999999999904,
+            "point": [
+              3.0,
+              2.38691,
+              -1.034
+            ],
+            "point_B": [
+              6.0,
+              3.9859999999999998,
+              -1.9869100000000002
+            ],
+            "face_miss_XY": [
+              0.0,
+              0.0
+            ],
+            "directed": true,
+            "within_face": true,
+            "result": "finite hit"
+          },
+          {
+            "t": 0.9875,
+            "reverse_parameter": 0.012499999999999956,
+            "point": [
+              3.0,
+              2.3903749999999997,
+              -1.025
+            ],
+            "point_B": [
+              6.0,
+              3.9949999999999997,
+              -1.990375
+            ],
+            "face_miss_XY": [
+              0.0,
+              0.0
+            ],
+            "directed": true,
+            "within_face": true,
+            "result": "finite hit"
+          }
+        ],
+        "forward_plane_delta": [
+          0.0,
+          0.0034649999999998293,
+          0.009000000000000119
+        ],
+        "reverse_plane_delta_B": [
+          0.0,
+          -0.008999999999999897,
+          0.0034649999999998293
+        ]
+      },
+      "cb:monitor": {
+        "faces": [
+          {
+            "t": 0.995,
+            "reverse_parameter": 0.004999999999999893,
+            "point": [
+              3.0,
+              2.39615,
+              -1.01
+            ],
+            "point_B": [
+              6.0,
+              4.01,
+              -1.99615
+            ],
+            "face_miss_XY": [
+              0.0,
+              0.0
+            ],
+            "directed": true,
+            "within_face": true,
+            "result": "finite hit"
+          },
+          {
+            "t": 1.005,
+            "reverse_parameter": -0.004999999999999893,
+            "point": [
+              3.0,
+              2.40385,
+              -0.9900000000000002
+            ],
+            "point_B": [
+              6.0,
+              4.029999999999999,
+              -2.00385
+            ],
+            "face_miss_XY": [
+              0.0,
+              0.0
+            ],
+            "directed": false,
+            "within_face": true,
+            "result": "NIL"
+          }
+        ],
+        "forward_plane_delta": [
+          0.0,
+          0.007699999999999818,
+          0.019999999999999796
+        ],
+        "reverse_plane_delta_B": [
+          0.0,
+          -0.019999999999999574,
+          0.007699999999999818
+        ]
+      }
+    },
+    "thickness_intervals": {
+      "monitor": [
+        -1.01,
+        -0.99
+      ],
+      "glass": [
+        -1.034,
+        -1.025
+      ],
+      "table": [
+        2.98,
+        3.02
+      ]
+    },
+    "open_axial_gap": 0.014999999999999902,
+    "ribbon_excess_over_gap": 0.0250000000000001,
+    "full_edge_glass_gap": 0.004999999999999893,
+    "full_edge_monitor_overlap": 0.020000000000000018,
+    "half_edge_glass_overlap": 0.009000000000000119,
+    "common_wedging_receiver": null
+  },
+  "cup": {
+    "cloth_width_height": [
+      0.96,
+      0.22
+    ],
+    "signed_degrees_A": 50.71059313749964,
+    "valve_route_reverse": [
+      -0.0,
+      -1.0,
+      -0.0
+    ],
+    "mounting": null
+  },
+  "bellows": {
+    "slice": 0,
+    "center": [
+      3.0,
+      2.4,
+      -1.035
+    ],
+    "projected_corners": [
+      [
+        2.6860559796437657,
+        2.095852417302799,
+        -1.0100000000000002
+      ],
+      [
+        3.3139440203562343,
+        2.095852417302799,
+        -1.0100000000000002
+      ],
+      [
+        3.3139440203562343,
+        2.723740458015267,
+        -1.0100000000000002
+      ],
+      [
+        2.6860559796437657,
+        2.723740458015267,
+        -1.0100000000000002
+      ]
+    ],
+    "projection_tangent": [
+      0.0,
+      0.3648459458403099,
+      0.9310679007483234
+    ],
+    "comparator_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "out_offset": [
+      0.0,
+      0.3535533905932735,
+      0.35355339059327406
+    ],
+    "independent_five_offset": [
+      4.305752794152563,
+      1.1962937759963377,
+      -0.5297490686158122
+    ],
+    "out_to_pocket": {
+      "t": 1.0430628312548795,
+      "reverse_t": -0.04306283125487978,
+      "point_A": [
+        3.0,
+        2.768778400591982,
+        -0.6312215994080173
+      ],
+      "local": [
+        -1.8333333333333333,
+        1.138778400591982,
+        2.1759498827009587e-17
+      ],
+      "finite": false
+    },
+    "out_to_bellows_t": -0.09899494936611634,
+    "bellows_sight_to_glass_near_t": 1.0005089058524173,
+    "commissioned_fifth": null
+  },
+  "curvature": {
+    "snail": {
+      "station": 72,
+      "point": [
+        -1.5614246689128752e-16,
+        -1.3,
+        -0.85
+      ],
+      "k": 1.1366077637668948,
+      "tangent": [
+        0.9828944594955237,
+        -0.18416970840233854,
+        -9.814533633925245e-16
+      ],
+      "normal": [
+        1.1586494453370322e-15,
+        8.545203133134122e-16,
+        1.0
+      ],
+      "binormal": [
+        -0.1841697084023385,
+        -0.9828944594955237,
+        1.0532914119703842e-15
+      ],
+      "reverse_tangent": [
+        -0.9828944594955237,
+        0.18416970840233854,
+        9.814533633925245e-16
+      ],
+      "reverse_binormal": [
+        0.1841697084023385,
+        0.9828944594955237,
+        -1.0532914119703842e-15
+      ]
+    },
+    "footing_one": {
+      "station": 16,
+      "point": [
+        3.0,
+        1.5,
+        1.5
+      ],
+      "k": 1.867674660712333,
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "binormal": [
+        0.0,
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "reverse_tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "reverse_binormal": [
+        0.0,
+        0.7071067811865475,
+        0.7071067811865475
+      ]
+    },
+    "atlas_rail": {
+      "station": 12,
+      "point": [
+        3.55,
+        1.5531249999999999,
+        -2.75125
+      ],
+      "k": 1.0226909751516582,
+      "tangent": [
+        0.9273184589695346,
+        -0.26086640804608713,
+        -0.2683825493721599
+      ],
+      "normal": [
+        0.1663470734029539,
+        -0.35509220771584743,
+        0.9199120475294132
+      ],
+      "binormal": [
+        -0.3352747035262872,
+        -0.8976960739429675,
+        -0.2858891953235422
+      ],
+      "reverse_tangent": [
+        -0.9273184589695346,
+        0.26086640804608713,
+        0.2683825493721599
+      ],
+      "reverse_binormal": [
+        0.3352747035262872,
+        0.8976960739429675,
+        0.2858891953235422
+      ]
+    },
+    "rail_station_id": "flick-to-approach-v2/012",
+    "layering_zero_coil_96": {
+      "station": 96,
+      "point": [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      "k": 0.6592423264385472,
+      "tangent": [
+        0.0,
+        -0.10558556779863283,
+        0.9944102211223698
+      ],
+      "normal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "binormal": [
+        0.0,
+        -0.9944102211223698,
+        -0.10558556779863285
+      ],
+      "reverse_tangent": [
+        0.0,
+        0.10558556779863283,
+        -0.9944102211223698
+      ],
+      "reverse_binormal": [
+        0.0,
+        0.9944102211223698,
+        0.10558556779863285
+      ],
+      "stride_two_k": 0.6592344585817669
+    },
+    "cubic_gauge_k": 0.6666666666666666,
+    "depth_increments": [
+      1.5,
+      0.75,
+      0.375,
+      0.1875,
+      0.09375,
+      0.046875,
+      0.0234375,
+      0.01171875
+    ],
+    "native_footing_transfer": null
+  },
+  "inherited": {
+    "folder_xxvi_edge": 0.8,
+    "folder_xxvi_offset": [
+      0,
+      0,
+      -0.052
+    ],
+    "folder_xxvi_margin": 1.548,
+    "folder_native_edge": 2.1213203435596424,
+    "folder_native_offset": [
+      0,
+      0,
+      1
+    ],
+    "folder_native_parent_margin": -0.060660172,
+    "folder_native_circle_margin": -0.817610913,
+    "folder_tail_edge": 0.5,
+    "folder_tail_offset": [
+      0.25,
+      1,
+      -0.25
+    ],
+    "xxv_perimeter_control": 0.939339828,
+    "physical_PIN": null,
+    "X_gaps": [
+      10,
+      10,
+      10,
+      7
+    ],
+    "operative_slots_held": 16,
+    "cushion_margins": [
+      0.113201313,
+      -0.02319474,
+      -0.027539883
+    ],
+    "first_XT_gap": 0.797756074,
+    "road_bar_neutral_gap": 1.1763082,
+    "same_authored_E14_joint": null,
+    "mounted_finite_line": null,
+    "U13_supported": null
+  }
+}
