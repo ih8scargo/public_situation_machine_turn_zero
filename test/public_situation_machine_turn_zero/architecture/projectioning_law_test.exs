@@ -130,6 +130,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert word_refusal =~ "U13 CENTER"
   end
 
+  test "both U13 tines reciprocate and native finite HERE remains distinct from the mounting and LOCKING" do
+    u = ProjectioningLaw.u13(InscriptionResolution.letters())
+    a = u.charts["A"].mounting
+    b = u.charts["B"].mounting
+
+    assert a.receiver.forward.endpoints == [[3, 2.4, -1], [3, 2.4, -3]]
+
+    assert b.receiver.forward.endpoints ==
+             Enum.map(a.receiver.forward.endpoints, &CardRelationings.point(&1, "B"))
+
+    for chart <- [a, b] do
+      receiver = chart.receiver
+      assert receiver.center_uv == [0.5, 0.5]
+      assert receiver.seam_uv == [0.5, 0.0]
+      assert receiver.extent == [4.0, 4.0]
+      assert receiver.signed_local == [0.0, 2.0]
+      assert receiver.inverse_local == [0.0, -2.0]
+      assert_in_delta receiver.angle, 90, 1.0e-12
+      assert receiver.incidence == 0
+      assert receiver.forward.reciprocal == Enum.reverse(receiver.forward.endpoints)
+      assert chart.guide_ray.hit == nil
+      assert_in_delta chart.guide_ray.separation_from_here, 2, 1.0e-12
+      assert chart.history.fixed_bearing.hit == nil
+      assert_in_delta chart.history.fixed_bearing.separation, 3, 1.0e-12
+      assert_in_delta chart.history.waypoint.forward_cut.parameter, 1, 1.0e-12
+      assert_in_delta chart.history.waypoint.reciprocal_cut.parameter, 0, 1.0e-12
+      assert chart.history.waypoint.forward_cut.inside
+      assert chart.history.waypoint.reverse == Enum.reverse(chart.history.waypoint.forward)
+      assert_in_delta chart.locking.angle, 135, 1.0e-12
+      assert_in_delta chart.locking.return_angle, -45, 1.0e-12
+      assert chart.locking.reciprocal_line == Enum.reverse(chart.locking.line)
+      assert chart.locking.operative == nil
+      assert chart.placement.mounted == nil
+      assert chart.actual_return.finite_line == nil
+      assert_in_delta chart.placement.determinant, 1, 1.0e-12
+
+      assert Enum.map(chart.placement.tines, & &1.office) == [
+               "left UPSTANDING",
+               "right UPSTANDING"
+             ]
+
+      for tine <- chart.placement.tines do
+        assert tine.placement_residual < 1.0e-12
+        assert tine.inverse_residual < 1.0e-12
+        assert tine.segment.reciprocal == Enum.reverse(tine.endpoints)
+      end
+    end
+  end
+
   test "Harbor and Gauge Regarding keep the positive signed read and the actual block" do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
     harbor = AtRestHarbor.read(sources)

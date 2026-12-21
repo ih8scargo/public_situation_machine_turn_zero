@@ -6,7 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
     CardRelationings,
     ClaspedSections,
     InscriptionResolution,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ProjectioningLawU13Mount
   }
 
   alias PublicSituationMachineTurnZero.Workshop
@@ -242,6 +243,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
 
     %{
       center: center,
+      mounting: ProjectioningLawU13Mount.read(reading, chart),
       world_zeroeth: Bearingings.zeroeth(chart),
       zeroeth: %{line: path.(reading.zeroeth.line), direction: vector.(reading.zeroeth.direction)},
       tines: Enum.map(reading.tines, &%{&1 | endpoints: path.(&1.endpoints)}),

@@ -411,6 +411,32 @@ export class RecursiveRegarding {
       ],focus:this.focus,aspect:this.aspect,chart:this.side,index:null,
         embodying:{input,plane,line,diagonal:body.unit_diagonal,placement:body.sacral_to_monitor}}
     }
+    if (this.focus==="u13-mount") {
+      const model=a.outreading.u13
+      const mount=model.charts?.[this.side]?.mounting
+      if (!mount) return {title:"U13 source held",note:model.refusal,bindings:[],
+        focus:this.focus,aspect:this.aspect,chart:this.side,index:null}
+      const {receiver,placement,history,locking}=mount
+      const fmt=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+      const stage=this.stage
+      const title=["U13 · both ordered tines","Finite native HERE · signed Return","135° LOCKING · independent hold"][stage]
+      const note=[
+        "Signed RoomToyBox trial CENTER "+fmt(placement.origin)+" · determinant "+placement.determinant.toFixed(6)+
+        ". "+placement.tines.map(t=>t.office+" "+t.endpoints.map(fmt).join(" → ")+
+          " · inverse residual "+t.inverse_residual.toExponential(2)).join(". ")+
+        ". The trial Bearing stays "+mount.placement_bearing.separation_from_here.toFixed(6)+
+        " EX-TENTS from HERE. The supported same-occurrence mount remains open.",
+        "Native HERE "+fmt(receiver.center)+" · UV "+fmt(receiver.center_uv)+
+        " · local "+fmt(receiver.signed_local)+" · reciprocal "+fmt(receiver.inverse_local)+
+        ". The A04 Bearing misses its landing by "+history.fixed_bearing.separation.toFixed(6)+
+        ". The actual U13-to-HERE Line remains held for signed placement and direction.",
+        "Ordered N18 → U13 "+fmt(locking.direction)+" · "+locking.angle.toFixed(6)+"°. Reverse "+
+        fmt(locking.return_direction)+" · "+locking.return_angle.toFixed(6)+"°. "+locking.missing
+      ][stage]
+      return {title,note,bindings:[{id:model.id,source:stage===0?placement.source:stage===1?receiver.source:locking.source,
+        point:stage===0?placement.origin:stage===1?receiver.center:locking.line[1]}],count:3,index:stage,
+        focus:this.focus,aspect:this.aspect,chart:this.side,mount}
+    }
     if (this.focus==="u13-law") {
       const model=a.outreading.u13
       if (model.refusal) return {title:"U13 source held",note:model.refusal,bindings:[],
@@ -635,6 +661,27 @@ export class RecursiveRegarding {
         this.embodyingFace = panel(plane.corners)
         for (const foot of input.feet) mark(plane.corners[foot-1],color.blocked)
         line(previewLine(plane,input).points,color.active)
+      }
+    }
+    if (this.focus==="u13-mount") {
+      const mount=a.outreading.u13.charts?.A?.mounting
+      if (!mount) mark(a.center)
+      else if (this.stage===0) {
+        for (const tine of mount.placement.tines) {
+          line(tine.endpoints,color.four)
+          mark(tine.endpoints[0],color.six)
+          mark(tine.endpoints[1])
+        }
+        mark(mount.placement.origin,color.outer)
+      } else if (this.stage===1) {
+        panel(mount.receiver.corners)
+        line([mount.guide_ray.origin,mount.guide_ray.toward],color.outer,comparison)
+        line(mount.receiver.forward.endpoints,color.active)
+        mark(mount.receiver.center)
+      } else {
+        line(mount.locking.line,color.four)
+        mark(mount.locking.line[0],color.six)
+        mark(mount.locking.line[1])
       }
     }
     if (this.focus==="u13-law") {
