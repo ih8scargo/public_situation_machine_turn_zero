@@ -1087,3 +1087,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-140 Pulling through ZERO and Purchasing FIVE
 
 [Signed Return](bill-xxii-janusite-atlas/pulling-zero-cr140-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-audit/return.json). Sixteen focused native tests on `8a300415`. Neutral /01 shortfall difference .060205847898; elected /02 finite Collar gap 1.360525538 with the closest edge 0.435081308 from its neutral position. Central /02 closing line has zero extent. Offset /02 returns to the retained endpoint over .090138782 EX-TENTS, with supported receiving end held. Native FIVE, Gauge and R62 retain their respective evidence. AT REST YELLOW.
+
+## Bill Green XXV · CR-140 Pulling TOWARD HERE through ZERO
+
+[Signed Return](bill-xxii-janusite-atlas/pulling-toward-here-cr140-xxv.md) · Neutral and elected finite bounds, FIVE Pointing, signed Bar and actual Return.
