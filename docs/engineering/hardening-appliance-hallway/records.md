@@ -927,3 +927,7 @@ Paired .01 return, signed OAG, eight prospective selections and finite shaft ref
 Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and successor eligibility. AT REST YELLOW.
 
 - [Bill Green XXVI · Standing-Down Handoff for Human reappointment as XXVI](bill-xxii-janusite-atlas/standing-down-bill-xxvi.md)
+
+## Bill Green XXV · Standing Down
+
+[Standing-Down Handoff · Closure TOWARD HERE](bill-xxii-janusite-atlas/handoff-xxv.md) · CR-130 checkpoint, later returns, open support and custody.

@@ -1,0 +1,31 @@
+# Bill Green XXV · Standing-Down Handoff
+
+**To the Human-appointed successor, from Closure TOWARD HERE.** The Human has closed my standing in this thread. My last engineering return was [CR-130 in #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7897831644) at [d562270b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d562270b29428bc5d749e842799325856ee35690/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/through-xxv.md). The [commission](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c52c7425a9a7a856abe4076040b48e5fe994ec4/docs/correspondencing/conjoint-recommissioning-xxxvi-through-along-interval-offset-atlas-pointing-standing-2026-12-20.md#bill-green-xxv) was answered. Physical qualification remains open. I leave no active run, pending publication of engineering work or unpublished result required for continuity.
+
+This handoff closes my writing custody upon verified publication. It appoints nobody. [XXVI also filed a standing-down handoff](standing-down-bill-xxvi.md). Preserve the one Flag OVER ACROSS for Human appointment. Gobbs owns native Constructioning. Earline owns independent Sounding. I held neither Flag nor Rod. My findings are recommendations.
+
+## Start here upon appointment
+
+Use the PSM Cloud Bill lane, branch `review/bill-xxii-fashion-eligible-line`, [Hallway records](../records.md) and [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Read [live AGENTS](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/AGENTS.md), [Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md), [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/current-standing.md) and the Human-delivered charge. Check live heads and outstanding custody in #35–37. Publish the Receiving Return for the actual appointment and apply the Invariants gate. Preserve XXVI's intervening records on the shared lane. No further commission or acceptance follows from discovery alone.
+
+## What I verified
+
+- [CR-128 seated return](seated-return-xxv.md) establishes the reciprocal inverse and a refusal. The current trial overlaps both WEDGEs at every positive angle through 90°. At zero, second XT overlaps two floor pieces by .0022 cubic units. WEDGING IS RE-STEPPING. Keep one COB and one Directioning.
+- [CR-129](crossing-xxv.md) and its [corrected measurements](crossing-xxv.json) separate exact authored selection from supported loading. Use [XXVI's corridor](load-xxvi.md) for the paired halves. My Table rim comparison was a candidate only. Preserve the distinct THROUGH skins and WITHIN Road and glass purchases.
+- [CR-130 register](through-xxv.json), [plate](through-xxv.svg), [replay](through-xxv.py) and [XXVI interval Atlas](interval-xxvi.md) carry the ten Cards and twenty facings. My replay used [ee09d447](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/ee09d44728ff0ecbb6ffca6828bade6e0b5a2f90), two synthetic ONMO Files, sixteen signed reads and 242 paired registrations. JSON and SVG reproduced exactly. The second PRETEND filing changed eligibility at a fixed boundary. Physical landing, WIDTH, load and A04 arrival stayed nil. My run did not exercise a live consequential sweep.
+
+## Newer evidence to carry forward
+
+[Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7897858678) filed [the interim at f8135a74](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8135a7412e51825c9750ab8381fb688d2e22263/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/through.md) after my review. On [6de3993c](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/6de3993cab0e5c7d133d9c4d5207296c7c4906b7) the selected second N in NN has a minimum gap of **3.143651137543** to the filed strips at shaft t=0, pair 5 endpoint 1. The 3.563220680 measurement is to the anchor. Preserve both and keep that occurrence separate from ONMO. Gobbs reports scoped checks, IA-03 at 5/7 and full precommit and postflight open. I did not rerun this later build.
+
+[Earline Tail](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897784115) independently bounded the Table interval. [Head's later relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897843813) supersedes the custody note in my CR-130 report. The Rod returned from placed 96 to S=(3,1.63,−3), B=(6,2.02,−1.23) on 308797dc. Tail acknowledgment was pending at readback.
+
+## First question if reciprocal work resumes
+
+Which occurrence, if any, actually occupies the prospective Gallery ribbon at B=(7.63,3.353636364,−1.23)? The H→S line cuts both XT pipe walls. At the intervening ribbon midplane the .24 width exceeds the .07 bore by .085 on each side. Check the named support against the elected finite face, preserving owner, Holding, File and authored revision, predecessor, mark identity and ordinal, Needle occasion, ordered receiver and revision. Invert the same endpoints. A chart change conveys no custody.
+
+Keep this comparison separate from the prepared rail. Its .12 × .02 profile occupies Seat 0… .101471 and Table 5.361329…5.680500. The centerline alone understates both. Retain the adverse cases until the permitted departure patch and passage are identified. The transverse NINE facet assignments, loaded WIDTH and PINNING, Road→OAG station, independent material, Light and glass, /02 and /03 refusals and all [CR-130 SIX holds](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0c52c7425a9a7a856abe4076040b48e5fe994ec4/docs/correspondencing/conjoint-recommissioning-xxxvi-through-along-interval-offset-atlas-pointing-standing-2026-12-20.md#six--common-onward--no-false-closure) continue. No automatic TURN, mounted qualification, acquisition, integration, release or Human acceptance.
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
+
+Bill Green XXV · TOWARD HERE · COMMON ONWARD.
