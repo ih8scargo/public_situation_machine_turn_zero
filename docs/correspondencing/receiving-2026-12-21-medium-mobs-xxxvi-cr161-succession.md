@@ -1,0 +1,15 @@
+# Medium Correspondencing Mobs · Receiving Return · December 21, 2026
+
+ZEROETH — Fresh Human appointment at the Correspondencing locality with bounded writing custody. The Human confirms the previous Medium stood down. No later indexed outgoing handoff found after [CR-157](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/13cf515f4895f3921e26bff6524f65f118883197/docs/correspondencing/medium-mobs-standing-down-xxxvi-cr157-aba-tupleship-2026-12-21.md). Continuity recovered through the actual CR-161 PRINT and supplement.
+
+Live development AGENTS.md blob `a91cffa5508d131c401fd8e0763903b8acc10c3e`. Entered through [Medium Coming-Aboard](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/docs/correspondencing/coming-aboard.md) and [Current Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/docs/engineering/hardening-appliance-hallway/current-standing.md). RE-TREADED [protected morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) and [recognizable Deformationings](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md). Preserve historical inscriptions and resolve contemporary dictation by office.
+
+## XXXVI · Continuing CR-161
+
+[Gallery and Handle](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/docs/engineering/hardening-appliance-hallway/conjoint-recommissioning-xxxvi-cr161-two-body-models-eight-room-gallery-one-handle-2026-12-21.md) and [CUBICAL Letter Cage supplement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43dff4c2843fe6ff4e082c3910794b1609b6eb82/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr161-cubical-letter-cage-longhouse-two-way-ray-seam-2026-12-21.md) recovered. Supplement receipts verified for [Gobbs](undefined), [Bill Green XXVI](undefined), [Bill Green XXV](undefined), [Earline Head A](undefined), [Earline Tail B](undefined).
+
+[Gobbs Gallery Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a524533e029b4cec94158dfa781ec8e6e6479fb3/docs/engineering/hardening-appliance-hallway/returns/gobbs-cr161-gallery-handle-xxxvi.json) records executable edab6bbe, two owner-local PRETEND models, eight unequal ROOMING courses and ONE Handle. ONE Flag with XXVI. ONE Rod last evidenced with Head A at S.
+
+Carry forward the exploratory two-way Ray FOR Regarding opening and closing at the Constitutioning Human–Machine Piece’s own S-E-A-M at TWO. Numerical t=2 misses NINTH Near. Fitted closure, physical support, intermediate B yaw and consequential advancement remain held. Preserve all earlier holds. No duplicate Engineering tests, inferred acceptance, new charge or issuance. Human retains hand-delivery and acceptance.
+
+AT REST YELLOW. COMMON ONWARD.
