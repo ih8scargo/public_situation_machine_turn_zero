@@ -1,0 +1,121 @@
+{
+  "office": "Gobbs · XXXVI · CR-140 · Pulling through ZERO and Purchasing FROM FIVE",
+  "authority": {
+    "commit": "a27c7cce13525c7c8491b9f343bcc3cc19354768",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-pulling-toward-here-zero-one-seventh-five-2026-12-20.md",
+    "section": "Gobbs — Constructioning ROUNDABOUT",
+    "sha256": "25b21c9682b15f04930fc5ba23bb036dc1305f7547163afffe3ff8a517bb6aed"
+  },
+  "antecedent": "e7b078799f88eeada9b629e85febfeb5e18f0f45",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-02 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-05 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-14 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-18 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-21 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-25 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-46 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-54 through the native Seat, neutral and elected Collar comparison, differentiated FIVE and exact guarded Return.",
+      "plan": "carry"
+    }
+  ]
+}
