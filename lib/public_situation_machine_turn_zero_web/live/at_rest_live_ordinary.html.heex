@@ -1977,6 +1977,8 @@
                       {"macaroni", "Curved Netting"},
                       {"planes", "SEVENTH through NINTH planes"},
                       {"outreading", "Deterministic Outreading"},
+                      {"embodying", "Embodying · two hands"},
+                      {"embodying-lily", "Reciprocal Lily Pad sources"},
                       {"rodding", "RODDING"},
                       {"squares", "Four Squares"},
                       {"scissors", "Scissoring"},
@@ -2016,6 +2018,55 @@
                     <div id="at-rest-pair-choices"></div>
                   </details>
                   <button type="button" data-architecture="atlas-decline">Decline and return</button>
+                </section>
+                <section id="at-rest-embodying" hidden aria-label="Embodying PRETEND">
+                  <div class="at-rest-theatre-controls" aria-label="Finite section">
+                    <button
+                      :for={
+                        {index, label} <-
+                          Enum.with_index(
+                            ["Near section", "Pocketing face", "Far section"],
+                            fn label, index -> {index, label} end
+                          )
+                      }
+                      type="button"
+                      data-architecture="atlas-embodying-plane"
+                      data-value={index}
+                      aria-pressed="false"
+                    >{label}</button>
+                  </div>
+                  <div
+                    id="at-rest-embodying-focus"
+                    tabindex="0"
+                    aria-label="Focus PRETEND keyboard"
+                  >
+                    Focus here for keyboard. Hold F/V for XT push/pull and J/N for YT.
+                    R, T, U, I select Roller Feet 1–4. G/H extends or retracts the Pointing-able Thing.
+                    Hold B for curvature. Escape releases.
+                  </div>
+                  <div class="at-rest-theatre-controls" aria-label="Hold contact">
+                    <button
+                      :for={
+                        {intent, label} <- [
+                          {"xt-in", "XT push"},
+                          {"xt-out", "XT pull"},
+                          {"yt-in", "YT push"},
+                          {"yt-out", "YT pull"},
+                          {"foot-1", "Foot 1"},
+                          {"foot-2", "Foot 2"},
+                          {"foot-3", "Foot 3"},
+                          {"foot-4", "Foot 4"},
+                          {"extend", "Extend"},
+                          {"retract", "Retract"},
+                          {"curve", "Curvature"}
+                        ]
+                      }
+                      type="button"
+                      data-embody-contact={intent}
+                      style="touch-action:none;min-height:44px"
+                      aria-pressed="false"
+                    >{label}</button>
+                  </div>
                 </section>
                 <div id="at-rest-decoder" hidden>
                   <div class="at-rest-theatre-controls">

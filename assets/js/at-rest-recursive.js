@@ -1,4 +1,5 @@
 import * as THREE from "three"
+import {EmbodyingPreview, previewLine} from "./at-rest-embodying.mjs"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const vector = xyz => new THREE.Vector3(...xyz)
@@ -196,11 +197,18 @@ export class RecursiveRegarding {
     this.onOnPreview = null
     this.barPair = null
     this.closure = null
+    this.embodying = new EmbodyingPreview()
     this.ray = new THREE.Raycaster()
     this.draw()
   }
 
   control(action, value) {
+    if (["atlas-focus","atlas-return","framing-panel","side"].includes(action)) {
+      this.embodying.clear()
+      if (action !== "side") this.embodying.plane = 1
+    }
+    if (action === "atlas-embodying-plane" && this.focus === "embodying")
+      this.embodying.select(Number(value),this.source.atlas.embodying.charts.A.planes.length)
     if (action === "atlas-focus") {
       this.motion="reach"
       this.zoomTarget=false
@@ -361,6 +369,37 @@ export class RecursiveRegarding {
   atlasRead() {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
+    if (this.focus==="embodying-lily") {
+      const lily=a.embodying.lily
+      const point=(p)=>this.side==="A"?p:[p[0]+3,p[2]+5.02,.40-p[1]]
+      const reverse=this.stage===1
+      const order=lily.intervals.map(row=>(reverse?row.reverse_addresses:row.addresses).join(" → "))
+      const note=(reverse?lily.returning:lily.outgoing)+
+        ". Workshop source comparisons "+order.join(" and ")+
+        ". Opposite readings reverse each source segment. The installed directional assignment and Snail-to-Harbor receiver remain open."
+      return {title:"Lily Pad LANDINGINGS · Workshop source", note, count:2,index:this.stage,
+        focus:this.focus,aspect:this.aspect,chart:this.side,
+        bindings:lily.intervals.map((row,i)=>({id:order[i],source:lily.source,point:point(reverse?row.toward:row.from)}))}
+    }
+    if (this.focus==="embodying") {
+      const model=a.embodying, body=model.charts[this.side], input=this.embodying.read()
+      const plane=body.planes[input.plane]
+      const line=previewLine(plane,input)
+      const fmt=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+      const note=plane ?
+        model.scope+" "+model.pocket+" · section "+plane.index+" at signed depth "+plane.depth.toFixed(4)+
+        " · widths "+fmt(plane.widths)+" · ordered axes "+plane.basis.map(fmt).join(" / ")+
+        ". XT L "+input.left.toFixed(2)+" · YT R "+input.right.toFixed(2)+" · Common "+input.common.toFixed(2)+" · Differential "+input.differential.toFixed(2)+
+        ". "+(input.curve?"Curvature":"Line")+" on finite UV [0,1] × [0,1]. Roller Feet "+
+        (input.feet.join(", ")||"released")+". PRETEND only." :
+        "Recover the exact registered Pocketing to regard a finite section."
+      return {title:"Embodying · two hands and digits",note,bindings:[
+        {id:"Seat",source:model.body_source,point:body.seat},
+        {id:"Sacral PITTONING",source:model.body_source,point:body.sacral},
+        {id:"Monitor",source:"TraversalingPurchase.medium/0 · wedging",point:body.monitor}
+      ],focus:this.focus,aspect:this.aspect,chart:this.side,index:null,
+        embodying:{input,plane,line,diagonal:body.unit_diagonal,placement:body.sacral_to_monitor}}
+    }
     if (this.focus==="outreading") {
       const read = outreadingReading(a.outreading,a.planes.charts[this.side][0],this.side,this.stage)
       return {...read,index:this.stage,focus:this.focus,aspect:this.aspect,chart:this.side}
@@ -527,6 +566,35 @@ export class RecursiveRegarding {
     const r=a.seating
     const sw=a.sweep
     const seal=a.seal
+    if (this.focus==="embodying-lily") {
+      for (const row of a.embodying.lily.intervals) {
+        line([row.from,row.toward],color.outer,comparison)
+        mark(this.stage===1?row.toward:row.from,color.active)
+        mark(this.stage===1?row.from:row.toward,color.six)
+      }
+    }
+    if (this.focus==="embodying") {
+      const body=a.embodying.charts.A, input=this.embodying.read(), plane=body.planes[input.plane]
+      mark(body.seat,color.outer)
+      mark(body.sacral,color.active)
+      line(body.sacral_to_monitor.endpoints,color.outer,comparison)
+      line(body.unit_diagonal.endpoints,color.six,comparison)
+      for (const hand of body.hands) {
+        line(hand.joints,color.outer)
+        mark(hand.ear,color.six)
+        mark(hand.index,input.active.some(intent=>intent.startsWith(hand.office.toLowerCase()+"-"))?color.active:color.outer)
+        mark(hand.thumb,color.blocked)
+      }
+      line(body.eye_light,color.outer,comparison)
+      if (plane) {
+        for (const section of body.planes) line(section.corners,color.six,outlined)
+        const first=body.planes[0].corners, last=body.planes.at(-1).corners
+        for (let i=0;i<4;i++) line([first[i],last[i]],color.outer)
+        panel(plane.corners)
+        for (const foot of input.feet) mark(plane.corners[foot-1],color.blocked)
+        line(previewLine(plane,input).points,color.active)
+      }
+    }
     if (this.focus==="outreading") {
       const native = a.outreading.charts.A
       const sample = native.coil[this.stage-8]

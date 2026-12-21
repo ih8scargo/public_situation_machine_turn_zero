@@ -16,6 +16,7 @@ import {discard, GlassRegarding, marker, stroke} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
+import {embodimentKeys} from "./at-rest-embodying.mjs"
 import {TwoOriginsRegarding} from "./at-rest-two-origins"
 import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
 import {fitmentTreadmillStep} from "./elementary_opening_fitment.js"
@@ -279,6 +280,7 @@ class Aperture {
         event.preventDefault()
       }
     })
+    this.bindEmbodying()
     for (const id of ["coming-aboard", "native-iii"]) this.element(id)?.addEventListener("toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
       if (id === "native-iii") this.renderInauguralPreparation()
@@ -758,6 +760,11 @@ class Aperture {
     this.pulse?.observe(current, packet)
     if (current) this.score?.stop()
     if (current !== packet) {
+      if (this.architecture?.focus === "embodying") {
+        this.resetEmbodying()
+        this.architecture.draw()
+        this.renderArchitecture()
+      }
       this.parkedGallery = null
       this.element("bearing")?.replaceChildren()
       this.element("detent")?.replaceChildren()
@@ -2399,6 +2406,80 @@ class Aperture {
     this.renderRibbon()
   }
 
+  bindEmbodying() {
+    const panel = this.element("embodying")
+    if (!panel) return
+    const focus = this.element("embodying-focus")
+    this.embodyPointers = new Map()
+    const preview = () => this.architecture?.focus === "embodying" ? this.architecture.embodying : null
+    const scope = () => this.context && JSON.stringify([this.context.scope,this.context.receiver_revision])
+    const show = () => {
+      if (!preview()) return
+      this.architecture.draw()
+      this.renderArchitecture()
+    }
+    const begin = (id,intent) => {
+      const state = preview(), key = scope()
+      if (!state || !key || !this.architecture.source.atlas.embodying.pocket) return false
+      state.occupy(key)
+      if (!state.begin(id,intent,key)) return false
+      show()
+      return true
+    }
+    const release = id => { if (preview()?.release(id)) show() }
+    const cancel = () => {
+      if (!preview()) return
+      this.resetEmbodying()
+      show()
+    }
+    this.listen(focus,"keydown",event=>{
+      if (event.key === "Escape") {
+        cancel()
+        return
+      }
+      const intent = embodimentKeys[event.code]
+      if (!preview() || !intent || event.altKey || event.ctrlKey || event.metaKey) return
+      event.preventDefault()
+      if (!event.repeat) begin("key:"+event.code,intent)
+    })
+    this.listen(focus,"keyup",event=>release("key:"+event.code))
+    this.listen(focus,"blur",cancel)
+    this.listen(window,"blur",cancel)
+    this.listen(panel,"pointerdown",event=>{
+      const pad = event.target.closest("[data-embody-contact]")
+      if (!pad || event.button !== 0 || !begin("pointer:"+event.pointerId,pad.dataset.embodyContact)) return
+      event.preventDefault()
+      try {
+        pad.setPointerCapture(event.pointerId)
+        this.embodyPointers.set(event.pointerId,{pad,y:event.clientY})
+      } catch {
+        cancel()
+      }
+    })
+    this.listen(panel,"pointermove",event=>{
+      const contact = this.embodyPointers.get(event.pointerId)
+      if (!contact || Math.abs(contact.y-event.clientY)<5) return
+      if (preview()?.track("pointer:"+event.pointerId,(contact.y-event.clientY)/48,scope())) show()
+    })
+    this.listen(panel,"pointerup",event=>{
+      this.embodyPointers.delete(event.pointerId)
+      release("pointer:"+event.pointerId)
+    })
+    for (const type of ["pointercancel","lostpointercapture"]) {
+      this.listen(panel,type,event=>{
+        if (this.embodyPointers.has(event.pointerId)) cancel()
+      })
+    }
+  }
+
+  resetEmbodying() {
+    this.architecture?.embodying?.clear()
+    for (const [id,{pad}] of this.embodyPointers ?? []) {
+      this.embodyPointers.delete(id)
+      if (pad.hasPointerCapture(id)) pad.releasePointerCapture(id)
+    }
+  }
+
   architectureAction(action, value, initialSection, event, onOpen) {
     if (action === "return") return this.closeArchitecture()
     if (action === "open") {
@@ -2492,6 +2573,8 @@ class Aperture {
         action="atlas-return"
       }
       if (!arch.focus) arch.atlasPrior={side:arch.side,view:{...this.model.view,center:this.model.view.center.clone()}}
+      if (arch.focus==="embodying" && ["atlas-return","atlas-focus","atlas-embodying-plane"].includes(action))
+        this.resetEmbodying()
       if (action==="atlas-return") arch.side=arch.atlasPrior.side
       arch.control(action,value)
       if (arch.focus) {
@@ -2612,6 +2695,8 @@ class Aperture {
       this.ribbonAction("prepare")
       return
     }
+    if (this.architecture.focus==="embodying" && ["side","framing-panel"].includes(action))
+      this.resetEmbodying()
     this.architecture.control(action, value)
     if (["side", "harbor-panel", "civic-panel", "letter-step", "letter-view", "door-step", "framing-seat", "framing-panel", "coiling-source"].includes(action))
       this.viewFrom(...this.architecture.view())
@@ -3275,6 +3360,19 @@ class Aperture {
       }
       this.element("pairs").hidden = atlas?.focus !== "pairs"
       if (atlas?.focus==="pairs") this.renderSeatPairs(this.architecture.source.atlas.pairs,atlas.index)
+      const embodying = this.element("embodying")
+      embodying.hidden = atlas?.focus !== "embodying"
+      if (!embodying.hidden) {
+        const {input,plane} = atlas.embodying
+        for (const button of embodying.querySelectorAll("[data-embody-contact]")) {
+          button.disabled = !plane
+          button.setAttribute("aria-pressed",String(input.active.includes(button.dataset.embodyContact)))
+        }
+        for (const button of embodying.querySelectorAll('[data-architecture="atlas-embodying-plane"]')) {
+          button.disabled = !plane
+          button.setAttribute("aria-pressed",String(Number(button.dataset.value) === input.plane))
+        }
+      }
       this.element("decoder").hidden = atlas?.focus !== "gallery"
       const centerTrial = this.element("atlas-center")
       centerTrial.hidden = atlas?.focus !== "circle"
@@ -3545,6 +3643,7 @@ class Aperture {
     if (!this.architecture) return
     this.closeFurnishing(false, true)
     if (this.architecture.section === "on-on") this.resetOnOn()
+    this.resetEmbodying()
     const group = this.architecture.group
     group.removeFromParent()
     discard(group)

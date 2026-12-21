@@ -90,6 +90,40 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert acquired.signed_corners == prepared.prepared.signed_corners
   end
 
+  test "embodying preserves the native signed body, finite section and Lily Pad source order",
+       s do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestEmbodying
+
+    witness = AtRestEmbodying.read(s.draft)
+    a = witness.charts["A"]
+    b = witness.charts["B"]
+    assert a.seat == [3, 1, -3]
+    assert_in_delta Enum.at(a.sacral, 2), -3.175, 1.0e-12
+    assert_in_delta a.unit_diagonal.length, :math.sqrt(2), 1.0e-12
+    assert b.sacral == CardRelationings.point(a.sacral, "B")
+    assert b.sacral_to_monitor.inverse_residual < 1.0e-12
+    assert a.eye_light |> Enum.uniq() |> length() == 2
+    assert Enum.map(a.hands, & &1.office) == ["XT", "YT"]
+    assert Enum.all?(a.hands, &(&1.index != &1.thumb))
+    assert Enum.map(a.planes, & &1.index) == [-1, 0, 1]
+    assert Enum.at(a.planes, 1).depth == 0
+    assert Enum.at(a.planes, 2).depth == witness.half_depth
+    assert witness.body_mount == nil
+    assert witness.footprint_mount == nil
+    assert witness.lily.mapping == nil
+
+    for {left, right} <- Enum.zip(a.planes, b.planes) do
+      assert Enum.map(left.corners, &CardRelationings.point(&1, "B")) == right.corners
+      assert left.bounds == [[0, 1], [0, 1]]
+    end
+
+    assert Enum.map(witness.lily.intervals, & &1.addresses) == [[12, 24], [36, 48]]
+    assert Enum.map(witness.lily.intervals, & &1.reverse_addresses) == [[24, 12], [48, 36]]
+
+    assert AtRestEmbodying.read(%{"pocket" => %{"key" => "unregistered"}}).charts["A"].planes ==
+             []
+  end
+
   test "center ZERO keeps every original boundary address and rejects foreign domains" do
     alias PublicSituationMachineTurnZero.Architecture.AtRestOutreading
 
