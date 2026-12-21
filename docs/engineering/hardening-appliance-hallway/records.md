@@ -902,3 +902,9 @@ Equal and opposed stations, a false Gauge coincidence and chart B ONE-Z pitch. S
 
 Signed Push and Pull, ordered inverses, H and A04 limits. Local source and JS replay. AT REST YELLOW.
 - [CR-128 · XXVI · TAMPING, two WEDGEs and both Bar references](bill-xxii-janusite-atlas/tamp-xxvi.md)
+
+## Bill Green XXV · CR-128 · WEDGING IS RE-STEPPING · 20 December 2026
+
+[Where does the returning WEDGE meet the seated machine?](bill-xxii-janusite-atlas/seated-return-xxv.md) · [Plate](bill-xxii-janusite-atlas/seated-return-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/seated-return-xxv.json) · [Replay](bill-xxii-janusite-atlas/seated-return-xxv.py)
+
+Seated B inverse, finite XT and YT sections, floor and axle contact, continuous interference proof. AT REST YELLOW.
