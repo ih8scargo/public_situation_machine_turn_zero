@@ -244,6 +244,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "transverse SEAM keeps the appointed half-span, prepared rotations and finite Ribbon separate" do
+    a = read(CardMotor.initial(), "A").tupleship.transverse
+    b = read(CardMotor.initial(), "B").tupleship.transverse
+    assert a.across.elected_half.radius == 2
+    assert a.across.span == 4
+    assert a.across.outward.points == Enum.reverse(a.across.reciprocal.points)
+
+    assert Enum.map(a.across.outward.points, &CardRelationings.point(&1, "B")) ==
+             b.across.outward.points
+
+    assert_in_delta hd(a.across.monitor.extents), 2.4, 1.0e-9
+    assert a.rotary.sides.left.angle == -24
+    assert a.rotary.sides.right.angle == 24
+    assert a.rotary.sides.left.entering == a.rotary.sides.right.entering
+    assert a.rotary.sides.left.inverse_residual < 1.0e-9
+    assert a.rotary.sides.right.inverse_residual < 1.0e-9
+    assert a.rotary.mounted_axes_and_degrees_of_freedom == nil
+    assert length(a.through.sections) == 49
+    assert a.through.forward == Enum.reverse(a.through.reciprocal)
+    assert_in_delta a.through.shortfall, 0.025, 1.0e-9
+    assert a.through.seventh_receiver == nil
+    assert a.through.occupied_sweep == nil
+    refute a.motor_advanced
+  end
+
   test "AKIMBO retains the ordered native triangle and one-sided reversible comparisons" do
     a = read(CardMotor.initial(), "A").tupleship.akimbo
     b = read(CardMotor.initial(), "B").tupleship.akimbo

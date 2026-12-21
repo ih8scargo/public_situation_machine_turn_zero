@@ -57,7 +57,7 @@ export class AtRestTupleship {
       } else if (field === this.centerStation) {
         this.mode = "center"
       } else if (field === this.ribbon) {
-        this.mode = "ribbon"
+        if (this.mode !== "transverse" || !this.transverseOffice.startsWith("through")) this.mode = "ribbon"
       }
       this.present()
     })
@@ -150,6 +150,9 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action.startsWith("transverse-")) {
+      this.mode = "transverse"
+      this.transverseOffice = action.slice("transverse-".length)
     } else if (action.startsWith("akimbo-")) {
       const operation = action.slice("akimbo-".length)
       this.mode = "akimbo"
@@ -251,13 +254,49 @@ export class AtRestTupleship {
     this.planeDetail.textContent = JSON.stringify({body, holding, tamping, course, elected, advancement}, null, 2)
   }
 
+  presentTransverse() {
+    const {across, rotary, through, upstanding} = this.reading.transverse
+    const office = this.transverseOffice
+    const signed = points => points.map(point => this.native(point))
+    const returned = office === "return" || office === "through-back"
+    const course = returned ? across.reciprocal : across.outward
+    this.layer.add(stroke(signed(course.points), 0x8ddfcc))
+    this.layer.add(stroke(signed([across.elected_half.from, across.elected_half.toward]), 0xf7c776))
+    let reading = {course, elected: across.elected_half, opposite: across.opposite_half,
+      monitor: across.monitor, oag: across.oag, upstanding}
+    let output = `${course.office} · ${across.elected_half.radius.toFixed(2)} radius · ${across.span.toFixed(2)} span`
+
+    if (office === "left" || office === "right") {
+      const side = rotary.sides[office]
+      this.layer.add(stroke(signed(side.entering), 0x8ddfcc, {closed: true, dashed: true}))
+      this.layer.add(stroke(signed(side.rim), 0xf7c776, {closed: true}))
+      reading = {course, rooming: rotary.rooming, rotarySource: rotary.source, prepared: side,
+        installed: rotary.mounted_axes_and_degrees_of_freedom}
+      output = `Prepared ${rotary.rooming} ${office.toUpperCase()} · ${side.angle}° · Table rim`
+    } else if (office.startsWith("through")) {
+      const section = through.sections.find(item => item.id === this.ribbon.value)
+      if (!section) return
+      const face = returned ? section.inside : section.outside
+      this.layer.add(stroke(signed(section.ordered_section), 0xf7c776, {closed: true}))
+      this.layer.add(stroke(signed(face.corners), 0xd4b4ff, {closed: true}))
+      const {source, shortfall, archived_opening, compared_stock_thickness, seventh_receiver, required} = through
+      reading = {course, source, section, face, archived_opening, compared_stock_thickness, shortfall,
+        order: returned ? through.reciprocal : through.forward, seventh_receiver, required}
+      output = `${returned ? "Reciprocal THROUGH" : "THROUGH"} · ${section.id} · ${shortfall.toFixed(3)} EX-TENT opening shortfall`
+    }
+    this.output.textContent = output
+    this.planeDetail.textContent = JSON.stringify(reading, null, 2)
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
     this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
-    this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo"].includes(this.mode)
-    if (this.mode === "akimbo") {
+    this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo", "transverse"].includes(this.mode)
+    if (this.mode === "transverse") {
+      this.presentTransverse()
+    } else if (this.mode === "akimbo") {
       this.presentAkimbo()
     } else if (this.mode === "plane-register") {
       this.presentPlane()
