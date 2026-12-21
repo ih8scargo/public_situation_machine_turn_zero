@@ -1,0 +1,3769 @@
+{
+  "exact_entering_executable": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+  "gobbs_cr160_seal": "a163c3b54bedfadf3ce9bde1cd99a17f90ec9e5c",
+  "native_result": "24 tests, 0 failures",
+  "conventions": {
+    "point_A_to_B": "(x+3,z+5.02,.40−y)",
+    "point_B_to_A": "(x−3,.40−z,y−5.02)",
+    "vector_A_to_B": "(dx,dz,−dy)",
+    "comparison_half_turn_local": "diag(−1,−1,+1), the same inverse about local UP through the given reference origin"
+  },
+  "signed_body_comparisons": {
+    "A": {
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "body": {
+        "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+        "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+        "same_apparatus_comparison": {
+          "installed_pose": null,
+          "restored_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "degrees": 180,
+          "local_axis": [
+            0,
+            0,
+            1
+          ],
+          "forward_columns": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "inverse_columns": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "opposed_screen_offset": [
+            -0.0,
+            2.0,
+            0.77
+          ]
+        },
+        "local_screen_offset": [
+          0.0,
+          -2.0,
+          0.77
+        ],
+        "screen": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "native_seated_frame": {
+          "id": "seated-eye-comparison",
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "local_zero": [
+            0,
+            0
+          ],
+          "human_appointed_frame": null,
+          "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison"
+        },
+        "monitor_stock_extents": [
+          2.4000000000000004,
+          1.7999999999999998,
+          0.020000000000000018
+        ],
+        "original_offset": {
+          "return": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              3,
+              0,
+              -2
+            ]
+          ],
+          "length": 1.4142135623730951,
+          "toward": [
+            3,
+            1,
+            -3
+          ],
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "displacement": [
+            0,
+            1,
+            -1
+          ],
+          "oag": {
+            "across": 0,
+            "out_by": -1.4142135623730951,
+            "up_by": 2
+          }
+        }
+      },
+      "AKIMBO": {
+        "origin": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "source": "AtRestConjoint.motor_course/2 · filed Hip–Sacral landmarks",
+        "installed_pose": null,
+        "points": [
+          [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        ],
+        "area": 0.02042708067737528,
+        "basis": [
+          [
+            -0.889447912241794,
+            -0.3803061508332234,
+            -0.25347513299558894
+          ],
+          [
+            -0.44126916556001095,
+            0.5701683981777841,
+            0.6929570847068032
+          ],
+          [
+            -0.11901233101946052,
+            0.7281999926928023,
+            -0.6749524692209941
+          ]
+        ],
+        "authority": "3d6fb4e5626687e883b0189a161918ca784814de",
+        "order": [
+          "L",
+          "S",
+          "R"
+        ],
+        "left_minus_right": [
+          0.34468271355427227,
+          0.0,
+          -0.06077686218342526
+        ],
+        "eye_in_triangle_frame": [
+          -0.2459204082158364,
+          0.42345674085791596,
+          0.26782931401351145
+        ]
+      },
+      "holding": {
+        "source": "Computatorium.reference/0 · working transverse Bar",
+        "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+        "coupling": null,
+        "bar": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "marks_body_local": [
+          [
+            0.021631084341556583,
+            2.7779235755404295,
+            -0.37854683283166635
+          ],
+          [
+            -2.113043905038749,
+            1.718877578196403,
+            -0.6641764272783716
+          ]
+        ],
+        "native_marks": [
+          [
+            1.8,
+            2.4,
+            -1
+          ],
+          [
+            4.2,
+            2.4,
+            -1
+          ]
+        ],
+        "table_nozzle": [
+          6,
+          3.02,
+          -2
+        ]
+      },
+      "prepared_pointings": {
+        "left": {
+          "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+          "stations": [
+            1,
+            0
+          ],
+          "corners": [
+            [
+              1.4,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              5.1,
+              -1.0
+            ],
+            [
+              1.4,
+              5.050753362380551,
+              -0.3742621398390765
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "common": 0.5,
+          "differential": -0.5,
+          "corner_error": 0.6276727658227595,
+          "finite_cut": null,
+          "operative_receipt": null,
+          "restored": [
+            [
+              1.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              5.1,
+              -1.0
+            ],
+            [
+              1.0,
+              5.1,
+              -1.0
+            ]
+          ],
+          "fold_degrees": [
+            9.0,
+            0.0
+          ],
+          "grip_margins": [
+            0.8000000000000003,
+            1.2
+          ]
+        },
+        "right": {
+          "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+          "stations": [
+            0,
+            1
+          ],
+          "corners": [
+            [
+              1.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.4,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.4,
+              5.050753362380551,
+              -0.3742621398390765
+            ],
+            [
+              1.0,
+              5.1,
+              -1.0
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "common": 0.5,
+          "differential": 0.5,
+          "corner_error": 0.6276727658227595,
+          "finite_cut": null,
+          "operative_receipt": null,
+          "restored": [
+            [
+              1.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              1.0999999999999996,
+              -1.0
+            ],
+            [
+              5.0,
+              5.1,
+              -1.0
+            ],
+            [
+              1.0,
+              5.1,
+              -1.0
+            ]
+          ],
+          "fold_degrees": [
+            0.0,
+            9.0
+          ],
+          "grip_margins": [
+            1.2,
+            0.8000000000000003
+          ]
+        }
+      },
+      "framed_one": {
+        "source": "CR-159 Projectioning appointment · Groundward normal",
+        "direction": [
+          0,
+          1,
+          0
+        ],
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "projection_only": true,
+        "actual_monitor_lower_y": 1.5,
+        "actual_monitor_stock_center": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "from_monitor_stock_center": [
+          0.0,
+          -1.4,
+          -2.0
+        ],
+        "monitor_projected": [
+          3,
+          1,
+          -3
+        ],
+        "separate_groundward_to_seat": [
+          3,
+          1,
+          -3
+        ],
+        "separate_k_to_w_extent": 1.3
+      },
+      "inaugural_offset": {
+        "return": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3,
+            0,
+            -2
+          ]
+        ],
+        "length": 1.4142135623730951,
+        "toward": [
+          3,
+          1,
+          -3
+        ],
+        "from": [
+          3,
+          0,
+          -2
+        ],
+        "displacement": [
+          0,
+          1,
+          -1
+        ],
+        "oag": {
+          "across": 0,
+          "out_by": -1.4142135623730951,
+          "up_by": 2
+        }
+      },
+      "prepared_approach": {
+        "office": "AT APPROACH · RE-SEATING affords Regard",
+        "turn": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "address": [
+          0,
+          0
+        ],
+        "origin": null,
+        "direction": null,
+        "body_to_head_viewpoint": null
+      }
+    },
+    "B": {
+      "eye": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "body": {
+        "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+        "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+        "same_apparatus_comparison": {
+          "installed_pose": null,
+          "restored_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "degrees": 180,
+          "local_axis": [
+            0,
+            0,
+            1
+          ],
+          "forward_columns": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "inverse_columns": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "opposed_screen_offset": [
+            -0.0,
+            2.0,
+            0.77
+          ]
+        },
+        "local_screen_offset": [
+          0.0,
+          -2.0,
+          0.77
+        ],
+        "screen": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "native_seated_frame": {
+          "id": "seated-eye-comparison",
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "local_zero": [
+            0,
+            0
+          ],
+          "human_appointed_frame": null,
+          "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison"
+        },
+        "monitor_stock_extents": [
+          2.4000000000000004,
+          1.7999999999999998,
+          0.020000000000000018
+        ],
+        "original_offset": {
+          "return": [
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            [
+              6.0,
+              3.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "length": 1.4142135623730951,
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "from": [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          "displacement": [
+            0.0,
+            -1.0,
+            -1.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": -1.4142135623730951,
+            "up_by": 0.0
+          }
+        }
+      },
+      "AKIMBO": {
+        "origin": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "source": "AtRestConjoint.motor_course/2 · filed Hip–Sacral landmarks",
+        "installed_pose": null,
+        "points": [
+          [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        ],
+        "area": 0.02042708067737528,
+        "basis": [
+          [
+            -0.889447912241794,
+            -0.25347513299558894,
+            0.3803061508332234
+          ],
+          [
+            -0.44126916556001095,
+            0.6929570847068032,
+            -0.5701683981777841
+          ],
+          [
+            -0.11901233101946052,
+            -0.6749524692209941,
+            -0.7281999926928023
+          ]
+        ],
+        "authority": "3d6fb4e5626687e883b0189a161918ca784814de",
+        "order": [
+          "L",
+          "S",
+          "R"
+        ],
+        "left_minus_right": [
+          0.34468271355427227,
+          -0.06077686218342526,
+          0.0
+        ],
+        "eye_in_triangle_frame": [
+          -0.2459204082158364,
+          0.42345674085791596,
+          0.26782931401351145
+        ]
+      },
+      "holding": {
+        "source": "Computatorium.reference/0 · working transverse Bar",
+        "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+        "coupling": null,
+        "bar": [
+          [
+            4.8,
+            4.02,
+            -0.7
+          ],
+          [
+            7.2,
+            4.02,
+            -0.7
+          ]
+        ],
+        "marks_body_local": [
+          [
+            0.02163108434155675,
+            2.7779235755404295,
+            -0.37854683283166624
+          ],
+          [
+            -2.1130439050387495,
+            1.718877578196403,
+            -0.6641764272783716
+          ]
+        ],
+        "native_marks": [
+          [
+            4.8,
+            4.02,
+            -2.0
+          ],
+          [
+            7.2,
+            4.02,
+            -2.0
+          ]
+        ],
+        "table_nozzle": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ]
+      },
+      "prepared_pointings": {
+        "left": {
+          "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+          "stations": [
+            1,
+            0
+          ],
+          "corners": [
+            [
+              4.4,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.4,
+              4.645737860160923,
+              -4.65075336238055
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "common": 0.5,
+          "differential": -0.5,
+          "corner_error": 0.6276727658227595,
+          "finite_cut": null,
+          "operative_receipt": null,
+          "restored": [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          "fold_degrees": [
+            9.0,
+            0.0
+          ],
+          "grip_margins": [
+            0.8000000000000003,
+            1.2
+          ]
+        },
+        "right": {
+          "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+          "stations": [
+            0,
+            1
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.4,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.4,
+              4.645737860160923,
+              -4.65075336238055
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          "inverse_residual": 0.0,
+          "common": 0.5,
+          "differential": 0.5,
+          "corner_error": 0.6276727658227595,
+          "finite_cut": null,
+          "operative_receipt": null,
+          "restored": [
+            [
+              4.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -0.6999999999999997
+            ],
+            [
+              8.0,
+              4.02,
+              -4.699999999999999
+            ],
+            [
+              4.0,
+              4.02,
+              -4.699999999999999
+            ]
+          ],
+          "fold_degrees": [
+            0.0,
+            9.0
+          ],
+          "grip_margins": [
+            1.2,
+            0.8000000000000003
+          ]
+        }
+      },
+      "framed_one": {
+        "source": "CR-159 Projectioning appointment · Groundward normal",
+        "direction": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "groundward": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "projection_only": true,
+        "actual_monitor_lower_y": 1.5,
+        "actual_monitor_stock_center": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "from_monitor_stock_center": [
+          0.0,
+          -2.0,
+          1.4
+        ],
+        "monitor_projected": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "separate_groundward_to_seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "separate_k_to_w_extent": 1.3
+      },
+      "inaugural_offset": {
+        "return": [
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "length": 1.4142135623730951,
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "from": [
+          6.0,
+          3.0199999999999996,
+          0.3999999999999999
+        ],
+        "displacement": [
+          0.0,
+          -1.0,
+          -1.0
+        ],
+        "oag": {
+          "across": 0.0,
+          "out_by": -1.4142135623730951,
+          "up_by": 0.0
+        }
+      },
+      "prepared_approach": {
+        "office": "AT APPROACH · RE-SEATING affords Regard",
+        "turn": 0,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "address": [
+          0,
+          0
+        ],
+        "origin": null,
+        "direction": null,
+        "body_to_head_viewpoint": null
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "ROOMING/01",
+      "A": {
+        "first": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "id": "ROOMING/01",
+        "width": 0.8399999999999997,
+        "source": "responsive-registration.json#/doors/0",
+        "points": [
+          [
+            6.294243704427226,
+            0,
+            0.23795590084880286
+          ],
+          [
+            6.826163448243326,
+            0,
+            -0.41216823048198653
+          ],
+          [
+            6.826163448243326,
+            2.05,
+            -0.41216823048198653
+          ],
+          [
+            6.294243704427226,
+            2.05,
+            0.23795590084880286
+          ]
+        ],
+        "threshold": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "id": "ROOMING/01",
+        "width": 0.8399999999999997,
+        "source": "responsive-registration.json#/doors/0",
+        "points": [
+          [
+            9.294243704427226,
+            5.257955900848803,
+            0.3999999999999999
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            0.3999999999999999
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            -1.65
+          ],
+          [
+            9.294243704427226,
+            5.257955900848803,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          8.321871897609963,
+          3.9197133707717877,
+          -1.23
+        ],
+        "bearing": [
+          0.773957299203321,
+          0.6332377902572626,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": 50.71059313749964,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 15.172915345525269,
+      "inverseResidual": 1.1102230246251565e-16,
+      "nativePocketingTrial": {
+        "sources": [
+          "rooming:pretend/01/pocketing/01",
+          "rooming:pretend/01/pocketing/02"
+        ],
+        "eligible": true
+      }
+    },
+    {
+      "id": "ROOMING/02",
+      "A": {
+        "first": [
+          3.474341649025257,
+          1.63,
+          -1.5769750529242295
+        ],
+        "id": "ROOMING/02",
+        "width": 0.8399999999999996,
+        "source": "responsive-registration.json#/doors/1",
+        "points": [
+          [
+            4.056200738496239,
+            0,
+            1.4967588327594352
+          ],
+          [
+            4.85309470885867,
+            0,
+            1.2311275093052914
+          ],
+          [
+            4.85309470885867,
+            2.05,
+            1.2311275093052914
+          ],
+          [
+            4.056200738496239,
+            2.05,
+            1.4967588327594352
+          ]
+        ],
+        "threshold": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ],
+        "bearing": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          6.474341649025257,
+          3.44302494707577,
+          -1.23
+        ],
+        "id": "ROOMING/02",
+        "width": 0.8399999999999996,
+        "source": "responsive-registration.json#/doors/1",
+        "points": [
+          [
+            7.056200738496239,
+            6.516758832759435,
+            0.3999999999999999
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            0.3999999999999999
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            -1.65
+          ],
+          [
+            7.056200738496239,
+            6.516758832759435,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          6.948683298050514,
+          4.866049894151541,
+          -1.23
+        ],
+        "bearing": [
+          0.316227766016838,
+          0.948683298050514,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": 18.43494882292201,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 41.63353933657021,
+      "inverseResidual": 2.2887833992611187e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/03",
+      "A": {
+        "first": [
+          2.271535603232052,
+          1.63,
+          -1.6887640858176933
+        ],
+        "id": "ROOMING/03",
+        "width": 0.8399999999999999,
+        "source": "responsive-registration.json#/doors/2",
+        "points": [
+          [
+            0.39889646060724687,
+            0,
+            0.8171534390640474
+          ],
+          [
+            1.1331885725493385,
+            0,
+            1.2250935012540982
+          ],
+          [
+            1.1331885725493385,
+            2.05,
+            1.2250935012540982
+          ],
+          [
+            0.39889646060724687,
+            2.05,
+            0.8171534390640474
+          ]
+        ],
+        "threshold": [
+          1.543071206464104,
+          1.63,
+          -0.37752817163538666
+        ],
+        "bearing": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          5.271535603232052,
+          3.3312359141823062,
+          -1.23
+        ],
+        "id": "ROOMING/03",
+        "width": 0.8399999999999999,
+        "source": "responsive-registration.json#/doors/2",
+        "points": [
+          [
+            3.3988964606072467,
+            5.837153439064047,
+            0.3999999999999999
+          ],
+          [
+            4.133188572549338,
+            6.245093501254098,
+            0.3999999999999999
+          ],
+          [
+            4.133188572549338,
+            6.245093501254098,
+            -1.65
+          ],
+          [
+            3.3988964606072467,
+            5.837153439064047,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          4.543071206464104,
+          4.642471828364613,
+          -1.23
+        ],
+        "bearing": [
+          -0.4856429311786319,
+          0.8741572761215375,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": -29.054604099077146,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 28.47420361007437,
+      "inverseResidual": 2.7755575615628914e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/04",
+      "A": {
+        "first": [
+          1.5291289864636197,
+          1.63,
+          -2.7058257972927238
+        ],
+        "id": "ROOMING/04",
+        "width": 0.84,
+        "source": "responsive-registration.json#/doors/3",
+        "points": [
+          [
+            -1.5930398849362701,
+            0,
+            -2.50970966215454
+          ],
+          [
+            -1.4283023314201957,
+            0,
+            -1.6860218945741672
+          ],
+          [
+            -1.4283023314201957,
+            2.05,
+            -1.6860218945741672
+          ],
+          [
+            -1.5930398849362701,
+            2.05,
+            -2.50970966215454
+          ]
+        ],
+        "threshold": [
+          0.05825797292723944,
+          1.63,
+          -2.411651594585448
+        ],
+        "bearing": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          4.52912898646362,
+          2.314174202707276,
+          -1.23
+        ],
+        "id": "ROOMING/04",
+        "width": 0.84,
+        "source": "responsive-registration.json#/doors/3",
+        "points": [
+          [
+            1.4069601150637299,
+            2.5102903378454595,
+            0.3999999999999999
+          ],
+          [
+            1.5716976685798043,
+            3.3339781054258326,
+            0.3999999999999999
+          ],
+          [
+            1.5716976685798043,
+            3.3339781054258326,
+            -1.65
+          ],
+          [
+            1.4069601150637299,
+            2.5102903378454595,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          3.0582579729272394,
+          2.6083484054145516,
+          -1.23
+        ],
+        "bearing": [
+          -0.9805806756909203,
+          0.19611613513818416,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": -78.69006752597979,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 16.504361381755018,
+      "inverseResidual": 1.5700924586837752e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/05",
+      "A": {
+        "first": [
+          2.1281427094213554,
+          1.63,
+          -4.2206002068101025
+        ],
+        "id": "ROOMING/05",
+        "width": 0.8399999999999996,
+        "source": "responsive-registration.json#/doors/4",
+        "points": [
+          [
+            0.6680723667989854,
+            0,
+            -6.9872940089130005
+          ],
+          [
+            -0.015463749014672012,
+            0,
+            -6.49905392618896
+          ],
+          [
+            -0.015463749014672012,
+            2.05,
+            -6.49905392618896
+          ],
+          [
+            0.6680723667989854,
+            2.05,
+            -6.9872940089130005
+          ]
+        ],
+        "threshold": [
+          1.2562854188427106,
+          1.63,
+          -5.441200413620205
+        ],
+        "bearing": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          5.128142709421356,
+          0.7993997931898971,
+          -1.23
+        ],
+        "id": "ROOMING/05",
+        "width": 0.8399999999999996,
+        "source": "responsive-registration.json#/doors/4",
+        "points": [
+          [
+            3.6680723667989854,
+            -1.9672940089130009,
+            0.3999999999999999
+          ],
+          [
+            2.984536250985328,
+            -1.4790539261889606,
+            0.3999999999999999
+          ],
+          [
+            2.984536250985328,
+            -1.4790539261889606,
+            -1.65
+          ],
+          [
+            3.6680723667989854,
+            -1.9672940089130009,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          4.256285418842711,
+          -0.42120041362020544,
+          -1.23
+        ],
+        "bearing": [
+          -0.5812381937190967,
+          -0.813733471206735,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": -144.46232220802563,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 15.172915345525269,
+      "inverseResidual": 2.220446049250313e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/06",
+      "A": {
+        "first": [
+          3.5908789478687515,
+          1.63,
+          -4.3787175450270865
+        ],
+        "id": "ROOMING/06",
+        "width": 0.8400000000000006,
+        "source": "responsive-registration.json#/doors/5",
+        "points": [
+          [
+            5.198069686071755,
+            0,
+            -7.0626210326798144
+          ],
+          [
+            4.425987860856586,
+            0,
+            -7.393513243486316
+          ],
+          [
+            4.425987860856586,
+            2.05,
+            -7.393513243486316
+          ],
+          [
+            5.198069686071755,
+            2.05,
+            -7.0626210326798144
+          ]
+        ],
+        "threshold": [
+          4.181757895737503,
+          1.63,
+          -5.757435090054173
+        ],
+        "bearing": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          6.5908789478687515,
+          0.641282454972913,
+          -1.23
+        ],
+        "id": "ROOMING/06",
+        "width": 0.8400000000000006,
+        "source": "responsive-registration.json#/doors/5",
+        "points": [
+          [
+            8.198069686071754,
+            -2.042621032679815,
+            0.3999999999999999
+          ],
+          [
+            7.425987860856586,
+            -2.3735132434863164,
+            0.3999999999999999
+          ],
+          [
+            7.425987860856586,
+            -2.3735132434863164,
+            -1.65
+          ],
+          [
+            8.198069686071754,
+            -2.042621032679815,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          7.181757895737503,
+          -0.7374350900541735,
+          -1.23
+        ],
+        "bearing": [
+          0.3939192985791675,
+          -0.9191450300180577,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": 156.80140948635182,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 41.63353933657021,
+      "inverseResidual": 1.5700924586837752e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/07",
+      "A": {
+        "first": [
+          4.265492231598161,
+          1.63,
+          -3.805313238289739
+        ],
+        "id": "ROOMING/07",
+        "width": 0.840000000000001,
+        "source": "responsive-registration.json#/doors/6",
+        "points": [
+          [
+            7.1063305502888205,
+            0,
+            -5.115289439241047
+          ],
+          [
+            6.655355136846566,
+            0,
+            -5.823965088936018
+          ],
+          [
+            6.655355136846566,
+            2.05,
+            -5.823965088936018
+          ],
+          [
+            7.1063305502888205,
+            2.05,
+            -5.115289439241047
+          ]
+        ],
+        "threshold": [
+          5.530984463196322,
+          1.63,
+          -4.610626476579478
+        ],
+        "bearing": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          7.265492231598161,
+          1.2146867617102606,
+          -1.23
+        ],
+        "id": "ROOMING/07",
+        "width": 0.840000000000001,
+        "source": "responsive-registration.json#/doors/6",
+        "points": [
+          [
+            10.10633055028882,
+            -0.09528943924104727,
+            0.3999999999999999
+          ],
+          [
+            9.655355136846566,
+            -0.8039650889360184,
+            0.3999999999999999
+          ],
+          [
+            9.655355136846566,
+            -0.8039650889360184,
+            -1.65
+          ],
+          [
+            10.10633055028882,
+            -0.09528943924104727,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          8.530984463196322,
+          0.4093735234205216,
+          -1.23
+        ],
+        "bearing": [
+          0.8436614877321071,
+          -0.5368754921931593,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": 122.47119229084849,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 28.47420361007437,
+      "inverseResidual": 2.482534153247273e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    },
+    {
+      "id": "ROOMING/08",
+      "A": {
+        "first": [
+          4.493839809701556,
+          1.63,
+          -2.8641963809362223
+        ],
+        "id": "ROOMING/08",
+        "width": 0.8400000000000005,
+        "source": "responsive-registration.json#/doors/7",
+        "points": [
+          [
+            7.543083736413579,
+            0,
+            -2.1652604214879787
+          ],
+          [
+            7.6191337630892955,
+            0,
+            -3.0018107149208504
+          ],
+          [
+            7.6191337630892955,
+            2.05,
+            -3.0018107149208504
+          ],
+          [
+            7.543083736413579,
+            2.05,
+            -2.1652604214879787
+          ]
+        ],
+        "threshold": [
+          5.987679619403112,
+          1.63,
+          -2.7283927618724446
+        ],
+        "bearing": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ],
+        "height": 2.05
+      },
+      "B": {
+        "first": [
+          7.493839809701556,
+          2.1558036190637773,
+          -1.23
+        ],
+        "id": "ROOMING/08",
+        "width": 0.8400000000000005,
+        "source": "responsive-registration.json#/doors/7",
+        "points": [
+          [
+            10.543083736413578,
+            2.854739578512021,
+            0.3999999999999999
+          ],
+          [
+            10.619133763089295,
+            2.018189285079149,
+            0.3999999999999999
+          ],
+          [
+            10.619133763089295,
+            2.018189285079149,
+            -1.65
+          ],
+          [
+            10.543083736413578,
+            2.854739578512021,
+            -1.65
+          ]
+        ],
+        "threshold": [
+          8.987679619403112,
+          2.291607238127555,
+          -1.23
+        ],
+        "bearing": [
+          0.995893206467704,
+          0.09053574604251846,
+          0.0
+        ],
+        "height": 2.05
+      },
+      "signedAngleFromNativePlusZ": 84.8055710922652,
+      "nominalFourDoorSeparationErrorFrom180Degrees": 16.504361381755018,
+      "inverseResidual": 1.3092278833360675e-16,
+      "nativePocketingTrial": {
+        "reason": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+        "eligible": false
+      }
+    }
+  ],
+  "prepared_pin_and_handle_candidate": {
+    "A": {
+      "line": {
+        "return": {
+          "return": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            [
+              3.0,
+              8.4,
+              -3.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "from": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "displacement": [
+            0.0,
+            -6.0,
+            0.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": 0.0,
+            "up_by": -6.0
+          }
+        },
+        "p": [
+          3.0,
+          8.4,
+          -3.0
+        ],
+        "source": "CollarRegistration · xtTowardYt, ytToXt, ytTowardYt",
+        "standing_from": {
+          "return": [
+            [
+              3.0,
+              8.4,
+              -3.0
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "displacement": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": 0.0,
+            "up_by": 6.0
+          }
+        },
+        "pretend_continuation": {
+          "return": [
+            [
+              3.0,
+              14.4,
+              -3.0
+            ],
+            [
+              3.0,
+              8.4,
+              -3.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            3.0,
+            14.4,
+            -3.0
+          ],
+          "from": [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          "displacement": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": 0.0,
+            "up_by": 6.0
+          }
+        },
+        "mounted_joint": null,
+        "native_continuation": {
+          "return": [
+            [
+              4.1609359488049815,
+              7.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ],
+          "from": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "displacement": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": 0.0,
+            "up_by": 6.0
+          }
+        },
+        "native_endpoint_residual": 6.934183441473121,
+        "native_a": [
+          3.0,
+          8.4,
+          -3.0
+        ],
+        "pocket": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            0,
+            0
+          ],
+          "sourceTurn": 0
+        },
+        "appointed_pretend": true,
+        "native_endpoint_displacement": [
+          1.1609359488049815,
+          -6.7700000000000005,
+          0.9498566853858943
+        ],
+        "opening_turn": null,
+        "reciprocal_residual": 0.0
+      },
+      "crossing_footing": {
+        "source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+        "here": {
+          "return": [
+            [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            [
+              2.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ]
+          ],
+          "length": 1.5,
+          "toward": [
+            4.2803300858899105,
+            2.4,
+            -1.040000000000001
+          ],
+          "from": [
+            2.7803300858899105,
+            2.4,
+            -1.040000000000001
+          ],
+          "displacement": [
+            1.5,
+            0.0,
+            0.0
+          ],
+          "oag": {
+            "across": 1.5,
+            "out_by": 0.0,
+            "up_by": 0.0
+          }
+        },
+        "over_across": {
+          "return": [
+            [
+              5.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ]
+          ],
+          "length": 1.5,
+          "toward": [
+            5.7803300858899105,
+            2.4,
+            -1.040000000000001
+          ],
+          "from": [
+            4.2803300858899105,
+            2.4,
+            -1.040000000000001
+          ],
+          "displacement": [
+            1.5,
+            0.0,
+            0.0
+          ],
+          "oag": {
+            "across": 1.5,
+            "out_by": 0.0,
+            "up_by": 0.0
+          }
+        },
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "footing": {
+          "index": 1,
+          "section": "snail:coil/12"
+        },
+        "crossing_chord_reference": {
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "toward": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "from": [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR HERE",
+              "extent": 2.82842712474619
+            },
+            {
+              "toward": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "from": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863022,
+                1.7167244963020827
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "extent": 2.82842712474619
+            }
+          ],
+          "unit_diagonal": 1.4142135623730951
+        }
+      }
+    },
+    "B": {
+      "line": {
+        "return": {
+          "return": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            6.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": 8.485281374238571,
+            "up_by": -6.0
+          }
+        },
+        "p": [
+          6.0,
+          2.0199999999999996,
+          -8.0
+        ],
+        "source": "CollarRegistration · xtTowardYt, ytToXt, ytTowardYt",
+        "standing_from": {
+          "return": [
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": -8.485281374238571,
+            "up_by": 6.0
+          }
+        },
+        "pretend_continuation": {
+          "return": [
+            [
+              6.0,
+              2.0199999999999996,
+              -14.0
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              -8.0
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            6.0,
+            2.0199999999999996,
+            -14.0
+          ],
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": -8.485281374238571,
+            "up_by": 6.0
+          }
+        },
+        "mounted_joint": null,
+        "native_continuation": {
+          "return": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -7.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "length": 6.0,
+          "toward": [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ],
+          "from": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "oag": {
+            "across": 0.0,
+            "out_by": -8.485281374238571,
+            "up_by": 6.0
+          }
+        },
+        "native_endpoint_residual": 6.934183441473119,
+        "native_a": [
+          3.0,
+          8.4,
+          -3.0
+        ],
+        "pocket": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            0,
+            0
+          ],
+          "sourceTurn": 0
+        },
+        "appointed_pretend": true,
+        "native_endpoint_displacement": [
+          1.1609359488049815,
+          0.9498566853858943,
+          6.77
+        ],
+        "opening_turn": null,
+        "reciprocal_residual": 0.0
+      },
+      "crossing_footing": {
+        "source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+        "here": {
+          "return": [
+            [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            [
+              5.7803300858899105,
+              3.9799999999999986,
+              -2.0
+            ]
+          ],
+          "length": 1.5,
+          "toward": [
+            7.2803300858899105,
+            3.9799999999999986,
+            -2.0
+          ],
+          "from": [
+            5.7803300858899105,
+            3.9799999999999986,
+            -2.0
+          ],
+          "displacement": [
+            1.5,
+            0.0,
+            0.0
+          ],
+          "oag": {
+            "across": 1.5,
+            "out_by": 0.0,
+            "up_by": 0.0
+          }
+        },
+        "over_across": {
+          "return": [
+            [
+              8.780330085889911,
+              3.9799999999999986,
+              -2.0
+            ],
+            [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ]
+          ],
+          "length": 1.5000000000000009,
+          "toward": [
+            8.780330085889911,
+            3.9799999999999986,
+            -2.0
+          ],
+          "from": [
+            7.2803300858899105,
+            3.9799999999999986,
+            -2.0
+          ],
+          "displacement": [
+            1.5000000000000009,
+            0.0,
+            0.0
+          ],
+          "oag": {
+            "across": 1.5000000000000009,
+            "out_by": 0.0,
+            "up_by": 0.0
+          }
+        },
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "footing": {
+          "index": 1,
+          "section": "snail:coil/12"
+        },
+        "crossing_chord_reference": {
+          "chord": 5.65685424949238,
+          "halves": [
+            {
+              "toward": [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              "from": [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "direction": [
+                2.0,
+                1.7167244963020827,
+                -1.0260882046863025
+              ],
+              "office": "HALF FOR HERE",
+              "extent": 2.82842712474619
+            },
+            {
+              "toward": [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "from": [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ],
+              "direction": [
+                2.0,
+                1.7167244963020827,
+                -1.0260882046863022
+              ],
+              "office": "HALF FOR OVER ACROSS",
+              "extent": 2.82842712474619
+            }
+          ],
+          "unit_diagonal": 1.4142135623730951
+        }
+      }
+    }
+  },
+  "ray_at_two": {
+    "A": {
+      "origin": [
+        3,
+        1.63,
+        -3
+      ],
+      "near": {
+        "signed": 1.0,
+        "point": [
+          3.0,
+          1.63,
+          -1.0
+        ],
+        "parameter": 2.0,
+        "inside": false,
+        "uv": [
+          0.03529411764705886,
+          -2.5810810810810803
+        ]
+      },
+      "far": {
+        "signed": 1.0,
+        "point": [
+          3.0,
+          1.63,
+          -0.8799999999999999
+        ],
+        "parameter": 2.12,
+        "inside": false,
+        "uv": [
+          0.03529411764705886,
+          -2.5810810810810803
+        ]
+      },
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "two": {
+        "id": "two",
+        "name": "TWO Cross",
+        "signed": [
+          [
+            2,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            3.4,
+            -1
+          ],
+          [
+            2,
+            3.4,
+            -1
+          ]
+        ],
+        "width": 2.0,
+        "source": "CivicInstrument · cross/paths/0",
+        "chart": "A",
+        "height": 2.0,
+        "toward": {
+          "eye": [
+            2.76,
+            2.08,
+            -4.2
+          ],
+          "hit": {
+            "signed": 3.2,
+            "point": [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "focus": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "signed_eye": [
+            2.76,
+            2.08,
+            -4.2
+          ],
+          "signed_focus": [
+            3.0,
+            2.4,
+            -1.0
+          ]
+        },
+        "from": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "focus": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "signed_eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "signed_focus": [
+            3.0,
+            2.4,
+            -1.0
+          ]
+        },
+        "correspondence": [
+          {
+            "target": [
+              2.0,
+              1.4,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              1.0,
+              2.4,
+              -1.0
+            ]
+          },
+          {
+            "target": [
+              4.0,
+              1.4,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              5.0,
+              2.4,
+              -1.0
+            ]
+          },
+          {
+            "target": [
+              4.0,
+              3.4,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              5.0,
+              2.4,
+              -5.0
+            ]
+          },
+          {
+            "target": [
+              2.0,
+              3.4,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              1.0,
+              2.4,
+              -5.0
+            ]
+          }
+        ],
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "through": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              4.0,
+              3.4,
+              -1.0
+            ],
+            "parameter": 1.0,
+            "inside": false,
+            "uv": [
+              1.0,
+              1.0
+            ]
+          },
+          "focus": [
+            4,
+            3.4,
+            -1
+          ],
+          "signed_eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "signed_focus": [
+            4,
+            3.4,
+            -1
+          ]
+        },
+        "corners": [
+          [
+            2,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            3.4,
+            -1
+          ],
+          [
+            2,
+            3.4,
+            -1
+          ]
+        ],
+        "diagonal": 45.0,
+        "interior": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              3.9,
+              3.3,
+              -1.0
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.95,
+              0.95
+            ]
+          },
+          "focus": [
+            3.9,
+            3.3,
+            -1.0
+          ],
+          "signed_eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "signed_focus": [
+            3.9,
+            3.3,
+            -1.0
+          ]
+        }
+      },
+      "near_face": [
+        [
+          2.94,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          3.54,
+          -1
+        ],
+        [
+          4.64,
+          4.28,
+          -1
+        ],
+        [
+          2.94,
+          4.28,
+          -1
+        ]
+      ],
+      "far_face": [
+        [
+          2.94,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          3.54,
+          -0.88
+        ],
+        [
+          4.64,
+          4.28,
+          -0.88
+        ],
+        [
+          2.94,
+          4.28,
+          -0.88
+        ]
+      ],
+      "light": {
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "finite": {
+          "signed": 0.9080294011088863,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "parameter": 0.0,
+          "inside": true,
+          "uv": [
+            0.03529411764705886,
+            0.12162162162162139
+          ]
+        }
+      },
+      "architectural_two_ray": {
+        "signed": 1.0,
+        "inside": true,
+        "parameter": 2.0,
+        "point": [
+          3.0,
+          1.63,
+          -1.0
+        ],
+        "uv": [
+          0.5,
+          0.11499999999999999
+        ]
+      }
+    },
+    "B": {
+      "origin": [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      "near": {
+        "signed": 1.0,
+        "point": [
+          6.0,
+          4.02,
+          -1.23
+        ],
+        "parameter": 2.0,
+        "inside": false,
+        "uv": [
+          0.035294117647059114,
+          -2.5810810810810803
+        ]
+      },
+      "far": {
+        "signed": 1.0,
+        "point": [
+          6.0,
+          4.14,
+          -1.23
+        ],
+        "parameter": 2.12,
+        "inside": false,
+        "uv": [
+          0.035294117647059114,
+          -2.5810810810810803
+        ]
+      },
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "two": {
+        "id": "two",
+        "name": "TWO Cross",
+        "signed": [
+          [
+            5.0,
+            4.02,
+            -1.0
+          ],
+          [
+            7.0,
+            4.02,
+            -1.0
+          ],
+          [
+            7.0,
+            4.02,
+            -3.0
+          ],
+          [
+            5.0,
+            4.02,
+            -3.0
+          ]
+        ],
+        "width": 2.0,
+        "source": "CivicInstrument · cross/paths/0",
+        "chart": "B",
+        "height": 2.0,
+        "toward": {
+          "eye": [
+            2.76,
+            2.08,
+            -4.2
+          ],
+          "hit": {
+            "signed": 3.2,
+            "point": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "focus": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "signed_eye": [
+            5.76,
+            0.8199999999999994,
+            -1.6800000000000002
+          ],
+          "signed_focus": [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        },
+        "from": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "focus": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "signed_eye": [
+            6.24,
+            7.22,
+            -2.32
+          ],
+          "signed_focus": [
+            6.0,
+            4.02,
+            -2.0
+          ]
+        },
+        "correspondence": [
+          {
+            "target": [
+              5.0,
+              4.02,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              4.0,
+              4.02,
+              -2.0
+            ]
+          },
+          {
+            "target": [
+              7.0,
+              4.02,
+              -1.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              8.0,
+              4.02,
+              -2.0
+            ]
+          },
+          {
+            "target": [
+              7.0,
+              4.02,
+              -3.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              8.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          },
+          {
+            "target": [
+              5.0,
+              4.02,
+              -3.0
+            ],
+            "inverse": 0.0,
+            "here": [
+              4.0,
+              0.019999999999999574,
+              -2.0
+            ]
+          }
+        ],
+        "basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "through": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              7.0,
+              4.02,
+              -3.0
+            ],
+            "parameter": 1.0,
+            "inside": false,
+            "uv": [
+              1.0,
+              1.0
+            ]
+          },
+          "focus": [
+            4,
+            3.4,
+            -1
+          ],
+          "signed_eye": [
+            6.24,
+            7.22,
+            -2.32
+          ],
+          "signed_focus": [
+            7.0,
+            4.02,
+            -3.0
+          ]
+        },
+        "corners": [
+          [
+            2,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            1.4,
+            -1
+          ],
+          [
+            4,
+            3.4,
+            -1
+          ],
+          [
+            2,
+            3.4,
+            -1
+          ]
+        ],
+        "diagonal": 45.0,
+        "interior": {
+          "eye": [
+            3.24,
+            2.7199999999999998,
+            2.2
+          ],
+          "hit": {
+            "signed": -3.2,
+            "point": [
+              6.9,
+              4.02,
+              -2.9
+            ],
+            "parameter": 1.0,
+            "inside": true,
+            "uv": [
+              0.9500000000000002,
+              0.95
+            ]
+          },
+          "focus": [
+            3.9,
+            3.3,
+            -1.0
+          ],
+          "signed_eye": [
+            6.24,
+            7.22,
+            -2.32
+          ],
+          "signed_focus": [
+            6.9,
+            4.02,
+            -2.9
+          ]
+        }
+      },
+      "near_face": [
+        [
+          5.9399999999999995,
+          4.02,
+          -3.14
+        ],
+        [
+          7.64,
+          4.02,
+          -3.14
+        ],
+        [
+          7.64,
+          4.02,
+          -3.8800000000000003
+        ],
+        [
+          5.9399999999999995,
+          4.02,
+          -3.8800000000000003
+        ]
+      ],
+      "far_face": [
+        [
+          5.9399999999999995,
+          4.14,
+          -3.14
+        ],
+        [
+          7.64,
+          4.14,
+          -3.14
+        ],
+        [
+          7.64,
+          4.14,
+          -3.8800000000000003
+        ],
+        [
+          5.9399999999999995,
+          4.14,
+          -3.8800000000000003
+        ]
+      ],
+      "light": {
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "finite": {
+          "signed": 0.9080294011088865,
+          "point": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "parameter": 0.0,
+          "inside": true,
+          "uv": [
+            0.035294117647059114,
+            0.12162162162162139
+          ]
+        }
+      },
+      "architectural_two_ray": {
+        "signed": 1.0,
+        "inside": true,
+        "parameter": 2.0,
+        "point": [
+          6.0,
+          4.02,
+          -1.23
+        ],
+        "uv": [
+          0.5,
+          0.11499999999999999
+        ]
+      }
+    }
+  },
+  "connected_zero_detent_returns": {
+    "A": [
+      {
+        "chart": "A",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      },
+      {
+        "chart": "B",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      },
+      {
+        "chart": "A",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      }
+    ],
+    "B": [
+      {
+        "chart": "B",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      },
+      {
+        "chart": "A",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      },
+      {
+        "chart": "B",
+        "statusByDoor": [
+          "- status: ROOMING/01 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/02 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/03 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/04 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/05 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/06 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/07 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held.",
+          "- status: ROOMING/08 · retained Flat 4.000 × 4.000 EX-TENT · prepared edge chords [4.000, 4.123, 4.000, 4.123]. The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+        ],
+        "refusal": "- status: Purchasing is held. This Standing has no filed RE-STEP receipt.",
+        "preparation": "- status: Prepared RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.",
+        "returned": "- status: Returned to your own HERE. Receipt, budget and TURN remained in place.",
+        "bodyLocalScreen": [
+          0,
+          -2,
+          0.77
+        ]
+      }
+    ]
+  },
+  "isolated_guarded_receipt": {
+    "turn": 1,
+    "pocket": "rooming:pretend/01/pocketing/02",
+    "address": [
+      0,
+      0
+    ],
+    "preparedWhere": {
+      "basis": [
+        [
+          -0.20274205695560443,
+          0,
+          -0.9792321779544473
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.9792321779544473,
+          0,
+          -0.20274205695560443
+        ]
+      ],
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    },
+    "filedWhere": {
+      "basis": [
+        [
+          -0.20274205695560443,
+          0,
+          -0.9792321779544473
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.9792321779544473,
+          0,
+          -0.20274205695560443
+        ]
+      ],
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    },
+    "orderedCornersA_B": {
+      "A": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "B": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ]
+    },
+    "budgetPrepared": {
+      "phase": "held",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "receiver": [
+        0,
+        0
+      ],
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "issued": null,
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "prospective reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      }
+    },
+    "budgetFiled": {
+      "phase": "filed",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "receiver": [
+        0,
+        0
+      ],
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "issued": null,
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      }
+    },
+    "sameSourceReceipt": true,
+    "guardsRefused": [
+      "foreign source and Holding",
+      "moved paired preview",
+      "B-origin sweep",
+      "stale duplicate"
+    ],
+    "detentFeedback": "- status: PRETEND · synthetic receipt · CLICK · RE-STANDING COB · TURN 0 → 1 · rooming:pretend/01/pocketing/02",
+    "settledReturnAndReload": true,
+    "independentOwnerReturnedAtZero": true,
+    "authoredHeadAddress": 1,
+    "orderedMarks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "leftWriting": {
+      "A": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "B": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "inverseToA": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+    },
+    "earlineHeadComparison": {
+      "authoredPredecessor": null,
+      "frame": {
+        "basis": [
+          [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          [
+            -0.4693081143855965,
+            0.8597332918765335,
+            -0.2015156584758992
+          ],
+          [
+            -0.7470003595947414,
+            -0.2648377667565016,
+            0.6097962119140756
+          ]
+        ],
+        "origin": [
+          4.648628436558801,
+          0.6279710494103822,
+          -3.251941580864328
+        ]
+      },
+      "originating": "civic-registration.json#/registration/inscription/letters",
+      "projected": {
+        "direction": [
+          0.47089314768550505,
+          0.43671457971834265,
+          0.7665115911219273
+        ],
+        "point": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+    },
+    "nativeTail": {
+      "charts": {
+        "A": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "from": [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "direction": [
+            0.6385514145359776,
+            0.3357317510046105,
+            0.6924855827824001
+          ],
+          "from": [
+            8.039645899706738,
+            3.8229345874265683,
+            -1.7274600404068963
+          ],
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      },
+      "direction": [
+        0.6385514145359777,
+        -0.6924855827823999,
+        0.3357317510046103
+      ],
+      "from": [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "precedingBendDegrees": 15.969717576977446
+    },
+    "orderedLeadingTrailingCarrierToes": {
+      "B": [
+        [
+          6.0,
+          1.8262278508526681,
+          -2.4609255408575494
+        ],
+        [
+          6.091795970983256,
+          1.928127786940537,
+          -2.5037640643574317
+        ]
+      ],
+      "A": [
+        [
+          3.0,
+          2.8609255408575494,
+          -3.1937721491473314
+        ],
+        [
+          3.0917959709832554,
+          2.9037640643574316,
+          -3.0918722130594625
+        ]
+      ],
+      "projected": [
+        [
+          3.0,
+          2.8609255408575494,
+          -3.1937721491473314
+        ],
+        [
+          3.0917959709832554,
+          2.9037640643574316,
+          -3.0918722130594625
+        ]
+      ],
+      "inverse_error": 4.440892098500626e-16
+    },
+    "signedOrdinaryRoadComparisonDegrees": {
+      "A": 129.43144043187002,
+      "B": 129.43144043186996
+    },
+    "finiteContact": {
+      "contact": {
+        "inside": true,
+        "parameter": 1.0,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "signed": 0.40029172580530936,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "standing": "finite comparative contact"
+    },
+    "acquisitionResiduals": [
+      0.0,
+      4.440892098500626e-16
+    ],
+    "mountedReceipt": null
+  }
+}
