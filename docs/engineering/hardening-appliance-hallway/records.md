@@ -1007,3 +1007,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-135 Reciprocal PITTONING and OAG Return
 
 [Reciprocal PITTONING and OAG Return](bill-xxii-janusite-atlas/oag-return-cr135-xxv.md) · Two held Gauge comparisons, native posterior and sacral references and the first missing ordered Pocketing.
+
+## Bill Green XXVI · CR-135 Inaugural WEDGING and third Pocketing
+
+[Signed Return](bill-xxii-janusite-atlas/inaugural-wedging-cr135-xxvi.md) · Source-keyed third PRETEND receiver, finite succession refusal, posterior/sacral support and signed OAG curvature.
