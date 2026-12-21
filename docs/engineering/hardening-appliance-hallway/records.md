@@ -1466,3 +1466,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-161 Two Body Models, Gallery and ONE Handle
 
 - [Receiving Return](bill-xxii-janusite-atlas/gallery-handle-cr161-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr161-gallery-handle/entry.json). B-first reciprocal Gallery and full body-local source, ordered ONE Handle and finite “at 2” alternatives.
+
+- [Independent Closure TOWARD HERE](bill-xxii-janusite-atlas/gallery-handle-cr161-xxv.md#independent-closure-toward-here) · [B-first Gallery](bill-xxii-janusite-atlas/gallery-handle-cr161-xxv.svg) · [Signed evidence](bill-xxii-janusite-atlas/gallery-handle-cr161-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr161-gallery-handle/return.json). Eight unequal bearings, reversible opposed comparator, six-EX-TENT Handle and exact P, native continuation gap and adverse finite Eye/Table cuts. Mounted Closure held.

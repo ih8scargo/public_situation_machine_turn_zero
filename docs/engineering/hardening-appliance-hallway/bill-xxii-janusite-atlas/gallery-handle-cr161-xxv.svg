@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 1060 646" aria-labelledby="title desc">
+<title id="title">CR-161 surveyed Gallery Door plan from B and A</title>
+<desc id="desc">Two signed views of the same surveyed floor and eight unequal bearings from the Eye. Marks distinguish the prepared Table and the Handle projected end-on. Neither view assumes a mounted second body.</desc>
+<rect width="1060" height="646" rx="15" fill="#0e2028"/>
+<style>text{font:16px system-ui,sans-serif;fill:#e8f2f5}.sub{fill:#b4cbd2;font-size:13px}.door{font-weight:700;font-size:15px;paint-order:stroke;stroke:#0e2028;stroke-width:5px}.anno{fill:#f4cc83;font-size:13px;paint-order:stroke;stroke:#0e2028;stroke-width:4px}</style>
+<text x="36" y="42" style="font-weight:700;font-size:25px">CR-161 · Eight surveyed Gallery Doors</text>
+<text x="36" y="69" class="sub">B-first signed plan · common 35 px / EX-TENT · prepared references</text>
+<rect x="29" y="94" width="487" height="463" rx="12" fill="#142d36" stroke="#35515a"/>
+<text x="47.00" y="123.00" class="door" text-anchor="start">B FROM HERE  ·  X / Y</text>
+<polygon points="368.11,196.99 256.72,159.87 129.73,230.42 94.71,405.50 253.15,518.67 382.13,463.39 438.31,375.11 428.87,271.26 368.11,196.99" fill="#183741" stroke="#6f9fa5" stroke-width="2"/>
+<line x1="273.00" y1="335.00" x2="397.61" y2="233.05" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="388.30" y1="221.67" x2="406.92" y2="244.43" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="313.63" cy="301.76" r="2.8" fill="#abcdd0"/>
+<circle cx="354.27" cy="268.51" r="3.5" fill="#5ddac3"/>
+<text x="409.61" y="224.05" class="door" text-anchor="start">01</text>
+<line x1="273.00" y1="335.00" x2="323.91" y2="182.26" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="309.97" y1="177.61" x2="337.86" y2="186.91" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="289.60" cy="285.19" r="2.8" fill="#abcdd0"/>
+<circle cx="306.20" cy="235.39" r="3.5" fill="#5ddac3"/>
+<text x="335.91" y="173.26" class="door" text-anchor="start">02</text>
+<line x1="273.00" y1="335.00" x2="194.81" y2="194.26" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="181.96" y1="201.40" x2="207.66" y2="187.12" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="247.50" cy="289.11" r="2.8" fill="#abcdd0"/>
+<circle cx="222.01" cy="243.21" r="3.5" fill="#5ddac3"/>
+<text x="182.81" y="185.26" class="door" text-anchor="end">03</text>
+<line x1="273.00" y1="335.00" x2="115.13" y2="303.43" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="112.24" y1="317.84" x2="118.01" y2="289.01" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="221.52" cy="324.70" r="2.8" fill="#abcdd0"/>
+<circle cx="170.04" cy="314.41" r="3.5" fill="#5ddac3"/>
+<text x="103.13" y="294.43" class="door" text-anchor="end">04</text>
+<line x1="273.00" y1="335.00" x2="179.42" y2="466.01" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="191.38" y1="474.56" x2="167.46" y2="457.47" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="242.48" cy="377.72" r="2.8" fill="#abcdd0"/>
+<circle cx="211.97" cy="420.44" r="3.5" fill="#5ddac3"/>
+<text x="167.42" y="482.01" class="door" text-anchor="end">05</text>
+<line x1="273.00" y1="335.00" x2="336.42" y2="482.98" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="349.93" y1="477.19" x2="322.91" y2="488.77" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="293.68" cy="383.26" r="2.8" fill="#abcdd0"/>
+<circle cx="314.36" cy="431.51" r="3.5" fill="#5ddac3"/>
+<text x="348.42" y="498.98" class="door" text-anchor="start">06</text>
+<line x1="273.00" y1="335.00" x2="408.83" y2="421.44" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="416.72" y1="409.04" x2="400.94" y2="433.84" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="317.29" cy="363.19" r="2.8" fill="#abcdd0"/>
+<circle cx="361.58" cy="391.37" r="3.5" fill="#5ddac3"/>
+<text x="420.83" y="437.44" class="door" text-anchor="start">07</text>
+<line x1="273.00" y1="335.00" x2="433.34" y2="320.42" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="432.01" y1="305.78" x2="434.67" y2="335.06" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="325.28" cy="330.25" r="2.8" fill="#abcdd0"/>
+<circle cx="377.57" cy="325.49" r="3.5" fill="#5ddac3"/>
+<text x="445.34" y="311.42" class="door" text-anchor="start">08</text>
+<circle cx="299.28" cy="230.62" r="52.50" fill="#b48748" fill-opacity=".13" stroke="#e2ac5d"/>
+<circle cx="299.28" cy="230.62" r="4" fill="#efc475"/>
+<text x="309.28" y="249.62" class="anno" text-anchor="start">Table</text>
+<circle cx="273.00" cy="335.00" r="6" fill="#f4cc83"/>
+<circle cx="273.00" cy="335.00" r="3" fill="#142d36"/>
+<text x="285.00" y="356.00" class="anno" text-anchor="start">Handle / HERE</text>
+<circle cx="53.00" cy="530.00" r="3" fill="#a5ddd2"/>
+<line x1="53.00" y1="530.00" x2="91.00" y2="530.00" stroke="#a5ddd2" stroke-width="1" />
+<line x1="53.00" y1="530.00" x2="53.00" y2="492.00" stroke="#a5ddd2" stroke-width="1" />
+<text x="95.00" y="534.00" class="sub" text-anchor="start">+X</text>
+<text x="46.00" y="487.00" class="sub" text-anchor="start">+Y</text>
+<rect x="543" y="94" width="487" height="463" rx="12" fill="#142d36" stroke="#35515a"/>
+<text x="561.00" y="123.00" class="door" text-anchor="start">A FROM HERE  ·  X / Z</text>
+<polygon points="882.11,196.99 770.72,159.87 643.73,230.42 608.71,405.50 767.15,518.67 896.13,463.39 952.31,375.11 942.87,271.26 882.11,196.99" fill="#183741" stroke="#6f9fa5" stroke-width="2"/>
+<line x1="787.00" y1="335.00" x2="911.61" y2="233.05" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="902.30" y1="221.67" x2="920.92" y2="244.43" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="827.63" cy="301.76" r="2.8" fill="#abcdd0"/>
+<circle cx="868.27" cy="268.51" r="3.5" fill="#5ddac3"/>
+<text x="923.61" y="224.05" class="door" text-anchor="start">01</text>
+<line x1="787.00" y1="335.00" x2="837.91" y2="182.26" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="823.97" y1="177.61" x2="851.86" y2="186.91" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="803.60" cy="285.19" r="2.8" fill="#abcdd0"/>
+<circle cx="820.20" cy="235.39" r="3.5" fill="#5ddac3"/>
+<text x="849.91" y="173.26" class="door" text-anchor="start">02</text>
+<line x1="787.00" y1="335.00" x2="708.81" y2="194.26" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="695.96" y1="201.40" x2="721.66" y2="187.12" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="761.50" cy="289.11" r="2.8" fill="#abcdd0"/>
+<circle cx="736.01" cy="243.21" r="3.5" fill="#5ddac3"/>
+<text x="696.81" y="185.26" class="door" text-anchor="end">03</text>
+<line x1="787.00" y1="335.00" x2="629.13" y2="303.43" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="626.24" y1="317.84" x2="632.01" y2="289.01" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="735.52" cy="324.70" r="2.8" fill="#abcdd0"/>
+<circle cx="684.04" cy="314.41" r="3.5" fill="#5ddac3"/>
+<text x="617.13" y="294.43" class="door" text-anchor="end">04</text>
+<line x1="787.00" y1="335.00" x2="693.42" y2="466.01" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="705.38" y1="474.56" x2="681.46" y2="457.47" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="756.48" cy="377.72" r="2.8" fill="#abcdd0"/>
+<circle cx="725.97" cy="420.44" r="3.5" fill="#5ddac3"/>
+<text x="681.42" y="482.01" class="door" text-anchor="end">05</text>
+<line x1="787.00" y1="335.00" x2="850.42" y2="482.98" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="863.93" y1="477.19" x2="836.91" y2="488.77" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="807.68" cy="383.26" r="2.8" fill="#abcdd0"/>
+<circle cx="828.36" cy="431.51" r="3.5" fill="#5ddac3"/>
+<text x="862.42" y="498.98" class="door" text-anchor="start">06</text>
+<line x1="787.00" y1="335.00" x2="922.83" y2="421.44" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="930.72" y1="409.04" x2="914.94" y2="433.84" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="831.29" cy="363.19" r="2.8" fill="#abcdd0"/>
+<circle cx="875.58" cy="391.37" r="3.5" fill="#5ddac3"/>
+<text x="934.83" y="437.44" class="door" text-anchor="start">07</text>
+<line x1="787.00" y1="335.00" x2="947.34" y2="320.42" stroke="#84bbb4" stroke-width="1" stroke-dasharray="4 5" opacity=".68"/>
+<line x1="946.01" y1="305.78" x2="948.67" y2="335.06" stroke="#a5ddd2" stroke-width="4" />
+<circle cx="839.28" cy="330.25" r="2.8" fill="#abcdd0"/>
+<circle cx="891.57" cy="325.49" r="3.5" fill="#5ddac3"/>
+<text x="959.34" y="311.42" class="door" text-anchor="start">08</text>
+<circle cx="813.28" cy="230.62" r="52.50" fill="#b48748" fill-opacity=".13" stroke="#e2ac5d"/>
+<circle cx="813.28" cy="230.62" r="4" fill="#efc475"/>
+<text x="823.28" y="249.62" class="anno" text-anchor="start">Table</text>
+<circle cx="787.00" cy="335.00" r="6" fill="#f4cc83"/>
+<circle cx="787.00" cy="335.00" r="3" fill="#142d36"/>
+<text x="799.00" y="356.00" class="anno" text-anchor="start">Handle / HERE</text>
+<circle cx="567.00" cy="530.00" r="3" fill="#a5ddd2"/>
+<line x1="567.00" y1="530.00" x2="605.00" y2="530.00" stroke="#a5ddd2" stroke-width="1" />
+<line x1="567.00" y1="530.00" x2="567.00" y2="492.00" stroke="#a5ddd2" stroke-width="1" />
+<text x="609.00" y="534.00" class="sub" text-anchor="start">+X</text>
+<text x="560.00" y="487.00" class="sub" text-anchor="start">+Z</text>
+<text x="37.00" y="591.00" class="sub" text-anchor="start">Small mark 1.50 · larger mark 3.00 · finite surveyed face 4.60 from seated Eye</text>
+<text x="37.00" y="615.00" class="sub" text-anchor="start">Table at its prepared /01 position. Handle is end-on in plan. Each view shares the same survey.</text>
+</svg>
