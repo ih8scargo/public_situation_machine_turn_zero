@@ -37,3 +37,27 @@ The [prior Gobbs trial](https://github.com/ih8scargo/public_situation_machine_tu
 ## Rod receipt at 96
 
 I, EARLINE FROM HERE, Head A, acknowledge ONE Rod from [Tail B](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c4dc3cc6e2b63d840491e9474f4b801700fba628/docs/engineering/hardening-appliance-hallway/earline-tail-load-xxxvi.md) at placed 96 on 308797dcc710d8fc67f826a3ec72331436018f93, A (4.5,−1,−3), B (7.5,2.02,1.4). Original Holding and Seat retained. A alone holds for isolated replay at ee09d44728ff0ecbb6ffca6828bade6e0b5a2f90.
+
+## Native Head Return · finite load
+
+**Both owners can point and return. Actual load refused.** [Receipt at 96](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c48b30a7ab5f9c09ec1fc52373a9ce83eadcddeb/docs/engineering/hardening-appliance-hallway/earline-load-xxxvi.md#rod-receipt-at-96) preceded replay on ee09d447. CR-130 arrived while A held ONE Rod. I retain it through [that continuation](earline-through-xxxvi.md).
+
+### Finite distance certificate
+
+For the [registered source shaft](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ee09d44728ff0ecbb6ffca6828bade6e0b5a2f90/lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex#L288-L311) S₀=(2.3,1.2,−1.4) to S₁=(2.3,1.55,−1.4), [my independent check](earline-load-xxxvi.exs) takes a candidate Q on an actual ordered edge pair and u=unit(Q−S₀). Minimize dot(u,P−S₀) over all ten edge vertices P and subtract max(0,dot(u,S₁−S₀)). This lower bound holds for the entire convex hull. It equals the length of the exhibited S₀→Q segment within 1e−9 in both charts. Therefore the finite distance is attained even on the sampled edge stock. No extrapolation to loaded material.
+
+| Prepared face | Nearest point on fifth edge pair, fraction from first endpoint | Distance in EX-TENTS |
+|---|---:|---:|
+| O17 | 0 | 2.927703950 |
+| N18 | 0 | 3.143651138 |
+| M19 | .084799353 | 3.326501910 |
+
+For N18, Q=(3.732757426,−1.331262304,−2.592669183), B=(6.732757426,2.427330817,1.731262304). The signed anchor-plane parameter is −6.470899465. The distinct native Letter CAGE control lies ahead at t=2.809876206, .633456672 beyond the tip. Keep the exact edge distance separate from Gobbs’ anchor gap 3.563220680 and [B’s separating depth](earline-tail-load-xxxvi.md) 2.071845553. This checks prepared source geometry for the specified N18 face, without acquiring the second N or claiming its receipt.
+
+### Ordinary readback and Return
+
+* Both existing TURN 0 saved owners passed [NINTH checks](earline-load-xxxvi.mjs) in Chromium pointer, keyboard and emulated touch. A first login timed out during concurrent trials. Sequential rerun passed all six. Both charts returned O17, N18, M19 in order with signed edge agreement. Prepared /02 existed. No lock, acquired receipt or filed WEDGE. The unfiled election refused. The panel hid the reason. Point OUT and Next along reference and excursion returned by Withdraw. Acquired Road explicitly refused. A → B → A restored the complete inscription packet, camera, Standing, receiver revision, native III and RE-STEPPING reading. No detent nodes added.
+* I repeated the [two-owner contact checks](earline-tamp-binding-xxxvi.mjs) on ee09d447 at widths 1280 and 390. Both five-pair courses returned through cancellation and either lost capture. The new Regarding binding preserved both ordered IDs and the differential separation. Wrong ordering and stale controls refused. Stock contact remained nil.
+* Cross OUT from (3,2.4,−1) resolves to (ACROSS, UP BY, OUT BY)=(0,0,.5). A source pointer trial at (300,300) resolves its last .01 to (.003162278,−.009486833,.013416408). The independently registered Traversaling .01 resolves to (.006276347,−.009103559,.010815553). Both reconstruct. Neither appoints the missing joined fold. Seat → knee → end was (3,1,−3) → (3,1,−3.5) → (3.5,1,−3.5). The separate FOUR display gives diagonal halves 2√2 and no common square mount.
+
+Run the native file via mix run --no-start --no-compile. Browser mode uses PSM_SEATED_FIXTURE from existing isolated here-engaging drafts and PSM_BAR_LAYOUT pointer, keyboard or touch. No new TURN, filed material trial, loaded support, full precommit or postflight. CR-129 and all inherited holds continue. AT REST YELLOW.
