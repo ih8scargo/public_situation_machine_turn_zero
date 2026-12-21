@@ -287,6 +287,19 @@ export class RecursiveRegarding {
   atlasRead() {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
+    if (this.focus==="planes") {
+      const rows = a.planes.charts[this.side]
+      const plane = rows[this.stage]
+      const fmt = p => "["+p.map(n=>n.toFixed(6)).join(", ")+"]"
+      const cut = ({hit}) => !hit ? "no rectangular cut" :
+        `t ${hit.parameter.toFixed(6)} · UV ${fmt(hit.uv)} · ${hit.inside && hit.parameter >= 0 ? "forward finite face" : "MISS"}`
+      const frame = plane.frame
+      const note = frame ?
+        `n = ${fmt(frame.equation.normal)} · n·x = ${frame.equation.constant.toFixed(6)} · finite bounds ${fmt(frame.widths)}. Eye ${cut(plane.rays.eye)}. Light ${cut(plane.rays.light)}. Mounted coupling held.` :
+        "The source has no elected finite face in this occurrence. The mounted receiver and its same-source transform remain held."
+      return {title:plane.label,note,bindings:[{id:plane.label,source:plane.source,point:frame?.origin ?? a.center}],
+        count:rows.length,index:this.stage,focus:this.focus,aspect:this.aspect,chart:this.side,plane}
+    }
     const d = a.bearings[this.door], face = a.cards[this.card][this.side]
     const interval=face.interval
     const through=interval?.spans.length && interval.spans.every(s=>s.stock)
@@ -436,6 +449,21 @@ export class RecursiveRegarding {
     const r=a.seating
     const sw=a.sweep
     const seal=a.seal
+    if (this.focus==="planes") {
+      const rows = a.planes.charts.A
+      const current = rows[this.stage]
+      const next = rows[this.stage+1]
+      if (current.frame) panel(current.frame.corners)
+      if (next?.frame) line(next.frame.corners,color.outer,{closed:true,dashed:true})
+      line(a.planes.bar,color.four)
+      mark(a.planes.eighth_reference,color.six)
+      for (const [name,ray] of Object.entries(current.rays)) {
+        const ink = name==="eye"?color.active:color.blocked
+        const end = ray.hit?.parameter>0 ? ray.hit.point : vector(ray.origin).add(vector(ray.direction)).toArray()
+        line([ray.origin,end],ink,comparison)
+        if (ray.hit?.inside && ray.hit.parameter>=0) mark(end,ink)
+      }
+    }
     if (this.focus==="pairs") {
       const {eye,bounds,rows}=a.pairs
       const selected=rows[this.stage]

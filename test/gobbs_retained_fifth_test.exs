@@ -90,6 +90,24 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert acquired.signed_corners == prepared.prepared.signed_corners
   end
 
+  test "the adjoining registered planes preserve their signed faces and separate rays", s do
+    alias PublicSituationMachineTurnZero.Architecture.{AtRestPlanes, NinthPerch}
+    planes = AtRestPlanes.read(s.draft, NinthPerch.read())
+
+    for {a, b} <- Enum.zip(planes.charts["A"], planes.charts["B"]), a.frame do
+      assert b.frame.corners == Enum.map(a.frame.corners, &CardRelationings.point(&1, "B"))
+      assert b.frame.inverse_residual < 1.0e-12
+      refute a.rays.eye.origin == a.rays.light.origin
+
+      for ray <- Map.values(a.rays), ray.hit && ray.reverse do
+        assert_in_delta ray.hit.parameter, -ray.reverse.parameter, 1.0e-10
+      end
+    end
+
+    assert hd(planes.charts["A"]).next.forward.translation != [0, 0, 0]
+    assert List.last(planes.charts["A"]).frame == nil
+  end
+
   test "NINTH reads invariant Table marks and the exact inverse alongside the authored File", s do
     assert {:ok, read} =
              AtRestTableGauge.table_reference(s.draft, "table-center", "table-support-1")
