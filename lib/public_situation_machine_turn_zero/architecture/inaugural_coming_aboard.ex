@@ -25,6 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   @working_room "rooming:pretend/01"
   @footing_extent 2
   @reference_tolerance 1.0e-9
+  @missing_successor "Further ordinary Pocketing needs an appointed finite receiver in this ROOMING linked to the confirmed predecessor."
 
   def prepared, do: @prepared
 
@@ -285,7 +286,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
        })}
     else
       _ ->
-        {:error, "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver."}
+        case successor_boundary(cards) do
+          %{door: ^door, why: why} ->
+            {:error, why}
+
+          _ ->
+            {:error,
+             "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver."}
+        end
     end
   end
 
@@ -311,6 +319,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   end
 
   def confirm_successor(_, _), do: {:error, "No succeeding Pocketing has been locked."}
+
+  @doc "Identify the recorded predecessor at the current limit of ordinary locative succession."
+  def successor_boundary(cards) do
+    holding = get_in(cards, ["inaugural_coming_aboard", "holding"])
+
+    with {:ok, receipt, occasion} <- registered_successor(cards, holding) do
+      %{
+        door: receipt["door"],
+        source: receipt["source"],
+        address: receipt["address"],
+        occasion: occasion,
+        why: @missing_successor
+      }
+    else
+      _ -> nil
+    end
+  end
 
   @doc "Read the recorded FROM WITHIN movement through the elected terminal YT and surveyed ROOMING."
   def terminal_succession(cards, holding, road, line) do

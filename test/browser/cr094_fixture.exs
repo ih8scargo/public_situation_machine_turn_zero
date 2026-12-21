@@ -9,9 +9,9 @@ alias PublicSituationMachineTurnZero.Architecture.InauguralComingAboard
 teacher = Fixture.profile()
 pupil = Fixture.profile()
 
-for {token, text} <- [
-      {teacher.token, "A repeated A · same signed File"},
-      {pupil.token, "B distinct File B"}
+for {token, text, address} <- [
+      {teacher.token, "A repeated A · same signed File", [0, 0]},
+      {pupil.token, "B distinct File B", [0.0, 0.0]}
     ] do
   %{cards: cards} = Grounding.diorama_standing(token)
   binding = InauguralComingAboard.successor_candidate(cards)
@@ -19,7 +19,7 @@ for {token, text} <- [
   {:ok, prospect} =
     InauguralComingAboard.successor_prospect(
       cards,
-      Map.merge(binding, %{"address" => [0, 0], "placement" => "from-within"})
+      Map.merge(binding, %{"address" => address, "placement" => "from-within"})
     )
 
   {:ok, _} =

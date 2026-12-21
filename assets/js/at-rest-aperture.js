@@ -3886,10 +3886,15 @@ class Aperture {
     if (action === "touch") this.inauguralTouch = true
     if (action === "pocket") params.address = [0, 0]
     if (action === "successor" && this.native.successor) {
+      const address = ["successor-u", "successor-v"].map(id => this.element(id).valueAsNumber)
+      if (!address.every(Number.isFinite)) {
+        this.element("native-status").textContent = "Enter the two signed coordinates for the next Pocketing."
+        return
+      }
       const view = this.model.view
       const {door, source} = this.native.successor
       this.successorView = {...view, center: view.center.clone()}
-      Object.assign(params, {door, source, placement: "from-within", address: [0, 0]})
+      Object.assign(params, {door, source, placement: "from-within", address})
     }
     if (action === "confirm") Object.assign(params, {
       token: this.native.token, face: this.reciprocalNinth ? "B" : "A"
@@ -4001,6 +4006,7 @@ class Aperture {
     if (regarding) {
       for (const office of Object.keys(visible)) visible[office] = false
     }
+    this.element("successor-address").hidden = !visible.successor
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)
     this.element("native-doors").hidden = !within || Boolean(regarding)
@@ -4034,10 +4040,14 @@ class Aperture {
       confirmed: `ROOMING 1 · Pocketing 1 confirmed · signed occasion ${native.receipt?.sequence}.`,
       return: "Return to the signed Groundward Standing."
     }
-    const succession = native.successor_receipt
-      ? "ROOMING 1 · Pocketing 2 confirmed FROM WITHIN · signed occasion " + native.successor_receipt.occasion + "."
+    const filed = native.successor_receipt
+    const succession = filed
+      ? `ROOMING ${Number(filed.door.split("/")[1])} · Pocketing ${Number(filed.source.split("/").at(-1))} confirmed FROM WITHIN · ` +
+        `${filed.door} · ${filed.source} ${formatValue(filed.address)} · signed occasion ${filed.occasion}. ` +
+        (native.successor_boundary?.why ?? "")
       : native.successor_pending
-        ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.")
+        ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.") +
+          ` ${native.prospect.source} ${formatValue(native.prospect.address)}.`
         : null
     if (regarding) {
       const {room, gallery} = regarding.reading

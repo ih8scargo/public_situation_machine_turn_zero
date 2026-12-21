@@ -46,7 +46,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       receipt: receipts.first,
       successor: successor,
       successor_pending: successor_pending,
-      successor_receipt: receipts.successor
+      successor_receipt: receipts.successor,
+      successor_boundary: receipts.successor && InauguralComingAboard.successor_boundary(cards)
     }
   end
 

@@ -118,6 +118,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     assert later.successor_receipt["predecessor"] == candidate["predecessor"]
     assert later.successor_receipt["materialReceipt"] == nil
     refute later.successor
+    assert earlier.successor_boundary == nil
+    assert later.successor_boundary.source == candidate["source"]
+    assert later.successor_boundary.occasion == later.successor_receipt["occasion"]
+    assert later.successor_boundary.address === lock["address"]
+
+    assert {:error, why} =
+             InauguralComingAboard.successor_prospect(next, %{
+               "door" => candidate["door"],
+               "source" => "rooming:pretend/01/pocketing/03",
+               "address" => [0, 0],
+               "placement" => "from-within"
+             })
+
+    assert why == later.successor_boundary.why
     assert {:error, _} = CardMotor.command(next, :ft, "inaugural_successor", request)
   end
 

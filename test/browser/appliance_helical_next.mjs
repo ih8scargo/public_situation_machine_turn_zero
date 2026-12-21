@@ -137,7 +137,10 @@ try {
     const boundary = await hook("pose")
     const candidate = first.native_iii.successor
     assert.ok(candidate.source.endsWith("/02"))
-    const request = {...candidate, action:"successor", placement:"from-within", address:[0,0]}
+    const address = touch ? [0.25,-0.25] : [0,0]
+    await $("successor-u").fill(String(address[0]))
+    await $("successor-v").fill(String(address[1]))
+    const request = {...candidate, action:"successor", placement:"from-within", address}
     const bad = await hook("event", {...request, address:[8,8]})
     assert.match(bad.refusal, /finite/)
     await action("successor").press("Enter")
@@ -148,6 +151,7 @@ try {
     assert.deepEqual((await hook("receiver")).native_iii.receipt, first.native_iii.receipt)
     await press(action("successor"))
     await status("exact first Pocketing")
+    assert.deepEqual((await hook("receiver")).native_iii.prospect.address,address)
     await action("lock").press("Enter")
     await status("Pocketing 2 · Cross locked")
     const locked = await hook("receiver")
@@ -158,10 +162,17 @@ try {
     const final = await hook("receiver")
     const receipt = final.native_iii.successor_receipt
     assert.equal(receipt.source, candidate.source)
+    assert.deepEqual(receipt.address,address)
     assert.deepEqual(receipt.predecessor, candidate.predecessor)
     assert.equal(receipt.materialReceipt, null)
     assert.deepEqual(final.native_iii.receipt, first.native_iii.receipt)
     assert.equal(final.standing.turn, first.standing.turn)
+    assert.equal(await $("detent").textContent(), "")
+    assert.equal(await $("successor-address").isVisible(), false)
+    assert.match(await $("native-status").textContent(), /appointed finite receiver/)
+    const third = await hook("event", {...request, source:request.source.replace(/02$/, "03")})
+    assert.match(third.refusal, /appointed finite receiver.*confirmed predecessor/)
+    assert.deepEqual((await hook("receiver")).native_iii.successor_receipt, receipt)
     const duplicate = await hook("event", {action:"confirm", token:locked.native_iii.token, face:"A"})
     assert.ok(duplicate.refusal)
     await page.evaluate(() => window.liveSocket.disconnect())

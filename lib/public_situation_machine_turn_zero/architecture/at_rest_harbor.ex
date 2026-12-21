@@ -508,7 +508,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
 
     %{
       why:
-        "A same-occurrence supported Collar entry and a mounted FIVE-to-receiver coupling are required for an occupied pull.",
+        "The R62 Wall/PITON departure and a finite FIVE section signed to the retained Tail are required for an occupied pull. P1 needs the same carrier's bodily origin and thickness. P5 needs its supported Valve exit, ordered Collar entry and Horn continuation.",
       actual_pull: nil,
       neutral_reference: Map.take(claim.neutral["pocket"], ~w(source sourceTurn sourceAddress)),
       elected_reference:
