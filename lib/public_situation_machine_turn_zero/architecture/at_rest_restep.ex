@@ -18,7 +18,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     SeventhStaging,
     TerminalBearinging,
     TwoZeroLocalities,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
@@ -343,8 +344,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   defp two_froms(cards, holding, %{"holding" => holding} = frame, plan, road) do
-    with %{"seat" => seat, "seatOccasion" => occasion, "zeroToOne" => [ground | _]} <-
+    with %{"seat" => seat, "seatOccasion" => occasion, "zeroToOne" => rail} <-
            FirstXtLineage.issuing_origin(cards, holding),
+         %{"seat" => ^seat, "groundward" => ground} <- TraversalingPurchase.medium(),
+         true <- ground in rail,
          %{"center" => receiver} <- road["receivingFrame"] do
       %{
         frame: frame["identity"],
@@ -358,8 +361,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
           Map.new(["A", "B"], fn chart ->
             {chart,
              %{
-               seat: Map.put(directed_read(seat, receiver, chart), :occasion, occasion),
-               ground: directed_read(ground, receiver, chart)
+               seat:
+                 Map.merge(directed_read(seat, receiver, chart), %{
+                   source: "FirstXtLineage.issuing_origin/2 · Traversaling Seat",
+                   occasion: occasion
+                 }),
+               ground:
+                 Map.put(
+                   directed_read(ground, receiver, chart),
+                   :source,
+                   "TraversalingPurchase.medium/0 · Groundward ZERO"
+                 )
              }}
           end)
       }

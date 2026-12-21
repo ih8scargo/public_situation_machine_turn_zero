@@ -287,7 +287,7 @@ export class AtRestRoomingFashion {
       const signed = froms.charts[chart]
       const describe = (label, course) => [label,
         `${point(course.from)} → ${point(course.toward)} · ACROSS / UP BY / OUT BY ${point(course.components)} · ` +
-        `Return ${point(course.return_components)} · physical length ${extent(course.length)}`]
+        `Return ${point(course.return_components)} · physical length ${extent(course.length)} · ${course.source}`]
       rows.unshift(["ROOMING Opening Slice", `${froms.rooming} · ${froms.opening_slice} · ${froms.pocket} · ${point(froms.address)}`],
         describe("FROM OUT OF Traversaling Seat", signed.seat), describe("FROM OUT OF Ground FROM HERE", signed.ground))
     }

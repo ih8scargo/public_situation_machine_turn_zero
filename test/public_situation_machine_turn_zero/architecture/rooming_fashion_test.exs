@@ -58,7 +58,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
 
     a = reading.two_froms.charts["A"]
     b = reading.two_froms.charts["B"]
-    refute a.seat.from == a.ground.from
+    assert a.seat.from == [3, 1, -3]
+    assert a.ground.from == [3, 0, -3]
+    assert a.seat.occasion == 1
+    assert a.ground.source == "TraversalingPurchase.medium/0 · Groundward ZERO"
     assert a.seat.toward == a.ground.toward
 
     for departure <- [:seat, :ground] do
