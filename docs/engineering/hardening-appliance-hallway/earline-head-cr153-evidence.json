@@ -1,0 +1,6302 @@
+{
+  "executable": "9b7170b6cc41c8ed5ad9fc806d3352399142d725",
+  "seal": "793100bcba26f962598dd8b1a8278322201918d9",
+  "chartMap": {
+    "point": "(x+3,z+5.02,.4\u2212y)",
+    "vector": "(x,z,\u2212y)",
+    "determinant": 1
+  },
+  "computerSources": {
+    "realPretend": {
+      "id": "rp-computer",
+      "address": "eighteenth:configuration/here/9",
+      "A": [
+        3.0,
+        0.46199999999999986,
+        -3.051999999999999
+      ],
+      "B": [
+        6.0,
+        1.9680000000000004,
+        -0.06199999999999983
+      ],
+      "offsetFromGroundedHereA": [
+        0.0,
+        0.46199999999999986,
+        -0.05199999999999916
+      ],
+      "offsetFromGroundedHereB": [
+        0.0,
+        -0.05199999999999916,
+        -0.46199999999999986
+      ],
+      "reciprocalA": [
+        -0.0,
+        -0.46199999999999986,
+        0.05199999999999916
+      ],
+      "reciprocalB": [
+        0.0,
+        0.05199999999999916,
+        0.46199999999999986
+      ],
+      "sourceBoundsA": [
+        [
+          2.6,
+          3.4
+        ],
+        [
+          0.12,
+          0.85
+        ],
+        [
+          -3.4,
+          -2.6
+        ]
+      ],
+      "bearingA": [
+        0,
+        0,
+        1
+      ],
+      "bearingB": [
+        0,
+        1,
+        0
+      ],
+      "physicalMount": null,
+      "authorizedDoorFace": null
+    },
+    "pretendPretend": {
+      "id": "pp-computer",
+      "address": "eighteenth:configuration/here/9",
+      "A": [
+        6.0,
+        1.5,
+        -2.0
+      ],
+      "B": [
+        9.0,
+        3.0199999999999996,
+        -1.1
+      ],
+      "offsetFromGroundedHereA": [
+        3.0,
+        1.5,
+        1.0
+      ],
+      "offsetFromGroundedHereB": [
+        3.0,
+        1.0,
+        -1.5
+      ],
+      "reciprocalA": [
+        -3.0,
+        -1.5,
+        -1.0
+      ],
+      "reciprocalB": [
+        -3.0,
+        -1.0,
+        1.5
+      ],
+      "sourceBoundsA": [
+        [
+          4.5,
+          7.5
+        ],
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -3.5,
+          -0.5
+        ]
+      ],
+      "bearingA": [
+        0,
+        0,
+        1
+      ],
+      "bearingB": [
+        0,
+        1,
+        0
+      ],
+      "physicalMount": null,
+      "authorizedDoorFace": null
+    }
+  },
+  "folder": {
+    "worldPoint": null,
+    "groundedHere": {
+      "id": "grounded-HERE",
+      "origin": [
+        3,
+        0,
+        -3
+      ],
+      "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+      "candidates": [
+        {
+          "local": [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          "inverse": [
+            1.0,
+            0.0,
+            -1.0
+          ],
+          "receiver": null,
+          "point": [
+            1,
+            0,
+            -1
+          ],
+          "resolutioning": null,
+          "center_comparison": null,
+          "residual": 0.0,
+          "boundary_index": 1
+        },
+        {
+          "local": [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          "inverse": [
+            5.0,
+            0.0,
+            -1.0
+          ],
+          "receiver": null,
+          "point": [
+            5,
+            0,
+            -1
+          ],
+          "resolutioning": null,
+          "center_comparison": null,
+          "residual": 0.0,
+          "boundary_index": 2
+        },
+        {
+          "local": [
+            2.0,
+            2.0,
+            0.0
+          ],
+          "inverse": [
+            5.0,
+            0.0,
+            -5.0
+          ],
+          "receiver": null,
+          "point": [
+            5,
+            0,
+            -5
+          ],
+          "resolutioning": null,
+          "center_comparison": null,
+          "residual": 0.0,
+          "boundary_index": 3
+        },
+        {
+          "local": [
+            -2.0,
+            2.0,
+            0.0
+          ],
+          "inverse": [
+            1.0,
+            0.0,
+            -5.0
+          ],
+          "receiver": null,
+          "point": [
+            1,
+            0,
+            -5
+          ],
+          "resolutioning": null,
+          "center_comparison": null,
+          "residual": 0.0,
+          "boundary_index": 4
+        }
+      ],
+      "office": "FROM OUT OF THE GROUND FROM HERE",
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "boundary": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "center_comparison": null,
+      "historical_center": null,
+      "mounted_receiver": null,
+      "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+    },
+    "prospectiveForm": "C=O+\u0394; C\u00b1(s/2)U\u00b1(s/2)V; reverse displacement \u2212\u0394. A axes U=+X, V=\u2212Z, N=+Y are the filed comparator.",
+    "proposedBoundExtent": null,
+    "proposedBoundOffset": null,
+    "boundPhysicalPIN": null,
+    "authorizedOccurrence": "Existing owner/ordered Folder/File/revision reader"
+  },
+  "native": {
+    "cobuilding": {
+      "glass": {
+        "attributes": {
+          "source": "CoBuilding.model/1; commission 2026-11-15",
+          "plane_normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        "id": "cb:glass",
+        "bounds": [
+          [
+            2.2,
+            3.8
+          ],
+          [
+            1.75,
+            3.05
+          ],
+          [
+            -1.034,
+            -1.025
+          ]
+        ]
+      },
+      "monitor": {
+        "attributes": {
+          "source": "GeometryExploration.monitor reference; retained world plane Z=-1",
+          "plane_normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        "id": "cb:monitor",
+        "bounds": [
+          [
+            1.8,
+            4.2
+          ],
+          [
+            1.5,
+            3.3
+          ],
+          [
+            -1.01,
+            -0.99
+          ]
+        ]
+      },
+      "pivot-one": {
+        "attributes": {
+          "source": "CoBuilding.model/1; commission 2026-11-15",
+          "plane_normal": null,
+          "inner_radius": 0.1,
+          "outer_radius": 0.22
+        },
+        "id": "cb:pivot-one",
+        "bounds": [
+          [
+            2.78,
+            3.22
+          ],
+          [
+            0.94,
+            1.04
+          ],
+          [
+            -3.22,
+            -2.78
+          ]
+        ]
+      },
+      "table": {
+        "attributes": {
+          "source": "CoBuilding.model/1; commission 2026-11-15",
+          "plane_normal": [
+            0,
+            1,
+            0
+          ],
+          "inner_radius": 0.32,
+          "outer_radius": 1.5
+        },
+        "id": "cb:table",
+        "bounds": [
+          [
+            4.5,
+            7.5
+          ],
+          [
+            2.98,
+            3.02
+          ],
+          [
+            -3.5,
+            -0.5
+          ]
+        ]
+      },
+      "yt-pipe": {
+        "attributes": {
+          "source": "CoBuilding.model/1; commission 2026-11-15",
+          "points": [
+            [
+              3.0,
+              3.6,
+              -1.7
+            ],
+            [
+              3.2536174186209665,
+              3.6,
+              -1.7249791354758004
+            ],
+            [
+              3.4974884620746165,
+              3.6,
+              -1.7989566077353272
+            ],
+            [
+              3.722241302925483,
+              3.6,
+              -1.919089504006691
+            ],
+            [
+              3.9192388155425117,
+              3.6,
+              -2.0807611844574883
+            ],
+            [
+              4.080910495993309,
+              3.6,
+              -2.2777586970745167
+            ],
+            [
+              4.201043392264673,
+              3.6,
+              -2.502511537925383
+            ],
+            [
+              4.275020864524199,
+              3.6,
+              -2.746382581379033
+            ],
+            [
+              4.3,
+              3.6,
+              -3.0
+            ],
+            [
+              4.275020864524199,
+              3.6,
+              -3.2536174186209665
+            ],
+            [
+              4.201043392264673,
+              3.6,
+              -3.4974884620746165
+            ],
+            [
+              4.080910495993309,
+              3.6,
+              -3.7222413029254824
+            ],
+            [
+              3.9192388155425117,
+              3.6,
+              -3.9192388155425117
+            ],
+            [
+              3.722241302925483,
+              3.6,
+              -4.080910495993309
+            ],
+            [
+              3.497488462074617,
+              3.6,
+              -4.201043392264673
+            ],
+            [
+              3.2536174186209674,
+              3.6,
+              -4.275020864524199
+            ],
+            [
+              3.0,
+              3.6,
+              -4.3
+            ],
+            [
+              2.746382581379033,
+              3.6,
+              -4.275020864524199
+            ],
+            [
+              2.5025115379253835,
+              3.6,
+              -4.201043392264673
+            ],
+            [
+              2.2777586970745176,
+              3.6,
+              -4.080910495993309
+            ],
+            [
+              2.0807611844574883,
+              3.6,
+              -3.9192388155425117
+            ],
+            [
+              1.919089504006691,
+              3.6,
+              -3.722241302925483
+            ],
+            [
+              1.7989566077353274,
+              3.6,
+              -3.4974884620746174
+            ],
+            [
+              1.7249791354758006,
+              3.6,
+              -3.2536174186209674
+            ],
+            [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ],
+            [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            [
+              2.277758697074517,
+              3.6,
+              -1.919089504006691
+            ],
+            [
+              2.5025115379253826,
+              3.6,
+              -1.7989566077353274
+            ],
+            [
+              2.7463825813790326,
+              3.6,
+              -1.7249791354758006
+            ],
+            [
+              2.9999999999999996,
+              3.6,
+              -1.7
+            ]
+          ],
+          "plane_normal": null,
+          "inner_radius": 0.035,
+          "outer_radius": 0.055
+        },
+        "id": "cb:yt-pipe",
+        "bounds": [
+          [
+            1.645,
+            4.3549999999999995
+          ],
+          [
+            3.545,
+            3.6550000000000002
+          ],
+          [
+            -4.3549999999999995,
+            -1.645
+          ]
+        ]
+      },
+      "zero": {
+        "attributes": {
+          "source": "CoBuilding.model/1; commission 2026-11-15",
+          "plane_normal": null,
+          "outer_radius": 0.58
+        },
+        "id": "cb:zero",
+        "bounds": [
+          [
+            2.42,
+            3.58
+          ],
+          [
+            -0.12,
+            0.12
+          ],
+          [
+            -2.58,
+            -1.42
+          ]
+        ]
+      }
+    },
+    "optics": {
+      "eye": {
+        "from": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "through": true,
+        "hits": [
+          {
+            "signed": 4.5,
+            "parameter": 0.4444444444444444,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.42745098039215684,
+              0.34384384384384353
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 0.47111111111111115,
+            "point": [
+              3.706666666666667,
+              3.9243111111111113,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.450980392156863,
+              0.5193393393393394
+            ]
+          },
+          {
+            "signed": 4.5,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "inside": true,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ]
+      },
+      "aimed_light": {
+        "from": [
+          3,
+          3.63,
+          -1
+        ],
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "through": true,
+        "hits": [
+          {
+            "signed": 2.5,
+            "parameter": 0.0,
+            "point": [
+              3.0,
+              3.63,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.03529411764705886,
+              0.12162162162162139
+            ]
+          },
+          {
+            "signed": 2.5,
+            "parameter": 0.048,
+            "point": [
+              3.072,
+              3.76776,
+              -0.88
+            ],
+            "inside": true,
+            "uv": [
+              0.07764705882352949,
+              0.3077837837837836
+            ]
+          },
+          {
+            "signed": 2.5,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "inside": true,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ]
+      },
+      "five_control": {
+        "from": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "through": false,
+        "hits": [
+          {
+            "signed": 3.064749068615812,
+            "parameter": 0.18427253128129015,
+            "point": [
+              6.7887296246245175,
+              4.131367071990729,
+              -1.0
+            ],
+            "inside": false,
+            "uv": [
+              2.2639586027203045,
+              0.7991446918793631
+            ]
+          },
+          {
+            "signed": 3.064749068615812,
+            "parameter": 0.22342744977978823,
+            "point": [
+              6.678870602642541,
+              4.245061452535174,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              2.1993356486132596,
+              0.9527857466691543
+            ]
+          },
+          {
+            "signed": 3.064749068615812,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "inside": true,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ]
+      },
+      "reciprocal_eye": {
+        "from": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "toward": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "through": true,
+        "hits": [
+          {
+            "signed": -4.5,
+            "parameter": 0.5288888888888889,
+            "point": [
+              3.706666666666667,
+              3.9243111111111113,
+              -0.8799999999999999
+            ],
+            "inside": true,
+            "uv": [
+              0.450980392156863,
+              0.5193393393393394
+            ]
+          },
+          {
+            "signed": -4.5,
+            "parameter": 0.5555555555555556,
+            "point": [
+              3.6666666666666665,
+              3.7944444444444443,
+              -1.0
+            ],
+            "inside": true,
+            "uv": [
+              0.42745098039215684,
+              0.34384384384384353
+            ]
+          }
+        ]
+      },
+      "upper_inherited": {
+        "from": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "toward": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "through": false,
+        "hits": [
+          {
+            "signed": 1.5,
+            "parameter": -0.6666666666666666,
+            "point": [
+              4.5,
+              9.0,
+              -1.0
+            ],
+            "inside": false,
+            "uv": [
+              0.9176470588235296,
+              7.378378378378375
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": -0.5866666666666667,
+            "point": [
+              4.5,
+              8.88,
+              -0.88
+            ],
+            "inside": false,
+            "uv": [
+              0.9176470588235296,
+              7.216216216216216
+            ]
+          },
+          {
+            "signed": 1.5,
+            "parameter": 1.0,
+            "point": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "inside": true,
+            "uv": [
+              0.45098039215686286,
+              0.43126177024482076
+            ]
+          }
+        ]
+      }
+    },
+    "charts": {
+      "A": {
+        "computers": {
+          "chart": "A",
+          "door_assignment": {
+            "required": "Signed Door-to-computer face identification.",
+            "standing": "held"
+          },
+          "pretend_pretend": {
+            "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+            "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                6,
+                1.5,
+                -2
+              ],
+              "signed": [
+                6,
+                1.5,
+                -2
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "real_pretend": {
+            "standing": "Source Filing apparatus through its little lateral Door.",
+            "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "signed": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "real_real": {
+            "source": "Grounding.ordinary_resources/6",
+            "standing": "Elect a current File through the authorized Groundward Folder.",
+            "office": "REAL REAL TERRESTRIAL COMPUTER",
+            "point": null
+          }
+        },
+        "faces": [
+          {
+            "id": "grounded-HERE",
+            "origin": [
+              3,
+              0,
+              -3
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  0,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  0,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  0,
+                  -5
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.0,
+                  -5.0
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  0,
+                  -5
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 4
+              }
+            ],
+            "office": "FROM OUT OF THE GROUND FROM HERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "boundary": [
+              [
+                1,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -1
+              ],
+              [
+                5,
+                0,
+                -5
+              ],
+              [
+                1,
+                0,
+                -5
+              ],
+              [
+                1,
+                0,
+                -1
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "constitutional:HERE",
+            "origin": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  2.220446049250313e-16
+                ],
+                "inverse": [
+                  1.0,
+                  0.7239117953136973,
+                  -3.804224496302083
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 4.965068306494546e-16,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  2.220446049250313e-16
+                ],
+                "inverse": [
+                  5.0,
+                  0.7239117953136973,
+                  -3.804224496302083
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 4.965068306494546e-16,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  1.9999999999999998,
+                  -1.1102230246251565e-16
+                ],
+                "inverse": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791706
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 1.6653345369377348e-16,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  1.9999999999999998,
+                  -1.1102230246251565e-16
+                ],
+                "inverse": [
+                  1.0,
+                  2.7760882046863022,
+                  -0.37077550369791706
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 1.6653345369377348e-16,
+                "boundary_index": 4
+              }
+            ],
+            "office": "UP OVER ACROSS FROM HERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.5130441023431512,
+                0.8583622481510416
+              ],
+              [
+                0.0,
+                -0.8583622481510416,
+                0.5130441023431512
+              ]
+            ],
+            "boundary": [
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                5,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              [
+                5,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                1,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              [
+                1,
+                0.7239117953136975,
+                -3.8042244963020826
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "monitor-FOUR-projected-HERE",
+            "origin": [
+              3,
+              2.4,
+              -1
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  0.3999999999999999,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  0.3999999999999999,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0000000000000004,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  4.4,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  5,
+                  4.4,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0000000000000004,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  4.4,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  1,
+                  4.4,
+                  -1
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 4
+              }
+            ],
+            "office": "HERE HERE \u00b7 transverse purchase",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "boundary": [
+              [
+                1,
+                0.3999999999999999,
+                -1
+              ],
+              [
+                5,
+                0.3999999999999999,
+                -1
+              ],
+              [
+                5,
+                4.4,
+                -1
+              ],
+              [
+                1,
+                4.4,
+                -1
+              ],
+              [
+                1,
+                0.3999999999999999,
+                -1
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "field-side",
+            "origin": [
+              6,
+              3.9324999999999997,
+              -2.35
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  4.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "receiver": null,
+                "point": [
+                  4,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  8.0,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "receiver": null,
+                "point": [
+                  8,
+                  2.906411795313697,
+                  -4.066724496302083
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  8.0,
+                  4.958588204686302,
+                  -0.633275503697917
+                ],
+                "receiver": null,
+                "point": [
+                  8,
+                  4.958588204686302,
+                  -0.6332755036979174
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 4.440892098500626e-16,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  4.0,
+                  4.958588204686302,
+                  -0.633275503697917
+                ],
+                "receiver": null,
+                "point": [
+                  4,
+                  4.958588204686302,
+                  -0.6332755036979174
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 4.440892098500626e-16,
+                "boundary_index": 4
+              }
+            ],
+            "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.5130441023431515,
+                0.8583622481510416
+              ],
+              [
+                0.0,
+                -0.8583622481510416,
+                0.5130441023431515
+              ]
+            ],
+            "boundary": [
+              [
+                4,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              [
+                8,
+                2.906411795313697,
+                -4.066724496302083
+              ],
+              [
+                8,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              [
+                4,
+                4.958588204686302,
+                -0.6332755036979174
+              ],
+              [
+                4,
+                2.906411795313697,
+                -4.066724496302083
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          }
+        ],
+        "signed_monitor": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "B": {
+        "computers": {
+          "chart": "B",
+          "door_assignment": {
+            "required": "Signed Door-to-computer face identification.",
+            "standing": "held"
+          },
+          "pretend_pretend": {
+            "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+            "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                6,
+                1.5,
+                -2
+              ],
+              "signed": [
+                9.0,
+                3.0199999999999996,
+                -1.1
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "real_pretend": {
+            "standing": "Source Filing apparatus through its little lateral Door.",
+            "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "signed": [
+                6.0,
+                1.9680000000000004,
+                -0.06199999999999983
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+              "inverse_residual": 1.1102230246251565e-16
+            }
+          },
+          "real_real": {
+            "source": "Grounding.ordinary_resources/6",
+            "standing": "Elect a current File through the authorized Groundward Folder.",
+            "office": "REAL REAL TERRESTRIAL COMPUTER",
+            "point": null
+          }
+        },
+        "faces": [
+          {
+            "id": "grounded-HERE",
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.0,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.0,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.0,
+                  -5.0
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.0,
+                  -5.0
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  0.019999999999999574,
+                  0.3999999999999999
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 4
+              }
+            ],
+            "office": "FROM OUT OF THE GROUND FROM HERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "boundary": [
+              [
+                4.0,
+                4.02,
+                0.3999999999999999
+              ],
+              [
+                8.0,
+                4.02,
+                0.3999999999999999
+              ],
+              [
+                8.0,
+                0.019999999999999574,
+                0.3999999999999999
+              ],
+              [
+                4.0,
+                0.019999999999999574,
+                0.3999999999999999
+              ],
+              [
+                4.0,
+                4.02,
+                0.3999999999999999
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "constitutional:HERE",
+            "origin": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -1.9999999999999998,
+                  -4.440892098500626e-16
+                ],
+                "inverse": [
+                  1.0,
+                  0.7239117953136984,
+                  -3.804224496302083
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 9.930136612989092e-16,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -1.9999999999999998,
+                  -4.440892098500626e-16
+                ],
+                "inverse": [
+                  5.0,
+                  0.7239117953136984,
+                  -3.804224496302083
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 9.930136612989092e-16,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  1.9999999999999996,
+                  5.551115123125783e-16
+                ],
+                "inverse": [
+                  5.0,
+                  2.7760882046863014,
+                  -0.37077550369791723
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 8.881784197001252e-16,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  1.9999999999999996,
+                  5.551115123125783e-16
+                ],
+                "inverse": [
+                  1.0,
+                  2.7760882046863014,
+                  -0.37077550369791723
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 8.881784197001252e-16,
+                "boundary_index": 4
+              }
+            ],
+            "office": "UP OVER ACROSS FROM HERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.8583622481510416,
+                -0.5130441023431511
+              ],
+              [
+                0.0,
+                0.5130441023431516,
+                0.8583622481510416
+              ]
+            ],
+            "boundary": [
+              [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "monitor-FOUR-projected-HERE",
+            "origin": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  4.02,
+                  0.0
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  0.3999999999999999,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  4.02,
+                  0.0
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  5.0,
+                  4.4,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  8.0,
+                  4.02,
+                  -4.0
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0,
+                  0.0
+                ],
+                "inverse": [
+                  1.0,
+                  4.4,
+                  -1.0
+                ],
+                "receiver": null,
+                "point": [
+                  4.0,
+                  4.02,
+                  -4.0
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 0.0,
+                "boundary_index": 4
+              }
+            ],
+            "office": "HERE HERE \u00b7 transverse purchase",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "boundary": [
+              [
+                4.0,
+                4.02,
+                0.0
+              ],
+              [
+                8.0,
+                4.02,
+                0.0
+              ],
+              [
+                8.0,
+                4.02,
+                -4.0
+              ],
+              [
+                4.0,
+                4.02,
+                -4.0
+              ],
+              [
+                4.0,
+                4.02,
+                0.0
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          },
+          {
+            "id": "field-side",
+            "origin": [
+              9.0,
+              2.6699999999999995,
+              -3.5324999999999998
+            ],
+            "source": "priv/grounding/twentieth/lawful-relationings.json#/squares",
+            "candidates": [
+              {
+                "local": [
+                  -2.0,
+                  -2.0000000000000004,
+                  -2.220446049250313e-16
+                ],
+                "inverse": [
+                  4.0,
+                  2.9064117953136965,
+                  -4.066724496302084
+                ],
+                "receiver": null,
+                "point": [
+                  7.0,
+                  0.9532755036979168,
+                  -2.506411795313697
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 9.930136612989092e-16,
+                "boundary_index": 1
+              },
+              {
+                "local": [
+                  2.0,
+                  -2.0000000000000004,
+                  -2.220446049250313e-16
+                ],
+                "inverse": [
+                  8.0,
+                  2.9064117953136965,
+                  -4.066724496302084
+                ],
+                "receiver": null,
+                "point": [
+                  11.0,
+                  0.9532755036979168,
+                  -2.506411795313697
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 9.930136612989092e-16,
+                "boundary_index": 2
+              },
+              {
+                "local": [
+                  2.0,
+                  2.0,
+                  5.551115123125783e-16
+                ],
+                "inverse": [
+                  8.0,
+                  4.958588204686302,
+                  -0.6332755036979165
+                ],
+                "receiver": null,
+                "point": [
+                  11.0,
+                  4.386724496302082,
+                  -4.558588204686302
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 8.881784197001252e-16,
+                "boundary_index": 3
+              },
+              {
+                "local": [
+                  -2.0,
+                  2.0,
+                  5.551115123125783e-16
+                ],
+                "inverse": [
+                  4.0,
+                  4.958588204686302,
+                  -0.6332755036979165
+                ],
+                "receiver": null,
+                "point": [
+                  7.0,
+                  4.386724496302082,
+                  -4.558588204686302
+                ],
+                "resolutioning": null,
+                "center_comparison": null,
+                "residual": 8.881784197001252e-16,
+                "boundary_index": 4
+              }
+            ],
+            "office": "THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.8583622481510416,
+                -0.5130441023431516
+              ],
+              [
+                0.0,
+                0.5130441023431516,
+                0.8583622481510416
+              ]
+            ],
+            "boundary": [
+              [
+                7.0,
+                0.9532755036979168,
+                -2.506411795313697
+              ],
+              [
+                11.0,
+                0.9532755036979168,
+                -2.506411795313697
+              ],
+              [
+                11.0,
+                4.386724496302082,
+                -4.558588204686302
+              ],
+              [
+                7.0,
+                4.386724496302082,
+                -4.558588204686302
+              ],
+              [
+                7.0,
+                0.9532755036979168,
+                -2.506411795313697
+              ]
+            ],
+            "center_comparison": null,
+            "historical_center": null,
+            "mounted_receiver": null,
+            "mounting_refusal": "Same-occurrence CENTER, independently oriented Bearing, transverse axis and two supported tine contacts are required in one owner-local finite receiver."
+          }
+        ],
+        "signed_monitor": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      }
+    },
+    "ribbon_thickness": 0.04,
+    "seat_bearing": {
+      "from": [
+        3,
+        0.94,
+        -3
+      ],
+      "toward": [
+        3,
+        1.04,
+        -3
+      ],
+      "inner_radius": 0.1,
+      "outer_radius": 0.22,
+      "sides": 16
+    }
+  },
+  "cubeComparisons": [
+    {
+      "edge": 0.04,
+      "half": 0.02,
+      "area": 0.0016,
+      "volume": 6.400000000000001e-05,
+      "centerA": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "centerB": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "verticesA": [
+        [
+          2.98,
+          2.38,
+          -1.02
+        ],
+        [
+          2.98,
+          2.38,
+          -0.98
+        ],
+        [
+          2.98,
+          2.42,
+          -1.02
+        ],
+        [
+          2.98,
+          2.42,
+          -0.98
+        ],
+        [
+          3.02,
+          2.38,
+          -1.02
+        ],
+        [
+          3.02,
+          2.38,
+          -0.98
+        ],
+        [
+          3.02,
+          2.42,
+          -1.02
+        ],
+        [
+          3.02,
+          2.42,
+          -0.98
+        ]
+      ],
+      "verticesB": [
+        [
+          5.98,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          5.98,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -2.02
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -2.02
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "faces": [
+        {
+          "id": "\u2212X",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              2.98,
+              2.4,
+              -1.0
+            ],
+            "normal": [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                2.98,
+                2.38,
+                -0.98
+              ],
+              [
+                2.98,
+                2.42,
+                -0.98
+              ],
+              [
+                2.98,
+                2.42,
+                -1.02
+              ],
+              [
+                2.98,
+                2.38,
+                -1.02
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              5.98,
+              4.02,
+              -2.0
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "v": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                5.98,
+                4.039999999999999,
+                -1.98
+              ],
+              [
+                5.98,
+                4.039999999999999,
+                -2.02
+              ],
+              [
+                5.98,
+                3.9999999999999996,
+                -2.02
+              ],
+              [
+                5.98,
+                3.9999999999999996,
+                -1.98
+              ]
+            ]
+          },
+          "chartInverseResidual": 6.280369834735101e-16,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+X",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.02,
+              2.4,
+              -1.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "corners": [
+              [
+                3.02,
+                2.38,
+                -1.02
+              ],
+              [
+                3.02,
+                2.42,
+                -1.02
+              ],
+              [
+                3.02,
+                2.42,
+                -0.98
+              ],
+              [
+                3.02,
+                2.38,
+                -0.98
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.02,
+              4.02,
+              -2.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "v": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                6.02,
+                3.9999999999999996,
+                -1.98
+              ],
+              [
+                6.02,
+                3.9999999999999996,
+                -2.02
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -2.02
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -1.98
+              ]
+            ]
+          },
+          "chartInverseResidual": 6.280369834735101e-16,
+          "fittedReceiver": null
+        },
+        {
+          "id": "\u2212Y",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.0,
+              2.38,
+              -1.0
+            ],
+            "normal": [
+              -0.0,
+              -1.0,
+              -0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "v": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                3.02,
+                2.38,
+                -1.02
+              ],
+              [
+                3.02,
+                2.38,
+                -0.98
+              ],
+              [
+                2.98,
+                2.38,
+                -0.98
+              ],
+              [
+                2.98,
+                2.38,
+                -1.02
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.02,
+              -1.98
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                6.02,
+                3.9999999999999996,
+                -1.98
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -1.98
+              ],
+              [
+                5.98,
+                4.039999999999999,
+                -1.98
+              ],
+              [
+                5.98,
+                3.9999999999999996,
+                -1.98
+              ]
+            ]
+          },
+          "chartInverseResidual": 6.280369834735101e-16,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+Y",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.0,
+              2.42,
+              -1.0
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "v": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.98,
+                2.42,
+                -1.02
+              ],
+              [
+                2.98,
+                2.42,
+                -0.98
+              ],
+              [
+                3.02,
+                2.42,
+                -0.98
+              ],
+              [
+                3.02,
+                2.42,
+                -1.02
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.02,
+              -2.02
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                5.98,
+                3.9999999999999996,
+                -2.02
+              ],
+              [
+                5.98,
+                4.039999999999999,
+                -2.02
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -2.02
+              ],
+              [
+                6.02,
+                3.9999999999999996,
+                -2.02
+              ]
+            ]
+          },
+          "chartInverseResidual": 6.280369834735101e-16,
+          "fittedReceiver": null
+        },
+        {
+          "id": "\u2212Z",
+          "roleForPositiveZ": "end",
+          "A": {
+            "origin": [
+              3.0,
+              2.4,
+              -1.02
+            ],
+            "normal": [
+              -0.0,
+              -0.0,
+              -1.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.98,
+                2.42,
+                -1.02
+              ],
+              [
+                3.02,
+                2.42,
+                -1.02
+              ],
+              [
+                3.02,
+                2.38,
+                -1.02
+              ],
+              [
+                2.98,
+                2.38,
+                -1.02
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              3.9999999999999996,
+              -2.0
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "corners": [
+              [
+                5.98,
+                3.9999999999999996,
+                -2.02
+              ],
+              [
+                6.02,
+                3.9999999999999996,
+                -2.02
+              ],
+              [
+                6.02,
+                3.9999999999999996,
+                -1.98
+              ],
+              [
+                5.98,
+                3.9999999999999996,
+                -1.98
+              ]
+            ]
+          },
+          "chartInverseResidual": 4.440892098500626e-16,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+Z",
+          "roleForPositiveZ": "end",
+          "A": {
+            "origin": [
+              3.0,
+              2.4,
+              -0.98
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.98,
+                2.38,
+                -0.98
+              ],
+              [
+                3.02,
+                2.38,
+                -0.98
+              ],
+              [
+                3.02,
+                2.42,
+                -0.98
+              ],
+              [
+                2.98,
+                2.42,
+                -0.98
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.039999999999999,
+              -2.0
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                5.98,
+                4.039999999999999,
+                -1.98
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -1.98
+              ],
+              [
+                6.02,
+                4.039999999999999,
+                -2.02
+              ],
+              [
+                5.98,
+                4.039999999999999,
+                -2.02
+              ]
+            ]
+          },
+          "chartInverseResidual": 6.280369834735101e-16,
+          "fittedReceiver": null
+        }
+      ]
+    },
+    {
+      "edge": 0.08,
+      "half": 0.04,
+      "area": 0.0064,
+      "volume": 0.0005120000000000001,
+      "centerA": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "centerB": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "verticesA": [
+        [
+          2.96,
+          2.36,
+          -1.04
+        ],
+        [
+          2.96,
+          2.36,
+          -0.96
+        ],
+        [
+          2.96,
+          2.44,
+          -1.04
+        ],
+        [
+          2.96,
+          2.44,
+          -0.96
+        ],
+        [
+          3.04,
+          2.36,
+          -1.04
+        ],
+        [
+          3.04,
+          2.36,
+          -0.96
+        ],
+        [
+          3.04,
+          2.44,
+          -1.04
+        ],
+        [
+          3.04,
+          2.44,
+          -0.96
+        ]
+      ],
+      "verticesB": [
+        [
+          5.96,
+          3.9799999999999995,
+          -1.96
+        ],
+        [
+          5.96,
+          4.06,
+          -1.96
+        ],
+        [
+          5.96,
+          3.9799999999999995,
+          -2.04
+        ],
+        [
+          5.96,
+          4.06,
+          -2.04
+        ],
+        [
+          6.04,
+          3.9799999999999995,
+          -1.96
+        ],
+        [
+          6.04,
+          4.06,
+          -1.96
+        ],
+        [
+          6.04,
+          3.9799999999999995,
+          -2.04
+        ],
+        [
+          6.04,
+          4.06,
+          -2.04
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "faces": [
+        {
+          "id": "\u2212X",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              2.96,
+              2.4,
+              -1.0
+            ],
+            "normal": [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                2.96,
+                2.36,
+                -0.96
+              ],
+              [
+                2.96,
+                2.44,
+                -0.96
+              ],
+              [
+                2.96,
+                2.44,
+                -1.04
+              ],
+              [
+                2.96,
+                2.36,
+                -1.04
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              5.96,
+              4.02,
+              -2.0
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "v": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                5.96,
+                4.06,
+                -1.96
+              ],
+              [
+                5.96,
+                4.06,
+                -2.04
+              ],
+              [
+                5.96,
+                3.9799999999999995,
+                -2.04
+              ],
+              [
+                5.96,
+                3.9799999999999995,
+                -1.96
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+X",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.04,
+              2.4,
+              -1.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "corners": [
+              [
+                3.04,
+                2.36,
+                -1.04
+              ],
+              [
+                3.04,
+                2.44,
+                -1.04
+              ],
+              [
+                3.04,
+                2.44,
+                -0.96
+              ],
+              [
+                3.04,
+                2.36,
+                -0.96
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.04,
+              4.02,
+              -2.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "v": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                6.04,
+                3.9799999999999995,
+                -1.96
+              ],
+              [
+                6.04,
+                3.9799999999999995,
+                -2.04
+              ],
+              [
+                6.04,
+                4.06,
+                -2.04
+              ],
+              [
+                6.04,
+                4.06,
+                -1.96
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        },
+        {
+          "id": "\u2212Y",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.0,
+              2.36,
+              -1.0
+            ],
+            "normal": [
+              -0.0,
+              -1.0,
+              -0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "v": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                3.04,
+                2.36,
+                -1.04
+              ],
+              [
+                3.04,
+                2.36,
+                -0.96
+              ],
+              [
+                2.96,
+                2.36,
+                -0.96
+              ],
+              [
+                2.96,
+                2.36,
+                -1.04
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.02,
+              -1.96
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                6.04,
+                3.9799999999999995,
+                -1.96
+              ],
+              [
+                6.04,
+                4.06,
+                -1.96
+              ],
+              [
+                5.96,
+                4.06,
+                -1.96
+              ],
+              [
+                5.96,
+                3.9799999999999995,
+                -1.96
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+Y",
+          "roleForPositiveZ": "lateral",
+          "A": {
+            "origin": [
+              3.0,
+              2.44,
+              -1.0
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "u": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "v": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.96,
+                2.44,
+                -1.04
+              ],
+              [
+                2.96,
+                2.44,
+                -0.96
+              ],
+              [
+                3.04,
+                2.44,
+                -0.96
+              ],
+              [
+                3.04,
+                2.44,
+                -1.04
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.02,
+              -2.04
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "u": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "v": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "corners": [
+              [
+                5.96,
+                3.9799999999999995,
+                -2.04
+              ],
+              [
+                5.96,
+                4.06,
+                -2.04
+              ],
+              [
+                6.04,
+                4.06,
+                -2.04
+              ],
+              [
+                6.04,
+                3.9799999999999995,
+                -2.04
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        },
+        {
+          "id": "\u2212Z",
+          "roleForPositiveZ": "end",
+          "A": {
+            "origin": [
+              3.0,
+              2.4,
+              -1.04
+            ],
+            "normal": [
+              -0.0,
+              -0.0,
+              -1.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.96,
+                2.44,
+                -1.04
+              ],
+              [
+                3.04,
+                2.44,
+                -1.04
+              ],
+              [
+                3.04,
+                2.36,
+                -1.04
+              ],
+              [
+                2.96,
+                2.36,
+                -1.04
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              3.9799999999999995,
+              -2.0
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "corners": [
+              [
+                5.96,
+                3.9799999999999995,
+                -2.04
+              ],
+              [
+                6.04,
+                3.9799999999999995,
+                -2.04
+              ],
+              [
+                6.04,
+                3.9799999999999995,
+                -1.96
+              ],
+              [
+                5.96,
+                3.9799999999999995,
+                -1.96
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        },
+        {
+          "id": "+Z",
+          "roleForPositiveZ": "end",
+          "A": {
+            "origin": [
+              3.0,
+              2.4,
+              -0.96
+            ],
+            "normal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "corners": [
+              [
+                2.96,
+                2.36,
+                -0.96
+              ],
+              [
+                3.04,
+                2.36,
+                -0.96
+              ],
+              [
+                3.04,
+                2.44,
+                -0.96
+              ],
+              [
+                2.96,
+                2.44,
+                -0.96
+              ]
+            ]
+          },
+          "B": {
+            "origin": [
+              6.0,
+              4.06,
+              -2.0
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "u": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "v": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                5.96,
+                4.06,
+                -1.96
+              ],
+              [
+                6.04,
+                4.06,
+                -1.96
+              ],
+              [
+                6.04,
+                4.06,
+                -2.04
+              ],
+              [
+                5.96,
+                4.06,
+                -2.04
+              ]
+            ]
+          },
+          "chartInverseResidual": 0.0,
+          "fittedReceiver": null
+        }
+      ]
+    }
+  ],
+  "actualCube": null,
+  "signedDepthA": {
+    "monitor": [
+      -1.01,
+      -0.99
+    ],
+    "glass": [
+      -1.034,
+      -1.025
+    ],
+    "full_edge": [
+      -1.02,
+      -0.98
+    ],
+    "half_extent": [
+      -1.04,
+      -0.96
+    ],
+    "cab_trial": [
+      -1.075,
+      -1.035
+    ]
+  },
+  "depthControls": {
+    "glassToMonitor": 0.014999999999999902,
+    "glassToCenteredFullEdgeTrial": 0.004999999999999893,
+    "glassOverlapWithHalfExtentTrial": 0.009000000000000119,
+    "monitorOverlapWithFullEdgeTrial": 0.020000000000000018,
+    "ribbonMinusGlassThickness": 0.030999999999999882
+  },
+  "ribbonStockThickness": 0.04,
+  "ring": {
+    "workshopSource": "cb:yt-pipe; YT Gallery circuit around Seat",
+    "seatCircuitCenterA": [
+      3,
+      3.6,
+      -3
+    ],
+    "seatCircuitRadius": 1.3,
+    "tubeOuterRadius": 0.055,
+    "tubeInnerRadius": 0.035,
+    "pointsA": [
+      [
+        3.0,
+        3.6,
+        -1.7
+      ],
+      [
+        3.2536174186209665,
+        3.6,
+        -1.7249791354758004
+      ],
+      [
+        3.4974884620746165,
+        3.6,
+        -1.7989566077353272
+      ],
+      [
+        3.722241302925483,
+        3.6,
+        -1.919089504006691
+      ],
+      [
+        3.9192388155425117,
+        3.6,
+        -2.0807611844574883
+      ],
+      [
+        4.080910495993309,
+        3.6,
+        -2.2777586970745167
+      ],
+      [
+        4.201043392264673,
+        3.6,
+        -2.502511537925383
+      ],
+      [
+        4.275020864524199,
+        3.6,
+        -2.746382581379033
+      ],
+      [
+        4.3,
+        3.6,
+        -3.0
+      ],
+      [
+        4.275020864524199,
+        3.6,
+        -3.2536174186209665
+      ],
+      [
+        4.201043392264673,
+        3.6,
+        -3.4974884620746165
+      ],
+      [
+        4.080910495993309,
+        3.6,
+        -3.7222413029254824
+      ],
+      [
+        3.9192388155425117,
+        3.6,
+        -3.9192388155425117
+      ],
+      [
+        3.722241302925483,
+        3.6,
+        -4.080910495993309
+      ],
+      [
+        3.497488462074617,
+        3.6,
+        -4.201043392264673
+      ],
+      [
+        3.2536174186209674,
+        3.6,
+        -4.275020864524199
+      ],
+      [
+        3.0,
+        3.6,
+        -4.3
+      ],
+      [
+        2.746382581379033,
+        3.6,
+        -4.275020864524199
+      ],
+      [
+        2.5025115379253835,
+        3.6,
+        -4.201043392264673
+      ],
+      [
+        2.2777586970745176,
+        3.6,
+        -4.080910495993309
+      ],
+      [
+        2.0807611844574883,
+        3.6,
+        -3.9192388155425117
+      ],
+      [
+        1.919089504006691,
+        3.6,
+        -3.722241302925483
+      ],
+      [
+        1.7989566077353274,
+        3.6,
+        -3.4974884620746174
+      ],
+      [
+        1.7249791354758006,
+        3.6,
+        -3.2536174186209674
+      ],
+      [
+        1.7,
+        3.6,
+        -3.0000000000000004
+      ],
+      [
+        1.7249791354758004,
+        3.6,
+        -2.746382581379033
+      ],
+      [
+        1.7989566077353274,
+        3.6,
+        -2.502511537925383
+      ],
+      [
+        1.9190895040066909,
+        3.6,
+        -2.2777586970745176
+      ],
+      [
+        2.0807611844574883,
+        3.6,
+        -2.0807611844574883
+      ],
+      [
+        2.277758697074517,
+        3.6,
+        -1.919089504006691
+      ],
+      [
+        2.5025115379253826,
+        3.6,
+        -1.7989566077353274
+      ],
+      [
+        2.7463825813790326,
+        3.6,
+        -1.7249791354758006
+      ],
+      [
+        2.9999999999999996,
+        3.6,
+        -1.7
+      ]
+    ],
+    "actualMonitorRing": null,
+    "actualAperture": null,
+    "actualClearance": null
+  },
+  "plainStockOpticalControls": {
+    "seatedEye": {
+      "monitor": [
+        {
+          "t": 0.44222222222222224,
+          "pointA": [
+            3.663333333333333,
+            3.783622222222222,
+            -1.01
+          ],
+          "pointB": [
+            6.663333333333333,
+            4.01,
+            -3.3836222222222223
+          ],
+          "signedXYMargins": [
+            0.5366666666666671,
+            -0.4836222222222224
+          ],
+          "finiteForward": false
+        },
+        {
+          "t": 0.4466666666666666,
+          "pointA": [
+            3.67,
+            3.8052666666666664,
+            -0.9900000000000002
+          ],
+          "pointB": [
+            6.67,
+            4.029999999999999,
+            -3.4052666666666664
+          ],
+          "signedXYMargins": [
+            0.5300000000000002,
+            -0.5052666666666665
+          ],
+          "finiteForward": false
+        }
+      ],
+      "glass": [
+        {
+          "t": 0.4368888888888889,
+          "pointA": [
+            3.655333333333333,
+            3.757648888888889,
+            -1.034
+          ],
+          "pointB": [
+            6.655333333333333,
+            3.9859999999999998,
+            -3.357648888888889
+          ],
+          "signedXYMargins": [
+            0.14466666666666672,
+            -0.707648888888889
+          ],
+          "finiteForward": false
+        },
+        {
+          "t": 0.4388888888888889,
+          "pointA": [
+            3.658333333333333,
+            3.7673888888888887,
+            -1.025
+          ],
+          "pointB": [
+            6.658333333333333,
+            3.9949999999999997,
+            -3.3673888888888888
+          ],
+          "signedXYMargins": [
+            0.1416666666666666,
+            -0.7173888888888889
+          ],
+          "finiteForward": false
+        }
+      ]
+    },
+    "independentLight": {
+      "monitor": [
+        {
+          "t": -0.0040000000000000036,
+          "pointA": [
+            2.9939999999999998,
+            3.6185199999999997,
+            -1.01
+          ],
+          "pointB": [
+            5.994,
+            4.01,
+            -3.21852
+          ],
+          "signedXYMargins": [
+            1.1939999999999997,
+            -0.3185199999999999
+          ],
+          "finiteForward": false
+        },
+        {
+          "t": 0.0040000000000000036,
+          "pointA": [
+            3.0060000000000002,
+            3.64148,
+            -0.99
+          ],
+          "pointB": [
+            6.006,
+            4.029999999999999,
+            -3.24148
+          ],
+          "signedXYMargins": [
+            1.194,
+            -0.34148000000000023
+          ],
+          "finiteForward": false
+        }
+      ],
+      "glass": [
+        {
+          "t": -0.013600000000000011,
+          "pointA": [
+            2.9796,
+            3.5909679999999997,
+            -1.034
+          ],
+          "pointB": [
+            5.9796,
+            3.9859999999999998,
+            -3.190968
+          ],
+          "signedXYMargins": [
+            0.7795999999999998,
+            -0.5409679999999999
+          ],
+          "finiteForward": false
+        },
+        {
+          "t": -0.009999999999999964,
+          "pointA": [
+            2.985,
+            3.6013,
+            -1.025
+          ],
+          "pointB": [
+            5.984999999999999,
+            3.9949999999999997,
+            -3.2013000000000003
+          ],
+          "signedXYMargins": [
+            0.7849999999999997,
+            -0.5513000000000003
+          ],
+          "finiteForward": false
+        }
+      ]
+    }
+  },
+  "owners": [
+    {
+      "syntheticWitness": 1,
+      "chartOrder": [
+        "A",
+        "B"
+      ],
+      "input": "pointer",
+      "readbacks": {
+        "A": {
+          "gallery": [
+            {
+              "index": 0,
+              "title": "ROOMING/01 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.171651 \u00b7 inverse 0.828349 \u00b7 margins 0.288889 / 0.796151 \u00b7 plane [3.611, 1.526, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [6.560, 1.025, -0.087] \u00b7 Monitor FOUR outside \u00b7 t 0.686602 \u00b7 inverse 0.313398 \u00b7 plane [5.444, 1.215, -1.000] \u00b7 margins [-0.444, 1.185] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 \u00b7 W \u2192 opening \u0394 [3.560, -1.375, 0.913] \u00b7 A azimuth from \u2212Z 104.382\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "outside"
+            },
+            {
+              "index": 1,
+              "title": "ROOMING/02 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.114575 \u00b7 inverse 0.885425 \u00b7 margins 0.733333 / 0.830682 \u00b7 plane [3.167, 1.561, -2.500]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.455, 1.025, 1.364] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [3.667, 1.353, -1.000] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, -1.375, 2.364] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 2,
+              "title": "ROOMING/03 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.124343 \u00b7 inverse 0.875657 \u00b7 margins 0.622222 / 0.824772 \u00b7 plane [2.722, 1.555, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [0.766, 1.025, 1.021] \u00b7 Monitor FOUR inside \u00b7 t 0.497373 \u00b7 inverse 0.502627 \u00b7 plane [1.889, 1.329, -1.000] \u00b7 margins [0.889, 1.071] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/2 \u00b7 W \u2192 opening \u0394 [-2.234, -1.375, 2.021] \u00b7 A azimuth from \u2212Z -132.137\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 3,
+              "title": "ROOMING/04 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 outside \u00b7 t 0.554241 \u00b7 inverse 0.445759 \u00b7 margins -1.600000 / 0.564684 \u00b7 plane [0.500, 1.295, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [-1.511, 1.025, -2.098] \u00b7 Monitor FOUR beyond \u00b7 t 2.216965 \u00b7 inverse -1.216965 \u00b7 plane [-7.000, 0.289, -1.000] \u00b7 margins [-8.000, 1.889] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/3 \u00b7 W \u2192 opening \u0394 [-4.511, -1.375, -1.098] \u00b7 A azimuth from \u2212Z -76.321\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            },
+            {
+              "index": 4,
+              "title": "ROOMING/05 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.133576 \u00b7 inverse 1.133576 \u00b7 margins 0.542857 / 0.819186 \u00b7 plane [3.357, 1.711, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [0.326, 1.025, -6.743] \u00b7 Monitor FOUR behind \u00b7 t -0.534306 \u00b7 inverse 1.534306 \u00b7 plane [4.429, 1.953, -1.000] \u00b7 margins [0.571, 0.447] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/4 \u00b7 W \u2192 opening \u0394 [-2.674, -1.375, -5.743] \u00b7 A azimuth from \u2212Z -24.964\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 5,
+              "title": "ROOMING/06 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.118257 \u00b7 inverse 1.118257 \u00b7 margins 0.685714 / 0.828454 \u00b7 plane [2.786, 1.702, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.812, 1.025, -7.228] \u00b7 Monitor FOUR behind \u00b7 t -0.473029 \u00b7 inverse 1.473029 \u00b7 plane [2.143, 1.916, -1.000] \u00b7 margins [1.143, 0.484] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/5 \u00b7 W \u2192 opening \u0394 [1.812, -1.375, -6.228] \u00b7 A azimuth from \u2212Z 16.222\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 6,
+              "title": "ROOMING/07 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.202460 \u00b7 inverse 1.202460 \u00b7 margins 0.114286 / 0.777512 \u00b7 plane [2.214, 1.752, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [6.881, 1.025, -5.470] \u00b7 Monitor FOUR behind \u00b7 t -0.809839 \u00b7 inverse 1.809839 \u00b7 plane [-0.143, 2.120, -1.000] \u00b7 margins [-1.143, 0.280] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/6 \u00b7 W \u2192 opening \u0394 [3.881, -1.375, -4.470] \u00b7 A azimuth from \u2212Z 40.967\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 7,
+              "title": "ROOMING/08 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 beyond \u00b7 t 1.200583 \u00b7 inverse -0.200583 \u00b7 margins -4.600000 / 0.173647 \u00b7 plane [8.500, 0.904, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [7.581, 1.025, -2.584] \u00b7 Monitor FOUR beyond \u00b7 t 4.802331 \u00b7 inverse -3.802331 \u00b7 plane [25.000, -1.275, -1.000] \u00b7 margins [-20.000, 0.325] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/7 \u00b7 W \u2192 opening \u0394 [4.581, -1.375, -1.584] \u00b7 A azimuth from \u2212Z 70.931\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            }
+          ],
+          "glassControl": "Glass entry \u00b7 A z=-1.034 \u00b7 outside \u00b7 t 0.450510 \u00b7 inverse 0.549490 \u00b7 margins 0.144667 / -0.392559 \u00b7 plane [3.655, 1.357, -1.034]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.455, 1.025, 1.364] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [3.667, 1.353, -1.000] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, -1.375, 2.364] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "seatedView": {
+            "center": [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ],
+            "yaw": -2.819842099193151,
+            "elevation": 0.13077116101155473,
+            "range": 4.639614746937508,
+            "zoom": 1,
+            "eye": [
+              3,
+              1.63,
+              -3
+            ]
+          },
+          "closedEyeLight": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          },
+          "registeredComputers": {
+            "chart": "A",
+            "pretend_pretend": {
+              "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+              "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_pretend": {
+              "standing": "Source Filing apparatus through its little lateral Door.",
+              "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "signed": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_real": {
+              "source": "Grounding.ordinary_resources/6",
+              "standing": "Elect a current File through the authorized Groundward Folder.",
+              "office": "REAL REAL TERRESTRIAL COMPUTER",
+              "point": null
+            },
+            "door_assignment": {
+              "required": "Signed Door-to-computer face identification.",
+              "standing": "held"
+            }
+          },
+          "supportMargins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "finiteFaceReceivers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixteenSlotCount": 16,
+          "mountedMotor": null,
+          "fittedJoints": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "B": {
+          "gallery": [
+            {
+              "index": 0,
+              "title": "ROOMING/01 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.171651 \u00b7 inverse 0.828349 \u00b7 margins 0.288889 / 0.796151 \u00b7 plane [6.611, 2.520, -1.126]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [9.560, 4.933, -0.625] \u00b7 Monitor FOUR outside \u00b7 t 0.686602 \u00b7 inverse 0.313398 \u00b7 plane [8.444, 4.020, -0.815] \u00b7 margins [-0.444, 1.185] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 \u00b7 W \u2192 opening \u0394 [3.560, 0.913, 1.375] \u00b7 A azimuth from \u2212Z 104.382\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "outside"
+            },
+            {
+              "index": 1,
+              "title": "ROOMING/02 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.114575 \u00b7 inverse 0.885425 \u00b7 margins 0.733333 / 0.830682 \u00b7 plane [6.167, 2.520, -1.161]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.455, 6.384, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [6.667, 4.020, -0.953] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, 2.364, 1.375] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 2,
+              "title": "ROOMING/03 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.124343 \u00b7 inverse 0.875657 \u00b7 margins 0.622222 / 0.824772 \u00b7 plane [5.722, 2.520, -1.155]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [3.766, 6.041, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.497373 \u00b7 inverse 0.502627 \u00b7 plane [4.889, 4.020, -0.929] \u00b7 margins [0.889, 1.071] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/2 \u00b7 W \u2192 opening \u0394 [-2.234, 2.021, 1.375] \u00b7 A azimuth from \u2212Z -132.137\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 3,
+              "title": "ROOMING/04 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 outside \u00b7 t 0.554241 \u00b7 inverse 0.445759 \u00b7 margins -1.600000 / 0.564684 \u00b7 plane [3.500, 2.520, -0.895]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [1.489, 2.922, -0.625] \u00b7 Monitor FOUR beyond \u00b7 t 2.216965 \u00b7 inverse -1.216965 \u00b7 plane [-4.000, 4.020, 0.111] \u00b7 margins [-8.000, 1.889] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/3 \u00b7 W \u2192 opening \u0394 [-4.511, -1.098, 1.375] \u00b7 A azimuth from \u2212Z -76.321\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            },
+            {
+              "index": 4,
+              "title": "ROOMING/05 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.133576 \u00b7 inverse 1.133576 \u00b7 margins 0.542857 / 0.819186 \u00b7 plane [6.357, 2.520, -1.311]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [3.326, -1.723, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.534306 \u00b7 inverse 1.534306 \u00b7 plane [7.429, 4.020, -1.553] \u00b7 margins [0.571, 0.447] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/4 \u00b7 W \u2192 opening \u0394 [-2.674, -5.743, 1.375] \u00b7 A azimuth from \u2212Z -24.964\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 5,
+              "title": "ROOMING/06 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.118257 \u00b7 inverse 1.118257 \u00b7 margins 0.685714 / 0.828454 \u00b7 plane [5.786, 2.520, -1.302]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.812, -2.208, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.473029 \u00b7 inverse 1.473029 \u00b7 plane [5.143, 4.020, -1.516] \u00b7 margins [1.143, 0.484] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/5 \u00b7 W \u2192 opening \u0394 [1.812, -6.228, 1.375] \u00b7 A azimuth from \u2212Z 16.222\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 6,
+              "title": "ROOMING/07 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.202460 \u00b7 inverse 1.202460 \u00b7 margins 0.114286 / 0.777512 \u00b7 plane [5.214, 2.520, -1.352]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [9.881, -0.450, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.809839 \u00b7 inverse 1.809839 \u00b7 plane [2.857, 4.020, -1.720] \u00b7 margins [-1.143, 0.280] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/6 \u00b7 W \u2192 opening \u0394 [3.881, -4.470, 1.375] \u00b7 A azimuth from \u2212Z 40.967\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 7,
+              "title": "ROOMING/08 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 beyond \u00b7 t 1.200583 \u00b7 inverse -0.200583 \u00b7 margins -4.600000 / 0.173647 \u00b7 plane [11.500, 2.520, -0.504]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [10.581, 2.436, -0.625] \u00b7 Monitor FOUR beyond \u00b7 t 4.802331 \u00b7 inverse -3.802331 \u00b7 plane [28.000, 4.020, 1.675] \u00b7 margins [-20.000, 0.325] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/7 \u00b7 W \u2192 opening \u0394 [4.581, -1.584, 1.375] \u00b7 A azimuth from \u2212Z 70.931\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            }
+          ],
+          "glassControl": "Glass entry \u00b7 A z=-1.034 \u00b7 outside \u00b7 t 0.450510 \u00b7 inverse 0.549490 \u00b7 margins 0.144667 / -0.392559 \u00b7 plane [6.655, 3.986, -0.957]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.455, 6.384, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [6.667, 4.020, -0.953] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, 2.364, 1.375] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "seatedView": {
+            "center": [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ],
+            "yaw": -2.819842099193151,
+            "elevation": 0.13077116101155473,
+            "range": 4.639614746937508,
+            "zoom": 1,
+            "eye": [
+              3,
+              1.63,
+              -3
+            ]
+          },
+          "closedEyeLight": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                6,
+                2.731730769230769,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          },
+          "registeredComputers": {
+            "chart": "B",
+            "pretend_pretend": {
+              "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+              "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "signed": [
+                  9,
+                  3.0199999999999996,
+                  -1.1
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_pretend": {
+              "standing": "Source Filing apparatus through its little lateral Door.",
+              "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "signed": [
+                  6,
+                  1.9680000000000004,
+                  -0.06199999999999983
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                "inverse_residual": 1.1102230246251565e-16
+              }
+            },
+            "real_real": {
+              "source": "Grounding.ordinary_resources/6",
+              "standing": "Elect a current File through the authorized Groundward Folder.",
+              "office": "REAL REAL TERRESTRIAL COMPUTER",
+              "point": null
+            },
+            "door_assignment": {
+              "required": "Signed Door-to-computer face identification.",
+              "standing": "held"
+            }
+          },
+          "supportMargins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "finiteFaceReceivers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixteenSlotCount": 16,
+          "mountedMotor": null,
+          "fittedJoints": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "conjointPivotReentry": {
+        "pivotExact": true,
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "after": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "settledReturn": true,
+      "reload": true,
+      "turn": 0,
+      "material": null,
+      "folderPreview": {
+        "rootRead": true,
+        "previewTitle": "Garden Notes",
+        "returned": true
+      }
+    },
+    {
+      "syntheticWitness": 2,
+      "chartOrder": [
+        "B",
+        "A"
+      ],
+      "input": "touch",
+      "readbacks": {
+        "B": {
+          "gallery": [
+            {
+              "index": 0,
+              "title": "ROOMING/01 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.171651 \u00b7 inverse 0.828349 \u00b7 margins 0.288889 / 0.796151 \u00b7 plane [6.611, 2.520, -1.126]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [9.560, 4.933, -0.625] \u00b7 Monitor FOUR outside \u00b7 t 0.686602 \u00b7 inverse 0.313398 \u00b7 plane [8.444, 4.020, -0.815] \u00b7 margins [-0.444, 1.185] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 \u00b7 W \u2192 opening \u0394 [3.560, 0.913, 1.375] \u00b7 A azimuth from \u2212Z 104.382\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "outside"
+            },
+            {
+              "index": 1,
+              "title": "ROOMING/02 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.114575 \u00b7 inverse 0.885425 \u00b7 margins 0.733333 / 0.830682 \u00b7 plane [6.167, 2.520, -1.161]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.455, 6.384, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [6.667, 4.020, -0.953] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, 2.364, 1.375] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 2,
+              "title": "ROOMING/03 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.124343 \u00b7 inverse 0.875657 \u00b7 margins 0.622222 / 0.824772 \u00b7 plane [5.722, 2.520, -1.155]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [3.766, 6.041, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.497373 \u00b7 inverse 0.502627 \u00b7 plane [4.889, 4.020, -0.929] \u00b7 margins [0.889, 1.071] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/2 \u00b7 W \u2192 opening \u0394 [-2.234, 2.021, 1.375] \u00b7 A azimuth from \u2212Z -132.137\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 3,
+              "title": "ROOMING/04 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 outside \u00b7 t 0.554241 \u00b7 inverse 0.445759 \u00b7 margins -1.600000 / 0.564684 \u00b7 plane [3.500, 2.520, -0.895]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [1.489, 2.922, -0.625] \u00b7 Monitor FOUR beyond \u00b7 t 2.216965 \u00b7 inverse -1.216965 \u00b7 plane [-4.000, 4.020, 0.111] \u00b7 margins [-8.000, 1.889] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/3 \u00b7 W \u2192 opening \u0394 [-4.511, -1.098, 1.375] \u00b7 A azimuth from \u2212Z -76.321\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            },
+            {
+              "index": 4,
+              "title": "ROOMING/05 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.133576 \u00b7 inverse 1.133576 \u00b7 margins 0.542857 / 0.819186 \u00b7 plane [6.357, 2.520, -1.311]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [3.326, -1.723, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.534306 \u00b7 inverse 1.534306 \u00b7 plane [7.429, 4.020, -1.553] \u00b7 margins [0.571, 0.447] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/4 \u00b7 W \u2192 opening \u0394 [-2.674, -5.743, 1.375] \u00b7 A azimuth from \u2212Z -24.964\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 5,
+              "title": "ROOMING/06 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.118257 \u00b7 inverse 1.118257 \u00b7 margins 0.685714 / 0.828454 \u00b7 plane [5.786, 2.520, -1.302]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.812, -2.208, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.473029 \u00b7 inverse 1.473029 \u00b7 plane [5.143, 4.020, -1.516] \u00b7 margins [1.143, 0.484] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/5 \u00b7 W \u2192 opening \u0394 [1.812, -6.228, 1.375] \u00b7 A azimuth from \u2212Z 16.222\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 6,
+              "title": "ROOMING/07 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.202460 \u00b7 inverse 1.202460 \u00b7 margins 0.114286 / 0.777512 \u00b7 plane [5.214, 2.520, -1.352]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [9.881, -0.450, -0.625] \u00b7 Monitor FOUR behind \u00b7 t -0.809839 \u00b7 inverse 1.809839 \u00b7 plane [2.857, 4.020, -1.720] \u00b7 margins [-1.143, 0.280] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/6 \u00b7 W \u2192 opening \u0394 [3.881, -4.470, 1.375] \u00b7 A azimuth from \u2212Z 40.967\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 7,
+              "title": "ROOMING/08 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 beyond \u00b7 t 1.200583 \u00b7 inverse -0.200583 \u00b7 margins -4.600000 / 0.173647 \u00b7 plane [11.500, 2.520, -0.504]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [10.581, 2.436, -0.625] \u00b7 Monitor FOUR beyond \u00b7 t 4.802331 \u00b7 inverse -3.802331 \u00b7 plane [28.000, 4.020, 1.675] \u00b7 margins [-20.000, 0.325] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/7 \u00b7 W \u2192 opening \u0394 [4.581, -1.584, 1.375] \u00b7 A azimuth from \u2212Z 70.931\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -1.23
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    6.834387866926745,
+                    2.6447392941421155,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    6,
+                    2.0199999999999996,
+                    -0.07000000000000006
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    7.5,
+                    2.5199999999999996,
+                    0.3999999999999999
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            }
+          ],
+          "glassControl": "Glass entry \u00b7 A z=-1.034 \u00b7 outside \u00b7 t 0.450510 \u00b7 inverse 0.549490 \u00b7 margins 0.144667 / -0.392559 \u00b7 plane [6.655, 3.986, -0.957]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [6.000, 2.020, -1.230] \u2192 [7.455, 6.384, -0.625] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [6.667, 4.020, -0.953] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [6.000, 4.020, -1.230] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, 2.364, 1.375] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "seatedView": {
+            "center": [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ],
+            "yaw": -2.819842099193151,
+            "elevation": 0.13077116101155473,
+            "range": 4.639614746937508,
+            "zoom": 1,
+            "eye": [
+              3,
+              1.63,
+              -3
+            ]
+          },
+          "closedEyeLight": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                6,
+                2.731730769230769,
+                -1.23
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          },
+          "registeredComputers": {
+            "chart": "B",
+            "pretend_pretend": {
+              "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+              "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "signed": [
+                  9,
+                  3.0199999999999996,
+                  -1.1
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_pretend": {
+              "standing": "Source Filing apparatus through its little lateral Door.",
+              "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "signed": [
+                  6,
+                  1.9680000000000004,
+                  -0.06199999999999983
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                "inverse_residual": 1.1102230246251565e-16
+              }
+            },
+            "real_real": {
+              "source": "Grounding.ordinary_resources/6",
+              "standing": "Elect a current File through the authorized Groundward Folder.",
+              "office": "REAL REAL TERRESTRIAL COMPUTER",
+              "point": null
+            },
+            "door_assignment": {
+              "required": "Signed Door-to-computer face identification.",
+              "standing": "held"
+            }
+          },
+          "supportMargins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "finiteFaceReceivers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixteenSlotCount": 16,
+          "mountedMotor": null,
+          "fittedJoints": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "A": {
+          "gallery": [
+            {
+              "index": 0,
+              "title": "ROOMING/01 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.171651 \u00b7 inverse 0.828349 \u00b7 margins 0.288889 / 0.796151 \u00b7 plane [3.611, 1.526, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [6.560, 1.025, -0.087] \u00b7 Monitor FOUR outside \u00b7 t 0.686602 \u00b7 inverse 0.313398 \u00b7 plane [5.444, 1.215, -1.000] \u00b7 margins [-0.444, 1.185] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/0 \u00b7 W \u2192 opening \u0394 [3.560, -1.375, 0.913] \u00b7 A azimuth from \u2212Z 104.382\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "outside"
+            },
+            {
+              "index": 1,
+              "title": "ROOMING/02 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.114575 \u00b7 inverse 0.885425 \u00b7 margins 0.733333 / 0.830682 \u00b7 plane [3.167, 1.561, -2.500]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.455, 1.025, 1.364] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [3.667, 1.353, -1.000] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, -1.375, 2.364] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 2,
+              "title": "ROOMING/03 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 inside \u00b7 t 0.124343 \u00b7 inverse 0.875657 \u00b7 margins 0.622222 / 0.824772 \u00b7 plane [2.722, 1.555, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [0.766, 1.025, 1.021] \u00b7 Monitor FOUR inside \u00b7 t 0.497373 \u00b7 inverse 0.502627 \u00b7 plane [1.889, 1.329, -1.000] \u00b7 margins [0.889, 1.071] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/2 \u00b7 W \u2192 opening \u0394 [-2.234, -1.375, 2.021] \u00b7 A azimuth from \u2212Z -132.137\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "inside"
+            },
+            {
+              "index": 3,
+              "title": "ROOMING/04 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 outside \u00b7 t 0.554241 \u00b7 inverse 0.445759 \u00b7 margins -1.600000 / 0.564684 \u00b7 plane [0.500, 1.295, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [-1.511, 1.025, -2.098] \u00b7 Monitor FOUR beyond \u00b7 t 2.216965 \u00b7 inverse -1.216965 \u00b7 plane [-7.000, 0.289, -1.000] \u00b7 margins [-8.000, 1.889] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/3 \u00b7 W \u2192 opening \u0394 [-4.511, -1.375, -1.098] \u00b7 A azimuth from \u2212Z -76.321\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            },
+            {
+              "index": 4,
+              "title": "ROOMING/05 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.133576 \u00b7 inverse 1.133576 \u00b7 margins 0.542857 / 0.819186 \u00b7 plane [3.357, 1.711, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [0.326, 1.025, -6.743] \u00b7 Monitor FOUR behind \u00b7 t -0.534306 \u00b7 inverse 1.534306 \u00b7 plane [4.429, 1.953, -1.000] \u00b7 margins [0.571, 0.447] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/4 \u00b7 W \u2192 opening \u0394 [-2.674, -1.375, -5.743] \u00b7 A azimuth from \u2212Z -24.964\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 5,
+              "title": "ROOMING/06 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.118257 \u00b7 inverse 1.118257 \u00b7 margins 0.685714 / 0.828454 \u00b7 plane [2.786, 1.702, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.812, 1.025, -7.228] \u00b7 Monitor FOUR behind \u00b7 t -0.473029 \u00b7 inverse 1.473029 \u00b7 plane [2.143, 1.916, -1.000] \u00b7 margins [1.143, 0.484] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/5 \u00b7 W \u2192 opening \u0394 [1.812, -1.375, -6.228] \u00b7 A azimuth from \u2212Z 16.222\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 6,
+              "title": "ROOMING/07 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 behind \u00b7 t -0.202460 \u00b7 inverse 1.202460 \u00b7 margins 0.114286 / 0.777512 \u00b7 plane [2.214, 1.752, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [6.881, 1.025, -5.470] \u00b7 Monitor FOUR behind \u00b7 t -0.809839 \u00b7 inverse 1.809839 \u00b7 plane [-0.143, 2.120, -1.000] \u00b7 margins [-1.143, 0.280] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/6 \u00b7 W \u2192 opening \u0394 [3.881, -1.375, -4.470] \u00b7 A azimuth from \u2212Z 40.967\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "behind"
+            },
+            {
+              "index": 7,
+              "title": "ROOMING/08 \u00b7 Gallery Wedging",
+              "note": "Square FOR Regarding \u00b7 A z=-2.5 \u00b7 beyond \u00b7 t 1.200583 \u00b7 inverse -0.200583 \u00b7 margins -4.600000 / 0.173647 \u00b7 plane [8.500, 0.904, -2.500]. Common patch on Opening 0.000000000 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [7.581, 1.025, -2.584] \u00b7 Monitor FOUR beyond \u00b7 t 4.802331 \u00b7 inverse -3.802331 \u00b7 plane [25.000, -1.275, -1.000] \u00b7 margins [-20.000, 0.325] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/7 \u00b7 W \u2192 opening \u0394 [4.581, -1.375, -1.584] \u00b7 A azimuth from \u2212Z 70.931\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+              "bindings": [
+                {
+                  "id": "regarding-eye",
+                  "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing",
+                  "point": [
+                    3,
+                    1.63,
+                    -3
+                  ]
+                },
+                {
+                  "id": "gallery-floor",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+                  "point": [
+                    3.8343878669267446,
+                    0,
+                    -2.375260705857884
+                  ]
+                },
+                {
+                  "id": "seat-axle",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:square-axle",
+                  "point": [
+                    3,
+                    0.47,
+                    -3
+                  ]
+                },
+                {
+                  "id": "six",
+                  "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0",
+                  "point": [
+                    4.5,
+                    0,
+                    -2.5
+                  ]
+                },
+                {
+                  "id": "projectioning-cross",
+                  "source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+                  "point": [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                }
+              ],
+              "monitorFour": "beyond"
+            }
+          ],
+          "glassControl": "Glass entry \u00b7 A z=-1.034 \u00b7 outside \u00b7 t 0.450510 \u00b7 inverse 0.549490 \u00b7 margins 0.144667 / -0.392559 \u00b7 plane [3.655, 1.357, -1.034]. Common patch on Opening 0.108302694 square EX-TENTS. Optical clearance held. S [3.000, 1.630, -3.000] \u2192 [4.455, 1.025, 1.364] \u00b7 Monitor FOUR inside \u00b7 t 0.458301 \u00b7 inverse 0.541699 \u00b7 plane [3.667, 1.353, -1.000] \u00b7 margins [1.333, 1.047] \u00b7 perpendicular foot [3.000, 1.630, -1.000] \u00b7 TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. civic-registration.json#/wedgings/1 \u00b7 W \u2192 opening \u0394 [1.455, -1.375, 2.364] \u00b7 A azimuth from \u2212Z 148.394\u00b0. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock.",
+          "seatedView": {
+            "center": [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ],
+            "yaw": -2.819842099193151,
+            "elevation": 0.13077116101155473,
+            "range": 4.639614746937508,
+            "zoom": 1,
+            "eye": [
+              3,
+              1.63,
+              -3
+            ]
+          },
+          "closedEyeLight": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          },
+          "registeredComputers": {
+            "chart": "A",
+            "pretend_pretend": {
+              "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+              "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "signed": [
+                  6,
+                  1.5,
+                  -2
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_pretend": {
+              "standing": "Source Filing apparatus through its little lateral Door.",
+              "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+              "point": {
+                "native": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "signed": [
+                  3,
+                  0.46199999999999986,
+                  -3.051999999999999
+                ],
+                "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+                "inverse_residual": 0
+              }
+            },
+            "real_real": {
+              "source": "Grounding.ordinary_resources/6",
+              "standing": "Elect a current File through the authorized Groundward Folder.",
+              "office": "REAL REAL TERRESTRIAL COMPUTER",
+              "point": null
+            },
+            "door_assignment": {
+              "required": "Signed Door-to-computer face identification.",
+              "standing": "held"
+            }
+          },
+          "supportMargins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "finiteFaceReceivers": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixteenSlotCount": 16,
+          "mountedMotor": null,
+          "fittedJoints": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "conjointPivotReentry": {
+        "pivotExact": false,
+        "before": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": -0.09026159689382252,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            2.572432781299808,
+            6.5,
+            1.7241069286684212
+          ]
+        },
+        "after": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "settledReturn": true,
+      "reload": true,
+      "turn": 0,
+      "material": null,
+      "folderPreview": {
+        "rootRead": true,
+        "previewTitle": "Garden Notes",
+        "returned": true
+      }
+    }
+  ],
+  "unchangedDatabase": true,
+  "pageErrors": [],
+  "verification": {
+    "focusedNative": 40,
+    "javascript": 325,
+    "fullNativeAggregate": "unexecuted",
+    "loadedFit": "held"
+  }
+}

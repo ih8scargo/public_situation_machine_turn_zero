@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="993.6pt" height="540pt" viewBox="0 0 993.6 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Earline Head A</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540
+L 993.6 540
+L 993.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 94.392 229.5
+L 169.06104 229.5
+L 169.06104 207.9
+L 94.392 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="131.72652" y="221.459375" transform="rotate(-0 131.72652 221.459375)">Face</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 169.06104 229.5
+L 293.50944 229.5
+L 293.50944 207.9
+L 169.06104 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="231.28524" y="221.459375" transform="rotate(-0 231.28524 221.459375)">Local office</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 293.50944 229.5
+L 426.2544 229.5
+L 426.2544 207.9
+L 293.50944 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="359.88192" y="221.459375" transform="rotate(-0 359.88192 221.459375)">U in A</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 426.2544 229.5
+L 558.99936 229.5
+L 558.99936 207.9
+L 426.2544 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="492.62688" y="221.459375" transform="rotate(-0 492.62688 221.459375)">V in A</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 558.99936 229.5
+L 691.74432 229.5
+L 691.74432 207.9
+L 558.99936 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="625.37184" y="221.459375" transform="rotate(-0 625.37184 221.459375)">N in A</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 691.74432 229.5
+L 824.48928 229.5
+L 824.48928 207.9
+L 691.74432 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="758.1168" y="221.459375" transform="rotate(-0 758.1168 221.459375)">N in B</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 824.48928 229.5
+L 924.048 229.5
+L 924.048 207.9
+L 824.48928 207.9
+z
+" style="fill: #dcebf0; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18344d" x="874.26864" y="221.459375" transform="rotate(-0 874.26864 221.459375)">Inverse ε</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 94.392 251.1
+L 169.06104 251.1
+L 169.06104 229.5
+L 94.392 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="243.059375" transform="rotate(-0 101.858904 243.059375)">−X</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 169.06104 251.1
+L 293.50944 251.1
+L 293.50944 229.5
+L 169.06104 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="243.059375" transform="rotate(-0 181.50588 243.059375)">lateral</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 293.50944 251.1
+L 426.2544 251.1
+L 426.2544 229.5
+L 293.50944 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="243.059375" transform="rotate(-0 306.783936 243.059375)">(0, 1, 0)</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 426.2544 251.1
+L 558.99936 251.1
+L 558.99936 229.5
+L 426.2544 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="243.059375" transform="rotate(-0 439.528896 243.059375)">(0, 0, -1)</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 558.99936 251.1
+L 691.74432 251.1
+L 691.74432 229.5
+L 558.99936 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="243.059375" transform="rotate(-0 572.273856 243.059375)">(-1, -0, -0)</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 691.74432 251.1
+L 824.48928 251.1
+L 824.48928 229.5
+L 691.74432 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="243.059375" transform="rotate(-0 705.018816 243.059375)">(-1, 0, 0)</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 824.48928 251.1
+L 924.048 251.1
+L 924.048 229.5
+L 824.48928 229.5
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="243.059375" transform="rotate(-0 834.445152 243.059375)">6.3e-16</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 94.392 272.7
+L 169.06104 272.7
+L 169.06104 251.1
+L 94.392 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="264.659375" transform="rotate(-0 101.858904 264.659375)">+X</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 169.06104 272.7
+L 293.50944 272.7
+L 293.50944 251.1
+L 169.06104 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="264.659375" transform="rotate(-0 181.50588 264.659375)">lateral</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 293.50944 272.7
+L 426.2544 272.7
+L 426.2544 251.1
+L 293.50944 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="264.659375" transform="rotate(-0 306.783936 264.659375)">(0, 1, 0)</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 426.2544 272.7
+L 558.99936 272.7
+L 558.99936 251.1
+L 426.2544 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="264.659375" transform="rotate(-0 439.528896 264.659375)">(0, 0, 1)</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 558.99936 272.7
+L 691.74432 272.7
+L 691.74432 251.1
+L 558.99936 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="264.659375" transform="rotate(-0 572.273856 264.659375)">(1, 0, 0)</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 691.74432 272.7
+L 824.48928 272.7
+L 824.48928 251.1
+L 691.74432 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="264.659375" transform="rotate(-0 705.018816 264.659375)">(1, 0, 0)</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 824.48928 272.7
+L 924.048 272.7
+L 924.048 251.1
+L 824.48928 251.1
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="264.659375" transform="rotate(-0 834.445152 264.659375)">6.3e-16</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 94.392 294.3
+L 169.06104 294.3
+L 169.06104 272.7
+L 94.392 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="286.259375" transform="rotate(-0 101.858904 286.259375)">−Y</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 169.06104 294.3
+L 293.50944 294.3
+L 293.50944 272.7
+L 169.06104 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="286.259375" transform="rotate(-0 181.50588 286.259375)">lateral</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 293.50944 294.3
+L 426.2544 294.3
+L 426.2544 272.7
+L 293.50944 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="286.259375" transform="rotate(-0 306.783936 286.259375)">(0, 0, 1)</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 426.2544 294.3
+L 558.99936 294.3
+L 558.99936 272.7
+L 426.2544 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="286.259375" transform="rotate(-0 439.528896 286.259375)">(-1, 0, 0)</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 558.99936 294.3
+L 691.74432 294.3
+L 691.74432 272.7
+L 558.99936 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="286.259375" transform="rotate(-0 572.273856 286.259375)">(-0, -1, -0)</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 691.74432 294.3
+L 824.48928 294.3
+L 824.48928 272.7
+L 691.74432 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="286.259375" transform="rotate(-0 705.018816 286.259375)">(0, 0, 1)</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 824.48928 294.3
+L 924.048 294.3
+L 924.048 272.7
+L 824.48928 272.7
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="286.259375" transform="rotate(-0 834.445152 286.259375)">6.3e-16</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 94.392 315.9
+L 169.06104 315.9
+L 169.06104 294.3
+L 94.392 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="307.859375" transform="rotate(-0 101.858904 307.859375)">+Y</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 169.06104 315.9
+L 293.50944 315.9
+L 293.50944 294.3
+L 169.06104 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="307.859375" transform="rotate(-0 181.50588 307.859375)">lateral</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 293.50944 315.9
+L 426.2544 315.9
+L 426.2544 294.3
+L 293.50944 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="307.859375" transform="rotate(-0 306.783936 307.859375)">(0, 0, 1)</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 426.2544 315.9
+L 558.99936 315.9
+L 558.99936 294.3
+L 426.2544 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="307.859375" transform="rotate(-0 439.528896 307.859375)">(1, 0, 0)</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 558.99936 315.9
+L 691.74432 315.9
+L 691.74432 294.3
+L 558.99936 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="307.859375" transform="rotate(-0 572.273856 307.859375)">(0, 1, 0)</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 691.74432 315.9
+L 824.48928 315.9
+L 824.48928 294.3
+L 691.74432 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="307.859375" transform="rotate(-0 705.018816 307.859375)">(0, 0, -1)</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 824.48928 315.9
+L 924.048 315.9
+L 924.048 294.3
+L 824.48928 294.3
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="307.859375" transform="rotate(-0 834.445152 307.859375)">6.3e-16</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 94.392 337.5
+L 169.06104 337.5
+L 169.06104 315.9
+L 94.392 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="329.459375" transform="rotate(-0 101.858904 329.459375)">−Z</text>
+    </g>
+    <g id="patch_38">
+     <path d="M 169.06104 337.5
+L 293.50944 337.5
+L 293.50944 315.9
+L 169.06104 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_37">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="329.459375" transform="rotate(-0 181.50588 329.459375)">end</text>
+    </g>
+    <g id="patch_39">
+     <path d="M 293.50944 337.5
+L 426.2544 337.5
+L 426.2544 315.9
+L 293.50944 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="329.459375" transform="rotate(-0 306.783936 329.459375)">(1, 0, 0)</text>
+    </g>
+    <g id="patch_40">
+     <path d="M 426.2544 337.5
+L 558.99936 337.5
+L 558.99936 315.9
+L 426.2544 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_39">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="329.459375" transform="rotate(-0 439.528896 329.459375)">(0, -1, 0)</text>
+    </g>
+    <g id="patch_41">
+     <path d="M 558.99936 337.5
+L 691.74432 337.5
+L 691.74432 315.9
+L 558.99936 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="329.459375" transform="rotate(-0 572.273856 329.459375)">(-0, -0, -1)</text>
+    </g>
+    <g id="patch_42">
+     <path d="M 691.74432 337.5
+L 824.48928 337.5
+L 824.48928 315.9
+L 691.74432 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="329.459375" transform="rotate(-0 705.018816 329.459375)">(0, -1, 0)</text>
+    </g>
+    <g id="patch_43">
+     <path d="M 824.48928 337.5
+L 924.048 337.5
+L 924.048 315.9
+L 824.48928 315.9
+z
+" style="fill: #f0f6f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="329.459375" transform="rotate(-0 834.445152 329.459375)">4.4e-16</text>
+    </g>
+    <g id="patch_44">
+     <path d="M 94.392 359.1
+L 169.06104 359.1
+L 169.06104 337.5
+L 94.392 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="101.858904" y="351.059375" transform="rotate(-0 101.858904 351.059375)">+Z</text>
+    </g>
+    <g id="patch_45">
+     <path d="M 169.06104 359.1
+L 293.50944 359.1
+L 293.50944 337.5
+L 169.06104 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="181.50588" y="351.059375" transform="rotate(-0 181.50588 351.059375)">end</text>
+    </g>
+    <g id="patch_46">
+     <path d="M 293.50944 359.1
+L 426.2544 359.1
+L 426.2544 337.5
+L 293.50944 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="306.783936" y="351.059375" transform="rotate(-0 306.783936 351.059375)">(1, 0, 0)</text>
+    </g>
+    <g id="patch_47">
+     <path d="M 426.2544 359.1
+L 558.99936 359.1
+L 558.99936 337.5
+L 426.2544 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_46">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="439.528896" y="351.059375" transform="rotate(-0 439.528896 351.059375)">(0, 1, 0)</text>
+    </g>
+    <g id="patch_48">
+     <path d="M 558.99936 359.1
+L 691.74432 359.1
+L 691.74432 337.5
+L 558.99936 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_47">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="572.273856" y="351.059375" transform="rotate(-0 572.273856 351.059375)">(0, 0, 1)</text>
+    </g>
+    <g id="patch_49">
+     <path d="M 691.74432 359.1
+L 824.48928 359.1
+L 824.48928 337.5
+L 691.74432 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="705.018816" y="351.059375" transform="rotate(-0 705.018816 351.059375)">(0, 1, 0)</text>
+    </g>
+    <g id="patch_50">
+     <path d="M 824.48928 359.1
+L 924.048 359.1
+L 924.048 337.5
+L 824.48928 337.5
+z
+" style="fill: #e8f0f2; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_49">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="834.445152" y="351.059375" transform="rotate(-0 834.445152 351.059375)">6.3e-16</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="74.52" y="32.4" transform="rotate(-0 74.52 32.4)">CR-153  /  PLATE 08     Four lateral faces and two ends</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 11.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18344d" x="74.52" y="71.066156" transform="rotate(-0 74.52 71.066156)">Local +Z bearing is A +Z and B +Y. Each face orders C1(−h,−h), C2(+h,−h), C3(+h,+h), C4(−h,+h).</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42576a" x="74.52" y="499.5" transform="rotate(-0 74.52 499.5)">Head A finite cube comparison · proper chart Q · native Monitor CENTER · mounted receiver NIL</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42576a" x="74.52" y="518.4" transform="rotate(-0 74.52 518.4)">EARLINE FROM HERE · Head A    |    9b7170b6cc41c8ed5ad9fc806d3352399142d725    |    EX-TENTS unless otherwise stated</text>
+  </g>
+ </g>
+</svg>
