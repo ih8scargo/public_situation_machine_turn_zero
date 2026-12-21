@@ -644,3 +644,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-137 Reciprocal Source Return](earline-tail-cr137-zero-stringing.md#reciprocal-source-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-138 Receiving Return](earline-tail-cr138-transverse-cob.md#receiving-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-138 B-first Reciprocal Source Return](earline-tail-cr138-transverse-cob.md#b-first-reciprocal-source-return)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-138 Receiving Return](earline-head-cr138-receiving.md)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-138 Independent Sounding Return](earline-head-cr138-sounding.md)
