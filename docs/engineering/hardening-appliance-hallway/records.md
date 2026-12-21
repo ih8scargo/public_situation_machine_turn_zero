@@ -682,3 +682,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-147 Receiving Return](earline-tail-cr147-outreading.md#receiving-return)
 - [EARLINE FROM HERE · Head A · XXXVI · CR-147 Receiving Return](earline-head-cr147-receiving.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-147 B-first Source Return](earline-tail-cr147-outreading.md#b-first-source-return) · .72 boundary, center ZERO, both source U addresses and reciprocal finite limits.
+- [EARLINE FROM HERE · Head A · XXXVI · CR-147 Independent Sounding Return](earline-head-cr147-sounding.md)

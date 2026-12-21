@@ -1,0 +1,2561 @@
+{
+  "U": [
+    {
+      "centerline_comparison": {
+        "A": {
+          "direction": [
+            0.4050466391888003,
+            0.520227319583613,
+            -0.7518648522445424
+          ],
+          "eye_gap": {
+            "gap": 0.4730437575734822,
+            "ray_parameter": 0.6928429126572868,
+            "segment_parameter": 0.8002545436034847
+          },
+          "from_center": [
+            1.131370849898476,
+            0,
+            0.4686291501015239
+          ],
+          "inverse_direction": [
+            -0.4050466391888003,
+            -0.520227319583613,
+            0.7518648522445424
+          ],
+          "toward_HERE": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "direction": [
+            0.4050466391888004,
+            -0.7518648522445424,
+            -0.520227319583613
+          ],
+          "eye_gap": {
+            "gap": 0.4730437575734822,
+            "ray_parameter": 0.6928429126572868,
+            "segment_parameter": 0.8002545436034847
+          },
+          "from_center": [
+            4.131370849898476,
+            5.488629150101524,
+            0.3999999999999999
+          ],
+          "inverse_direction": [
+            -0.4050466391888004,
+            0.7518648522445424,
+            0.520227319583613
+          ],
+          "toward_HERE": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "fixed_near": {
+        "c-pane-far": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.7165340960019506,
+          "point": [
+            1.936022730667967,
+            1.0334659039980494,
+            -1.025
+          ],
+          "t": 0.43061079333252056
+        },
+        "c-pane-near": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.7103068520201696,
+          "point": [
+            1.940871234680113,
+            1.0396931479798304,
+            -1.034
+          ],
+          "t": 0.43320547832492934
+        },
+        "c-slate": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.6096149360221939,
+          "point": [
+            1.941409957348129,
+            1.040385063977806,
+            -1.035
+          ],
+          "t": 0.43349377665741917
+        }
+      },
+      "glyph_face_comparison": {
+        "A": {
+          "direction": [
+            0.4417310221680379,
+            0.47707802297457425,
+            -0.7597830374844203
+          ],
+          "eye_gap": {
+            "gap": 0.5231391546179981,
+            "ray_parameter": 0.660247751958837,
+            "segment_parameter": 0.8272589692069447
+          },
+          "from_glyph_center": [
+            0.7778174593052012,
+            0.0,
+            0.8221825406947967
+          ],
+          "inverse_direction": [
+            -0.4417310221680379,
+            -0.47707802297457425,
+            0.7597830374844203
+          ],
+          "toward_HERE": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "direction": [
+            0.44173102216803783,
+            -0.7597830374844203,
+            -0.47707802297457413
+          ],
+          "eye_gap": {
+            "gap": 0.5231391546179978,
+            "ray_parameter": 0.6602477519588383,
+            "segment_parameter": 0.8272589692069447
+          },
+          "from_glyph_center": [
+            3.777817459305201,
+            5.842182540694797,
+            0.3999999999999999
+          ],
+          "inverse_direction": [
+            -0.44173102216803783,
+            0.7597830374844203,
+            0.47707802297457413
+          ],
+          "toward_HERE": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "identity": {
+        "glyph": "U",
+        "id": "inscription-letter-5",
+        "index": 5,
+        "interval": [
+          0.16,
+          0.2
+        ]
+      },
+      "pretend": {
+        "inverse_delta": 0.54,
+        "mark": null,
+        "normalized_delta": -0.54,
+        "origin": "N18/M19",
+        "scaled_by_hypothetical_four": -2.16
+      },
+      "purchase": 4.5,
+      "signed_mount": null,
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "word": "PUBLIC"
+    },
+    {
+      "centerline_comparison": {
+        "A": {
+          "direction": [
+            0.23059502433837745,
+            0.3476455974386748,
+            -0.9088280768835709
+          ],
+          "eye_gap": {
+            "gap": 0.4256245717178919,
+            "ray_parameter": 1.3979166078168295,
+            "segment_parameter": 0.7466496985028466
+          },
+          "from_center": [
+            1.6,
+            0.2893567291376131,
+            2.517722298161674
+          ],
+          "inverse_direction": [
+            -0.23059502433837745,
+            -0.3476455974386748,
+            0.9088280768835709
+          ],
+          "toward_HERE": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "direction": [
+            0.23059502433837753,
+            -0.9088280768835709,
+            -0.3476455974386748
+          ],
+          "eye_gap": {
+            "gap": 0.4256245717178919,
+            "ray_parameter": 1.3979166078168295,
+            "segment_parameter": 0.7466496985028466
+          },
+          "from_center": [
+            4.6,
+            7.537722298161674,
+            0.11064327086238679
+          ],
+          "inverse_direction": [
+            -0.23059502433837753,
+            0.9088280768835709,
+            0.3476455974386748
+          ],
+          "toward_HERE": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "fixed_near": {
+        "c-pane-far": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.10547848091993162,
+          "point": [
+            2.4988874302497592,
+            1.6445215190800684,
+            -1.0249999999999995
+          ],
+          "t": 0.6420624501783995
+        },
+        "c-pane-near": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.1020357941714356,
+          "point": [
+            2.50117098120052,
+            1.6479642058285644,
+            -1.0339999999999998
+          ],
+          "t": 0.6436935580003713
+        },
+        "c-slate": {
+          "crosses": false,
+          "finite": true,
+          "margin": -0.0016532734216025968,
+          "point": [
+            2.501424709083938,
+            1.6483467265783973,
+            -1.0350000000000001
+          ],
+          "t": 0.6438747922028127
+        }
+      },
+      "glyph_face_comparison": {
+        "A": {
+          "direction": [
+            0.3061726705245613,
+            0.3401164667182274,
+            -0.8891451427584629
+          ],
+          "eye_gap": {
+            "gap": 0.5151659148984232,
+            "ray_parameter": 1.111913469730906,
+            "segment_parameter": 0.7984832491295625
+          },
+          "from_glyph_center": [
+            1.1,
+            0.2893567291376131,
+            2.517722298161674
+          ],
+          "inverse_direction": [
+            -0.3061726705245613,
+            -0.3401164667182274,
+            0.8891451427584629
+          ],
+          "toward_HERE": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "B": {
+          "direction": [
+            0.3061726705245614,
+            -0.8891451427584629,
+            -0.3401164667182274
+          ],
+          "eye_gap": {
+            "gap": 0.5151659148984233,
+            "ray_parameter": 1.111913469730899,
+            "segment_parameter": 0.7984832491295634
+          },
+          "from_glyph_center": [
+            4.1,
+            7.537722298161674,
+            0.11064327086238679
+          ],
+          "inverse_direction": [
+            -0.3061726705245614,
+            0.8891451427584629,
+            0.3401164667182274
+          ],
+          "toward_HERE": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        }
+      },
+      "identity": {
+        "glyph": "U",
+        "id": "inscription-letter-13",
+        "index": 13,
+        "interval": [
+          0.48,
+          0.52
+        ]
+      },
+      "pretend": {
+        "inverse_delta": 0.22,
+        "mark": null,
+        "normalized_delta": -0.22,
+        "origin": "N18/M19",
+        "scaled_by_hypothetical_four": -0.88
+      },
+      "purchase": 12.5,
+      "signed_mount": null,
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "word": "SITUATION"
+    }
+  ],
+  "aperture_controls": {
+    "eye": {
+      "c-pane-far": {
+        "crosses": false,
+        "finite": true,
+        "margin": -0.1200000000000001,
+        "point": [
+          3.0,
+          1.63,
+          -1.025
+        ],
+        "t": 1.975
+      },
+      "c-pane-near": {
+        "crosses": false,
+        "finite": true,
+        "margin": -0.1200000000000001,
+        "point": [
+          3.0,
+          1.63,
+          -1.034
+        ],
+        "t": 1.966
+      },
+      "c-slate": {
+        "crosses": false,
+        "finite": true,
+        "margin": -0.020000000000000018,
+        "point": [
+          3.0,
+          1.63,
+          -1.035
+        ],
+        "t": 1.965
+      }
+    },
+    "light": {
+      "c-pane-far": {
+        "crosses": false,
+        "finite": false,
+        "margin": -0.5874090608043834,
+        "point": [
+          3.008838834764832,
+          3.637409060804383,
+          -1.025
+        ],
+        "t": -0.027532148154531
+      },
+      "c-pane-near": {
+        "crosses": false,
+        "finite": false,
+        "margin": -0.5900763226939616,
+        "point": [
+          3.0120208152801715,
+          3.6400763226939614,
+          -1.034
+        ],
+        "t": -0.03744372149016233
+      },
+      "c-slate": {
+        "crosses": false,
+        "finite": false,
+        "margin": -0.4903726851261365,
+        "point": [
+          3.0123743686707645,
+          3.6403726851261364,
+          -1.035
+        ],
+        "t": -0.038545007416343445
+      }
+    }
+  },
+  "bar": {
+    "extents": {
+      "bar_extents": 26,
+      "letter_extents": 25,
+      "ordered_signed_measure": null
+    },
+    "middle": {
+      "glyph": "U",
+      "id": "inscription-letter-13",
+      "index": 13,
+      "interval": [
+        0.48,
+        0.52
+      ]
+    },
+    "mounting": null,
+    "opening": {
+      "address": [
+        18,
+        19
+      ],
+      "registered_boundary": 0.72,
+      "signed_open_faces": null
+    },
+    "pivot": [
+      3,
+      1.1,
+      -1
+    ],
+    "source": "civic-registration.json#/registration/inscription/letters"
+  },
+  "bodily": {
+    "A": {
+      "degrees": 0,
+      "eye": {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      },
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.32103687352042604,
+          -0.2691058017993423,
+          0.9080294011088863
+        ],
+        "origin": [
+          3,
+          3.63,
+          -1
+        ]
+      },
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "B": {
+      "degrees": 0,
+      "eye": {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      },
+      "hips": {
+        "left": [
+          6.187101451878825,
+          1.8983202279143248,
+          -0.78
+        ],
+        "right": [
+          5.842418738324553,
+          1.95909709009775,
+          -0.78
+        ]
+      },
+      "light": {
+        "direction": [
+          -0.3210368735204261,
+          0.9080294011088865,
+          0.2691058017993422
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ]
+      },
+      "sacral": [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      "seat": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ]
+    },
+    "depth": 0.7000000000000002,
+    "fraction": 0.7499999999999997,
+    "pan": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ]
+  },
+  "executable": "bd7005b8504931dbdb165a0dfbbfb54f7c1c41ed",
+  "finite_faces": {
+    "c-pane-far": [
+      [
+        [
+          2.2,
+          1.75,
+          -1.025
+        ],
+        [
+          3.8,
+          1.75,
+          -1.025
+        ],
+        [
+          3.8,
+          3.05,
+          -1.025
+        ],
+        [
+          2.2,
+          3.05,
+          -1.025
+        ],
+        [
+          2.2,
+          1.75,
+          -1.025
+        ]
+      ]
+    ],
+    "c-pane-near": [
+      [
+        [
+          2.2,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          1.75,
+          -1.034
+        ],
+        [
+          3.8,
+          3.05,
+          -1.034
+        ],
+        [
+          2.2,
+          3.05,
+          -1.034
+        ],
+        [
+          2.2,
+          1.75,
+          -1.034
+        ]
+      ]
+    ],
+    "c-slate": [
+      [
+        [
+          2.1,
+          1.65,
+          -1.035
+        ],
+        [
+          3.9,
+          1.65,
+          -1.035
+        ],
+        [
+          3.9,
+          3.15,
+          -1.035
+        ],
+        [
+          2.1,
+          3.15,
+          -1.035
+        ],
+        [
+          2.1,
+          1.65,
+          -1.035
+        ]
+      ]
+    ]
+  },
+  "helical": [
+    {
+      "A": [
+        4.5,
+        -1,
+        -3.0000000000000004
+      ],
+      "B": [
+        7.5,
+        2.019999999999999,
+        1.4
+      ],
+      "index": 0,
+      "ordinal": 0,
+      "return_residual": 0.0,
+      "sample": 96
+    },
+    {
+      "A": [
+        4.060660171779821,
+        -0.875,
+        -4.060660171779822
+      ],
+      "B": [
+        7.060660171779821,
+        0.9593398282201777,
+        1.275
+      ],
+      "index": 1,
+      "ordinal": 1,
+      "return_residual": 0.0,
+      "sample": 84
+    },
+    {
+      "A": [
+        2.9999999999999996,
+        -0.75,
+        -4.5
+      ],
+      "B": [
+        6.0,
+        0.5199999999999996,
+        1.15
+      ],
+      "index": 2,
+      "ordinal": 2,
+      "return_residual": 4.440892098500626e-16,
+      "sample": 72
+    },
+    {
+      "A": [
+        1.9393398282201784,
+        -0.625,
+        -4.060660171779821
+      ],
+      "B": [
+        4.939339828220178,
+        0.9593398282201786,
+        1.025
+      ],
+      "index": 3,
+      "ordinal": 3,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 60
+    },
+    {
+      "A": [
+        1.5,
+        -0.5,
+        -3.0
+      ],
+      "B": [
+        4.5,
+        2.0199999999999996,
+        0.8999999999999999
+      ],
+      "index": 4,
+      "ordinal": 4,
+      "return_residual": 0.0,
+      "sample": 48
+    },
+    {
+      "A": [
+        1.9393398282201788,
+        -0.375,
+        -1.9393398282201786
+      ],
+      "B": [
+        4.939339828220179,
+        3.080660171779821,
+        0.7749999999999999
+      ],
+      "index": 5,
+      "ordinal": 5,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 36
+    },
+    {
+      "A": [
+        3.0,
+        -0.25,
+        -1.5
+      ],
+      "B": [
+        6.0,
+        3.5199999999999996,
+        0.6499999999999999
+      ],
+      "index": 6,
+      "ordinal": 6,
+      "return_residual": 0.0,
+      "sample": 24
+    },
+    {
+      "A": [
+        4.060660171779821,
+        -0.125,
+        -1.9393398282201788
+      ],
+      "B": [
+        7.060660171779821,
+        3.0806601717798205,
+        0.5249999999999999
+      ],
+      "index": 7,
+      "ordinal": 7,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 12
+    },
+    {
+      "A": [
+        4.5,
+        0,
+        -3.0
+      ],
+      "B": [
+        7.5,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "index": 8,
+      "ordinal": 0,
+      "return_residual": 0.0,
+      "sample": 96
+    },
+    {
+      "A": [
+        4.060660171779821,
+        0.125,
+        -4.060660171779821
+      ],
+      "B": [
+        7.060660171779821,
+        0.9593398282201786,
+        0.2749999999999999
+      ],
+      "index": 9,
+      "ordinal": 1,
+      "return_residual": 0.0,
+      "sample": 84
+    },
+    {
+      "A": [
+        2.9999999999999996,
+        0.25,
+        -4.5
+      ],
+      "B": [
+        6.0,
+        0.5199999999999996,
+        0.1499999999999999
+      ],
+      "index": 10,
+      "ordinal": 2,
+      "return_residual": 4.440892098500626e-16,
+      "sample": 72
+    },
+    {
+      "A": [
+        1.9393398282201784,
+        0.375,
+        -4.060660171779821
+      ],
+      "B": [
+        4.939339828220178,
+        0.9593398282201786,
+        0.02499999999999991
+      ],
+      "index": 11,
+      "ordinal": 3,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 60
+    },
+    {
+      "A": [
+        1.5,
+        0.5,
+        -2.9999999999999996
+      ],
+      "B": [
+        4.5,
+        2.02,
+        -0.10000000000000009
+      ],
+      "index": 12,
+      "ordinal": 4,
+      "return_residual": 0.0,
+      "sample": 48
+    },
+    {
+      "A": [
+        1.9393398282201788,
+        0.625,
+        -1.9393398282201781
+      ],
+      "B": [
+        4.939339828220179,
+        3.0806601717798214,
+        -0.2250000000000001
+      ],
+      "index": 13,
+      "ordinal": 5,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 36
+    },
+    {
+      "A": [
+        3.0,
+        0.75,
+        -1.4999999999999996
+      ],
+      "B": [
+        6.0,
+        3.52,
+        -0.3500000000000001
+      ],
+      "index": 14,
+      "ordinal": 6,
+      "return_residual": 0.0,
+      "sample": 24
+    },
+    {
+      "A": [
+        4.060660171779821,
+        0.875,
+        -1.9393398282201784
+      ],
+      "B": [
+        7.060660171779821,
+        3.0806601717798214,
+        -0.4750000000000001
+      ],
+      "index": 15,
+      "ordinal": 7,
+      "return_residual": 2.220446049250313e-16,
+      "sample": 12
+    },
+    {
+      "A": [
+        4.5,
+        1,
+        -2.9999999999999996
+      ],
+      "B": [
+        7.5,
+        2.02,
+        -0.6000000000000001
+      ],
+      "index": 16,
+      "ordinal": 0,
+      "return_residual": 0.0,
+      "sample": 96
+    }
+  ],
+  "law": {
+    "authority": "37c049fd798ce9bf1016d5070f3accc5de9d3247",
+    "extent_correspondence": {
+      "bar_extents": 26,
+      "letter_extents": 25,
+      "ordered_signed_measure": null
+    },
+    "gallery": {
+      "signed_cage_mount": null,
+      "transform": "Rail Line only"
+    },
+    "half_turn": {
+      "degrees": 180,
+      "intermediate_normal": null,
+      "moving_axis": null,
+      "receiving_assent": null
+    },
+    "obligations": [
+      "CI-085",
+      "CI-086"
+    ],
+    "opening": {
+      "address": [
+        18,
+        19
+      ],
+      "clear_forward_line": null,
+      "phase": null,
+      "registered_boundary": 0.72,
+      "signed_open_faces": null
+    }
+  },
+  "opening_source": [
+    {
+      "first": [
+        1.6,
+        1.3221629157329113,
+        3.175692404819533
+      ],
+      "id": "inscription-letter-18",
+      "last": [
+        1.6,
+        1.5999999999999999,
+        3.2
+      ]
+    },
+    {
+      "first": [
+        1.6,
+        1.5999999999999999,
+        3.2
+      ],
+      "id": "inscription-letter-19",
+      "last": [
+        1.6401153405090825,
+        1.956033494330103,
+        3.2
+      ]
+    }
+  ],
+  "paired_four_optics": {
+    "A": {
+      "aimed_separation": 0.9570597021083519,
+      "eye": {
+        "aimed": {
+          "inside": true,
+          "point": [
+            4.584612030529601,
+            1.63,
+            -1.7034992477485082
+          ],
+          "t": 2.0474153188563937,
+          "uv": [
+            0.640263553741609,
+            0.5478632941801779
+          ]
+        },
+        "fixed": {
+          "inside": false,
+          "point": [
+            3.0,
+            1.63,
+            -9.750952286007891
+          ],
+          "t": -6.750952286007891,
+          "uv": [
+            2.594239031652184,
+            1.169563231744291
+          ]
+        }
+      },
+      "light": {
+        "aimed": {
+          "inside": true,
+          "point": [
+            4.766750718315835,
+            2.215672371001433,
+            -0.9688043140128826
+          ],
+          "t": 2.263339107081048,
+          "uv": [
+            0.4156694432234858,
+            0.6303568703425434
+          ]
+        },
+        "fixed": {
+          "inside": false,
+          "point": [
+            4.231345737463611,
+            4.662162686917223,
+            -4.482771683782685
+          ],
+          "t": -3.835527439452425,
+          "uv": [
+            1.0758740757648542,
+            1.4835134183281944
+          ]
+        }
+      }
+    },
+    "B": {
+      "aimed_separation": 0.9570597021083511,
+      "eye": {
+        "aimed": {
+          "inside": true,
+          "point": [
+            7.584612030529602,
+            3.3165007522514918,
+            -1.23
+          ],
+          "t": 2.0474153188563946,
+          "uv": [
+            0.6402635537416089,
+            0.547863294180178
+          ]
+        },
+        "fixed": {
+          "inside": false,
+          "point": [
+            6.0,
+            -4.730952286007885,
+            -1.23
+          ],
+          "t": -6.750952286007885,
+          "uv": [
+            2.594239031652183,
+            1.169563231744291
+          ]
+        }
+      },
+      "light": {
+        "aimed": {
+          "inside": true,
+          "point": [
+            7.766750718315836,
+            4.051195685987117,
+            -1.8156723710014329
+          ],
+          "t": 2.2633391070810487,
+          "uv": [
+            0.41566944322348576,
+            0.6303568703425434
+          ]
+        },
+        "fixed": {
+          "inside": false,
+          "point": [
+            7.231345737463611,
+            0.5372283162173144,
+            -4.262162686917222
+          ],
+          "t": -3.8355274394524237,
+          "uv": [
+            1.0758740757648544,
+            1.4835134183281944
+          ]
+        }
+      }
+    }
+  },
+  "physical_bar_A": [
+    [
+      1.8,
+      1.0999999999999999,
+      -1
+    ],
+    [
+      4.2,
+      1.0999999999999999,
+      -1
+    ]
+  ],
+  "physical_bar_B": [
+    [
+      4.8,
+      4.02,
+      -0.7
+    ],
+    [
+      7.2,
+      4.02,
+      -0.7
+    ]
+  ],
+  "signed_basis": {
+    "columns": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "offset": [
+      3.0,
+      5.02,
+      0.3999999999999999
+    ]
+  },
+  "source_controls": {
+    "duplicate_u": {
+      "refusal": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+    },
+    "foreign": {
+      "refusal": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+    },
+    "integrated": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+    ],
+    "omitted": {
+      "refusal": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+    }
+  },
+  "station_refusals": {
+    "A": [
+      null,
+      null
+    ],
+    "B": [
+      null,
+      null
+    ]
+  },
+  "supported_coupling": [
+    {
+      "preview_at_4_margin": [
+        0.8000000000000003,
+        -0.39999999999999947
+      ],
+      "refusal": null,
+      "supported_five": {
+        "A": {
+          "mounted": null,
+          "opening_tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": "confirmed",
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "mounted": null,
+          "opening_tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "phase": "confirmed",
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      },
+      "unmarked": {
+        "geometry": {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ]
+        },
+        "material_receipt": null,
+        "no_draft": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "plane_persisted": true,
+        "zero_marks": "Recover the exact authored File and elected same-Pocketing prospect."
+      }
+    },
+    {
+      "preview_at_4_margin": [
+        0.8000000000000003,
+        -0.39999999999999947
+      ],
+      "refusal": null,
+      "supported_five": {
+        "A": {
+          "mounted": null,
+          "opening_tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": "confirmed",
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "mounted": null,
+          "opening_tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "phase": "confirmed",
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      },
+      "unmarked": {
+        "geometry": {
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "corners": [
+            [
+              4.231885735620983,
+              -0.3700000000000001,
+              0.5920284025175127
+            ],
+            [
+              6.764836896650033,
+              -0.3700000000000001,
+              -2.5038007942957714
+            ],
+            [
+              6.764836896650033,
+              3.63,
+              -2.5038007942957714
+            ],
+            [
+              4.231885735620983,
+              3.63,
+              0.5920284025175127
+            ]
+          ]
+        },
+        "material_receipt": null,
+        "no_draft": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "plane_persisted": true,
+        "zero_marks": "Recover the exact authored File and elected same-Pocketing prospect."
+      }
+    },
+    {
+      "preview_at_4_margin": [
+        0.8000000000000003,
+        -0.39999999999999947
+      ],
+      "refusal": "Recover the matching saved ROOMING election, Head, File and signed material LOCK.",
+      "supported_five": null,
+      "unmarked": {
+        "geometry": {
+          "center": [
+            5.450868481866213,
+            1.5799999999999998,
+            -0.8978393984488803
+          ],
+          "corners": [
+            [
+              4.184392901351688,
+              -0.42000000000000015,
+              0.6500751999577618
+            ],
+            [
+              6.717344062380739,
+              -0.42000000000000015,
+              -2.4457539968555224
+            ],
+            [
+              6.717344062380739,
+              3.58,
+              -2.4457539968555224
+            ],
+            [
+              4.184392901351688,
+              3.58,
+              0.6500751999577618
+            ]
+          ]
+        },
+        "material_receipt": null,
+        "no_draft": "Recover the exact authored File and elected same-Pocketing prospect.",
+        "plane_persisted": true,
+        "zero_marks": "Recover the exact authored File and elected same-Pocketing prospect."
+      }
+    }
+  ],
+  "table_OAG": {
+    "foreign": "Elect two registered invariant Table marks at NINTH.",
+    "forward": {
+      "authored_file": null,
+      "charts": {
+        "A": {
+          "basis": {
+            "across": [
+              1,
+              0,
+              0
+            ],
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ]
+          },
+          "displacement": [
+            -2.121320343559642,
+            0.0,
+            -2.121320343559642
+          ],
+          "from": [
+            7.060660171779821,
+            2.98,
+            -0.9393398282201788
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "point": [
+                6,
+                3.02,
+                -2
+              ],
+              "source": "Computatorium.registration/0"
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "point": [
+                4.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "point": [
+                5.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "point": [
+                6.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "point": [
+                7.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -0.9393398282201788
+              ],
+              "source": "composition.json#/things/table-supports/paths/0/0"
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -0.9393398282201786
+              ],
+              "source": "composition.json#/things/table-supports/paths/1/0"
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -3.060660171779821
+              ],
+              "source": "composition.json#/things/table-supports/paths/2/0"
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -3.0606601717798214
+              ],
+              "source": "composition.json#/things/table-supports/paths/3/0"
+            }
+          ],
+          "ninth": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "toward": [
+            4.939339828220179,
+            2.98,
+            -3.060660171779821
+          ]
+        },
+        "B": {
+          "basis": {
+            "across": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "out": [
+              0.0,
+              0.7071067811865479,
+              -0.707106781186547
+            ],
+            "up": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          },
+          "displacement": [
+            -2.121320343559642,
+            -2.121320343559642,
+            0.0
+          ],
+          "from": [
+            10.060660171779821,
+            4.0806601717798205,
+            -2.58
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "point": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "Computatorium.registration/0"
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "point": [
+                7.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "point": [
+                8.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "point": [
+                9.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "point": [
+                10.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "point": [
+                10.060660171779821,
+                4.0806601717798205,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/0/0"
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "point": [
+                7.939339828220179,
+                4.0806601717798205,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/1/0"
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "point": [
+                7.939339828220179,
+                1.9593398282201786,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/2/0"
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "point": [
+                10.060660171779821,
+                1.9593398282201782,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/3/0"
+            }
+          ],
+          "ninth": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "toward": [
+            7.939339828220179,
+            1.9593398282201786,
+            -2.58
+          ]
+        }
+      },
+      "from": "table-support-1",
+      "from_ninth": {
+        "across": 2.9693398282201793,
+        "out_by": -2.9142135623730927,
+        "up_by": 1.1306601717798177
+      },
+      "inscription_binding": null,
+      "inverse_residual": 0.0,
+      "marks": [
+        {
+          "id": "table-center",
+          "label": "Finished Table center",
+          "point": [
+            6,
+            3.02,
+            -2
+          ],
+          "source": "Computatorium.registration/0"
+        },
+        {
+          "id": "table-left",
+          "label": "Left end of ACROSS",
+          "point": [
+            4.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds"
+        },
+        {
+          "id": "table-diameter-one",
+          "label": "ONE from left along diameter",
+          "point": [
+            5.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+        },
+        {
+          "id": "table-diameter-two",
+          "label": "TWO from left along diameter",
+          "point": [
+            6.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+        },
+        {
+          "id": "table-right",
+          "label": "Right end of ACROSS",
+          "point": [
+            7.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds"
+        },
+        {
+          "id": "table-support-1",
+          "label": "Table support 1",
+          "point": [
+            7.060660171779821,
+            2.98,
+            -0.9393398282201788
+          ],
+          "source": "composition.json#/things/table-supports/paths/0/0"
+        },
+        {
+          "id": "table-support-2",
+          "label": "Table support 2",
+          "point": [
+            4.939339828220179,
+            2.98,
+            -0.9393398282201786
+          ],
+          "source": "composition.json#/things/table-supports/paths/1/0"
+        },
+        {
+          "id": "table-support-3",
+          "label": "Table support 3",
+          "point": [
+            4.939339828220179,
+            2.98,
+            -3.060660171779821
+          ],
+          "source": "composition.json#/things/table-supports/paths/2/0"
+        },
+        {
+          "id": "table-support-4",
+          "label": "Table support 4",
+          "point": [
+            7.060660171779821,
+            2.98,
+            -3.0606601717798214
+          ],
+          "source": "composition.json#/things/table-supports/paths/3/0"
+        }
+      ],
+      "mounted_gauge": null,
+      "offset": {
+        "across": -2.121320343559642,
+        "out_by": -2.999999999999997,
+        "up_by": 2.1213203435596384
+      },
+      "phase": "Regarding",
+      "preceding_turn": 0,
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "toward": "table-support-3",
+      "versus_return": {
+        "across": 2.121320343559642,
+        "out_by": 2.999999999999997,
+        "up_by": -2.1213203435596384
+      },
+      "why": "A persistent Table mark address in the authored TERM remains unregistered."
+    },
+    "return_read": {
+      "authored_file": null,
+      "charts": {
+        "A": {
+          "basis": {
+            "across": [
+              1,
+              0,
+              0
+            ],
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ]
+          },
+          "displacement": [
+            2.121320343559642,
+            0.0,
+            2.121320343559642
+          ],
+          "from": [
+            4.939339828220179,
+            2.98,
+            -3.060660171779821
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "point": [
+                6,
+                3.02,
+                -2
+              ],
+              "source": "Computatorium.registration/0"
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "point": [
+                4.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "point": [
+                5.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "point": [
+                6.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "point": [
+                7.5,
+                3.02,
+                -2
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -0.9393398282201788
+              ],
+              "source": "composition.json#/things/table-supports/paths/0/0"
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -0.9393398282201786
+              ],
+              "source": "composition.json#/things/table-supports/paths/1/0"
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -3.060660171779821
+              ],
+              "source": "composition.json#/things/table-supports/paths/2/0"
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -3.0606601717798214
+              ],
+              "source": "composition.json#/things/table-supports/paths/3/0"
+            }
+          ],
+          "ninth": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "toward": [
+            7.060660171779821,
+            2.98,
+            -0.9393398282201788
+          ]
+        },
+        "B": {
+          "basis": {
+            "across": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "out": [
+              0.0,
+              0.7071067811865479,
+              -0.707106781186547
+            ],
+            "up": [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          },
+          "displacement": [
+            2.121320343559642,
+            2.121320343559642,
+            0.0
+          ],
+          "from": [
+            7.939339828220179,
+            1.9593398282201786,
+            -2.58
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "point": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "Computatorium.registration/0"
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "point": [
+                7.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "point": [
+                8.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "point": [
+                9.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "point": [
+                10.5,
+                3.0199999999999996,
+                -2.62
+              ],
+              "source": "source-world.json#/stock/cb:table/bounds"
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "point": [
+                10.060660171779821,
+                4.0806601717798205,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/0/0"
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "point": [
+                7.939339828220179,
+                4.0806601717798205,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/1/0"
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "point": [
+                7.939339828220179,
+                1.9593398282201786,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/2/0"
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "point": [
+                10.060660171779821,
+                1.9593398282201782,
+                -2.58
+              ],
+              "source": "composition.json#/things/table-supports/paths/3/0"
+            }
+          ],
+          "ninth": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "toward": [
+            10.060660171779821,
+            4.0806601717798205,
+            -2.58
+          ]
+        }
+      },
+      "from": "table-support-3",
+      "from_ninth": {
+        "across": 5.090660171779821,
+        "out_by": 0.08578643762690476,
+        "up_by": -0.9906601717798212
+      },
+      "inscription_binding": null,
+      "inverse_residual": 2.220446049250313e-16,
+      "marks": [
+        {
+          "id": "table-center",
+          "label": "Finished Table center",
+          "point": [
+            6,
+            3.02,
+            -2
+          ],
+          "source": "Computatorium.registration/0"
+        },
+        {
+          "id": "table-left",
+          "label": "Left end of ACROSS",
+          "point": [
+            4.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds"
+        },
+        {
+          "id": "table-diameter-one",
+          "label": "ONE from left along diameter",
+          "point": [
+            5.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+        },
+        {
+          "id": "table-diameter-two",
+          "label": "TWO from left along diameter",
+          "point": [
+            6.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds \u00b7 derived"
+        },
+        {
+          "id": "table-right",
+          "label": "Right end of ACROSS",
+          "point": [
+            7.5,
+            3.02,
+            -2
+          ],
+          "source": "source-world.json#/stock/cb:table/bounds"
+        },
+        {
+          "id": "table-support-1",
+          "label": "Table support 1",
+          "point": [
+            7.060660171779821,
+            2.98,
+            -0.9393398282201788
+          ],
+          "source": "composition.json#/things/table-supports/paths/0/0"
+        },
+        {
+          "id": "table-support-2",
+          "label": "Table support 2",
+          "point": [
+            4.939339828220179,
+            2.98,
+            -0.9393398282201786
+          ],
+          "source": "composition.json#/things/table-supports/paths/1/0"
+        },
+        {
+          "id": "table-support-3",
+          "label": "Table support 3",
+          "point": [
+            4.939339828220179,
+            2.98,
+            -3.060660171779821
+          ],
+          "source": "composition.json#/things/table-supports/paths/2/0"
+        },
+        {
+          "id": "table-support-4",
+          "label": "Table support 4",
+          "point": [
+            7.060660171779821,
+            2.98,
+            -3.0606601717798214
+          ],
+          "source": "composition.json#/things/table-supports/paths/3/0"
+        }
+      ],
+      "mounted_gauge": null,
+      "offset": {
+        "across": 2.121320343559642,
+        "out_by": 2.999999999999997,
+        "up_by": -2.1213203435596384
+      },
+      "phase": "Regarding",
+      "preceding_turn": 0,
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "toward": "table-support-1",
+      "versus_return": {
+        "across": -2.121320343559642,
+        "out_by": -2.999999999999997,
+        "up_by": 2.1213203435596384
+      },
+      "why": "A persistent Table mark address in the authored TERM remains unregistered."
+    }
+  },
+  "valve_finite_return": {
+    "faceExtents": [
+      0.9599999999999997,
+      0.21999999999999975
+    ],
+    "nearestSegment": [
+      [
+        3.18,
+        1.275,
+        -3.02
+      ],
+      [
+        2.348530248252199,
+        1.275,
+        -1.9355798568092555
+      ]
+    ],
+    "parallelLineDistance": 1.36649515002044,
+    "pointDistance": 1.3691362222326109,
+    "return": [
+      [
+        2.348530248252199,
+        1.275,
+        -1.9355798568092555
+      ],
+      [
+        3.18,
+        1.275,
+        -3.02
+      ]
+    ],
+    "segmentAddress": [
+      0.08499999999999996,
+      0.28
+    ],
+    "segmentDistance": 1.36649515002044,
+    "signedLateralExcess": 0.8933252108686314,
+    "signedVerticalExcess": -0.08499999999999995
+  },
+  "zero": {
+    "10": {
+      "pairs": [
+        [
+          0,
+          -5
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          3,
+          -2
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "refusals": [
+        [
+          "offset_index",
+          -1
+        ],
+        [
+          "offset_index",
+          11
+        ],
+        [
+          "offset_index",
+          5.5
+        ],
+        [
+          "restore",
+          -6
+        ],
+        [
+          "restore",
+          6
+        ],
+        [
+          "restore",
+          0.5
+        ]
+      ]
+    },
+    "12": {
+      "pairs": [
+        [
+          0,
+          -6
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "refusals": [
+        [
+          "offset_index",
+          -1
+        ],
+        [
+          "offset_index",
+          13
+        ],
+        [
+          "offset_index",
+          6.5
+        ],
+        [
+          "restore",
+          -7
+        ],
+        [
+          "restore",
+          7
+        ],
+        [
+          "restore",
+          0.5
+        ]
+      ]
+    },
+    "16": {
+      "pairs": [
+        [
+          0,
+          -8
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          5,
+          -3
+        ],
+        [
+          6,
+          -2
+        ],
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "refusals": [
+        [
+          "offset_index",
+          -1
+        ],
+        [
+          "offset_index",
+          17
+        ],
+        [
+          "offset_index",
+          8.5
+        ],
+        [
+          "restore",
+          -9
+        ],
+        [
+          "restore",
+          9
+        ],
+        [
+          "restore",
+          0.5
+        ]
+      ]
+    },
+    "24": {
+      "pairs": [
+        [
+          0,
+          -12
+        ],
+        [
+          1,
+          -11
+        ],
+        [
+          2,
+          -10
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          4,
+          -8
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          6,
+          -6
+        ],
+        [
+          7,
+          -5
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          9,
+          -3
+        ],
+        [
+          10,
+          -2
+        ],
+        [
+          11,
+          -1
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          20,
+          8
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          22,
+          10
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "refusals": [
+        [
+          "offset_index",
+          -1
+        ],
+        [
+          "offset_index",
+          25
+        ],
+        [
+          "offset_index",
+          12.5
+        ],
+        [
+          "restore",
+          -13
+        ],
+        [
+          "restore",
+          13
+        ],
+        [
+          "restore",
+          0.5
+        ]
+      ]
+    }
+  }
+}
