@@ -17,6 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     TheatreStanding
   }
 
+  alias PublicSituationMachineTurnZero.Grounding.SeventeenthReference
+
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, unit: 1]
 
   @prepared "ROOMING/01"
@@ -388,7 +390,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
       material_receipt: nil
     }
 
-    with [^receiver, ^address] <- road["receivingAddress"],
+    with [^receiver, road_address] <- road["receivingAddress"],
+         true <- SeventeenthReference.bounded_address?(address),
+         true <- SeventeenthReference.bounded_address?(road_address),
+         true <- road_address == address,
          [terminal, toward] <- line,
          %{"basis" => terminal_basis} <- road["receivingFrame"],
          %{"threshold" => threshold, "bearing" => bearing} <- room,

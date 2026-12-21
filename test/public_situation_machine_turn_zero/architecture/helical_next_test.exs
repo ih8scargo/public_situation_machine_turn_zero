@@ -192,6 +192,91 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNextTest do
     assert pivot.succeeding_projection.mounted == false
   end
 
+  test "terminal YT reads identical bounded numeric addresses and preserves the filed representation" do
+    for {filed, elected} <- [
+          {[0, 0], [0.0, 0.0]},
+          {[0.0, 0.0], [0, 0]},
+          {[0, 0.0], [0.0, 0]},
+          {[0.25, -0.25], [0.25, -0.25]}
+        ] do
+      first = first_pocketing()
+      candidate = InauguralComingAboard.successor_candidate(first)
+
+      assert {:ok, lock} =
+               InauguralComingAboard.successor_prospect(
+                 first,
+                 Map.merge(candidate, %{"address" => filed, "placement" => "from-within"})
+               )
+
+      assert {:ok, next} =
+               CardMotor.command(first, :ft, "inaugural_successor", %{
+                 "holding" => "personal",
+                 "face" => "A",
+                 "lock" => lock,
+                 "expected_sequence" => first["sequence"]
+               })
+
+      %{"point" => [x, y, z] = terminal, "pocketBasis" => basis} = lock["receiver"]["reference"]
+      line = [terminal, [x, y + 6, z]]
+
+      road = %{
+        "receivingAddress" => [candidate["source"], elected],
+        "receivingFrame" => %{"basis" => basis}
+      }
+
+      comparison = InauguralComingAboard.terminal_succession(next, "personal", road, line)
+      assert comparison.standing == "registered locative comparison"
+      assert comparison.address === filed
+      assert comparison.locative_revision == lock["authoredRevision"]
+      assert comparison.material_receipt == nil
+      assert comparison.charts["A"].toward == terminal
+
+      assert comparison.charts["B"].return ==
+               Enum.map(comparison.charts["A"].return, &CardRelationings.point(&1, "B"))
+
+      for wrong <- [
+            [hd(filed) + 0.000000000001, List.last(filed)],
+            ["0", 0],
+            [0],
+            [0, 0, 0],
+            {0, 0},
+            [false, 0],
+            [8, 8],
+            nil
+          ] do
+        mismatch = Map.put(road, "receivingAddress", [candidate["source"], wrong])
+
+        assert %{standing: "receiver mismatch"} =
+                 InauguralComingAboard.terminal_succession(next, "personal", mismatch, line)
+      end
+
+      mismatch = Map.put(road, "receivingAddress", [candidate["predecessor"]["pocket"], elected])
+
+      assert %{standing: "receiver mismatch"} =
+               InauguralComingAboard.terminal_succession(next, "personal", mismatch, line)
+
+      assert %{standing: "receiver mismatch"} =
+               InauguralComingAboard.terminal_succession(next, "personal", road, [
+                 [x + 0.001, y, z],
+                 [x + 0.001, y + 6, z]
+               ])
+
+      for invalid <- [
+            put_in(next, ["inaugural_coming_aboard", "phase"], "within"),
+            put_in(next, ["inaugural_coming_aboard", "successor", "authoredRevision"], "foreign")
+          ] do
+        assert %{standing: "unregistered"} =
+                 InauguralComingAboard.terminal_succession(invalid, "personal", road, line)
+      end
+
+      assert %{standing: "unregistered"} =
+               InauguralComingAboard.terminal_succession(next, "foreign", road, line)
+
+      assert lock == get_in(next, ["inaugural_coming_aboard", "successor"])
+      assert TheatreStanding.current_turn(next) == nil
+    end
+  end
+
   test "ON-ON carries the one authored extent through both charts and returns to the exact station" do
     {:ok, cards} =
       CardMotor.command(first_pocketing(), :ft, "ordinary_text", %{
