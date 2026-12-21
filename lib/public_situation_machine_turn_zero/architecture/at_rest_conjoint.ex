@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AnchoredProjectioning,
     AtRestAxleSection,
     AtRestBodilySection,
+    AtRestFifthRegarding,
     AtRestNativeIII,
     AtRestOagRegarding,
     AtRestOutreading,
@@ -318,6 +319,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     |> with_motor_course(law.u13, body, current)
     |> then(&Map.put(&1, :seam_regarding, AtRestSeamRegarding.read(&1)))
     |> then(&Map.put(&1, :oag_regarding, AtRestOagRegarding.read(&1, cards, sources)))
+    |> then(&Map.put(&1, :fifth_regarding, AtRestFifthRegarding.read(&1, cards)))
   end
 
   defp with_motor_course(reading, u13, body, current) do

@@ -244,6 +244,56 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "Registrationing and FIFTH comparisons keep both owners and the finite material holds separate" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").fifth_regarding
+    b = read(cards, "B").fifth_regarding
+    assert a.synthetic and b.synthetic
+    assert a.share == nil and b.share == nil
+    refute a.motor_turned
+    assert Enum.map(a.studies, & &1.id) == ~w(01 02 03 04 05 06 07 08)
+
+    [entrance, registration, reciprocal, incidence, cup, fifth, footing, _] =
+      Enum.map(a.studies, & &1.evidence)
+
+    assert Enum.uniq_by(entrance.standing, & &1.cob) |> length() == 2
+    assert entrance.offered_regard == nil and entrance.received_regard == nil
+    refute registration.confirmed
+    refute registration.published
+    assert registration.terrestrial_position == nil and registration.terrestrial_transform == nil
+    assert reciprocal.current_consent == nil and reciprocal.return_receipt == nil
+    assert length(incidence.surfaces) == 4
+    assert incidence.eye.origin != incidence.voicing.origin
+    assert incidence.eye.origin != incidence.light.origin
+    assert incidence.clearance == nil and incidence.supported_wedging == nil
+
+    assert Enum.all?(incidence.surfaces, fn surface ->
+             Enum.all?(surface.hits, fn {_, hit} ->
+               hit == nil or
+                 (hit.inverse_residual < 1.0e-12 and hit.parameter == -hit.reverse_parameter)
+             end)
+           end)
+
+    assert cup.physical_cup_receiver == nil
+    assert length(fifth.surrounding_four) == 4
+    assert fifth.reference.inverse_residual < 1.0e-12
+    assert fifth.actual_fifth == nil and fifth.actual_support == nil
+    assert footing.reference_curvature > 0 and footing.material_curvature_binding == nil
+
+    other = Enum.at(b.studies, 1).evidence
+    assert other.signed_position == CardRelationings.point(registration.local_position, "B")
+    assert other.position_residual < 1.0e-12 and other.heading_residual < 1.0e-12
+
+    assert Enum.at(b.studies, 5).evidence.reference.toward ==
+             CardRelationings.point(fifth.reference.toward, "B")
+
+    assert_in_delta Enum.at(b.studies, 6).evidence.reference_curvature,
+                    footing.reference_curvature,
+                    1.0e-12
+
+    assert a == read(cards, "A").fifth_regarding
+  end
+
   test "signed Collar, material receipt and purchase belong to the entered acquired TURN through A-B-A" do
     {:ok, seated} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})

@@ -8,6 +8,7 @@ const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
 const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
+const fifthOnly = process.env.PSM_CR155_FIFTH_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -668,7 +669,7 @@ async function regardMotor(actor, firstChart) {
   const view=()=>page.locator("#at-rest-aperture").getAttribute("data-view")
   const snapshot=()=>hook.evaluate(el=>{
     const app=window.liveSocket.owner(el).getHook(el).appliance
-    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, oag:app.conjointRegard.measurement?.oag_regarding, state:app.context.restep}
+    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, oag:app.conjointRegard.measurement?.oag_regarding, fifth:app.conjointRegard.measurement?.fifth_regarding, state:app.context.restep}
   })
   const entering=(await snapshot()).state
   const enteringView=await view()
@@ -734,11 +735,33 @@ async function regardMotor(actor, firstChart) {
     assert.equal(oag.studies[3].evidence.e_alignment,null)
     assert.equal(oag.studies[4].evidence.mounted_clearance,null)
   }
+  const checkFifth=async ({fifth})=>{
+    if (!fifthOnly) return
+    assert.equal(fifth.synthetic,true)
+    assert.equal(fifth.share,null)
+    assert.equal(fifth.motor_turned,false)
+    assert.equal(fifth.studies.length,8)
+    await open(panel.locator("[data-conjoint-fifth]"))
+    const registration=panel.locator("[data-conjoint-fifth-studies] [data-plate='02']")
+    await open(registration)
+    assert.match(await registration.locator("pre").textContent(),/"published": false/)
+    const [entrance,registered,reciprocal,incidence,cup,purchase]=fifth.studies.map(row=>row.evidence)
+    assert.notEqual(entrance.standing[0].cob,entrance.standing[1].cob)
+    assert.equal(entrance.received_regard,null)
+    assert.equal(registered.terrestrial_position,null)
+    assert.equal(reciprocal.return_receipt,null)
+    assert.equal(incidence.surfaces.length,4)
+    assert.equal(incidence.clearance,null)
+    assert.equal(cup.physical_cup_receiver,null)
+    assert.equal(purchase.surrounding_four.length,4)
+    assert.equal(purchase.actual_fifth,null)
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
   await checkSeam(first)
   await checkOag(first)
+  await checkFifth(first)
   const filedPose=await view()
   let pivotedPose=filedPose
   if (oagOnly) {
@@ -754,6 +777,7 @@ async function regardMotor(actor, firstChart) {
   const other=check(reciprocal)
   await checkSeam(reciprocal)
   await checkOag(reciprocal)
+  await checkFifth(reciprocal)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -761,6 +785,7 @@ async function regardMotor(actor, firstChart) {
   const returned=await snapshot()
   assert.deepEqual(returned.reading,first.reading)
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
+  if (fifthOnly) assert.deepEqual(returned.fifth,first.fifth)
   if (oagOnly) {
     assert.deepEqual(returned.oag,first.oag)
     const expected=firstChart==="B"?filedPose:pivotedPose
@@ -781,11 +806,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly) {
+  if (motorOnly || seamOnly || oagOnly || fifthOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

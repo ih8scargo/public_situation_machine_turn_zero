@@ -80,6 +80,7 @@ export class AtRestConjoint {
     this.motorInterfaces = panel.querySelector("[data-conjoint-motor-interfaces]")
     this.seamPlates = panel.querySelector("[data-conjoint-seam-plates]")
     this.oagStudies = panel.querySelector("[data-conjoint-oag-studies]")
+    this.fifthStudies = panel.querySelector("[data-conjoint-fifth-studies]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
@@ -1457,6 +1458,7 @@ export class AtRestConjoint {
     }
     this.renderStudies(this.seamPlates, reading.seam_regarding, "plates")
     this.renderStudies(this.oagStudies, reading.oag_regarding, "studies")
+    this.renderStudies(this.fifthStudies, reading.fifth_regarding, "studies")
     this.motorInterfaces?.replaceChildren(...(reading.motor_course?.interfaces ?? []).map(joint => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -2059,6 +2061,7 @@ export class AtRestConjoint {
     this.motorInterfaces?.replaceChildren()
     this.seamPlates?.replaceChildren()
     this.oagStudies?.replaceChildren()
+    this.fifthStudies?.replaceChildren()
     this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()
