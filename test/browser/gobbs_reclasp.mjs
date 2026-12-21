@@ -8,6 +8,7 @@ const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
 const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
+const tupleOnly = process.env.PSM_CR157_TUPLESHIP_ONLY === "1"
 const axleOnly = process.env.PSM_CR156_AXLE_REGARD_ONLY === "1"
 const fifthOnly = process.env.PSM_CR155_FIFTH_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
@@ -670,7 +671,7 @@ async function regardMotor(actor, firstChart) {
   const view=()=>page.locator("#at-rest-aperture").getAttribute("data-view")
   const snapshot=()=>hook.evaluate(el=>{
     const app=window.liveSocket.owner(el).getHook(el).appliance
-    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, oag:app.conjointRegard.measurement?.oag_regarding, fifth:app.conjointRegard.measurement?.fifth_regarding, axle:app.conjointRegard.measurement?.axle_regarding, state:app.context.restep}
+    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, oag:app.conjointRegard.measurement?.oag_regarding, fifth:app.conjointRegard.measurement?.fifth_regarding, axle:app.conjointRegard.measurement?.axle_regarding, tuple:app.conjointRegard.measurement?.tupleship, state:app.context.restep}
   })
   const entering=(await snapshot()).state
   const enteringView=await view()
@@ -777,6 +778,79 @@ async function regardMotor(actor, firstChart) {
     assert.deepEqual(adjacent.states.map(row=>row.station),[96,97])
     assert.ok(adjacent.states.every(row=>Math.abs(row.balance_residual)<1e-10))
   }
+  const exerciseTuple = async ({tuple}, chartName) => {
+    if (!tupleOnly) return
+    assert.equal(tuple.chart,chartName)
+    assert.equal(tuple.state.turn,0)
+    assert.equal(tuple.pathway.share,null)
+    assert.equal(tuple.ribbon.fitted_crystal_ball,null)
+    const detail=panel.locator("[data-conjoint-tupleship]")
+    await open(detail)
+    await detail.getByText(/Own TupleShip/).waitFor()
+    const pick=key=>detail.locator(`[data-tuple-action="${key}"]`)
+    const output=detail.locator("[data-tuple-reading]")
+    const locationLayer=()=>hook.evaluate(element=>{
+      const app=window.liveSocket.owner(element).getHook(element).appliance
+      return app.conjointRegard.tupleship.layer.children.length
+    })
+    const card=detail.locator("[data-tuple-card]")
+    await card.selectOption("9")
+    await output.getByText(/Card NINE/).waitFor()
+    assert.ok(await locationLayer()>0)
+    assert.equal((await snapshot()).tuple.state.card,tuple.state.card)
+    await button(pick("inside"))
+    await output.getByText(/inside · ordered corners 3 → 2 → 1 → 0/).waitFor()
+    await button(pick("outside"))
+    await output.getByText(/outside · ordered corners 0 → 1 → 2 → 3/).waitFor()
+    await detail.locator("[data-tuple-prepared]").selectOption("1")
+    await output.getByText(/Fixed Eye Regard 1 · source station 84/).waitFor()
+    await detail.locator("[data-tuple-address]").selectOption("96")
+    await pick("down").press("Enter")
+    await waitStation("97")
+    await button(pick("up"))
+    await waitStation("96")
+    await button(pick("roundabout"))
+    await waitStation("120")
+    const before=await view()
+    await button(pick("approach"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view!==expected,before)
+    await button(pick("preview-return"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,before)
+    await detail.locator("[data-tuple-door]").selectOption("ROOMING/04")
+    await output.getByText(/ROOMING\/04 · retained Flat/).waitFor()
+    assert.equal(tuple.elevator.paired_door,null)
+    await button(pick("approach-door"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view!==expected,before)
+    await button(pick("preview-return"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,before)
+    await button(pick("zeros"))
+    const lower=panel.locator("[data-conjoint-zero-lower]")
+    const mouth=await lower.getAttribute("data-native-origin")
+    assert.ok(mouth)
+    await page.locator("#at-rest-canvas").press("ArrowRight")
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view!==expected,before)
+    assert.equal(await lower.getAttribute("data-native-origin"),mouth)
+    await button(pick("cages"))
+    await panel.locator("[data-native-cage-order] [data-cage-id]").first().waitFor()
+    const glyphs=detail.locator("[data-tuple-glyph]")
+    assert.equal(await glyphs.locator("option").count(),25)
+    await glyphs.selectOption({index:24})
+    await output.getByText(/Filed Cage 25|Filed Cage 24/).waitFor()
+    assert.ok(await locationLayer()>0)
+    await button(pick("author"))
+    await page.locator("#at-rest-native-string").waitFor()
+    await button(page.locator("#at-rest-draft-editor-return"))
+    await button(pick("pathway"))
+    const pathway=page.locator("[data-docent='furnishing-pathway-receive']")
+    if (!await pathway.isVisible()) await output.getByText(/Pathway is held here/).waitFor()
+    assert.deepEqual((await snapshot()).state,entering)
+    assert.deepEqual((await snapshot()).tuple,tuple)
+    await button(detail.locator(":scope > summary"))
+
+    async function waitStation(expected) {
+      await output.getByText(new RegExp(`^Station ${expected} ·`)).waitFor()
+    }
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
@@ -784,6 +858,7 @@ async function regardMotor(actor, firstChart) {
   await checkOag(first)
   await checkFifth(first)
   await checkAxle(first)
+  await exerciseTuple(first,firstChart)
   const filedPose=await view()
   let pivotedPose=filedPose
   if (oagOnly || axleOnly) {
@@ -801,6 +876,7 @@ async function regardMotor(actor, firstChart) {
   await checkOag(reciprocal)
   await checkFifth(reciprocal)
   await checkAxle(reciprocal)
+  await exerciseTuple(reciprocal,across)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -810,6 +886,7 @@ async function regardMotor(actor, firstChart) {
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
   if (fifthOnly) assert.deepEqual(returned.fifth,first.fifth)
   if (axleOnly) assert.deepEqual(returned.axle,first.axle)
+  if (tupleOnly) assert.deepEqual(returned.tuple,first.tuple)
   if (oagOnly || axleOnly) {
     assert.deepEqual(returned.oag,first.oag)
     const expected=firstChart==="B"?filedPose:pivotedPose
@@ -830,11 +907,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly) {
+  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

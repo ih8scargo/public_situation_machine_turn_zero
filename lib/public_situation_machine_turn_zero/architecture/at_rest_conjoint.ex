@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AtRestOagRegarding,
     AtRestOutreading,
     AtRestSeamRegarding,
+    AtRestTupleship,
     BoundedStageOne,
     CagingPassage,
     CardRelationings,
@@ -322,6 +323,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     |> then(&Map.put(&1, :oag_regarding, AtRestOagRegarding.read(&1, cards, sources)))
     |> then(&Map.put(&1, :fifth_regarding, AtRestFifthRegarding.read(&1, cards)))
     |> then(&Map.put(&1, :axle_regarding, AtRestAxleRegarding.read(&1)))
+    |> then(&Map.put(&1, :tupleship, AtRestTupleship.read(&1, cards, basis, phase_context)))
   end
 
   defp with_motor_course(reading, u13, body, current) do

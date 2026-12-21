@@ -1,5 +1,6 @@
 import {ArrowHelper, Raycaster, BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
+import {AtRestTupleship} from "./at-rest-tupleship"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
 const inscriptionsInk = {reference: 0xaedfff, directed: 0xffd18b, dimension: 0xa4e4cf, comparison: 0xdbbbff, held: 0xf1b2ab}
@@ -18,7 +19,8 @@ export class AtRestConjoint {
     this.group = new Group()
     this.geometry = new Group()
     this.inscriptionsGeometry = new Group()
-    this.group.add(this.geometry, this.inscriptionsGeometry)
+    this.tupleship = new AtRestTupleship(this, panel.querySelector("[data-conjoint-tupleship]"))
+    this.group.add(this.geometry, this.inscriptionsGeometry, this.tupleship.layer)
     this.inscriptionsOverlay = appliance.aperture.querySelector(".at-rest-native-inscriptions") ??
       document.createElement("div")
     this.inscriptionsOverlay.className = "at-rest-native-inscriptions"
@@ -644,6 +646,7 @@ export class AtRestConjoint {
     if (!this.entry || !this.panel.open) return
     this.releaseStory(false)
     this.restoreIndex(false)
+    this.tupleship.suspend(false)
     this.resume = {chart: this.chart || "A", fromA: this.fromA}
     this.request = this.token = null
     this.references.clear()
@@ -666,7 +669,10 @@ export class AtRestConjoint {
         this.request || appliance.ninthDraftPrior) return
     this.releaseStory(false)
     this.restoreIndex(false)
-    if (action === "A" || action === "B") this.restoreCageView()
+    if (action === "A" || action === "B") {
+      this.restoreCageView()
+      this.tupleship.suspend(true)
+    }
     this.captureEntry()
     const request = this.request = {view: copyView(appliance.model.view)}
     this.bound = context
@@ -1525,6 +1531,7 @@ export class AtRestConjoint {
     this.renderStudies(this.oagStudies, reading.oag_regarding, "studies")
     this.renderStudies(this.fifthStudies, reading.fifth_regarding, "studies")
     this.renderStudies(this.axleStudies, reading.axle_regarding, "studies")
+    this.tupleship.update(reading.tupleship)
     this.motorInterfaces?.replaceChildren(...(reading.motor_course?.interfaces ?? []).map(joint => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -2085,10 +2092,12 @@ export class AtRestConjoint {
       }, () => {})
     }
     this.closePurchase(false)
+    this.tupleship.clear(false)
+    this.tupleship.panel.open = false
     this.group.removeFromParent()
     discard(this.group)
     this.geometry.clear()
-    this.group.add(this.geometry, this.inscriptionsGeometry)
+    this.group.add(this.geometry, this.inscriptionsGeometry, this.tupleship.layer)
     this.inscriptionsOverlay.replaceChildren()
     this.inscriptionLabels = []
     this.geometryKey = this.inscriptionsKey = this.measurement = null

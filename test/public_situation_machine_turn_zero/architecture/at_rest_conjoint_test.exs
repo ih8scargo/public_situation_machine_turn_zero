@@ -244,6 +244,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "ordinary TupleShip binds prepared Cards, independent ZERO and indexed source Regard" do
+    {:ok, cards} =
+      CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})
+
+    {:ok, owner_a} =
+      CardMotor.command(cards, :ft, "ordinary_text", %{
+        "text" => "Synthetic A String",
+        "turn" => "0"
+      })
+
+    {:ok, owner_b} =
+      CardMotor.command(cards, :ft, "ordinary_text", %{
+        "text" => "Synthetic B String",
+        "turn" => "0"
+      })
+
+    a = read(owner_a, "A").tupleship
+    b = read(owner_a, "B").tupleship
+    other = read(owner_b, "A").tupleship
+
+    assert a.state.build == "fixture"
+    assert a.state.turn == b.state.turn and a.state.card == b.state.card
+    assert a.state.draft.revision == b.state.draft.revision
+    refute a.state.draft.revision == other.state.draft.revision
+    refute Map.has_key?(a.state.draft, :text)
+    assert a.pathway.share == nil and a.pathway.separately_consented_return == nil
+    assert a.caging.glyph_intervals == 25
+    assert Enum.map(a.caging.glyphs, & &1["id"]) == Enum.map(b.caging.glyphs, & &1["id"])
+    assert Enum.all?(a.caging.glyphs, &(length(&1["boundary"]) >= 4))
+    assert CardRelationings.point(a.zeros.lower, "B") == b.zeros.lower
+    assert CardRelationings.point(a.zeros.upper, "B") == b.zeros.upper
+
+    assert Enum.map(a.cards, & &1.ordinal) == Enum.to_list(0..9)
+    assert Enum.map(a.cards, & &1.counterpart) == Enum.map(b.cards, & &1.face)
+    assert Enum.map(a.elevator.fixed_eye.stations |> Enum.take(2), & &1.sample) == [96, 84]
+    assert length(a.elevator.stations) == 145
+    assert Enum.at(a.elevator.stations, 96).index == 96
+    assert Enum.at(a.elevator.stations, 97).index == 97
+    assert a.elevator.paired_door == nil
+    assert a.gallery.address == "gallery-door:1"
+    assert length(a.gallery.surveyed_doors) == 8
+    assert Enum.at(a.gallery.surveyed_doors, 3).id == "ROOMING/04"
+
+    [strip | _] = a.ribbon.sections
+    assert strip.open_strip.along == ["snail:coil/0", "snail:coil/1"]
+    assert a.ribbon.side_order.inside == Enum.reverse(a.ribbon.side_order.outside)
+    assert strip.open_strip.normal == Enum.map(strip.open_strip.inverse_normal, &(-&1))
+    assert a.ribbon.fitted_crystal_ball == nil
+    assert a.gallery.flats.retained.dimensions == b.gallery.flats.retained.dimensions
+    assert a.gallery.flats.inverse_residual < 1.0e-9
+    assert a.gallery.flats.bound_authored_content == nil
+    assert a == read(owner_a, "A").tupleship
+  end
+
   test "FOUR, rear PANE and adjacent Copper Tunnel comparisons preserve one finite source" do
     cards = CardMotor.initial()
     a = read(cards, "A").axle_regarding

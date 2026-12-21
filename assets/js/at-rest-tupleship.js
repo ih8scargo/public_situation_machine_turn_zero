@@ -1,0 +1,294 @@
+import {Group, Vector3} from "three"
+import {discard, marker, stroke} from "./at-rest-architecture"
+
+export class AtRestTupleship {
+  constructor(regard, panel) {
+    this.regard = regard
+    this.appliance = regard.appliance
+    this.panel = panel
+    this.layer = new Group()
+    this.card = panel.querySelector("[data-tuple-card]")
+    this.move = panel.querySelector("[data-tuple-move]")
+    this.door = panel.querySelector("[data-tuple-door]")
+    this.glyph = panel.querySelector("[data-tuple-glyph]")
+    this.address = panel.querySelector("[data-tuple-address]")
+    this.ribbon = panel.querySelector("[data-tuple-ribbon]")
+    this.prepared = panel.querySelector("[data-tuple-prepared]")
+    this.state = panel.querySelector("[data-tuple-state]")
+    this.output = panel.querySelector("[data-tuple-reading]")
+    this.controls = panel.querySelector("[data-tuple-controls]")
+    this.appliance.listen(panel, "toggle", () => {
+      if (panel.open) this.update(this.regard.measurement?.tupleship)
+      else this.clear(true)
+    })
+    this.appliance.listen(panel, "click", event => {
+      const button = event.target.closest("[data-tuple-action]")
+      if (button && this.ready()) this.choose(button.dataset.tupleAction)
+    })
+    this.appliance.listen(panel, "change", event => {
+      if (!this.ready()) return
+      const field = event.target
+      if (field === this.card) {
+        this.mode = "card"
+        this.cardMoves()
+      } else if (field === this.move) {
+        this.mode = "card"
+      } else if (field === this.address) {
+        this.mode = "elevator"
+      } else if (field === this.glyph) {
+        this.mode = "glyph"
+      } else if (field === this.door) {
+        this.mode = "gallery"
+      } else if (field === this.prepared) {
+        this.mode = "prepared"
+      } else if (field === this.ribbon) {
+        this.mode = "ribbon"
+      }
+      this.present()
+    })
+  }
+
+  ready() {
+    const {regard, appliance, reading} = this
+    return Boolean(this.panel.open && reading && regard.token && !regard.request &&
+      regard.chart === reading.chart && regard.bound === appliance.context &&
+      reading.state.build === appliance.root.dataset.build)
+  }
+
+  update(reading) {
+    this.reading = reading
+    if (!this.panel.open) return
+    this.controls.disabled = !this.ready()
+    if (!this.ready()) {
+      this.output.textContent = "Recover the current signed NINTH source before previewing."
+      this.clearLayer()
+      return
+    }
+
+    const {state, chart, caging, elevator, ribbon} = reading
+    const card = this.card.options.length ? this.card.value : state.card
+    const station = this.address.options.length ? this.address.value : elevator.signed_quarters[4]
+    const section = this.ribbon.options.length ? this.ribbon.value : ribbon.sections[0].id
+    this.options(this.card, reading.cards.map(row => [row.ordinal, row.name]), card)
+    this.cardMoves()
+    this.options(this.glyph, caging.glyphs.map(row => [row.id, `${row.index} · ${row.letter} · ${row.word}`]), this.glyph.value)
+    this.options(this.door, reading.gallery.surveyed_doors.map(row => [row.id, row.id]), this.door.value)
+    const quarters = new Set(elevator.signed_quarters)
+    this.options(this.address, elevator.stations
+      .map(row => [row.index, `Station ${row.index}${quarters.has(row.index) ? " · quarter" : ""}`]), station)
+    this.options(this.ribbon, ribbon.sections.map(row => [row.id, row.id]), section)
+    this.options(this.prepared, elevator.fixed_eye.stations.map(row =>
+      [row.index, `Regard ${row.index} · source station ${row.sample}`]), this.prepared.value || 0)
+    this.mode ??= "elevator"
+    this.side ??= "outside"
+    this.state.textContent = `Own TupleShip · View ${chart} · TURN ${state.turn} · elected Card ` +
+      `${reading.cards[state.card].name} · ${state.draft.status} · ${caging.glyph_intervals} filed Cage intervals.`
+    this.present()
+  }
+
+  options(select, entries, selected) {
+    select.replaceChildren(...entries.map(([value, label]) => new Option(label, value)))
+    if (entries.some(([value]) => String(value) === String(selected))) select.value = selected
+  }
+
+  cardMoves() {
+    const selected = this.move.value
+    const row = this.reading.cards[Number(this.card.value)]
+    this.options(this.move, [["", "Filed face"], ...row.controls.map((entry, i) => [i, entry.label])], selected)
+  }
+
+  choose(action) {
+    if (action === "preview-return") {
+      this.restore()
+      this.mode = "elevator"
+      this.present()
+      return
+    }
+
+    if (action === "zeros" || action === "cages" || action === "pathway" || action === "author") {
+      this.openOwnOffice(action)
+      return
+    }
+
+    if (["up", "down", "roundabout", "approach", "elevator"].includes(action)) {
+      this.mode = "elevator"
+      const index = Number(this.address.value)
+      const {stations, signed_quarters: quarters} = this.reading.elevator
+      const last = stations.length - 1
+
+      if (action === "up" || action === "down") {
+        const descends = stations[0].a[1] > stations[last].a[1]
+        const step = (action === "up" ? -1 : 1) * (descends ? 1 : -1)
+        this.address.value = Math.max(0, Math.min(last, index + step))
+      } else if (action === "roundabout") {
+        this.address.value = quarters.find(quarter => quarter > index) ?? index
+      } else if (action === "approach") {
+        this.approach(stations[index].a)
+      }
+    } else if (action === "approach-door") {
+      this.mode = "gallery"
+      const corners = this.surveyedDoor().points.map(point => this.native(point))
+      const center = new Vector3()
+      for (const point of corners) center.add(new Vector3(...point))
+      this.approach(center.multiplyScalar(1 / corners.length).toArray())
+    } else if (action === "inside" || action === "outside") {
+      this.mode = "ribbon"
+      this.side = action
+    } else {
+      this.mode = action
+    }
+
+    this.present()
+  }
+
+  openOwnOffice(action) {
+    const {regard, appliance} = this
+    this.restore()
+    if (action === "zeros" || action === "cages") {
+      regard.zeros.open = true
+      if (action === "zeros") {
+        regard.showZeroes()
+        appliance.aperture.querySelector("#at-rest-canvas")?.focus()
+      } else {
+        regard.localities.open = true
+        regard.cages.open = true
+        regard.cages.querySelector(":scope > summary").focus()
+      }
+      return
+    }
+
+    const trigger = action === "pathway"
+      ? appliance.root.querySelector("[data-docent='furnishing-pathway-receive']")
+      : appliance.root.querySelector("#at-rest-draft-edit")
+    if (!trigger) return
+    for (let parent = trigger.parentElement; parent && parent !== appliance.root; parent = parent.parentElement) {
+      if (parent.tagName === "DETAILS") parent.open = true
+    }
+    if (!trigger.checkVisibility()) {
+      this.output.textContent = action === "pathway"
+        ? "Pathway is held here. Recover your eligible working ROOMING to proceed."
+        : "The signed editor is held here. Recover your own authoring entrance."
+      return
+    }
+    if (action === "author") trigger.click()
+    else trigger.focus()
+  }
+
+  approach(target) {
+    const {appliance, regard} = this
+    this.entry ??= {...appliance.model.view, center: appliance.model.view.center.clone()}
+    const point = new Vector3(...target)
+    const eye = new Vector3(...this.native(regard.measurement.conjoint_zero.upper.native_eye))
+    const direction = eye.sub(point)
+    if (direction.lengthSq() < 1e-12) return
+    // Move the camera along the existing preview line. It never moves material or the seated ZERO.
+    appliance.viewFrom(point.clone().addScaledVector(direction.normalize(), 0.65).toArray(), point.toArray())
+  }
+
+  present() {
+    if (!this.ready()) return
+    const {gallery, elevator, ribbon} = this.reading
+    this.clearLayer()
+    if (this.mode === "card") {
+      const row = this.reading.cards[Number(this.card.value)]
+      const move = this.move.value === "" ? null : row.controls[Number(this.move.value)]
+      const paths = move?.paths ?? row.paths
+      for (const path of paths) if (path.length > 1) this.layer.add(stroke(path, 0x8ddfcc))
+      this.output.textContent = `Card ${row.name} · ${row.face.id || row.face.object} · ${row.face.course}` +
+        ` · ${move?.label ?? "Filed face"} · opposite ${row.counterpart.id || row.counterpart.object}. ` +
+        `Elected Card stays ${this.reading.cards[this.reading.state.card].name}.`
+    } else if (this.mode === "glyph") {
+      const glyph = this.reading.caging.glyphs.find(row => row.id === this.glyph.value)
+      this.layer.add(stroke(glyph.boundary, 0xd4b4ff, {closed: true}))
+      const interval = glyph.interval.map(value => value.toFixed(3)).join(" → ")
+      this.output.textContent = `Filed Cage ${glyph.index} · ${glyph.letter} · ${glyph.word} · interval ${interval}. ` +
+        "This prepared Cage carries no elected authored mark or Loading receipt."
+    } else if (this.mode === "ribbon") {
+      const selected = ribbon.sections.find(row => row.id === this.ribbon.value)
+      const unmap = point => this.native(point)
+      const order = ribbon.side_order[this.side]
+      const strip = selected.open_strip
+      const points = order.map(index => unmap(strip.vertices[index]))
+      const normal = this.side === "inside" ? strip.inverse_normal : strip.normal
+      const center = strip.vertices[0].map((_, i) => strip.vertices.reduce((sum, point) => sum + point[i], 0) / 4)
+      const end = unmap(center.map((value, i) => value + normal[i] * 0.18))
+      this.layer.add(stroke(points, 0xf5b0bf, {closed: true}))
+      this.layer.add(stroke([unmap(center), end], 0xf5b0bf, {dashed: true}))
+      this.output.textContent = `${strip.along.join(" → ")} · ${this.side} · ordered corners ${order.join(" → ")}. ` +
+        `${ribbon.copper.standing}. The Crystal Ball envelope and exact Copper PIN plate remain held.`
+    } else if (this.mode === "gallery") {
+      const {flats} = gallery
+      const door = this.surveyedDoor()
+      this.layer.add(stroke(door.points.map(point => this.native(point)), 0xf3c583, {closed: true}))
+      this.layer.add(stroke(flats.retained.native, 0x8ddfcc, {closed: true}))
+      this.layer.add(stroke(flats.quarter_turn.native, 0x92b8f4, {closed: true}))
+      this.layer.add(stroke(flats.prepared.native, 0xe4a9ee, {closed: true, dashed: true}))
+      const dimensions = flats.retained.dimensions.map(value => value.toFixed(3)).join(" × ")
+      const chords = flats.prepared.edge_chords.map(value => value.toFixed(3)).join(", ")
+      this.output.textContent = `${door.id} · retained Flat ${dimensions} EX-TENT · prepared edge chords [${chords}]. ` +
+        "The source corners retain order. A fitted Elevator-to-Door transfer and authored content mapping remain held."
+    } else if (this.mode === "prepared") {
+      const station = elevator.fixed_eye.stations[Number(this.prepared.value)]
+      this.layer.add(stroke([this.native(elevator.fixed_eye.eye.regarded), this.native(station.point.regarded)], 0xa4c9ff))
+      this.output.textContent = `Fixed Eye Regard ${station.index} · source station ${station.sample} · ` +
+        `${station.degrees}° in the prepared order. The dense centerline retains its own addresses.`
+    } else {
+      const station = elevator.stations[Number(this.address.value)]
+      this.layer.add(stroke(elevator.stations.map(row => row.a), 0xa4c9ff))
+      this.layer.add(marker(station.a, 0xffdba5, 0.041))
+      this.output.textContent = `Station ${station.index} · UP ${station.axial_a.toFixed(3)} · ` +
+        `signed [${station.regarded.map(value => value.toFixed(3)).join(", ")}] · ` +
+        `native developed ${station.developed.toFixed(3)} · placed chord ${station.chord.toFixed(3)}. ` +
+        "Approach previews the viewpoint. Physical Elevator travel remains held."
+    }
+    const at = Number(this.address.value)
+    const last = elevator.stations.length - 1
+    const descends = elevator.stations[0].a[1] > elevator.stations[last].a[1]
+    this.panel.querySelector("[data-tuple-action='up']").disabled = at === (descends ? 0 : last)
+    this.panel.querySelector("[data-tuple-action='down']").disabled = at === (descends ? last : 0)
+    this.panel.querySelector("[data-tuple-action='roundabout']").disabled =
+      !elevator.signed_quarters.some(index => index > at)
+    this.panel.dataset.mode = this.mode
+    this.appliance.invalidate()
+  }
+
+  surveyedDoor() {
+    return this.reading.gallery.surveyed_doors.find(row => row.id === this.door.value)
+  }
+
+  native(point) {
+    if (this.reading.chart === "A") return point
+    // Use the same inverse carried by the source packet rather than moving the scene into Chart B.
+    const basis = this.reading.frame
+    const offset = point.map((value, i) => value - basis.origin[i])
+    return basis.axes.map(axis => axis.reduce((sum, value, i) => sum + value * offset[i], 0))
+  }
+
+  restore() {
+    if (this.entry) {
+      this.appliance.model.view = this.entry
+      this.entry = null
+      this.appliance.invalidate()
+    }
+  }
+
+  clearLayer() {
+    discard(this.layer)
+  }
+
+  suspend(restore) {
+    if (restore) this.restore()
+    this.entry = this.reading = null
+    this.clearLayer()
+    this.controls.disabled = true
+    this.appliance.invalidate()
+  }
+
+  clear(restore) {
+    this.suspend(restore)
+    this.mode = this.side = null
+    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph]) select.replaceChildren()
+    delete this.panel.dataset.mode
+    this.state.textContent = this.output.textContent = ""
+  }
+}
