@@ -1179,3 +1179,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-145 signed receiving-frame Return
 
 [Signed Return](bill-xxii-janusite-atlas/receiver-frame-cr145-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr145-receiver-frame/return.json). Exact equal-station transport of all four /02 corners and distinct receiving address UV=(.727944884695,.666726592611) for the Field Side cut. 24 focused tests on c9081c36. Moved Cross election remains held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-146 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr146-xxvi.md) · ONE Flag OVER ACROSS. Standing UPON NINTH and THROUGH SEVENTH received at the continuing locality.
