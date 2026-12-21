@@ -605,3 +605,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-129 · Tail receipt of ONE Rod at S](earline-tail-load-xxxvi.md#receipt-at-s)
 - [EARLINE FROM HERE · CR-129 · Pointing load receipt](earline-load-xxxvi.md#receiving-return)
 - [EARLINE FROM HERE · CR-129 · Seated source interim, replay pending Rod](earline-load-xxxvi.md#source-interim--seated-successor)
+- [EARLINE FROM HERE · CR-129 · ONE Rod received from Tail at 96](earline-load-xxxvi.md#rod-receipt-at-96)
