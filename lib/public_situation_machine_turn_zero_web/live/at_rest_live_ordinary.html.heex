@@ -185,6 +185,13 @@
         </div>
         <output id="at-rest-detent" aria-live="polite" aria-atomic="true"></output>
         <p id="at-rest-restep-status" role="status"></p>
+        <details id="at-rest-seated-wedging" hidden>
+          <summary>WEDGING IS RE-STEPPING · Traversaling Seat and COB</summary>
+          <p data-wedge-binding></p>
+          <p data-wedge-seat></p>
+          <p data-wedge-course></p>
+          <p data-wedge-support></p>
+        </details>
       </details>
       <details :if={@succession} id="at-rest-understage" class="at-rest-help" phx-update="ignore">
         <summary>Understage · Projection COMPOSEMENTING Resourcing Room</summary>

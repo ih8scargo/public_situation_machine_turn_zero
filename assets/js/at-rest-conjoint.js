@@ -847,6 +847,16 @@ export class AtRestConjoint {
     this.loadingStatus.textContent = this.loading?.mark
       ? `Prepared occurrence ${this.loading.mark.address} · ${this.loading.cage_face}. Finite Needle extent is held.`
       : ""
+    const w = this.loading?.seated
+    if (w) {
+      const hit = w.crossing
+      const plane = hit ? "plane parameter " + hit.shaft_parameter.toFixed(5) +
+        (hit.inside_filed_segment ? " within shaft" : " outside shaft") : "no unique plane crossing"
+      this.loadingStatus.textContent += " Seated TURN " + w.turn + " · Needle occasion " + w.occasion +
+        " · " + plane + " · bounded anchor gap " + w.gap.toFixed(6) +
+        " · signed offset [" + w.delta.map(x => x.toFixed(5)).join(", ") +
+        "]. Support and load held. No TURN issued."
+    }
     this.loadingControls()
   }
 

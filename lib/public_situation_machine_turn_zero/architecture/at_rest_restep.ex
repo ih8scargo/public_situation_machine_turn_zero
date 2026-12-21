@@ -133,7 +133,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
 
   def sweep(_, _, _, _, _, _), do: {:error, @stale}
 
-  def read(cards, holding, local) do
+  def read(cards, holding, local, revision \\ nil) do
     turn = TheatreStanding.current_turn(cards)
     receipt = turn && turn["reciprocalSuccession"]
     transport = TerminalBearinging.read(cards)
@@ -202,6 +202,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         ),
       isolated: synthetic?()
     }
+
+    reading =
+      Map.put(
+        reading,
+        :wedging,
+        PublicSituationMachineTurnZero.Architecture.SeatedWedging.read(
+          cards,
+          holding,
+          revision,
+          reading
+        )
+      )
 
     if seventh = SeventhStaging.observation(cards, holding),
       do: Map.put(reading, :seventh_staging, seventh),

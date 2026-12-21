@@ -3946,6 +3946,35 @@ class Aperture {
     })
   }
 
+  renderSeatedWedging(w) {
+    const panel=this.element("seated-wedging")
+    if (!panel) return
+    const fields=panel.querySelectorAll("p")
+    panel.hidden=!w
+    if (!w) {
+      panel.open=false
+      for(const field of fields) field.textContent=""
+      return
+    }
+    const [binding,seat,course,support]=fields
+    const p=w.binding
+    const xyz=v=>"("+v.map(n=>n.toFixed(3)).join(", ")+")"
+    const line=v=>v.map(xyz).join(" → ")
+    const label=p.phase==="locked"?"Cross locked · prospective":"Filed PRETEND"
+    binding.textContent=label+" · TURN "+p.turn+" · "+p.file+" · "+p.pocket+" ["+p.address.join(", ")+
+      "] · Seat occasion "+p.seated+" · confirmation "+p.confirmation+" · current occasion "+p.occasion+"."
+    const c=w.charts.A
+    seat.textContent="Shared Seat "+xyz(c.seat)+" · sacral "+xyz(c.sacral)+" · "+w.seat.machine_piece+
+      " · Square Axle "+w.seat.axle.width.toFixed(3)+" EX-TENT. Apron ↔ Groundward corner error "+
+      w.cubicle.ordered_error.toExponential(2)+". Mount held."
+    course.textContent=Object.entries(w.charts).map(([side,x])=>side+" · first XT "+line(x.first)+
+      " · second XT "+line(x.second)).join(" / ")+". "+w.sections.length+" WEDGING sections · inverse error "+
+      w.inverse.toExponential(2)+". "+(w.cob?"COB pin "+xyz(w.cob.pin)+" · FIFTH "+xyz(c.fifth):"No new COB receipt.")
+    support.textContent="Stock endpoint gaps in EX-TENTS · "+w.comparison.map(x=>x.id+" "+x.gaps.map(n=>n.toFixed(4)).join(" / ")).join(" · ")+
+      ". Purchasing Surfacing → Flapping Wall · working Bar "+line(w.surfacing.bar)+
+      ". ONE CUBICAL · "+w.cubicle.purchases.map(p=>p.office+" ½ · fold "+p.fold).join(" / ")+". THROUGH and WITHIN axes held. OAG "+w.surfacing.gauge.office+". Ordered support, WIDTH, Window and Road arrival held."
+  }
+
   renderNative() {
     this.renderInauguralPreparation()
     const native = this.native
@@ -4024,6 +4053,7 @@ class Aperture {
     } else {
       this.element("native-status").textContent = succession ?? notes[native.phase]
     }
+    this.renderSeatedWedging(restep?.wedging)
     const standing = this.element("restep-status")
     if (standing) {
       const acquired = restep?.acquired

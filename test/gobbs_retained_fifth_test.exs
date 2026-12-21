@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
     AtRestWall,
+    AtRestRestep,
     AtRestScene,
     SituatedCamera,
     CardMotor,
@@ -42,6 +43,77 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     drafted = draft(needle, "Later File · retained opening", 1)
 
     %{first: first, draft: drafted, held: open(drafted), pivot: point(drafted, 30)}
+  end
+
+  test "seated WEDGING follows only the ordered same-Holding receipt", s do
+    for {cards, index} <- [{s.first, 1}, {s.held, 2}] do
+      w = AtRestRestep.read(cards, @holding, nil, 7).wedging
+      assert w.binding.phase == "filed" and w.cob.turn == index
+      assert w.binding.seated == 1 and w.binding.confirmation == 4
+      assert w.inverse < 1.0e-12 and w.cubicle.ordered_error < 1.0e-12
+      assert w.charts["A"].second == Enum.take(w.charts["A"].corners, 2)
+      assert length(w.comparison) == 2
+      assert Enum.all?(w.support, fn {_, value} -> is_nil(value) end)
+      assert Enum.all?(w.cubicle.purchases, &is_nil(&1.signed_endpoints))
+      assert w.reference != AtRestRestep.read(cards, @holding, nil, 8).wedging.reference
+      refute AtRestRestep.read(cards, "other", nil, 7).wedging
+
+      stale =
+        update_in(
+          cards,
+          [
+            "traversaling_purchase",
+            "turns",
+            Access.at(-1),
+            "reciprocalSuccession",
+            "firstXt",
+            "occasion"
+          ],
+          fn _ -> -1 end
+        )
+
+      refute AtRestRestep.read(stale, @holding, nil, 7).wedging
+    end
+  end
+
+  test "Pointing clamps to the filed shaft in either chart and refuses a changed receiver", s do
+    alias PublicSituationMachineTurnZero.Architecture.SeatedWedging
+    w = AtRestRestep.read(s.held, @holding, nil, 7).wedging
+
+    for chart <- ~w(A B) do
+      project = &CardRelationings.point(&1, chart)
+
+      source = %{
+        holding: @holding,
+        turn: 2,
+        file: %{"id" => w.binding.file},
+        receiver_revision: 7,
+        needle_occasion: 8
+      }
+
+      shaft = %{
+        shaft: Enum.map([[0, 0, 0], [1, 0, 0]], project),
+        cage_anchor: project.([4, 4, 0]),
+        cage: "N",
+        crossing: nil,
+        inverse_residual: 0
+      }
+
+      elected = %{
+        mark: %{"identity" => "second"},
+        source: source,
+        chart: chart,
+        cage_face: "N",
+        shaft_comparison: shaft
+      }
+
+      result = SeatedWedging.pointing(elected, w)
+      assert result.parameter == 1.0 and result.nearest == project.([1, 0, 0])
+      assert_in_delta result.gap, 5, 1.0e-12
+      assert result.inverse < 1.0e-12
+      refute result.load || result.support || result.consequential_turn
+      refute SeatedWedging.pointing(put_in(elected.source.receiver_revision, 8), w)
+    end
   end
 
   test "mobile comparison inherits only the current local occurrence", s do
@@ -312,6 +384,9 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       assert is_nil(pair.registration.width) and is_nil(pair.registration.station_arrival)
       assert pair.subject.revision == state.subject.revision
       assert pair.side == side
+      assert pair.wedging.binding.receiver_revision == 7
+      assert Enum.map(pair.wedging.contacts, & &1.id) == [11, 22]
+      assert is_nil(pair.wedging.stock_contact) and is_nil(pair.wedging.receipt)
       assert pair.common - pair.differential == l and pair.common + pair.differential == r
       assert pair.subject.pocket == state.subject.pocket
       assert pair.prior == pose.(0)

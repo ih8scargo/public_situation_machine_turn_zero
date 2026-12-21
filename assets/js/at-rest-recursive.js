@@ -938,6 +938,8 @@ export class RecursiveRegarding {
       const signed = n => n > 0 ? "+" + n : String(n)
       const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
         `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · IDs ${pair.contacts.map(c=>c.id).join("/")} · receiver ${pair.receiver_revision} · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase()) +
+        (pair.wedging ? " · WEDGING IS RE-STEPPING · seated occasion "+pair.wedging.binding.seated+
+          " · "+pair.wedging.binding.pocket+" · FOUR separation "+pair.wedging.separation.toFixed(6)+" · two contacts for Regarding only. XT stock coupling held." : "") +
         " · Same grip references on "+(pair.side==="A"?"B":"A")+" "+
         pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ")
       return {mode: "framing", section: this.section, source, side: this.side, pair,

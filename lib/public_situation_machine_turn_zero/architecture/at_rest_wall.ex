@@ -191,7 +191,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWall do
 
   # A fixed second outline from the historical rehearsal, never driven by a
   # live station. Keep the nominal polygon separate from the offset mesh.
-  defp xt_stock do
+  def xt_stock do
     alias PublicSituationMachineTurnZero.Workshop.CoBuildingGeometry
 
     for part <- @xt_parts do

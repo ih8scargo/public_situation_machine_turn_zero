@@ -126,6 +126,9 @@ async function furnish(actor) {
     await page.locator('[data-native-iii="material-unlock"]').waitFor()
     const lock=await state()
     assert.ok(lock.token)
+    assert.equal(lock.wedging.binding.phase,"locked")
+    assert.equal(lock.wedging.cob,null)
+    assert.match(await $("seated-wedging").textContent(),/Cross locked/)
     const a=await regard(actor,"A")
     assert.equal(a?.phase,"prepared")
     assert.equal(a.turn,0)
@@ -149,6 +152,13 @@ async function furnish(actor) {
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state:"attached"})
     const acquired=(await state()).acquired
     assert.equal(acquired.saved_rooming.pending,saved.id)
+    const w=(await state()).wedging
+    assert.equal(w.binding.phase,"filed")
+    assert.equal(w.cob.turn,1)
+    assert.deepEqual(w.charts.A.second,lock.wedging.charts.A.second)
+    assert.notEqual(w.reference,lock.wedging.reference)
+    assert.equal(w.support.loaded_axle,null)
+    assert.match(await $("seated-wedging").textContent(),/Filed PRETEND/)
     const repeated=await send("at-rest-native-iii",{action:"restep-sweep",face:"A",token:lock.token,from:[300,0],toward:[300,54]})
     assert.ok(repeated.refusal)
     assert.equal((await state()).acquired.turn,1)

@@ -26,6 +26,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestScore,
     AtRestRecursive,
     AtRestRestep,
+    SeatedWedging,
     AtRestStorybooking,
     ConditionalCorrespondencing,
     AtRestRibbon,
@@ -2378,17 +2379,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp native_loading(owner, cards, holding, binding, chart, receiver, cages, occurrence) do
     issuing = Grounding.zeroeth_issuing(owner, holding, cards, Enum.take(receiver, 3))
 
-    NativeNeedleLoading.read(
-      cards,
-      holding,
-      Map.merge(binding, %{
-        chart: chart,
-        receiver: receiver,
-        issuing: issuing[chart],
-        occurrence: occurrence
-      }),
-      cages
-    )
+    loading =
+      NativeNeedleLoading.read(
+        cards,
+        holding,
+        Map.merge(binding, %{
+          chart: chart,
+          receiver: receiver,
+          issuing: issuing[chart],
+          occurrence: occurrence
+        }),
+        cages
+      )
+
+    if loading.mark do
+      course = AtRestRestep.read(cards, holding, nil, receiver).wedging
+      Map.put(loading, :seated, SeatedWedging.pointing(loading, course))
+    else
+      loading
+    end
   end
 
   defp remember_regard(socket, session, pose) do
@@ -3229,19 +3238,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     # Each native operation also checks its own phase, Holding and sequence.
     holding = get_in(standing, ["folder", "id"])
 
+    receiver_revision = [standing["scope"], readback.revision, readback.sequence, address]
+
     restep_key =
-      {holding, cards["sequence"], cards["furnishing_surface"], socket.assigns.restep_lock}
+      {holding, cards["sequence"], receiver_revision, cards["furnishing_surface"],
+       socket.assigns.restep_lock}
 
     restep =
       case socket.assigns.restep_read do
         {^restep_key, reading} -> reading
-        _ -> AtRestRestep.read(cards, holding, socket.assigns.restep_lock)
+        _ -> AtRestRestep.read(cards, holding, socket.assigns.restep_lock, receiver_revision)
       end
 
     packet = %{
       scope: socket.assigns.scope,
       geometry_revision: socket.assigns.scene.geometry_revision,
-      receiver_revision: [standing["scope"], readback.revision, readback.sequence, address],
+      receiver_revision: receiver_revision,
       frame: socket.assigns.scene.frame,
       selected: elected,
       native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),

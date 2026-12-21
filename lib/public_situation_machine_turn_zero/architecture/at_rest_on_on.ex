@@ -268,7 +268,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         corners: trial.corners
       }
 
-      {:ok, state, %{pair: preview}}
+      course =
+        PublicSituationMachineTurnZero.Architecture.SeatedWedging.pair(
+          cards,
+          holding,
+          revision,
+          state.subject,
+          preview
+        )
+
+      {:ok, state, %{pair: Map.put(preview, :wedging, course)}}
     else
       {:error, _} = error -> error
       _ -> {:error, "Hold opposite halves of the same signed Bar within its station limits."}
