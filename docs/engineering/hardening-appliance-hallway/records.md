@@ -1047,3 +1047,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Gobbs · CR-161 two Body Models, surveyed Gallery and ONE Handle
 
 - [Receiving Return](gobbs-groundward-standing/gallery-handle-cr161-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr161-gallery-handle-xxxvi.json)
+- [Verified Engineering Return](gobbs-groundward-standing/gallery-handle-cr161-xxxvi.md#verified-engineering-return) · [Signed A/B and ordinary evidence](gobbs-groundward-standing/gallery-handle-cr161-a-b.json)
