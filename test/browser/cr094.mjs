@@ -270,6 +270,30 @@ async function furnish(actor) {
         assert.deepEqual(reciprocal.section.receiver.corners, acquired.signed_corners.B)
         assert.deepEqual((await state()).acquired, acquired)
       }
+      if (galleryHandleOnly && process.env.PSM_CR161_CAGE_RAY === "1") {
+        const conjoint = page.locator("#at-rest-conjoint")
+        const tuple = conjoint.locator("[data-conjoint-tupleship]")
+        const data = () => actor.hook.evaluate(el => window.liveSocket.owner(el).getHook(el)
+          .appliance.conjointRegard.measurement?.tupleship?.cage_ray?.road)
+        await open(conjoint)
+        await conjoint.and(page.locator('[data-chart="A"]')).waitFor()
+        await open(tuple)
+        await tuple.locator('[data-tuple-action="survey-cage"]').press("Enter")
+        await tuple.locator("[data-tuple-survey-details]").getByText(/retained owner-local occurrence, TURN 1/).waitFor()
+        const original = await data()
+        assert.equal(original.term, a.term)
+        assert.deepEqual(original.order, Array.from({length: a.count}, (_, index) => index + 1))
+        assert.equal(original.material_debit, null)
+        await conjoint.locator('[data-conjoint-action="B"]').press("Enter")
+        await conjoint.and(page.locator('[data-chart="B"]')).waitFor()
+        await tuple.locator('[data-tuple-action="survey-cage"]').press("Enter")
+        await tuple.locator("[data-tuple-survey-details]").getByText(/retained owner-local occurrence, TURN 1/).waitFor()
+        const reciprocal = await data()
+        for (const field of ["term", "file", "order", "shape", "budget", "material_debit"])
+          assert.deepEqual(original[field], reciprocal[field], field)
+        assert.deepEqual(reciprocal.geometry.reciprocal, [...reciprocal.geometry.forward].reverse())
+        assert.deepEqual((await state()).acquired, acquired)
+      }
       return {turn: b.turn, address: acquired.address, signedCorners: acquired.signed_corners,
         basis: acquired.plane.basis, optical: acquired.optical, marks: acquired.marks}
     }

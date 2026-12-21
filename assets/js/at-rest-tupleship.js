@@ -483,21 +483,39 @@ export class AtRestTupleship {
     const points = values => values.map(value => this.native(value))
     const format = point => point.map(n => Number(n.toFixed(6))).join(", ")
     const edge = [handle.ordered_line.from, handle.ordered_line.toward]
+    const supplement = this.reading.cage_ray
+    const rayCourse = supplement.ray.courses.find(row => row.address === door.id)
+    const overlays = []
 
     if (office !== "return") {
       this.layer.add(stroke(points(path), 0xd4b4ff))
       this.layer.add(stroke(points(door.opening), 0x8ddfcc, {closed: true}))
+      if (office === "cage") {
+        overlays.push([supplement.cage.slate.corners, 0xd38ed8, true],
+          [supplement.cage.aperture.corners, 0xf7c776, true],
+          [supplement.longhouse.wall.corners, 0x8ddfcc, true],
+          [supplement.longhouse.literal_near.corners, 0x9fc1ef, true])
+      }
+      if (office === "ray" || office === "back") {
+        const direction = office === "back" ? rayCourse.toward_here : rayCourse.from_here
+        overlays.push([direction, 0xd38ed8, false], [supplement.ray.seam, 0xf7c776, false])
+      }
+      for (const [line, color, closed] of overlays) this.layer.add(stroke(points(line), color, {closed}))
       if (office === "handle") {
         this.layer.add(stroke(points(edge), 0xf7c776))
         this.layer.add(stroke(points([handle.issuing_yt.from, handle.issuing_yt.toward]), 0xf7c776, {dashed: true}))
       }
     }
-    this.drawSurvey(gallery, bodies, handle, chart, door, path)
+    this.drawSurvey(gallery, bodies, handle, chart, door, path, overlays)
     this.output.textContent = office === "return"
       ? "Returned to your own HERE. No TURN or material change."
       : office === "handle"
         ? "PRETEND Handle and issuing YT TOWARD YT. The retained terminal stays separate."
-        : `${door.id} · ${returned ? "Reciprocal toward HERE" : "From HERE toward the surveyed Door"} · ${door.angle_deg.toFixed(3)}° native bearing`
+        : office === "ray"
+          ? "Architectural TWO is the appointed closing locality. Optical closure held."
+          : office === "cage"
+            ? "Letter Cage through Slate and Longhouse AS Near Aperture. Mounted passage held."
+            : `${door.id} · ${returned ? "Reciprocal toward HERE" : "From HERE toward the surveyed Door"} · ${door.angle_deg.toFixed(3)}° native bearing`
     const finite = rays.numerical_two.front.forward
     this.galleryDetails.textContent = [
       `Chart ${chart}, ${this.galleryView.value} view. ${door.id}. Ordered points ${path.map(format).join(" through ")}.`,
@@ -506,12 +524,36 @@ export class AtRestTupleship {
       `Both bodies have their own HERE and retain L → S → R, ZERO, Eye, Seat and Screen. Entering body-relative Screen ${format(bodies.a.screen_local)}. Opposed comparison ${format(bodies.b.screen_opposed)}.`,
       `Handle from ${format(handle.ordered_line.from)} toward ${format(handle.ordered_line.toward)}. Length ${handle.ordered_line.length.toFixed(6)} EX-TENTS. Appointed continuation from ${format(handle.issuing_yt.from)} toward ${format(handle.issuing_yt.toward)}.`,
       `Crossing toward Table placement at ${format(handle.placement.at_1_50)}, exactly 1.50 EX-TENTS from ${format(handle.placement.origin)}. The independent projected Footing purchase is ${format(handle.placement.distinct_footing_purchase)}.`,
-      `Ray: “${rays.appointment}”. Architectural TWO retains its own finite face. Numeric two reaches ${format(rays.numerical_two.eye_at_two)}${finite ? `, ${finite.inside ? "inside" : "outside"} the named Near Aperture` : ""}. Elected opening and closure held.`,
+      `Ray: “${rays.appointment}”. Architectural TWO retains its own finite face. Numeric two reaches ${format(rays.numerical_two.eye_at_two)}${finite ? `, ${finite.inside ? "inside" : "outside"} the named Near Aperture` : ""}. Architectural TWO is the appointed closing locality. The exact opening and optical closure remain held.`,
+      ...this.describeCageRay(supplement, rayCourse, office, format),
       gallery.current_authorization, dispositions.unregistered, dispositions.purposeful
     ].join("\n")
   }
 
-  drawSurvey(gallery, bodies, handle, chart, selected, path) {
+  describeCageRay({cage, longhouse, road, ray}, course, office, format) {
+    if (office === "cage") {
+      const filedOrder = road.order.join(", ")
+      return [
+        cage.relation,
+        `Slate ${format(cage.slate.center)}. Cage opening ${format(cage.aperture.center)}, width ${cage.aperture.width.toFixed(4)}, height ${cage.aperture.height.toFixed(4)}. Grounded CENTER ${format(cage.machine_center)}, upright ${format(cage.upright)}. ${cage.required}`,
+        `${longhouse.office}. Native Wall center ${format(longhouse.wall.center)}. Literal Near center ${format(longhouse.literal_near.center)}. NINTH Near center ${format(longhouse.ninth_near.center)}. ${longhouse.required}`,
+        `Road ${road.phase}, TURN ${road.turn}. ${cage.retained_letter_count} civic Letter addresses and ${cage.curvature_intervals} reference curvature intervals. ${filedOrder ? `Authored addresses ${filedOrder}.` : "Awaiting an eligible authored Road receipt."}`
+      ]
+    }
+    if (office !== "ray" && office !== "back") return []
+    const returning = office === "back"
+    const direction = returning ? course.toward_here : course.from_here
+    const bearing = returning ? course.geometric_return_bearing : course.outward_bearing
+    const order = returning ? ray.optical_order.reciprocal : ray.optical_order.from_here
+    const hit = course.trial_two
+    return [
+      `${course.address} finite regarded Door. ${returning ? "Geometric return" : "Outgoing comparison"} ${direction.map(format).join(" toward ")}. Bearing ${format(bearing)}.`,
+      `The return ${course.trial_two_on_return ? "reaches the finite TWO face" : "does not reach the finite TWO face"}${hit ? ` at signed parameter ${hit.parameter.toFixed(6)}` : ""}. Neutral Eye-to-SEAM distance ${ray.neutral_seam_distance?.toFixed(6) ?? "unregistered"} EX-TENTS.`,
+      `${order.join(" then ")}. Independent Light origin ${format(ray.independent_light.origin)}. ${ray.required}`
+    ]
+  }
+
+  drawSurvey(gallery, bodies, handle, chart, selected, path, overlays) {
     const perspective = this.galleryView.value
     const chartAxes = {
       A: {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]},
@@ -540,8 +582,9 @@ export class AtRestTupleship {
     this.galleryPlan.replaceChildren()
     const geometry = gallery.surveyed.flatMap(row => [...row.floor, ...row.opening])
     const handleLine = [handle.ordered_line.from, handle.ordered_line.toward]
-    const project = fitted([...geometry, ...handleLine, gallery.source_eye], chartAxes, {left: 0, width: 430})
+    const project = fitted([...geometry, ...handleLine, gallery.source_eye, ...overlays.flatMap(([line]) => line)], chartAxes, {left: 0, width: 430})
     svg("text", {x: 18, y: 24, fill: "#f0eadf"}, `Surveyed Gallery · ${perspective} · Chart ${chart}`)
+    for (const [points, color, closed] of overlays) line(points, project, `#${color.toString(16)}`, closed)
     for (const row of gallery.surveyed) {
       line(row.floor, project, row.id === selected.id ? "#d4b4ff" : "#567d80")
       line(row.opening, project, "#91beb0", true)

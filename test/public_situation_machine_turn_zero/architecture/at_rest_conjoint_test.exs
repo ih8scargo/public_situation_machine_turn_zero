@@ -273,6 +273,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a.rays.elected_closure == nil
   end
 
+  test "the appointed TWO and Longhouse office keep measured seams and finite faces distinct" do
+    a = read(CardMotor.initial(), "A").tupleship.cage_ray
+    b = read(CardMotor.initial(), "B").tupleship.cage_ray
+    assert a.ray.appointed_closure == "architectural TWO"
+    assert a.ray.neutral_two_cut.inside
+    assert_in_delta a.ray.neutral_seam_distance, 0.77, 1.0e-9
+    assert_in_delta b.ray.neutral_seam_distance, 0.77, 1.0e-9
+    refute a.longhouse.ninth_near.eye_cut.inside
+    assert a.longhouse.ninth_near.light_cut.parameter == 0
+    assert a.longhouse.wall.center != a.longhouse.literal_near.center
+    assert a.longhouse.wall_to_near.supported_transform == nil
+    assert a.longhouse.monitor_center == [3.0, 2.4, -1.0]
+    assert_in_delta Enum.at(a.longhouse.here_from_monitor, 2), -0.035, 1.0e-9
+    assert Enum.at(a.ray.courses, 1).trial_two_on_return
+    assert_in_delta Enum.at(a.ray.courses, 1).trial_seam_distance, 0.77, 1.0e-9
+
+    assert b.longhouse.wall.corners ==
+             Enum.map(a.longhouse.wall.corners, &CardRelationings.point(&1, "B"))
+
+    assert a.cage.retained_letter_count == 25
+    assert a.cage.mounted_entry_exit == nil
+
+    for {from, over} <- Enum.zip(a.ray.courses, b.ray.courses) do
+      assert from.toward_here == Enum.reverse(from.from_here)
+      assert over.toward_here == Enum.map(from.toward_here, &CardRelationings.point(&1, "B"))
+      assert from.bound_light_leg == nil
+    end
+
+    assert a.ray.optical_closure == nil
+    assert a.ray.mechanical_reclasping == nil
+    assert a.road.material_debit == nil
+  end
+
   test "reciprocal RE-SEATING preserves body-local geometry and leaves the purchase unfiled" do
     cards = CardMotor.initial()
     a = read(cards, "A").tupleship.reseating_purchase

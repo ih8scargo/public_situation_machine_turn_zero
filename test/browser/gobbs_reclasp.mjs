@@ -1129,6 +1129,31 @@ async function regardMotor(actor, firstChart) {
     await button(pick("handle"))
     await output.getByText(/PRETEND Handle and issuing YT/).waitFor()
     await detail.locator("[data-tuple-survey-details]").getByText(/Numeric two reaches.*outside/s).waitFor()
+    if (process.env.PSM_CR161_CAGE_RAY === "1") {
+      const supplement = tuple.cage_ray
+      assert.equal(supplement.ray.appointed_closure, "architectural TWO")
+      assert.equal(supplement.ray.optical_closure, null)
+      assert.equal(supplement.longhouse.wall_to_near.supported_transform, null)
+      await pick("cage").press("Enter")
+      await output.getByText(/Letter Cage through Slate and Longhouse AS Near Aperture/).waitFor()
+      await detail.locator("[data-tuple-survey-details]").getByText(/Cage opening.*Grounded CENTER/s).waitFor()
+      await button(pick("ray"))
+      await output.getByText(/Architectural TWO is the appointed closing locality/).waitFor()
+      const details = detail.locator("[data-tuple-survey-details]")
+      await details.getByText(/Outgoing comparison.*Ray FOR Regarding then independent Light/s).waitFor()
+      await pick("back").press("Enter")
+      await details.getByText(/Geometric return.*independent Light then Ray FOR Regarding/s).waitFor()
+      const client = await page.context().newCDPSession(page)
+      try {
+        const {nodes} = await client.send("Accessibility.getFullAXTree")
+        assert.ok(nodes.some(node => node.role?.value === "button" &&
+          node.name?.value === "Regard the two-way Ray at TWO"))
+      } finally {
+        await client.detach()
+      }
+      assert.deepEqual((await snapshot()).tuple.cage_ray, supplement)
+    }
+
     await detail.locator("[data-tuple-survey-view]").selectOption("elevation")
     await plan.getByText(/elevation/).waitFor()
     await pick("return").press("Enter")
