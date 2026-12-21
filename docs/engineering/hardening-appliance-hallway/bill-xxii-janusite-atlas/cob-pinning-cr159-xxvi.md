@@ -1,0 +1,78 @@
+# Bill Green XXVI · CR-159 COB PINNING and Projectioning Crossing Return
+
+**ONE Flag FOR Projectioning OVER ACROSS · Traversaling Seat Bearinging Archway · AT REST YELLOW.** The appointed PRETEND join is the ordered forward SIX endpoint **P**, also the first point of the reciprocal YT TOWARD XT. The existing producer continues from a distinct Pocketing terminal. Preserve that terminal and give the appointed PRETEND join its own source identity. The audit uses the sealed Gobbs Transverse executable `63e6b8f67519bee8971598213ac79b9e24add990`, seal `33b6c752f9b12863fd7b8ccc44f05e0e89e3d8e2`. [Human appointment][print] · [Receiving Return](receiving-cr159-xxvi.md) · [Exact native warrant][warrant] · [Signed evidence](cr159-cob/evidence.json)
+
+## The shared endpoint and reciprocal SIX
+
+| Office | A | B |
+| --- | --- | --- |
+| Reliable departure Q | (3,2.40,−3) | (6,2.02,−2) |
+| Appointed P, Q plus SIX along YT | **(3,8.40,−3)** | **(6,2.02,−8)** |
+| PRETEND continuation, P plus SIX along the same signed YT | (3,14.40,−3) | (6,2.02,−14) |
+| Native /01 continuation origin T₁ | (4.160935949,1.63,−2.050143315) | (7.160935949,2.969856685,−1.23) |
+| Native /02 prospective continuation origin T₂ | (5.498361316,1.63,−.955886196) | (8.498361316,4.064113804,−1.23) |
+
+The source point map is `B(x,y,z)=(x+3,z+5.02,.40−y)` and differences use `Q(dx,dy,dz)=(dx,dz,−dy)`. Native `xtTowardYt` uses the plane's YT basis and its reverse `ytToXt` gives the exact ordered P→Q. In the sampled REST and /01 fixtures, the signed unit direction is A +Y / B −Z. `ytTowardYt` has the same direction but starts at T. For /01, T₁−P is A (+1.160935949,−6.77,+.949856685), B (+1.160935949,+.949856685,+6.77), distance **6.934183441**. In the prospective /02 control the gap is **7.500207364**. The vector residual is below 10⁻¹⁰ for both. Select P from the native ordered line, append along the same YT direction and expose T separately. This honors the Human's endpoint appointment with the native SIX length available as its existing comparison. The Monitor’s physical YT endpoint and the elected transverse +2X radius keep their own addresses. [Native Collar producer][collar] · [Transverse Return](transverse-cr158-xxvi.md) · [Independent XXV B-first Closure](cob-pinning-cr159-xxv.md)
+
+The prospective new-aperture Collar uses `nativePin` or the signed current predecessor terminal and passes the prospective plane center as T. The retained-aperture producer reuses `alignment["collar"]`. The acquired reader follows the `openedAt` index to the actual opening, uses its signed pin and finds T through `ConstitutionalAlignment.terminal`. Two isolated synthetic owner states each acquired /01 at TURN 1 and retained opening index 1 at TURN 2. The current TURN 2 pin is T₁, while its retained Collar still starts at Q and keeps P. A missing opening index, reciprocal B sweep request and duplicate pure open refused. The separately moved /02 +30° prospect returned the existing FOUR/Seat/reference refusal at direct open, with no filed TURN in that branch. Gobbs's separately authorized earlier /02 synthetic TURN 1 preserved its exact locked WHERE, ordered corners and basis. Its writing origin and optical hit belong to that recorded occurrence. [Alignment and terminal][alignment] · [Prior verified synthetic receipt][akimbo]
+
+## Reliable Squares, ONE and the 1.50 allocations
+
+The signed register contains Groundward FOUR, reliable HERE, Constitutional HERE, Monitor reference, inclined staging and a PRETEND Monitor pose. Groundward A center **(3,0,−3)** has U=+X, V=−Z and N=+Y. To realize **ONE directly OVER** in PRETEND, use A translation `(0,+1,0)` from that center, B `(0,0,−1)`, to the appointed comparison center A (3,1,−3), B (6,2.02,−.60). Use the native Monitor comparison orientation (U=+X, V=−Y, N=−Z), equivalently a −90° rotation about ordered +X from the Groundward basis. This chosen comparison places the center at the same coordinates as Seat ONE while preserving their separate offices. For the actual Monitor stock center (3,2.40,−1), the PRETEND center shift is A (0,−1.40,−2). The stock lower edge remains Y=1.50. The reliable Monitor **FOUR** reference is centered at (3,.40,−1), and K→W independently gives +1.30Y. The Groundward **foot→Seat** supplies its own signed ONE. [Native reliable squares][manifold] · [CR-134 Return](out-by-cr134-xxvi.md)
+
+| Projected footing in reliable HERE | A FROM→TOWARD | B FROM→TOWARD |
+| --- | --- | --- |
+| 1.50 FOR HERE | (2.780330086,2.4,−1.04) → (4.280330086,2.4,−1.04) | (5.780330086,3.98,−2) → (7.280330086,3.98,−2) |
+| 1.50 FOR OVER ACROSS FROM HERE | (4.280330086,2.4,−1.04) → (5.780330086,2.4,−1.04) | (7.280330086,3.98,−2) → (8.780330086,3.98,−2) |
+
+The native constructor projects the filed Footing into a common plane and assigns `u−1.50→u→u+1.50` in its basis. Both retain +X bearings and distinct allocations, with occupied support at the full endpoints held. One end runs beyond the reliable FOUR X=5 boundary. This is a projected footing reference and the separate unscaled native half-half Groundward preparation remains its own path. The established finished Table allocation has center A (6,3.02,−2), with X endpoints 4.50 and 7.50 on its own diameter. Preserve separate budgets and the ordinary RE-STEP measure. [Projected footing producer][manifold] · [Native Groundward prepared path][ground] · [CR-134 settings and allocation][alloc]
+
+## Finite Near Aperture and the Lines
+
+**NinthPerch Near Aperture** uses ordered A corners (2.94,3.54,−1), (4.64,3.54,−1), (4.64,4.28,−1), (2.94,4.28,−1). Far uses the same X/Y at Z=−.88. Local UV intervals are [0,1.70] and [0,.74], area **1.258**, depth **.12**. B uses Y=4.02 and 4.14 with X∈[5.94,7.64] and descending Z from −3.14 to −3.88. The retained front normal is +Z in A and +Y in B under the ordered corner convention. Near/ Far lower-left in A correspond to B (5.94,4.02,−3.14) and (5.94,4.14,−3.14). Keep the NINTH opening, Monitor stock, Eye window, EIGHTH comparison and compact Pocketing separately addressable.
+
+A straight vertical shadow of the Near face collapses onto Z=−1. To preserve the area for a Groundward PRETEND placement, choose lower-left A (2.94,0,−1), turn −90° about +X, and translate the full aperture. In local UVN the same finite region becomes X=[2.94,4.64], Z from −1 to −1.74 and depth Y=[0,.12]. The inverse is included in the native witness. This is a comparison of a finite region over Groundward. Mounted aperture, swept occupied passage and an authorized material receipt remain separately held. [NINTH aperture constructor][aperture] · [Signed plan, elevation, transverse and Groundward section records](cr159-cob/evidence.json)
+
+| Directed Line and scope | Extended incidence on named face | Finite result |
+| --- | --- | --- |
+| Foot→Seat, Standing FROM | Groundward t=0, +Y arrow of length ONE | Starts on Groundward and reaches Seat; reliable HERE t=2.4 is an extension |
+| Inaugural √2, bodily Standing FROM | Reliable HERE t=1.4 inside; Near t=2 at (3,3,−1) | Upper exit lies beyond the leg, and Near misses vertically by .54 |
+| Appointed ONE, projected registration | Groundward center→PRETEND Monitor center, t=0→1 along +Y | Exact signed registration; no physical change of stock |
+| Neutral Eye SIX, Regarding | Monitor reference t=1/3; Near same depth | Monitor reference hit, Near finite miss at Y=1.63 |
+| Elected Eye /02 +30°, Regarding | Monitor t=.978663827; aimed /02 center at t=1 | Monitor and Near miss while directed optical target is reached |
+| Independent Light /02 +30°, Projectioning | Near t=0 at (3,3.63,−1); Far t=2.720236951 outside | Launch point inside Near, no finite through-passage |
+| Lower Voicing→sacral, Standing FROM | Groundward t=3.350427350 | Reaches Groundward only when extended beyond sacral, retaining independent signed origin |
+| Existing NINTH opening Eye, Regarding | Near t=.444444444 and Far t=.471111111 | Both finite cuts hit; directed optical course and reciprocal, separate from loaded transport |
+
+Each t uses the ordered pair in the evidence, with reverse t=1−t for a nonparallel source. The upward projected ONE is the commissioned comparison for Standing UP FROM DOWN UNDER. The exact source Foot→Seat also stands upward under bodily support. The archival lower Voicing extension reaches Groundward in its own direction. The optical NINTH course proves finite ray passage in comparison only. The Fixed Table Camera at (6,6,−2) is separate from the moving Eye. No Camera ray has been inferred by naming the Eye's aim. [Native NINTH optics][aperture] · [Signed optical and projection controls](akimbo-cr158-xxvi.md)
+
+## Inaugural √2, Writing, ARC, Stringing and CENTER
+
+The once-registered bodily offset is Seat A (3,1,−3)→(3,2,−2), A displacement (0,+1,+1) and B displacement (0,+1,−1). Length √2. In the transported oblique OAG axes it is (0,0,+√2). The B display coefficients from the raw B axes are (0,+2,−√2), alongside the same physical vector. To carry the bodily registration, keep the three ordered L→S→R positions and the basis at S: U is L→S, N ordered L→S→R and V=N×U. Transport all axes and the origin together. The unit-square √2 diagonal and the originating Letter displacement have separate source origins. The physical Handle remains held, the two prospective Pointing references retain their own means, and the one elected material extent requires same-occurrence support. [CR-148 inaugural offset](embodied-hand-geometry-cr148-xxvi.md) · [AKIMBO signed landmarks](akimbo-cr158-xxvi.md)
+
+**LEFT writing origin** is A (1,2.40,−1), B (4,4.02,−2), from the native civic Cross and Monitor XT. The filed writing reference’s **CENTER** is A (3,2.4,−1), with signed XT shift +2X from LEFT. The reliable ARC of the two pure /01 receipts runs Q→T₁ with chord 1.686090152 and developed 1.825054053, returning to its reliable Q datum. The two drafts retain 35 and 37 ordered marks in each fixture. The acquired Head has its own Cage source, and TURN 2 retains the TURN 1 predecessor’s Tail and material identity. Tail direction and Road intervals enter the signed data. The synthetic fixture retains the writing reference on the piece. It supplies no separate physical COB mark. The Human orders LEFT, ARC, Stringing, then CENTER-PINNING. Use the known LEFT and CENTER writing operands and source-bound Road custody. The new appointed PRETEND pin P is 6.324555320 from that writing CENTER and exactly 8.40 along +Y from Groundward ZERO. U13 remains the separate Letter source. The native verified records supply the outgoing ARC and writing basis. A subsequent recorded CENTER-PINNING event needs a signed successor binding from the exact previous loop’s purchase to P. [Native ARC and return][arc] · [Historical signed writing receipt][akimbo] · [Ordered authorship and Reader evidence](cr159-cob/evidence.json)
+
+## Ordinary readback and open joins
+
+The outward worked comparison starts Q→P, reads P→Q as reciprocal, and appends P→(3,14.4,−3) in PRETEND while original /01 T₁ stays visible. The B read starts (6,2.02,−8)→(6,2.02,−2), with the corresponding outward negative-Z ray and Return. If given the legacy terminal instead of P, announce the named mismatch and retained terminal, with the 6.934183441 gap. For the optical left/forward and reciprocal examples, use the bearing and exact finite outcome in the same readback. The source contains named ordinary Tuple Ship controls and a polite live-report output. A CR-159 complete keyboard and screen-reader course must speak which source is selected, actual versus PRETEND, measurement, refusal, one deliberate ordinary forward command, and the settled view after Return and reload. Earlier exact Gobbs checks verify pointer, touch, signed station and reload for the Transverse course. This XXVI replay used native source and pure Card state, with 26 focused tests passing. Gobbs owns the integrated accessible and synthetic writer witness, and Earline retains independent Sounding. [Native ordinary template][ui] · [Exact inherited connected warrant][warrant]
+
+| Held field | Source limitation and smallest deciding input |
+| --- | --- |
+| Supported material P and current SEVENTH | `CollarRegistration` supplies SIX and distinct T. The appointment gives P for PRETENDING. A source-bound loaded receiver and installed signed aperture in the same owner/Holding/TERM/TURN must carry the actual P→YT support. |
+| Body-to-Handle and Near Aperture clearance | Signed body landmarks, both Pointings and the two .12-distant aperture planes supply comparisons. Survey the actual chosen Handle, other held Pointing, supported Footing and entering/receiving clearance at the same elected phase. Preserve occupied underfold, .040 against .015, loaded Hourglass and adverse RAIL. |
+| Later CENTER-PINNING and acquired synthetic readback | Prior Road, writing origin, Tail and ordered authored marks are source-bound. An explicit guarded successor must retain the previous purchase, P, chosen WHERE, ordered corners and revision, and publish its signed mark and exact Return with independent owner scope. |
+| Complete nonvisual ordinary CR-159 | The entering executable has earlier signed controls and live outputs. A connected integrated round must verify named operation, keyboard-only course, screen-reader status, pointer/touch parity, distinct owner states and exact Return/reload. |
+
+No live Motor advance or physical issue followed from the XXVI read. Prior YELLOW holds and the intermediate B yaw reset carry. **COMMON ONWARD.** [Invariants Return](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr159-cob-pinning/return.json)
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4fe7546f8a69a87484371b8f151b6ef3574a1a89/docs/correspondencing/conjoint-recommissioning-xxxvi-cr159-cob-pinning-projectioning-crossing-ninth-2026-12-21.md
+[warrant]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7928390421
+[collar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/collar_registration.ex
+[alignment]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/constitutional_alignment.ex
+[akimbo]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7928151696
+[manifold]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex
+[ground]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex
+[alloc]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/668968cffeb1c8d7168ded60b20253298baea407/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/out-by-settings-xxxvi.md
+[aperture]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex
+[arc]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex
+[ui]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63e6b8f67519bee8971598213ac79b9e24add990/lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L1541
