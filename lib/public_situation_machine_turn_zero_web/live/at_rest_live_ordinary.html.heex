@@ -113,6 +113,52 @@
 
       #at-rest-understage[open] { max-block-size: min(63dvh, 37rem); }
     }
+
+    #at-rest-atlas {
+      flex: 1 0 100%;
+      min-width: 0;
+      border-block: 1px solid #83b4b54d;
+      padding-block: .4rem;
+    }
+    #at-rest-atlas button[aria-pressed="true"] {
+      background: #a6e0d6;
+      color: #112d32;
+      border-color: #a6e0d6;
+    }
+    #at-rest-atlas-detail {
+      margin-top: .35rem;
+      padding: .65rem .8rem;
+      border-inline-start: .2rem solid #78c9bf;
+      background: #142831;
+      color: #d6e7e9;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+    #at-rest-atlas-title { color: #ffda91; }
+    #at-rest-atlas-detail summary { cursor: pointer; color: #a6e0d6; margin-top: .4rem; }
+    #at-rest-atlas-sources { font: .8rem/1.55 ui-monospace, monospace; }
+
+    #at-rest-pairs { margin-block: .5rem; }
+    #at-rest-pair-counts { font-weight: 650; font-variant-numeric: tabular-nums; }
+    #at-rest-pair-choices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(2.8rem, 1fr));
+      gap: .3rem;
+      margin-block: .5rem;
+    }
+    #at-rest-pairs button {
+      min-height: 44px;
+      padding: .35rem;
+      border: 1px solid #80d7ca;
+      border-radius: .35rem;
+      background: #102129;
+      color: #b2f1e6;
+      font-variant-numeric: tabular-nums;
+    }
+    #at-rest-pairs button[data-hit="true"] { color: #ffb8ab; border-color: #f58f7d; }
+    #at-rest-pairs button[aria-pressed="true"] { background: #ffe3a1; color: #102129; }
+    #at-rest-pairs button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+    #at-rest-atlas-note { font-variant-numeric: tabular-nums; }
   </style>
   <main
     id="at-rest"
@@ -886,13 +932,22 @@
             >
               Use the Thing list to Regard the registered Machine.
             </canvas>
-            <div :if={@succession} id="at-rest-ninth-navigation" hidden
-                 style="position:absolute;bottom:.5rem;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap">
+            <div
+              :if={@succession}
+              id="at-rest-ninth-navigation"
+              hidden
+              style="position:absolute;bottom:.5rem;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap"
+            >
               <button type="button" id="at-rest-ninth-switch" style="min-height:44px">Show A</button>
               <button type="button" id="at-rest-ninth-back" style="min-height:44px">Return to start</button>
             </div>
-            <button type="button" id="at-rest-atlas-back" data-architecture="atlas-back"
-                    style="position:absolute;left:.5rem;top:.4rem;z-index:3;min-height:44px" hidden>
+            <button
+              type="button"
+              id="at-rest-atlas-back"
+              data-architecture="atlas-back"
+              style="position:absolute;left:.5rem;top:.4rem;z-index:3;min-height:44px"
+              hidden
+            >
               Back to controls
             </button>
             <div id="at-rest-caption" class="at-rest-aperture-caption" aria-hidden="true">
@@ -1899,16 +1954,53 @@
           <div class="at-rest-theatre-controls" data-architecture-section="diorama" hidden>
             <section id="at-rest-atlas" aria-label="Diorama inspection">
               <div class="at-rest-theatre-controls">
-                <button :for={{key,label} <- [{"house","Whole assembly"},{"ground","Groundward FOUR"},{"circle","Square OVER Circle"},{"pairs","Paired Seat courses"},{"seam","Gallery SEAM"},{"fold","Excursion & Fold"},{"piece","Machine Piece"},{"seated","Seated TWO"},{"sweep","Table sweep"},{"gallery","Gallery decoder ring"},{"macaroni","Curved Netting"},{"rodding","RODDING"},{"squares","Four Squares"},{"scissors","Scissoring"},{"pointer","SIX pointer"},{"body","Seat & Table"},{"optics","Crossing"},{"cloth","Cloth & Cups"},{"course","Tunnel & Gauge"},{"doors","Bearings"},{"cards","Motor Cards"}]}
-                        type="button" data-architecture="atlas-focus" data-value={key} aria-pressed="false">{label}</button>
+                <button
+                  :for={
+                    {key, label} <- [
+                      {"house", "Whole assembly"},
+                      {"ground", "Groundward FOUR"},
+                      {"circle", "Square OVER Circle"},
+                      {"pairs", "Paired Seat courses"},
+                      {"seam", "Gallery SEAM"},
+                      {"fold", "Excursion & Fold"},
+                      {"piece", "Machine Piece"},
+                      {"seated", "Seated TWO"},
+                      {"sweep", "Table sweep"},
+                      {"gallery", "Gallery decoder ring"},
+                      {"macaroni", "Curved Netting"},
+                      {"rodding", "RODDING"},
+                      {"squares", "Four Squares"},
+                      {"scissors", "Scissoring"},
+                      {"pointer", "SIX pointer"},
+                      {"body", "Seat & Table"},
+                      {"optics", "Crossing"},
+                      {"cloth", "Cloth & Cups"},
+                      {"course", "Tunnel & Gauge"},
+                      {"doors", "Bearings"},
+                      {"cards", "Motor Cards"}
+                    ]
+                  }
+                  type="button"
+                  data-architecture="atlas-focus"
+                  data-value={key}
+                  aria-pressed="false"
+                >{label}</button>
               </div>
               <div id="at-rest-atlas-detail" hidden>
                 <strong id="at-rest-atlas-title"></strong>
-                <button type="button" hidden id="at-rest-atlas-center" data-architecture="atlas-center"
-                        aria-pressed="false" style="min-height:44px">Compare centered Square</button>
+                <button
+                  type="button"
+                  hidden
+                  id="at-rest-atlas-center"
+                  data-architecture="atlas-center"
+                  aria-pressed="false"
+                  style="min-height:44px"
+                >Compare centered Square</button>
                 <section id="at-rest-pairs" hidden aria-label="Paired Seat courses">
                   <p id="at-rest-pair-counts"></p>
-                  <p>Solid upper · dashed lower. Coral HIT · aqua MISS. Select the first pair in a run or choose any upper index.</p>
+                  <p>
+                    Solid upper · dashed lower. Coral HIT · aqua MISS. Select the first pair in a run or choose any upper index.
+                  </p>
                   <div id="at-rest-pair-runs" class="at-rest-theatre-controls"></div>
                   <details>
                     <summary>Choose upper index</summary>
@@ -1929,24 +2021,58 @@
                 </div>
                 <div id="at-rest-atlas-motions" hidden>
                   <div class="at-rest-theatre-controls">
-                    <button :for={{key,label} <- [{"reach","SIX & excursion"},{"wall","Flapping Wall"},{"ground","TAMP · ground"},{"inclined","TAMP · inclined"},{"half","Fold & Return"},{"table","ONE Table"}]}
-                            type="button" data-architecture="atlas-motion" data-value={key} aria-pressed="false">{label}</button>
+                    <button
+                      :for={
+                        {key, label} <- [
+                          {"reach", "SIX & excursion"},
+                          {"wall", "Flapping Wall"},
+                          {"ground", "TAMP · ground"},
+                          {"inclined", "TAMP · inclined"},
+                          {"half", "Fold & Return"},
+                          {"table", "ONE Table"}
+                        ]
+                      }
+                      type="button"
+                      data-architecture="atlas-motion"
+                      data-value={key}
+                      aria-pressed="false"
+                    >{label}</button>
                     <button type="button" data-architecture="atlas-target">Frame target</button>
                   </div>
                 </div>
                 <div class="at-rest-theatre-controls">
                   <button type="button" data-architecture="atlas-step" data-value="-1">Previous</button>
                   <button type="button" data-architecture="atlas-step" data-value="1">Next · Regard</button>
-                  <button :for={{key,label} <- [{"oblique","Oblique"},{"plan","Plan"},{"front","Elevation"},{"transverse","Transverse"}]}
-                          type="button" data-architecture="atlas-view" data-value={key} aria-pressed="false">{label}</button>
-                  <button type="button" id="at-rest-atlas-show" data-architecture="atlas-show"
-                          aria-controls="at-rest-canvas" style="min-height:44px">Show Diorama</button>
+                  <button
+                    :for={
+                      {key, label} <- [
+                        {"oblique", "Oblique"},
+                        {"plan", "Plan"},
+                        {"front", "Elevation"},
+                        {"transverse", "Transverse"}
+                      ]
+                    }
+                    type="button"
+                    data-architecture="atlas-view"
+                    data-value={key}
+                    aria-pressed="false"
+                  >{label}</button>
+                  <button
+                    type="button"
+                    id="at-rest-atlas-show"
+                    data-architecture="atlas-show"
+                    aria-controls="at-rest-canvas"
+                    style="min-height:44px"
+                  >Show Diorama</button>
                   <button type="button" data-architecture="atlas-return">Return to prior view</button>
                 </div>
                 <output id="at-rest-atlas-note" aria-live="polite"></output>
                 <details>
                   <summary>Source and signed positions</summary>
-                  <output id="at-rest-atlas-sources" style="display:block;white-space:pre-line;overflow-wrap:anywhere"></output>
+                  <output
+                    id="at-rest-atlas-sources"
+                    style="display:block;white-space:pre-line;overflow-wrap:anywhere"
+                  ></output>
                 </details>
               </div>
             </section>
@@ -1972,7 +2098,8 @@
                 <summary>Measure from HERE · optional PRETEND</summary>
                 <p>Use a known length. Keep the Eye at zero and the axes aligned with the diagram.
                   No need to move anything. Leave the range blank to use the Pocketing plane.</p>
-                <label>Unit
+                <label>
+                  Unit
                   <select id="at-rest-room-unit" autocomplete="off">
                     <option value="">Choose unit</option>
                     <option value="m">Metres</option>
@@ -1980,11 +2107,25 @@
                     <option value="yd">Yards</option>
                   </select>
                 </label>
-                <label>Full SIX length
-                  <input id="at-rest-room-six" inputmode="decimal" size="9" maxlength="32" autocomplete="off" />
+                <label>
+                  Full SIX length
+                  <input
+                    id="at-rest-room-six"
+                    inputmode="decimal"
+                    size="9"
+                    maxlength="32"
+                    autocomplete="off"
+                  />
                 </label>
-                <label>Eye range in same unit
-                  <input id="at-rest-room-range" inputmode="decimal" size="9" maxlength="32" autocomplete="off" />
+                <label>
+                  Eye range in same unit
+                  <input
+                    id="at-rest-room-range"
+                    inputmode="decimal"
+                    size="9"
+                    maxlength="32"
+                    autocomplete="off"
+                  />
                 </label>
                 <p>Keep saves only this reference in this tab. Return without keeping to decline.
                   Re-elect the same Pocketing to recall or forget it.</p>
@@ -1994,9 +2135,12 @@
               </details>
               <details id="at-rest-wall-panel" hidden style="width:100%;min-width:0">
                 <summary>Regard the FOUR Wall · Chair and Glass</summary>
-                <p>Address the whole face from its first ordered corner. Across and along run from 0 to 4, including the edges. The lower square starts at its seam.</p>
+                <p>
+                  Address the whole face from its first ordered corner. Across and along run from 0 to 4, including the edges. The lower square starts at its seam.
+                </p>
                 <div class="at-rest-theatre-controls">
-                  <label>Surface
+                  <label>
+                    Surface
                     <select data-wall="surface">
                       <option value="wall">Reliable FOUR Wall</option>
                       <option value="crossing">Historical Crossing</option>
@@ -2005,30 +2149,52 @@
                       <option value="1">Lower square +45°</option>
                     </select>
                   </label>
-                  <label>From
+                  <label>
+                    From
                     <select data-wall="origin">
                       <option value="eye">Current Eye</option>
                       <option value="camera">Camera comparison</option>
                       <option value="pocket">Elected Pocketing</option>
                     </select>
                   </label>
-                  <label>Table comparison
+                  <label>
+                    Table comparison
                     <select data-wall="table">
                       <option value="current">Current tilt</option>
                       <option value="flat">Flat 0°</option>
                       <option value="raised">Raised 90°</option>
                     </select>
                   </label>
-                  <label>Across <input data-wall="u" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
-                  <label>Along <input data-wall="v" type="number" min="0" max="4" step="any" value="2" style="width:5em" /></label>
+                  <label>Across
+                  <input
+                    data-wall="u"
+                    type="number"
+                    min="0"
+                    max="4"
+                    step="any"
+                    value="2"
+                    style="width:5em"
+                  /></label>
+                  <label>Along
+                  <input
+                    data-wall="v"
+                    type="number"
+                    min="0"
+                    max="4"
+                    step="any"
+                    value="2"
+                    style="width:5em"
+                  /></label>
                 </div>
-                <label>Center in native A
+                <label>
+                  Center in native A
                   <select data-wall="anchor">
                     <option value="four">Reliable FOUR</option>
                     <option value="issuing">Issuing Screen W</option>
                   </select>
                 </label>
-                <label>Centered ray
+                <label>
+                  Centered ray
                   <select data-wall="aim">
                     <option value="">Keep original ray</option>
                     <option value="address">To selected address</option>
@@ -2039,47 +2205,119 @@
                     <option value="civic">To civic COB reference</option>
                   </select>
                 </label>
-                <p>Roundabout starts along −Z and turns toward +X around −Y. Elevation rises toward +Y. Choose any signed angle. A point uses X Y Z.</p>
+                <p>
+                  Roundabout starts along −Z and turns toward +X around −Y. Elevation rises toward +Y. Choose any signed angle. A point uses X Y Z.
+                </p>
                 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem">
-                  <label :for={{key,label} <- [{"angle","Angle °"},{"elevation","Elevation °"},{"depth","Native distance"},{"point","Native point"}]}>
-                    {label}<input data-wall={key} autocomplete="off" maxlength="96" style="display:block;width:100%" />
+                  <label :for={
+                    {key, label} <- [
+                      {"angle", "Angle °"},
+                      {"elevation", "Elevation °"},
+                      {"depth", "Native distance"},
+                      {"point", "Native point"}
+                    ]
+                  }>
+                    {label}<input
+                      data-wall={key}
+                      autocomplete="off"
+                      maxlength="96"
+                      style="display:block;width:100%"
+                    />
                   </label>
                 </div>
-                <label><input type="checkbox" id="at-rest-use-chair" /> Include an optional local Chair trial</label>
+                <label><input type="checkbox" id="at-rest-use-chair" />
+                Include an optional local Chair trial</label>
                 <section id="at-rest-chair-fields" hidden>
-                  <p>Use known or synthetic values only. No movement needed. These inputs stay on this page and clear on Return. The trial does not change a kept reference.</p>
-                  <p>Set room Y up, floor Y = 0. Enter X Y Z triples in room axes. Use perpendicular directions for each right/up pair. Glass right × up sets the positive normal. Seat offset runs from Chair to PRETEND Seat.</p>
+                  <p>
+                    Use known or synthetic values only. No movement needed. These inputs stay on this page and clear on Return. The trial does not change a kept reference.
+                  </p>
+                  <p>
+                    Set room Y up, floor Y = 0. Enter X Y Z triples in room axes. Use perpendicular directions for each right/up pair. Glass right × up sets the positive normal. Seat offset runs from Chair to PRETEND Seat.
+                  </p>
                   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem">
-                    <label>Unit
+                    <label>
+                      Unit
                       <select data-wall="unit" autocomplete="off">
                         <option value="">Choose</option><option value="m">Metres</option>
                         <option value="ft">Feet</option><option value="yd">Yards</option>
                       </select>
                     </label>
-                    <label :for={{key, label} <- [{"six","Full SIX length"},{"chair","Chair point"},{"normal","Chair plane normal"},{"offset","Seat offset"},{"x","Native +X in room"},{"y","Native +Y in room"},{"glass","Glass center"},{"right","Glass right direction"},{"up","Glass up direction"},{"width","Glass width"},{"height","Glass height"}]}>
+                    <label :for={
+                      {key, label} <- [
+                        {"six", "Full SIX length"},
+                        {"chair", "Chair point"},
+                        {"normal", "Chair plane normal"},
+                        {"offset", "Seat offset"},
+                        {"x", "Native +X in room"},
+                        {"y", "Native +Y in room"},
+                        {"glass", "Glass center"},
+                        {"right", "Glass right direction"},
+                        {"up", "Glass up direction"},
+                        {"width", "Glass width"},
+                        {"height", "Glass height"}
+                      ]
+                    }>
                       {label}
-                      <input data-wall={key} autocomplete="off" spellcheck="false" maxlength="96" style="display:block;width:100%" />
+                      <input
+                        data-wall={key}
+                        autocomplete="off"
+                        spellcheck="false"
+                        maxlength="96"
+                        style="display:block;width:100%"
+                      />
                     </label>
                   </div>
-                  <label>Manual mobile trial
+                  <label>
+                    Manual mobile trial
                     <select data-wall="mobile">
                       <option value="">Decline</option>
                       <option value="regard">Regard</option>
                       <option value="catch">Check CATCHING COB</option>
                     </select>
                   </label>
-                  <p>Choose a centered ray above. Use the same room units. Enter independent phone and Net poses, the optical center and a viewing point. No camera access. Re-elect after movement.</p>
+                  <p>
+                    Choose a centered ray above. Use the same room units. Enter independent phone and Net poses, the optical center and a viewing point. No camera access. Re-elect after movement.
+                  </p>
                   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.5rem">
-                    <label :for={{key,label} <- [{"viewer","Viewing point"},{"optical","Optical center"},{"phone","Phone center"},{"phoneX","Phone right"},{"phoneY","Phone up"},{"phoneW","Phone width"},{"phoneH","Phone height"},{"net","Net center"},{"netX","Net right"},{"netY","Net up"},{"netW","Net width"},{"netH","Net height"}]}>
-                      {label}<input data-wall={key} autocomplete="off" maxlength="96" style="display:block;width:100%" />
+                    <label :for={
+                      {key, label} <- [
+                        {"viewer", "Viewing point"},
+                        {"optical", "Optical center"},
+                        {"phone", "Phone center"},
+                        {"phoneX", "Phone right"},
+                        {"phoneY", "Phone up"},
+                        {"phoneW", "Phone width"},
+                        {"phoneH", "Phone height"},
+                        {"net", "Net center"},
+                        {"netX", "Net right"},
+                        {"netY", "Net up"},
+                        {"netW", "Net width"},
+                        {"netH", "Net height"}
+                      ]
+                    }>
+                      {label}<input
+                        data-wall={key}
+                        autocomplete="off"
+                        maxlength="96"
+                        style="display:block;width:100%"
+                      />
                     </label>
                   </div>
                 </section>
                 <button type="button" data-architecture="wall-read">Regard address</button>
-                <button type="button" data-architecture="wall-frame" id="at-rest-wall-frame" hidden>Frame target</button>
+                <button
+                  type="button"
+                  data-architecture="wall-frame"
+                  id="at-rest-wall-frame"
+                  hidden
+                >Frame target</button>
                 <span id="at-rest-wall-locator"></span>
                 <button type="button" data-architecture="wall-clear">Clear trial</button>
-                <output id="at-rest-wall-result" aria-live="polite" style="display:block;white-space:pre-line;overflow-wrap:anywhere"></output>
+                <output
+                  id="at-rest-wall-result"
+                  aria-live="polite"
+                  style="display:block;white-space:pre-line;overflow-wrap:anywhere"
+                ></output>
               </details>
               <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
             </div>
