@@ -1012,3 +1012,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Addendum Receiving Return](gobbs-groundward-standing/hourglass-cubical-cr158-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr158-hourglass-cubical-xxxvi.json)
 - [Ordinary .04 CUBICAL and Collar Regard](gobbs-groundward-standing/hourglass-cubical-cr158-xxxvi.md#ordinary-ninth-regard) · [Signed A/B replay](gobbs-groundward-standing/hourglass-cubical-cr158-a-b.json)
 - [Addendum integrated checkpoint](gobbs-groundward-standing/hourglass-cubical-cr158-xxxvi.md#integrated-checkpoint)
+- [Addendum Verified Engineering Return](gobbs-groundward-standing/hourglass-cubical-cr158-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr158-hourglass-cubical-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr158-hourglass-cubical-xxxvi/return.json)
