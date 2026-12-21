@@ -1,0 +1,68 @@
+# XXXVI · CR-129 · Projectioning Crossing · ONE CUBICAL · paired .01 folds · LOAD THE POINTING-ABLE THING
+
+December 20, 2026 · GLORIOUS THIRTY-SIXTH COMPOSEMENTING · Medium Correspondencing MOBS · ONE conjoint PRINT · THREE Offices · FIVE differentiated Standings.
+
+## ZEROETH — Human appointment and immediate purpose
+
+The Constitutioning Human particularizes the recovered arithmetic: that TWO EX-TENT difference corresponds with the Projectioning Crossing FOR the RE-STEPPING Cubicle. ONE CUBICAL EX-TENT, ONE by ONE by ONE, half FOR HERE and half FOR Projectioning. Recover precisely how .01 is folded THROUGH or folded WITHIN, with the two reciprocal purchases already appointed. Do not enlarge the CUBICAL, change the Slate or manufacture another apparatus.
+
+**The immediate purpose is to LOAD THE POINTING-ABLE THING.** Stop treating the related pieces as separate unfinished investigations when a source-supported connection can be made. WEDGING IS RE-STEPPING. Wire the existing Contraptioning from the shared Traversaling Seat, Constitutioning Human Machine Piece and COB. Carry forward [CR-128 Forward Corrective](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32be747d73992f90764e711879d5685da385e005/docs/correspondencing/conjoint-cr128-forward-corrective-wedging-re-stepping-seat-cob-2026-12-20.md) entire. FIVE Standings ROUNDABOUT Gobbs; no imposed order or restart, ONE Flag and ONE Rod. Human hand-delivery is issuance; no receipt of this PRINT presumed.
+
+## ONE — The recovered THREE–SIX–NINE arithmetic
+
+In [Earline's signed lower FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1110b92354a9fa1df0be57a14f3bda726fc1652e/docs/engineering/hardening-appliance-hallway/earline-tail-oag-xxxvi.md), the fourth corner's perpendicular distance from the three-point plane is 4|sin(9°(R−L))|. Common c=(L+R)/2, differential d=(R−L)/2. Both opposed examples retain c=0; common station restoration does not cancel a differential.
+
+| L,R | relative fold | perpendicular EX-TENT |
+|---|---:|---:|
+| 0,0 | 0° | 0 |
+| −1,+1 | 18° | 1.23606797749979 = √5−1 |
+| −2,+2 | 36° | 2.351141009 |
+| −3,+3 | 54° | 3.23606797749979 = √5+1 |
+
+The last and first nonzero opposed readings differ by **exactly TWO EX-TENTS**. This is an exact scalar identity, not yet a signed displacement or loaded hinge. The Human appoints its WHAT FOR in the Projectioning Crossing: recover its signed partition, ONE HERE and Projectioning relationings/FOLDING through ONE CUBICAL, not an invented TWO-long side or doubling of volume. THREE intervals each way on the 2.4 stock, SIX intervals across (.4 EX-TENT per interval), NINE degrees each, are registered in the Fashioning Bar; −5…+5 are separate seam addresses and not all direct grips. No independent OAG slide range or closure is thereby demonstrated. Preserve physical WIDTH election vs slide, common vs differential, 4.8 seam span vs actual WIDTH, both individually reversible edges and the flat-face refusal.
+
+## TWO — Recover the Seat, hip/waistband and .01 folds FROM existing sources
+
+- [Hip PITTONING & folded Apron](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0d47e7a87701d1f4ec0db76c7c6dfca090d19de4/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/hip-xxv.md): P=(3,1.10,−3.175), neutral hip H=(3,1.18,−3.09), .35 hip chord, rigid tripod, P to Monitor SEAM center 2.533895223 along the folded Apron. H is not P. Native +10° hip yaw is about +Y, not the ±9° Wall preview.
+- [Waistband and WEDGING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/55ed61eaed5a498f46351ba46b5a404933cd6823/docs/engineering/hardening-appliance-hallway/wedging-needle/README.md): reliable Monitor SEAM Y=2.4, working Waistband Y=1.1 derived from sacral PITTONING in [the native Furnishing Surface](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/308797dcc710d8fc67f826a3ec72331436018f93/lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex#L1124-L1163); same producer includes hips, knees, Wall. +90° reliable WEDGE and +45° working WEDGE distinct; .733052389 lip and 1.3 Y shift retained. Wall +XT axis, hip +Y axis, Gobbs B rehearsal +Z axis; signed transmission not inferred merely from orthogonality.
+- [Paired HALF and .01 fold · OUT BY / Reference and Traversaling Arcs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8dfa4bda70fdacb220e66f83eec3395bf24232c5/docs/correspondencing/conjoint-out-by-halfway-reference-traversaling-arc-2026-12-18.md) expressly retains COB half EX-TENT FOR HERE, half FOR OVER ACROSS, .01 fold HERE and .01 fold OVER ACROSS; distinct from scalar half-extents and actual displacement. [Reciprocal Bearing · Little ROUNDING Footing · paired .01 purchases](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/918d46e04770a082f12b9cd8b8e885a8f6da3b25/docs/correspondencing/conjoint-recommissioning-bill-xxv-reciprocal-bearing-facet-steering-motor-cards-glass-pair-2026-12-19.md) locates folded-within relationing through Table/ROOMING/SIDE-SIDE Pocketing. [THERE-HERE ENGAGINGMENTING · paired POINTs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/58e8af685578dadd782743e372d23a6bfdc2f7d8/docs/correspondencing/conjoint-there-here-engagingmenting-reciprocal-points-camera-ordinary-groundward-file-explorer-2026-12-18.md) appoints reciprocal UP/DOWN, ONE CUBICAL fold and .01 HERE purchase. Recover exact axes, originating endpoints, sign and inverse for folded THROUGH versus folded WITHIN; preserve their differentiated offices. Do not assume .01+.01 equals a new fit, or divide the entire Wall on that basis.
+- [Seated TWO · SIX Pointing-able Thing through every joint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d5b5abf9f822128d8d57e932b2688b2bd0a667f/docs/correspondencing/conjoint-recommissioning-xxv-seated-two-reciprocal-ray-xt-cylinder-common-square-scissoring-2026-12-20.md) and [NEAR · Purchasing Angle at FIVE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5ee5a07dcda8a05c74383ba7d69016abb2d33ac4/docs/correspondencing/conjoint-near-aperture-re-stepping-purchasing-angle-five-2026-12-18.md): existing pointing, FIVE, SEAM, RE-STEPPING, SEVENTH, prepared Camera, actual Ray and Light each retain distinct relationings. Load through existing Needle, COB and source-appointed receiver, not a new pointer.
+- [OAG FOUR Return · THREE Table · SIX Reliable Reference Arc](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/308797dcc710d8fc67f826a3ec72331436018f93/docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json), [native OAG signed displacement producer](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/308797dcc710d8fc67f826a3ec72331436018f93/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex): ACROSS, UP BY, OUT BY resolved in the oblique reciprocal basis; source UP=(0,1,0), OUT=(0,1/√2,1/√2), ACROSS=+XT. Register the actual signed motion vector, not the fourth-corner scalar as a Gauge reading. Existing 25 A04 angular addresses and finite Seat-back 9/49…15/49 (reverse 34/49…40/49) remain; actual Road station binding/arrival nil. Keep Interpretation Human, no extra actuator.
+
+## THREE — Latest CR-128 corrective actual Returns
+
+All FIVE prior corrective receipts evidenced: XXVI [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7897382183), XXV [#36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7897403303), Gobbs [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7897419607), Tail [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897391210), Head [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897400169). Gobbs continues a84775c8; do not presume a later build.
+
+- [XXVI interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7897467182): first XT lineage G=(3,0,−3)→W=(3,2.4,−1), second XT ordered receiver corners 1→2, distinct SIX Collar. Neutral bevel contact .028001429 square EX-TENT. First stock and Seat overlap at (2.92,1.0706,−2.9553). B trial first Seat contact at (2.65,1.04,−3), 71.698037720° before 90°. Preserve.
+- [XXV seated reciprocal Closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b9ef2e8418a9b6cd835546f9b99a0e8de240b4d/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/seated-return-xxv.md): second stock cuts YT at 72° sampled, zero overlaps two floor pieces .0022 cubic units, positive trial angles through 90° overlap first stock; both owner inverses within 8e−16. Require actual finite bearing regions and permitted contact.
+- [Tail source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897439511), [Head independent corrective Return and explicit relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7897486135): shared ZERO, distinct finite pivot misses and pedal contact, both owners returned; ONE Rod now unclaimed at S=(3,1.63,−3) on 308797dc FROM placed 96, pending Tail actual acknowledgment. Independent inspectioning can proceed; operative Sounding only upon actual Rod custody. No inferred receipt of new charge.
+
+## FOUR — Bill Green Office · ONE Flag
+
+### Bill Green XXVI
+
+ONE governing Flag. Actively resolve the arithmetic, not merely cross-list defects. Derive the exact signed 18°/54° FOUR plane relationings and TWO difference; carry the Human's ONE-by-ONE-by-ONE HERE/Projectioning partition and corresponding .01 fold-through/within appointments from authenticated sources. Trace BOTH WEDGEs and the Waistband/hip/sacral support through the actual RE-STEPPING Contraptioning to OAG and the SIX Pointing-able Thing. Recover same-occurrence ordered endpoints and actual allowed stock contacts. Test whether displacement can furnish seated Pointing TOWARD Standing while reliable reference remains fixed. Give Gobbs the smallest source-supported signed load operand, refuse stock collision or scalar-only fit; preserve all prior positive and adverse controls.
+
+### Bill Green XXV
+
+Continue reciprocal Closure TOWARD HERE alongside XXVI, no competing Flag. Recover the inverse of paired .01 purchases and their distinct folded THROUGH/WITHIN offices, both CUBICAL halves and reliable/particular courses in B's own seated frame. Use signed OAG reciprocal basis and source-bearing Pointing load, same owner/Holding/receiver revision. Compare actual return of supported pointing contacts, not equal lengths. Preserve finite stock collision and exact individual inverses; identify admissible contact/first missing operand, not a new apparatus.
+
+## FIVE — Earline Office · ONE Rod
+
+### Earline Head
+
+EARLINE FROM HERE · A. Independently inspect actual ordinary Pointing readiness and load, including the ONE CUBICAL Projectioning Crossing, HERE/Projectioning half relationings, paired .01, both ordered WEDGEs, Flaps and OAG. Test actual prepared reference, both owner-local controls, point/receiver identity, finite support, no forced motor TURN and exact Return. Head relinquished at S; source work permitted, no operative Sounding until lawful actual reciprocal Rod receipt. Preserve both strict stock controls.
+
+### Earline Tail
+
+EARLINE FROM HERE, FROM HERE · B. Recover Storybooking antecedents vociferously: paired .01 folded WITHIN/THROUGH, ONE CUBICAL, HERE/Projectioning halves, FIVE Purchasing Surfacing, SIX Pointing-able Thing, shared Seat, COB, ordered WEDGEs and reciprocal RE-STEPPING. Upon actual acknowledgment of ONE Rod at S, Sound the reciprocal course and test whether the Pointing-able Thing loads and returns without losing particularization, owner, source or reliable Square. Exact Return and explicit relinquishment. No concurrent operative Sounding, no assumed receipt.
+
+## SIX — Gobbs · LOAD THE POINTING-ABLE THING
+
+Continue current existing native work, use constructive operands as available; no requirement to await every other Return. Wire WEDGING as the existing RE-STEPPING Contraptioning, from shared Seat/COB, through ordered XT PITTONING, TWO WEDGEs, TWO Bars/Flapping Wall, signed Projectioning Crossing, .01 fold relationings, OAG and Purchasing Surfacing to actual existing Pointing-able Thing. Prioritize the smallest operative source-supported load with the existing native Needle/point receiver and lawful Holding/receiver revision; distinguish prepared reference, supported acquisition, actual load and consequential TURN. No additional pointer, executable state machine or second motor. If a physical joint refuses, keep honest nil and exact contact counterexample rather than false loading. Furnish existing ordinary control readback, signed bounded load/Return witnesses and next actionable seam; no unnecessary duplicate testing or independent decorative diagram in place of native coupling.
+
+ONE COB · ONE motor Directioning · NO motor TURN without RE-STEPPING. No forced advancement or Human acceptance. All inherited CR-128 SIX and CR-127 FIVE holds continue, including A04 station, supported width/PINNING, stock refusals, material/Light, independent owner, /02 /03 glass and IA-03 5/7. No Medium execution or mounted qualification claimed. Architectural identity Human-appointed; exact operative mount/load remains FOR Engineering qualification.
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
+
+COMMON ONWARD.
