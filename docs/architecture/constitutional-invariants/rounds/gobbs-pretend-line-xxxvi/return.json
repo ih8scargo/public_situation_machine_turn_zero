@@ -1,0 +1,551 @@
+{
+  "entry": {
+    "commit": "16a86164d927bf7439ff4745c5622f02eca1facc",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-pretend-line-xxxvi/entry.json"
+  },
+  "candidate": "eef2983f3386eef7cf1a56045b64002755fcf602",
+  "executable": {
+    "commit": "f9e4bb465d5bade14f43a120e964d81d2675d9b1",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "eef2983f3386eef7cf1a56045b64002755fcf602",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-recursive.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-pretend-line-xxxvi/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-pretend-line-xxxvi.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/pretend-line-xxxvi.md",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "test/browser/gobbs_reclasp.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_restep_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-011": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The JANUSITE Collar and its registered particular purchase angle remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The Projectioning Crossing and its inherited TURN succession remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Its central bore, axle correspondence and directed PIVOTING remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "JANUSITE width, thickness, developed material measure and conservation remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Separate owner records and guarded TURN preserved through the focused Return. One synthetic sweep per isolated owner witnessed under existing eligibility."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Separate owner records and guarded TURN preserved through the focused Return. One synthetic sweep per isolated owner witnessed under existing eligibility."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-096": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate owner records and guarded TURN preserved through the focused Return. One synthetic sweep per isolated owner witnessed under existing eligibility."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The signed pair and ordinary Cross give a reversible comparison. Exact paired election, mounted support, /03 receiving, occupied passage and payout stay held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Separate owner records and guarded TURN preserved through the focused Return. One synthetic sweep per isolated owner witnessed under existing eligibility."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices remains under the inherited fit and material holds. The bounded comparison grants no release."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "NINTH retains reciprocal A/B and exact Return. No change to native optical registration."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye retains its inherited authority and qualifications. No new consequential operation."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE retains its inherited authority and qualifications. No new consequential operation."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "107 focused native and 323 JavaScript tests passed, with scoped local Constructioning and warnings-as-errors compile.",
+      "evidence": {
+        "commit": "eef2983f3386eef7cf1a56045b64002755fcf602",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/pretend-line-xxxvi.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Scoped two-owner exact paired comparison, independent ordinary single Cross, touch release, N18 and retained CR-142 camera/source Return passed.",
+      "evidence": {
+        "commit": "eef2983f3386eef7cf1a56045b64002755fcf602",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/pretend-line-xxxvi.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Bill XXVI independently checked 340ffc02. Bill XXV and Head A additionally signed scoped evidence on ec8945c4. Tail B recovered B-first sources. Independent Sounding of the candidate executable, mounted receiving and full qualification remain open. Head A retains Rod custody.",
+      "evidence": {
+        "commit": "eef2983f3386eef7cf1a56045b64002755fcf602",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/pretend-line-xxxvi.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The sealed artifact, registry and issue pointer receive separate hosted readback."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The filed Bellows/Monitor, original bodies and stock, signed filters and stylesheet, protected register, typed-address guard and prior Law/morphology cases preserve their evidence. The Line compares the existing native producers.",
+      "evidence": {
+        "commit": "eef2983f3386eef7cf1a56045b64002755fcf602",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/pretend-line-xxxvi.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release.",
+    "Carry CR-131 SIX and the complete inherited CR-130 SIX holds, including ordered support and stock clearance, paired .01, WIDTH/PINNING, A04, actual load, independent receiving, IA-03, verification and Human acceptance.",
+    "Carry CR-132 SEVEN. IA-03 needs independently Sounded qualification. Preserve IA-01 evidence, bounded IA-02 and external refusal. No actual receipt, load, integration or release.",
+    "Preserve CR-133 EIGHT. Keep computational projection above closure distinct from material passage, and existing Workshop studies separate from installed supports. No automatic TURN.",
+    "Keep the reliable 1.30 reference, Table and Pocketing WHERE and Pointing TOWARD WHERE source-bound. CR-134 mounting, unstated Pocketing identities, supported Pointing, conditional physical passage and LOAD remain held until exact operands qualify.",
+    "Preserve CR-135 inaugural ancestry, fixed Seat, source-keyed ordered Pocketings, PRETEND MISS as Regarding, consequential refusal and finite support. Actual third appointment, supported K–W and elected YT purchase, second XT, TWELVE, WIDTH, PINNING, occupied passage and LOAD require their respective exact evidence.",
+    "Preserve CR-136. The paired .01 Road and Glass purchases keep distinct terminals and frames. A common physical .04 join, actual Valve exit and Collar entry, occupied support and LOAD require exact native evidence and release.",
+    "Preserve CR-137 seated ZERO and World ZERO, both owners’ source custody, distinct Stringing and Chaining budgets, finite SEAM adverse evidence and one guarded executive TURN. Unregistered balances, payout, mounted support, physical crossing, securing and LOAD require their exact source and qualification.",
+    "Preserve CR-138. Reciprocal flat Table, transverse COB Regarding, SEVENTH material particularization and EIGHTH SEAM retain their own source identities. Common physical Ray/Light passage, supported Valve exit and Collar entry, K-to-W, actual finite SEAM receipt, /03 admission, WIDTH, PINNING and LOAD require exact signed support.",
+    "Preserve CR-139 purposeful NIL. A mounted attachment, actual next Pocketing, common finite SEAM, physical stock, supported occupation and LOAD require exact native evidence and release.",
+    "Preserve CR-140. The .01/.07 and proposed triangles furnish comparison only. Actual matched attachment, supported pull, more Pocketings, loaded passage and LOAD remain held.",
+    "Preserve CR-141. An additional ordinary Pocketing needs the same ROOMING, exact admitted predecessor and signed finite receiving authority. Actual supported FIVE-to-old-Tail, P1 origin and thickness, P5 occupied Collar/Horn and LOAD remain held unless their own exact proofs qualify.",
+    "Preserve the CR-141 address, signed stylesheet and owner-local holds. CR-142 exploration supplies no physical axle, permanent Digiting mapping, /03, capture, material receipt or load authority.",
+    "Preserve CR-142 geometry and signed Return, the native address guard, and all material holds. Paired-Bar read remains reversible and has no authority to promote itself to an ordinary receipt."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-pretend-line-xxxvi.json"
+}
