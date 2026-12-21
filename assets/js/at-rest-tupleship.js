@@ -150,6 +150,18 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action.startsWith("akimbo-")) {
+      const operation = action.slice("akimbo-".length)
+      this.mode = "akimbo"
+      if (operation === "left" || operation === "right") {
+        this.akimboElection = operation
+        this.akimboReverse = false
+      } else if (operation === "reverse") {
+        this.akimboReverse = !this.akimboReverse
+      } else {
+        this.akimboElection = null
+        this.akimboReverse = false
+      }
     } else if (action === "rail-out" || action === "rail-back") {
       this.mode = "rail-corners"
       this.railReverse = action === "rail-back"
@@ -220,13 +232,34 @@ export class AtRestTupleship {
     appliance.viewFrom(point.clone().addScaledVector(direction.normalize(), 0.65).toArray(), point.toArray())
   }
 
+  presentAkimbo() {
+    const {body, holding, tamping, correspondence, elections, advancement} = this.reading.akimbo
+    const elected = elections[this.akimboElection]
+    const course = this.akimboReverse ? correspondence.reciprocal : correspondence.forward
+    const signed = points => points.map(point => this.native(point))
+
+    this.layer.add(stroke(signed(body.points), 0xd4b4ff, {closed: true}))
+    this.layer.add(stroke(signed(holding.bar), 0x8ddfcc))
+    this.layer.add(stroke(signed([course.from, course.toward]), 0xf7c776))
+    if (elected) {
+      this.layer.add(stroke(signed(elected.restored), 0x8ddfcc, {closed: true, dashed: true}))
+      this.layer.add(stroke(signed(elected.corners), 0xf7c776, {closed: true}))
+    }
+    this.output.textContent = elected
+      ? `${this.akimboElection === "left" ? "LEFT" : "RIGHT"} prepared Pointing · ${elected.stations.join(" / ")} · ${this.akimboReverse ? "reciprocal Regard" : "outward Regard"} · no finite Cross`
+      : "AKIMBO L → S → R · ONE Holding comparison · no further EX-TENT elected."
+    this.planeDetail.textContent = JSON.stringify({body, holding, tamping, course, elected, advancement}, null, 2)
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
     this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
-    this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square"].includes(this.mode)
-    if (this.mode === "plane-register") {
+    this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo"].includes(this.mode)
+    if (this.mode === "akimbo") {
+      this.presentAkimbo()
+    } else if (this.mode === "plane-register") {
       this.presentPlane()
     } else if (this.mode === "rail-corners") {
       this.presentRail()

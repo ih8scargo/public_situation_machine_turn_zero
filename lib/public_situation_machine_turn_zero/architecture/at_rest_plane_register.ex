@@ -119,7 +119,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestPlaneRegister do
         "support:sacral-hips",
         "AtRestConjoint.motor_course/2#/sacral · ConjointZero.regard/6",
         "derived",
-        [body.left_hip, body.right_hip, body.sacral]
+        [body.left_hip, body.sacral, body.right_hip]
       ),
       row(
         "body",

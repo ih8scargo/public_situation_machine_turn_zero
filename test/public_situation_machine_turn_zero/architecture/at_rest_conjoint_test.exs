@@ -244,6 +244,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "AKIMBO retains the ordered native triangle and one-sided reversible comparisons" do
+    a = read(CardMotor.initial(), "A").tupleship.akimbo
+    b = read(CardMotor.initial(), "B").tupleship.akimbo
+
+    assert a.body.order == ["L", "S", "R"]
+    assert a.body.points |> Enum.map(&CardRelationings.point(&1, "B")) == b.body.points
+    assert_in_delta a.body.area, 0.020427080677, 1.0e-10
+    assert_in_delta Enum.at(a.body.left_minus_right, 1), 0, 1.0e-10
+    assert_in_delta Enum.at(a.body.left_minus_right, 2), -0.060776862, 1.0e-9
+    assert_in_delta a.tamping.extent, 1, 1.0e-10
+    assert a.correspondence.forward.from == a.correspondence.reciprocal.toward
+    assert a.correspondence.forward.toward == a.correspondence.reciprocal.from
+    assert a.elections.left.stations == [1, 0]
+    assert a.elections.right.stations == [0, 1]
+    assert a.elections.left.common == a.elections.right.common
+    assert a.elections.left.differential == -a.elections.right.differential
+    assert a.body.installed_pose == nil
+    assert a.holding.coupling == nil
+    refute a.advancement.allowed_from_this_view
+
+    for trial <- Map.values(a.elections) ++ Map.values(b.elections) do
+      assert trial.corner_error > 0
+      assert trial.finite_cut == nil
+      assert trial.operative_receipt == nil
+      assert trial.inverse_residual < 1.0e-9
+    end
+  end
+
   test "Every Plane reconciles the signed inventory and refuses unmeasured Rail and body fit" do
     a = read(CardMotor.initial(), "A").tupleship.planes
     b = read(CardMotor.initial(), "B").tupleship.planes

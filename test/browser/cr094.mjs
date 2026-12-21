@@ -5,6 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
+const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -212,6 +213,13 @@ async function furnish(actor) {
     assert.equal(a.turn,0)
     assert.equal(await regard(actor,"B"),null)
     assert.deepEqual(await state(),lock)
+    const sweep = {action:"restep-sweep", token:lock.token, from:[300,0], toward:[300,54]}
+    if (akimboOnly) {
+      const moved = await send("at-rest-native-iii", {...sweep, face:"A", paired_preview:[1,0]})
+      assert.match(moved.refusal, /no exact election/)
+      assert.ok((await send("at-rest-native-iii",{...sweep, face:"B"})).refusal)
+      assert.deepEqual(await state(),lock)
+    }
     await act("restep-accessible")
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state:"attached"})
     const acquired=(await state()).acquired
@@ -223,6 +231,15 @@ async function furnish(actor) {
     assert.deepEqual(a.receiver.native,b.receiver.native)
     assert.notDeepEqual(b.seventh.source,b.seventh.carried)
     assert.deepEqual(b.receiver.forward.uv.map(n=>n.toFixed(6)),["0.500000","0.500000"])
+    if (akimboOnly) {
+      assert.deepEqual(acquired.signed_corners, lock.elected_line.charts)
+      assert.deepEqual(acquired.plane.basis, lock.prepared.plane.basis)
+      const duplicate = await send("at-rest-native-iii",{...sweep, face:"A"})
+      assert.ok(duplicate.refusal)
+      assert.deepEqual((await state()).acquired,acquired)
+      return {turn: b.turn, address: acquired.address, signedCorners: acquired.signed_corners,
+        basis: acquired.plane.basis, optical: acquired.optical, marks: acquired.marks}
+    }
     return b
 }
 
@@ -272,46 +289,59 @@ async function receive(actor,name,{token,id},source) {
 try {
   const a=await approach(fixture.teacher,layouts[0])
   const b=await approach(fixture.pupil,layouts[0])
-  const resume=process.env.PSM_RESUME
-  const first=resume ? await regard(a,"B") : await furnish(a)
-  const second=resume ? await regard(b,"B") : await furnish(b)
-  assert.notEqual(first.term,second.term)
-  if(!resume) {
-    await region(a,fixture.pupil,false)
-    const withdrawn=await offer(a,fixture.pupil,first)
-    await a.pathway()
-    await a.part("invitation").fill(withdrawn.token)
-    await a.button(a.control("pathway-revoke"))
-    await a.part("status").getByText(/offer is withdrawn/).waitFor()
-    await b.open(b.conditioning)
-    assert.equal(await b.inspect("regard","invitation",withdrawn.token,/Recover the authenticated ROOMING/),null)
-    await b.button(b.control("conditioning-return"))
-    const ab=await offer(a,fixture.pupil,first)
-    await a.open(a.conditioning)
-    assert.equal(await a.inspect("regard","invitation",ab.token,/Recover the authenticated ROOMING/),null)
-    await a.button(a.control("conditioning-return"))
-    await receive(b,fixture.teacher,ab,first)
-    await region(a,fixture.pupil,false)
-    await region(b,fixture.teacher,false)
-    const ba=await offer(b,fixture.teacher,second)
-    await receive(a,fixture.pupil,ba,second)
+  if (akimboOnly) {
+    const other=await b.snapshot()
+    const result=await furnish(a)
+    await b.page.reload()
+    await b.hook.waitFor()
+    await b.page.waitForFunction(() => window.liveSocket?.isConnected() &&
+      window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.standing)
+    assert.deepEqual((await b.snapshot()).standing,other.standing)
+    assert.deepEqual(errors,[])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result}))
+    console.log("CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
+  } else {
+    const resume=process.env.PSM_RESUME
+    const first=resume ? await regard(a,"B") : await furnish(a)
+    const second=resume ? await regard(b,"B") : await furnish(b)
+    assert.notEqual(first.term,second.term)
+    if(!resume) {
+      await region(a,fixture.pupil,false)
+      const withdrawn=await offer(a,fixture.pupil,first)
+      await a.pathway()
+      await a.part("invitation").fill(withdrawn.token)
+      await a.button(a.control("pathway-revoke"))
+      await a.part("status").getByText(/offer is withdrawn/).waitFor()
+      await b.open(b.conditioning)
+      assert.equal(await b.inspect("regard","invitation",withdrawn.token,/Recover the authenticated ROOMING/),null)
+      await b.button(b.control("conditioning-return"))
+      const ab=await offer(a,fixture.pupil,first)
+      await a.open(a.conditioning)
+      assert.equal(await a.inspect("regard","invitation",ab.token,/Recover the authenticated ROOMING/),null)
+      await a.button(a.control("conditioning-return"))
+      await receive(b,fixture.teacher,ab,first)
+      await region(a,fixture.pupil,false)
+      await region(b,fixture.teacher,false)
+      const ba=await offer(b,fixture.teacher,second)
+      await receive(a,fixture.pupil,ba,second)
+    }
+    for(const wrong of [{purpose:"situation-pathway"},{pupil:fixture.teacher}]) {
+      const refused=await a.hook.evaluate((el,data)=>new Promise(resolve=>{
+        const app=window.liveSocket.owner(el).getHook(el).appliance
+        app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,
+          action:"region",...data},resolve)
+      }),{purpose:"paired-eighth",pupil:fixture.pupil,...wrong})
+      assert.ok(refused.refusal)
+    }
+    const here=await region(a,fixture.pupil,true)
+    const there=await region(b,fixture.teacher,true)
+    assert.equal(here.outward,there.inward)
+    assert.equal(here.inward,there.outward)
+    assert.ok(here.region.eye.passage.area>0)
+    assert.ok(Math.abs(here.region.eye.passage.area-there.region.eye.passage.area)<1e-9)
+    assert.equal(here.region.light.passage,null)
+    assert.deepEqual(errors,[])
+    const area=office=>({perch:office.perch?.area ?? null,passage:office.passage?.area ?? null})
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,sleeve,eye:area(here.region.eye),light:area(here.region.light)}))
   }
-  for(const wrong of [{purpose:"situation-pathway"},{pupil:fixture.teacher}]) {
-    const refused=await a.hook.evaluate((el,data)=>new Promise(resolve=>{
-      const app=window.liveSocket.owner(el).getHook(el).appliance
-      app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,
-        action:"region",...data},resolve)
-    }),{purpose:"paired-eighth",pupil:fixture.pupil,...wrong})
-    assert.ok(refused.refusal)
-  }
-  const here=await region(a,fixture.pupil,true)
-  const there=await region(b,fixture.teacher,true)
-  assert.equal(here.outward,there.inward)
-  assert.equal(here.inward,there.outward)
-  assert.ok(here.region.eye.passage.area>0)
-  assert.ok(Math.abs(here.region.eye.passage.area-there.region.eye.passage.area)<1e-9)
-  assert.equal(here.region.light.passage,null)
-  assert.deepEqual(errors,[])
-  const area=office=>({perch:office.perch?.area ?? null,passage:office.passage?.area ?? null})
-  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,sleeve,eye:area(here.region.eye),light:area(here.region.light)}))
 } finally {await browser.close()}

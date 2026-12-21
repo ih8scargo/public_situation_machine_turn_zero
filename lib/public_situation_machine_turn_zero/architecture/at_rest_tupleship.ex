@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
   @moduledoc "Source-bound ordinary presentation of the current NINTH TupleShip."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAkimbo,
     AtRestCenterRegarding,
     AtRestConjoint,
     AtRestCubicalRegarding,
@@ -147,6 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :center, AtRestCenterRegarding.read(reading, basis, &1)))
     |> then(&Map.put(&1, :cubical, AtRestCubicalRegarding.read(reading, &1)))
     |> then(&Map.put(&1, :planes, AtRestPlaneRegister.read(reading, &1)))
+    |> Map.put(:akimbo, AtRestAkimbo.read(reading, chart))
   end
 
   defp draft_state(%{"text" => text}, phase) do
