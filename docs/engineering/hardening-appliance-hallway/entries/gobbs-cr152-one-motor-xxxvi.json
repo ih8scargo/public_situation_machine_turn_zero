@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-152 · ONE Motor THROUGHBY Sacral PITTONING",
+  "authority": {
+    "commit": "6d950a9f3b516980d0666461f2cc9ff65b57d9a4",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-one-motor-sacral-pittoning-groundward-cr152-2026-12-21.md",
+    "section": "Gobbs — Constructioning and Bobbining",
+    "sha256": "69b52a3278e8450809594a848425171a3aaa96de96c037757080c5592ce0da3e"
+  },
+  "antecedent": "c798047b27789abcefa78b7339fc2103029d1b46",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover the existing read-only whole Motor course and precise joint refusals with acquired File provenance and existing TURN guards.",
+      "plan": "carry"
+    }
+  ]
+}
