@@ -1410,6 +1410,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 - [Every Plane Receiving Return](bill-xxii-janusite-atlas/every-plane-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/entry.json). Signed Body Model plane inventory and independent B-first corner closure.
 
+- [Every Plane independent closure and exceptions](bill-xxii-janusite-atlas/every-plane-cr158-xxv.md) · [Signed register](bill-xxii-janusite-atlas/every-plane-cr158-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/return.json). Exact B-first plane registration, four Rail correspondence refusals, and the minimum missing Body Model and occupied sweep measurements.
+
 ## Bill Green XXVI · continuing CR-158 Every Plane and Cornering Return
 
 [Signed Return and specific exceptions](bill-xxii-janusite-atlas/every-plane-cr158-xxvi.md) · [Body-relative plane register](bill-xxii-janusite-atlas/cr158-planes/register.csv) · [Numerical measures and controls](bill-xxii-janusite-atlas/cr158-planes/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-every-plane/return.json). Exact d0111419/d325458d; 1,951 source rows, signed Groundward/constitutional registration, prepared Eye comparison, 15 exceptions, and addressed RAIL candidate intervals and Return mismatch. Physical Body mounting, occupied Craft sweep, authoritative radius and selected receiver remain scoped holds.

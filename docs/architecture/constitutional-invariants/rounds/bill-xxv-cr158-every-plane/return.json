@@ -1,0 +1,235 @@
+{
+  "entry": {
+    "commit": "717fe7e3fdfa3c6f48f80483969904eadbabba73",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/entry.json"
+  },
+  "candidate": "c7a0e4680246124589ca3d105684f2876ff646f1",
+  "executable": {
+    "commit": "449d07425f8b4770f3b8fbcf6814a2b727ad6ca0",
+    "profile": "Documentary Bill baseline. Exact entering native executable d01114196d8c2cb6122ccb5111febc6752600dd7 at Gobbs seal d325458d13b8c84ce240f460d8d7b5ead3d06eb4."
+  },
+  "register": {
+    "commit": "c7a0e4680246124589ca3d105684f2876ff646f1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Carry the originating common CENTER and governing source authority."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Keep consequential RE-STEPPING held for signed, finite, supported same-occurrence placement and the existing election."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Keep independent Sounding within Earline custody and the acknowledged Rod requirements."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve the authored text, exact word and position order, and source identity."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "B-first registered planes and finite comparisons returned. Four Rail-to-Crossing pairings fail, and installed body and swept receiver fits are held."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Apply Human 541a8e70 Every Plane addendum within continuing CR-158. Preserve exact prepared and historical source addresses, independent poses, and the specific missing measurements."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Keep integrated Projectioning Law and protected Registry correction held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve inherited reciprocal source, chart order and finite constraints."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Two exact d0111419 startup-free reads and independent numeric replays produced identical 638-row ledgers. Body and Groundward frames, signed B reversal, four refused Rail pairings, pitch and map agreements with XXVI were checked.",
+      "evidence": {
+        "commit": "c7a0e4680246124589ca3d105684f2876ff646f1",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Prior exact Center/Bunting and CUBICAL owner-local Return/reload carries. No dedicated Every Plane ordinary controls in the entering executable."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "XXV cross-check against the separately recorded XXVI 1,951-row register agreed on signed planar displacements, rotation, all four RAIL extents and tangent changes and full Rail endpoint difference.",
+      "evidence": {
+        "commit": "c7a0e4680246124589ca3d105684f2876ff646f1",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted appliance unexecuted. Public GitHub readback is documentary."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "137-dependency preflight passed, with only authorized documentary paths touched.",
+      "evidence": {
+        "commit": "c7a0e4680246124589ca3d105684f2876ff646f1",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/every-plane-cr158-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Every unsupported Body Model attachment, installed passage, corner sweep, physical fitting and actual author-owned material relation remain held.",
+    "CR-158 carries CR-157, CR-156 and the Copper addendum, and antecedent holds. ONE Flag with XXVI. ONE Rod last evidenced with Head A at S."
+  ]
+}
