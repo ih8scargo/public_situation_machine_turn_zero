@@ -118,6 +118,32 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       refute result.load || result.support || result.consequential_turn
       refute SeatedWedging.pointing(put_in(elected.source.receiver_revision, 8), w)
       refute SeatedWedging.pointing(put_in(elected.source.holding, "other"), w)
+
+      from = project.([3, 1.0, -3])
+      toward = project.([3, 1.08, -3])
+
+      finite =
+        elected
+        |> put_in([:shaft_comparison, :shaft], [from, toward])
+        |> put_in([:shaft_comparison, :interval], %{
+          minimum: %{shaft: from, cage: project.([4, 3.0, 0])}
+        })
+        |> SeatedWedging.pointing(w)
+
+      assert finite.pan_underside.standing == :intersection
+      assert_in_delta finite.pan_underside.parameter, 0.5, 1.0e-12
+      assert_in_delta finite.oag_minimum.up_by, -1.0, 1.0e-12
+      assert_in_delta finite.oag_minimum.out_by, 3 * :math.sqrt(2), 1.0e-12
+      assert_in_delta finite.oag_minimum.physical_length, :math.sqrt(14), 1.0e-12
+      assert finite.oag_minimum.inverse_residual < 1.0e-12
+      refute finite.support || finite.load || finite.consequential_turn
+
+      outside =
+        put_in(elected.shaft_comparison.shaft, Enum.map([[1, 1.0, -3], [1, 1.08, -3]], project))
+        |> SeatedWedging.pointing(w)
+
+      assert outside.pan_underside.standing == :miss
+      assert_in_delta outside.pan_underside.parameter, 0.5, 1.0e-12
     end
   end
 

@@ -442,6 +442,7 @@ async function checkPrepared(profile, layout) {
   assert.equal(a.material_transfer, null)
   assert.equal(a.registered_extent, null)
   assert.equal(a.refusal, "registered-Loading-extent-unavailable")
+  assert.match(a.refusal_detail, /Registered Needle Loading extent is unavailable/)
   const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} ≠ ${expected}`)
   const interval=a.seated.interval
   assert.deepEqual(interval.bounds,[0,1])
@@ -457,9 +458,20 @@ async function checkPrepared(profile, layout) {
   assert.equal(a.seated.consequential_turn,null)
   const status = await cages.locator("[data-loading-status]").textContent()
   assert.match(status,/normal separation/)
+  assert.match(status,/Registered Needle Loading extent is unavailable for this occurrence/)
   assert.match(status,/inside Seat stock.*Permitted bearing or relief required/)
   assert.match(status,/crosses Table stock outside the bore/)
   assert.match(status,/Ordered XT stock endpoint gaps.*WEDGE attachments held/)
+  assert.match(status,/Elected shaft misses the finite Seat Pan underside/)
+  assert.match(status,/UP BY -1\.338593 · OUT BY -1\.686689 · physical length 3\.143651138/)
+  const pan = a.seated.pan_underside
+  assert.equal(pan.standing,"miss")
+  near(pan.parameter,-0.457142857143)
+  near(pan.depth_at_start,-0.16)
+  near(pan.depth_change,-0.35)
+  pan.outward.forEach((component,axis) => near(component,[0,-1,0][axis]))
+  near(a.seated.oag_minimum.physical_length,interval.minimum.distance)
+  near(a.seated.oag_minimum.inverse_residual,0)
   const [seat, table] = a.seated.prepared_stock_contacts
   assert.equal(seat.stock,"cb:seat")
   near(seat.top_face_gap_at_entry,-0.034920680)
@@ -489,6 +501,15 @@ async function checkPrepared(profile, layout) {
   near(a.seated.gap,b.seated.gap)
   near(a.seated.interval.minimum.distance,b.seated.interval.minimum.distance)
   assert.notDeepEqual(a.seated.interval.minimum.offset,b.seated.interval.minimum.offset)
+  const reciprocalPan = b.seated.pan_underside
+  assert.equal(reciprocalPan.standing,pan.standing)
+  near(reciprocalPan.parameter,pan.parameter)
+  near(reciprocalPan.depth_at_start,pan.depth_at_start)
+  near(reciprocalPan.origin[2],-0.64)
+  reciprocalPan.outward.forEach((component,axis) => near(component,[0,0,1][axis]))
+  for (const component of ["along","up_by","out_by","physical_length"]) {
+    near(a.seated.oag_minimum[component],b.seated.oag_minimum[component])
+  }
   assert.deepEqual(a.seated.ordered_xt_stock,b.seated.ordered_xt_stock)
   a.seated.prepared_stock_contacts.forEach((contact, index) => {
     const reciprocalContact = b.seated.prepared_stock_contacts[index]

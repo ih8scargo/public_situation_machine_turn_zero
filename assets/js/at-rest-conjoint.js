@@ -845,7 +845,8 @@ export class AtRestConjoint {
     this.loadingSelect.value = this.loading?.mark?.identity ??
       (marks.some(mark => mark.identity === chosen) ? chosen : "")
     this.loadingStatus.textContent = this.loading?.mark
-      ? `Prepared occurrence ${this.loading.mark.address} · ${this.loading.cage_face}. Finite Needle extent is held.`
+      ? `Prepared occurrence ${this.loading.mark.address} · ${this.loading.cage_face}. ` +
+        (this.loading.refusal_detail ?? "Finite Needle extent is held.")
       : ""
     const w = this.loading?.seated
     if (w) {
@@ -880,6 +881,16 @@ export class AtRestConjoint {
       }
       if (table) {
         this.loadingStatus.textContent += ` The prepared profile crosses Table stock outside the bore at Card ${cardSpan(table)}.`
+      }
+      const pan = w.pan_underside
+      if (pan?.standing === "miss") {
+        const crossing = pan.parameter == null ? "shaft parallel to the face" : `plane parameter ${pan.parameter.toFixed(6)}`
+        this.loadingStatus.textContent += ` Elected shaft misses the finite ${pan.face} (${crossing}).`
+      }
+      const oag = w.oag_minimum
+      if (oag) {
+        this.loadingStatus.textContent += ` Cage separation in OAG · ALONG ${oag.along.toFixed(6)} · ` +
+          `UP BY ${oag.up_by.toFixed(6)} · OUT BY ${oag.out_by.toFixed(6)} · physical length ${oag.physical_length.toFixed(9)} EX-TENTS.`
       }
       if (w.ordered_xt_stock?.length === 2) {
         const gaps = w.ordered_xt_stock.map(part => part.gaps.map(gap => gap.toFixed(6)).join(" / "))

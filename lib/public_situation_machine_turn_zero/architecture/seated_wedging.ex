@@ -25,6 +25,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
 
   alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
 
+  @face_tolerance 1.0e-9
+
   # The elected occurrence belongs to a new draft at the retained TURN.
   # Compare its existing shaft to the elected anchor, never to an infinite
   # extension of the shaft. An anchor distance is not a face contact.
@@ -62,6 +64,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
         inverse: V.norm(V.sub(nearest, CardRelationings.point(local, chart))),
         interval: shaft[:interval],
         crossing: shaft.crossing,
+        pan_underside: pan_underside(a, b, chart),
+        oag_minimum: oag_minimum(get_in(shaft, [:interval, :minimum]), chart),
         prepared_stock_contacts: AtRestRecursive.prepared_stock_contacts(chart),
         ordered_xt_stock: Map.get(w, :comparison, []),
         support: nil,
@@ -74,6 +78,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
   end
 
   def pointing(_, _), do: nil
+
+  defp pan_underside(a, b, chart) do
+    [[xl, underside, zl], [xh, _, zh]] =
+      Computatorium.native_world()["stock"]["cb:seat"]["bounds"]
+
+    [_, y, _] = from = CardRelationings.native_point(a, chart)
+    [_, yy, _] = toward = CardRelationings.native_point(b, chart)
+    depth = underside - y
+    change = y - yy
+    face_origin = [xl, underside, zl]
+    signed_origin = CardRelationings.point(face_origin, chart)
+
+    base = %{
+      face: "Seat Pan underside",
+      bounds: [0, 1],
+      origin: signed_origin,
+      outward: V.sub(CardRelationings.point([xl, underside - 1, zl], chart), signed_origin),
+      depth_at_start: depth,
+      depth_change: change
+    }
+
+    if abs(change) <= @face_tolerance do
+      standing = if(abs(depth) <= @face_tolerance, do: :coplanar, else: :miss)
+      Map.merge(base, %{standing: standing, parameter: nil, point: nil})
+    else
+      parameter = -depth / change
+      [x, _, z] = point = V.add(from, V.scale(V.sub(toward, from), parameter))
+
+      standing =
+        if parameter >= 0 and parameter <= 1 and x >= xl and x <= xh and z >= zl and z <= zh,
+          do: :intersection,
+          else: :miss
+
+      Map.merge(base, %{
+        standing: standing,
+        parameter: parameter,
+        point: CardRelationings.point(point, chart)
+      })
+    end
+  end
+
+  defp oag_minimum(%{shaft: from, cage: toward}, chart) do
+    [dx, dy, dz] =
+      native =
+      V.sub(
+        CardRelationings.native_point(toward, chart),
+        CardRelationings.native_point(from, chart)
+      )
+
+    diagonal = :math.sqrt(2)
+    up_by = dy - dz
+    out_by = diagonal * dz
+    restored_z = out_by / diagonal
+    restored = [dx, up_by + restored_z, restored_z]
+
+    %{
+      along: dx,
+      up_by: up_by,
+      out_by: out_by,
+      physical_length: V.norm(restored),
+      inverse_residual: V.norm(V.sub(restored, native))
+    }
+  end
+
+  defp oag_minimum(_, _), do: nil
 
   def read(cards, holding, revision, reading) do
     with true <- is_binary(holding) and not is_nil(revision),

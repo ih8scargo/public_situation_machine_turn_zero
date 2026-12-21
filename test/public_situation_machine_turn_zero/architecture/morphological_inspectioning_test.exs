@@ -56,6 +56,44 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   end
 
   test "the reappointed words require their particular contemporary office" do
+    contemporary = "UP BY ONE THROUGH BY OUT BY ONE"
+    earlier = "UP BY ONE THROUGHBY OUT BY ONE"
+
+    assert %{"form" => ^contemporary, "status" => "protected"} =
+             Morphology.recognize(contemporary, "")
+
+    assert %{"received" => ^earlier, "form" => ^contemporary, "status" => "superseded"} =
+             Morphology.recognize(earlier, "Contemporary Standing and Projectioning.")
+
+    assert %{"received" => ^earlier, "form" => ^earlier, "status" => "historical"} =
+             Morphology.recognize(earlier, "Historical signed Standing and Projectioning.")
+
+    assert %{"status" => "unresolved", "form" => nil} = Morphology.recognize(earlier, "")
+
+    assert %{"status" => "unresolved", "form" => nil} =
+             Morphology.recognize(
+               earlier,
+               "Historical and contemporary Standing and Projectioning."
+             )
+
+    assert %{"status" => "unresolved", "form" => nil} =
+             Morphology.recognize(
+               "UP BY ONE, THROUGH BY OUT BY ONE",
+               "Contemporary Standing and Projectioning."
+             )
+
+    assert %{"form" => "EX-TENTION-ING", "status" => "recognized"} =
+             Morphology.recognize("extensioning", "The Line FOR Projectioning.")
+
+    assert %{"form" => "EX-TENTS", "status" => "protected"} =
+             Morphology.recognize("EX-TENTS", "A measured length.")
+
+    assert %{"form" => "EN-VISIONIZING", "status" => "recognized"} =
+             Morphology.recognize("ENVISIONIZING", "Contemporary formative Visionizing.")
+
+    assert %{"status" => "unresolved"} =
+             Morphology.recognize("Engineering", "Contemporary formative Visionizing.")
+
     assert %{"status" => "recognized", "form" => "RE-CLASPING"} =
              Morphology.recognize("reclasping", "The prepared Standing FROM WITHIN.")
 
@@ -89,9 +127,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     assert [first | rest] = evidence["specimens"]
     replaced = %{first | "form" => "BOBBINGING"}
     refute Morphology.complete?(%{evidence | "specimens" => [replaced | rest]})
+    relocated = %{first | "context" => "Historical signed source."}
+    refute Morphology.complete?(%{evidence | "specimens" => [relocated | rest]})
     refute Morphology.complete?(%{evidence | "specimens" => [first | evidence["specimens"]]})
 
     missing = "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
+    protected = "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md"
+
+    historical = %{
+      protected => "2c88047dccb6f9e2eb8841769cb3d842042528248b3c45dcd84f6ca0d1a2020b",
+      missing => "1687a1e2a3762b00303a153c7d19f443a96f1dbc3fc29deabcaa584dd9932344"
+    }
+
+    prior_sources =
+      Enum.map(evidence["sources"], fn source ->
+        Map.put(source, "sha256", Map.get(historical, source["path"], source["sha256"]))
+      end)
+
+    assert Morphology.complete?(%{evidence | "sources" => prior_sources})
+
+    mixed =
+      Enum.map(evidence["sources"], fn
+        %{"path" => ^missing} = source -> %{source | "sha256" => historical[missing]}
+        source -> source
+      end)
+
+    refute Morphology.complete?(%{evidence | "sources" => mixed})
+
     changed = "docs/machine-instructionings/cob-alongside-source.txt"
     File.rm!(Path.join(root, missing))
     File.write!(Path.join(root, changed), "A different ceremonial source")

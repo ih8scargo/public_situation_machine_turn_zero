@@ -12,13 +12,6 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 | **This Stewardly Co-Relationing, Co-Ordinationing, Co-Operationing, Co-Bobbining Thing** and **The Stewardly Co-Bobbing** | Protected ceremonial forms. Retain their exact words. Their protected scope does not make spoken *Co-Bobbing* a universal variant of functional CO-BOBBINING. | [Ceremonial register](PSM-MORPHOLOGY-AND-AGENT-RULES.md#settled--high-confidence-current-forms) |
 | **BOBBINGING** and independent evidence of buoyancy | The buoyant apparatus or behavior. A near spelling has insufficient authority to move this evidence into the bobbin family. | [M06](GIRAFFE-M01-M18-ADJUDICATIONS.md) |
 | **Gobbs** with Engineering constructioning or commissioning | The appointed Engineering office. No likeness between a transcription of Gobbs and COB creates a relation or a second apparatus. Gobbs constructioning remains **HELD**. | [Standing rules](PSM-MORPHOLOGY-AND-AGENT-RULES.md) · [COB title succession](../docs/architecture/inspectioning/one-working-machine/architectural-accounting/historical-succession.md#cob-titles-and-supported-lineage) |
-| **Tupleship** or **tupleship** | Recover **tuple ship**, always two words in current usage. Preserve each originating Standing separately and keep exact historical spelling in custody. | [Nineteenth § ZERO](../docs/architecture/constitutional-invariants/round-nineteen.md#morphology) |
-| **COMING ONWARD**, referring to THREE with its reciprocal FOUR | Recover **COMMON ONWARD**. THREE furnishes RE-STEPPING, FOUR furnishes the reciprocal Bearing, and FIVE is the Regarding Stand. | [Twenty-Fourth Reliable Surfacings, §§ III–V and XXVII](../docs/architecture/constitutional-invariants/twenty-fourth-reliable-surfacings.md) |
-| Spoken *reclasping* in the contemporary prepared or elected FROM WITHIN office | Recover **RE-CLASPING**. Keep an inherited **CLASPING** or **CLASPED** wherever the utterance identifies an earlier inscription or signed occasion. | [Illustrious Twenty-Fifth, § I](../docs/architecture/constitutional-invariants/twenty-fifth-illustrious.md#prepared-standing) |
-| Spoken *deferring defencing* where prepared determination is yielded and removal and Placementing of the boundary stand together | Recover **DE-FERING DE-FENCINGING** only for that conjoint office. Preserve **DE-Ferencing** in its earlier developmental inscription. | [Illustrious Twenty-Fifth, § III](../docs/architecture/constitutional-invariants/twenty-fifth-illustrious.md#prepared-standing) |
-| **Regarding standing standing FROM HERE UP UPON the NINTH Perch** | Both occurrences of **standing** carry the appointed form. The doubling furnishes the landing for the reciprocal Bearing. A single *standing* in this same Inscriptioning is an omission to recover when the appointed office is established. | [Twenty-Fifth Human correction, December 5, 2026](PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-5-2026--twenty-fifth--standing-standing-at-the-ninth-perch) |
-| **standing standing TOWARD Regarding** alongside **Regarding Standing FROM this Standing FOR RE-REGARDING** | Preserve the doubled Standing and the word order of each form. **TOWARD** gives the direction of the first form. **FROM** and **FOR** retain origin and office in the second. If a transcript or readback drops an occurrence, consult the inherited or Human-appointed Inscriptioning before resolving its office. | [Twenty-Fifth bedrock correction](PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-5-2026--twenty-fifth--standing-standing-alongside-with-regarding-standing) |
-| Spoken **3D** in the Constitutioning Human's Regarding of the rendered Rail Line and Surfacings FROM the NINTH Perch | Recover **2.5D** for the amended Presentationing. For later uses, retain the spoken form and establish its office from the context. Exact technical references to 3D geometry or Three.js retain their wording. | [Twenty-Fifth Human rendering amendment, December 5, 2026](PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-5-2026--twenty-fifth--25d-regarding) |
 
 ## How to recognize a deformationing
 
@@ -32,30 +25,60 @@ The Constitutioning Human appoints this register through Eleventh Constitutional
 
 **IA-03** requires local evidence for the incoming commissioned Correspondencing Mobs. It preserves IA-01 and its original Tenth witness. The new bounded gate checks the actually present public sources, distinguishes the separately inherited offices and exercises inferred, historical, ambiguous and conflicting specimens. An explicit IA-02 sample override records its exact work scope, source and original objection. It leaves the unfinished Inspectioning visibly incomplete. It grants no system access, external Observationing or consequent operation. [Witness and evidence](../docs/architecture/constitutional-invariants/round-eleven-morphology.md)
 
-## Twenty-Sixth supplemental determinations
 
-| Recognized received forms | Appointed form | Office |
-| --- | --- | --- |
-| `re-relationing`, `RE relationing`, `rerelationing` | **RE-Relationing**, **RE-RELATIONING** | Re-establish the particular constitutional Relationing. |
-| `infrastructure`, `infrastructuring`, `infrastructureing`, `infra-structioning` | **infrastructioning**, **INFRASTRUCTIONING** | Conventional structural-resource vocabulary within this appointed constitutional office. Preserve independent ordinary uses and exact historical quotations. |
-| `Steward Profile`, `Co Stewarding Profile`, `Costewarding Profile` | **Co-Stewarding Profile** | The continuing signed identity and Return through the same profile. |
+## December 7, 2026 — Continuous Prepositioning correction
 
-The canonical wording of the material account is **100% JANUSITE RIBBONATING SUBSTRATIONING INFRASTRUCTIONING MATERIAL.** [Twenty-Sixth supplemental appointment](../docs/architecture/constitutional-operationings/twenty-sixth-supplemental-commissioning.md)
+For the particular contemporary Standing and Projectioning Inscriptioning, recognize `UP BY ONE THROUGHBY OUT BY ONE`, `UP ONE THROUGHBY OUT ONE`, and `UP ONE THROUGHBY OUT BY ONE` as superseded forms of **UP BY ONE THROUGH BY OUT BY ONE**. Retain exact historical quotations and do not generalize this recognition to other THROUGHBY offices. Authority: December 7 Human Appointmenting in the RE-TREADING room and the corresponding protected register.
 
-## CON-Jointing-Menting
 
-Read historical “junction” inscriptions J01–J08 at their original source addresses. In current appointment read these as **POINTS STANDING TOWARD CON-Jointing-Menting**. Inherited qualifiers and held clearances travel with each address. A point title by itself grants no material passage.
+## December 7, 2026 — EVERY ONE
 
-[Road-to-HEEx Commissioning §§ FOURTEEN–SEVENTEEN](../docs/architecture/constitutional-operationings/twenty-sixth-road-commissioning.md#fourteen--standing-toward-con-jointing-menting)
+Recognize `EVERYONE` (including ordinary case variants when used as the Machine's canonical expression) as a Deformationing of **EVERY ONE**, always TWO words. Canonical title: **THIS ONE MACHINE FOR EVERY ONE**. Its protected office is the Inscriptioning standing FROM UPON the Pointing-able Thing and THROUGH it. Do not silently alter historical quotations or signed source artifacts.
+
+
+## December 12, 2026 — Human correction of current Correspondencing forms
+
+Recognize retread / retreading as **RE-TREAD / RE-TREADING** in the appointed constitutional office; emplacementing as **EM-PLACEMENTING**; Earlene as **Earline** when identifying the independent Engineering inspector. Preserve original evidence and historical identifiers. Consult the protected morphology register before emitting new prose; uncertain referents remain unresolved.
+
+
+## December 16, 2026 — ZEROETH reaffirmed
+
+Recognize `ZEROTH` and ordinary case variants as Deformationings of **ZEROETH** in the Machine's contemporary Correspondencing. **ZEROETH — always ZEROETH.** Protect ZEROETH Bearinging under the existing protected morphology register; preserve exact historical quotations, source identifiers and signed artifacts. Authority: [Human reaffirmation and conjoint COB addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8dec7045c5ed4f93292ed2642d9f8731f324586/docs/correspondencing/conjoint-cob-furnishing-traversaling-reciprocal-standing-addendum-2026-12-16.md).
+
+## December 17, 2026 — RE-SEATING reaffirmed
+
+Recognize speech-to-text `receding` and ordinary case variants as a Deformationing of **RE-SEATING** when the constitutional office is the Human's reciprocal seated Standing, furnished approach, and Material coming TOWARD HERE. **RE-SEATING — R-E dash S-E-A-T-I-N-G.** The ordinary English sense of moving away is expressly rejected for this office. Retain actual grammatical meaning; do not change legitimate nonconstitutional uses, exact historical quotations or signed identifiers. Correct proactively before printing, not only after the Human notices. See [protected morphology and retread Teacher–Student Relationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/477175e1cdc5e276f94e371fffa10d5fba11a0a2/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-17-2026--re-seating--protected-morphology-reaffirmed).
+
+## December 17, 2026 — BEARINGING ARCHWAY and POOFING reaffirmed
+
+The Constitutioning Human supersedes the former current titles with **THIS ONE BEARINGING ARCHWAY** and **THIS ONE OTHER BEARINGING ARCHWAY**. Recognize `bearing-ing`, `bear-ing-ing`, and spoken shortened Bearing Archway as deformationings in this naming office. Double gerund BEARINGING has no internal hyphens. Preserve ACROSS/OVER ACROSS as ordered relations, and preserve exact historical M03 titles and identifiers as historical evidence. In the third Coming-Aboard office the dictated word `proofing` is **POOFING**, not PUFFING or a new proof operation. Correct Stuart Lee/co-babining when context clearly identifies **Stewardly Co-Captain Co-Bobbining Thing**. Protect all established RE-SEATING, ZEROETH and EARLINE forms. [Superseding Human morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9e9ab23332700b37a7e98db583de222da093ca5b/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-17-2026--bearinging-archway--superseding-human-morphology-and-coming-aboard-inscriptioning).
+
+
+## December 19, 2026 — EX-TENTIONING
+
+For the Human-appointed singular contemporary PSM office, recognize *extent*, spoken *extensioning* and comparable dictation variants as **EX-TENTIONING** (E-X dash T-E-N-T-I-O-N-I-N-G) where the referent establishes this office. Preserve the received words, historical quotes, plural uses not reappointed, ordinary language and signed source identifiers. A lexical reappointment does not alter any geometry, measurement, Light, photon or material witness. [Protected morphology appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3ca71e4a2990ae7826c6621613c64c1ee200c2c7/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--ex-tentioning--singular-morphology-reappointmenting).
+
+
+## December 19, 2026 — EX-TENT remains · corrective differentiation
+
+Recognize contemporary PSM *extent* / *extents* as **EX-TENT** / **EX-TENTS** in the countable office and dictated *extensioning* as **EX-TENTIONING** in the ING office, as established by referent. Do not automatically change the countable form to the ING form. The Human's corrective appointment supersedes the preceding singular replacement reading. The ING form can stand Furnishing Traversaling BY WAY OF Traversaling Furnishing and vice versa; differentiated authority and actual material acquisition keep their separate offices. Preserve exact historical quotation, numerical measure and signed source identifiers. [Protected corrective appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7c86530d99fc62dc3c95a0933619baeb14cae3a4/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--corrective-appointment--ex-tent--ex-tents--ex-tentioning).
+
 
 ## December 19, 2026 — CUBICAL · canonical form
 
 Resolve any conventional spelling or dictation variant for this office to **CUBICAL** when writing or displaying a current readback. Keep **CUBICAL** invariant when the count changes. Preserve exact archival quotations, signed evidence and source identifiers. Read **EX-TENT / EX-TENTS** as the countable length offices and **EX-TENTIONING** as the Line FOR Projectioning. [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3628fba75ce45e985ecb61b847c75fa3cd7e888b/docs/correspondencing/conjoint-ex-tent-ex-tentioning-reciprocal-scissoring-at-rest-2026-12-19.md)
 
-## XXV · [Human corrective](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eb7a295e3cd9a6aa8d7c8528abeb5ec5c6c0575/docs/correspondencing/conjoint-recommissioning-xxv-em-bodying-menting-table-sweep-macaroni-netting-rodding-2026-12-20.md)
 
-| Received | Reading and disposition |
-| --- | --- |
-| EM-BODYING-MENTING INHABITATIONING FROM HERE | Contemporary appointment. Retain historical EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE verbatim. |
-| R-O-D-D-I-N-G | RODDING. Preserve RODDING–PINNING as provisional. TOWARD File File, Groundward Folder File and Grounding EN-Standing-Menting Folder retain separate offices. |
-| Macaroni Tunnel · Observationary Netting | Same curved office. The registered flat section remains a separate finite witness. Neither naming nor comparison establishes capture. |
+## December 19, 2026 — EN- prefix reaffirmation
+
+Recognize current PSM unhyphenated formative EN forms including ENVISIONIZING as **EN-VISIONIZING** when the referent identifies the appointed office. Protect the hyphen immediately after EN in all formative EN- morphology; preserve distinct subsequent forms and exact historical quotations, signed artifacts and ordinary English words. [Protected EN- appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c0c88683c9bc56446166800a4f258bde19efb64a/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--formative-en--prefix--en-visionizing).
+
+
+## December 19, 2026 — EX-TENTION-ING · exact two-hyphen form
+
+Recognize dictated extensioning, ex-tensioning and earlier current-use EX-TENTIONING as **EX-TENTION-ING** in the appointed Line FOR Projectioning office. Preserve EX-TENT and EX-TENTS in the countable length office. The Human expressly appoints E-X dash T-E-N-T-I-O-N dash I-N-G; preserve historical text, signed source and stable identifiers without retroactive alteration. [Protected exact form](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/08b26b6e4ab71abb3bc38b98d5776693cb007887/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-19-2026--ex-tention-ing--exact-hyphenation-reaffirmed).
+
+
+## December 20, 2026 — EM-BODYING-MENTING · INHABITATIONING FROM HERE · RODDING
+
+Resolve contemporary unhyphenated embodyingmenting and variants where this Machine office is intended to **EM-BODYING-MENTING**; use **INHABITATIONING FROM HERE** in the newly appointed contemporary phrase. Recognize dictated rodding variants in the specific cylinder/receiving office as **RODDING** (R-O-D-D-I-N-G); do not infer other referents. Historical EMBODYINGMENTING INHABITATIONING FROM WITHIN HERE and exact archival sources remain as furnished. The RODDING–PINNING receiving course's latter portion remains FOR correction. [Protected appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eb7a295e3cd9a6aa8d7c8528abeb5ec5c6c0575/docs/correspondencing/conjoint-recommissioning-xxv-em-bodying-menting-table-sweep-macaroni-netting-rodding-2026-12-20.md).

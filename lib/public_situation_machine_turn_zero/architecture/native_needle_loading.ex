@@ -148,7 +148,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
         registered_extent: nil,
         issuing: nil,
         material_transfer: nil,
-        refusal: "registered-Loading-extent-unavailable"
+        refusal: "registered-Loading-extent-unavailable",
+        refusal_detail: "Registered Needle Loading extent is unavailable for this occurrence."
       }
     else
       _ ->

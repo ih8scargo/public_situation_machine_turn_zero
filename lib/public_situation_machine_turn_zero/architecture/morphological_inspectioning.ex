@@ -14,7 +14,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   @authority "docs/architecture/constitutional-operationings/round-eleven-appointmenting.txt"
   @gauge_office "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
   @gauge "THIS ONE OSCILLATIONING AIRINESS GAUGE"
-  @up_out "UP BY ONE THROUGHBY OUT BY ONE"
+  @up_out "UP BY ONE THROUGH BY OUT BY ONE"
+  @earlier_up_out [
+    "UP BY ONE THROUGHBY OUT BY ONE",
+    "UP ONE THROUGHBY OUT ONE",
+    "UP ONE THROUGHBY OUT BY ONE"
+  ]
   @rooming "Where does THIS ONE CONSTITUTIONING HUMAN stand FROM, FROM HERE?"
   @pocketing "What stands UP for you FROM THERE, FROM OVER ACROSS HERE?"
   @looking "Of the Things standing UP for you AMONG Things standing OUTING AMONG WITH Things FROM HERE, what stands OUT for you AMONG those Things standing UP FOR your Regarding FROM HERE?"
@@ -73,7 +78,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
                   @recognizable =>
                     "1687a1e2a3762b00303a153c7d19f443a96f1dbc3fc29deabcaa584dd9932344"
                 })
+  # Both registers from the same maintained Correspondencing snapshot, 22bba3d1.
+  @conjoint_sources Map.merge(@road_sources, %{
+                      @protected =>
+                        "bfc27221809ca898b5b51e222a9e804b22430009a7a15fbbc0f77b16bfbb8f62",
+                      @recognizable =>
+                        "b5a36bee29a0f20f303cba3ca373b62ce9801f76de4713e46f0de4eb3390afec"
+                    })
   @source_sets [
+    @conjoint_sources,
     @road_sources,
     @supplemental_sources,
     @sources,
@@ -110,13 +123,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
     {"RESTFULLYINGINGLYMENT", "seated Standing", @protected, []},
     {"COMMON ONWARD", "THREE with its reciprocal FOUR", @recognizable,
      [~w(three), ~w(four reciprocal)]},
+    {"EX-TENT", "one countable length", @protected, []},
+    {"EX-TENTS", "countable lengths", @protected, []},
+    {"EX-TENTION-ING", "Line FOR Projectioning", @protected, [~w(line), ~w(projectioning)]},
+    {"CUBICAL", "canonical CUBICAL form", @protected, []},
+    {"EN-VISIONIZING", "formative EN- in the Visionizing office", @protected,
+     [~w(visionizing), ~w(formative contemporary)]},
     {@gauge, "appointed Oscillationing and Airiness", @gauge_office, []},
     {"Gobbs", "HELD Engineering constructioning", @protected, []}
   ]
 
   @probes [
-    {"up-and-out", @up_out, "Standing and Projectioning.", "protected", @up_out},
+    {"up-and-out", @up_out, "Contemporary Standing and Projectioning.", "protected", @up_out},
+    {"up-and-out-superseded", "UP BY ONE THROUGHBY OUT BY ONE",
+     "Contemporary Standing and Projectioning.", "superseded", @up_out},
+    {"up-and-out-historical", "UP ONE THROUGHBY OUT BY ONE", "Historical signed source.",
+     "historical", "UP ONE THROUGHBY OUT BY ONE"},
+    {"up-and-out-unscoped", "UP BY ONE THROUGHBY OUT BY ONE", "", "unresolved", nil},
     {"up-and-out-commas", "UP BY ONE, THROUGHBY OUT BY ONE", "", "unresolved", nil},
+    {"extent-unit", "EX-TENT", "One measured length.", "protected", "EX-TENT"},
+    {"extent-units", "EX-TENTS", "Counted lengths.", "protected", "EX-TENTS"},
+    {"extent-projectioning", "extensioning", "The Line FOR Projectioning.", "recognized",
+     "EX-TENTION-ING"},
+    {"cubical", "CUBICAL", "Two CUBICAL frames.", "protected", "CUBICAL"},
+    {"en-visionizing", "ENVISIONIZING", "Contemporary formative Visionizing office.",
+     "recognized", "EN-VISIONIZING"},
     {"rooming-inquiry", @rooming, "", "protected", @rooming},
     {"pocketing-inquiry", @pocketing, "", "protected", @pocketing},
     {"looking-inquiry", @looking, "", "developing", @looking},
@@ -149,9 +180,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   ]
 
   def checkpoint, do: @checkpoint
-  def source_expectations, do: @sources
+  def source_expectations, do: @conjoint_sources
 
-  def recognize(received, _context) when received in [@up_out, @rooming, @pocketing],
+  def recognize(@up_out, _context),
+    do:
+      reading(
+        @up_out,
+        "protected",
+        @up_out,
+        "contemporary Standing and Projectioning",
+        @protected
+      )
+
+  def recognize(received, context)
+      when received in @earlier_up_out and is_binary(context) and byte_size(context) <= 600 do
+    words = context_words(context)
+    historical = Enum.any?(~w(historical archival), &MapSet.member?(words, &1))
+    contemporary = Enum.all?(~w(contemporary standing projectioning), &MapSet.member?(words, &1))
+
+    case {historical, contemporary} do
+      {true, false} ->
+        reading(
+          received,
+          "historical",
+          received,
+          "historical Standing and Projectioning",
+          @protected
+        )
+
+      {false, true} ->
+        reading(
+          received,
+          "superseded",
+          @up_out,
+          "contemporary Standing and Projectioning",
+          @recognizable
+        )
+
+      _ ->
+        reading(received, "unresolved", nil, nil, nil)
+    end
+  end
+
+  def recognize(received, _context) when received in [@rooming, @pocketing],
     do: reading(received, "protected", received, "Twentieth C Appointmenting", @protected)
 
   def recognize(received, _context)
@@ -204,7 +275,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   def inspect_morphologies(root \\ @root) do
     sources =
-      Enum.map(Enum.sort(Map.keys(@sources)), fn path ->
+      Enum.map(Enum.sort(Map.keys(@conjoint_sources)), fn path ->
         actual =
           case File.read(Path.join(root, path)) do
             {:ok, source} -> Base.encode16(:crypto.hash(:sha256, source), case: :lower)
@@ -236,17 +307,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
   def complete?(%{"checkpoint" => @checkpoint, "sources" => sources, "specimens" => specimens})
       when is_list(sources) and is_list(specimens) do
     measured_sources = Map.new(sources, &{&1["path"], &1["sha256"]})
-    measured_specimens = Map.new(specimens, &{&1["id"], {&1["status"], &1["form"]}})
-    required_specimens = Map.new(@probes, fn {id, _, _, status, form} -> {id, {status, form}} end)
 
-    length(sources) == map_size(@sources) and measured_sources in @source_sets and
+    measured_specimens =
+      Map.new(specimens, &{&1["id"], {&1["received"], &1["context"], &1["status"], &1["form"]}})
+
+    required_specimens =
+      Map.new(@probes, fn {id, received, context, status, form} ->
+        {id, {received, context, status, form}}
+      end)
+
+    length(sources) == map_size(@conjoint_sources) and measured_sources in @source_sets and
       length(specimens) == length(@probes) and measured_specimens == required_specimens
   end
 
   def complete?(_evidence), do: false
 
   defp recognize_office(received, context) do
-    words = MapSet.new(Regex.scan(~r/[\p{L}]+/u, context), fn [word] -> String.downcase(word) end)
+    words = context_words(context)
     comparable = word_shape(received)
     supported = Enum.filter(@offices, &supported?(&1, words))
 
@@ -278,6 +355,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.MorphologicalInspectioning
 
   defp supported?({_, _, _, groups}, words),
     do: Enum.all?(groups, fn group -> Enum.any?(group, &MapSet.member?(words, &1)) end)
+
+  defp context_words(context),
+    do: MapSet.new(Regex.scan(~r/[\p{L}]+/u, context), fn [word] -> String.downcase(word) end)
 
   defp word_shape(text), do: text |> String.downcase() |> String.replace(~r/[^\p{L}]/u, "")
 
