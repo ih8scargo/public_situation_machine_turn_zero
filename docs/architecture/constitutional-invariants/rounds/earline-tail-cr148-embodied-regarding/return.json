@@ -1,0 +1,580 @@
+{
+  "entry": {
+    "commit": "2d767e7fb98c613e575694efbdbe887a6e29559c",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr148-embodied-regarding/entry.json"
+  },
+  "candidate": "0323509080238ec98a3bd28fcb23a30cd4776589",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr148-embodied-regarding/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr148-embodied-regarding.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "abd6c64556d09eefebf077178742f1b90feac705",
+    "profile": "Earline documentary baseline. Detached independent source witness on e4131b805e4a64642c4e7734697cf418113f96ee."
+  },
+  "register": {
+    "commit": "0323509080238ec98a3bd28fcb23a30cd4776589",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "The transverse swinging bar retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-019": {
+      "standing": "held",
+      "account": "COMMON ONWARD retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "CLASPED and UN-CLASPED Standing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-026": {
+      "standing": "held",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "The ordered EIGHT, ZERO locality retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-030": {
+      "standing": "held",
+      "account": "The ordered ZERO, EIGHT locality retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "UP OVER Regarding of the Diorama retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "The invariant Camera THREE UP FROM the Table retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-037": {
+      "standing": "held",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The transverse Ribbon-shaped SEAM retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "The hinged NINTH Plane retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-047": {
+      "standing": "held",
+      "account": "The original suspended Stringing and hollow square tab retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "The originating Theatre Groundward Standing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "The EIGHT Gallery Doors retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-055": {
+      "standing": "held",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-058": {
+      "standing": "held",
+      "account": "The successively furnished variable number of particular Pocketings retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "The originating UP OVER succession of newly furnished Pocketings retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-061": {
+      "standing": "held",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "The native RE-Surfacing Table retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "The continuing Globular and Square COB retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "Local ZERO TO ONE XT TO XT retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "The Head and Tail of String and their differentiated offices retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Exact current .72 and ordered catalogue were exercised through inherited tests."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Finite physical transfer, Light and receipt retain their existing restrictions."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "NAV-STEP and its differentiated Regarding office retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "RE-ZIPPERING and continuing material custody retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "RE-SOUNDING retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-094": {
+      "standing": "held",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "The particular TOWARD File File retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-100": {
+      "standing": "held",
+      "account": "The situated Affordmentings retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Pointing and geometrical associations are prospective. The Holder still needs its same-occurrence authored reference."
+    },
+    "CI-103": {
+      "standing": "held",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Lanterning Bugs and their differentiated appointments retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "THE OBSERVATIONING CLASS BELL retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "Observationary Netting retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-111": {
+      "standing": "held",
+      "account": "Tidings retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-112": {
+      "standing": "held",
+      "account": "Correspondencing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "Deferred, prospective and consequential records retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "Authorized returning and continuing Situationing retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "Differentiated CUBICAL and Crossing offices retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "Hamster Wheel and the NINE Regarding arc retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The invariant aperture and its shared projected picking retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Invariant Table and inherited signed OAG direction stand with exact reverse."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The candidate control geometry remains PRETEND. No exact paired election or loaded support was supplied."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Projectioning Law source and the distinctions among the original registered orientations carry."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama retains its antecedent and existing scope in the read-only round."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The two aimed incidences fix a signed comparison. The source-owned handle and String Line association remains open."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "52 focused native and 26 JavaScript tests passed on e4131b80.",
+      "evidence": {
+        "commit": "0323509080238ec98a3bd28fcb23a30cd4776589",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr148-embodied-regarding.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Tail B recovered the published connected references. Prospective new input handling remains at source scope."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "B body round trips, Tamping endpoint guards, separate ray and Valve remainders, and 121 signed station pairs checked.",
+      "evidence": {
+        "commit": "0323509080238ec98a3bd28fcb23a30cd4776589",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr148-embodied-regarding.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Receiving artifact, index and pointer verified. Final source publication verified after seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Read back the archived body, Storybooking, PINNING, Lily Pads and Head A witness without changing originating sources.",
+      "evidence": {
+        "commit": "0323509080238ec98a3bd28fcb23a30cd4776589",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr148-embodied-regarding.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Head A retains the ONE Sounding Rod at S. Tail B source Regarding only.",
+    "Preserve the CR-146 qualification list, including exact moved pairing/election and receipt, /03, R62 mounted FIVE, N18, Station 24, Bellows/Monitor, SIX-to-seated, P1/P5, WIDTH/PINNING, second XT, TWELVE, CI-085/086, both .01 purchases, separate THROUGH skin, conditional .04, Road-to-OAG, durable mark-to-Inscriptioning address, separate Stringing and Chaining, balance/LOAD, budgets, full assurance and Human acceptance.",
+    "CR-148 model and input proposals remain PRETEND. Current body placement, .75 datum, .72 Regarding scope, existing writer/turn guard and Rod custody carry."
+  ]
+}
