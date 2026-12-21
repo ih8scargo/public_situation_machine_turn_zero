@@ -731,3 +731,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-155 · EARLINE FROM HERE, Head A · [Exact newer native follow-through](earline-head-cr155-exact.md) · [Signed replay](earline-head-cr155-exact.json)
 
 - CR-156 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr156-receiving.md)
+
+- CR-156 · EARLINE FROM HERE, Head A · [Entering-build outward witness and eight plates](earline-head-cr156-sounding.md) · [Signed replay](earline-head-cr156-evidence.json)
