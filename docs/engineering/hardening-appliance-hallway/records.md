@@ -1111,3 +1111,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-142 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr142-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-receiving/return.json). ONE Flag OVER ACROSS. Macaroni sweep, Bellows, Monitor-rooted Square Axle, FOUR alongside FOUR and exploratory Digiting received. AT REST YELLOW.
+
+## Bill Green XXV · CR-142 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr142-xxv.md) · Seat and Monitor, B-first swept section, FOUR/FOUR and exact inverse.
