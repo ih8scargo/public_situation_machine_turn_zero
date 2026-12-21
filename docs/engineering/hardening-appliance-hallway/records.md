@@ -708,3 +708,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI CR-150 forward Receiving Return](earline-head-receiving-xxxvi-cr150-forward.md) · Human RE-APPOINTMENTING, ONE Rod at S, verified locality and exact independent Sounding still open.
 - [EARLINE FROM HERE · Head A · CR-151 Receiving Return](earline-head-cr151-receiving.md) · continuing Standing, ONE Rod at S, and exact independent witness entry.
 - [EARLINE FROM HERE · Head A · CR-151 Outward Sounding](earline-head-cr151-sounding.md) · exact-build connected A→B and B→A, signed sixteen-corner matrix, finite Bearing exclusions and zero-TURN exact Return.
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-151 Reciprocal Return](earline-tail-cr151/README.md#reciprocal-return--one-center-throughby-four-faces) · signed B-first matrix, both exact connected executables, and sixteen held slots.

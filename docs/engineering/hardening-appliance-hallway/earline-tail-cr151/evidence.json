@@ -1,0 +1,3363 @@
+{
+  "build": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+  "comparison_chart": "B first",
+  "card_file": "priv/grounding/twentieth/lawful-relationings.json",
+  "point_chart_A_to_B": {
+    "native": [
+      3,
+      2.4,
+      -1
+    ],
+    "table": [
+      6,
+      4.02,
+      -2
+    ],
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "source": "seventeenth-c-quarter.mjs \u00b7 proper \u221290\u00b0 X image and ONE UP"
+  },
+  "historical_reference": {
+    "path": "lib/public_situation_machine_turn_zero/workshop/inspection.ex",
+    "center_A": [
+      15,
+      3,
+      0
+    ],
+    "center_B": [
+      18.0,
+      5.02,
+      -2.6
+    ],
+    "bearing_A": [
+      0,
+      0,
+      1
+    ],
+    "bearing_B": [
+      0,
+      1,
+      0
+    ],
+    "measured_mounted_center": null
+  },
+  "binding": {
+    "owner": null,
+    "holding": null,
+    "file": null,
+    "slate": null,
+    "term": null,
+    "preceding_turn": null,
+    "road_address": null,
+    "receiver_revision": null,
+    "phase": null,
+    "bearing": null,
+    "transverse_axis": null,
+    "supported_contacts": null,
+    "finite_line": null
+  },
+  "faces": [
+    {
+      "id": "grounded-HERE",
+      "source_revision": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+      "boundary_key": "boundary",
+      "origin_A": [
+        3,
+        0,
+        -3
+      ],
+      "origin_B": [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      "basis_B": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "center_to_origin_B": [
+        -12.0,
+        -3.0,
+        3.0
+      ],
+      "center_plane_offset": 3.0,
+      "center_to_face": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "offset": [
+          12.0,
+          -3.0,
+          3.0
+        ]
+      },
+      "face_to_center": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "offset": [
+          -12.0,
+          -3.0,
+          -3.0
+        ]
+      },
+      "historical_bearing_diagnostic": {
+        "signed_incidence": 0.0,
+        "parameter": null,
+        "uv": null,
+        "inside": null
+      },
+      "rows": [
+        {
+          "corner": "C1",
+          "boundary_pointer": "/squares/0/boundary/0",
+          "point_B": [
+            4.0,
+            4.02,
+            0.3999999999999999
+          ],
+          "point_A": [
+            1,
+            0,
+            -1
+          ],
+          "face_local": [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            -3.0,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -1.0,
+            3.0
+          ],
+          "corner_to_center_B": [
+            14.0,
+            1.0,
+            -3.0
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C2",
+          "boundary_pointer": "/squares/0/boundary/1",
+          "point_B": [
+            8.0,
+            4.02,
+            0.3999999999999999
+          ],
+          "point_A": [
+            5,
+            0,
+            -1
+          ],
+          "face_local": [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            -3.0,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -1.0,
+            3.0
+          ],
+          "corner_to_center_B": [
+            10.0,
+            1.0,
+            -3.0
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C3",
+          "boundary_pointer": "/squares/0/boundary/2",
+          "point_B": [
+            8.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          "point_A": [
+            5,
+            0,
+            -5
+          ],
+          "face_local": [
+            2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            -3.0,
+            -5.0
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -5.0,
+            3.0
+          ],
+          "corner_to_center_B": [
+            10.0,
+            5.0,
+            -3.0
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C4",
+          "boundary_pointer": "/squares/0/boundary/3",
+          "point_B": [
+            4.0,
+            0.019999999999999574,
+            0.3999999999999999
+          ],
+          "point_A": [
+            1,
+            0,
+            -5
+          ],
+          "face_local": [
+            -2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            -3.0,
+            -5.0
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -5.0,
+            3.0
+          ],
+          "corner_to_center_B": [
+            14.0,
+            5.0,
+            -3.0
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        }
+      ]
+    },
+    {
+      "id": "constitutional:HERE",
+      "source_revision": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+      "boundary_key": "boundary",
+      "origin_A": [
+        3,
+        1.75,
+        -2.0875
+      ],
+      "origin_B": [
+        6.0,
+        2.9324999999999997,
+        -1.35
+      ],
+      "basis_B": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8583622481510416,
+          -0.5130441023431512
+        ],
+        [
+          -0.0,
+          0.5130441023431512,
+          0.8583622481510416
+        ]
+      ],
+      "center_to_origin_B": [
+        -12.0,
+        -2.0875,
+        1.25
+      ],
+      "center_plane_offset": -0.0019732465474737726,
+      "center_to_face": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5130441023431512,
+            -0.8583622481510416
+          ],
+          [
+            0.0,
+            0.8583622481510416,
+            0.5130441023431512
+          ]
+        ],
+        "offset": [
+          12.0,
+          2.4331363209442385,
+          -0.0019732465474737726
+        ]
+      },
+      "face_to_center": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5130441023431512,
+            0.8583622481510416
+          ],
+          [
+            0.0,
+            -0.8583622481510416,
+            0.5130441023431512
+          ]
+        ],
+        "offset": [
+          -12.0,
+          -1.25,
+          -2.0875
+        ]
+      },
+      "historical_bearing_diagnostic": {
+        "signed_incidence": 0.5130441023431512,
+        "parameter": 0.0038461538461540684,
+        "uv": [
+          3.5,
+          1.1091094285515894
+        ],
+        "inside": false
+      },
+      "rows": [
+        {
+          "corner": "C1",
+          "boundary_pointer": "/squares/1/boundary/0",
+          "point_B": [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          "point_A": [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "face_local": [
+            -2.0,
+            -1.9999999999999991,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            -2.2760882046863022,
+            -3.8042244963020826
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -3.8042244963020826,
+            2.2760882046863022
+          ],
+          "corner_to_center_B": [
+            14.0,
+            3.8042244963020826,
+            -2.2760882046863022
+          ],
+          "residual": 4.965068306494546e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C2",
+          "boundary_pointer": "/squares/1/boundary/1",
+          "point_B": [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          "point_A": [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          "face_local": [
+            2.0,
+            -1.9999999999999991,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            -2.2760882046863022,
+            -3.8042244963020826
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -3.8042244963020826,
+            2.2760882046863022
+          ],
+          "corner_to_center_B": [
+            10.0,
+            3.8042244963020826,
+            -2.2760882046863022
+          ],
+          "residual": 4.965068306494546e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C3",
+          "boundary_pointer": "/squares/1/boundary/2",
+          "point_B": [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          "point_A": [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "face_local": [
+            2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            -0.22391179531369776,
+            -0.37077550369791723
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -0.37077550369791723,
+            0.22391179531369776
+          ],
+          "corner_to_center_B": [
+            10.0,
+            0.37077550369791723,
+            -0.22391179531369776
+          ],
+          "residual": 4.440892098500626e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C4",
+          "boundary_pointer": "/squares/1/boundary/3",
+          "point_B": [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          "point_A": [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          "face_local": [
+            -2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            -0.22391179531369776,
+            -0.37077550369791723
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -0.37077550369791723,
+            0.22391179531369776
+          ],
+          "corner_to_center_B": [
+            14.0,
+            0.37077550369791723,
+            -0.22391179531369776
+          ],
+          "residual": 4.440892098500626e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        }
+      ]
+    },
+    {
+      "id": "monitor-FOUR-projected-HERE",
+      "source_revision": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+      "boundary_key": "boundary",
+      "origin_A": [
+        3,
+        2.4,
+        -1
+      ],
+      "origin_B": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "basis_B": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "center_to_origin_B": [
+        -12.0,
+        -1.0,
+        0.6000000000000001
+      ],
+      "center_plane_offset": 1.0,
+      "center_to_face": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "offset": [
+          12.0,
+          0.6000000000000001,
+          1.0
+        ]
+      },
+      "face_to_center": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "offset": [
+          -12.0,
+          -0.6000000000000001,
+          -1.0
+        ]
+      },
+      "historical_bearing_diagnostic": {
+        "signed_incidence": 1.0,
+        "parameter": -1.0,
+        "uv": [
+          3.5,
+          0.65
+        ],
+        "inside": false
+      },
+      "rows": [
+        {
+          "corner": "C1",
+          "boundary_pointer": "/squares/2/boundary/0",
+          "point_B": [
+            4.0,
+            4.02,
+            0.0
+          ],
+          "point_A": [
+            1,
+            0.3999999999999999,
+            -1
+          ],
+          "face_local": [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            -2.6,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -1.0,
+            2.6
+          ],
+          "corner_to_center_B": [
+            14.0,
+            1.0,
+            -2.6
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C2",
+          "boundary_pointer": "/squares/2/boundary/1",
+          "point_B": [
+            8.0,
+            4.02,
+            0.0
+          ],
+          "point_A": [
+            5,
+            0.3999999999999999,
+            -1
+          ],
+          "face_local": [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            -2.6,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -1.0,
+            2.6
+          ],
+          "corner_to_center_B": [
+            10.0,
+            1.0,
+            -2.6
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C3",
+          "boundary_pointer": "/squares/2/boundary/2",
+          "point_B": [
+            8.0,
+            4.02,
+            -4.0
+          ],
+          "point_A": [
+            5,
+            4.4,
+            -1
+          ],
+          "face_local": [
+            2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -10.0,
+            1.4,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -10.0,
+            -1.0,
+            -1.4
+          ],
+          "corner_to_center_B": [
+            10.0,
+            1.0,
+            1.4
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C4",
+          "boundary_pointer": "/squares/2/boundary/3",
+          "point_B": [
+            4.0,
+            4.02,
+            -4.0
+          ],
+          "point_A": [
+            1,
+            4.4,
+            -1
+          ],
+          "face_local": [
+            -2.0,
+            2.0,
+            0.0
+          ],
+          "center_local": [
+            -14.0,
+            1.4,
+            -1.0
+          ],
+          "center_to_corner_B": [
+            -14.0,
+            -1.0,
+            -1.4
+          ],
+          "corner_to_center_B": [
+            14.0,
+            1.0,
+            1.4
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        }
+      ]
+    },
+    {
+      "id": "field-side",
+      "source_revision": "2b04a1142824c9583ad2324a80963d391bcd0feb",
+      "boundary_key": "boundary",
+      "origin_A": [
+        6,
+        3.9324999999999997,
+        -2.35
+      ],
+      "origin_B": [
+        9.0,
+        2.6699999999999995,
+        -3.5324999999999998
+      ],
+      "basis_B": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8583622481510416,
+          -0.5130441023431513
+        ],
+        [
+          -0.0,
+          0.5130441023431513,
+          0.8583622481510416
+        ]
+      ],
+      "center_to_origin_B": [
+        -9.0,
+        -2.35,
+        -0.9324999999999997
+      ],
+      "center_plane_offset": 2.006076436907252,
+      "center_to_face": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5130441023431513,
+            -0.8583622481510416
+          ],
+          [
+            0.0,
+            0.8583622481510416,
+            0.5130441023431513
+          ]
+        ],
+        "offset": [
+          9.0,
+          1.5387376577199592,
+          2.006076436907252
+        ]
+      },
+      "face_to_center": {
+        "columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5130441023431513,
+            0.8583622481510416
+          ],
+          [
+            0.0,
+            -0.8583622481510416,
+            0.5130441023431513
+          ]
+        ],
+        "offset": [
+          -9.0,
+          0.9324999999999997,
+          -2.35
+        ]
+      },
+      "historical_bearing_diagnostic": {
+        "signed_incidence": 0.5130441023431513,
+        "parameter": -3.9101442307692307,
+        "uv": [
+          2.75,
+          0.04560436630051435
+        ],
+        "inside": false
+      },
+      "rows": [
+        {
+          "corner": "C1",
+          "boundary_pointer": "/squares/3/boundary/0",
+          "point_B": [
+            7.0,
+            0.9532755036979168,
+            -2.506411795313697
+          ],
+          "point_A": [
+            4,
+            2.906411795313697,
+            -4.066724496302083
+          ],
+          "face_local": [
+            -2.0,
+            -2.0000000000000004,
+            4.440892098500626e-16
+          ],
+          "center_local": [
+            -11.0,
+            -0.09358820468630302,
+            -4.066724496302083
+          ],
+          "center_to_corner_B": [
+            -11.0,
+            -4.066724496302083,
+            0.09358820468630302
+          ],
+          "corner_to_center_B": [
+            11.0,
+            4.066724496302083,
+            -0.09358820468630302
+          ],
+          "residual": 9.930136612989092e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C2",
+          "boundary_pointer": "/squares/3/boundary/1",
+          "point_B": [
+            11.0,
+            0.9532755036979168,
+            -2.506411795313697
+          ],
+          "point_A": [
+            8,
+            2.906411795313697,
+            -4.066724496302083
+          ],
+          "face_local": [
+            2.0,
+            -2.0000000000000004,
+            4.440892098500626e-16
+          ],
+          "center_local": [
+            -7.0,
+            -0.09358820468630302,
+            -4.066724496302083
+          ],
+          "center_to_corner_B": [
+            -7.0,
+            -4.066724496302083,
+            0.09358820468630302
+          ],
+          "corner_to_center_B": [
+            7.0,
+            4.066724496302083,
+            -0.09358820468630302
+          ],
+          "residual": 9.930136612989092e-16,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C3",
+          "boundary_pointer": "/squares/3/boundary/2",
+          "point_B": [
+            11.0,
+            4.386724496302082,
+            -4.558588204686302
+          ],
+          "point_A": [
+            8,
+            4.958588204686302,
+            -0.6332755036979174
+          ],
+          "face_local": [
+            2.0,
+            1.9999999999999996,
+            4.440892098500626e-16
+          ],
+          "center_local": [
+            -7.0,
+            1.958588204686302,
+            -0.6332755036979174
+          ],
+          "center_to_corner_B": [
+            -7.0,
+            -0.6332755036979174,
+            -1.958588204686302
+          ],
+          "corner_to_center_B": [
+            7.0,
+            0.6332755036979174,
+            1.958588204686302
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        },
+        {
+          "corner": "C4",
+          "boundary_pointer": "/squares/3/boundary/3",
+          "point_B": [
+            7.0,
+            4.386724496302082,
+            -4.558588204686302
+          ],
+          "point_A": [
+            4,
+            4.958588204686302,
+            -0.6332755036979174
+          ],
+          "face_local": [
+            -2.0,
+            1.9999999999999996,
+            4.440892098500626e-16
+          ],
+          "center_local": [
+            -11.0,
+            1.958588204686302,
+            -0.6332755036979174
+          ],
+          "center_to_corner_B": [
+            -11.0,
+            -0.6332755036979174,
+            -1.958588204686302
+          ],
+          "corner_to_center_B": [
+            11.0,
+            0.6332755036979174,
+            1.958588204686302
+          ],
+          "residual": 0.0,
+          "resolutioning": null,
+          "receiver": null,
+          "signed_incidence": null,
+          "finite_clearance": null,
+          "phase": null
+        }
+      ]
+    }
+  ],
+  "adverse_controls": {
+    "field_side_sourceBoundary_B": [
+      [
+        4.0,
+        2.906411795313697,
+        -4.066724496302083
+      ],
+      [
+        8.0,
+        2.906411795313697,
+        -4.066724496302083
+      ],
+      [
+        8.0,
+        4.958588204686302,
+        -0.6332755036979174
+      ],
+      [
+        4.0,
+        4.958588204686302,
+        -0.6332755036979174
+      ]
+    ],
+    "matched_ordinal_gap": [
+      3.9050374003960977,
+      3.9050374003960977,
+      4.973440248108715,
+      4.973440248108715
+    ],
+    "v_dot": 1.1102230246251565e-16,
+    "placed_C2_C4_swap_gap": 5.65685424949238,
+    "dihedral_reflection_determinant": -1.0000000000000002,
+    "card_order": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C1"
+    ],
+    "crossing_visit": [
+      "C1",
+      "C4",
+      "C3",
+      "C2",
+      "C1"
+    ],
+    "reverse_visit": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C1"
+    ],
+    "placed_comparison_forward_legs_B": [
+      [
+        0.0,
+        3.4334489926041654,
+        -2.052176409372605
+      ],
+      [
+        4.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -3.4334489926041654,
+        2.052176409372605
+      ],
+      [
+        -4.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "placed_comparison_reverse_legs_B": [
+      [
+        4.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.4334489926041654,
+        -2.052176409372605
+      ],
+      [
+        -4.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -3.4334489926041654,
+        2.052176409372605
+      ]
+    ]
+  },
+  "lexical": {
+    "source": "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+    "records": [
+      {
+        "text": "THIS ONE MACHINE FOR EVERY ONE",
+        "word_lengths": [
+          4,
+          3,
+          7,
+          3,
+          5,
+          3
+        ],
+        "spaces": [
+          5,
+          9,
+          17,
+          21,
+          27
+        ],
+        "centering": [
+          "THISONEMACHI",
+          "N",
+          "EFOREVERYONE"
+        ],
+        "physical_binding": null
+      },
+      {
+        "text": "THIS ONE MACHINE FOUR EVERY ONE",
+        "word_lengths": [
+          4,
+          3,
+          7,
+          4,
+          5,
+          3
+        ],
+        "spaces": [
+          5,
+          9,
+          17,
+          22,
+          28
+        ],
+        "centering": [
+          "THISONEMACHIN",
+          "",
+          "EFOUREVERYONE"
+        ],
+        "physical_binding": null
+      },
+      {
+        "text": "THE PUBLIC SITUATION MACHINE",
+        "word_lengths": [
+          3,
+          6,
+          9,
+          7
+        ],
+        "spaces": [
+          4,
+          11,
+          21
+        ],
+        "centering": [
+          "THEPUBLICSIT",
+          "U",
+          "ATIONMACHINE"
+        ],
+        "physical_binding": null
+      }
+    ],
+    "added_u": {
+      "letter": 17,
+      "grapheme": 20
+    }
+  },
+  "separate_centered_course": {
+    "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+    "intervals": 16,
+    "positions": [
+      {
+        "index": 0,
+        "signed": -8,
+        "angular_index": 0,
+        "sample": 96,
+        "degrees": 0,
+        "point_A": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "point_B": [
+          7.5,
+          2.019999999999999,
+          1.4
+        ]
+      },
+      {
+        "index": 1,
+        "signed": -7,
+        "angular_index": 1,
+        "sample": 84,
+        "degrees": 45,
+        "point_A": [
+          4.060660171779821,
+          -0.875,
+          -4.060660171779822
+        ],
+        "point_B": [
+          7.060660171779821,
+          0.9593398282201777,
+          1.275
+        ]
+      },
+      {
+        "index": 2,
+        "signed": -6,
+        "angular_index": 2,
+        "sample": 72,
+        "degrees": 90,
+        "point_A": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "point_B": [
+          6.0,
+          0.5199999999999996,
+          1.15
+        ]
+      },
+      {
+        "index": 3,
+        "signed": -5,
+        "angular_index": 3,
+        "sample": 60,
+        "degrees": 135,
+        "point_A": [
+          1.9393398282201784,
+          -0.625,
+          -4.060660171779821
+        ],
+        "point_B": [
+          4.939339828220178,
+          0.9593398282201786,
+          1.025
+        ]
+      },
+      {
+        "index": 4,
+        "signed": -4,
+        "angular_index": 4,
+        "sample": 48,
+        "degrees": 180,
+        "point_A": [
+          1.5,
+          -0.5,
+          -3.0
+        ],
+        "point_B": [
+          4.5,
+          2.0199999999999996,
+          0.8999999999999999
+        ]
+      },
+      {
+        "index": 5,
+        "signed": -3,
+        "angular_index": 5,
+        "sample": 36,
+        "degrees": 225,
+        "point_A": [
+          1.9393398282201788,
+          -0.375,
+          -1.9393398282201786
+        ],
+        "point_B": [
+          4.939339828220179,
+          3.080660171779821,
+          0.7749999999999999
+        ]
+      },
+      {
+        "index": 6,
+        "signed": -2,
+        "angular_index": 6,
+        "sample": 24,
+        "degrees": 270,
+        "point_A": [
+          3.0,
+          -0.25,
+          -1.5
+        ],
+        "point_B": [
+          6.0,
+          3.5199999999999996,
+          0.6499999999999999
+        ]
+      },
+      {
+        "index": 7,
+        "signed": -1,
+        "angular_index": 7,
+        "sample": 12,
+        "degrees": 315,
+        "point_A": [
+          4.060660171779821,
+          -0.125,
+          -1.9393398282201788
+        ],
+        "point_B": [
+          7.060660171779821,
+          3.0806601717798205,
+          0.5249999999999999
+        ]
+      },
+      {
+        "index": 8,
+        "signed": 0,
+        "angular_index": 0,
+        "sample": 96,
+        "degrees": 360,
+        "point_A": [
+          4.5,
+          0,
+          -3.0
+        ],
+        "point_B": [
+          7.5,
+          2.0199999999999996,
+          0.3999999999999999
+        ]
+      },
+      {
+        "index": 9,
+        "signed": 1,
+        "angular_index": 1,
+        "sample": 84,
+        "degrees": 405,
+        "point_A": [
+          4.060660171779821,
+          0.125,
+          -4.060660171779821
+        ],
+        "point_B": [
+          7.060660171779821,
+          0.9593398282201786,
+          0.2749999999999999
+        ]
+      },
+      {
+        "index": 10,
+        "signed": 2,
+        "angular_index": 2,
+        "sample": 72,
+        "degrees": 450,
+        "point_A": [
+          2.9999999999999996,
+          0.25,
+          -4.5
+        ],
+        "point_B": [
+          6.0,
+          0.5199999999999996,
+          0.1499999999999999
+        ]
+      },
+      {
+        "index": 11,
+        "signed": 3,
+        "angular_index": 3,
+        "sample": 60,
+        "degrees": 495,
+        "point_A": [
+          1.9393398282201784,
+          0.375,
+          -4.060660171779821
+        ],
+        "point_B": [
+          4.939339828220178,
+          0.9593398282201786,
+          0.02499999999999991
+        ]
+      },
+      {
+        "index": 12,
+        "signed": 4,
+        "angular_index": 4,
+        "sample": 48,
+        "degrees": 540,
+        "point_A": [
+          1.5,
+          0.5,
+          -2.9999999999999996
+        ],
+        "point_B": [
+          4.5,
+          2.02,
+          -0.10000000000000009
+        ]
+      },
+      {
+        "index": 13,
+        "signed": 5,
+        "angular_index": 5,
+        "sample": 36,
+        "degrees": 585,
+        "point_A": [
+          1.9393398282201788,
+          0.625,
+          -1.9393398282201781
+        ],
+        "point_B": [
+          4.939339828220179,
+          3.0806601717798214,
+          -0.2250000000000001
+        ]
+      },
+      {
+        "index": 14,
+        "signed": 6,
+        "angular_index": 6,
+        "sample": 24,
+        "degrees": 630,
+        "point_A": [
+          3.0,
+          0.75,
+          -1.4999999999999996
+        ],
+        "point_B": [
+          6.0,
+          3.52,
+          -0.3500000000000001
+        ]
+      },
+      {
+        "index": 15,
+        "signed": 7,
+        "angular_index": 7,
+        "sample": 12,
+        "degrees": 675,
+        "point_A": [
+          4.060660171779821,
+          0.875,
+          -1.9393398282201784
+        ],
+        "point_B": [
+          7.060660171779821,
+          3.0806601717798214,
+          -0.4750000000000001
+        ]
+      },
+      {
+        "index": 16,
+        "signed": 8,
+        "angular_index": 0,
+        "sample": 96,
+        "degrees": 720,
+        "point_A": [
+          4.5,
+          1,
+          -2.9999999999999996
+        ],
+        "point_B": [
+          7.5,
+          2.02,
+          -0.6000000000000001
+        ]
+      }
+    ],
+    "pitch_A": [
+      0.0,
+      1,
+      4.440892098500626e-16
+    ],
+    "pitch_B": [
+      0.0,
+      4.440892098500626e-16,
+      -1.0
+    ],
+    "face_slot_mapping": null
+  },
+  "connected": [
+    {
+      "synthetic_owner": 1,
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "chart_order": "BA",
+      "charts": [
+        {
+          "chart": "B",
+          "stages": [
+            "grounded-HERE",
+            "constitutional:HERE",
+            "monitor-FOUR-projected-HERE",
+            "field-side",
+            "THE PUBLIC SITUATION MACHINE",
+            "THIS ONE MACHINE FOR EVERY ONE",
+            "THIS ONE MACHINE FOUR EVERY ONE"
+          ],
+          "peak": 9.930136612989092e-16,
+          "returnToEnteringChart": true,
+          "trial": {
+            "direction": [
+              -0.3771292973461331,
+              -0.1257097657820445,
+              -0.9175895312557985
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "point": [
+                9.2466,
+                3.1022,
+                -2
+              ],
+              "inside": false,
+              "uv": [
+                1.3116500000000002,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          },
+          "native_here": {
+            "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+            "forward": {
+              "reverse": [
+                0,
+                2,
+                0
+              ],
+              "extent": 2,
+              "endpoints": [
+                [
+                  6,
+                  4.02,
+                  -2
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ]
+              ],
+              "reciprocal": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  4.02,
+                  -2
+                ]
+              ],
+              "vector": [
+                0,
+                -2,
+                0
+              ]
+            },
+            "extent": [
+              4,
+              4
+            ],
+            "center": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "corners": [
+              [
+                4,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                0.019999999999999574,
+                -2
+              ],
+              [
+                4,
+                0.019999999999999574,
+                -2
+              ]
+            ],
+            "angle": 90,
+            "incidence": 0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0,
+              -2
+            ],
+            "ordered_basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0
+            ],
+            "signed_local": [
+              0,
+              2
+            ]
+          },
+          "locking": {
+            "line": [
+              [
+                21,
+                5.02,
+                0.3999999999999999
+              ],
+              [
+                18,
+                5.02,
+                -2.6
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+            "direction": [
+              -3,
+              0,
+              -3
+            ],
+            "operative": null,
+            "angle": 135,
+            "reciprocal_line": [
+              [
+                18,
+                5.02,
+                -2.6
+              ],
+              [
+                21,
+                5.02,
+                0.3999999999999999
+              ]
+            ],
+            "return_angle": -45.00000000000001,
+            "return_direction": [
+              3,
+              0,
+              3.0000000000000004
+            ]
+          }
+        },
+        {
+          "chart": "A",
+          "stages": [
+            "grounded-HERE",
+            "constitutional:HERE",
+            "monitor-FOUR-projected-HERE",
+            "field-side",
+            "THE PUBLIC SITUATION MACHINE",
+            "THIS ONE MACHINE FOR EVERY ONE",
+            "THIS ONE MACHINE FOUR EVERY ONE"
+          ],
+          "peak": 4.965068306494546e-16,
+          "returnToEnteringChart": true,
+          "trial": {
+            "direction": [
+              -0.3771292973461331,
+              0.9175895312557985,
+              -0.1257097657820444
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "point": [
+                6.2466,
+                2.4,
+                -1.9177999999999997
+              ],
+              "inside": false,
+              "uv": [
+                1.31165,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          },
+          "native_here": {
+            "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+            "forward": {
+              "reverse": [
+                0,
+                0,
+                2
+              ],
+              "extent": 2,
+              "endpoints": [
+                [
+                  3,
+                  2.4,
+                  -1
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "reciprocal": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ],
+              "vector": [
+                0,
+                0,
+                -2
+              ]
+            },
+            "extent": [
+              4,
+              4
+            ],
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "corners": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -5
+              ],
+              [
+                1,
+                2.4,
+                -5
+              ]
+            ],
+            "angle": 90,
+            "incidence": 0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0,
+              -2
+            ],
+            "ordered_basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0
+            ],
+            "signed_local": [
+              0,
+              2
+            ]
+          },
+          "locking": {
+            "line": [
+              [
+                18,
+                0,
+                0
+              ],
+              [
+                15,
+                3,
+                0
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+            "direction": [
+              -3,
+              3,
+              0
+            ],
+            "operative": null,
+            "angle": 135,
+            "reciprocal_line": [
+              [
+                15,
+                3,
+                0
+              ],
+              [
+                18,
+                0,
+                0
+              ]
+            ],
+            "return_angle": -45,
+            "return_direction": [
+              3,
+              -3,
+              0
+            ]
+          }
+        }
+      ],
+      "standing_return": true,
+      "standing_reload": true,
+      "exact_view_return": true,
+      "exact_view_reload": true,
+      "views": {
+        "entering": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "returned": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "reloaded": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        }
+      },
+      "turn": 0,
+      "preparation": null,
+      "receipt": null,
+      "material": null,
+      "lock": null,
+      "events": [
+        "at-rest-architecture"
+      ],
+      "page_errors": []
+    },
+    {
+      "synthetic_owner": 2,
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "chart_order": "AB",
+      "charts": [
+        {
+          "chart": "A",
+          "stages": [
+            "grounded-HERE",
+            "constitutional:HERE",
+            "monitor-FOUR-projected-HERE",
+            "field-side",
+            "THE PUBLIC SITUATION MACHINE",
+            "THIS ONE MACHINE FOR EVERY ONE",
+            "THIS ONE MACHINE FOUR EVERY ONE"
+          ],
+          "peak": 4.965068306494546e-16,
+          "returnToEnteringChart": true,
+          "trial": {
+            "direction": [
+              -0.3771292973461331,
+              0.9175895312557985,
+              -0.1257097657820444
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "point": [
+                6.2466,
+                2.4,
+                -1.9177999999999997
+              ],
+              "inside": false,
+              "uv": [
+                1.31165,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          },
+          "native_here": {
+            "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+            "forward": {
+              "reverse": [
+                0,
+                0,
+                2
+              ],
+              "extent": 2,
+              "endpoints": [
+                [
+                  3,
+                  2.4,
+                  -1
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "reciprocal": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ],
+              "vector": [
+                0,
+                0,
+                -2
+              ]
+            },
+            "extent": [
+              4,
+              4
+            ],
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "corners": [
+              [
+                1,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -1
+              ],
+              [
+                5,
+                2.4,
+                -5
+              ],
+              [
+                1,
+                2.4,
+                -5
+              ]
+            ],
+            "angle": 90,
+            "incidence": 0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0,
+              -2
+            ],
+            "ordered_basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0
+            ],
+            "signed_local": [
+              0,
+              2
+            ]
+          },
+          "locking": {
+            "line": [
+              [
+                18,
+                0,
+                0
+              ],
+              [
+                15,
+                3,
+                0
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+            "direction": [
+              -3,
+              3,
+              0
+            ],
+            "operative": null,
+            "angle": 135,
+            "reciprocal_line": [
+              [
+                15,
+                3,
+                0
+              ],
+              [
+                18,
+                0,
+                0
+              ]
+            ],
+            "return_angle": -45,
+            "return_direction": [
+              3,
+              -3,
+              0
+            ]
+          }
+        },
+        {
+          "chart": "B",
+          "stages": [
+            "grounded-HERE",
+            "constitutional:HERE",
+            "monitor-FOUR-projected-HERE",
+            "field-side",
+            "THE PUBLIC SITUATION MACHINE",
+            "THIS ONE MACHINE FOR EVERY ONE",
+            "THIS ONE MACHINE FOUR EVERY ONE"
+          ],
+          "peak": 9.930136612989092e-16,
+          "returnToEnteringChart": true,
+          "trial": {
+            "direction": [
+              -0.3771292973461331,
+              -0.1257097657820445,
+              -0.9175895312557985
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "point": [
+                9.2466,
+                3.1022,
+                -2
+              ],
+              "inside": false,
+              "uv": [
+                1.3116500000000002,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          },
+          "native_here": {
+            "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+            "forward": {
+              "reverse": [
+                0,
+                2,
+                0
+              ],
+              "extent": 2,
+              "endpoints": [
+                [
+                  6,
+                  4.02,
+                  -2
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ]
+              ],
+              "reciprocal": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  4.02,
+                  -2
+                ]
+              ],
+              "vector": [
+                0,
+                -2,
+                0
+              ]
+            },
+            "extent": [
+              4,
+              4
+            ],
+            "center": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "corners": [
+              [
+                4,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                4.02,
+                -2
+              ],
+              [
+                8,
+                0.019999999999999574,
+                -2
+              ],
+              [
+                4,
+                0.019999999999999574,
+                -2
+              ]
+            ],
+            "angle": 90,
+            "incidence": 0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0,
+              -2
+            ],
+            "ordered_basis": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0
+            ],
+            "signed_local": [
+              0,
+              2
+            ]
+          },
+          "locking": {
+            "line": [
+              [
+                21,
+                5.02,
+                0.3999999999999999
+              ],
+              [
+                18,
+                5.02,
+                -2.6
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+            "direction": [
+              -3,
+              0,
+              -3
+            ],
+            "operative": null,
+            "angle": 135,
+            "reciprocal_line": [
+              [
+                18,
+                5.02,
+                -2.6
+              ],
+              [
+                21,
+                5.02,
+                0.3999999999999999
+              ]
+            ],
+            "return_angle": -45.00000000000001,
+            "return_direction": [
+              3,
+              0,
+              3.0000000000000004
+            ]
+          }
+        }
+      ],
+      "standing_return": true,
+      "standing_reload": true,
+      "exact_view_return": true,
+      "exact_view_reload": true,
+      "views": {
+        "entering": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "returned": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "reloaded": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        }
+      },
+      "turn": 0,
+      "preparation": null,
+      "receipt": null,
+      "material": null,
+      "lock": null,
+      "events": [
+        "at-rest-architecture"
+      ],
+      "page_errors": []
+    }
+  ],
+  "focused_native": {
+    "path": "test/public_situation_machine_turn_zero/architecture/projectioning_law_test.exs",
+    "passed": 10,
+    "failed": 0
+  },
+  "cr151_successor": {
+    "build": "4ce6a3dc5bb44ee39d870523465e127926e4d7fa",
+    "seal": "c798047b27789abcefa78b7339fc2103029d1b46",
+    "connected": [
+      {
+        "synthetic_owner": 1,
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "chart_order": "BA",
+        "charts": [
+          {
+            "chart": "B",
+            "stages": [
+              "grounded-HERE",
+              "constitutional:HERE",
+              "monitor-FOUR-projected-HERE",
+              "field-side",
+              "THE PUBLIC SITUATION MACHINE",
+              "THIS ONE MACHINE FOR EVERY ONE",
+              "THIS ONE MACHINE FOUR EVERY ONE"
+            ],
+            "peak": 9.930136612989092e-16,
+            "center_peak": 1.9860273225978185e-15,
+            "returnToEnteringChart": true,
+            "trial": {
+              "direction": [
+                -0.3771292973461331,
+                -0.1257097657820445,
+                -0.9175895312557985
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  9.2466,
+                  3.1022,
+                  -2
+                ],
+                "inside": false,
+                "uv": [
+                  1.3116500000000002,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "native_here": {
+              "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+              "forward": {
+                "reverse": [
+                  0,
+                  2,
+                  0
+                ],
+                "extent": 2,
+                "endpoints": [
+                  [
+                    6,
+                    4.02,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ]
+                ],
+                "reciprocal": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                ],
+                "vector": [
+                  0,
+                  -2,
+                  0
+                ]
+              },
+              "extent": [
+                4,
+                4
+              ],
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "angle": 90,
+              "incidence": 0,
+              "center_uv": [
+                0.5,
+                0.5
+              ],
+              "inverse_local": [
+                0,
+                -2
+              ],
+              "ordered_basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ]
+              ],
+              "seam_uv": [
+                0.5,
+                0
+              ],
+              "signed_local": [
+                0,
+                2
+              ]
+            },
+            "locking": {
+              "line": [
+                [
+                  21,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ]
+              ],
+              "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+              "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+              "direction": [
+                -3,
+                0,
+                -3
+              ],
+              "operative": null,
+              "angle": 135,
+              "reciprocal_line": [
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                [
+                  21,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "return_angle": -45.00000000000001,
+              "return_direction": [
+                3,
+                0,
+                3.0000000000000004
+              ]
+            }
+          },
+          {
+            "chart": "A",
+            "stages": [
+              "grounded-HERE",
+              "constitutional:HERE",
+              "monitor-FOUR-projected-HERE",
+              "field-side",
+              "THE PUBLIC SITUATION MACHINE",
+              "THIS ONE MACHINE FOR EVERY ONE",
+              "THIS ONE MACHINE FOUR EVERY ONE"
+            ],
+            "peak": 4.965068306494546e-16,
+            "center_peak": 1.5543122344752192e-15,
+            "returnToEnteringChart": true,
+            "trial": {
+              "direction": [
+                -0.3771292973461331,
+                0.9175895312557985,
+                -0.1257097657820444
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  6.2466,
+                  2.4,
+                  -1.9177999999999997
+                ],
+                "inside": false,
+                "uv": [
+                  1.31165,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "native_here": {
+              "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+              "forward": {
+                "reverse": [
+                  0,
+                  0,
+                  2
+                ],
+                "extent": 2,
+                "endpoints": [
+                  [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ]
+                ],
+                "reciprocal": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                ],
+                "vector": [
+                  0,
+                  0,
+                  -2
+                ]
+              },
+              "extent": [
+                4,
+                4
+              ],
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "angle": 90,
+              "incidence": 0,
+              "center_uv": [
+                0.5,
+                0.5
+              ],
+              "inverse_local": [
+                0,
+                -2
+              ],
+              "ordered_basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "seam_uv": [
+                0.5,
+                0
+              ],
+              "signed_local": [
+                0,
+                2
+              ]
+            },
+            "locking": {
+              "line": [
+                [
+                  18,
+                  0,
+                  0
+                ],
+                [
+                  15,
+                  3,
+                  0
+                ]
+              ],
+              "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+              "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+              "direction": [
+                -3,
+                3,
+                0
+              ],
+              "operative": null,
+              "angle": 135,
+              "reciprocal_line": [
+                [
+                  15,
+                  3,
+                  0
+                ],
+                [
+                  18,
+                  0,
+                  0
+                ]
+              ],
+              "return_angle": -45,
+              "return_direction": [
+                3,
+                -3,
+                0
+              ]
+            }
+          }
+        ],
+        "standing_return": true,
+        "standing_reload": true,
+        "exact_view_return": true,
+        "exact_view_reload": true,
+        "views": {
+          "entering": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "returned": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "reloaded": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          }
+        },
+        "turn": 0,
+        "preparation": null,
+        "receipt": null,
+        "material": null,
+        "lock": null,
+        "events": [
+          "at-rest-architecture"
+        ],
+        "page_errors": []
+      },
+      {
+        "synthetic_owner": 2,
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "chart_order": "AB",
+        "charts": [
+          {
+            "chart": "A",
+            "stages": [
+              "grounded-HERE",
+              "constitutional:HERE",
+              "monitor-FOUR-projected-HERE",
+              "field-side",
+              "THE PUBLIC SITUATION MACHINE",
+              "THIS ONE MACHINE FOR EVERY ONE",
+              "THIS ONE MACHINE FOUR EVERY ONE"
+            ],
+            "peak": 4.965068306494546e-16,
+            "center_peak": 1.5543122344752192e-15,
+            "returnToEnteringChart": true,
+            "trial": {
+              "direction": [
+                -0.3771292973461331,
+                0.9175895312557985,
+                -0.1257097657820444
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  6.2466,
+                  2.4,
+                  -1.9177999999999997
+                ],
+                "inside": false,
+                "uv": [
+                  1.31165,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "native_here": {
+              "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+              "forward": {
+                "reverse": [
+                  0,
+                  0,
+                  2
+                ],
+                "extent": 2,
+                "endpoints": [
+                  [
+                    3,
+                    2.4,
+                    -1
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ]
+                ],
+                "reciprocal": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -1
+                  ]
+                ],
+                "vector": [
+                  0,
+                  0,
+                  -2
+                ]
+              },
+              "extent": [
+                4,
+                4
+              ],
+              "center": [
+                3,
+                2.4,
+                -3
+              ],
+              "corners": [
+                [
+                  1,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -1
+                ],
+                [
+                  5,
+                  2.4,
+                  -5
+                ],
+                [
+                  1,
+                  2.4,
+                  -5
+                ]
+              ],
+              "angle": 90,
+              "incidence": 0,
+              "center_uv": [
+                0.5,
+                0.5
+              ],
+              "inverse_local": [
+                0,
+                -2
+              ],
+              "ordered_basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "seam_uv": [
+                0.5,
+                0
+              ],
+              "signed_local": [
+                0,
+                2
+              ]
+            },
+            "locking": {
+              "line": [
+                [
+                  18,
+                  0,
+                  0
+                ],
+                [
+                  15,
+                  3,
+                  0
+                ]
+              ],
+              "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+              "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+              "direction": [
+                -3,
+                3,
+                0
+              ],
+              "operative": null,
+              "angle": 135,
+              "reciprocal_line": [
+                [
+                  15,
+                  3,
+                  0
+                ],
+                [
+                  18,
+                  0,
+                  0
+                ]
+              ],
+              "return_angle": -45,
+              "return_direction": [
+                3,
+                -3,
+                0
+              ]
+            }
+          },
+          {
+            "chart": "B",
+            "stages": [
+              "grounded-HERE",
+              "constitutional:HERE",
+              "monitor-FOUR-projected-HERE",
+              "field-side",
+              "THE PUBLIC SITUATION MACHINE",
+              "THIS ONE MACHINE FOR EVERY ONE",
+              "THIS ONE MACHINE FOUR EVERY ONE"
+            ],
+            "peak": 9.930136612989092e-16,
+            "center_peak": 1.9860273225978185e-15,
+            "returnToEnteringChart": true,
+            "trial": {
+              "direction": [
+                -0.3771292973461331,
+                -0.1257097657820445,
+                -0.9175895312557985
+              ],
+              "hit": {
+                "signed": 0.9175895312557985,
+                "parameter": -0.6538871462263193,
+                "point": [
+                  9.2466,
+                  3.1022,
+                  -2
+                ],
+                "inside": false,
+                "uv": [
+                  1.3116500000000002,
+                  0.22944999999999993
+                ]
+              },
+              "separation_from_here": 3.1401903862931206
+            },
+            "native_here": {
+              "source": "ProjectioningManifold.inherited_plane/1 \u00b7 unshifted HERE",
+              "forward": {
+                "reverse": [
+                  0,
+                  2,
+                  0
+                ],
+                "extent": 2,
+                "endpoints": [
+                  [
+                    6,
+                    4.02,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ]
+                ],
+                "reciprocal": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    4.02,
+                    -2
+                  ]
+                ],
+                "vector": [
+                  0,
+                  -2,
+                  0
+                ]
+              },
+              "extent": [
+                4,
+                4
+              ],
+              "center": [
+                6,
+                2.0199999999999996,
+                -2
+              ],
+              "corners": [
+                [
+                  4,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  4.02,
+                  -2
+                ],
+                [
+                  8,
+                  0.019999999999999574,
+                  -2
+                ],
+                [
+                  4,
+                  0.019999999999999574,
+                  -2
+                ]
+              ],
+              "angle": 90,
+              "incidence": 0,
+              "center_uv": [
+                0.5,
+                0.5
+              ],
+              "inverse_local": [
+                0,
+                -2
+              ],
+              "ordered_basis": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  -1
+                ]
+              ],
+              "seam_uv": [
+                0.5,
+                0
+              ],
+              "signed_local": [
+                0,
+                2
+              ]
+            },
+            "locking": {
+              "line": [
+                [
+                  21,
+                  5.02,
+                  0.3999999999999999
+                ],
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ]
+              ],
+              "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+              "source": "Steeling.model/1 \u00b7 N18 \u2192 U13",
+              "direction": [
+                -3,
+                0,
+                -3
+              ],
+              "operative": null,
+              "angle": 135,
+              "reciprocal_line": [
+                [
+                  18,
+                  5.02,
+                  -2.6
+                ],
+                [
+                  21,
+                  5.02,
+                  0.3999999999999999
+                ]
+              ],
+              "return_angle": -45.00000000000001,
+              "return_direction": [
+                3,
+                0,
+                3.0000000000000004
+              ]
+            }
+          }
+        ],
+        "standing_return": true,
+        "standing_reload": true,
+        "exact_view_return": true,
+        "exact_view_reload": true,
+        "views": {
+          "entering": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "returned": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "reloaded": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          }
+        },
+        "turn": 0,
+        "preparation": null,
+        "receipt": null,
+        "material": null,
+        "lock": null,
+        "events": [
+          "at-rest-architecture"
+        ],
+        "page_errors": []
+      }
+    ],
+    "focused_native": {
+      "passed": 11,
+      "failed": 0
+    }
+  }
+}
