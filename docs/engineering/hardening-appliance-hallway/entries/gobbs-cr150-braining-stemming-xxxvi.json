@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-150 · Projectioning of the Braining Stemming",
+  "authority": {
+    "commit": "fb32d3c361b88c89142a8bc039185fd6f08c85c1",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-braining-stemming-sixteen-resolutionings-for-four-2026-12-21.md",
+    "section": "Gobbs — native Constructioning",
+    "sha256": "a0e26e49fd20327e6a08159d5a1e2844d88b8c912a8267f0ccc723d92eb1777a"
+  },
+  "antecedent": "6ea3d7da62c063e20c8241a5e9587b3abd6266c7",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding, chart inverse, exact Return and executive guards through CR-150.",
+      "plan": "carry"
+    }
+  ]
+}
