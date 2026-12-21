@@ -743,5 +743,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-157 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr157-sounding.md) · [Source and connected replay](earline-head-cr157-evidence.json)
 
 - CR-158 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr158-receiving.md)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-158 reciprocal center and Bunting](earline-tail-cr158/README.md) · entering 08831383, distinct signed reference centers, B-first finite and sign controls, held Lower ZERO through view pivot, exact settled Return and 25-path Bunting renderer replay. Actual center-to-Bunting source wire remains open on the entering build.
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-158 carried CR-157 exact TupleShip re-anchor](earline-tail-cr158/exact-carried.md) · sealed a59491c6 under eeca8d10, both ordinary owner/chart courses and 43 focused tests, exact opposite Ribbon order, separate station/Door previews, 225 fixed Cage/Bunting source points and exact settled Return. Central native source connection and mounted interfaces remain held.
 
 - CR-158 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr158-sounding.md) · [Signed source, Bunting and replay](earline-head-cr158-evidence.json)
