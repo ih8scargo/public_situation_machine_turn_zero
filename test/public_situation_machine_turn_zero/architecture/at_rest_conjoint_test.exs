@@ -264,6 +264,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a.body.same_apparatus_comparison.installed_pose == nil
     assert a.prepared.budget.stringing.paid_out == nil
     assert a.prepared.budget.chaining.used == nil
+
+    assert CardRelationings.point(a.prepared.section.finite["contact"]["point"], "B") ==
+             b.prepared.section.finite["contact"]["point"]
+
     refute a.advances_on_regard or b.advances_on_regard
   end
 
