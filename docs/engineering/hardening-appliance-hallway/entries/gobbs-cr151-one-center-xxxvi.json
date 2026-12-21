@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-151 · ONE CENTER THROUGHBY FOUR faces",
+  "authority": {
+    "commit": "355b03d0d45e0430adc65f7db9e0a185cee750bc",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-one-center-four-faces-sixteen-resolutionings-cr151-2026-12-21.md",
+    "section": "Gobbs — Constructioning and Bobbining",
+    "sha256": "56527c3bf1ceda5329c4ffa53d22569c469473a342489bb46cc61eebbf320de5"
+  },
+  "antecedent": "5b647c93140f9be8135b22b22a9f4a934e6ca946",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Carry source-bound Regarding and executive guards. Compare historical CENTER and filed placed boundary in both charts with exact inverse and explicit held mounting.",
+      "plan": "carry"
+    }
+  ]
+}
