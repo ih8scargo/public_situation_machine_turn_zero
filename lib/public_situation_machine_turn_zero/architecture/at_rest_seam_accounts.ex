@@ -31,6 +31,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
         reconciliation: nil,
         originating_appointments: author.appointments,
         authored_what_for: nil,
+        nil_reasons: %{
+          acceptance:
+            "Finite entry, actual PINNING support and the accepted signed interval are required before accounting a transfer.",
+          authored_what_for:
+            "A source-bound Human appointment is required in this receiving occurrence.",
+          bobbining:
+            "Historical BOBBINING requires a signed association to this originating Line and receiving TERM.",
+          human_importance: "Human election supplies importance and tone when furnished."
+        },
         condition: author.condition,
         accounting: %{
           authored_range: author.extent,

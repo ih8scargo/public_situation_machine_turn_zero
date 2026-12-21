@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFiniteRegistration,
     AtRestFitment,
     AtRestGlass,
     AtRestHarbor,
@@ -177,6 +178,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              head: string["head"],
              tail: string["tail"],
              reservation: Map.take(road, ~w(registration interval developed)),
+             road_extent: AtRestFiniteRegistration.road_extent(road),
              budget:
                OperativeStringing.budget(custody, road, if(token, do: :held, else: :prepared)),
              optical: plan["opticalPurchase"],
@@ -224,7 +226,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             groundward: receipt["groundwardCoursing"],
             archway: TerminalBearinging.archway(receipt, transport),
             glass_comparison: TwoZeroLocalities.filed_glass(receipt["priorEyeToTail"]),
-            reservation: Map.take(receipt["road"] || %{}, ~w(registration interval developed))
+            reservation: Map.take(receipt["road"] || %{}, ~w(registration interval developed)),
+            road_extent:
+              AtRestFiniteRegistration.road_extent(FurnishingSurface.acquired_road(turn))
           }
         ),
       isolated: synthetic?()
@@ -280,6 +284,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          bearing: plan["bearing"],
          bearing_source: plan["bearingSource"],
          road: Map.take(road, ~w(source registration developed chord interval receivingAddress)),
+         road_extent: AtRestFiniteRegistration.road_extent(road),
          opening_degrees: opening.degrees,
          opening_source: "Computatorium.ordinary_road_measures/1 · registered originating frame",
          half_source: references.re_step.source,
@@ -788,6 +793,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          true <- ground in rail,
          %{"center" => receiver} <- road["receivingFrame"] do
       %{
+        holding: holding,
         frame: frame["identity"],
         rooming: frame["room"]["id"],
         opening_slice: frame["room"]["thresholdSource"],
@@ -868,6 +874,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       revision: receipt["revision"],
       road: get_in(receipt, ["road", "registration"]),
       interval: get_in(receipt, ["fashioningInterval", "interval"]),
+      road_extent: AtRestFiniteRegistration.road_extent(FurnishingSurface.acquired_road(turn)),
       head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"]),
       stringing_custody: receipt["stringingCustody"],
       seventh_material: filed_seventh(turn),

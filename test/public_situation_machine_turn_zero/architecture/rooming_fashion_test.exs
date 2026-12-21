@@ -175,6 +175,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert_in_delta monitor_parameter, 0.099094544, 1.0e-9
     assert [%{finite: false}, %{finite: false}] = staging_crossings.crossings
 
+    here_a = native_circuit.here_to_guide
+    here_b = reciprocal_circuit.here_to_guide
+    assert_vectors(here_a.from_guide, [0, 0, -0.035])
+    assert_vectors(here_b.from_guide, [0, -0.035, 0])
+    assert_vectors(here_b.return, [0, 0.035, 0])
+    assert_in_delta here_a.from_seam_extent, 1.300471068, 1.0e-9
+    assert_in_delta here_a.reference_extent, 1.30, 1.0e-12
+    assert is_nil(here_a.support)
+
     for {native, reciprocal} <- Enum.zip(native_circuit.places, reciprocal_circuit.places) do
       assert reciprocal.point == CardRelationings.point(native.point, "B")
       [x, y, z] = native.offset
@@ -191,6 +200,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert reading.budget.phase == :prepared
     assert reading.budget.stringing.paid_out == nil
     assert reading.budget.chaining.used == nil
+    assert reading.budget.holds.wall_pin =~ "last toe and Road"
+
+    extent = reading.road_extent
+    assert extent.interval == reading.road["interval"]
+    assert extent.returning == Enum.reverse(extent.interval)
+    assert_in_delta extent.reserved + extent.remaining, extent.developed, 1.0e-12
+    assert_in_delta extent.fraction, 0.125, 1.0e-12
+    assert_in_delta extent.source_fraction, extent.fraction, 1.0e-12
 
     regarding = reading.reciprocal_regarding
 
@@ -239,6 +256,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
              Enum.map([yt_from, yt_toward], &CardRelationings.point(&1, "B"))
 
     assert is_nil(forward.material_yt.mounted)
+
+    joint_a = forward.attachment.comparison
+    joint_b = reciprocal.attachment.comparison
+    assert_vectors(joint_a["archivedExit"], [3.18, 1.19, -3.02])
+    assert_vectors(joint_b["archivedExit"], CardRelationings.point(joint_a["archivedExit"], "B"))
+    assert_vectors(joint_a["direction"], [0, 1, 0])
+    assert_vectors(joint_b["direction"], [0, 0, -1])
+    assert joint_b["planeSeparation"] == joint_a["planeSeparation"]
+    refute joint_a["standing"] == "finite-comparison"
+    assert is_nil(joint_a["support"])
+    assert is_nil(forward.attachment.matched)
+    assert forward.attachment.transport_residual < 1.0e-12
+
+    locative = regarding.terminal_succession
+    assert locative.standing == "registered locative comparison"
+    assert locative.rooming["thresholdSource"] == settings.opening_slice
+    assert locative.address == address
+    assert locative.receiver == settings.receiver
+    assert is_nil(locative.material_receipt)
+    a = locative.charts["A"]
+    b = locative.charts["B"]
+    assert a.toward == yt_from
+    assert a.return == [a.toward, a.from]
+    assert b.return == Enum.map(a.return, &CardRelationings.point(&1, "B"))
+    assert_vectors(b.threshold_in_terminal, a.threshold_in_terminal)
+    assert_vectors(a.terminal_axis, [0, 1, 0])
+    assert_vectors(b.terminal_axis, [0, 0, -1])
+    assert a.inverse_residual < 1.0e-12
+    assert b.inverse_residual < 1.0e-12
+
+    road = FurnishingSurface.road_registration(FurnishingSurface.ordinary_proposal(cards))
+    wrong_road = Map.put(road, "receivingAddress", [settings.receiver, [0, 0]])
+
+    assert %{standing: "receiver mismatch"} =
+             InauguralComingAboard.terminal_succession(cards, "personal", wrong_road, [
+               yt_from,
+               yt_toward
+             ])
+
+    assert %{standing: "unregistered"} =
+             InauguralComingAboard.terminal_succession(cards, "different", road, [
+               yt_from,
+               yt_toward
+             ])
 
     for office <- [:eye, :light] do
       assert reciprocal.optical[office].path ==

@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     ConstitutionalAlignment,
     EmbodiedRegarding,
     FurnishingSurface,
+    InauguralComingAboard,
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -167,6 +168,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
         %{face: label, crossings: seam_trace(longhouse_path, reliable[key]["corners"])}
       end
 
+    [%{crossings: here_crossings} | _] = longhouse_traces
+    here_contact = Enum.filter(here_crossings, & &1.finite)
+    guide = reliable["guide"]["origin"]
+
     %{
       frame: occurrence.frame,
       opening_slice: occurrence.opening_slice,
@@ -185,17 +190,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       },
       charts:
         Map.new(["A", "B"], fn chart ->
+          signed =
+            circuit_chart(chart, ground, places, paths, approaches, %{
+              road: road_trace,
+              workshop: workshop_trace,
+              longhouse: longhouse_traces
+            })
+
           {chart,
-           circuit_chart(chart, ground, places, paths, approaches, %{
-             road: road_trace,
-             workshop: workshop_trace,
-             longhouse: longhouse_traces
-           })}
+           Map.put(
+             signed,
+             :here_to_guide,
+             here_to_guide(here_contact, frame.seam_center, guide, chart)
+           )}
         end),
       seam_source: "ProjectioningManifold.reliable/0 · finite Monitor face",
       material_transfer: nil
     }
   end
+
+  defp here_to_guide([%{point: here} = hit], seam, guide, chart) do
+    point = &CardRelationings.point(&1, chart)
+    vector = &ClaspedSections.vector(&1, chart)
+
+    %{
+      here: point.(here),
+      guide: point.(guide),
+      from_guide: vector.(sub(here, guide)),
+      return: vector.(sub(guide, here)),
+      from_seam: vector.(sub(here, seam)),
+      from_seam_extent: norm(sub(here, seam)),
+      reference_extent: norm(sub(guide, seam)),
+      station: hit.station,
+      support: nil
+    }
+  end
+
+  defp here_to_guide(_, _, _, _), do: nil
 
   defp circuit_chart(chart, ground, places, paths, approaches, traces) do
     origin = CardRelationings.point(ground, chart)
@@ -280,7 +311,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     wall = TransverseCircuit.longhouse_wall()
     filed_circuit = TransverseCircuit.ordinary("A", "forward").legs
     rays = receiving_rays(plan, road, wall.face["corners"])
-    material_yt = receiving_yt(cards, plan, road)
+    collar = receiving_collar(cards, plan, road)
+    material_yt = collar && collar["ytTowardYt"]
+
+    locative =
+      InauguralComingAboard.terminal_succession(cards, occurrence.holding, road, material_yt)
+
     seam = CardThreshold.source()["seam"]
     eighth = Enum.flat_map(seam["halfSections"], & &1["path"]) |> Enum.dedup()
     fifth_and_receiver = [fifth, road["receivingFrame"]["center"]]
@@ -297,6 +333,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       term: plan["draftDigest"],
       turn: plan["from"],
       material_contact: nil,
+      terminal_succession: locative,
       charts:
         Map.new(["A", "B"], fn chart ->
           point = &CardRelationings.point(&1, chart)
@@ -352,6 +389,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
                physical_traversal: nil
              },
              optical: optical,
+             attachment:
+               if(collar,
+                 do: %{
+                   comparison: CollarRegistration.ordered_comparison(collar, chart),
+                   matched: collar["valve"]["matchedAttachment"],
+                   cloth_source: collar["cupToCollar"]["sailclothSource"],
+                   transport_residual: collar["cupToCollar"]["inverseResidual"]
+                 }
+               ),
              material_yt:
                if(material_yt,
                  do: %{
@@ -393,17 +439,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
 
   defp signed_contact(_, _), do: nil
 
-  defp receiving_yt(cards, plan, road) do
+  defp receiving_collar(cards, plan, road) do
     alignment = ConstitutionalAlignment.read(cards, "A")
     key = plan["pocket"]
     address = plan["address"]
 
     with %{
            "pocket" => %{"source" => ^key, "sourceAddress" => ^address},
-           "ytTowardYt" => [terminal, _] = line
-         } <- CollarRegistration.prospective(plan, alignment, "A"),
+           "ytTowardYt" => [terminal, _]
+         } = collar <- CollarRegistration.prospective(plan, alignment, "A"),
          true <- norm(sub(terminal, road["receivingFrame"]["center"])) < @seam_tolerance do
-      line
+      collar
     else
       _ -> nil
     end

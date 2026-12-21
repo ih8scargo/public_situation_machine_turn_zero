@@ -254,6 +254,58 @@ defmodule PublicSituationMachineTurnZero.Architecture.CollarRegistration do
     }
   end
 
+  @doc "Compare the archived directed Valve exit against the elected finite Collar in either chart."
+  def ordered_comparison(%{"cupToCollar" => %{"transported" => [a, b, _, d] = section}}, face) do
+    fitting = ClaspedSections.valve()
+    [lead, valve, upstanding] = fitting.route.addresses
+    [_, exit] = fitting.route.closure_rail
+    direction = unit(sub(fitting.route.toward, exit))
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    hit = ProjectioningManifold.incidence(section, exit, direction)
+    separation = dot(sub(exit, a), normal)
+    point = &CardRelationings.point(&1, face)
+
+    {standing, why} =
+      case hit do
+        nil when abs(separation) < @tolerance ->
+          {"coplanar", "The archived exit lies in the face plane without a directed entry."}
+
+        nil ->
+          {"parallel-miss", "The archived exit is parallel to the transported Collar face."}
+
+        %{parameter: parameter} when parameter <= @tolerance ->
+          {"not-downstream", "The Collar plane intersection is at or behind the Valve exit."}
+
+        %{inside: false} ->
+          {"finite-miss", "The downstream intersection lies outside the open Collar face."}
+
+        %{inside: true} ->
+          {"finite-comparison", "The ray enters the face. Matched stock and support remain held."}
+      end
+
+    %{
+      "source" => "operating-witness.json#/route/ribbon",
+      "addresses" => [lead, valve, upstanding],
+      "archivedExit" => point.(exit),
+      "direction" => ClaspedSections.vector(direction, face),
+      "valveSection" => Enum.map(fitting.flap.outline, point),
+      "collarSection" => Enum.map(section, point),
+      "planeSeparation" => separation,
+      "signedIncidence" => dot(direction, normal),
+      "parameter" => hit && hit.parameter,
+      "localAddress" => hit && hit.uv,
+      "intersection" => hit && point.(hit.point),
+      "standing" => standing,
+      "why" => why,
+      "loadedSection" => nil,
+      "support" => nil,
+      "supportWhy" =>
+        "This occurrence needs a signed loaded section and actual support at the ordered joint."
+    }
+  end
+
+  def ordered_comparison(_, _), do: nil
+
   defp residual(source, recovered),
     do: Enum.max(Enum.zip_with(source, recovered, &norm(sub(&1, &2))))
 

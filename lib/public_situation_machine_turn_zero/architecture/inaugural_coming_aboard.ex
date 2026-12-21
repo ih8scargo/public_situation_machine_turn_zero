@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     ClaspedPassage,
     Computatorium,
     EmbodiedRegarding,
@@ -16,9 +17,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     TheatreStanding
   }
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, unit: 1]
+
   @prepared "ROOMING/01"
   @working_room "rooming:pretend/01"
   @footing_extent 2
+  @reference_tolerance 1.0e-9
 
   def prepared, do: @prepared
 
@@ -305,6 +309,147 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   end
 
   def confirm_successor(_, _), do: {:error, "No succeeding Pocketing has been locked."}
+
+  @doc "Read the recorded FROM WITHIN movement through the elected terminal YT and surveyed ROOMING."
+  def terminal_succession(cards, holding, road, line) do
+    case registered_successor(cards, holding) do
+      {:ok, successor, occasion} ->
+        compare_terminal(successor, occasion, road, line)
+
+      :unregistered ->
+        %{
+          standing: "unregistered",
+          why: "An exact same-Holding predecessor and successor locative event are required.",
+          material_receipt: nil
+        }
+    end
+  end
+
+  defp registered_successor(cards, holding) do
+    with %{
+           "phase" => "confirmed",
+           "holding" => ^holding,
+           "evidence" => first,
+           "successor" =>
+             %{
+               "holding" => ^holding,
+               "door" => door,
+               "predecessor" => %{
+                 "occasion" => before,
+                 "reference" => reference,
+                 "pocket" => old,
+                 "commitment" => authored
+               },
+               "placement" => "from-within"
+             } = successor
+         } <- cards["inaugural_coming_aboard"],
+         %{"door" => ^door, "pocket" => ^old} <- first,
+         true <- commitment(first) == authored,
+         %{} <-
+           Enum.find(
+             cards["events"],
+             &match?(
+               %{
+                 "operation" => "inaugural_confirm",
+                 "occasion" => ^before,
+                 "reference" => ^reference,
+                 "reading" => ^first
+               },
+               &1
+             )
+           ),
+         %{"occasion" => after_occasion} <-
+           Enum.find(
+             cards["events"],
+             &match?(
+               %{"operation" => "inaugural_successor", "reading" => ^successor},
+               &1
+             )
+           ),
+         true <- after_occasion > before do
+      {:ok, successor, after_occasion}
+    else
+      _ -> :unregistered
+    end
+  end
+
+  defp compare_terminal(successor, occasion, road, line) do
+    %{"source" => receiver, "address" => address, "through" => through} = successor
+    room = ResponsiveApproach.rooming(successor["door"])
+
+    reading = %{
+      rooming: Map.take(room, ~w(id source thresholdSource floorSource tableSource)),
+      holding: successor["holding"],
+      predecessor: successor["predecessor"],
+      receiver: receiver,
+      address: address,
+      occasion: occasion,
+      locative_revision: successor["authoredRevision"],
+      material_receipt: nil
+    }
+
+    with [^receiver, ^address] <- road["receivingAddress"],
+         [terminal, toward] <- line,
+         %{"basis" => terminal_basis} <- road["receivingFrame"],
+         %{"threshold" => threshold, "bearing" => bearing} <- room,
+         %{"from" => from, "toward" => to, "receiverBasisA" => basis} <- through,
+         true <- norm(sub(terminal, to)) < @reference_tolerance do
+      direction = unit(sub(toward, terminal))
+
+      charts =
+        Map.new(["A", "B"], fn chart ->
+          point = &CardRelationings.point(&1, chart)
+          vector = &ClaspedSections.vector(&1, chart)
+          [a, b] = Enum.map([from, to], point)
+          signed_basis = Enum.map(basis, vector)
+          signed_terminal = point.(terminal)
+          signed_threshold = point.(threshold)
+          signed_terminal_basis = Enum.map(terminal_basis, vector)
+
+          threshold_in_terminal =
+            CardThreshold.chart(signed_threshold, signed_terminal, signed_terminal_basis)
+
+          local = CardThreshold.chart(b, a, signed_basis)
+          recovered = CardThreshold.resolve(local, a, signed_basis)
+
+          recovered_threshold =
+            CardThreshold.resolve(threshold_in_terminal, signed_terminal, signed_terminal_basis)
+
+          {chart,
+           %{
+             from: a,
+             toward: b,
+             offset: sub(b, a),
+             return: [b, a],
+             return_offset: sub(a, b),
+             receiver_basis: signed_basis,
+             terminal_axis: vector.(direction),
+             terminal_basis: signed_terminal_basis,
+             surveyed_threshold: signed_threshold,
+             surveyed_bearing: vector.(bearing),
+             threshold_in_terminal: threshold_in_terminal,
+             from_in_terminal: CardThreshold.chart(a, signed_terminal, signed_terminal_basis),
+             receiver_offset: local,
+             inverse_residual:
+               max(norm(sub(recovered, b)), norm(sub(recovered_threshold, signed_threshold)))
+           }}
+        end)
+
+      Map.merge(reading, %{
+        standing: "registered locative comparison",
+        charts: charts,
+        why:
+          "The signed receiver is common to the terminal YT and the locative event. A supported attachment and material receipt require separate proof."
+      })
+    else
+      _ ->
+        Map.merge(reading, %{
+          standing: "receiver mismatch",
+          why:
+            "The recorded FROM WITHIN event and elected terminal YT must share the exact receiver, address and point."
+        })
+    end
+  end
 
   defp successor_approach(cards) do
     first = get_in(cards, ["inaugural_coming_aboard", "evidence"])

@@ -60,6 +60,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiniteRegistration d
 
   defp prepared_tunneling(_, _), do: nil
 
+  @doc "Read the developed length reserved by the signed Road interval and its normalized fraction."
+  def road_extent(
+        %{
+          "registration" => registration,
+          "developed" => developed,
+          "interval" => [a, b] = interval
+        } = road
+      )
+      when is_binary(registration) and is_number(developed) and developed > 0 and
+             is_number(a) and is_number(b) and 0 <= a and a <= b and b <= developed do
+    reserved = b - a
+
+    %{
+      registration: registration,
+      interval: interval,
+      returning: [b, a],
+      developed: developed,
+      reserved: reserved,
+      remaining: developed - reserved,
+      fraction: reserved / developed,
+      source_fraction: road["fraction"]
+    }
+  end
+
+  def road_extent(_), do: nil
+
   def ledger(cards, opening, [first, second] = order) when first != second do
     references = %{"one" => opening.here, "two" => opening.two}
 
@@ -68,14 +94,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiniteRegistration d
          proposal = FurnishingSurface.ordinary_proposal(cards),
          %{"registration" => registration} = road <-
            FurnishingSurface.road_registration(proposal),
+         %{} = extent <- road_extent(road),
          true <- opening.road.registration == registration do
       head_tail = HeadTailRegistration.read(proposal, road, nil)
       draft = FurnishingSurface.read(cards)["draftSource"]
       accounts = OperativeStringing.read(proposal, road, head_tail, draft)
       counterpart = if opening.chart == "A", do: "B", else: "A"
       direction = if first == "one", do: "forward", else: "reverse"
-      [a, b] = road["interval"]
-      interval = if direction == "forward", do: [a, b], else: [b, a]
+      interval = if direction == "forward", do: extent.interval, else: extent.returning
       condition = TheatreMotor.stationary_rule(cards)
 
       %{
@@ -105,9 +131,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiniteRegistration d
         chaining: %{
           source: accounts["chaining"]["source"],
           registration: registration,
-          developed_available: road["developed"],
-          developed_reserved: b - a,
-          developed_remaining: road["developed"] - (b - a),
+          developed_available: extent.developed,
+          developed_reserved: extent.reserved,
+          developed_remaining: extent.remaining,
+          fraction: extent.fraction,
           unit: "u"
         },
         direction: direction,

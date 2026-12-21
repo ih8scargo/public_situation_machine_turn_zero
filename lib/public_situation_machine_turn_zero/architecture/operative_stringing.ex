@@ -113,6 +113,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeStringing do
       head: get_in(custody, ["humanDatum", "head"]),
       tail: get_in(custody, ["humanDatum", "tail"]),
       receipt: if(phase == :filed, do: custody["result"]),
+      holds: %{
+        stringing:
+          "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+        chaining:
+          "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+        wall_pin:
+          "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation.",
+        ordinary_correspondence: custody["v15"]["disposition"]
+      },
       stringing: %{
         appointment: Map.take(stringing, ~w(appointment extent occasion scope)),
         road: Map.take(road, ~w(registration interval developed chord)),

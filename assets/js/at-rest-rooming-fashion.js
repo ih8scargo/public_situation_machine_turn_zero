@@ -15,18 +15,27 @@ const geometryKey = context => JSON.stringify([
 
 function budgetRows(budget) {
   if (!budget) return []
-  const {stringing, chaining, receipt} = budget
+  const {stringing, chaining, receipt, holds} = budget
   const phase = receipt ? `Filed TURN ${receipt.turn}` : "UN-CLASPING · preparation"
   const quantity = value => Number.isFinite(value) ? `${extent(value)} EX-TENTS` : "held"
   return [
     [`${phase} · Stringing`, `Appointment ${quantity(stringing.appointment.extent)} per ${stringing.appointment.occasion}. ` +
       `Opening supply ${quantity(stringing.opening_supply)} · issued ${quantity(stringing.issued)} · paid out ${quantity(stringing.paid_out)} · ` +
-      `released ${quantity(stringing.released)} · secured ${quantity(stringing.secured)} · returned ${quantity(stringing.returned)} · ` +
-      `remaining ${quantity(stringing.remaining_supply)}.`],
+      `released ${quantity(stringing.released)} · secured ${quantity(stringing.secured)} · gathered ${quantity(stringing.gathered)} · ` +
+      `returned ${quantity(stringing.returned)} · remaining ${quantity(stringing.remaining_supply)}. ${holds.stringing}`],
     [`${phase} · Chaining`, `${chaining.source} · ${chaining.reservation.disposition} · ` +
       `allocation ${quantity(chaining.available_allocation)} · used ${quantity(chaining.used)} · ` +
-      `secured ${quantity(chaining.secured)} · returned ${quantity(chaining.returned)} · remaining ${quantity(chaining.remaining_allowance)}.`]
+      `secured ${quantity(chaining.secured)} · returned ${quantity(chaining.returned)} · remaining ${quantity(chaining.remaining_allowance)}. ${holds.chaining}`],
+    [`${phase} · Source correspondence`, `${holds.wall_pin} v15 · ${holds.ordinary_correspondence}.`]
   ]
+}
+
+function roadExtentRows(label, road) {
+  if (!road) return []
+  const length = number => `${extent(number)} EX-TENTS`
+  return [[label, `${road.interval.map(extent).join(" → ")} developed EX-TENTS · reserved ${length(road.reserved)} · ` +
+    `remaining ${length(road.remaining)} of ${length(road.developed)} · normalized fraction ${extent(road.fraction)} · ` +
+    `Return ${road.returning.map(extent).join(" → ")} developed EX-TENTS · ${road.registration}.`]]
 }
 
 function reciprocalRows(read, chart) {
@@ -60,6 +69,25 @@ function reciprocalRows(read, chart) {
   if (read.charts[chart].material_yt) {
     const yt = read.charts[chart].material_yt
     rows.push(["YT TOWARD YT · elected material reference", `${pair(yt.outbound)} · Return ${pair(yt.returning)} · ${yt.source}. Mounted support held.`])
+  }
+  const attachment = read.charts[chart].attachment
+  if (attachment?.comparison) {
+    const joint = attachment.comparison
+    rows.push(["Directed Valve exit → Collar entry", `${joint.archivedExit && point(joint.archivedExit)} · ` +
+      `direction ${point(joint.direction)} · incidence ${extent(joint.signedIncidence)} · plane offset ${extent(joint.planeSeparation)} · ` +
+      `intersection ${point(joint.intersection)} · ${joint.why} ${joint.supportWhy} ${joint.source}${joint.addresses[1]}.`],
+      ["Transported Collar and Sail Cloth", `${pair(joint.collarSection)} · ${attachment.cloth_source} · ` +
+        `inverse residual ${extent(attachment.transport_residual)}. Matched attachment held.`])
+  }
+  const locative = read.terminal_succession
+  const signed = locative?.charts?.[chart]
+  if (locative) {
+    rows.push(["Terminal YT → ROOMING → FROM WITHIN", signed ?
+      `${locative.rooming.id} · ${locative.predecessor.pocket} → ${locative.receiver} ${point(locative.address)} · ` +
+      `occasions ${locative.predecessor.occasion} → ${locative.occasion} · surveyed threshold ${point(signed.surveyed_threshold)} · ` +
+      `threshold in terminal frame ${point(signed.threshold_in_terminal)} · axis ${point(signed.terminal_axis)} · ` +
+      `offset ${point(signed.offset)} · Return ${pair(signed.return)} ${point(signed.return_offset)} · ` +
+      `inverse residual ${extent(signed.inverse_residual)}. ${locative.why}` : locative.why])
   }
   return rows
 }
@@ -383,7 +411,8 @@ export class AtRestRoomingFashion {
       : "No acquired receipt. Fashioned extent awaits the signed material TURN."
     if (reading.prepared_refusal) {
       this.measureStatus.textContent = `Material TURN ${reading.turn} · ${reading.prepared_refusal}`
-      this.renderMeasureRows([["Actual material and fashioned extent", material], ...budgetRows(ongoing?.budget), ...this.filedSeventhRows(ongoing)])
+      this.renderMeasureRows([["Actual material and fashioned extent", material], ...roadExtentRows("Filed Road interval", ongoing?.road_extent),
+        ...budgetRows(ongoing?.budget), ...this.filedSeventhRows(ongoing)])
       return
     }
     const chart = this.measureChart.value
@@ -418,7 +447,8 @@ export class AtRestRoomingFashion {
         `. Station 24 stock margin ${extent(landing.boundary.nativeStation24.margin)}. ` +
         (landing.above.projectedContinuationAvailable ? "Projected continuation above closure is available. " : "Projected continuation is held. ") +
         "Occupied passage at Station 24 is refused."],
-      ["Reserved Road interval", `${interval(reading.road.interval)} source extents · native Footing fraction ${reading.reservation_fraction} · ${reading.road.registration}`],
+      ...roadExtentRows("Reserved Road interval", reading.road_extent),
+      ...roadExtentRows("Filed Road interval", ongoing?.road_extent),
       ["Registered quarter opening", `${reading.opening_degrees}° · origin ${point(opening.origin)} · axis ${point(opening.axis)} · direction ${point(opening.from)} → ${point(opening.toward)} · ${reading.opening_source}`],
       ["Detached HALF comparison", `HALF FOR HERE ${vector(halfFrom, halfJoint)} · HALF FOR HERE FROM OVER ACROSS FROM HERE ${vector(halfJoint, halfToward)} · common point ${point(halfJoint)} · ${reading.half_source}`],
       ["Registered Groundward ZERO", `${point(places.zero)} · ${reading.zero_source} · signed chart inverse residual ${extent(reading.head.reciprocal_residual)}.`],
@@ -515,6 +545,10 @@ export class AtRestRoomingFashion {
         ...signed.longhouse_crossings.map(row => [`Archived Longhouse · ${row.face}`, crossings(row.crossings)]),
         ["Longhouse to ROUNDABOUT", `Signed level ${extent(circuit.longhouse.level.fromLonghouse)} · ` +
           `Return ${extent(circuit.longhouse.level.inverse)} · Actual occupied passage held.`])
+      const here = signed.here_to_guide
+      if (here) rows.push(["Finite HERE from reliable W", `${point(here.guide)} → ${point(here.here)} · ` +
+        `signed offset ${point(here.from_guide)} · Return ${point(here.return)} · K→H ${extent(here.from_seam_extent)} EX-TENTS · ` +
+        `K→W ${extent(here.reference_extent)} EX-TENTS. Mounted support held.`])
     }
     this.renderMeasureRows(rows)
     this.drawMeasure()
