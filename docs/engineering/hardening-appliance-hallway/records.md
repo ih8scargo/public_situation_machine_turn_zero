@@ -1011,3 +1011,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-135 Inaugural WEDGING and third Pocketing
 
 [Signed Return](bill-xxii-janusite-atlas/inaugural-wedging-cr135-xxvi.md) · Source-keyed third PRETEND receiver, finite succession refusal, posterior/sacral support and signed OAG curvature.
+
+## Bill Green XXVI · CR-136 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr136-xxvi.md) · ONE Flag OVER ACROSS.
