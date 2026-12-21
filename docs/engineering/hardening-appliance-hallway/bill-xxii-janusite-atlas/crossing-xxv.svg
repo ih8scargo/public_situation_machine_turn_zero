@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520">
+<rect width="940" height="520" fill="#faf7ee"/><g fill="#193449" font-family="DejaVu Sans">
+<text x="42" y="45" font-size="26">XXV    /    Seated B     •     Where can the filed shaft reach?</text>
+<text x="42" y="79" font-size="16">Projection on B X and Y    /    +X right, +Y up    /    shaft runs into depth at one projected point</text>
+<polyline points="431.348,444.448 348.045,438.903" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="435.039,426.247 351.140,424.246" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="436.896,408.328 352.356,414.213" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="436.884,390.238 352.450,404.028" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="435.445,371.648 351.247,389.018" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="431.348,444.448 435.039,426.247 436.896,408.328 436.884,390.238 435.445,371.648" stroke="#a34127" stroke-width="2" fill="none"/>
+<polyline points="348.045,438.903 351.140,424.246 352.356,414.213 352.450,404.028 351.247,389.018" stroke="#a34127" stroke-width="2" fill="none"/>
+<text x="441.44468466443584" y="371.64772738920806" font-size="18">O</text>
+<polyline points="359.959,400.210 484.006,383.562" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="357.366,385.240 480.312,363.212" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="354.445,374.648 474.307,341.657" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="350.597,364.653 466.252,320.780" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="343.922,351.310 457.138,302.209" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="359.959,400.210 357.366,385.240 354.445,374.648 350.597,364.653 343.922,351.310" stroke="#137273" stroke-width="2" fill="none"/>
+<polyline points="484.006,383.562 480.312,363.212 474.307,341.657 466.252,320.780 457.138,302.209" stroke="#137273" stroke-width="2" fill="none"/>
+<text x="349.9222525491227" y="351.3103397469885" font-size="18">N</text>
+<polyline points="379.703,344.435 492.029,273.144" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="371.277,330.444 480.033,253.620" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="362.884,319.284 464.297,232.694" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="353.753,309.017 446.681,213.113" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="341.733,298.287 429.608,197.594" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="379.703,344.435 371.277,330.444 362.884,319.284 353.753,309.017 341.733,298.287" stroke="#5b5190" stroke-width="2" fill="none"/>
+<polyline points="492.029,273.144 480.033,253.620 464.297,232.694 446.681,213.113 429.608,197.594" stroke="#5b5190" stroke-width="2" fill="none"/>
+<text x="347.7334556680573" y="298.2873743101602" font-size="18">M</text>
+<polyline points="150.500,190.300 341.733,190.300" stroke="#456578" stroke-width="2" fill="none"/>
+<circle cx="150.49999999999997" cy="190.30000000000007" r="6"/>
+<text x="98.49999999999997" y="171.30000000000007" font-size="16">Needle</text>
+<text x="210.49999999999997" y="178.30000000000007" font-size="16">X gap ≥ 1.416544</text>
+<text x="686" y="150" font-size="19">Plane parameters</text>
+<text x="687" y="194" font-size="16">1    O      -12.729450</text>
+<text x="687" y="227" font-size="16">2    N      -6.470899</text>
+<text x="687" y="260" font-size="16">3    M      -9.029443</text>
+<text x="687" y="293" font-size="16">4    O      -12.729450</text>
+<text x="686" y="356" font-size="16">Filed interval   [0, 1]</text>
+<text x="686" y="390" font-size="16">All four fall behind it.</text>
+<text x="42" y="495" font-size="16">CR-129    /    ONMO    •    both O selections address face 17    •    distinct authored identities</text>
+</g></svg>
