@@ -1231,3 +1231,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-149 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr149-xxvi.md) · ONE Flag OVER ACROSS. U13 already appointed. Registry, Projectioning Law, opening curvature and reciprocal arithmetic received. Exact mounting remains YELLOW.
+
+## Bill Green XXV · CR-149 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr149-xxv.md) · B-first U13 CENTER and exact Return.
