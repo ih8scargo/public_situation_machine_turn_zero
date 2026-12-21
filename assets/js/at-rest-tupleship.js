@@ -375,7 +375,8 @@ export class AtRestTupleship {
     if (where) {
       this.layer.add(stroke(signed(where.corners), 0x8ddfcc, {closed: true, dashed: true}))
       const basis = where.basis.map(coordinates).join(" then ")
-      lines.push(`Prepared WHERE ${where.source_address}, address ${where.address?.join(", ") ?? "unregistered"}. Center ${coordinates(where.center)}. Orientation ${basis}. Body-relative ordered corners ${where.corners.map(point => coordinates(local(point))).join(" through ")}.`)
+      const whereOffset = where.sacral_to_where.oag
+      lines.push(`Prepared WHERE ${where.source_address}, address ${where.address?.join(", ") ?? "unregistered"}. Center ${coordinates(where.center)}. From the sacral comparison, UP BY ${whereOffset.up_by.toFixed(6)} and OUT BY ${whereOffset.out_by.toFixed(6)}. Orientation ${basis}. Body-relative ordered corners ${where.corners.map(point => coordinates(local(point))).join(" through ")}.`)
     }
     if (retained) {
       const writing = retained.writing ? coordinates(retained.writing) : "unregistered"

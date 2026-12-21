@@ -116,7 +116,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
         holding: tuple.akimbo.holding,
         appointed_mounted_transform: nil
       },
-      where: where(proposal, chart),
+      where: where(proposal, body, chart),
       retained: retained(current, chart),
       ancestry: %{
         left_writing: sign.(FurnishingSurface.writing_reference()["from"]),
@@ -177,6 +177,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
 
   defp where(
          %{"plane" => %{"center" => center, "corners" => corners, "basis" => basis}} = plan,
+         body,
          chart
        ) do
     sign = &CardRelationings.point(&1, chart)
@@ -207,6 +208,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
       source_address: plan["pocket"],
       address: address,
       center: sign.(center),
+      sacral_to_where: directed(body.origin, sign.(center)),
       corners: Enum.map(corners, sign),
       basis:
         Enum.map(
@@ -218,7 +220,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
     }
   end
 
-  defp where(_, _), do: nil
+  defp where(_, _, _), do: nil
 
   defp retained(
          %{"index" => turn, "plane" => %{"corners" => corners}, "reciprocalSuccession" => receipt} =
