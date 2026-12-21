@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestCenterRegarding,
     AtRestConjoint,
+    AtRestCubicalRegarding,
     AtRestTableGauge,
     CardMotor,
     CardRelationings,
@@ -137,6 +138,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
       }
     }
     |> then(&Map.put(&1, :center, AtRestCenterRegarding.read(reading, basis, &1)))
+    |> then(&Map.put(&1, :cubical, AtRestCubicalRegarding.read(reading, &1)))
   end
 
   defp draft_state(%{"text" => text}, phase) do

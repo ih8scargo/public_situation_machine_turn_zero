@@ -244,6 +244,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "appointed .04 CUBICAL keeps the reciprocal cut, Collar and authorized Groundward separate" do
+    cards = CardMotor.initial()
+
+    groundward = %{
+      folder: %{"id" => "synthetic-root", "label" => "Synthetic Groundward"},
+      file: nil
+    }
+
+    a = read(cards, "A", false, groundward).tupleship.cubical
+    b = read(cards, "B", false, groundward).tupleship.cubical
+
+    assert a.cubical.edge == 0.04
+    assert_in_delta a.cubical.area, 0.0016, 1.0e-12
+    assert_in_delta a.cubical.volume, 0.000064, 1.0e-12
+    assert length(a.cubical.faces) == 6
+    assert length(a.cubical.vertices) == 8
+    assert a.cubical.edge_count == 12
+    assert a.cubical.inverse_residual < 1.0e-10
+    assert b.cubical.inverse_residual < 1.0e-10
+
+    for {point, signed} <- Enum.zip(a.cubical.vertices, b.cubical.vertices) do
+      assert CardRelationings.point(point, "B")
+             |> Enum.zip_with(signed, &abs(&1 - &2))
+             |> Enum.max() < 1.0e-10
+    end
+
+    for row <- a.comparisons ++ b.comparisons do
+      assert row.forward.through and row.reverse.through
+      refute row.swapped_order.through
+      refute row.offset_trial.through
+      assert row.wrong_bearing == nil
+      assert_in_delta row.forward.span, 0.04, 1.0e-10
+      assert_in_delta row.reverse.span, 0.04, 1.0e-10
+    end
+
+    assert a.controls.off_center.hit.inside
+    refute a.controls.groundward_margin.hit.inside
+    assert_in_delta a.controls.groundward_margin.x_margin, -0.05, 1.0e-10
+    assert_in_delta a.stock.full_edge_excess, 0.025, 1.0e-10
+    assert a.stock.half_edge_sensitivity.edge == 0.08
+    assert a.collar.inverse_residual < 1.0e-10
+    assert a.collar.common_cubical_waist == nil
+    assert Enum.map(a.wings, & &1.differential) == [0, 1, -1]
+    assert length(a.crossing.squares) == 4
+    assert length(a.crossing.positions) == 17
+    assert a.crossing.intervals == 16
+    assert a.segmentationing.reverse == Enum.reverse(a.segmentationing.from_under)
+    assert a.groundward.folder["id"] == "synthetic-root"
+    assert a.groundward.folder_world_point == nil
+    assert a.groundward.file == nil
+    assert a.groundward.computer.point == nil
+    assert a.segmentationing.bound_course == nil
+    refute a.motor_advanced or b.motor_advanced
+  end
+
   test "center read transports separate seated and Groundward zeros and all Bunting intervals" do
     cards = CardMotor.initial()
     a = read(cards, "A").tupleship.center

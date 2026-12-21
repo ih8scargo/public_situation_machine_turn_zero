@@ -17,6 +17,7 @@ export class AtRestTupleship {
     this.prepared = panel.querySelector("[data-tuple-prepared]")
     this.centerStation = panel.querySelector("[data-tuple-center-station]")
     this.bunting = panel.querySelector("[data-tuple-bunting]")
+    this.cubeAxis = panel.querySelector("[data-tuple-cubical-axis]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
     this.controls = panel.querySelector("[data-tuple-controls]")
@@ -44,6 +45,8 @@ export class AtRestTupleship {
         this.mode = "gallery"
       } else if (field === this.prepared) {
         this.mode = "prepared"
+      } else if (field === this.cubeAxis) {
+        this.mode = "cubical"
       } else if (field === this.centerStation) {
         this.mode = "center"
       } else if (field === this.ribbon) {
@@ -86,6 +89,8 @@ export class AtRestTupleship {
       [row.index, `Regard ${row.index} · source station ${row.sample}`]), this.prepared.value || 0)
     this.options(this.centerStation, center.paired.stations.map(row =>
       [row.index, `Regard ${row.index} · source station ${row.native_sample}`]), this.centerStation.value || 1)
+    this.options(this.cubeAxis, reading.cubical.comparisons.map(row => [row.axis, row.axis]), this.cubeAxis.value || "NORMAL")
+    this.cubeSide ??= "forward"
     this.centerSide ??= "over"
     this.mode ??= "elevator"
     this.side ??= "outside"
@@ -108,7 +113,7 @@ export class AtRestTupleship {
   choose(action) {
     if (action === "preview-return") {
       this.restore()
-      this.mode = "elevator"
+      if (this.mode !== "cubical") this.mode = "elevator"
       this.present()
       return
     }
@@ -133,6 +138,10 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action.startsWith("cubical-")) {
+      this.mode = "cubical"
+      if (action !== "cubical-close-view") this.cubeSide = action === "cubical-reverse" ? "reverse" : "forward"
+      if (action === "cubical-close-view") this.approach(this.native(this.reading.cubical.center))
     } else if (action === "center-over" || action === "center-under") {
       this.mode = "center"
       this.centerSide = action === "center-over" ? "over" : "under"
@@ -200,8 +209,12 @@ export class AtRestTupleship {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
-    this.bunting.hidden = this.mode !== "center"
-    if (this.mode === "center") {
+    this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
+    if (this.mode === "cubical") {
+      this.presentCubical()
+    } else if (this.mode === "groundward-course") {
+      this.presentGroundwardCourse()
+    } else if (this.mode === "center") {
       this.presentCenter()
     } else if (this.mode === "card") {
       const row = this.reading.cards[Number(this.card.value)]
@@ -264,6 +277,56 @@ export class AtRestTupleship {
       !elevator.signed_quarters.some(index => index > at)
     this.panel.dataset.mode = this.mode
     this.appliance.invalidate()
+  }
+
+  presentCubical() {
+    const {cubical: study} = this.reading
+    const solid = study.cubical
+    const axes = study.comparisons.find(item => item.axis === this.cubeAxis.value)
+    const test = axes[this.cubeSide]
+    const faceOrder = this.cubeSide === "reverse"
+      ? [axes.toward_face, axes.from_face] : [axes.from_face, axes.toward_face]
+    const native = point => this.native(point)
+
+    for (const face of solid.faces) {
+      const color = face.id === faceOrder[0] ? 0x8ddfcc : face.id === faceOrder[1] ? 0xffdba5 : 0xa4c9ff
+      this.layer.add(stroke(face.corners.map(native), color, {closed: true}))
+    }
+
+    const from = new Vector3(...native(test.origin))
+    const vector = new Vector3(...native(test.last.point)).sub(from)
+    this.layer.add(new ArrowHelper(vector.clone().normalize(), from, vector.length(), 0xffdba5, 0.010, 0.006))
+    this.output.textContent = `PRETEND ${solid.edge.toFixed(2)} EX-TENT through ${test.span.toFixed(2)} · ` +
+      `${axes.axis} comparison · face ${faceOrder[0]} → ${faceOrder[1]} · ${solid.faces.length} faces, ` +
+      `${solid.vertices.length} corners, ${solid.edge_count} edges. ` +
+      `Centered: ${test.through ? "finite" : "refused"}. Off-center and swapped order: refused. ` +
+      `Stock exceeds the axial opening by ${study.stock.full_edge_excess.toFixed(3)} EX-TENT. ` +
+      "Installed axis, Hourglass waist and supported passage remain held."
+  }
+
+  presentGroundwardCourse() {
+    const {cubical: study, center} = this.reading
+    const native = points => points.map(point => this.native(point))
+    this.layer.add(stroke(native(center.frames.machine.boundary), 0x8ddfcc, {closed: true, dashed: true}))
+    this.layer.add(stroke(native([study.center, study.seated_datum]), 0xa4c9ff))
+    this.layer.add(stroke(native(study.crossing.signed_circuit), 0xd4b4ff))
+
+    for (const points of [study.collar.from_purchases, study.collar.toward_purchases]) {
+      if (points) this.layer.add(stroke(native(points), 0xffdba5, {closed: true}))
+    }
+    for (const points of Object.values(study.collar.ordered_courses ?? {})) {
+      this.layer.add(stroke(native(points), 0xf5b0bf, {dashed: true}))
+    }
+    drawBunting(this.bunting, {bunting: {curvature: {letters: center.bunting.letters}}}, [13, 18, 19])
+
+    const {groundward, crossing, segmentationing} = study
+    const folder = groundward.folder?.label || "no authorized Folder in this standing"
+    const file = groundward.file?.label || "no current authorized File"
+    this.output.textContent = `FROM DOWN UNDER · ${folder} · ${file}. ` +
+      `Cup and Collar source faces · ${crossing.squares.length} Square offices · ` +
+      `${crossing.intervals} intervals / ${crossing.positions.length} positions · ` +
+      `${segmentationing.glyph_intervals} Cage glyphs toward Bunting. ` +
+      "The recorded Folder supplies no spatial point. The common waist and authored material course remain held."
   }
 
   presentCenter() {
@@ -334,8 +397,8 @@ export class AtRestTupleship {
 
   clear(restore) {
     this.suspend(restore)
-    this.mode = this.side = this.centerSide = null
-    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation]) select.replaceChildren()
+    this.mode = this.side = this.centerSide = this.cubeSide = null
+    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis]) select.replaceChildren()
     delete this.panel.dataset.mode
     this.state.textContent = this.output.textContent = ""
   }

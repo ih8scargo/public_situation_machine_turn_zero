@@ -8,6 +8,7 @@ const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
 const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
+const cubicalOnly = process.env.PSM_CR158_CUBICAL_ONLY === "1"
 const centerRegardOnly = process.env.PSM_CR158_CENTER_REGARD_ONLY === "1"
 const tupleOnly = process.env.PSM_CR157_TUPLESHIP_ONLY === "1"
 const axleOnly = process.env.PSM_CR156_AXLE_REGARD_ONLY === "1"
@@ -886,6 +887,50 @@ async function regardMotor(actor, firstChart) {
     assert.deepEqual((await snapshot()).state,entering)
     await button(detail.locator(":scope > summary"))
   }
+  const exerciseCubical = async ({tuple}, chartName) => {
+    if (!cubicalOnly) return
+    const {cubical}=tuple
+    assert.equal(cubical.chart,chartName)
+    assert.equal(cubical.cubical.edge,.04)
+    assert.equal(cubical.cubical.faces.length,6)
+    assert.equal(cubical.cubical.vertices.length,8)
+    assert.equal(cubical.cubical.edge_count,12)
+    assert.ok(cubical.comparisons.every(row=>row.forward.through && row.reverse.through &&
+      !row.offset_trial.through && !row.swapped_order.through && row.wrong_bearing===null))
+    assert.equal(cubical.collar.common_cubical_waist,null)
+    assert.equal(cubical.groundward.computer_world_point,null)
+    assert.equal(cubical.segmentationing.bound_course,null)
+    assert.equal(cubical.motor_advanced,false)
+    const detail=panel.locator("[data-conjoint-tupleship]")
+    await open(detail)
+    await detail.getByText(/Own TupleShip/).waitFor()
+    const pick=key=>detail.locator(`[data-tuple-action="${key}"]`)
+    const output=detail.locator("[data-tuple-reading]")
+    const pose=await view()
+    await button(pick("cubical-forward"))
+    await output.getByText(/PRETEND 0.04 EX-TENT through 0.04/).waitFor()
+    await detail.locator("[data-tuple-cubical-axis]").selectOption("V")
+    const comparison=cubical.comparisons[1]
+    await output.getByText(new RegExp(`V comparison · face ${comparison.from_face} → ${comparison.toward_face}`)).waitFor()
+    await pick("cubical-reverse").press("Enter")
+    await output.getByText(new RegExp(`V comparison · face ${comparison.toward_face} → ${comparison.from_face}`)).waitFor()
+    assert.equal(await view(),pose)
+    await button(pick("cubical-close-view"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view!==expected,pose)
+    await button(pick("preview-return"))
+    await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,pose)
+    await button(pick("groundward-course"))
+    await output.getByText(/4 Square offices · 16 intervals \/ 17 positions/).waitFor()
+    await detail.locator("[data-tuple-bunting]").waitFor()
+    await button(pick("zeros"))
+    const mouth=panel.locator("[data-conjoint-zero-lower]")
+    const before=await mouth.getAttribute("data-native-origin")
+    await page.locator("#at-rest-canvas").press("ArrowRight")
+    assert.equal(await mouth.getAttribute("data-native-origin"),before)
+    assert.deepEqual((await snapshot()).tuple.cubical,cubical)
+    assert.deepEqual((await snapshot()).state,entering)
+    await button(detail.locator(":scope > summary"))
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
@@ -895,6 +940,7 @@ async function regardMotor(actor, firstChart) {
   await checkAxle(first)
   await exerciseTuple(first,firstChart)
   await exerciseCenter(first,firstChart)
+  await exerciseCubical(first,firstChart)
   const filedPose=await view()
   let pivotedPose=filedPose
   if (oagOnly || axleOnly || centerRegardOnly) {
@@ -914,6 +960,7 @@ async function regardMotor(actor, firstChart) {
   await checkAxle(reciprocal)
   await exerciseTuple(reciprocal,across)
   await exerciseCenter(reciprocal,across)
+  await exerciseCubical(reciprocal,across)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -923,7 +970,7 @@ async function regardMotor(actor, firstChart) {
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
   if (fifthOnly) assert.deepEqual(returned.fifth,first.fifth)
   if (axleOnly) assert.deepEqual(returned.axle,first.axle)
-  if (tupleOnly || centerRegardOnly) assert.deepEqual(returned.tuple,first.tuple)
+  if (tupleOnly || centerRegardOnly || cubicalOnly) assert.deepEqual(returned.tuple,first.tuple)
   if (oagOnly || axleOnly || centerRegardOnly) {
     assert.deepEqual(returned.oag,first.oag)
     const expected=firstChart==="B"?filedPose:pivotedPose
@@ -944,11 +991,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(centerRegardOnly ? "CR-158 center and Bunting exact settled Return/reload" : tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(cubicalOnly ? "CR-158 addendum .04 CUBICAL exact settled Return/reload" : centerRegardOnly ? "CR-158 center and Bunting exact settled Return/reload" : tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly) {
+  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly || cubicalOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {
