@@ -78,7 +78,7 @@ async function regard(actor,face,reference="") {
   return story
 }
 
-async function furnish(actor) {
+async function furnish(actor, firstChart) {
     const {page,open}=actor
     const $ = name => page.locator("#at-rest-"+name)
     const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
@@ -134,6 +134,49 @@ async function furnish(actor) {
     assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
     assert.equal(await $("detent").textContent(),"")
     await opticalRegard(9)
+    const panel = $("architecture")
+    const press = (action,value) => actor.button(panel.locator(`[data-architecture="${action}"]` +
+      (value === undefined ? "" : `[data-value="${value}"]`)).filter({visible:true}))
+    const atlas = () => $("aperture").evaluate(el=>JSON.parse(el.dataset.architectureReading).atlas)
+    const camera = () => actor.hook.evaluate(async el => {
+      await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      return [...app.camera.matrixWorld.elements,...app.camera.projectionMatrix.elements,...app.model.view.center.toArray()]
+    })
+    const beforeAtlas = await state()
+    await open(panel)
+    await press("open","framing")
+    await press("framing-panel","diorama")
+    if (firstChart === "B") await press("side")
+    const entryCamera = await camera()
+    await press("atlas-focus","macaroni")
+    const first = await atlas()
+    assert.equal(first.chart,firstChart)
+    assert.match(first.note,/Filed transport.*sampled.*chord.*Traveling Eye.*Projectioning Light/)
+    assert.equal(first.macaroni.sampled_glass_cuts.length,10)
+    assert.ok(first.macaroni.target)
+    assert.deepEqual(first.macaroni.candidate_return,first.macaroni.candidate.toReversed())
+    const poses = []
+    for (const view of ["plan","front","transverse"]) {
+      await press("atlas-view",view)
+      assert.equal((await atlas()).aspect,view)
+      poses.push(await camera())
+    }
+    assert.equal(new Set(poses.map(pose=>JSON.stringify(pose))).size,3)
+    await press("side")
+    const reciprocalView = await atlas()
+    assert.notEqual(reciprocalView.chart,firstChart)
+    assert.equal(reciprocalView.macaroni.sampled_glass_cuts.length,10)
+    assert.equal(reciprocalView.macaroni.eye.hit.state,first.macaroni.eye.hit.state)
+    await press("side")
+    assert.deepEqual((await atlas()).macaroni,first.macaroni)
+    await press("atlas-return")
+    assert.deepEqual(await camera(),entryCamera)
+    if (firstChart === "B") await press("side")
+    await press("return")
+    assert.deepEqual(await state(),beforeAtlas)
+    assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
+    assert.equal(await $("detent").textContent(),"")
     const room = $("rooming-fashion")
     await open(room)
     const measures = room.locator("[data-rooming-measuring]")
@@ -290,6 +333,6 @@ async function furnish(actor) {
     assert.deepEqual(errors,[])
 }
 try {
-  await furnish(await approach(fixture.teacher,layouts[0]))
-  await furnish(await approach(fixture.pupil,layouts[2]))
+  await furnish(await approach(fixture.teacher,layouts[0]),"A")
+  await furnish(await approach(fixture.pupil,layouts[2]),"B")
 } finally {await browser.close()}

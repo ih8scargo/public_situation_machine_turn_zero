@@ -9,6 +9,36 @@ const coilingRelations = ["from", "through", "toward"]
 
 const edgeModes = ["wall", "ground", "inclined"]
 
+function macaroniReading(model, chart, station) {
+  const signed = model.charts[chart]
+  const frame = signed.frames[station]
+  const number = value => Number.isFinite(value) ? value.toFixed(6) : "held"
+  const point = values => values ? "["+values.map(number).join(", ")+"]" : "unelected"
+  const cut = result => result.state+" · n·d "+number(result.signed)+
+    " · t "+number(result.parameter)+(result.uv ? " · UV "+point(result.uv)+" · edge margins "+point(result.margins) : "")
+  const distinct = (label, ray) => label+" "+point(ray.origin)+" · direction "+point(ray.direction)+" · "+cut(ray.hit)
+  const aim = signed.target ? "Elected "+model.election.pocket+" at "+point(signed.target)+". "+
+    distinct("Aimed Eye",signed.aimed_eye)+" · "+distinct("Aimed Light",signed.aimed_light)+
+    " · aimed Eye at rear stock "+cut(signed.monitor_stock_incidence.aimed_eye[1])+
+    " · aimed Light at rear stock "+cut(signed.monitor_stock_incidence.aimed_light[1])+". " :
+    "No elected common point. The fixed Monitor reference supplies the reciprocal comparison. "
+  return "Filed transport · center "+point(frame.center)+" · T "+point(frame.basis[0])+
+    " · U "+point(frame.basis[1])+" · V "+point(frame.basis[2])+" · determinant "+number(frame.determinant)+
+    " · roll "+number(frame.roll)+"° · inverse "+frame.inverse_residual.toExponential(2)+
+    " · station "+number(frame.sweep_station)+". Bellows .62 section · developed "+number(model.bend.analytic_developed)+
+    " · sampled "+number(model.bend.polyline_developed)+" · chord "+number(model.bend.chord)+
+    " · radius "+number(model.bend.measured_radius)+". Civic tube developed "+number(model.civic.developed)+
+    " has its own endpoints. FOUR HERE and FOUR OVER ACROSS give eight straight reference extents. "+
+    distinct("Traveling Eye",signed.eye)+". "+distinct("Projectioning Light",signed.light)+
+    ". Reciprocal Eye "+cut(signed.reciprocal_monitor)+" · plane separation "+number(signed.eye_to_reciprocal)+
+    " · Eye to Light "+number(signed.eye_to_light)+". "+aim+
+    "W "+point(signed.w)+" · FOUR C "+point(signed.four_c)+". Seat → rear Monitor stock trial "+
+    point(signed.candidate[0])+" → "+point(signed.candidate[1])+
+    " · former post-axis miss "+number(model.axle_post_miss)+
+    " · "+signed.sampled_glass_cuts.length+" sampled Glass cuts · "+signed.sampled_monitor_cuts.length+
+    " sampled Monitor stock cuts. "+model.mounting_why
+}
+
 function tampReading(tamp, plane, side, i, wall) {
   const chart=plane.charts[side]
   const xyz=p=>"["+p.map(n=>n.toFixed(6)).join(", ")+"]"
@@ -329,12 +359,13 @@ export class RecursiveRegarding {
         " · plane "+fmt(course.forward.point)+" · margins "+fmt(course.margins)+
         " · perpendicular foot "+fmt(course.foot)+" · TWO EX-TENTS. Opening t=1, reverse t=0. TOWARD and THROUGH remain unassigned. "+
         "civic-registration.json#/wedgings/"+idx+" · W → opening Δ "+fmt(wedge[side])+" · A azimuth from −Z "+wedge.azimuth.toFixed(3)+"°. Filed order. Landinging cylinder and Square Axle stay at source. No fitted radial stock."],
-      macaroni:["Macaroni Tunnel · "+section.angle+"° · "+standing,["tunneling-reference","projectioning-cross","regarding-eye"],
+      macaroni:["Macaroni Tunnel · "+section.angle+"° · "+standing,["tunneling-reference","projectioning-cross","regarding-eye","projectioning-light","seat-axle"],
         "Observationary Netting · twentieth-c-relationings.json#/bellows/"+section.index+" · center "+fmt(section[side])+
         " · Δ from "+standing+" "+fmt(section.offsets[end][side])+" · TWO → W section "+finite(section.section_hit)+" · aperture "+finite(section.opening_hit)+
         " · S → W Δ "+fmt(bearing.delta)+" · length "+bearing.extent.toFixed(6)+
         " · signed plane "+bearing.angle.toFixed(3)+"° · W → S "+finite(bearing.reverse)+
-        ". Window margins "+bearing.margins.map(m=>m.toFixed(6)).join(" / ")+". Bump identity open. Dashed ribs compare filed sections. Aqua shows the civic tube. No continuous skin, flat Net placement or capture inferred."],
+        ". Window margins "+bearing.margins.map(m=>m.toFixed(6)).join(" / ")+". Bump identity open. "+
+        macaroniReading(a.macaroni,this.side,section.index)],
       rodding:["RODDING · "+receiver.key,["table","seat-back","prepared-pinning","groundward-cylinder"],
         "Table → Pocketing target "+fmt(side==="a"?receiver.target:receiver.target_b)+" · Seat face "+finite(receiver.seat_forward)+
         " · TOWARD File File → Groundward Folder File remains provisional. Dashed comparison only. Grounding FROM DOWN UNDER stays separate. No PINNING or transfer."],
@@ -345,7 +376,10 @@ export class RecursiveRegarding {
       scissors:["Table "+step.tilt+"° · lower Wall "+step.degrees+"°",["table","working-seam","prepared-pinning","reciprocal-five","groundward-cylinder"],
         "Structural Table "+fmt(r.binding.table)+" · pivot "+fmt(step.pivot)+" · seam "+fmt(step.seam[0])+" (A). One change from neutral. The dashed comparison to Groundward supplies no mechanical coupling."],
       pointer:["W → "+node.name,["pointingable","projectioning-cross","regarding-eye"],
-        "Target "+fmt(node[this.side.toLowerCase()])+" · distance "+node.extent.toFixed(4)+" · "+(node.extent<=6?"within SIX":"beyond SIX")+" · gold tip at SIX. Return along the same line. No stock clearance inferred."],
+        "Target "+fmt(node[this.side.toLowerCase()])+" · distance "+node.extent.toFixed(4)+" · "+(node.extent<=6?"within SIX":"beyond SIX")+" · gold tip at SIX. Return along the same line. "+
+        a.macaroni.charts[this.side].digiting.hands.map(hand=>hand.office+" · "+hand.candidate_digits+" candidate Digits at "+
+          fmt(hand.landmarks.at(-1))+" · Slate reach shortfall "+hand.pointer_shortfall.toFixed(3)+" against the independent .50 span").join(". ")+
+        ". Individual joints, collision volumes and shared contact authority remain open."],
 
       house:["Whole assembly",["here","table","seat","ninth-perch","bodily-cob","tunneling-reference"],
         "Aqua marks registered geometry. Gold marks the selected course. Coral marks a miss or unresolved connection."],
@@ -379,7 +413,8 @@ export class RecursiveRegarding {
     const index = this.focus==="doors"?this.door:this.focus==="cards"?this.card:special[this.focus]?this.stage:null
     return {motion:fold?this.motion:null,zoomTarget:!!fold && this.zoomTarget,title,bindings,note,count:special[this.focus],index,focus:this.focus,aspect:this.aspect,chart:this.side,
       face:this.focus==="cards"?face.id:null,door:this.focus==="doors"?d.id:null,
-      receiver:seat.pocket,turn:chronology.at(-1)?.turn??null}
+      receiver:seat.pocket,turn:chronology.at(-1)?.turn??null,
+      macaroni:this.focus==="macaroni"?a.macaroni.charts[this.side]:null}
   }
 
   drawAtlas() {
@@ -583,6 +618,28 @@ export class RecursiveRegarding {
         line([r.eye,r.issuing])
         for(const hit of [frame.section_hit,frame.opening_hit])
           if(hit) mark(hit.point,hit.inside && hit.parameter>=0 && hit.parameter<=1?color.active:color.blocked)
+        const m=a.macaroni.charts.A
+        line(m.axle,color.four)
+        line(m.candidate,color.blocked,comparison)
+        line(m.bellows,color.active)
+        panel(m.monitor,color.six)
+        for(const face of [...m.glass,...m.monitor_stock]) line(face,color.blocked,outlined)
+        panel(m.crossing,color.outer)
+        for(const outline of m.outlines) line(outline.corners,color.outer,outlined)
+        line(m.door,color.outer,outlined)
+        line(m.floor,color.outer)
+        line(m.six_return.points,color.outer,comparison)
+        for(const ray of [m.eye,m.light]) {
+          const end=ray.hit.parameter>0 ? ray.hit.point : vector(ray.origin).add(vector(ray.direction)).toArray()
+          line([ray.origin,end],ray.hit.state==="finite face"?color.active:color.blocked,comparison)
+          if(ray.hit.point) mark(ray.hit.point,ray.hit.state==="finite face"?color.active:color.blocked)
+        }
+        mark(m.seat)
+        mark(m.sacral,color.six)
+        mark(m.w,color.six)
+        mark(m.four_c,color.six)
+        if(m.target) mark(m.target,color.active)
+        for(const cut of [...m.sampled_glass_cuts,...m.sampled_monitor_cuts]) mark(cut.point,color.blocked)
       }
     }
     if(this.focus==="rodding") {
@@ -640,6 +697,10 @@ export class RecursiveRegarding {
       mark(node.a,color.six)
       mark(node.tip)
       mark(r.issuing,color.outer)
+      for(const hand of a.macaroni.charts.A.digiting.hands) {
+        line(hand.landmarks,color.outer,comparison)
+        mark(hand.landmarks.at(-1),color.blocked)
+      }
     }
     if (all || this.focus==="body") {
       const g=r.ground_course.A

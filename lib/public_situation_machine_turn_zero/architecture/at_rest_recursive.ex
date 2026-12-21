@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     AtRestBodilySection,
     AtRestFootings,
     AtRestHarbor,
+    AtRestMacaroni,
     AtRestOnOn,
     AtRestSeatBack,
     AtRestSuccessor,
@@ -41,7 +42,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
     %{
       source: @revision,
-      atlas: atlas(sources),
+      atlas: atlas(sources, cards),
       volumes: Map.take(world, ~w(six eight)),
       four: reference["here"],
       transverse: reference["seam"],
@@ -70,7 +71,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
   # The original Appliance scene remains the geometric authority. The atlas
   # indexes that scene and adds signed, read-only connections from the Card
   # and optical readers. No second owner is constructed from a chart.
-  def atlas(sources) do
+  def atlas(sources, owner_cards \\ nil) do
     medium = TraversalingPurchase.medium()
     [sail] = medium["machinePiece"]["fittings"]["sail"]
     screen = ProjectioningManifold.reliable()["monitor"]
@@ -92,12 +93,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
 
     seating = AtRestWall.seated(sources)
     seal = ground_section(seating)
+    sweep = sweep(medium, sources)
+    tamp = tamping(sources, seating.excursion)
 
     %{
-      sweep: sweep(medium, sources),
+      sweep: sweep,
       seating: seating,
       seal: seal,
-      tamping: tamping(sources, seating.excursion),
+      tamping: tamp,
+      macaroni:
+        AtRestMacaroni.read(
+          owner_cards,
+          sweep,
+          seating,
+          tamp,
+          sources["projectioning-crossing"].registration["corners"]
+        ),
       gauge_return: gauge_return(),
       pairs: seat_pairs(seating.eye, helix),
       circles: circle_trials(seating, seal, screen),
