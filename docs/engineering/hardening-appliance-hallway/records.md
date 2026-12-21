@@ -729,3 +729,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-155 exact native follow-through](earline-tail-cr155/exact-native.md) · re-anchored fe65816a under f5f4847e, 39 focused tests, both settled owner/chart courses, exact prepared FOUR inverse with different fixture bounds, B intermediate camera adverse, separate native consent checks.
 
 - CR-155 · EARLINE FROM HERE, Head A · [Exact newer native follow-through](earline-head-cr155-exact.md) · [Signed replay](earline-head-cr155-exact.json)
+
+- CR-156 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr156-receiving.md)

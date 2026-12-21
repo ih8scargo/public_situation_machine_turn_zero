@@ -1,0 +1,9 @@
+# EARLINE FROM HERE · Head A · CR-156 Receiving Return
+
+CR-156 was received by individual Human hand-delivery. Head A continues at `inspection/earline-atlas-native` and [#37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7925692669). The CR-155 exact Return is closed. The new Invariants entry passed preflight with 137 closed dependencies in the established PSM Cloud Engineering workspace. [Head A PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/82f966ef3d0d3d6c19a8150dc8e5c8becccd47b3/docs/correspondencing/conjoint-recommissioning-xxxvi-cr156-projectioning-square-axle-four-extent-bobbining-2026-12-21.md#earline-from-here--head-a) · [CR-155 closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7925575373)
+
+Live governance at development `349af86a54d5568e1cc38fdb0ed4477764106881`, AGENTS blob `2c1243bc91cb6fe1618ebb2eca72e770cbda33c9`, both Engineering Lanternings, the live Hallway index, #35–37 and M06 were recovered. ONE Rod remains last evidenced with Head A at S, charts A (3, 1.63, −3) and B (6, 2.02, −1.23). Tail B has no acknowledged transfer. [Engineering Coming-Aboard](engineering-coming-aboard.md) · [Tail reciprocal Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7925560336)
+
+The entering verified Gobbs executable is `fe65816ac4ad4e86262f577ca2a6b9d3d23e5728` at seal `f5f4847ed52a81f884732c63a7c5a0912d3b1b2e`. The independent witness begins from actual source extent, Human-elected PRETEND Y4, the finite rear PANE comparisons, the signed axle/Bar/Cup/return boundaries and the continuing source coil. Both ordinary owner-local tests retain TURN 0 and the adverse intermediate B pivot. [Gobbs #35 warrant](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7925303490)
+
+**AT REST YELLOW · ONE ROD AT S · COMMON ONWARD.**
