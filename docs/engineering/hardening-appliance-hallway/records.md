@@ -1243,3 +1243,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-149 signed U13 and Projectioning Law
 
 [Signed Return](bill-xxii-janusite-atlas/u13-projectioning-law-cr149-xxvi.md) · [Scaled source plate](bill-xxii-janusite-atlas/u13-projectioning-law-cr149-xxvi.svg) · [Registry sweep](bill-xxii-janusite-atlas/registry-sweep-cr149-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-audit/return.json). U13 appointed at .50. Four altered U13 geometry/source fields escape the native catalogue while integrated qualification continues to refuse. CI-088 lacks a recorded CI-085 path. Finite curvature, exact source reversals and three nested U outlines checked. Mounted U13, LOCKING and operative Return remain YELLOW.
+
+## Bill Green XXVI · CR-149 signed U13 ZEROETH Return TOWARD HERE
+
+[Signed Return](bill-xxii-janusite-atlas/u13-zeroeth-here-cr149-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-u13-return/return.json). Finite native HERE center recovers two EX-TENTS inward from ZEROETH’s Guide origin, with exact signed reciprocal. The Workshop Bearing hits its Monitor center and misses its distinct HERE landing. U13’s cross-source placement and actual finite Return remain YELLOW. 12 focused native tests passed.
