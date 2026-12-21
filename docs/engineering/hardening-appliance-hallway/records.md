@@ -899,3 +899,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-128 Receiving Return](gobbs-groundward-standing/tamp.md#receiving-return)
 - Gobbs · [CR-128 Interim Engineering Return](gobbs-groundward-standing/tamp.md#interim-engineering-return)
 - Gobbs · [CR-128 Forward Corrective Receiving Return](gobbs-groundward-standing/seated-wedge.md#receiving-return)
+- Gobbs · [CR-129 Receiving Return](gobbs-groundward-standing/seated-wedge.md#cr-129-receiving-return)
