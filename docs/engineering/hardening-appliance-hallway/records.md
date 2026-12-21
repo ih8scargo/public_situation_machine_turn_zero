@@ -615,3 +615,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · XXXVI · CR-130 final documentary Return and Standing-Down Handoff](earline-tail-through-xxxvi.md#standing-down-handoff)
 - [EARLINE FROM HERE · Side A · XXXVI · CR-130 · Formal Standing-Down Handoff for Correspondencing and successor](earline-through-xxxvi.md#standing-down-handoff)
 - [EARLINE FROM HERE, FROM HERE · Tail B · XXXVI · Stand-down and successor package](earline-from-here-from-here-xxxvi-standing-down.md)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-131 Receiving Return](earline-head-receiving-cr131.md)
