@@ -929,3 +929,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-141 Interim Engineering Return · Native address and source-keyed succession](gobbs-groundward-standing/native-succession-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-142 Receiving Return](gobbs-groundward-standing/macaroni-axle-xxxvi.md#receiving-return)
 - Gobbs · [CR-142 Interim Engineering Return · Macaroni Tunnel and Seat-rooted Square Axle](gobbs-groundward-standing/macaroni-axle-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-143 Receiving Return](gobbs-groundward-standing/pretend-line-xxxvi.md#receiving-return)
