@@ -959,3 +959,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-132 Invariant EX-TENTS and IA-03
 
 [Signed fitmenting and source succession Return](bill-xxii-janusite-atlas/invariant-cr132-xxvi.md) · coupled UP BY and OUT BY, common Bar limits, exact IA-03 controls.
+
+## Bill Green XXV · CR-132 Invariant Fitment and IA-03
+
+[Invariant Fitment and IA-03 Return](bill-xxii-janusite-atlas/invariant-cr132-xxv.md) · Coupled signed arithmetic, first support holds and matched-source refusal controls.
