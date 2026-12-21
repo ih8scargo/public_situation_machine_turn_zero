@@ -858,6 +858,10 @@ export class AtRestConjoint {
           " · "+span.edges+" Cage sections "+depth(span.face_depth)+
           (span.separated_by ? " · normal separation "+span.separated_by.toFixed(6) : " · contact unresolved")+
           ". Mounted clearance held."
+        const m=span.minimum
+        if (m) this.loadingStatus.textContent += " Minimum to filed strips "+m.distance.toFixed(9)+
+          " at t="+m.parameter.toFixed(5)+" · pair "+m.pair+" endpoint "+m.endpoint+
+          " · signed offset ["+m.offset.map(n=>n.toFixed(6)).join(", ")+"]."
       }
       const plane = hit ? "plane parameter " + hit.shaft_parameter.toFixed(5) +
         (hit.inside_filed_segment ? " within shaft" : " outside shaft") : "no unique plane crossing"

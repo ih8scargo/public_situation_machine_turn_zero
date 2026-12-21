@@ -260,7 +260,7 @@ export class RecursiveRegarding {
     const interval=face.interval
     const through=interval?.spans.length && interval.spans.every(s=>s.stock)
       ? " · cb:table stock "+interval.spans[0].bounds[0].toFixed(6)+" → "+interval.spans.at(-1).bounds[1].toFixed(6)+
-        " · outside bore by ≥ "+Math.min(...interval.spans.map(s=>s.bore_margin)).toFixed(5)+". Passage held."
+        " · minimum bore margin ≈ "+Math.min(...interval.spans.map(s=>s.bore_margin)).toFixed(5)+". Passage held."
       : ""
     const r=a.seating, idx=this.stage
     const ground=r.ground_course[this.side]
@@ -366,6 +366,8 @@ export class RecursiveRegarding {
           " → "+fmt(face.path.at(-1))+" · "+interval.thing+" · "+interval.bounds.join(" → ")+
           " · offset "+fmt(interval.offset)+" · "+interval.office+
           interval.cuts.map(c=>" · "+c.label+" "+c.at.toFixed(6)+" "+fmt(c.point)).join("")+through+
+          interval.contacts.map(c=>" · "+c.stock+" full profile "+c.bounds.map(v=>v.toFixed(9)).join(" → ")+
+            (c.begins_inside?" · starts in stock":"")+" · "+c.limits.map(fmt).join(" → ")+". Bearing held.").join("")+
           " · inverse "+interval.inverse.toExponential(2)+" · STAGING only. Bearing "+d.id+" is separate. No TURN." : "")+
           " Next follows Card order. NINE needs the signed SEAM assignment."]
     }

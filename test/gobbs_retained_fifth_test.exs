@@ -136,6 +136,19 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     row = Enum.at(rows, 5)
 
     for chart <- ~w(A B) do
+      assert [%{stock: "cb:seat", bounds: [0, exit], begins_inside: true}] =
+               hd(rows)[chart].interval.contacts
+
+      assert_in_delta exit, 0.101470579, 1.0e-9
+
+      assert [%{stock: "cb:table", bounds: [entry, leave], permitted_bearing: nil}] =
+               row[chart].interval.contacts
+
+      assert_in_delta entry, 5.361329380, 1.0e-9
+      assert_in_delta leave, 5.680500325, 1.0e-9
+    end
+
+    for chart <- ~w(A B) do
       [a, b] = row[chart].interval.spans
       assert a.stock and b.stock
       assert [lo, 5.5] = a.bounds

@@ -199,6 +199,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
         shaft_depth: [first, last],
         face_depth: [low, high],
         edges: length(cage.native.edges),
+        minimum: endpoint_minimum(from, toward, cage.native.edges, project),
         separated_by: if(separation > 1.0e-9, do: separation),
         clearance: nil
       },
@@ -217,6 +218,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
   end
 
   defp shaft_comparison(_, _, _), do: nil
+
+  # An attained endpoint distance is a global minimum only if the two
+  # supporting planes separate the *whole* segment and every strip vertex.
+  # A nearest point inside a triangle may need a different witness.
+  defp endpoint_minimum(from, toward, edges, project) do
+    axis = sub(toward, from)
+    length2 = dot(axis, axis)
+
+    if length2 > 1.0e-18 do
+      trials =
+        for {pair, i} <- Enum.with_index(edges, 1), {p, j} <- Enum.with_index(pair, 1) do
+          t = min(1.0, max(0.0, dot(sub(p, from), axis) / length2))
+          q = add(from, scale(axis, t))
+          {norm(sub(p, q)), i, j, t, p, q}
+        end
+
+      {gap, i, j, t, p, q} = Enum.min(trials)
+
+      if gap > 1.0e-9 do
+        u = scale(sub(p, q), 1 / gap)
+
+        if Enum.all?([from, toward], &(dot(sub(&1, q), u) <= 1.0e-10)) and
+             Enum.all?(Enum.concat(edges), &(dot(sub(&1, p), u) >= -1.0e-10)) do
+          %{
+            pair: i,
+            endpoint: j,
+            parameter: t,
+            distance: gap,
+            shaft: project.(q),
+            cage: project.(p),
+            offset: sub(project.(p), project.(q))
+          }
+        end
+      end
+    end
+  end
 
   # The event comes back through JSON, while the signed reader owns the native source.
   defp json_source(source),

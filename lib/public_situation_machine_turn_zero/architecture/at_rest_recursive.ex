@@ -142,7 +142,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     ]
 
     for %{ordinal: n, title: title} <- EncompassingCards.index() do
-      native = hd(CardMotor.face(n, "A")["paths"])
+      [native | rails] = CardMotor.face(n, "A")["paths"]
+      section = Enum.take(rails, 4)
+
+      contacts =
+        for stock <- ["cb:seat", "cb:table"],
+            bounds = Computatorium.native_world()["stock"][stock]["bounds"],
+            contact = profile_span(native, section, n, bounds, stock, bore, apothem),
+            not is_nil(contact),
+            do: contact
 
       stations =
         for {label, height} <- cuts,
@@ -213,11 +221,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
              cuts:
                Enum.map(stations, fn c -> %{c | point: CardRelationings.point(c.point, side)} end),
              spans: spans,
+             profile: face["profile"],
+             contacts:
+               Enum.map(contacts, fn c ->
+                 %{c | limits: Enum.map(c.limits, &CardRelationings.point(&1, side))}
+               end),
              passage: nil,
              support: nil
            }
          }}
       end)
+    end
+  end
+
+  # Clip the full constant section against the slab in the native frame.
+  # The limiting points need not lie on the centerline. Certify the complete
+  # radial envelope before reporting the vertical span as stock contact.
+  defp profile_span(path, rails, n, [[xl, yl, zl], [xh, yh, zh]], stock, bore, apothem) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+    origin = hd(path)
+    [_, dy, _] = step = V.sub(List.last(path), origin)
+    corners = Enum.map(rails, &hd/1)
+    [_, y0, _] = low = Enum.min_by(corners, &Enum.at(&1, 1))
+    [_, y1, _] = high = Enum.max_by(corners, &Enum.at(&1, 1))
+    lo = max(0, (yl - y1) / dy)
+    hi = min(1, (yh - y0) / dy)
+    at = fn p, t -> V.add(p, V.scale(step, t)) end
+
+    linear = fn rail ->
+      Enum.with_index(rail)
+      |> Enum.all?(fn {p, i} ->
+        V.norm(V.sub(p, at.(hd(rail), i / (length(path) - 1)))) < 1.0e-10
+      end)
+    end
+
+    if lo <= hi and Enum.all?([path | rails], linear) do
+      envelope = for t <- [lo, hi], p <- corners, do: at.(p, t)
+      {xmin, xmax} = Enum.min_max(Enum.map(envelope, &hd/1))
+      {zmin, zmax} = Enum.min_max(Enum.map(envelope, &List.last/1))
+      x = (xl + xh) / 2
+      z = (zl + zh) / 2
+      dx = max(0, max(xmin - x, x - xmax))
+      dz = max(0, max(zmin - z, z - zmax))
+
+      inside =
+        case stock do
+          "cb:seat" ->
+            xmin >= xl and xmax <= xh and zmin >= zl and zmax <= zh
+
+          "cb:table" ->
+            dx * dx + dz * dz > bore * bore and
+              Enum.all?(envelope, fn [u, _, v] ->
+                (u - x) * (u - x) + (v - z) * (v - z) < apothem * apothem
+              end)
+        end
+
+      if inside do
+        %{
+          stock: stock,
+          bounds: [n + lo, n + hi],
+          limits: [at.(if(y1 > yh, do: low, else: high), lo), at.(low, hi)],
+          begins_inside: y1 > yl and y0 < yh,
+          permitted_bearing: nil
+        }
+      end
     end
   end
 

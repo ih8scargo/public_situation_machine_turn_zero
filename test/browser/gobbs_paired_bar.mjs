@@ -50,6 +50,7 @@ async function approach(profile, [width,height]) {
   for(let i=9;i>5;i--) await button(arch("atlas-step","-1"))
   const cut=await atlas()
   assert.match(cut.note,/Table underside 5.462800.*Structural THREE 5.520915.*Finished Table 5.579030.*Passage held/)
+  assert.match(cut.note,/full profile 5.361329380 → 5.680500325/)
   const flip=()=>button(el("architecture").locator('[data-architecture="side"]').filter({visible:true}))
   await flip()
   assert.notEqual((await atlas()).face,cut.face)

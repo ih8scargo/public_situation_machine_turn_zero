@@ -448,6 +448,10 @@ async function checkPrepared(profile, layout) {
   assert.ok(interval.edges>1 && interval.separated_by>0)
   assert.ok(interval.shaft_depth[1]<interval.face_depth[0])
   assert.equal(interval.clearance,null)
+  assert.equal(interval.minimum.pair,5)
+  assert.equal(interval.minimum.endpoint,1)
+  assert.equal(interval.minimum.parameter,0)
+  near(interval.minimum.distance,3.143651137543)
   assert.equal(a.seated.load,null)
   assert.equal(a.seated.consequential_turn,null)
   assert.match(await cages.locator("[data-loading-status]").textContent(),/normal separation/)
@@ -469,6 +473,8 @@ async function checkPrepared(profile, layout) {
   near(a.seated.interval.separated_by,b.seated.interval.separated_by)
   assert.notDeepEqual(a.seated.interval.offset,b.seated.interval.offset)
   near(a.seated.gap,b.seated.gap)
+  near(a.seated.interval.minimum.distance,b.seated.interval.minimum.distance)
+  assert.notDeepEqual(a.seated.interval.minimum.offset,b.seated.interval.minimum.offset)
   const reciprocal = b.prepared_monitor_to_seat
   assert.notDeepEqual(reciprocal.signed.seat, geometry.signed.seat)
   for (const endpoint of ["monitor", "seat", "foot", "normal"]) {
