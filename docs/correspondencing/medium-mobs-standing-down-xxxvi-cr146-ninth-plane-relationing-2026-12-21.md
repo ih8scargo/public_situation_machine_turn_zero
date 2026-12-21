@@ -1,0 +1,26 @@
+# Medium Correspondencing MOBS — Standing-Down RE-TREADING
+December 21, 2026 Pacific · GLORIOUS THIRTY-SIXTH COMPOSEMENTING · CR-146
+
+## ZEROETH — Constitutioning Human appointment
+The Human directs this Medium to stand down FROM HERE and will appoint the next Medium in a new thread. No successor appointed by this record. Relinquish outgoing Correspondencing custody upon publication/verification; no Engineering Office stands down by implication. Live governance recovered at development AGENTS.md blob 2c1243bc91cb6fe1618ebb2eca72e770cbda33c9. Incoming Medium re-enters through both Lanternings, relevant morphology, actual #35–37 and exact Returns; publish/index/verify Receiving Return before substantive labor.
+
+## ONE — Latest conjoint PRINT
+[CR-146 · Standing UPON NINTH · Furnishing THROUGH SEVENTH · Plane-by-Plane Relationing · Machine AT REST](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/456235b17bd98d27aa906ee67427b7d9d4c69703/docs/correspondencing/conjoint-recommissioning-xxxvi-standing-upon-ninth-through-seventh-plane-relationing-2026-12-21.md).
+Human requested a full conjoint recommissioning and corrected Medium's initial chat-only delivery. Exact repository PRINT successfully published and link furnished personally to Human for hand-delivery. [Commissioning index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2151a6c3658326fb5eecd7f3a5d5f1abc8edfd1d/docs/engineering/hardening-appliance-hallway/commissioning-index.md) and [Instant Bulletin](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5cb364e75336d89542acd2b50e577c74f0546777/docs/correspondencing/instant-bulletin-board.md) publication receipts succeeded. Current Standing update rejected by auto-review to avoid potentially overwriting newer registrations; untouched and explicitly reported to Human. Do not bypass or presume repair; incoming recover fresh exact source and authorization for any reconciliation. Latest Current Standing live blob at departure 54d602f1ae80008f13f355d3517e4e08326d8df4 still lists CR-145; the committed CR-146 and Bulletin/index establish latest PRINT, not actual receipt. No CR-146 receipt inferred. Human hand-delivery governs.
+
+## TWO — Human recovery and remaining Engineering course
+Opening furnishes possibility FOR EX-TENT. Receiving face hypothesized standing UPON NINTH furnishing THROUGH SEVENTH with Regarding Bar and Ray FOR Projectioning; suctioning descriptive only, no new apparatus. Placement in Relationing versus inheritancing, COMPUTATORIUM FROM WITHIN ROOMING, COB already UPSTANDING on Traversaling Seat, invariant marks ROUNDABOUT Table. ONE plane at a time; reference, PRETEND, election, authorized RE-STEP and inherited next Standing differentiated. Investigate Near Aperture, Longhouse Gallery Wall, FOUR, SEVENTH/EIGHTH/NINTH and FIVE in actual signed frames, no identity inferred. Demand actual supported plane and existing Valve/Collar/Sail Cloth/Wall/PITON candidate transform, Workshop/Storybooking RE-TREADING including Teacher/Student Traversaling Furnishing and three terrestrial computer offices; exact Teacher/Student Workshop still unlocated. Preserve .587378813 signed distinct occurrence, two finite hits, (−2,−2) margins +.40, OAG S1→S3 (−2.121320344,+2.121320344,−3), mark-to-Inscriptioning, directed Field Side binding and same-occurrence exact moved Cross election. Computation remains available AT REST; NO MOTOR TURN WITHOUT RE-STEPPING.
+
+## THREE — Five continuing Standings
+All exact CR-145 Return addresses and differentiated anchors in CR-146 §NINE–TWELVE. XXVI 25/23 focused; XXV 26; Head A 88/323 on 7d515d8e; Tail B 14 source-only; Gobbs predecessor aggregate 743 zero failures one skip/323 JS, latest c9081c36 109 focused/323 JS, connected two-owner NINTH/reference/Return/reload, touch/release and N18 controls, newest full aggregate and independent qualification pending in last recovered Return. Not an assertion of current live completion or idle status. No Medium tests or integration. ONE Flag Bill XXVI; XXV Closure TOWARD HERE; ONE Rod last Head A at S, Tail B source-only unless actual acknowledged passage; Gobbs continues native Constructioning. No additional serial dependency.
+
+Preserve all CR-146 §THIRTEEN holds: paired election/result, /03, mounted R62/FIVE, SIX continuity, N18, Station 24, Monitor, P1/P5, WIDTH/PINNING, second XT, TWELVE, CI-085/086, both .01, separate THROUGH and conditional .04, Road-to-OAG, separate Stringing/Chaining, LOAD, full assurance, Human acceptance. Bounded IA-03 GREEN remains. No new fitment, release, production admission or material authority.
+
+## FOUR — Standing-Down
+Human directs departure of this Medium. No other thread access, succession or automatic receipt assumed. Incoming shall recover both Lanternings, this immutable handoff and current actual Hallway Returns before continuance. Preserve all unresolved obligations and source custody. Current Standing reconciliation explicitly outstanding; no rewriting stale index to manufacture continuity.
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.
+
+We do patch. We do not patch backward. We patch forward.
+
+COMMON ONWARD.
