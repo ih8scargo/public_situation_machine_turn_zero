@@ -192,6 +192,58 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "N│E OAG preserves both azimuth conventions, vertical NIL and the transported signed Bar" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").oag_regarding
+    b = read(cards, "B").oag_regarding
+
+    assert Enum.map(a.studies, & &1.id) == ~w(A B C D E F G H)
+    assert a.physical_alignment == nil and b.physical_alignment == nil
+
+    [letters, polar_a, bar_a | _] = Enum.map(a.studies, & &1.evidence)
+    [_, polar_b, bar_b | _] = Enum.map(b.studies, & &1.evidence)
+    assert %{n: 13, e: 14, added_u: 17, spatial_binding: nil} = letters.n_e
+    assert Enum.map(polar_a.controls, & &1.bearing.native_azimuth) == [0, 270, 90, 180, nil]
+    assert Enum.map(polar_a.controls, & &1.bearing.preview_azimuth) == [90, 0, 180, 270, nil]
+    assert Enum.map(polar_b.controls, & &1.bearing.native_azimuth) == [0, 270, 90, 180, nil]
+    assert polar_b.basis.north == [0, -1, 0]
+    assert polar_b.basis.up == [0, 0, -1]
+    assert polar_a.right_hand_test == 90 and polar_b.right_hand_test == 90
+    assert bar_a.bar.limit == 5 and bar_a.bar.station == 0
+    assert_in_delta bar_a.bar.course.extent, 2.4, 1.0e-12
+    assert bar_a.bar.inverse_residual < 1.0e-12
+    assert Enum.map(bar_a.courses, & &1.id) == ~w(xt-to-xt xt-toward-yt yt-toward-yt)
+
+    in_bar =
+      for %{station: station, within_bar_extent: true} <- bar_a.bar.grip_stations, do: station
+
+    assert in_bar == Enum.to_list(-3..3)
+    road = Enum.at(a.studies, 3).evidence.ordinary_road
+    assert_in_delta road.chord.forward.native_azimuth, 39.289406863, 1.0e-9
+    assert_in_delta road.chord.forward.elevation, -27.172941147, 1.0e-9
+    assert_in_delta road.neutral_bar_nearest.residual, 1.176308200, 1.0e-9
+    assert road.e14_binding == nil
+
+    for {left, right} <- Enum.zip(bar_a.courses, bar_b.courses) do
+      assert right.id == left.id
+      assert right.actual_support == nil and left.actual_support == nil
+      assert right.inverse == Enum.reverse(right.endpoints)
+      assert right.inverse_residual < 1.0e-12
+      assert_in_delta right.forward.elevation, left.forward.elevation, 1.0e-12
+      assert_in_delta left.forward.elevation, -left.reverse.elevation, 1.0e-12
+
+      if left.forward.native_azimuth do
+        assert_in_delta left.forward.native_azimuth, right.forward.native_azimuth, 1.0e-12
+
+        assert_in_delta abs(left.forward.native_azimuth - left.reverse.native_azimuth),
+                        180,
+                        1.0e-12
+      else
+        assert right.forward.native_azimuth == nil
+      end
+    end
+  end
+
   test "signed Collar, material receipt and purchase belong to the entered acquired TURN through A-B-A" do
     {:ok, seated} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})

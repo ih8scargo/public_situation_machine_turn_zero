@@ -79,6 +79,7 @@ export class AtRestConjoint {
     this.filing = panel.querySelector("[data-conjoint-filing]")
     this.motorInterfaces = panel.querySelector("[data-conjoint-motor-interfaces]")
     this.seamPlates = panel.querySelector("[data-conjoint-seam-plates]")
+    this.oagStudies = panel.querySelector("[data-conjoint-oag-studies]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
@@ -1057,6 +1058,23 @@ export class AtRestConjoint {
     return true
   }
 
+  renderStudies(container, reading, group) {
+    if (!container || !reading) return
+    const heldOpen=new Set([...container.querySelectorAll("details[open]")].map(item=>item.dataset.plate))
+    container.replaceChildren(...reading[group].map(({id,title,evidence}) => {
+      const plate=document.createElement("details")
+      plate.dataset.plate=String(id)
+      plate.open=heldOpen.has(plate.dataset.plate)
+      const label=document.createElement("summary")
+      label.textContent=String(id).padStart(2,"0")+" · "+title+" · View "+reading.chart
+      const data=document.createElement("pre")
+      data.style.whiteSpace="pre-wrap"
+      data.textContent=reading.units+"\n"+JSON.stringify(evidence,null,2)
+      plate.append(label,data)
+      return plate
+    }))
+  }
+
   presentCageLayer() {
     const elected = this.cageReading?.find(cage => cage.id === this.activeCage)
     const isolated = Boolean(elected && this.illuminatedCage)
@@ -1437,22 +1455,8 @@ export class AtRestConjoint {
       context.append(title, office, sources, controls)
       gaugeRow.append(context)
     }
-    if (this.seamPlates && reading.seam_regarding) {
-      const {chart, units, plates}=reading.seam_regarding
-      const heldOpen=new Set([...this.seamPlates.querySelectorAll("details[open]")].map(item=>item.dataset.plate))
-      this.seamPlates.replaceChildren(...plates.map(({id,title,evidence}) => {
-        const plate=document.createElement("details")
-        plate.dataset.plate=String(id)
-        plate.open=heldOpen.has(plate.dataset.plate)
-        const label=document.createElement("summary")
-        label.textContent=String(id).padStart(2,"0")+" · "+title+" · View "+chart
-        const data=document.createElement("pre")
-        data.style.whiteSpace="pre-wrap"
-        data.textContent=units+"\n"+JSON.stringify(evidence,null,2)
-        plate.append(label,data)
-        return plate
-      }))
-    }
+    this.renderStudies(this.seamPlates, reading.seam_regarding, "plates")
+    this.renderStudies(this.oagStudies, reading.oag_regarding, "studies")
     this.motorInterfaces?.replaceChildren(...(reading.motor_course?.interfaces ?? []).map(joint => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -2054,6 +2058,7 @@ export class AtRestConjoint {
     this.filing?.replaceChildren()
     this.motorInterfaces?.replaceChildren()
     this.seamPlates?.replaceChildren()
+    this.oagStudies?.replaceChildren()
     this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()

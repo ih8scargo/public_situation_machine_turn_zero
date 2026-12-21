@@ -7,6 +7,7 @@ const build = process.env.THIRTIETH_EXPECT_BUILD
 const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
+const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -667,7 +668,7 @@ async function regardMotor(actor, firstChart) {
   const view=()=>page.locator("#at-rest-aperture").getAttribute("data-view")
   const snapshot=()=>hook.evaluate(el=>{
     const app=window.liveSocket.owner(el).getHook(el).appliance
-    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, state:app.context.restep}
+    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, oag:app.conjointRegard.measurement?.oag_regarding, state:app.context.restep}
   })
   const entering=(await snapshot()).state
   const enteringView=await view()
@@ -717,16 +718,42 @@ async function regardMotor(actor, firstChart) {
     assert.equal(square.actual_support,null)
     assert.ok(square.inverse_residual<1e-12)
   }
+  const checkOag=async ({oag})=>{
+    if (!oagOnly) return
+    assert.equal(oag.physical_alignment,null)
+    assert.equal(oag.studies.length,8)
+    await open(panel.locator("[data-conjoint-oag]"))
+    const polar=panel.locator("[data-conjoint-oag-studies] [data-plate='B']")
+    await open(polar)
+    assert.match(await polar.locator("pre").textContent(),/"right_hand_test": 90/)
+    const controls=oag.studies[1].evidence.controls
+    assert.deepEqual(controls.map(row=>row.bearing.native_azimuth),[0,270,90,180,null])
+    assert.deepEqual(controls.map(row=>row.bearing.preview_azimuth),[90,0,180,270,null])
+    assert.deepEqual(oag.studies[2].evidence.courses.map(row=>row.id),["xt-to-xt","xt-toward-yt","yt-toward-yt"])
+    assert.equal(oag.studies[0].evidence.n_e.spatial_binding,null)
+    assert.equal(oag.studies[3].evidence.e_alignment,null)
+    assert.equal(oag.studies[4].evidence.mounted_clearance,null)
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
   await checkSeam(first)
+  await checkOag(first)
+  const filedPose=await view()
+  let pivotedPose=filedPose
+  if (oagOnly) {
+    await page.locator("#at-rest-canvas").press("ArrowRight")
+    await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view!==pose,filedPose)
+    pivotedPose=await view()
+    assert.deepEqual((await snapshot()).state,entering)
+  }
   const across=firstChart==="A"?"B":"A"
   await button(action(across))
   await chart(across)
   const reciprocal=await snapshot()
   const other=check(reciprocal)
   await checkSeam(reciprocal)
+  await checkOag(reciprocal)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -734,6 +761,14 @@ async function regardMotor(actor, firstChart) {
   const returned=await snapshot()
   assert.deepEqual(returned.reading,first.reading)
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
+  if (oagOnly) {
+    assert.deepEqual(returned.oag,first.oag)
+    const expected=firstChart==="B"?filedPose:pivotedPose
+    await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view===pose,expected)
+    const settled=await view()
+    console.log("CR-154 intermediate pivot",firstChart,
+      "edited yaw",JSON.parse(pivotedPose).yaw,"re-entry yaw",JSON.parse(settled).yaw)
+  }
   await button(action("return"))
   await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,enteringView)
   assert.deepEqual((await snapshot()).state,entering)
@@ -746,11 +781,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly) {
+  if (motorOnly || seamOnly || oagOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {
