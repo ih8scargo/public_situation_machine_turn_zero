@@ -234,6 +234,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     end
   end
 
+  @doc "Read the prepared profile's stock contacts in Card order in the selected chart."
+  def prepared_stock_contacts(chart) when chart in ~w(A B) do
+    Enum.flat_map(card_intervals(), & &1[chart].interval.contacts)
+  end
+
   # Clip the full constant section against the slab in the native frame.
   # The limiting points need not lie on the centerline. Certify the complete
   # radial envelope before reporting the vertical span as stock contact.
@@ -282,6 +287,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
           bounds: [n + lo, n + hi],
           limits: [at.(if(y1 > yh, do: low, else: high), lo), at.(low, hi)],
           begins_inside: y1 > yl and y0 < yh,
+          top_face_gap_at_entry: y0 + dy * lo - yh,
           permitted_bearing: nil
         }
       end

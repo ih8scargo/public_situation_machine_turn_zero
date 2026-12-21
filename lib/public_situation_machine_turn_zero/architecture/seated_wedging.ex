@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleSection,
     AtRestRegarding,
+    AtRestRecursive,
     AtRestStorybooking,
     AtRestTableGauge,
     AtRestWall,
@@ -61,6 +62,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
         inverse: V.norm(V.sub(nearest, CardRelationings.point(local, chart))),
         interval: shaft[:interval],
         crossing: shaft.crossing,
+        prepared_stock_contacts: AtRestRecursive.prepared_stock_contacts(chart),
+        ordered_xt_stock: Map.get(w, :comparison, []),
         support: nil,
         load: nil,
         consequential_turn: nil

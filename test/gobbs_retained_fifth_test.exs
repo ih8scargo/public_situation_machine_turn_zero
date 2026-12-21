@@ -111,8 +111,13 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       assert result.parameter == 1.0 and result.nearest == project.([1, 0, 0])
       assert_in_delta result.gap, 5, 1.0e-12
       assert result.inverse < 1.0e-12
+      assert result.ordered_xt_stock == w.comparison
+      assert [seat, table] = result.prepared_stock_contacts
+      assert seat.stock == "cb:seat" and seat.top_face_gap_at_entry < 0
+      assert table.stock == "cb:table" and is_nil(table.permitted_bearing)
       refute result.load || result.support || result.consequential_turn
       refute SeatedWedging.pointing(put_in(elected.source.receiver_revision, 8), w)
+      refute SeatedWedging.pointing(put_in(elected.source.holding, "other"), w)
     end
   end
 
@@ -136,16 +141,28 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     row = Enum.at(rows, 5)
 
     for chart <- ~w(A B) do
-      assert [%{stock: "cb:seat", bounds: [0, exit], begins_inside: true}] =
+      assert [%{stock: "cb:seat", bounds: [0, exit], begins_inside: true} = seat] =
                hd(rows)[chart].interval.contacts
 
       assert_in_delta exit, 0.101470579, 1.0e-9
+      assert_in_delta seat.top_face_gap_at_entry, -0.034920680, 1.0e-9
+      assert is_nil(seat.permitted_bearing)
 
       assert [%{stock: "cb:table", bounds: [entry, leave], permitted_bearing: nil}] =
                row[chart].interval.contacts
 
       assert_in_delta entry, 5.361329380, 1.0e-9
       assert_in_delta leave, 5.680500325, 1.0e-9
+    end
+
+    for {a, b} <-
+          Enum.zip(
+            AtRestRecursive.prepared_stock_contacts("A"),
+            AtRestRecursive.prepared_stock_contacts("B")
+          ) do
+      assert a.bounds == b.bounds
+      assert a.top_face_gap_at_entry == b.top_face_gap_at_entry
+      assert Enum.map(a.limits, &CardRelationings.point(&1, "B")) == b.limits
     end
 
     for chart <- ~w(A B) do

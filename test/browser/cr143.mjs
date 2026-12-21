@@ -409,6 +409,7 @@ async function checkPrepared(profile, layout) {
     const reply = await send("elect-loading", {occurrence: adverse})
     assert.equal(reply.native_loading?.standing, "refused", label)
     assert.equal(reply.native_loading?.mark, null, label)
+    assert.ok(!reply.native_loading?.seated, label)
     changed[label] = true
   }
   const stalePacket = await hook.evaluate(el => {
@@ -454,7 +455,20 @@ async function checkPrepared(profile, layout) {
   near(interval.minimum.distance,3.143651137543)
   assert.equal(a.seated.load,null)
   assert.equal(a.seated.consequential_turn,null)
-  assert.match(await cages.locator("[data-loading-status]").textContent(),/normal separation/)
+  const status = await cages.locator("[data-loading-status]").textContent()
+  assert.match(status,/normal separation/)
+  assert.match(status,/inside Seat stock.*Permitted bearing or relief required/)
+  assert.match(status,/crosses Table stock outside the bore/)
+  assert.match(status,/Ordered XT stock endpoint gaps.*WEDGE attachments held/)
+  const [seat, table] = a.seated.prepared_stock_contacts
+  assert.equal(seat.stock,"cb:seat")
+  near(seat.top_face_gap_at_entry,-0.034920680)
+  near(seat.bounds[1],0.101470579)
+  assert.equal(seat.permitted_bearing,null)
+  assert.equal(table.stock,"cb:table")
+  near(table.bounds[0],5.361329380)
+  near(table.bounds[1],5.680500325)
+  assert.equal(table.permitted_bearing,null)
   const geometry = a.prepared_monitor_to_seat
   near(geometry.normal_offset, 2)
   geometry.foot_uv.forEach((value, axis) => near(value, [0.5, 0.35][axis]))
@@ -475,6 +489,13 @@ async function checkPrepared(profile, layout) {
   near(a.seated.gap,b.seated.gap)
   near(a.seated.interval.minimum.distance,b.seated.interval.minimum.distance)
   assert.notDeepEqual(a.seated.interval.minimum.offset,b.seated.interval.minimum.offset)
+  assert.deepEqual(a.seated.ordered_xt_stock,b.seated.ordered_xt_stock)
+  a.seated.prepared_stock_contacts.forEach((contact, index) => {
+    const reciprocalContact = b.seated.prepared_stock_contacts[index]
+    assert.deepEqual(contact.bounds,reciprocalContact.bounds)
+    assert.equal(contact.top_face_gap_at_entry,reciprocalContact.top_face_gap_at_entry)
+    assert.notDeepEqual(contact.limits,reciprocalContact.limits)
+  })
   const reciprocal = b.prepared_monitor_to_seat
   assert.notDeepEqual(reciprocal.signed.seat, geometry.signed.seat)
   for (const endpoint of ["monitor", "seat", "foot", "normal"]) {

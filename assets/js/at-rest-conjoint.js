@@ -869,6 +869,22 @@ export class AtRestConjoint {
         " · " + plane + " · bounded anchor gap " + w.gap.toFixed(6) +
         " · signed offset [" + w.delta.map(x => x.toFixed(5)).join(", ") +
         "]. Support and load held. No TURN issued."
+      const contacts = w.prepared_stock_contacts ?? []
+      const seat = contacts.find(contact => contact.stock === "cb:seat")
+      const table = contacts.find(contact => contact.stock === "cb:table")
+      const cardSpan = contact => contact.bounds.map(bound => bound.toFixed(9)).join("–")
+      if (seat?.begins_inside && seat.top_face_gap_at_entry < 0 && !seat.permitted_bearing) {
+        this.loadingStatus.textContent += ` Prepared profile begins inside Seat stock at Card ${cardSpan(seat)}. ` +
+          `Its low corner begins ${(-seat.top_face_gap_at_entry).toFixed(6)} EX-TENT below the upper Seat face. ` +
+          "Permitted bearing or relief required."
+      }
+      if (table) {
+        this.loadingStatus.textContent += ` The prepared profile crosses Table stock outside the bore at Card ${cardSpan(table)}.`
+      }
+      if (w.ordered_xt_stock?.length === 2) {
+        const gaps = w.ordered_xt_stock.map(part => part.gaps.map(gap => gap.toFixed(6)).join(" / "))
+        this.loadingStatus.textContent += ` Ordered XT stock endpoint gaps (first ${gaps[0]}, second ${gaps[1]}). WEDGE attachments held.`
+      }
     }
     this.loadingControls()
   }
