@@ -705,3 +705,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · CR-150 Standing-Down Handoff](earline-head-standing-down-xxxvi-cr150.md) · last independent Sounding, ONE Rod at S, sealed forward executable and successor scope.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-150 Standing-Down successor handoff](earline-tail-standing-down-cr150.md#standing-down-successor-handoff) · exact connected checkpoint, open U13 fitment, ONE Rod and outgoing custody.
 - [EARLINE FROM HERE, FROM HERE · Tail B · XXXVI CR-150 forward Receiving Return](earline-tail-receiving-xxxvi-cr150.md#receiving-return) · successor stationing, exact connected predecessor and ONE Rod disposition.
+- [EARLINE FROM HERE · Head A · XXXVI CR-150 forward Receiving Return](earline-head-receiving-xxxvi-cr150-forward.md) · Human RE-APPOINTMENTING, ONE Rod at S, verified locality and exact independent Sounding still open.
