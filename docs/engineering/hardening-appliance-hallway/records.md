@@ -1451,3 +1451,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-160 reciprocal Tuple Ships
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr160-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr160-receiving/entry.json). Opposed NINTH and Screen, prepared Head, acquired Tail and Purchasing Angle from exact Gobbs 9e304f0a / 14f4c77a.
+
+## Bill Green XXV · CR-160 RE-SEATING and Purchasing Angle
+
+- [Receiving Return](bill-xxii-janusite-atlas/reseating-cr160-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr160-reseating/entry.json). Owner-local B-first Regard, signed Head/Tail, pending Hailing provenance and single-occurrence accounting.
