@@ -1052,3 +1052,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-161 · CUBICAL Letter Cage, Longhouse Near and two-way Ray
 
 - [Receiving Return](gobbs-groundward-standing/cage-ray-cr161-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr161-cage-ray-supplement-xxxvi.json)
+- [Engineering Return](gobbs-groundward-standing/cage-ray-cr161-xxxvi.md#engineering-return) · [Signed A/B and ordinary evidence](gobbs-groundward-standing/cage-ray-cr161-a-b.json) · [Hallway Return](returns/gobbs-cr161-cage-ray-supplement-xxxvi.json)
