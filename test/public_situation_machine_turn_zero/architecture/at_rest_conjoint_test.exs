@@ -273,6 +273,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a.rays.elected_closure == nil
   end
 
+  test "the two invariant allocations stay fixed during apparent and displaced OAG readings" do
+    for chart <- ["A", "B"] do
+      read = read(CardMotor.initial(), chart).tupleship.five_seven
+      assert read.authored.current_draft == nil
+      assert read.authored.retained == nil
+
+      for pair <- [read.oag.here, read.oag.over_across] do
+        assert_in_delta pair.invariant, 1.5, 1.0e-9
+
+        for {trial, value} <- Enum.zip(pair.trials, [1.25, 1.5, 1.75]) do
+          assert_in_delta trial.apparent, value, 1.0e-9
+          assert trial.inverse_residual < 1.0e-9
+        end
+      end
+
+      assert_in_delta read.oag.displaced_control.wrong_fixed_origin_residual, 0.25, 1.0e-9
+      assert read.oag.displaced_control.matching_origin_residual < 1.0e-9
+      assert read.diameter.both_views[chart].vanishing_toward.finite == nil
+
+      assert read.diameter.both_views[chart].return ==
+               Enum.reverse(read.diameter.both_views[chart].endpoints)
+
+      assert_in_delta read.territories.seven.three_toward_four.up,
+                      -read.territories.seven.four_toward_three.up,
+                      1.0e-9
+    end
+  end
+
   test "the reciprocal Gallery uses one fixed plan, both originating courses and one ordered Letter" do
     a = read(CardMotor.initial(), "A").tupleship.reciprocal_gallery
     b = read(CardMotor.initial(), "B").tupleship.reciprocal_gallery

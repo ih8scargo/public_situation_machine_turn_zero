@@ -28,6 +28,11 @@ export class AtRestTupleship {
     this.galleryDoor = panel.querySelector("[data-tuple-survey-door]")
     this.galleryView = panel.querySelector("[data-tuple-survey-view]")
     this.galleryDetails = panel.querySelector("[data-tuple-survey-details]")
+    this.addressReading = panel.querySelector("[data-tuple-address-reading]")
+    this.addressPhase = panel.querySelector("[data-tuple-address-phase]")
+    this.authoredAddress = panel.querySelector("[data-tuple-authored-address]")
+    this.addressStatus = panel.querySelector("[data-tuple-address-status]")
+    this.addressRows = panel.querySelector("[data-tuple-address-rows]")
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -62,6 +67,8 @@ export class AtRestTupleship {
         this.mode = "rail-corners"
       } else if (field === this.crossingView || field === this.crossingTarget) {
         this.mode = "ninth-crossing"
+      } else if (field === this.addressPhase || field === this.authoredAddress) {
+        this.mode = "authored-addresses"
       } else if (field === this.galleryDoor || field === this.galleryView) {
         if (this.mode !== "reciprocal-gallery") {
           this.mode = "survey"
@@ -166,6 +173,10 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action === "five-seven" || action === "authored-addresses") {
+      this.mode = action
+      if (action === "authored-addresses")
+        this.addressPhase.value = this.reading.five_seven.authored.retained ? "retained" : "current_draft"
     } else if (action === "reciprocal-return") {
       this.galleryPosition = null
       this.mode = "elevator"
@@ -705,6 +716,76 @@ export class AtRestTupleship {
     }
   }
 
+  presentTerritories() {
+    const {diameter, territories: {five, seven}, oag, chart} = this.reading.five_seven
+    const format = point => point.map(value => Number(value.toFixed(6))).join(", ")
+    const shown = diameter.both_views[chart]
+    const interpretation = point => point.finite ? format(point.finite) : "ideal direction at infinity"
+
+    this.output.textContent = `FIVE and SEVEN · Chart ${chart} · ordered Table diameter and invariant Crossing`
+    this.galleryDetails.textContent = [
+      `Table diameter ${format(diameter.from)} toward ${format(diameter.toward)}, return in the opposite order. Length ${diameter.length.toFixed(6)} EX-TENTS.`,
+      `Vanishing from ${format(shown.vanishing_from.homogeneous)}, ${interpretation(shown.vanishing_from)}. Vanishing toward ${format(shown.vanishing_toward.homogeneous)}, ${interpretation(shown.vanishing_toward)}.`,
+      `FIVE from Table ${format(five.from_table)} through TWO ${format(five.through_two)} and THREE ${format(five.through_three)}. Subsequent FOUR ${format(five.subsequent_four)}. SEVEN signed UP from THREE toward FOUR ${seven.three_toward_four.up.toFixed(6)} and from FOUR toward THREE ${seven.four_toward_three.up.toFixed(6)}.`,
+      `Invariant FOR HERE ${oag.here.invariant.toFixed(2)} and FOR OVER ACROSS ${oag.over_across.invariant.toFixed(2)} EX-TENTS. Apparent from their shifted local references ${oag.here.trials.map(row => row.apparent.toFixed(2)).join(", ")} and ${oag.over_across.trials.map(row => row.apparent.toFixed(2)).join(", ")}.`,
+      `The deliberate displaced reference returns a ${oag.displaced_control.wrong_fixed_origin_residual.toFixed(6)} EX-TENT mismatch when read as the fixed origin. Matching inverse residual ${oag.displaced_control.matching_origin_residual.toFixed(9)}.`
+    ].join("\n")
+
+    this.galleryPlan.replaceChildren()
+    const {svg} = this.galleryDrawing()
+    for (const [index, key] of ["B", "A"].entries()) {
+      const view = diameter.both_views[key]
+      const left = 445 * index
+      const endpoints = view.endpoints.map(format)
+      svg("text", {x: left + 20, y: 28, fill: "#f0eadf"}, `Tuple Ship ${key} · Table diameter`)
+      svg("line", {x1: left + 52, y1: 94, x2: left + 393, y2: 94, stroke: "#8ddfcc", "stroke-width": 3})
+      svg("path", {d: `M${left + 52} 94l11 -6v12zM${left + 393} 94l-11 -6v12z`, fill: "#8ddfcc"})
+      svg("text", {x: left + 20, y: 118, fill: "#f0eadf", "font-size": 13}, endpoints[0])
+      svg("text", {x: left + 296, y: 118, fill: "#f0eadf", "font-size": 13}, endpoints[1])
+      svg("text", {x: left + 20, y: 153, fill: "#f7c776", "font-size": 13},
+        `Ideal from ${format(view.vanishing_from.direction)} · toward ${format(view.vanishing_toward.direction)}`)
+      svg("text", {x: left + 20, y: 201, fill: "#f0eadf", "font-size": 13},
+        `FOR HERE ${oag.here.invariant.toFixed(2)} · FOR OVER ACROSS ${oag.over_across.invariant.toFixed(2)}`)
+      svg("text", {x: left + 20, y: 225, fill: "#91beb0", "font-size": 13},
+        `Apparent ${oag.here.trials.map(row => row.apparent.toFixed(2)).join(" · ")} EX-TENTS`)
+    }
+    this.galleryPlan.setAttribute("aria-label", "Table diameter in both views and apparent versus invariant Crossing extents")
+  }
+
+  presentAddresses() {
+    const {authored, chart} = this.reading.five_seven
+    const occurrence = authored[this.addressPhase.value]
+    const addresses = occurrence?.addresses ?? []
+    const option = this.authoredAddress.value
+    this.options(this.authoredAddress, addresses.map(row => [row.address, row.address]), option)
+    const selected = addresses.find(row => row.address === Number(this.authoredAddress.value))
+    const status = this.appliance.context.restep
+    const exactLock = status?.token && status.prepared?.draft_revision === occurrence?.term
+    const format = point => point?.map(value => Number(value.toFixed(6))).join(", ") ?? "unregistered"
+
+    this.output.textContent = `Authored addresses · Chart ${chart} · current TURN ${authored.turn}`
+    this.addressStatus.textContent = selected
+      ? `${occurrence.phase}, ${addresses.length} addresses. Previous ${selected.predecessor ?? "start"}. Address ${selected.address}. Next ${selected.successor ?? "end"}. ${selected.authored_head ? "Filed authored Head" : "Individual spatial point unregistered"}${selected.position ? " at " + format(selected.position) : ""}.`
+      : "No addressed authored occurrence in this selected phase."
+    this.galleryDetails.textContent = [
+      authored.phase_reference,
+      `File ${occurrence?.file?.label ?? "owner-local"}. Current Cross ${exactLock ? "LOCKED" : "unlocked"}.`,
+      occurrence?.head_view ? `Prepared Head Eye ${format(occurrence.head_view.origin)} toward ${format(occurrence.head_view.eye_target)}. Filed Tail and Purchase await the forward guard.` : "",
+      occurrence?.tail ? `Retained TURN ${occurrence.turn}. Head ${format(occurrence.head.point)}. Separate terminal Tail ${format(occurrence.tail.point)}. Purchasing Angle ${occurrence.signed_angle.toFixed(9)}°.` : "",
+      occurrence?.road?.shape ? `Developed Road ${occurrence.road.shape.developed.toFixed(9)}. Endpoint chord ${occurrence.road.shape.end_chord.toFixed(9)}. Reciprocal debit ${occurrence.reciprocal_debit}.` : ""
+    ].filter(Boolean).join("\n")
+    this.addressRows.replaceChildren(...addresses.map(row => {
+      const tr = document.createElement("tr")
+      for (const value of [row.predecessor ?? "start", row.address, row.successor ?? "end",
+        row.authored_head ? "Filed Head" : "Authored order"]) {
+        const cell = document.createElement("td")
+        cell.textContent = value
+        tr.append(cell)
+      }
+      return tr
+    }))
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
@@ -714,13 +795,20 @@ export class AtRestTupleship {
     this.crossingDetails.hidden = this.mode !== "ninth-crossing"
     this.reseatingDetails.hidden = this.mode !== "reseating"
     const reciprocal = this.mode === "reciprocal-gallery"
-    this.galleryPlan.style.display = reciprocal || this.mode === "survey" ? "" : "none"
-    this.galleryDetails.hidden = !reciprocal && this.mode !== "survey"
+    const territories = this.mode === "five-seven"
+    const addresses = this.mode === "authored-addresses"
+    this.galleryPlan.style.display = reciprocal || territories || this.mode === "survey" ? "" : "none"
+    this.galleryDetails.hidden = !reciprocal && !territories && !addresses && this.mode !== "survey"
+    this.addressReading.hidden = !addresses
     for (const button of this.panel.querySelectorAll('[data-tuple-action^="reciprocal-"][aria-pressed]')) {
       button.setAttribute("aria-pressed", reciprocal &&
         button.dataset.tupleAction === `reciprocal-${this.galleryPosition.originator}-${this.galleryPosition.viewer}`)
     }
-    if (reciprocal) {
+    if (territories) {
+      this.presentTerritories()
+    } else if (addresses) {
+      this.presentAddresses()
+    } else if (reciprocal) {
       this.presentReciprocalGallery()
     } else if (this.mode === "survey") {
       this.presentSurvey()

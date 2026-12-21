@@ -1559,6 +1559,9 @@
               <button type="button" data-tuple-action="reciprocal-A-A" aria-pressed="false">A furnishes toward B</button>
               <button type="button" data-tuple-action="reciprocal-A-B" aria-pressed="false">B regards A approaching</button>
               <button type="button" data-tuple-action="reciprocal-return">Return from reciprocal Gallery</button>
+              <button type="button" data-tuple-action="five-seven">Read FIVE and SEVEN territories</button>
+              <button type="button" data-tuple-action="authored-addresses">Read ordered authored addresses</button>
+
             </div>
             <label>Body and Gallery view
               <select data-tuple-survey-view>
@@ -1666,6 +1669,23 @@
             style="display:none;width:100%;background:#152c30"
           ></svg>
           <pre data-tuple-survey-details aria-label="Signed Gallery, Body and Handle reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
+          <div data-tuple-address-reading hidden>
+            <label>Read from
+              <select data-tuple-address-phase>
+                <option value="current_draft">Current authored draft</option>
+                <option value="retained">Retained occurrence</option>
+              </select>
+            </label>
+            <label>Authored address <select data-tuple-authored-address></select></label>
+            <p data-tuple-address-status role="status"></p>
+            <details>
+              <summary>All ordered addresses</summary>
+              <table>
+                <thead><tr><th scope="col">Previous</th><th scope="col">Address</th><th scope="col">Next</th><th scope="col">Witness</th></tr></thead>
+                <tbody data-tuple-address-rows></tbody>
+              </table>
+            </details>
+          </div>
           <pre data-tuple-crossing-details aria-label="Signed NINTH Crossing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           <pre data-tuple-reseating-details aria-label="Signed RE-SEATING and Purchasing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           <pre data-tuple-plane-detail hidden style="white-space:pre-wrap"></pre>

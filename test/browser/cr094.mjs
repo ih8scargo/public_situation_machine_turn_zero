@@ -8,7 +8,9 @@ const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "u
 const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
 const ninthCrossingOnly = process.env.PSM_CR159_NINTH_RESTEP === "1"
 const reseatingOnly = process.env.PSM_CR160_PURCHASE_RESTEP === "1"
-const reciprocalGallery = process.env.PSM_CR162_GALLERY === "1"
+const addressTrace = process.env.PSM_CR162_ADDRESSES === "1"
+const retainedAddresses = process.env.PSM_CR162_RETAINED_ADDRESSES === "1"
+const reciprocalGallery = process.env.PSM_CR162_GALLERY === "1" || addressTrace
 const galleryHandleOnly = process.env.PSM_CR161_INDEPENDENT_RESTEP === "1" || reciprocalGallery
 const isolatedWitness = akimboOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
@@ -206,6 +208,19 @@ async function furnish(actor, pivot = 9) {
       await $("native-iii").locator('[data-native-iii="'+name+'"]').press("Enter")
     }
     const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
+    const trace = []
+    const record = async phase => {
+      if (!addressTrace) return
+      const context = await state()
+      trace.push({
+        phase, turn: context.acquired?.turn ?? context.prepared?.preceding,
+        locked: Boolean(context.token), term: context.acquired?.draft_revision ?? context.prepared?.draft_revision,
+        markCount: context.acquired?.marks.count ?? context.prepared?.mark_count,
+        head: context.prepared?.head?.projected, lockedSquare: context.elected_line?.charts,
+        optical: context.prepared?.optical?.eye, lockedAddress: context.elected_line?.address,
+        acquiredSquare: context.acquired?.signed_corners, budget: context.acquired?.budget ?? context.prepared?.budget
+      })
+    }
     assert.equal((await state()).isolated,true)
     if (ninthCrossingOnly || reseatingOnly || galleryHandleOnly) {
       const foreign = await send("at-rest-rooming-fashion",
@@ -213,7 +228,9 @@ async function furnish(actor, pivot = 9) {
       assert.ok(foreign.refusal)
       assert.equal((await state()).acquired, null)
     }
+    await record("before election")
     await opticalRegard(pivot)
+    await record("approach and RE-SEATING")
     const saved=await savePending()
     await act("material-lock")
     await page.locator('[data-native-iii="material-unlock"]').waitFor()
@@ -224,6 +241,7 @@ async function furnish(actor, pivot = 9) {
     assert.equal(a.turn,0)
     assert.equal(await regard(actor,"B"),null)
     assert.deepEqual(await state(),lock)
+    await record("immediately before guarded RE-STEP")
     const sweep = {action:"restep-sweep", token:lock.token, from:[300,0], toward:[300,54]}
     if (isolatedWitness) {
       const moved = await send("at-rest-native-iii", {...sweep, face:"A", paired_preview:[1,0]})
@@ -233,6 +251,7 @@ async function furnish(actor, pivot = 9) {
     }
     await act("restep-accessible")
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state:"attached"})
+    await record("immediately after guarded RE-STEP")
     const acquired=(await state()).acquired
     assert.equal(acquired.saved_rooming.pending,saved.id)
     const b=await regard(actor,"B")
@@ -292,6 +311,27 @@ async function furnish(actor, pivot = 9) {
         const same = (await reading()).local.filed_tail
         assert.deepEqual(same.budget, filed.budget)
         assert.deepEqual(same.section.receiver.corners, acquired.signed_corners.A)
+        if (addressTrace) {
+          const panel = conjoint.locator("[data-conjoint-tupleship]")
+          await panel.locator('[data-tuple-action="authored-addresses"]').press("Enter")
+          const retained = await actor.hook.evaluate(el => window.liveSocket.owner(el).getHook(el)
+            .appliance.conjointRegard.measurement?.tupleship?.five_seven?.authored?.retained)
+          assert.equal(retained.term, same.budget.term)
+          assert.equal(retained.turn, 1)
+          const selector = panel.locator("[data-tuple-authored-address]")
+          assert.equal(await selector.locator("option").count(), acquired.marks.count)
+          await selector.selectOption(String(acquired.marks.count))
+          await panel.locator("[data-tuple-address-status]").getByText(/Next end/).waitFor()
+          await record("reciprocal Regarding")
+          trace.at(-1).addressRows = retained.addresses
+          await conjoint.locator('[data-conjoint-action="return"]').press("Enter")
+          await record("Return")
+          await page.reload()
+          await page.waitForFunction(() => window.liveSocket?.isConnected() &&
+            window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.restep?.acquired)
+          assert.deepEqual((await state()).acquired, acquired)
+          await record("reload")
+        }
         assert.deepEqual((await state()).acquired, acquired)
       }
       if (galleryHandleOnly && process.env.PSM_CR161_CAGE_RAY === "1") {
@@ -319,7 +359,7 @@ async function furnish(actor, pivot = 9) {
         assert.deepEqual((await state()).acquired, acquired)
       }
       return {turn: b.turn, address: acquired.address, signedCorners: acquired.signed_corners,
-        basis: acquired.plane.basis, optical: acquired.optical, marks: acquired.marks}
+        basis: acquired.plane.basis, optical: acquired.optical, marks: acquired.marks, ...(addressTrace && {trace})}
     }
     return b
 }
@@ -368,10 +408,78 @@ async function receive(actor,name,{token,id},source) {
 }
 
 try {
-  const first = await approach(reciprocalGallery ? fixture.pupil : fixture.teacher, layouts[0])
-  const second = await approach(reciprocalGallery ? fixture.teacher : fixture.pupil, layouts[0])
-  const [a, b] = reciprocalGallery ? [second, first] : [first, second]
-  if (reciprocalGallery) {
+  const bFirst = (reciprocalGallery && !addressTrace) || retainedAddresses
+  const first = await approach(bFirst ? fixture.pupil : fixture.teacher, layouts[0])
+  const second = await approach(bFirst ? fixture.teacher : fixture.pupil, layouts[0])
+  const [a, b] = bFirst ? [second, first] : [first, second]
+  if (retainedAddresses) {
+    const panel = b.page.locator("#at-rest-conjoint")
+    const data = () => b.hook.evaluate(el => window.liveSocket.owner(el).getHook(el)
+      .appliance.conjointRegard.measurement?.tupleship?.five_seven?.authored?.retained)
+    const before = (await b.snapshot()).standing
+    await b.open(panel)
+    await panel.and(b.page.locator('[data-chart="A"]')).waitFor()
+    await panel.locator('[data-conjoint-action="B"]').press("Enter")
+    await panel.and(b.page.locator('[data-chart="B"]')).waitFor()
+    const tuple = panel.locator("[data-conjoint-tupleship]")
+    await b.open(tuple)
+    await tuple.locator('[data-tuple-action="authored-addresses"]').press("Enter")
+    const addresses = tuple.locator("[data-tuple-authored-address]")
+    assert.equal(await addresses.locator("option").count(),17)
+    await addresses.selectOption("17")
+    await tuple.locator("[data-tuple-address-status]").getByText(/Next end/).waitFor()
+    const retained = await data()
+    assert.equal(retained.turn, 1)
+    assert.equal(retained.reciprocal_debit, 0)
+    await panel.locator('[data-conjoint-action="A"]').press("Enter")
+    await panel.and(b.page.locator('[data-chart="A"]')).waitFor()
+    const reciprocal = await data()
+    assert.equal(retained.term, reciprocal.term)
+    assert.deepEqual(retained.file, reciprocal.file)
+    assert.deepEqual(retained.stringing, reciprocal.stringing)
+    assert.deepEqual(retained.chaining, reciprocal.chaining)
+    await panel.locator('[data-conjoint-action="return"]').press("Enter")
+    await b.page.reload()
+    await b.page.waitForFunction(() => window.liveSocket?.isConnected() &&
+      window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.restep?.acquired)
+    assert.deepEqual((await b.snapshot()).standing, before)
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,retained,reciprocal,reloadExact:true}))
+    console.log("Continuing CR-162 · retained 17-address B-first exact Return without advance ·", build)
+  } else if (addressTrace) {
+    const panel = a.page.locator("#at-rest-conjoint")
+    await a.open(panel)
+    await panel.and(a.page.locator('[data-chart="A"]')).waitFor()
+    const tuple = panel.locator("[data-conjoint-tupleship]")
+    await a.open(tuple)
+    await tuple.locator('[data-tuple-action="five-seven"]').press("Enter")
+    await tuple.locator("[data-tuple-survey-details]").getByText(/Invariant FOR HERE 1.50 and FOR OVER ACROSS 1.50/).waitFor()
+    await tuple.locator('[data-tuple-action="authored-addresses"]').press("Enter")
+    const addresses = tuple.locator("[data-tuple-authored-address]")
+    assert.equal(await addresses.locator("option").count(),31)
+    await addresses.selectOption("1")
+    await tuple.locator("[data-tuple-address-status]").getByText(/Previous start/).waitFor()
+    await addresses.selectOption("31")
+    await tuple.locator("[data-tuple-address-status]").getByText(/Next end/).waitFor()
+    const cdp = await a.page.context().newCDPSession(a.page)
+    try {
+      const {nodes} = await cdp.send("Accessibility.getFullAXTree")
+      assert.ok(nodes.some(node => node.name?.value === "Authored address"))
+      assert.ok(nodes.some(node => node.name?.value?.includes("Address 31. Next end.")))
+    } finally {
+      await cdp.detach()
+    }
+    await panel.locator('[data-conjoint-action="return"]').press("Enter")
+    const unaffected = (await b.snapshot()).standing
+    const result = await furnish(a)
+    await b.page.reload()
+    await b.page.waitForFunction(() => window.liveSocket?.isConnected() &&
+      window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.standing)
+    assert.deepEqual((await b.snapshot()).standing, unaffected)
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result,otherOwnerRemainedAtEnteringStanding:true}))
+    console.log("Continuing CR-162 · 31-address before, locked, filed, reciprocal and reload trace ·", build)
+  } else if (reciprocalGallery) {
     const panel = b.page.locator("#at-rest-conjoint")
     await b.open(panel)
     await panel.and(b.page.locator('[data-chart="A"]')).waitFor()
