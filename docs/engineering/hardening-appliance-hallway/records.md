@@ -951,3 +951,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [XXXVI Successor Receiving Return after CR-149](gobbs-groundward-standing/receiving-xxxvi-cr149-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-xxxvi-cr149/return.json)
 - Gobbs · [CR-150 Receiving Return](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#receiving-return)
 - Gobbs · [CR-150 Interim Engineering Return · Braining Stemming](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-150 Conjoint source follow-through](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#conjoint-source-follow-through)
