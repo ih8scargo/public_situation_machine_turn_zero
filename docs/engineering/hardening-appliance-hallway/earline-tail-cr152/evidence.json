@@ -1,0 +1,3067 @@
+{
+  "course": {
+    "B": {
+      "zero": {
+        "upper": {
+          "office": "Ray for Regarding FROM HERE",
+          "mounted_ray_origin": null,
+          "native_eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "pretend": {
+            "reference": [
+              [
+                6.0,
+                2.0629999999999993,
+                -1.1680000000000001
+              ],
+              [
+                6.0,
+                2.1384519714785495,
+                -1.1680000000000001
+              ]
+            ],
+            "degrees": 45
+          },
+          "regarding_updates": "Pivoting retains lower ZERO Standing."
+        },
+        "lower": {
+          "update": "Optional through the first qualified RE-STEP toward the new locality.",
+          "source": "CardThreshold.source/0#/paths/c-voice \u00b7 TraversalingPurchase.medium/0",
+          "office": "Voicing Boxing TOWARD \u00b7 Standing FOR Standing",
+          "through_sacral": [
+            [
+              6.0,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ],
+          "originating_pinning": null,
+          "bodily": {
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "left_hip": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            "right_hip": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            "sides": [
+              0.3499999999999994,
+              0.21035683967962598,
+              0.2103568396796261
+            ],
+            "vertical_rises": [
+              0.3880000000000001,
+              0.3880000000000001,
+              0.4680000000000002
+            ]
+          },
+          "groundward_folder": null,
+          "native_mouth": [
+            6.0,
+            2.0629999999999993,
+            -1.1680000000000001
+          ]
+        },
+        "signed_resolution": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null,
+          "sixth": "invariant SIXTH"
+        }
+      },
+      "ground": {
+        "paths": [
+          {
+            "id": "foot-seat",
+            "native": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "source": "Bodily Standing \u00b7 199f5e34a5354eaaef663561bc6de62da796a9a5 \u00b7 specifications",
+            "target": "seat",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "office": "FROM DOWN UNDER \u00b7 Foot Restinging toward the Seat",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ],
+                "native_thing": "seat"
+              },
+              "originating": {
+                "source": "Bodily Standing \u00b7 199f5e34a5354eaaef663561bc6de62da796a9a5 \u00b7 specifications",
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ]
+              }
+            }
+          },
+          {
+            "id": "sacral-zero",
+            "native": [
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+            "target": "seated-human",
+            "direction": [
+              0.0,
+              0.1571150487351316,
+              0.9875803063351136
+            ],
+            "office": "Sacral PITTONING toward Groundward ZERO \u00b7 comparison",
+            "points": [
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "native_thing": "seated-human"
+              },
+              "originating": {
+                "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+                "point": [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ]
+              }
+            }
+          },
+          {
+            "id": "hips",
+            "native": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+            "target": "seated-human",
+            "direction": [
+              -0.8894479122417938,
+              -0.25347513299558866,
+              0.3803061508332233
+            ],
+            "office": "Differentiated Hip and sacral landmarks",
+            "points": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  5.842418738324553,
+                  1.95909709009775,
+                  -0.78
+                ],
+                "native_thing": "seated-human"
+              },
+              "originating": {
+                "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+                "point": [
+                  6.187101451878825,
+                  1.8983202279143248,
+                  -0.78
+                ]
+              }
+            }
+          },
+          {
+            "id": "eye",
+            "native": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "source": "NinthPerch.read/0#/optics/eye",
+            "target": "regarding-eye",
+            "direction": [
+              0.22064335530085488,
+              0.6619300659025651,
+              -0.7163554268767753
+            ],
+            "office": "Ray FOR Regarding",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              [
+                7.5,
+                6.52,
+                -6.1
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "native_thing": "regarding-eye"
+              },
+              "originating": {
+                "source": "NinthPerch.read/0#/optics/eye",
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -1.23
+                ]
+              }
+            }
+          },
+          {
+            "id": "light",
+            "native": [
+              [
+                3,
+                3.63,
+                -1
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "source": "NinthPerch.read/0#/optics/aimed_light",
+            "target": "projectioning-light",
+            "direction": [
+              0.36665173836028586,
+              0.6110862306004767,
+              -0.701526992729347
+            ],
+            "office": "Independent Projectioning Light",
+            "points": [
+              [
+                6.0,
+                4.02,
+                -3.23
+              ],
+              [
+                7.5,
+                6.52,
+                -6.1
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  7.5,
+                  6.52,
+                  -6.1
+                ],
+                "native_thing": "projectioning-light"
+              },
+              "originating": {
+                "source": "NinthPerch.read/0#/optics/aimed_light",
+                "point": [
+                  6.0,
+                  4.02,
+                  -3.23
+                ]
+              }
+            }
+          },
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "source": "source-world.json#/fixed/zero_one/0\u20131",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "office": "XT TO XT",
+            "points": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "source-world.json#/fixed/zero_one/0\u20131",
+                "point": [
+                  6.0,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ]
+              }
+            }
+          },
+          {
+            "id": "xt-toward-yt",
+            "native": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "office": "XT TOWARD YT",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -8.0
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt",
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              }
+            }
+          },
+          {
+            "id": "yt-toward-yt",
+            "native": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytTowardYt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "office": "YT TOWARD YT \u00b7 COMMON ONWARD",
+            "points": [
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -7.23
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 ytTowardYt",
+                "point": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              }
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "office": "YT TO XT",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -8.0
+                ]
+              }
+            }
+          },
+          {
+            "id": "half-here",
+            "native": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "office": "HALF FOR HERE",
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.0,
+                  1.5199999999999996,
+                  -0.6000000000000001
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+                "point": [
+                  6.0,
+                  2.0199999999999996,
+                  -0.6000000000000001
+                ]
+              }
+            }
+          },
+          {
+            "id": "half-across",
+            "native": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+            "target": "working-seam",
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+            "points": [
+              [
+                6.0,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "pinning": {
+              "chart": "B",
+              "receiving": {
+                "point": [
+                  6.5,
+                  1.5199999999999996,
+                  -0.6000000000000001
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+                "point": [
+                  6.0,
+                  1.5199999999999996,
+                  -0.6000000000000001
+                ]
+              }
+            }
+          }
+        ],
+        "prepared_step": {
+          "chart": "B",
+          "points": [
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            [
+              6.0,
+              1.5199999999999996,
+              -0.6000000000000001
+            ],
+            [
+              6.5,
+              1.5199999999999996,
+              -0.6000000000000001
+            ]
+          ],
+          "developed": 1.0,
+          "chord": 0.7071067811865476,
+          "order": [
+            {
+              "id": "half-here",
+              "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+              "office": "HALF FOR HERE"
+            },
+            {
+              "id": "half-across",
+              "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+              "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+            }
+          ]
+        },
+        "computers": {
+          "chart": "B",
+          "real_real": {
+            "source": "Grounding.ordinary_resources/6",
+            "standing": "Elect a current File through the authorized Groundward Folder.",
+            "office": "REAL REAL TERRESTRIAL COMPUTER",
+            "point": null
+          },
+          "real_pretend": {
+            "standing": "Source Filing apparatus through its little lateral Door.",
+            "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "signed": [
+                6.0,
+                1.9680000000000004,
+                -0.06199999999999983
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+              "inverse_residual": 1.1102230246251565e-16
+            }
+          },
+          "pretend_pretend": {
+            "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+            "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                6,
+                1.5,
+                -2
+              ],
+              "signed": [
+                9.0,
+                3.0199999999999996,
+                -1.1
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "door_assignment": {
+            "required": "Signed Door-to-computer face identification.",
+            "standing": "held"
+          }
+        }
+      },
+      "first_succession": {
+        "refusal": "TerminalBearinging.read/1 requires two consecutive authored receipts on the same signed material and Holding."
+      },
+      "cushion": {
+        "comparisons": [
+          {
+            "office": "Posterior at Cushion\u2013Pan face",
+            "point": [
+              6.0,
+              1.9299999999999993,
+              -0.7
+            ],
+            "axis_miss": 1.8292348127017486,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.8319661568926435
+          },
+          {
+            "office": "Sacral PITTONING",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "axis_miss": 1.9080421903092184,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.9106608804285496
+          },
+          {
+            "office": "Groundward axis foot",
+            "point": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "axis_miss": 1.7464249196572983,
+            "axis_parameter": -3.4285714285714275,
+            "finite_contact": false,
+            "segment_miss": 2.118962010041709
+          }
+        ],
+        "plan_separation": 1.3104197800704935,
+        "loaded_center": null,
+        "occupied_travel": null,
+        "actual_transmission": null
+      },
+      "needle_path": [
+        [
+          5.3,
+          3.6199999999999997,
+          -0.8
+        ],
+        [
+          5.3,
+          3.6199999999999997,
+          -1.1500000000000001
+        ]
+      ],
+      "axles": {
+        "mounted_joint": null
+      },
+      "cloth": {
+        "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+        "appointed_seventh_elevation": 35.264389683,
+        "loaded_deformation": null,
+        "prepared_elevation": 45,
+        "ordered_purchases": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "signed_elevation_difference": -9.735610317000003,
+        "width_and_height": [
+          0.96,
+          0.22
+        ]
+      },
+      "active_fitment": {
+        "candidates": [
+          {
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock_length": 0.21307275752662505,
+            "radius_limit": 0.007893522173763786,
+            "first_xt_gap": 0.7977560743099112,
+            "finite_reach": [
+              [
+                -45,
+                false
+              ],
+              [
+                -2,
+                false
+              ],
+              [
+                -1,
+                false
+              ],
+              [
+                0,
+                true
+              ],
+              [
+                1,
+                true
+              ],
+              [
+                2,
+                true
+              ],
+              [
+                45,
+                false
+              ]
+            ]
+          },
+          {
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock_length": 0.2540177159176108,
+            "radius_limit": 0.005021355173865384,
+            "first_xt_gap": 0.7977560743099112,
+            "finite_reach": [
+              [
+                -45,
+                false
+              ],
+              [
+                -2,
+                false
+              ],
+              [
+                -1,
+                false
+              ],
+              [
+                0,
+                true
+              ],
+              [
+                1,
+                true
+              ],
+              [
+                2,
+                false
+              ],
+              [
+                45,
+                false
+              ]
+            ]
+          }
+        ],
+        "qualified_candidate": null,
+        "conjoint_support": {
+          "source": "TraversalingPurchase.medium/0 \u00b7 Groundward and sacral line at SeatEqualization upper Cushion",
+          "parameter": 1.1636363636363638,
+          "point": [
+            6.0,
+            1.816363636363636,
+            -0.8800000000000001
+          ],
+          "actual_contact": null,
+          "grounding_line": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ],
+          "inside_cushion_face": true,
+          "inside_projected_support": false,
+          "pressure_law": null,
+          "projected_support": [
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.8800000000000001
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.8800000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.8800000000000001
+            ]
+          ],
+          "support_edge_margins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "support_minimum": -0.027539882582141254,
+          "three_native_pittons": [
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ]
+        },
+        "conjoint_trial": {
+          "course": {
+            "reverse": [
+              [
+                6.0,
+                1.5299999999999994,
+                -1.52
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.0,
+                1.816363636363636,
+                -0.8800000000000001
+              ]
+            ],
+            "forward": [
+              [
+                6.0,
+                1.816363636363636,
+                -0.8800000000000001
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.0,
+                1.5299999999999994,
+                -1.52
+              ]
+            ],
+            "native_path": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.0,
+                1.92,
+                -3.49
+              ]
+            ],
+            "native_shaft": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ]
+            ],
+            "return_requires_sliding_connection": true
+          },
+          "stock": {
+            "length": 0.27243772508517766,
+            "maximum_radius_from_faces": 0.004400869393409299,
+            "axis": [
+              0.6607014500055861,
+              0.6740489540461025,
+              0.33035072500279306
+            ],
+            "cushion_stock_interval": [
+              0,
+              1
+            ],
+            "ends": [
+              [
+                6.0,
+                1.816363636363636,
+                -0.8800000000000001
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ]
+            ],
+            "expanded_occupied_pan_interval": null,
+            "isolated_sleeve": {
+              "installed": null,
+              "axis": [
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "bore_radius": 0.004400869393409299,
+              "cushion_lateral_edge_margin": 0.13196276697022694,
+              "shaft_radius": 0.0022004346967046495,
+              "simulated_radial_clearance": 0.0022004346967046495
+            },
+            "occupied_pan_centerline": null,
+            "probe_radius": 0.0022004346967046495,
+            "support_pan_centerline": null
+          },
+          "first_xt_axis": {
+            "finite_lateral_gap": 0.7977560743099112,
+            "mounted": null,
+            "closest_pair": [
+              [
+                6.0,
+                2.5970491803278684,
+                -0.29245901639344263
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ]
+            ],
+            "native_axis": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                4.02,
+                -2.0
+              ]
+            ]
+          },
+          "second_xt_face": {
+            "span": 1.3886890673745662,
+            "mounted": null,
+            "contact": {
+              "incidence": -0.9889560407823949,
+              "axial_radius_limit": 0.09932818109788843,
+              "edge_margin": 0.10000000000000009
+            },
+            "ordered_face": [
+              [
+                7.255921617343571,
+                2.853763090505396,
+                -1.13
+              ],
+              [
+                7.065950280266392,
+                3.085950280266392,
+                -1.13
+              ],
+              [
+                7.065950280266392,
+                3.085950280266392,
+                -1.33
+              ],
+              [
+                7.255921617343571,
+                2.853763090505396,
+                -1.33
+              ]
+            ],
+            "reverse_contact": {
+              "incidence": 0.9889560407823949,
+              "axial_radius_limit": 0.09932818109788843,
+              "edge_margin": 0.10000000000000009
+            },
+            "tie": [
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            ]
+          },
+          "signed_inverse_residual": 4.440892098500626e-16
+        },
+        "conjoint_elected": null
+      },
+      "held": {
+        "whole_mount": null,
+        "authored_file": null
+      }
+    },
+    "A": {
+      "zero": {
+        "upper": {
+          "office": "Ray for Regarding FROM HERE",
+          "mounted_ray_origin": null,
+          "native_eye": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "pretend": {
+            "reference": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ],
+              [
+                3.0,
+                1.568,
+                -2.88154802852145
+              ]
+            ],
+            "degrees": 45
+          },
+          "regarding_updates": "Pivoting retains lower ZERO Standing."
+        },
+        "lower": {
+          "update": "Optional through the first qualified RE-STEP toward the new locality.",
+          "source": "CardThreshold.source/0#/paths/c-voice \u00b7 TraversalingPurchase.medium/0",
+          "office": "Voicing Boxing TOWARD \u00b7 Standing FOR Standing",
+          "through_sacral": [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ],
+          "originating_pinning": null,
+          "bodily": {
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "left_hip": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "right_hip": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "sides": [
+              0.3499999999999994,
+              0.21035683967962598,
+              0.2103568396796261
+            ],
+            "vertical_rises": [
+              0.3880000000000001,
+              0.3880000000000001,
+              0.4680000000000002
+            ]
+          },
+          "groundward_folder": null,
+          "native_mouth": [
+            3,
+            1.568,
+            -2.9570000000000003
+          ]
+        },
+        "signed_resolution": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null,
+          "sixth": "invariant SIXTH"
+        }
+      },
+      "ground": {
+        "paths": [
+          {
+            "id": "foot-seat",
+            "native": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "source": "Bodily Standing \u00b7 199f5e34a5354eaaef663561bc6de62da796a9a5 \u00b7 specifications",
+            "target": "seat",
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "office": "FROM DOWN UNDER \u00b7 Foot Restinging toward the Seat",
+            "points": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3,
+                  1,
+                  -3
+                ],
+                "native_thing": "seat"
+              },
+              "originating": {
+                "source": "Bodily Standing \u00b7 199f5e34a5354eaaef663561bc6de62da796a9a5 \u00b7 specifications",
+                "point": [
+                  3,
+                  0,
+                  -3
+                ]
+              }
+            }
+          },
+          {
+            "id": "sacral-zero",
+            "native": [
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+            "target": "seated-human",
+            "direction": [
+              0.0,
+              -0.9875803063351138,
+              0.1571150487351316
+            ],
+            "office": "Sacral PITTONING toward Groundward ZERO \u00b7 comparison",
+            "points": [
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3,
+                  0,
+                  -3
+                ],
+                "native_thing": "seated-human"
+              },
+              "originating": {
+                "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+                "point": [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ]
+              }
+            }
+          },
+          {
+            "id": "hips",
+            "native": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+            "target": "seated-human",
+            "direction": [
+              -0.889447912241794,
+              -0.3803061508332234,
+              -0.25347513299558894
+            ],
+            "office": "Differentiated Hip and sacral landmarks",
+            "points": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  2.842418738324553,
+                  1.18,
+                  -3.0609029099022496
+                ],
+                "native_thing": "seated-human"
+              },
+              "originating": {
+                "source": "TraversalingPurchase.medium/0 \u00b7 seat, sacral and civic hips",
+                "point": [
+                  3.187101451878825,
+                  1.18,
+                  -3.121679772085675
+                ]
+              }
+            }
+          },
+          {
+            "id": "eye",
+            "native": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "source": "NinthPerch.read/0#/optics/eye",
+            "target": "regarding-eye",
+            "direction": [
+              0.22064335530085485,
+              0.7163554268767754,
+              0.6619300659025645
+            ],
+            "office": "Ray FOR Regarding",
+            "points": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "native_thing": "regarding-eye"
+              },
+              "originating": {
+                "source": "NinthPerch.read/0#/optics/eye",
+                "point": [
+                  3.0,
+                  1.63,
+                  -3.0
+                ]
+              }
+            }
+          },
+          {
+            "id": "light",
+            "native": [
+              [
+                3,
+                3.63,
+                -1
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "source": "NinthPerch.read/0#/optics/aimed_light",
+            "target": "projectioning-light",
+            "direction": [
+              0.366651738360286,
+              0.7015269927293472,
+              0.6110862306004766
+            ],
+            "office": "Independent Projectioning Light",
+            "points": [
+              [
+                3,
+                3.63,
+                -1
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  4.5,
+                  6.5,
+                  1.5
+                ],
+                "native_thing": "projectioning-light"
+              },
+              "originating": {
+                "source": "NinthPerch.read/0#/optics/aimed_light",
+                "point": [
+                  3,
+                  3.63,
+                  -1
+                ]
+              }
+            }
+          },
+          {
+            "id": "xt-to-xt",
+            "native": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "source": "source-world.json#/fixed/zero_one/0\u20131",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "office": "XT TO XT",
+            "points": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3,
+                  0,
+                  -3
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "source-world.json#/fixed/zero_one/0\u20131",
+                "point": [
+                  3,
+                  0,
+                  -2
+                ]
+              }
+            }
+          },
+          {
+            "id": "xt-toward-yt",
+            "native": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "office": "XT TOWARD YT",
+            "points": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                3.0,
+                8.4,
+                -3.0
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3.0,
+                  8.4,
+                  -3.0
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 xtTowardYt",
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              }
+            }
+          },
+          {
+            "id": "yt-toward-yt",
+            "native": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytTowardYt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "office": "YT TOWARD YT \u00b7 COMMON ONWARD",
+            "points": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.1609359488049815,
+                7.63,
+                -2.0501433146141057
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 ytTowardYt",
+                "point": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              }
+            }
+          },
+          {
+            "id": "yt-to-xt",
+            "native": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "office": "YT TO XT",
+            "points": [
+              [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "CollarRegistration.prospective/3 \u00b7 ytToXt",
+                "point": [
+                  3.0,
+                  8.4,
+                  -3.0
+                ]
+              }
+            }
+          },
+          {
+            "id": "half-here",
+            "native": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+            "target": "working-seam",
+            "direction": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "office": "HALF FOR HERE",
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.0,
+                1.0,
+                -3.5
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3.0,
+                  1.0,
+                  -3.5
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+                "point": [
+                  3,
+                  1,
+                  -3
+                ]
+              }
+            }
+          },
+          {
+            "id": "half-across",
+            "native": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+            "target": "working-seam",
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+            "points": [
+              [
+                3.0,
+                1.0,
+                -3.5
+              ],
+              [
+                3.5,
+                1.0,
+                -3.5
+              ]
+            ],
+            "pinning": {
+              "chart": "A",
+              "receiving": {
+                "point": [
+                  3.5,
+                  1.0,
+                  -3.5
+                ],
+                "native_thing": "working-seam"
+              },
+              "originating": {
+                "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+                "point": [
+                  3.0,
+                  1.0,
+                  -3.5
+                ]
+              }
+            }
+          }
+        ],
+        "prepared_step": {
+          "chart": "A",
+          "points": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              3.0,
+              1.0,
+              -3.5
+            ],
+            [
+              3.5,
+              1.0,
+              -3.5
+            ]
+          ],
+          "developed": 1.0,
+          "chord": 0.7071067811865476,
+          "order": [
+            {
+              "id": "half-here",
+              "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+              "office": "HALF FOR HERE"
+            },
+            {
+              "id": "half-across",
+              "source": "ProjectioningManifold.reliable/0 \u00b7 HERE basis \u00b7 commissioned partition",
+              "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+            }
+          ]
+        },
+        "computers": {
+          "chart": "A",
+          "real_real": {
+            "source": "Grounding.ordinary_resources/6",
+            "standing": "Elect a current File through the authorized Groundward Folder.",
+            "office": "REAL REAL TERRESTRIAL COMPUTER",
+            "point": null
+          },
+          "real_pretend": {
+            "standing": "Source Filing apparatus through its little lateral Door.",
+            "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "signed": [
+                3,
+                0.46199999999999986,
+                -3.051999999999999
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "pretend_pretend": {
+            "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+            "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+            "point": {
+              "native": [
+                6,
+                1.5,
+                -2
+              ],
+              "signed": [
+                6,
+                1.5,
+                -2
+              ],
+              "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+              "inverse_residual": 0.0
+            }
+          },
+          "door_assignment": {
+            "required": "Signed Door-to-computer face identification.",
+            "standing": "held"
+          }
+        }
+      },
+      "first_succession": {
+        "refusal": "TerminalBearinging.read/1 requires two consecutive authored receipts on the same signed material and Holding."
+      },
+      "cushion": {
+        "comparisons": [
+          {
+            "office": "Posterior at Cushion\u2013Pan face",
+            "point": [
+              3.0000000000000004,
+              1.0999999999999999,
+              -3.0900000000000003
+            ],
+            "axis_miss": 1.829234812701749,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.8319661568926437
+          },
+          {
+            "office": "Sacral PITTONING",
+            "point": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "axis_miss": 1.9080421903092184,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.9106608804285496
+          },
+          {
+            "office": "Groundward axis foot",
+            "point": [
+              3,
+              0,
+              -3
+            ],
+            "axis_miss": 1.7464249196572983,
+            "axis_parameter": -3.4285714285714275,
+            "finite_contact": false,
+            "segment_miss": 2.118962010041709
+          }
+        ],
+        "plan_separation": 1.3104197800704935,
+        "loaded_center": null,
+        "occupied_travel": null,
+        "actual_transmission": null
+      },
+      "needle_path": [
+        [
+          2.3,
+          1.2,
+          -1.4
+        ],
+        [
+          2.3,
+          1.55,
+          -1.4
+        ]
+      ],
+      "axles": {
+        "mounted_joint": null
+      },
+      "cloth": {
+        "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+        "appointed_seventh_elevation": 35.264389683,
+        "loaded_deformation": null,
+        "prepared_elevation": 45,
+        "ordered_purchases": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "signed_elevation_difference": -9.735610317000003,
+        "width_and_height": [
+          0.96,
+          0.22
+        ]
+      },
+      "active_fitment": {
+        "candidates": [
+          {
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ]
+              ],
+              "forward": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "signed_inverse_residual": 0.0,
+            "stock_length": 0.21307275752662505,
+            "radius_limit": 0.007893522173763786,
+            "first_xt_gap": 0.7977560743099112,
+            "finite_reach": [
+              [
+                -45,
+                false
+              ],
+              [
+                -2,
+                false
+              ],
+              [
+                -1,
+                false
+              ],
+              [
+                0,
+                true
+              ],
+              [
+                1,
+                true
+              ],
+              [
+                2,
+                true
+              ],
+              [
+                45,
+                false
+              ]
+            ]
+          },
+          {
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ]
+              ],
+              "forward": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "signed_inverse_residual": 0.0,
+            "stock_length": 0.2540177159176108,
+            "radius_limit": 0.005021355173865384,
+            "first_xt_gap": 0.7977560743099112,
+            "finite_reach": [
+              [
+                -45,
+                false
+              ],
+              [
+                -2,
+                false
+              ],
+              [
+                -1,
+                false
+              ],
+              [
+                0,
+                true
+              ],
+              [
+                1,
+                true
+              ],
+              [
+                2,
+                false
+              ],
+              [
+                45,
+                false
+              ]
+            ]
+          }
+        ],
+        "qualified_candidate": null,
+        "conjoint_support": {
+          "source": "TraversalingPurchase.medium/0 \u00b7 Groundward and sacral line at SeatEqualization upper Cushion",
+          "parameter": 1.1636363636363638,
+          "point": [
+            3.0,
+            1.28,
+            -3.2036363636363636
+          ],
+          "actual_contact": null,
+          "grounding_line": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          ],
+          "inside_cushion_face": true,
+          "inside_projected_support": false,
+          "pressure_law": null,
+          "projected_support": [
+            [
+              3.187101451878825,
+              1.28,
+              -3.121679772085675
+            ],
+            [
+              2.842418738324553,
+              1.28,
+              -3.0609029099022496
+            ],
+            [
+              3,
+              1.28,
+              -3.175
+            ]
+          ],
+          "support_edge_margins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "support_minimum": -0.027539882582141254,
+          "three_native_pittons": [
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          ]
+        },
+        "conjoint_trial": {
+          "course": {
+            "reverse": [
+              [
+                3.0,
+                1.92,
+                -3.49
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ]
+            ],
+            "forward": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.0,
+                1.92,
+                -3.49
+              ]
+            ],
+            "native_path": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.0,
+                1.92,
+                -3.49
+              ]
+            ],
+            "native_shaft": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ]
+            ],
+            "return_requires_sliding_connection": true
+          },
+          "stock": {
+            "length": 0.27243772508517766,
+            "maximum_radius_from_faces": 0.004400869393409299,
+            "axis": [
+              0.6607014500055862,
+              -0.3303507250027931,
+              0.6740489540461024
+            ],
+            "cushion_stock_interval": [
+              0,
+              1
+            ],
+            "ends": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ]
+            ],
+            "expanded_occupied_pan_interval": null,
+            "isolated_sleeve": {
+              "installed": null,
+              "axis": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "bore_radius": 0.004400869393409299,
+              "cushion_lateral_edge_margin": 0.13196276697022694,
+              "shaft_radius": 0.0022004346967046495,
+              "simulated_radial_clearance": 0.0022004346967046495
+            },
+            "occupied_pan_centerline": null,
+            "probe_radius": 0.0022004346967046495,
+            "support_pan_centerline": null
+          },
+          "first_xt_axis": {
+            "finite_lateral_gap": 0.7977560743099112,
+            "mounted": null,
+            "closest_pair": [
+              [
+                3.0,
+                0.6924590163934425,
+                -2.422950819672131
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ]
+            ],
+            "native_axis": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ]
+          },
+          "second_xt_face": {
+            "span": 1.3886890673745662,
+            "mounted": null,
+            "contact": {
+              "incidence": -0.9889560407823949,
+              "axial_radius_limit": 0.09932818109788843,
+              "edge_margin": 0.10000000000000009
+            },
+            "ordered_face": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ],
+            "reverse_contact": {
+              "incidence": 0.9889560407823949,
+              "axial_radius_limit": 0.09932818109788843,
+              "edge_margin": 0.10000000000000009
+            },
+            "tie": [
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            ]
+          },
+          "signed_inverse_residual": 0.0
+        },
+        "conjoint_elected": null
+      },
+      "held": {
+        "whole_mount": null,
+        "authored_file": null
+      }
+    }
+  },
+  "max_chart_inverse_residual": 8.881784197001252e-16,
+  "executable": "4ce6a3dc5bb44ee39d870523465e127926e4d7fa",
+  "gobbs_seal": "c798047b27789abcefa78b7339fc2103029d1b46",
+  "connected_regarding": [
+    {
+      "synthetic_owner": 1,
+      "input": "pointer",
+      "viewport": [
+        1280,
+        920
+      ],
+      "charts": [
+        {
+          "chart": "B",
+          "disclosure": "UN-VANISHING \u00b7 Voicing Boxing Thing \u00b7 registered chest and Voicing references. Fourth \u00a7NINE \u00b7 originating String Line and Snail House Camera Eye at the FOUR-wide transverse S-E-A-M. Reliable FOUR projectioning comparison. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.",
+          "exact_view_return": true
+        },
+        {
+          "chart": "A",
+          "disclosure": "UN-VANISHING \u00b7 Voicing Boxing Thing \u00b7 registered chest and Voicing references. Fourth \u00a7NINE \u00b7 originating String Line and Snail House Camera Eye at the FOUR-wide transverse S-E-A-M. Reliable FOUR projectioning comparison. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.",
+          "exact_view_return": true
+        }
+      ],
+      "folder_path": [
+        "personal",
+        "garden",
+        "garden-notes"
+      ],
+      "comparison_path": [
+        "personal",
+        "garden",
+        "plans",
+        "garden-log"
+      ],
+      "preview_sources": [
+        "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "Originating File \u00b7 personal \u00b7 priv/grounding/garden-log.json \u00b7 sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      ],
+      "exact_folder_return": true,
+      "ordinary_state_return": true,
+      "post_reload_ordinary_state": true,
+      "start_view": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "reload_view": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "turn": 0,
+      "page_errors": []
+    },
+    {
+      "synthetic_owner": 2,
+      "input": "touch",
+      "viewport": [
+        390,
+        844
+      ],
+      "charts": [
+        {
+          "chart": "A",
+          "disclosure": "UN-VANISHING \u00b7 Voicing Boxing Thing \u00b7 registered chest and Voicing references. Fourth \u00a7NINE \u00b7 originating String Line and Snail House Camera Eye at the FOUR-wide transverse S-E-A-M. Reliable FOUR projectioning comparison. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.",
+          "exact_view_return": true
+        },
+        {
+          "chart": "B",
+          "disclosure": "UN-VANISHING \u00b7 Voicing Boxing Thing \u00b7 registered chest and Voicing references. Fourth \u00a7NINE \u00b7 originating String Line and Snail House Camera Eye at the FOUR-wide transverse S-E-A-M. Reliable FOUR projectioning comparison. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.",
+          "exact_view_return": true
+        }
+      ],
+      "folder_path": [
+        "personal",
+        "garden",
+        "garden-notes"
+      ],
+      "comparison_path": [
+        "personal",
+        "garden",
+        "plans",
+        "garden-log"
+      ],
+      "preview_sources": [
+        "Originating File \u00b7 personal \u00b7 priv/grounding/garden-notes.txt \u00b7 sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "Originating File \u00b7 personal \u00b7 priv/grounding/garden-log.json \u00b7 sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      ],
+      "exact_folder_return": true,
+      "ordinary_state_return": true,
+      "post_reload_ordinary_state": true,
+      "start_view": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "reload_view": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      },
+      "turn": 0,
+      "page_errors": []
+    }
+  ],
+  "focused_native": {
+    "seed": 152,
+    "passed": 20,
+    "failed": 0,
+    "initial_setup": "test database needed existing migrations"
+  },
+  "historical_upper": {
+    "center_A": [
+      15,
+      3,
+      0
+    ],
+    "center_B": [
+      18,
+      5.02,
+      -2.6
+    ],
+    "bearing_B": [
+      0,
+      1,
+      0
+    ],
+    "actual_mount": null
+  },
+  "groundward_world_zero": {
+    "point_A": [
+      3,
+      0,
+      -2
+    ],
+    "point_B": [
+      6,
+      3.0199999999999996,
+      0.4
+    ]
+  },
+  "groundward_first": {
+    "native_reference_path_B": [
+      [
+        6.0,
+        2.0199999999999996,
+        0.3999999999999999
+      ],
+      [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      [
+        6.0,
+        2.0629999999999993,
+        -1.1680000000000001
+      ]
+    ],
+    "comparison_steps_B": {
+      "forward": [
+        [
+          0.0,
+          -0.17499999999999982,
+          -1.0999999999999999
+        ],
+        [
+          0.0,
+          0.21799999999999953,
+          -0.4680000000000002
+        ]
+      ],
+      "reverse": [
+        [
+          -0.0,
+          -0.21799999999999953,
+          0.4680000000000002
+        ],
+        [
+          -0.0,
+          0.17499999999999982,
+          1.0999999999999999
+        ]
+      ]
+    },
+    "prepared_half_course_steps_B": {
+      "forward": [
+        [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "reverse": [
+        [
+          -0.5,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.5,
+          -0.0
+        ]
+      ]
+    },
+    "old_fixed_hips_A": {
+      "left": [
+        3.175,
+        1.18,
+        -3.09
+      ],
+      "right": [
+        2.825,
+        1.18,
+        -3.09
+      ]
+    },
+    "current_native_hips_A": {
+      "left": [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      "right": [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    },
+    "hip_point_differences": [
+      0.033912432778788325,
+      0.033912432778788394
+    ],
+    "actual_loaded_interface": null
+  },
+  "first_missing_occurrence": {
+    "owner": null,
+    "holding": null,
+    "file": null,
+    "slate": null,
+    "term": null,
+    "preceding_turn": null,
+    "road_address": null,
+    "source_revision": null,
+    "receiver_revision": null,
+    "phase": null,
+    "finite_support": null,
+    "loaded_contact": null,
+    "transmission": null,
+    "physical_pinning": null
+  }
+}
