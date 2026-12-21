@@ -1303,3 +1303,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-151 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr151-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr151-receiving/return.json). Human hand-delivery verified. ONE Flag OVER ACROSS. The source-addressed ONE CENTER inquiry is received and operative passage remains held.
+
+## Bill Green XXV · CR-151 signed reciprocal Closure Return
+
+[Source Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.md) · [Sixteen-slot matrix](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.csv) · [Source plate](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr151-reciprocal-closure/return.json). Both chart orders recover the filed Card corners. The forward historical Bearing meets the constitutional plane outside its finite square. All sixteen operative receivers and Resolutionings, actual CENTER→HERE and separate LOCKING remain held. AT REST YELLOW.
