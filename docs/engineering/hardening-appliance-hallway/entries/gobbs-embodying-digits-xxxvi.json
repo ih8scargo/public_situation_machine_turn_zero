@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-148 · Embodying and reciprocal Lily Pads",
+  "authority": {
+    "commit": "22cb8998403d8756983682f8988ff5e32c187960",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-embodying-two-handed-digits-lily-pad-remainders-2026-12-21.md",
+    "section": "Gobbs — Native Constructioning",
+    "sha256": "ce5a28a0cc5012c1d68054776cf9c7fc4aa4d650cbbe2d9280177be37e72ff48"
+  },
+  "antecedent": "3d41fdbaf447b441e1aa0eb05a954bb1f592eef2",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-02 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-05 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-14 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-18 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-21 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-25 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-46 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-54 through scoped bilateral PRETEND, finite native plane and recovery, with existing body and operation guards.",
+      "plan": "carry"
+    }
+  ]
+}
