@@ -791,3 +791,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-162 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-receiving.md) · [B-first invariant Gallery and reciprocal originating Sounding](earline-head-cr162.md) · [Exact signed and connected evidence](earline-head-cr162.json) · [Two-view plan](earline-head-cr162-gallery.svg) · exact 55581d3d at 058a9e0e, 35 native tests, two independent originating guards and two same-source visiting Returns.
 
 - Continuing CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [FIVE, SEVEN and 31-address Receiving Return](earline-tail-cr162-five-seven/receiving.md) · Tail B predecessor 53a5f221 and Gobbs exact entering 55581d3d / 058a9e0e.
+
+- Continuing CR-162 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-five-seven-receiving.md) · [FIVE, SEVEN and 31 authored positions](earline-head-cr162-five-seven.md) · [Signed phase and reciprocal camera evidence](earline-head-cr162-five-seven.json) · integrated 057a9837 / 7968f2ba, 27 native tests, one guarded synthetic forward.

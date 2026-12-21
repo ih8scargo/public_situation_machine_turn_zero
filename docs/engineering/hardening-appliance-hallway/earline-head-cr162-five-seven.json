@@ -1,0 +1,2802 @@
+{
+  "exact_successor": "057a98376de25379ea069bb8c4c61104d2e2f288",
+  "successor_seal": "7968f2ba3cb7bae764b2922516ae8bb6f752ffbb",
+  "native_tests": "27 tests, 0 failures",
+  "historical": {
+    "source_build": "55581d3d99ee0bb2af50c1f8e9b81a6832925054",
+    "31_address_receipt": {
+      "turn": 1,
+      "predecessor": 0,
+      "addresses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "adjacencies": 30
+    },
+    "independent_17_address_receipt": {
+      "turn": 1,
+      "predecessor": 0,
+      "addresses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "adjacencies": 16
+    }
+  },
+  "native_territorial_references": {
+    "build": "057a98376de25379ea069bb8c4c61104d2e2f288",
+    "diameter": {
+      "offset": {
+        "across": 3.0,
+        "out_by": 0.0,
+        "up_by": 0.0
+      },
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "inverse_residual": 0.0,
+      "versus_return": {
+        "across": -3.0,
+        "out_by": -0.0,
+        "up_by": -0.0
+      },
+      "inscription_binding": null,
+      "toward": "table-right",
+      "from": "table-left"
+    },
+    "charts": {
+      "A": {
+        "table": {
+          "toward": [
+            7.5,
+            3.02,
+            -2
+          ],
+          "from": [
+            4.5,
+            3.02,
+            -2
+          ],
+          "basis": {
+            "out": [
+              0,
+              0.7071067811865469,
+              0.707106781186548
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "across": [
+              1,
+              0,
+              0
+            ]
+          },
+          "displacement": [
+            3.0,
+            0.0,
+            0
+          ],
+          "ninth": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "source": "Computatorium.registration/0",
+              "point": [
+                6,
+                3.02,
+                -2
+              ]
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "source": "source-world.json#/stock/cb:table/bounds",
+              "point": [
+                4.5,
+                3.02,
+                -2
+              ]
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "source": "source-world.json#/stock/cb:table/bounds · derived",
+              "point": [
+                5.5,
+                3.02,
+                -2
+              ]
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "source": "source-world.json#/stock/cb:table/bounds · derived",
+              "point": [
+                6.5,
+                3.02,
+                -2
+              ]
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "source": "source-world.json#/stock/cb:table/bounds",
+              "point": [
+                7.5,
+                3.02,
+                -2
+              ]
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "source": "composition.json#/things/table-supports/paths/0/0",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -0.9393398282201788
+              ]
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "source": "composition.json#/things/table-supports/paths/1/0",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -0.9393398282201786
+              ]
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "source": "composition.json#/things/table-supports/paths/2/0",
+              "point": [
+                4.939339828220179,
+                2.98,
+                -3.060660171779821
+              ]
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "source": "composition.json#/things/table-supports/paths/3/0",
+              "point": [
+                7.060660171779821,
+                2.98,
+                -3.0606601717798214
+              ]
+            }
+          ]
+        },
+        "allocations": {
+          "source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+          "here": {
+            "return": [
+              [
+                4.2803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              [
+                2.7803300858899105,
+                2.4,
+                -1.040000000000001
+              ]
+            ],
+            "length": 1.5,
+            "toward": [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "from": [
+              2.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "oag": {
+              "across": 1.5,
+              "out_by": 0.0,
+              "up_by": 0.0
+            },
+            "displacement": [
+              1.5,
+              0.0,
+              0.0
+            ]
+          },
+          "over_across": {
+            "return": [
+              [
+                5.7803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              [
+                4.2803300858899105,
+                2.4,
+                -1.040000000000001
+              ]
+            ],
+            "length": 1.5,
+            "toward": [
+              5.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "from": [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "oag": {
+              "across": 1.5,
+              "out_by": 0.0,
+              "up_by": 0.0
+            },
+            "displacement": [
+              1.5,
+              0.0,
+              0.0
+            ]
+          },
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "footing": {
+            "index": 1,
+            "section": "snail:coil/12"
+          },
+          "crossing_chord_reference": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "toward": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "from": [
+                  1.0,
+                  0.7239117953136975,
+                  -3.8042244963020826
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863025,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR HERE",
+                "extent": 2.82842712474619
+              },
+              {
+                "toward": [
+                  5.0,
+                  2.7760882046863022,
+                  -0.37077550369791723
+                ],
+                "from": [
+                  3,
+                  1.75,
+                  -2.0875
+                ],
+                "direction": [
+                  2.0,
+                  1.0260882046863022,
+                  1.7167244963020827
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          }
+        },
+        "fifth_wharf": {
+          "chart": "A",
+          "outing": {
+            "source": "perch-plates/measurements.json#/perchTrial",
+            "office": "OUTING AMONG WITH",
+            "eighth": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "tuple_position": 5,
+            "tuple_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface",
+            "outgoing_course": null
+          },
+          "through_four": {
+            "toward": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "from": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "face": "CardThreshold.source/0 · historical HERE frame",
+            "incidence": {
+              "signed": -1.8715256879513915,
+              "point": [
+                2.707338288786968,
+                0.6798249775950228,
+                -3.877985133639096
+              ],
+              "parameter": -0.19510780747535464,
+              "uv": [
+                0.42683457219674203,
+                -0.021482957077824036
+              ],
+              "inside": false
+            },
+            "finite_forward": false
+          },
+          "down_from_ninth": {
+            "source": "perch-plates/measurements.json#/perchTrial",
+            "toward": [
+              4.5,
+              6.5,
+              1.5
+            ],
+            "from": [
+              4.5,
+              8.0,
+              0.0
+            ],
+            "rise": -1.5,
+            "through": false
+          }
+        },
+        "fifth_sources": [
+          {
+            "id": "01",
+            "title": "ONE ordinary Coming-Aboard"
+          },
+          {
+            "id": "02",
+            "title": "Synthetic Registrationing"
+          },
+          {
+            "id": "03",
+            "title": "A–B–A Resounding"
+          },
+          {
+            "id": "04",
+            "title": "Seated sources and finite .04 incidence"
+          },
+          {
+            "id": "05",
+            "title": "Sailcloth, Sounding Cup and Valve–Collar"
+          },
+          {
+            "id": "06",
+            "title": "Bellows FOUR and FIFTH OUT"
+          },
+          {
+            "id": "07",
+            "title": "JANUSITE and Footing curvature"
+          },
+          {
+            "id": "08",
+            "title": "ONE Diorama from Groundward"
+          }
+        ],
+        "two_three_four_seventh": {
+          "reason": "The coil radial comparison does not elect the same-occurrence THREE/FOUR purchase, bearing, support, or loaded SEVENTH receiver.",
+          "authorized_course": null,
+          "signed_two_toward_three": [
+            [
+              3,
+              1,
+              -3
+            ],
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "table_source": "TraversalingPurchase.medium/0 · signed THREE table and FOUR reference",
+          "four_entrances": [
+            {
+              "local": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                1.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "corner": "lower-left"
+            },
+            {
+              "local": [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "direction": [
+                2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "corner": "upper-left"
+            },
+            {
+              "local": [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                5.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "direction": [
+                -2.0,
+                -1.0260882046863022,
+                -1.7167244963020827
+              ],
+              "corner": "upper-right"
+            },
+            {
+              "local": [
+                4.0,
+                0.0,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                5.0,
+                0.7239117953136975,
+                -3.8042244963020826
+              ],
+              "direction": [
+                -2.0,
+                1.0260882046863025,
+                1.7167244963020827
+              ],
+              "corner": "lower-right"
+            }
+          ],
+          "four_signed_edge": 4,
+          "seventh_elevation": {
+            "prepared": 45,
+            "difference": -9.735610317000003,
+            "reciprocal": 9.735610317000003,
+            "sixth": "invariant SIXTH",
+            "appointed_seventh": 35.264389683,
+            "material_head_confirmation": null,
+            "material_tail_pinning": null
+          }
+        },
+        "fixed_frame": {
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "oag": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "basis": {
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "north": [
+              0,
+              0,
+              -1
+            ],
+            "east": [
+              1,
+              0,
+              0
+            ],
+            "native_convention": "Plan atan2(south, east), increasing from native +X toward +Z",
+            "preview_convention": "Unelected local preview atan2(east, north), increasing from −Z toward +X"
+          },
+          "controls": [
+            {
+              "label": "native +X",
+              "bearing": {
+                "horizontal": [
+                  1,
+                  0,
+                  0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 0.0,
+                "preview_azimuth": 90.0,
+                "vector": [
+                  1,
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "label": "native −Z",
+              "bearing": {
+                "horizontal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 270.0,
+                "preview_azimuth": 0.0,
+                "vector": [
+                  0,
+                  0,
+                  -1
+                ]
+              }
+            },
+            {
+              "label": "native +Z",
+              "bearing": {
+                "horizontal": [
+                  0,
+                  0,
+                  1
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 90.0,
+                "preview_azimuth": 180.0,
+                "vector": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "label": "native −X",
+              "bearing": {
+                "horizontal": [
+                  -1,
+                  0,
+                  0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 180.0,
+                "preview_azimuth": 270.0,
+                "vector": [
+                  -1,
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "label": "native UP",
+              "bearing": {
+                "horizontal": [
+                  0,
+                  0,
+                  0
+                ],
+                "elevation": 90.0,
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            }
+          ],
+          "right_hand_test": 90.0,
+          "guide": {
+            "axis": [
+              1,
+              0.0,
+              0
+            ],
+            "degrees": 0,
+            "face": "A",
+            "from": [
+              3,
+              2.4,
+              -1
+            ],
+            "toward": [
+              4,
+              2.4,
+              -1
+            ],
+            "width": 0
+          }
+        },
+        "vanishing_reference": {
+          "toward": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "from": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "finite_endpoint": null
+        },
+        "fixed_crossing": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "prepared_cage_and_road": {
+          "turn": 0,
+          "phase": "prepared Regard",
+          "geometry": null,
+          "order": [],
+          "material_debit": null
+        }
+      },
+      "B": {
+        "table": {
+          "toward": [
+            10.5,
+            3.0199999999999996,
+            -2.62
+          ],
+          "from": [
+            7.5,
+            3.0199999999999996,
+            -2.62
+          ],
+          "basis": {
+            "out": [
+              0.0,
+              0.7071067811865479,
+              -0.707106781186547
+            ],
+            "up": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "across": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "displacement": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "ninth": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "marks": [
+            {
+              "id": "table-center",
+              "label": "Finished Table center",
+              "source": "Computatorium.registration/0",
+              "point": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ]
+            },
+            {
+              "id": "table-left",
+              "label": "Left end of ACROSS",
+              "source": "source-world.json#/stock/cb:table/bounds",
+              "point": [
+                7.5,
+                3.0199999999999996,
+                -2.62
+              ]
+            },
+            {
+              "id": "table-diameter-one",
+              "label": "ONE from left along diameter",
+              "source": "source-world.json#/stock/cb:table/bounds · derived",
+              "point": [
+                8.5,
+                3.0199999999999996,
+                -2.62
+              ]
+            },
+            {
+              "id": "table-diameter-two",
+              "label": "TWO from left along diameter",
+              "source": "source-world.json#/stock/cb:table/bounds · derived",
+              "point": [
+                9.5,
+                3.0199999999999996,
+                -2.62
+              ]
+            },
+            {
+              "id": "table-right",
+              "label": "Right end of ACROSS",
+              "source": "source-world.json#/stock/cb:table/bounds",
+              "point": [
+                10.5,
+                3.0199999999999996,
+                -2.62
+              ]
+            },
+            {
+              "id": "table-support-1",
+              "label": "Table support 1",
+              "source": "composition.json#/things/table-supports/paths/0/0",
+              "point": [
+                10.060660171779821,
+                4.0806601717798205,
+                -2.58
+              ]
+            },
+            {
+              "id": "table-support-2",
+              "label": "Table support 2",
+              "source": "composition.json#/things/table-supports/paths/1/0",
+              "point": [
+                7.939339828220179,
+                4.0806601717798205,
+                -2.58
+              ]
+            },
+            {
+              "id": "table-support-3",
+              "label": "Table support 3",
+              "source": "composition.json#/things/table-supports/paths/2/0",
+              "point": [
+                7.939339828220179,
+                1.9593398282201786,
+                -2.58
+              ]
+            },
+            {
+              "id": "table-support-4",
+              "label": "Table support 4",
+              "source": "composition.json#/things/table-supports/paths/3/0",
+              "point": [
+                10.060660171779821,
+                1.9593398282201782,
+                -2.58
+              ]
+            }
+          ]
+        },
+        "allocations": {
+          "source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+          "here": {
+            "return": [
+              [
+                7.2803300858899105,
+                3.9799999999999986,
+                -2.0
+              ],
+              [
+                5.7803300858899105,
+                3.9799999999999986,
+                -2.0
+              ]
+            ],
+            "length": 1.5,
+            "toward": [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "from": [
+              5.7803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "oag": {
+              "across": 1.5,
+              "out_by": 0.0,
+              "up_by": 0.0
+            },
+            "displacement": [
+              1.5,
+              0.0,
+              0.0
+            ]
+          },
+          "over_across": {
+            "return": [
+              [
+                8.780330085889911,
+                3.9799999999999986,
+                -2.0
+              ],
+              [
+                7.2803300858899105,
+                3.9799999999999986,
+                -2.0
+              ]
+            ],
+            "length": 1.5000000000000009,
+            "toward": [
+              8.780330085889911,
+              3.9799999999999986,
+              -2.0
+            ],
+            "from": [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "oag": {
+              "across": 1.5000000000000009,
+              "out_by": 0.0,
+              "up_by": 0.0
+            },
+            "displacement": [
+              1.5000000000000009,
+              0.0,
+              0.0
+            ]
+          },
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "footing": {
+            "index": 1,
+            "section": "snail:coil/12"
+          },
+          "crossing_chord_reference": {
+            "chord": 5.65685424949238,
+            "halves": [
+              {
+                "toward": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "from": [
+                  4.0,
+                  1.215775503697917,
+                  -0.3239117953136976
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863025
+                ],
+                "office": "HALF FOR HERE",
+                "extent": 2.82842712474619
+              },
+              {
+                "toward": [
+                  8.0,
+                  4.649224496302082,
+                  -2.3760882046863023
+                ],
+                "from": [
+                  6.0,
+                  2.9324999999999997,
+                  -1.35
+                ],
+                "direction": [
+                  2.0,
+                  1.7167244963020827,
+                  -1.0260882046863022
+                ],
+                "office": "HALF FOR OVER ACROSS",
+                "extent": 2.82842712474619
+              }
+            ],
+            "unit_diagonal": 1.4142135623730951
+          }
+        },
+        "fifth_wharf": {
+          "chart": "B",
+          "outing": {
+            "source": "perch-plates/measurements.json#/perchTrial",
+            "office": "OUTING AMONG WITH",
+            "eighth": [
+              7.5,
+              6.52,
+              -6.1
+            ],
+            "tuple_position": 5,
+            "tuple_source": "priv/tuple/canonical_tuple_positions.md · Purchase Surface",
+            "outgoing_course": null
+          },
+          "through_four": {
+            "toward": [
+              7.5,
+              6.52,
+              -6.1
+            ],
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "face": "CardThreshold.source/0 · historical HERE frame",
+            "incidence": {
+              "signed": -1.8715256879513915,
+              "point": [
+                5.707338288786968,
+                1.1420148663609035,
+                -0.2798249775950228
+              ],
+              "parameter": -0.19510780747535464,
+              "uv": [
+                0.42683457219674203,
+                -0.021482957077824036
+              ],
+              "inside": false
+            },
+            "finite_forward": false
+          },
+          "down_from_ninth": {
+            "source": "perch-plates/measurements.json#/perchTrial",
+            "toward": [
+              7.5,
+              6.52,
+              -6.1
+            ],
+            "from": [
+              7.5,
+              5.02,
+              -7.6
+            ],
+            "rise": -1.5,
+            "through": false
+          }
+        },
+        "fifth_sources": [
+          {
+            "id": "01",
+            "title": "ONE ordinary Coming-Aboard"
+          },
+          {
+            "id": "02",
+            "title": "Synthetic Registrationing"
+          },
+          {
+            "id": "03",
+            "title": "A–B–A Resounding"
+          },
+          {
+            "id": "04",
+            "title": "Seated sources and finite .04 incidence"
+          },
+          {
+            "id": "05",
+            "title": "Sailcloth, Sounding Cup and Valve–Collar"
+          },
+          {
+            "id": "06",
+            "title": "Bellows FOUR and FIFTH OUT"
+          },
+          {
+            "id": "07",
+            "title": "JANUSITE and Footing curvature"
+          },
+          {
+            "id": "08",
+            "title": "ONE Diorama from Groundward"
+          }
+        ],
+        "two_three_four_seventh": {
+          "reason": "The coil radial comparison does not elect the same-occurrence THREE/FOUR purchase, bearing, support, or loaded SEVENTH receiver.",
+          "authorized_course": null,
+          "signed_two_toward_three": [
+            [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ]
+          ],
+          "table_source": "TraversalingPurchase.medium/0 · signed THREE table and FOUR reference",
+          "four_entrances": [
+            {
+              "local": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                4.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "direction": [
+                2.0,
+                1.7167244963020827,
+                -1.0260882046863025
+              ],
+              "corner": "lower-left"
+            },
+            {
+              "local": [
+                0.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                4.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "direction": [
+                2.0,
+                -1.7167244963020827,
+                1.0260882046863022
+              ],
+              "corner": "upper-left"
+            },
+            {
+              "local": [
+                4.0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                8.0,
+                4.649224496302082,
+                -2.3760882046863023
+              ],
+              "direction": [
+                -2.0,
+                -1.7167244963020827,
+                1.0260882046863022
+              ],
+              "corner": "upper-right"
+            },
+            {
+              "local": [
+                4.0,
+                0.0,
+                0.0
+              ],
+              "inverse_residual": 0.0,
+              "from": [
+                8.0,
+                1.215775503697917,
+                -0.3239117953136976
+              ],
+              "direction": [
+                -2.0,
+                1.7167244963020827,
+                -1.0260882046863025
+              ],
+              "corner": "lower-right"
+            }
+          ],
+          "four_signed_edge": 4,
+          "seventh_elevation": {
+            "prepared": 45,
+            "difference": -9.735610317000003,
+            "reciprocal": 9.735610317000003,
+            "sixth": "invariant SIXTH",
+            "appointed_seventh": 35.264389683,
+            "material_head_confirmation": null,
+            "material_tail_pinning": null
+          }
+        },
+        "fixed_frame": {
+          "origin": [
+            3.0,
+            5.02,
+            0.3999999999999999
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "oag": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "basis": {
+            "up": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "north": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "east": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "native_convention": "Plan atan2(south, east), increasing from native +X toward +Z",
+            "preview_convention": "Unelected local preview atan2(east, north), increasing from −Z toward +X"
+          },
+          "controls": [
+            {
+              "label": "native +X",
+              "bearing": {
+                "horizontal": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 0.0,
+                "preview_azimuth": 90.0,
+                "vector": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "label": "native −Z",
+              "bearing": {
+                "horizontal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 270.0,
+                "preview_azimuth": 0.0,
+                "vector": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "label": "native +Z",
+              "bearing": {
+                "horizontal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 90.0,
+                "preview_azimuth": 180.0,
+                "vector": [
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "label": "native −X",
+              "bearing": {
+                "horizontal": [
+                  -1.0,
+                  -0.0,
+                  0.0
+                ],
+                "elevation": 0.0,
+                "native_azimuth": 180.0,
+                "preview_azimuth": 270.0,
+                "vector": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            {
+              "label": "native UP",
+              "bearing": {
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "elevation": 90.0,
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0.0,
+                  0.0,
+                  -1.0
+                ]
+              }
+            }
+          ],
+          "right_hand_test": 90.0,
+          "guide": {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "degrees": 0,
+            "face": "B",
+            "from": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "toward": [
+              7.0,
+              4.02,
+              -2.0
+            ],
+            "width": 0
+          }
+        },
+        "vanishing_reference": {
+          "toward": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "from": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "finite_endpoint": null
+        },
+        "fixed_crossing": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "prepared_cage_and_road": {
+          "turn": 0,
+          "phase": "prepared Regard",
+          "geometry": null,
+          "order": [],
+          "material_debit": null
+        }
+      }
+    },
+    "native_finished_table": [
+      6,
+      3.02,
+      -2
+    ],
+    "native_projected_footing": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "extent": 3,
+      "from": [
+        2.7803300858899105,
+        2.4,
+        -1.040000000000001
+      ],
+      "purchase": [
+        4.2803300858899105,
+        2.4,
+        -1.040000000000001
+      ],
+      "toward": [
+        5.7803300858899105,
+        2.4,
+        -1.040000000000001
+      ],
+      "turnExtent": 0.125
+    }
+  },
+  "directed_territory_comparison_A": {
+    "three": [
+      6.0,
+      3.02,
+      -2.0
+    ],
+    "four": [
+      3.0,
+      1.75,
+      -2.0875
+    ],
+    "three_toward_four": [
+      -3.0,
+      -1.27,
+      -0.08749999999999991
+    ],
+    "four_toward_three": [
+      3.0,
+      1.27,
+      0.08749999999999991
+    ],
+    "registered_mount": null
+  },
+  "apparent_extent": {
+    "invariant_halves": [
+      1.5,
+      1.5
+    ],
+    "source_points_A": [
+      [
+        2.7803300858899105,
+        2.4,
+        -1.040000000000001
+      ],
+      [
+        4.2803300858899105,
+        2.4,
+        -1.040000000000001
+      ],
+      [
+        5.7803300858899105,
+        2.4,
+        -1.040000000000001
+      ]
+    ],
+    "actual_chart_views": {
+      "B": {
+        "actual_camera": {
+          "projection": [
+            2.475086853416296,
+            0,
+            0,
+            0,
+            0,
+            2.475086853416296,
+            0,
+            0,
+            0,
+            0,
+            -1.0003609090341585,
+            -1,
+            0,
+            0,
+            -0.05000902272585397,
+            0
+          ],
+          "worldInverse": [
+            0.948683298050514,
+            -0.2265314763152811,
+            0.2206433553008549,
+            0,
+            -2.7755575615628914e-17,
+            0.6977355533324877,
+            0.7163554268767756,
+            0,
+            -0.316227766016838,
+            -0.6795944289458431,
+            0.6619300659025645,
+            0,
+            -3.794733192202056,
+            -2.4964978098236412,
+            -6.642100472406734,
+            1.0000000000000002
+          ],
+          "position": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "aspect": 1
+        },
+        "table_endpoints_ndc": [
+          {
+            "ndc": [
+              0.5695646368524462,
+              -0.02549318951441264
+            ],
+            "clip_w": 4.8096721161901534
+          },
+          {
+            "ndc": [
+              2.358786952226246,
+              -0.4350967580961078
+            ],
+            "clip_w": 4.147742050287589
+          }
+        ],
+        "diameter_ideal_directions": {
+          "+X": {
+            "ndc": [
+              -10.641940954255164,
+              2.5411373850276324
+            ],
+            "clip_w": -0.2206433553008549
+          },
+          "-X": {
+            "ndc": [
+              -10.641940954255164,
+              2.5411373850276324
+            ],
+            "clip_w": 0.2206433553008549
+          }
+        },
+        "footing_projection": {
+          "points": [
+            {
+              "ndc": [
+                -0.410156182076152,
+                -0.3689441110681467
+              ],
+              "clip_w": 4.9977933574464775
+            },
+            {
+              "ndc": [
+                0.31546789252293983,
+                -0.5753230800974902
+              ],
+              "clip_w": 4.666828324495195
+            },
+            {
+              "ndc": [
+                1.151868612791788,
+                -0.8132086800754892
+              ],
+              "clip_w": 4.335863291543912
+            }
+          ],
+          "ndc_segment_lengths": [
+            0.7544021318205584,
+            0.8695721497053253
+          ],
+          "apparent_extents_normalized_to_three": [
+            1.3936220672997175,
+            1.6063779327002827
+          ]
+        },
+        "reconstructed_footing_A": [
+          [
+            2.7803300858899185,
+            2.4000000000000004,
+            -1.0399999999999723
+          ],
+          [
+            4.28033008588993,
+            2.3999999999999995,
+            -1.0399999999999725
+          ],
+          [
+            5.780330085889952,
+            2.3999999999999995,
+            -1.0400000000000083
+          ]
+        ],
+        "inverse_residual": 4.238493600586328e-14,
+        "displaced_reference": {
+          "points": [
+            {
+              "ndc": [
+                -0.410156182076152,
+                -0.3689441110681467
+              ],
+              "clip_w": 4.9977933574464775
+            },
+            {
+              "ndc": [
+                0.39373135963691247,
+                -0.5975824485791211
+              ],
+              "clip_w": 4.633731821200066
+            },
+            {
+              "ndc": [
+                1.151868612791788,
+                -0.8132086800754892
+              ],
+              "clip_w": 4.335863291543912
+            }
+          ],
+          "ndc_segment_lengths": [
+            0.8357695071616672,
+            0.7882047743642163
+          ],
+          "apparent_extents_normalized_to_three": [
+            1.5439336386098053,
+            1.4560663613901947
+          ]
+        },
+        "displaced_reference_reconstructed_A": [
+          4.43033008588987,
+          2.4000000000000004,
+          -1.0399999999999952
+        ],
+        "displaced_reference_world_residual": 0.1499999999999595
+      },
+      "A": {
+        "actual_camera": {
+          "projection": [
+            2.475086853416296,
+            0,
+            0,
+            0,
+            0,
+            2.475086853416296,
+            0,
+            0,
+            0,
+            0,
+            -1.0003609090341585,
+            -1,
+            0,
+            0,
+            -0.05000902272585397,
+            0
+          ],
+          "worldInverse": [
+            0.9363291775690445,
+            0.16214149336997558,
+            -0.31144470995769197,
+            0,
+            2.7755575615628914e-17,
+            0.8869949227792842,
+            0.461779175541483,
+            0,
+            0.35112344158839176,
+            -0.4323773156532682,
+            0.8305192265538454,
+            0,
+            -3.3356726950897224,
+            -5.358559700415198,
+            -17.208189059533915,
+            1
+          ],
+          "position": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ],
+          "aspect": 1
+        },
+        "table_endpoints_ndc": [
+          {
+            "ndc": [
+              0.02302007444580716,
+              -0.14232598232004823
+            ],
+            "clip_w": 18.876155597315943
+          },
+          {
+            "ndc": [
+              0.372884200362609,
+              -0.07484037862422434
+            ],
+            "clip_w": 19.810489727189015
+          }
+        ],
+        "diameter_ideal_directions": {
+          "+X": {
+            "ndc": [
+              7.441115433253157,
+              1.2885570562037427
+            ],
+            "clip_w": 0.31144470995769197
+          },
+          "-X": {
+            "ndc": [
+              7.441115433253157,
+              1.2885570562037427
+            ],
+            "clip_w": -0.31144470995769197
+          }
+        },
+        "footing_projection": {
+          "points": [
+            {
+              "ndc": [
+                -0.15235913669394313,
+                -0.3233504159611714
+              ],
+              "clip_w": 17.829578131036982
+            },
+            {
+              "ndc": [
+                0.04152350142100926,
+                -0.2821939110935038
+              ],
+              "clip_w": 18.29674519597352
+            },
+            {
+              "ndc": [
+                0.22575190733418277,
+                -0.24308676174559418
+              ],
+              "clip_w": 18.763912260910057
+            }
+          ],
+          "ndc_segment_lengths": [
+            0.19820276298612977,
+            0.18833341359256656
+          ],
+          "apparent_extents_normalized_to_three": [
+            1.5382991941954254,
+            1.4617008058045746
+          ]
+        },
+        "reconstructed_footing_A": [
+          [
+            2.7803300858899958,
+            2.4000000000000004,
+            -1.0400000000003953
+          ],
+          [
+            4.280330085890206,
+            2.4000000000000004,
+            -1.0400000000003065
+          ],
+          [
+            5.780330085889988,
+            2.4000000000000004,
+            -1.03999999999985
+          ]
+        ],
+        "inverse_residual": 4.2523739042388164e-13,
+        "displaced_reference": {
+          "points": [
+            {
+              "ndc": [
+                -0.15235913669394313,
+                -0.3233504159611714
+              ],
+              "clip_w": 17.829578131036982
+            },
+            {
+              "ndc": [
+                0.06036861180912619,
+                -0.2781935586897965
+              ],
+              "clip_w": 18.343461902467173
+            },
+            {
+              "ndc": [
+                0.22575190733418277,
+                -0.24308676174559418
+              ],
+              "clip_w": 18.763912260910057
+            }
+          ],
+          "ndc_segment_lengths": [
+            0.21746778322733795,
+            0.1690683933513584
+          ],
+          "apparent_extents_normalized_to_three": [
+            1.6878196381424306,
+            1.3121803618575698
+          ]
+        },
+        "displaced_reference_reconstructed_A": [
+          4.430330085889981,
+          2.4000000000000004,
+          -1.0400000000006706
+        ],
+        "displaced_reference_world_residual": 0.15000000000007052
+      }
+    },
+    "fronto_parallel_equal_control": {
+      "relative_camera_depth": 3,
+      "points": [
+        [
+          -0.5,
+          0
+        ],
+        [
+          0.0,
+          0
+        ],
+        [
+          0.5,
+          0
+        ]
+      ],
+      "normalized": [
+        1.5,
+        1.5
+      ]
+    }
+  },
+  "four_named_regardings": {
+    "B": {
+      "witnesses": [
+        {
+          "viewer": "B",
+          "focus": {
+            "name": "- button \"B furnishes toward A\"",
+            "tabStops": 23
+          },
+          "status": "- status: Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 0",
+          "text": "View A · UP THROUGH TENTH. View B · OUT FROM TENTH. The two plans share the fixed survey, jambs, Table, Crossing, Handle and filed receiver references.\nROOMING/01 · measurements.json#/reinspection/roomings. Ordered points 6, 2.02, -1.23 through 7.160936, 2.969857, -1.23 through 8.321872, 3.919713, -1.23 through 9.560204, 4.932894, -1.23. The measured Door lies at 4.60 EX-TENTS from HERE.\nROUNDABOUT Regard pivots at 6, 2.02, -0.6 on 0, 0, -1 through 0.000000° and returns through 0.000000°. The surveyed jamb holds.\nRegistered locative prospects rooming:pretend/01/pocketing/01, rooming:pretend/01/pocketing/02. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.\nSame Letter N · inscription-letter-18 · 0.68 through 0.72. Marked edge 5.1, 8.689014, -0.840715 toward 5.1, 7.702371, -1.003611. Signed handedness 1.000000.\nNear transverse Bearinging 135°. Separate outgoing material roll comparison 180°. Both signed intermediate hands remain PRETEND. Fitted receiving face held.\nRE-SEATING Head comparison for this owner's authored occasion, Eye unregistered toward unregistered, bearing 0°. Tail and Purchasing Angle await the separately guarded forward RE-STEP.\nFurnishing Traversaling and Traversaling Furnishing remain open for inquiry. Each owner uses the same ordinary native forward control in its own authenticated Holding.",
+          "authoredCount": 17,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        },
+        {
+          "viewer": "A",
+          "focus": {
+            "name": "- button \"A regards B approaching\"",
+            "tabStops": 25
+          },
+          "status": "- status: Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 0",
+          "text": "View A · UP THROUGH TENTH. View B · OUT FROM TENTH. The two plans share the fixed survey, jambs, Table, Crossing, Handle and filed receiver references.\nROOMING/01 · measurements.json#/reinspection/roomings. Ordered points 6.560204, 1.63, -0.087106 through 5.321872, 1.63, -1.100287 through 4.160936, 1.63, -2.050143 through 3, 1.63, -3. The measured Door lies at 4.60 EX-TENTS from HERE.\nROUNDABOUT Regard pivots at 3, 1, -3 on 0, 1, 0 through 0.000000° and returns through 0.000000°. The surveyed jamb holds.\nRegistered locative prospects rooming:pretend/01/pocketing/01, rooming:pretend/01/pocketing/02. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.\nSame Letter N · inscription-letter-18 · 0.68 through 0.72. Marked edge 2.1, 1.240715, 3.669014 toward 2.1, 1.403611, 2.682371. Signed handedness 1.000000.\nNear transverse Bearinging 135°. Separate outgoing material roll comparison 180°. Both signed intermediate hands remain PRETEND. Fitted receiving face held.\nRE-SEATING Head comparison for this owner's authored occasion, Eye unregistered toward unregistered, bearing 0°. Tail and Purchasing Angle await the separately guarded forward RE-STEP.\nFurnishing Traversaling and Traversaling Furnishing remain open for inquiry. Each owner uses the same ordinary native forward control in its own authenticated Holding.",
+          "authoredCount": 17,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        }
+      ],
+      "returned": "- status: Returned to your own HERE. The Gallery, TURN and receipt stand.",
+      "zeroTurn": true
+    },
+    "A": {
+      "witnesses": [
+        {
+          "viewer": "A",
+          "focus": {
+            "name": "- button \"A furnishes toward B\""
+          },
+          "status": "- status: Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 0",
+          "text": "View A · UP THROUGH TENTH. View B · OUT FROM TENTH. The two plans share the fixed survey, jambs, Table, Crossing, Handle and filed receiver references.\nROOMING/01 · measurements.json#/reinspection/roomings. Ordered points 3, 1.63, -3 through 4.160936, 1.63, -2.050143 through 5.321872, 1.63, -1.100287 through 6.560204, 1.63, -0.087106. The measured Door lies at 4.60 EX-TENTS from HERE.\nROUNDABOUT Regard pivots at 3, 1, -3 on 0, 1, 0 through 0.000000° and returns through 0.000000°. The surveyed jamb holds.\nRegistered locative prospects rooming:pretend/01/pocketing/01, rooming:pretend/01/pocketing/02. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.\nSame Letter N · inscription-letter-18 · 0.68 through 0.72. Marked edge 2.1, 1.240715, 3.669014 toward 2.1, 1.403611, 2.682371. Signed handedness 1.000000.\nNear transverse Bearinging 135°. Separate outgoing material roll comparison 180°. Both signed intermediate hands remain PRETEND. Fitted receiving face held.\nRE-SEATING Head comparison for this owner's authored occasion, Eye unregistered toward unregistered, bearing 0°. Tail and Purchasing Angle await the separately guarded forward RE-STEP.\nFurnishing Traversaling and Traversaling Furnishing remain open for inquiry. Each owner uses the same ordinary native forward control in its own authenticated Holding.",
+          "authoredCount": 31,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        },
+        {
+          "viewer": "B",
+          "focus": {
+            "name": "- button \"B regards A approaching\""
+          },
+          "status": "- status: Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 0",
+          "text": "View A · UP THROUGH TENTH. View B · OUT FROM TENTH. The two plans share the fixed survey, jambs, Table, Crossing, Handle and filed receiver references.\nROOMING/01 · measurements.json#/reinspection/roomings. Ordered points 9.560204, 4.932894, -1.23 through 8.321872, 3.919713, -1.23 through 7.160936, 2.969857, -1.23 through 6, 2.02, -1.23. The measured Door lies at 4.60 EX-TENTS from HERE.\nROUNDABOUT Regard pivots at 6, 2.02, -0.6 on 0, 0, -1 through 0.000000° and returns through 0.000000°. The surveyed jamb holds.\nRegistered locative prospects rooming:pretend/01/pocketing/01, rooming:pretend/01/pocketing/02. Two native locative prospects are addressable. The independent recipient, finite contact and consent remain separately elected.\nSame Letter N · inscription-letter-18 · 0.68 through 0.72. Marked edge 5.1, 8.689014, -0.840715 toward 5.1, 7.702371, -1.003611. Signed handedness 1.000000.\nNear transverse Bearinging 135°. Separate outgoing material roll comparison 180°. Both signed intermediate hands remain PRETEND. Fitted receiving face held.\nRE-SEATING Head comparison for this owner's authored occasion, Eye unregistered toward unregistered, bearing 0°. Tail and Purchasing Angle await the separately guarded forward RE-STEP.\nFurnishing Traversaling and Traversaling Furnishing remain open for inquiry. Each owner uses the same ordinary native forward control in its own authenticated Holding.",
+          "authoredCount": 31,
+          "readOnlyRoad": {
+            "phase": "prepared Regard",
+            "turn": 0,
+            "geometry": null,
+            "order": [],
+            "material_debit": null
+          }
+        }
+      ],
+      "returned": "- status: Returned to your own HERE. The Gallery, TURN and receipt stand.",
+      "zeroTurn": true
+    }
+  },
+  "phase_record": {
+    "blank_turn0": {
+      "addresses": [],
+      "filed": null
+    },
+    "authored_before_election": {
+      "turn": 0,
+      "addresses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "filed": null
+    },
+    "approach_and_reseating": {
+      "turn": 0,
+      "authored_count": 31,
+      "visible_filed_addresses": [],
+      "head_optical_viewpoint": null,
+      "guard_status": "prepared"
+    },
+    "immediately_before_guard": {
+      "turn": 0,
+      "held_order_count": 31,
+      "prepared_pocketing": "rooming:pretend/01/pocketing/02",
+      "held_where": {
+        "basis": [
+          [
+            -0.20274205695560443,
+            0,
+            -0.9792321779544473
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9792321779544473,
+            0,
+            -0.20274205695560443
+          ]
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "corners": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ]
+      },
+      "filed_receipt": null
+    },
+    "first_read_after_guard": {
+      "turn": 1,
+      "detent": "- status: PRETEND · synthetic receipt · CLICK · RE-STANDING COB · TURN 0 → 1 · rooming:pretend/01/pocketing/02",
+      "filed_count": 31,
+      "ordered_signed_corners": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      }
+    },
+    "near_return_after_reload_A": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "near_return_after_reload_B": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "other_owner_preserved": {
+      "prepared_count": 17,
+      "turn": 0,
+      "filed_receipt": null
+    }
+  },
+  "every_address": [
+    {
+      "address": 1,
+      "witness_mark": "A",
+      "cumulative_count": 1,
+      "prior_address": null,
+      "next_address": 2,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "authored Head identity at first mark"
+    },
+    {
+      "address": 2,
+      "witness_mark": " ",
+      "cumulative_count": 2,
+      "prior_address": 1,
+      "next_address": 3,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 3,
+      "witness_mark": "r",
+      "cumulative_count": 3,
+      "prior_address": 2,
+      "next_address": 4,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 4,
+      "witness_mark": "e",
+      "cumulative_count": 4,
+      "prior_address": 3,
+      "next_address": 5,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 5,
+      "witness_mark": "p",
+      "cumulative_count": 5,
+      "prior_address": 4,
+      "next_address": 6,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 6,
+      "witness_mark": "e",
+      "cumulative_count": 6,
+      "prior_address": 5,
+      "next_address": 7,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 7,
+      "witness_mark": "a",
+      "cumulative_count": 7,
+      "prior_address": 6,
+      "next_address": 8,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 8,
+      "witness_mark": "t",
+      "cumulative_count": 8,
+      "prior_address": 7,
+      "next_address": 9,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 9,
+      "witness_mark": "e",
+      "cumulative_count": 9,
+      "prior_address": 8,
+      "next_address": 10,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 10,
+      "witness_mark": "d",
+      "cumulative_count": 10,
+      "prior_address": 9,
+      "next_address": 11,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 11,
+      "witness_mark": " ",
+      "cumulative_count": 11,
+      "prior_address": 10,
+      "next_address": 12,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 12,
+      "witness_mark": "A",
+      "cumulative_count": 12,
+      "prior_address": 11,
+      "next_address": 13,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 13,
+      "witness_mark": " ",
+      "cumulative_count": 13,
+      "prior_address": 12,
+      "next_address": 14,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 14,
+      "witness_mark": "·",
+      "cumulative_count": 14,
+      "prior_address": 13,
+      "next_address": 15,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 15,
+      "witness_mark": " ",
+      "cumulative_count": 15,
+      "prior_address": 14,
+      "next_address": 16,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 16,
+      "witness_mark": "s",
+      "cumulative_count": 16,
+      "prior_address": 15,
+      "next_address": 17,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 17,
+      "witness_mark": "a",
+      "cumulative_count": 17,
+      "prior_address": 16,
+      "next_address": 18,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 18,
+      "witness_mark": "m",
+      "cumulative_count": 18,
+      "prior_address": 17,
+      "next_address": 19,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 19,
+      "witness_mark": "e",
+      "cumulative_count": 19,
+      "prior_address": 18,
+      "next_address": 20,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 20,
+      "witness_mark": " ",
+      "cumulative_count": 20,
+      "prior_address": 19,
+      "next_address": 21,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 21,
+      "witness_mark": "s",
+      "cumulative_count": 21,
+      "prior_address": 20,
+      "next_address": 22,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 22,
+      "witness_mark": "i",
+      "cumulative_count": 22,
+      "prior_address": 21,
+      "next_address": 23,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 23,
+      "witness_mark": "g",
+      "cumulative_count": 23,
+      "prior_address": 22,
+      "next_address": 24,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 24,
+      "witness_mark": "n",
+      "cumulative_count": 24,
+      "prior_address": 23,
+      "next_address": 25,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 25,
+      "witness_mark": "e",
+      "cumulative_count": 25,
+      "prior_address": 24,
+      "next_address": 26,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 26,
+      "witness_mark": "d",
+      "cumulative_count": 26,
+      "prior_address": 25,
+      "next_address": 27,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 27,
+      "witness_mark": " ",
+      "cumulative_count": 27,
+      "prior_address": 26,
+      "next_address": 28,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 28,
+      "witness_mark": "F",
+      "cumulative_count": 28,
+      "prior_address": 27,
+      "next_address": 29,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 29,
+      "witness_mark": "i",
+      "cumulative_count": 29,
+      "prior_address": 28,
+      "next_address": 30,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 30,
+      "witness_mark": "l",
+      "cumulative_count": 30,
+      "prior_address": 29,
+      "next_address": 31,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "interior authored mark; no independent Head or Tail station"
+    },
+    {
+      "address": 31,
+      "witness_mark": "e",
+      "cumulative_count": 31,
+      "prior_address": 30,
+      "next_address": null,
+      "phase_origin": "authored at TURN 0 in the protected /02 draft before Cross LOCK",
+      "guarded_native_face": "A",
+      "signed_reciprocal": "B reads the same address and identity at TURN 1",
+      "frame": "common /02 receiver [0,0]; no individual point or local orientation authored",
+      "spatial_position": null,
+      "individual_transverse_orientation": null,
+      "head_tail": "last authored mark; the registered Road Tail has its own position"
+    }
+  ],
+  "guarded_receipt": {
+    "same_authored_order_and_term": true,
+    "unchanged_second_owner": true,
+    "same_held_and_filed_where": true,
+    "filed_road": {
+      "chord": 3.318600685547896,
+      "developed": 3.592112571238583,
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "path": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.459013423462734,
+          2.614208282968721,
+          -2.490463056130661
+        ],
+        [
+          3.9788823931769075,
+          2.6392377215706224,
+          -1.9953320975813427
+        ],
+        [
+          4.519750077955546,
+          2.4731790671944003,
+          -1.552563716375612
+        ],
+        [
+          5.039645899706738,
+          2.127460040406896,
+          -1.1970654125734312
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "receivingAddress": [
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "signed_ordinary_purchase": {
+      "A": 129.43144043187002,
+      "B": 129.43144043186996
+    },
+    "left_writing": {
+      "A": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "B": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "inverseToA": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+    },
+    "authored_head_address": 1,
+    "held_budget": {
+      "phase": "held",
+      "receiver": [
+        0,
+        0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "issued": null,
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "prospective reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      }
+    },
+    "filed_budget": {
+      "phase": "filed",
+      "receiver": [
+        0,
+        0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "issued": null,
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      }
+    },
+    "guards_refused": [
+      "foreign source and Holding",
+      "moved paired preview",
+      "B-origin sweep",
+      "stale duplicate"
+    ],
+    "exact_reload": true,
+    "return_status_A": "- status: Letter Cage through Slate and Longhouse AS Near Aperture. Mounted passage held.",
+    "return_status_B": "- status: Letter Cage through Slate and Longhouse AS Near Aperture. Mounted passage held.",
+    "address_control_A": {
+      "name": "- button \"Read Letter Cage and Longhouse\"",
+      "tabStops": 19
+    },
+    "address_control_B": {
+      "name": "- button \"Read Letter Cage and Longhouse\"",
+      "tabStops": 19
+    }
+  }
+}
