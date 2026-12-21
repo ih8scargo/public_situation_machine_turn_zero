@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-134 · Reliable UP BY and actual OUT BY",
+  "authority": {
+    "commit": "90b59b4dc88e546a3ad4f8af91c0a276f1ff91aa",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-cob-table-reliable-up-by-out-by-settings-2026-12-20.md",
+    "section": "Gobbs — Native Constructioning",
+    "sha256": "951e521d5668d7cacf21d00222a3332365e8ab5d32909aafd6380d4af5933eda"
+  },
+  "antecedent": "953943a76d119af049fc7aa016d4eef6a7226aca",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-02 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-05 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-14 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-18 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-21 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-25 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-46 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-54 through the owner-local signed ROOMING occurrence, separately sourced settings, reciprocal Return and guarded RE-STEP.",
+      "plan": "carry"
+    }
+  ]
+}
