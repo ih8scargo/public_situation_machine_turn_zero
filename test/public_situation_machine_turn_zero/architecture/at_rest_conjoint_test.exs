@@ -145,6 +145,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert a == read(cards, "A").motor_course
   end
 
+  test "finite SEAM keeps the calibrated stock, both cube conventions and the authorized Folder preview distinct" do
+    cards = CardMotor.initial()
+    folder = %{"id" => "authorized-root", "label" => "Grounding Folder"}
+    groundward = %{folder: folder, file: nil, comparison: %{descriptor: %{"id" => "unrelated"}}}
+    a = read(cards, "A", false, groundward).seam_regarding
+    b = read(cards, "B", false, groundward).seam_regarding
+    assert Enum.map(a.plates, & &1.id) == Enum.to_list(1..16)
+    assert a.mounted == nil and b.mounted == nil
+    assert Enum.at(read(cards, "A").seam_regarding.plates, 2).evidence.square == nil
+
+    square_a = Enum.at(a.plates, 2).evidence.square
+    square_b = Enum.at(b.plates, 2).evidence.square
+    assert square_a.descriptor == folder
+    assert square_a.actual_descriptor_point == nil
+    assert square_a.actual_support == nil
+    assert_in_delta square_a.edge, 3 / :math.sqrt(2), 1.0e-12
+    assert square_a.forward == [0, 0, 1]
+    assert square_a.reverse == [0, 0, -1]
+
+    assert square_b.corners
+           |> Enum.zip(square_a.corners)
+           |> Enum.all?(fn {b, a} ->
+             Enum.zip_with(b, CardRelationings.point(a, "B"), fn x, y -> abs(x - y) end)
+             |> Enum.max() < 1.0e-12
+           end)
+
+    assert square_b.inverse_residual < 1.0e-12
+
+    stock = Enum.at(a.plates, 4).evidence
+    assert_in_delta List.last(stock.monitor.dimensions), 0.02, 1.0e-12
+    assert_in_delta List.last(stock.glass.dimensions), 0.009, 1.0e-12
+
+    for {view, [small, large]} <- [
+          {a, Enum.at(a.plates, 6).evidence.cubes},
+          {b, Enum.at(b.plates, 6).evidence.cubes}
+        ] do
+      assert Enum.at(view.plates, 6).evidence.dimensional_election == nil
+      assert small.edge == 0.04 and large.edge == 0.08
+      assert length(small.faces) == 6 and length(small.vertices) == 8 and small.edges == 12
+      assert Enum.uniq(Enum.map(small.faces, & &1.normal)) |> length() == 6
+      assert small.inverse_residual < 1.0e-12 and large.inverse_residual < 1.0e-12
+      assert_in_delta small.depth.signed_gap, 0.005, 1.0e-12
+      assert small.depth.axial_overlap == 0 and small.depth.mounted_clearance == nil
+      assert_in_delta large.depth.axial_overlap, 0.009, 1.0e-12
+    end
+  end
+
   test "signed Collar, material receipt and purchase belong to the entered acquired TURN through A-B-A" do
     {:ok, seated} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})
@@ -182,7 +229,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert {:error, _} = HelicalNext.onward(second)
   end
 
-  defp read(cards, chart, reuse \\ false) do
+  defp read(cards, chart, reuse \\ false, groundward \\ %{folder: nil, file: nil}) do
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
     turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
@@ -207,7 +254,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
       cards,
       sources,
       chart,
-      %{folder: nil, file: nil},
+      groundward,
       basis,
       context
     )

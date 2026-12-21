@@ -6,6 +6,7 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
+const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -666,7 +667,7 @@ async function regardMotor(actor, firstChart) {
   const view=()=>page.locator("#at-rest-aperture").getAttribute("data-view")
   const snapshot=()=>hook.evaluate(el=>{
     const app=window.liveSocket.owner(el).getHook(el).appliance
-    return {reading:app.conjointRegard.measurement?.motor_course, state:app.context.restep}
+    return {reading:app.conjointRegard.measurement?.motor_course, seam:app.conjointRegard.measurement?.seam_regarding, state:app.context.restep}
   })
   const entering=(await snapshot()).state
   const enteringView=await view()
@@ -695,18 +696,44 @@ async function regardMotor(actor, firstChart) {
     assert.equal(turn.entering_turn,0)
     return {center:tip.center, margins:body.probe.support_edge_margins}
   }
+  const checkSeam=async snapshot=>{
+    if (!seamOnly) return
+    const seam=snapshot.seam
+    assert.equal(seam.mounted,null)
+    assert.equal(seam.plates.length,16)
+    await open(panel.locator("[data-conjoint-seam]"))
+    const cubePlate=panel.locator("[data-conjoint-seam-plates] [data-plate='7']")
+    await open(cubePlate)
+    assert.match(await cubePlate.locator("pre").textContent(),/"edges": 12/)
+    const [small,large]=seam.plates[6].evidence.cubes
+    assert.equal(small.edge,.04)
+    assert.equal(large.edge,.08)
+    assert.ok(Math.abs(small.depth.signed_gap-.005)<1e-12)
+    assert.ok(Math.abs(large.depth.axial_overlap-.009)<1e-12)
+    assert.equal(small.depth.mounted_clearance,null)
+    const square=seam.plates[2].evidence.square
+    assert.ok(square?.descriptor.id)
+    assert.equal(square.actual_descriptor_point,null)
+    assert.equal(square.actual_support,null)
+    assert.ok(square.inverse_residual<1e-12)
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
+  await checkSeam(first)
   const across=firstChart==="A"?"B":"A"
   await button(action(across))
   await chart(across)
-  const other=check(await snapshot())
+  const reciprocal=await snapshot()
+  const other=check(reciprocal)
+  await checkSeam(reciprocal)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
   await chart(firstChart)
-  assert.deepEqual((await snapshot()).reading,first.reading)
+  const returned=await snapshot()
+  assert.deepEqual(returned.reading,first.reading)
+  if (seamOnly) assert.deepEqual(returned.seam,first.seam)
   await button(action("return"))
   await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,enteringView)
   assert.deepEqual((await snapshot()).state,entering)
@@ -719,11 +746,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log("CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly) {
+  if (motorOnly || seamOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AtRestBodilySection,
     AtRestNativeIII,
     AtRestOutreading,
+    AtRestSeamRegarding,
     BoundedStageOne,
     CagingPassage,
     CardRelationings,
@@ -314,6 +315,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       ]
     }
     |> with_motor_course(law.u13, body, current)
+    |> then(&Map.put(&1, :seam_regarding, AtRestSeamRegarding.read(&1)))
   end
 
   defp with_motor_course(reading, u13, body, current) do
