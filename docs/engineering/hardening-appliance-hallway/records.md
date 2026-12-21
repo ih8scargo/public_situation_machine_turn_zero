@@ -1127,3 +1127,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-143 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr143-xxv.md) · B-first existing paired edges, guarded Line and source-bound Return.
+
+## Bill Green XXVI · CR-143 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr143-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr143-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr143-receiving/return.json). ONE Flag OVER ACROSS. Native finite hinge, PRETEND Line and existing single guarded RE-STEP received. AT REST YELLOW.
