@@ -1151,3 +1151,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-144 Standing Through the Fold
 
 [Signed Return](bill-xxii-janusite-atlas/standing-through-fold-cr144-xxv.md) · B-first Crossing order, distinct FOUR/FIVE and SIX, and exact receiver chronology.
+
+## Bill Green XXVI · CR-144 signed Return THROUGH the Fold
+
+[Signed Return](bill-xxii-janusite-atlas/standing-through-fold-cr144-xxvi.md) · [Scaled A/B section plate](bill-xxii-janusite-atlas/standing-through-fold-cr144-xxvi.svg) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr144-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr144-audit/return.json). On ec8945c4 the (−2,−2) comparison reaches positive stock and finite-face margins. It differs from the guarded ordinary face by 1.287666301 EX-TENTS. Wall Card SIX and CI-085/086 sourced. Signed SIX stock sweep, reciprocal rays and 17 prepared positions retain their exact addresses. Mounted FOUR→FIVE and paired election remain held. 54 baseline and 55 forward focused tests passed. AT REST YELLOW.
