@@ -112,6 +112,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     displaced = put_in(letters, [Access.at(12), "samples", Access.at(4), "point"], [3, 3, 3])
     assert %{refusal: refusal} = ProjectioningLaw.u13(displaced)
     assert refusal =~ "U13 CENTER"
+
+    changed_edge = put_in(letters, [Access.at(12), "samples", Access.at(0), "point"], [4, 5, 6])
+    assert %{letters: [_ | _]} = ProjectioningLaw.catalogue(changed_edge)
+    assert %{refusal: edge_refusal} = ProjectioningLaw.u13(changed_edge)
+    assert edge_refusal =~ "U13 CENTER"
   end
 
   test "Harbor and Gauge Regarding keep the positive signed read and the actual block" do

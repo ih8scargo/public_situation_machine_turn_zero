@@ -29,7 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
   def read(%{letters: letters}, native) do
     letter = Enum.find(letters, &(&1.id == @u))
     cage_center = cage_center(native, @u)
-    expected_center = cage_center(InscriptionResolution.letters(), @u)
+    cage_geometry = cage_geometry(native)
     bearing = item("u-bearing")
     entry = item("human-entry")
     [center, axial_tip] = bearing["points"]
@@ -44,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
       ordinal: letter.index,
       normalized_center: @purchase / length(letters),
       cage_center: cage_center,
+      cage_geometry: cage_geometry,
       contrary: %{
         id: "inscription-letter-5",
         cage_center: cage_center(native, "inscription-letter-5")
@@ -86,7 +87,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
       actual_return: %{from: @u, toward: "seated HERE", finite_line: nil}
     }
 
-    case registered?(reading, expected_center) do
+    case registered?(reading) do
       true ->
         Map.put(reading, :charts, Map.new(~w(A B), &{&1, signed(reading, &1)}))
 
@@ -101,29 +102,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
   def read(%{refusal: refusal}, _), do: %{refusal: refusal}
 
   @doc "Validate the bounded registered offices independently of integrated mounting."
-  def registered?(candidate, expected_center \\ cage_center(InscriptionResolution.letters(), @u))
-
-  def registered?(
-        %{
-          id: @u,
-          ordinal: 13,
-          normalized_center: 0.5,
-          cage_center: [_ | _] = cage,
-          center: center,
-          zeroeth: %{line: [center, tip], direction: direction},
-          tines: [
-            %{office: "left UPSTANDING", endpoints: [a, d]},
-            %{office: "right UPSTANDING", endpoints: [b, c]}
-          ],
-          historical_return: %{line: [center, here], reverse: [here, center]},
-          actual_return: %{from: @u, toward: "seated HERE", finite_line: nil},
-          maximum_projectioning_height: nil,
-          native_stock: native_stock,
-          native_tines: native_tines,
-          enclosure: enclosure
-        },
-        [_ | _] = expected_center
-      ) do
+  def registered?(%{
+        id: @u,
+        ordinal: 13,
+        normalized_center: 0.5,
+        cage_center: [_ | _] = cage,
+        cage_geometry: [_ | _] = cage_geometry,
+        center: center,
+        zeroeth: %{line: [center, tip], direction: direction},
+        tines: [
+          %{office: "left UPSTANDING", endpoints: [a, d]},
+          %{office: "right UPSTANDING", endpoints: [b, c]}
+        ],
+        historical_return: %{line: [center, here], reverse: [here, center]},
+        actual_return: %{from: @u, toward: "seated HERE", finite_line: nil},
+        maximum_projectioning_height: nil,
+        native_stock: native_stock,
+        native_tines: native_tines,
+        enclosure: enclosure
+      }) do
+    filed = InscriptionResolution.letters()
+    expected_center = cage_center(filed, @u)
     u = @calibration["u_frame"]["origin"]
     [_, e] = item("u-bearing")["points"]
     [entry | _] = item("human-entry")["points"]
@@ -131,14 +130,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
 
     tines_match = Enum.zip_with([a, b, c, d], [p, q, r, s], &near?/2) |> Enum.all?()
 
-    near?(cage, expected_center) && near?(center, u) && near?(tip, e) &&
+    cage_geometry == cage_geometry(filed) && near?(cage, expected_center) && near?(center, u) &&
+      near?(tip, e) &&
       near?(direction, unit(sub(e, u))) &&
       tines_match && near?(here, entry) &&
       native_stock == @room_stock && native_tines == native_tines() &&
       enclosure == item("bobbining-enclosure")["points"]
   end
 
-  def registered?(_, _), do: false
+  def registered?(_), do: false
 
   defp native_tines do
     outer = Enum.find(@room_stock, &(&1.id == "room:outer-u"))
@@ -147,6 +147,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
   end
 
   defp item(id), do: Enum.find(@calibration["items"], &(&1["id"] == id))
+
+  defp cage_geometry(native) do
+    with %{"samples" => samples} when is_list(samples) <- Enum.find(native, &(&1["id"] == @u)) do
+      samples
+    end
+  end
 
   defp cage_center(native, id) do
     with %{"samples" => samples, "index" => index} <- Enum.find(native, &(&1["id"] == id)),
