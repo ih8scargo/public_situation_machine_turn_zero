@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     AcquiredTail,
     AuthoredMarkAddresses,
     AnchoredProjectioning,
+    AtRestRestep,
     Bearingings,
     CardRelationings,
     ClaspedPassage,
@@ -583,6 +584,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
          true <- AcquiredTail.intact?(state),
          true <- FurnishingSurface.ordinary_ready?(state, proposal),
          ^token <- FurnishingSurface.token(state, proposal),
+         :ok <- elected_cross_matches(proposal, data),
          {:ok, staged} <- SeventhStaging.admit(state, data["staging"], proposal),
          :ok <- HornTunneling.qualify(state, staged, data["regarding"]),
          {:ok, framing_entry} <- OrdinaryFraming.admit(state, data["framing"]),
@@ -646,6 +648,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
          "Recover the current FOUR prospect, its prepared Seat and its exact signed references."}
     end
   end
+
+  defp elected_cross_matches(proposal, %{"expected_elected_line" => elected}) do
+    if AtRestRestep.cross_election(proposal) == elected,
+      do: :ok,
+      else:
+        {:error, "The exact elected Cross Line has changed. Return and elect the current Line."}
+  end
+
+  defp elected_cross_matches(_proposal, _data), do: :ok
 
   defp record_reciprocal_succession(next, previous, turn, proposal, piece) do
     prior = TheatreStanding.current_turn(previous)

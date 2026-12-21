@@ -80,6 +80,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
 
   def paired_line_refusal, do: @unbound_pair
 
+  @doc "The source and ordered native plane carried by the existing ordinary Cross election."
+  def cross_election(prospect),
+    do: Map.take(prospect, ~w(from pocket address draftDigest plane))
+
+  defp signed_cross(%{"corners" => [_, _, _, _] = corners}) do
+    Map.new(~w(A B), fn chart ->
+      {chart, Enum.map(corners, &CardRelationings.point(&1, chart))}
+    end)
+  end
+
+  defp signed_cross(_), do: nil
+
   @doc "The appointed common Wharf office, independently of any offered or acquired material."
   def wharf_receiving do
     %{
@@ -220,6 +232,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              draft_revision: plan["draftDigest"],
              documented_source: FurnishingSurface.read(cards)["draftSource"],
              plane: Map.take(plan["plane"], ~w(center basis corners)),
+             signed_corners: signed_cross(plan["plane"]),
+             preceding_corners: signed_cross(turn && turn["plane"]),
              head: string["head"],
              tail: string["tail"],
              reservation: Map.take(road, ~w(registration interval developed)),
@@ -240,6 +254,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       wharf_receiving: wharf_receiving(),
       prepared: prepared,
       token: token,
+      elected_line:
+        if(token,
+          do: %{
+            charts: signed_cross(local.command["expected_elected_line"]["plane"]),
+            preceding: prepared.preceding,
+            pocket: prepared.pocket,
+            address: prepared.address,
+            draft_revision: prepared.draft_revision,
+            receiver_revision: revision,
+            source: prepared.documented_source,
+            road: prepared.reservation["registration"]
+          }
+        ),
       pending_buttoning: if(token && local, do: local.pending),
       acquired:
         if(is_map(receipt),
@@ -250,6 +277,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             pocket: turn["aperture"],
             address: turn["address"],
             plane: Map.take(turn["plane"] || %{}, ~w(center basis corners)),
+            signed_corners: signed_cross(turn["plane"]),
             material: receipt["material"],
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
@@ -980,6 +1008,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       "token" => FurnishingSurface.token(cards, prospect),
       "expected_holding" => holding,
       "expected_sequence" => cards["sequence"],
+      "expected_elected_line" => cross_election(prospect),
       "ordinary_source" => FurnishingSurface.read(cards)["draftSource"]
     }
   end

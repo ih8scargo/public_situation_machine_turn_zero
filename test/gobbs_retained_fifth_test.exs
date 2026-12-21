@@ -42,7 +42,51 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     needle = command(first, "appoint_needle_from", %{"preceding" => 1})
     drafted = draft(needle, "Later File · retained opening", 1)
 
-    %{first: first, draft: drafted, held: open(drafted), pivot: point(drafted, 30)}
+    %{ready: ready, first: first, draft: drafted, held: open(drafted), pivot: point(drafted, 30)}
+  end
+
+  test "exact elected Cross is checked against the ordinary writer and carries its next reference",
+       s do
+    blank = AtRestRestep.read(s.ready, @holding, nil)
+    assert is_map(FurnishingSurface.ordinary_proposal(s.ready)["plane"])
+    assert is_nil(blank.prepared)
+    assert is_nil(blank.elected_line)
+    assert is_nil(blank.acquired)
+    assert {:error, _} = AtRestRestep.lock(nil, s.ready, @holding)
+
+    prepared = AtRestRestep.read(s.draft, @holding, nil)
+    assert prepared.prepared.preceding == 1
+    assert prepared.prepared.preceding_corners == prepared.acquired.signed_corners
+    assert is_nil(prepared.elected_line)
+    plan = FurnishingSurface.ordinary_proposal(s.draft)
+    elected = AtRestRestep.cross_election(plan)
+
+    request = %{
+      "holding" => @holding,
+      "token" => FurnishingSurface.token(s.draft, plan),
+      "expected_elected_line" => elected
+    }
+
+    moved =
+      update_in(elected, ["plane", "corners", Access.at(0), Access.at(1)], &(&1 + 1.0e-12))
+
+    for wrong <- [
+          moved,
+          Map.update!(elected, "from", &(&1 - 1)),
+          Map.put(elected, "address", [0, 1])
+        ] do
+      assert {:error, "The exact elected Cross Line" <> _} =
+               CardMotor.command(s.draft, :ft, "surface_open", %{
+                 request
+                 | "expected_elected_line" => wrong
+               })
+    end
+
+    assert {:ok, filed} = CardMotor.command(s.draft, :ft, "surface_open", request)
+    assert TheatreStanding.current_turn(filed)["plane"] == elected["plane"]
+    acquired = AtRestRestep.read(filed, @holding, nil).acquired
+    assert acquired.turn == 2
+    assert acquired.signed_corners == prepared.prepared.signed_corners
   end
 
   test "seated WEDGING follows only the ordered same-Holding receipt", s do

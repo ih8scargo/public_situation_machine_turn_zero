@@ -4077,6 +4077,12 @@ class Aperture {
         const {office, locality} = restep.wharf_receiving
         standing.textContent = `${office} · Common receiving for the ${locality}. ${standing.textContent}`
       }
+      if (restep?.elected_line) {
+        const {pocket, address, preceding} = restep.elected_line
+        standing.textContent += ` · Ordered A/B Cross elected for ${pocket} [${address.join(", ")}] from TURN ${preceding}.`
+      } else if (acquired?.signed_corners) {
+        standing.textContent += " · Filed ordered Cross available in A and B."
+      }
       if (restep?.seventh_staging) {
         const {prepared, filed, carried_fraction: carried} = restep.seventh_staging
         const phases = [
