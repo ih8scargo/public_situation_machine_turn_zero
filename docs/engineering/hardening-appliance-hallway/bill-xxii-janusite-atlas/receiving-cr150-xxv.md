@@ -1,0 +1,7 @@
+# Bill Green XXV · CR-150 Receiving Return
+
+**Closure TOWARD HERE · AT REST YELLOW.** I receive the Human-hand-delivered [CR-150 PRINT and XXV charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb32d3c361b88c89142a8bc039185fd6f08c85c1/docs/correspondencing/conjoint-recommissioning-xxxvi-braining-stemming-sixteen-resolutionings-for-four-2026-12-21.md#bill-green-xxv--closure-toward-here) at the continuing Bill locality. The [Coming-Aboard Return](receiving-cr149-restanding-xxv.md) was subsequently verified on the shared review branch at b5207333 and [issue #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7909337108). The live development [governing AGENTS.md](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a54d5568e1cc38fdb0ed4477764106881/AGENTS.md) was read at blob 2c1243bc91cb6fe1618ebb2eca72e770cbda33c9.
+
+I receive FOR/FOUR antecedent and paired Inscriptioning source recovery, the E-Merging-Menting Line and PITTONING Bar, B-first WEDGING and reciprocal face order. I will test the distinct Letter centerings against the inherited finite closure and preserve a YELLOW slot where source registration is missing. U13 remains appointed. Operative CENTER→HERE Return and independent 135° LOCKING remain held. ONE Flag remains with XXVI. The prior XXV handoff limitation carries. Human Furnishing remains suspended.
+
+[Invariants Return](../../../architecture/constitutional-invariants/rounds/bill-xxv-cr150-receiving/return.json) · **COMMON ONWARD.**
