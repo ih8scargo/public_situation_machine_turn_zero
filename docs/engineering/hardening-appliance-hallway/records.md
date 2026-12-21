@@ -1199,3 +1199,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-147 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr147-xxvi.md) · ONE Flag OVER ACROSS. OAG .72, center ZERO and differentiated Return Lines received. AT REST YELLOW.
+
+## Bill Green XXV · CR-147 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr147-xxv.md) · B-first OAG, ZERO and native U references.

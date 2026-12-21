@@ -1,0 +1,7 @@
+# Bill Green XXV · CR-147 · Receiving Return
+
+**Reciprocal Closure TOWARD HERE.** I receive CR-147 at the continuing Bill Office on 04e01bc7ae665ee21e6bc0bc2c23ad7b503753db. I recover and carry my sealed CR-146 independent Return, which published after the PRINT's recorded inspection. Gobbs's latest recovered seal edaf8e03 identifies bd7005b8 for the signed plane reader. Mounted NINTH/FOUR/SEVENTH, supported PITON/FIVE, exact moved Cross and mounted SIX continuity remain held. ONE Flag XXVI. ONE Rod Head A at S. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b34d3cf113af264b162250beb49ef6630dcb12df/docs/correspondencing/conjoint-recommissioning-xxxvi-oag-72-zero-deterministic-outreadingmentings-2026-12-21.md#bill-green-xxv--reciprocal-closure-toward-here) · [CR-146 signed Return](standing-upon-ninth-cr146-xxv.md) · [Gobbs interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/edaf8e03857b6842e38920f5ef99d4454310e4d7/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/seventh-ninth-xxxvi.md)
+
+I will check the interval domains and exact Return B first, retain each native ordinal and provenance, and recover the two addressed U occurrences and the distinct Return Line offices. The .72 OAG appointment carries no repositioning of the .75 bodily datum. CR-146 labor continues.
+
+**AT REST YELLOW. COMMON ONWARD.**
