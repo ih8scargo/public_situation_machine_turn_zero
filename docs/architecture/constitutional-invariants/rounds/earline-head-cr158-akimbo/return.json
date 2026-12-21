@@ -1,0 +1,269 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr158-akimbo/entry.json",
+    "commit": "3542830e8cbca2befc87d7941ad13b2a9a3cc011"
+  },
+  "candidate": "3970157b73fa1839ee24eaba4f718c7c9aa08bb1",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr158-akimbo/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr158-akimbo.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr158-akimbo.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "be46d842deec9a290ba35e9fe93112e6ff30271f",
+    "profile": "Documentary baseline. Exact Gobbs Every Plane 60e0268dc2843fab088ed995dec1ce427c2c3825 at seal 5d8e1a27914cfea8d3a342db789969a0ec032982. Continuing Human addendum 8ca3b00bd3bd3c64c4d9691f4557f95e98cb18f9."
+  },
+  "register": {
+    "commit": "3970157b73fa1839ee24eaba4f718c7c9aa08bb1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The existing signed FOUR and its Cornering are unchanged within the carried comparison. The elected synthetic Square preserves its ordered corners and basis."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Both registered HERE frames and the finite CUBICAL keep their own ordered faces and exact A/B inverse."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Independent optical rays, actual prepared Eye miss and separate aimed hit maintained. The authored writing does not identify the missing COB mark."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Retain the appointed Camera locality and entering-state witness."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Actual two-Toe stitching and signed native mount remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Keep signed JANUSITE material intervals and conservation in their exact scope."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Carry appointed U13, U5 contrary evidence and the physical mount hold."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve the N18/M19 and directed half-turn witnesses and outstanding integrated operands."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Retain the declared Registry gap and the existing consequential guard."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "ONE Rod last evidenced Head A at S. Neither synthetic Case nor exact A/B read constitutes a custody passage."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Three exact authored centerings and N13│E14 preserved. The E-Merging-Menting physical binding remains unappointed."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Preserve fixed Table and particular Camera references."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Exact plane packets, distinctive Akimbo posture and signed digital Pointings verified; mounted body/Handle, receiver and occupied passages remain held."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Isolated owner-local ordinary Cross passes one forward material increment and refuses a repeat. Signed corresponding Square and authored marks retain same occurrence; exclusive two-Pointing extra-extent control remains held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact 60e0268d, clean warnings-as-errors compilation, 35 focused native tests, 137 Invariants dependencies.",
+      "evidence": {
+        "commit": "3970157b73fa1839ee24eaba4f718c7c9aa08bb1",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-akimbo.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Disposable authorized native ordinary writer: one A Cross 0→1, exact elected Square corners and orientation, same A/B signed source and authored writing. Duplicate refused. Native ordinary transaction witness; connected browser remains Gobbs exact warrant.",
+      "evidence": {
+        "commit": "3970157b73fa1839ee24eaba4f718c7c9aa08bb1",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-akimbo.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "357 signed register rows per chart matched; independent offset, native Table axis and Return, two rotational aliases, separate signed Gauge coefficients and comparative finite Bar controls.",
+      "evidence": {
+        "commit": "3970157b73fa1839ee24eaba4f718c7c9aa08bb1",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-akimbo.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back immutable published Return, study plates, public index and exact issue pointer after publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Documentary independent evidence and bounded synthetic ordinary witness."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Sounding Rod with Head A at S. Future reciprocal passage requires explicit release and acknowledgment at the actual station.",
+    "Mounted U13 CENTER, two contacts, signed Bearing and transverse axis, maximum UP, actual CENTER→HERE, 135° LOCKING, physical stitching and integrated qualification held.",
+    "Actual finite mounted support, loaded travel, XT attachments, supported Collar/Valve and cloth, lawful positional Filing, prior motor restraints and all sixteen operative slots remain held.",
+    "CR-153 dimensional election, actual finite Glass/Ribbon/Ring fit, actual PRETEND Folder-square binding and consequential advancement remain held.",
+    "CR-154 N│E physical registration, E-Merging-Menting attachment, mounted azimuth bearing, finite swept SEAM and loaded traversal remain held.",
+    "Human-confirmed Registrationing and scoped owner-to-owner Invitationing or Resounding cannot be inferred from native OAG, an ordinary opening or chart reciprocity.",
+    "FIFTH source purchase, curvature transmission and supported Footing/Valve/Collar fit are pending exact evidence.",
+    "CR-156 Y4 is a Human-elected PRETEND vertical bound. Finite horizontal registration, actual seatedCeiling, rear furnished PANE, supported YT-through-XT, native same-occurrence inflow and authorized material passage remain held.",
+    "CR-157 independent Letter Cage, upper/lower ZERO, Flat/Ribbon lineage and view-only action preserve source, owners and TURN. Crystal Ball registered envelope, actual Elevator/coil fitting and occurrence-relative PIN remain held. Mere chart transport gives no authority or reciprocal release.",
+    "The actual Human-appointed frame, installed Hourglass center and opposed flares, mounted section and same-occurrence signed REAL REAL Folder File through Segmentationing remain held.",
+    "Every Plane Body Model datum/axes, installed receiver associations, bounded occupied RAIL front and rear sweep, and signed same-occurrence FOUR-to-SEVENTH interpolation remain held.",
+    "Actual anatomical support to the one Handle and the precise exclusive two-Pointing election remain held. The synthetic Square receipt gives no mounted Tail ray or consequential COB mark, and no release beyond the disposable test."
+  ],
+  "id": "earline-head-cr158-akimbo"
+}
