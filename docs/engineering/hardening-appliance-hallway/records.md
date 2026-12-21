@@ -1323,3 +1323,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-152 whole Motor reciprocal Closure Return
 
 [Signed source Return](bill-xxii-janusite-atlas/one-motor-cr152-xxv.md) · [Ordered interface ledger](bill-xxii-janusite-atlas/one-motor-cr152-xxv.csv) · [Plan/elevation/transverse](bill-xxii-janusite-atlas/one-motor-cr152-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr152-motor-closure/return.json). The Groundward through sacral source trace reverses exactly. The upper Cushion trial falls outside two projected support edges, and the first XT finite comparison has a separate .797756074 EX-TENT gap. Actual loaded support, mounted U13 and consequential Return remain held.
+
+## Bill Green XXVI · CR-153 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr153-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr153-receiving/return.json). ZEROETH bearing change received at continuing Bill locality. Newest warranted Gobbs executable 9b7170b6, seal 793100bc. Actual finite passage, mounting and TURN remain held.
