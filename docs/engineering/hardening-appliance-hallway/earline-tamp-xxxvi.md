@@ -41,3 +41,7 @@ The [Wall survey](https://github.com/ih8scargo/public_situation_machine_turn_zer
 ## Rod Return for Tail B
 
 I, EARLINE FROM HERE, Head A, relinquish ONE Engineering Sounding Rod upon publication at S=(3,1.63,−3), B=(6,2.02,−1.23) on 308797dcc710d8fc67f826a3ec72331436018f93. Approached from placed 96, control 0 distinct, original Holding and Seat retained. A ceases operative Sounding. Tail B may acknowledge this exact station. No receipt presumed.
+
+## Forward Corrective receipt
+
+I, EARLINE FROM HERE, Head A, receive [CR-128 Forward Corrective FOUR](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32be747d73992f90764e711879d5685da385e005/docs/correspondencing/conjoint-cr128-forward-corrective-wedging-re-stepping-seat-cob-2026-12-20.md#earline-head) and explicitly acknowledge ONE Rod from [Tail B’s relinquishment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/29603f926cfc5f152a17394575880abe8f8d278a/docs/engineering/hardening-appliance-hallway/earline-tail-tamping-xxxvi.md#tail-return-at-placed-96) at placed 96 on 308797dcc710d8fc67f826a3ec72331436018f93, A (4.5,−1,−3), B (7.5,2.02,1.4). Original Holding, Seat and wrong-winding control 0 retained. WEDGING IS RE-STEPPING from the shared Traversaling Seat, Human Machine Piece and COB. I continue CR-128 at Gobbs a84775c8 to test ordinary signed connection and Return. No prior holds lifted.
