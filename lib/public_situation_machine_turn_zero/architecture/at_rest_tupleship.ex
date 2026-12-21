@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     AtRestCenterRegarding,
     AtRestConjoint,
     AtRestCubicalRegarding,
+    AtRestPlaneRegister,
     AtRestTableGauge,
     CardMotor,
     CardRelationings,
@@ -29,9 +30,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
                    |> Jason.decode!()
                    |> get_in(["assembly", "ribbon"])
   @cages Enum.map(InscriptionResolution.curved_cages(), fn cage ->
-           face = cage["native"]["materialFace"]
+           native = cage["native"]
+           face = native["materialFace"]
+
+           sections =
+             Enum.zip(["from", "toward"], Enum.take(native["faces"], 2))
+             |> Enum.map(fn {side, corners} -> Map.put(native[side], "corners", corners) end)
 
            Map.take(cage, ~w(id word letter index interval source))
+           |> Map.put("sections", sections)
            |> Map.put(
              "boundary",
              Enum.map(face, &hd/1) ++ Enum.reverse(Enum.map(face, &List.last/1))
@@ -139,6 +146,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     }
     |> then(&Map.put(&1, :center, AtRestCenterRegarding.read(reading, basis, &1)))
     |> then(&Map.put(&1, :cubical, AtRestCubicalRegarding.read(reading, &1)))
+    |> then(&Map.put(&1, :planes, AtRestPlaneRegister.read(reading, &1)))
   end
 
   defp draft_state(%{"text" => text}, phase) do

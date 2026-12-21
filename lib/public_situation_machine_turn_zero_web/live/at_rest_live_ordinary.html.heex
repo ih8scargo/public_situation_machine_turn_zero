@@ -1566,6 +1566,14 @@
               <button type="button" data-tuple-action="approach">Approach this station</button>
               <button type="button" data-tuple-action="preview-return">Return from preview</button>
             </div>
+            <label>Plane and seated comparison <select data-tuple-plane></select></label>
+            <label>RAIL corner interval <select data-tuple-corner></select></label>
+            <div class="at-rest-draft-actions">
+              <button type="button" data-tuple-action="plane-register">Regard selected plane</button>
+              <button type="button" data-tuple-action="rail-out">Regard RAIL through the corner</button>
+              <button type="button" data-tuple-action="rail-back">Read reciprocal RAIL Return</button>
+              <button type="button" data-tuple-action="circle-square">Circle and Groundward FOUR BY FOUR</button>
+            </div>
             <label>.04 CUBICAL comparison axis <select data-tuple-cubical-axis></select></label>
             <div class="at-rest-draft-actions">
               <button type="button" data-tuple-action="cubical-forward">Regard .04 THROUGH .04</button>
@@ -1585,6 +1593,7 @@
             </div>
           </fieldset>
           <p data-tuple-reading role="status"></p>
+          <pre data-tuple-plane-detail hidden style="white-space:pre-wrap"></pre>
           <canvas
             data-tuple-bunting
             width="640"

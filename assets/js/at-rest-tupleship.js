@@ -18,6 +18,9 @@ export class AtRestTupleship {
     this.centerStation = panel.querySelector("[data-tuple-center-station]")
     this.bunting = panel.querySelector("[data-tuple-bunting]")
     this.cubeAxis = panel.querySelector("[data-tuple-cubical-axis]")
+    this.plane = panel.querySelector("[data-tuple-plane]")
+    this.corner = panel.querySelector("[data-tuple-corner]")
+    this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
     this.controls = panel.querySelector("[data-tuple-controls]")
@@ -45,6 +48,10 @@ export class AtRestTupleship {
         this.mode = "gallery"
       } else if (field === this.prepared) {
         this.mode = "prepared"
+      } else if (field === this.plane) {
+        this.mode = "plane-register"
+      } else if (field === this.corner) {
+        this.mode = "rail-corners"
       } else if (field === this.cubeAxis) {
         this.mode = "cubical"
       } else if (field === this.centerStation) {
@@ -90,6 +97,11 @@ export class AtRestTupleship {
     this.options(this.centerStation, center.paired.stations.map(row =>
       [row.index, `Regard ${row.index} · source station ${row.native_sample}`]), this.centerStation.value || 1)
     this.options(this.cubeAxis, reading.cubical.comparisons.map(row => [row.axis, row.axis]), this.cubeAxis.value || "NORMAL")
+    this.options(this.plane, reading.planes.rows.map(row => [row.id, `${row.group} · ${row.id}`]),
+      this.plane.value || "grounded-HERE")
+    this.options(this.corner, reading.planes.rail.candidates.map(row => [row.id, row.interval.join(" → ")]),
+      this.corner.value)
+    this.railReverse ??= false
     this.cubeSide ??= "forward"
     this.centerSide ??= "over"
     this.mode ??= "elevator"
@@ -138,6 +150,9 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action === "rail-out" || action === "rail-back") {
+      this.mode = "rail-corners"
+      this.railReverse = action === "rail-back"
     } else if (action.startsWith("cubical-")) {
       this.mode = "cubical"
       if (action !== "cubical-close-view") this.cubeSide = action === "cubical-reverse" ? "reverse" : "forward"
@@ -210,7 +225,14 @@ export class AtRestTupleship {
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
     this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
-    if (this.mode === "cubical") {
+    this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square"].includes(this.mode)
+    if (this.mode === "plane-register") {
+      this.presentPlane()
+    } else if (this.mode === "rail-corners") {
+      this.presentRail()
+    } else if (this.mode === "circle-square") {
+      this.presentCircle()
+    } else if (this.mode === "cubical") {
       this.presentCubical()
     } else if (this.mode === "groundward-course") {
       this.presentGroundwardCourse()
@@ -277,6 +299,68 @@ export class AtRestTupleship {
       !elevator.signed_quarters.some(index => index > at)
     this.panel.dataset.mode = this.mode
     this.appliance.invalidate()
+  }
+
+  presentPlane() {
+    const register = this.reading.planes
+    const row = register.rows.find(item => item.id === this.plane.value)
+    if (!row) return
+    const native = point => this.native(point)
+    if (row.corners.length > 1) this.layer.add(stroke(row.corners.map(native), 0x96d8cc, {closed: row.corners.length > 2}))
+    if (row.origin) {
+      const origin = native(row.origin)
+      this.layer.add(marker(origin, 0xffdba5, 0.045))
+      this.layer.add(stroke([native(register.frame.seated_comparator.origin), origin], 0xf8c180, {dashed: true}))
+      if (row.normal) {
+        const tip = native(row.origin.map((value, i) => value + row.normal[i] * 0.25))
+        this.layer.add(stroke([origin, tip], 0xa4c9ff))
+      }
+    }
+    const offset = row.relative_to_body?.translation.map(value => value.toFixed(3)).join(", ") ?? "unresolved"
+    this.output.textContent = `${row.id} · ${row.standing} · seated comparison offset [${offset}] EX-TENTS. ` +
+      `${row.corners.length} filed corners or bounds. ${row.exception.missing}`
+    this.planeDetail.textContent = JSON.stringify(row, null, 2)
+  }
+
+  presentRail() {
+    const rail = this.reading.planes.rail
+    const candidate = rail.candidates.find(row => row.id === this.corner.value)
+    const native = point => this.native(point)
+    const path = this.railReverse ? [...candidate.path].reverse() : candidate.path
+    const addresses = this.railReverse ? [...candidate.interval].reverse() : candidate.interval
+    this.layer.add(stroke(rail.full.path.map(native), 0x596f85, {dashed: true}))
+    this.layer.add(stroke(path.map(native), 0xa4c9ff))
+    this.layer.add(marker(native(path.at(-1)), 0xffdba5, 0.045))
+    for (const [corner, comparator] of [
+      [candidate.candidate_corner, candidate.ground_corner_gap],
+      [candidate.crossing_corner, candidate.crossing_corner_gap]
+    ]) this.layer.add(stroke([native(corner), native(comparator.nearest)], 0xf4a8b8, {dashed: true}))
+    this.output.textContent = `${addresses.join(" → ")} · Groundward plan gap ${candidate.ground_corner_gap.gap.toFixed(3)} · ` +
+      `Crossing spatial gap ${candidate.crossing_corner_gap.gap.toFixed(3)} EX-TENTS. ` +
+      "Signed comparison only. Occupied corner sweep remains held."
+    this.planeDetail.textContent = JSON.stringify({
+      direction: this.railReverse ? "reciprocal" : "forward",
+      from: this.railReverse ? candidate.last : candidate.first,
+      toward: this.railReverse ? candidate.first : candidate.last,
+      candidate,
+      remainder: rail.remainder,
+      full_return: {height: rail.full.height_change, plan: rail.full.plan_return, closed: rail.full.reference_closed},
+      missing: rail.required
+    }, null, 2)
+  }
+
+  presentCircle() {
+    const report = this.reading.planes
+    const ground = report.rows.find(row => row.id === "grounded-HERE")
+    const circle = report.interpolation
+    const native = point => this.native(point)
+    this.layer.add(stroke(ground.corners.map(native), 0x8ddfcc, {closed: true}))
+    this.layer.add(stroke(circle.circle.map(native), 0xa4c9ff))
+    for (const corner of ground.corners) this.layer.add(stroke([native(circle.center), native(corner)], 0xffdba5, {dashed: true}))
+    this.output.textContent = `Groundward FOUR BY FOUR · filed circle radius ${circle.radius.toFixed(2)} · ` +
+      `corner radius ${circle.corner_radius.toFixed(3)} EX-TENTS. ` +
+      "2.00 is a comparison at the side centers. The existing helix repeats plan with a change in height."
+    this.planeDetail.textContent = JSON.stringify(circle, null, 2)
   }
 
   presentCubical() {
@@ -392,14 +476,15 @@ export class AtRestTupleship {
     this.clearLayer()
     this.controls.disabled = true
     this.bunting.hidden = true
+    this.planeDetail.hidden = true
     this.appliance.invalidate()
   }
 
   clear(restore) {
     this.suspend(restore)
-    this.mode = this.side = this.centerSide = this.cubeSide = null
-    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis]) select.replaceChildren()
+    this.mode = this.side = this.centerSide = this.cubeSide = this.railReverse = null
+    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis, this.plane, this.corner]) select.replaceChildren()
     delete this.panel.dataset.mode
-    this.state.textContent = this.output.textContent = ""
+    this.state.textContent = this.output.textContent = this.planeDetail.textContent = ""
   }
 }

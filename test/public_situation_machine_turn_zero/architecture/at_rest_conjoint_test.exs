@@ -244,6 +244,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "Every Plane reconciles the signed inventory and refuses unmeasured Rail and body fit" do
+    a = read(CardMotor.initial(), "A").tupleship.planes
+    b = read(CardMotor.initial(), "B").tupleship.planes
+
+    assert Enum.sum(Map.values(a.census)) == length(a.rows)
+    assert map_size(a.census) == 12
+    assert Enum.all?(Map.values(a.census), &(&1 > 0))
+    assert a.census["cubical"] == 6
+    assert a.census["cage"] == 50
+    assert a.census["bunting"] == 25
+    assert a.frame.actual_body_pose == nil
+    assert a.registration.inverse_residual < 1.0e-9
+    assert [x, depth, rise] = a.registration.ground_to_here.translation
+    assert x == 0
+    assert_in_delta depth, -0.9125, 1.0e-9
+    assert_in_delta rise, 1.75, 1.0e-9
+    assert_in_delta a.registration.rotation_degrees_about_u, 149.133190549, 0.001
+
+    for id <- [
+          "grounded-HERE",
+          "constitutional:HERE",
+          "cb:monitor/face/1",
+          "pane:rear-seat-comparison"
+        ] do
+      plane = Enum.find(a.rows, &(&1.id == id))
+      inverse = Enum.find(b.rows, &(&1.id == id))
+      assert Enum.zip_with(plane.origin, inverse.native_a, &abs(&1 - &2)) |> Enum.max() < 1.0e-9
+      assert is_binary(plane.exception.needed)
+    end
+
+    assert a.rail.sample_count == 169
+
+    assert Enum.map(a.rail.candidates, & &1.id) == [
+             "rail-0-10",
+             "rail-10-20",
+             "rail-20-30",
+             "rail-30-40"
+           ]
+
+    assert Enum.all?(
+             a.rail.candidates,
+             &(&1.ground_corner_gap.gap > 0 && &1.occupied_sweep == nil)
+           )
+
+    assert a.rail.full.reverse == Enum.reverse(a.rail.full.path)
+    refute a.rail.full.reference_closed
+    assert a.occupied_sweep == nil
+    assert_in_delta a.interpolation.corner_radius, 2 * :math.sqrt(2), 1.0e-9
+    assert_in_delta a.interpolation.repeated_plan.plan_residual, 0, 1.0e-9
+    assert_in_delta a.interpolation.repeated_plan.signed_height, -1, 1.0e-9
+    assert a.interpolation.elected_interpolation == nil
+    refute a.motor_advanced or b.motor_advanced
+  end
+
   test "appointed .04 CUBICAL keeps the reciprocal cut, Collar and authorized Groundward separate" do
     cards = CardMotor.initial()
 
