@@ -1480,3 +1480,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-161 Cage, Longhouse Wall and two-way Regard
 
 [Signed Receiving and Engineering Return](bill-xxii-janusite-atlas/cage-wall-ray-cr161-xxvi.md) · [Native evidence](bill-xxii-janusite-atlas/cr161-cage-wall/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr161-cage-wall-ray/return.json). On exact Gobbs edab6bbe / a524533e, 34 focused native tests pass. The filed Wall shares a .90 edge with Civic TWO, with separate NINTH clearance misses. Eye reaches TWO and Light reaches Wall. The reflection trial misses TWO by 1.013501457 above its top. The same-source mounted passage, actual closing Light and COB RE-CLASPING remain held.
+
+## Bill Green XXVI · CR-162 invariant reciprocal Gallery
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr162-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr162-receiving/entry.json). ONE Flag continues on the exact 55581d3d / 058a9e0e warrant.
