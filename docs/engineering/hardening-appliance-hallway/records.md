@@ -1247,3 +1247,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-149 signed U13 ZEROETH Return TOWARD HERE
 
 [Signed Return](bill-xxii-janusite-atlas/u13-zeroeth-here-cr149-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-u13-return/return.json). Finite native HERE center recovers two EX-TENTS inward from ZEROETH’s Guide origin, with exact signed reciprocal. The Workshop Bearing hits its Monitor center and misses its distinct HERE landing. U13’s cross-source placement and actual finite Return remain YELLOW. 12 focused native tests passed.
+
+## Bill Green XXVI · CR-149 signed U13 same-occurrence placement
+
+[Signed Return](bill-xxii-janusite-atlas/u13-same-occurrence-placement-cr149-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-u13-placement/return.json). The ordinary prepared Road places U13 at its half-address. Exact A/B chord and reciprocal Road prefix reach native HERE, while the prepared center lies 1.347042214 EX-TENTS outside the current material interval and the Guide misses HERE. Measured same-occurrence Bearing and operative Return remain YELLOW. 16 focused native tests passed.
