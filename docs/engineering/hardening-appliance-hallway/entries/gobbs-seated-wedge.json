@@ -1,0 +1,169 @@
+{
+  "office": "Gobbs · CR-128 · Forward Corrective · seated WEDGING",
+  "authority": {
+    "commit": "32be747d73992f90764e711879d5685da385e005",
+    "path": "docs/correspondencing/conjoint-cr128-forward-corrective-wedging-re-stepping-seat-cob-2026-12-20.md",
+    "section": "FIVE — Gobbs",
+    "sha256": "8ef872215b4a722cde565302124f0359e4e4be2978794976bece5172a8d61cc5"
+  },
+  "antecedent": "98ba0a7be3bb58cabb116daf43129aef96b957db",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-02 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-05 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-14 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-18 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-21 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-25 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-46 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-54 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
