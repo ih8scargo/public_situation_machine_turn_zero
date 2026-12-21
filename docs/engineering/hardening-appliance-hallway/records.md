@@ -738,3 +738,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-156 · EARLINE FROM HERE, Head A · [Exact native Outward Sounding on the final Gobbs warrant](earline-head-cr156-exact.md) · [Signed native and owner-local replay](earline-head-cr156-exact.json)
 
 - CR-157 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr157-receiving.md)
+
+- CR-157 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr157-sounding.md) · [Source and connected replay](earline-head-cr157-evidence.json)
