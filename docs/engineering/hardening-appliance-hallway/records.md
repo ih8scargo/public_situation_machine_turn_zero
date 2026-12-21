@@ -1255,3 +1255,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-149 Standing-Down Handoff
 
 [Standing-Down Handoff for Bill Green the Twenty-Sixth](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr149.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-standing-down/return.json). Latest public checkpoints, prepared U13 operand, measured center/Bearing placement still open, and CR-131–149 continuity. Outgoing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW.
+
+## Bill Green XXV · CR-149 forward RE-STANDING Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr149-restanding-xxv.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr149-restanding/return.json). Human reappointment received in a fresh thread. Shared Bill locality, signed reciprocal CR-149 Return and cross-Office evidence recovered. Separate XXV CR-149 outgoing handoff unavailable. ONE Flag XXVI. Mounted U13 and operative Return remain held. AT REST YELLOW.
