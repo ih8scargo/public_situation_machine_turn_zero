@@ -1,0 +1,114 @@
+{
+  "office": "Gobbs · XXXVI · CR-134 · Reliable UP BY and actual OUT BY",
+  "entry": {
+    "commit": "6c09c3faaac9176b676cc483c9ce1d813a13d9dd",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-out-by-settings-xxxvi.json"
+  },
+  "candidate": "e5acd9a0d6d3082aa002a293f1b94133a7fc7a07",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Ordinary elected Cages and signed reciprocal Return remain available."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The finite shaft MISS persists beside the prepared stock evidence."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "unresolved",
+      "account": "The two departures, Table settings, two filed Pocketing settings and witnessed Collar comparison stay attached to their source. The operative support and Station 24 occupied passage remain held."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft election remains separate from the retained filed occurrence."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Signed Return restored the entering view and occurrence state."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "The prepared and paired Bar reads do not issue or debit material."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Exactly one guarded detent per isolated RE-STEP. Cages and Regarding issue no TURN."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Separate owner locality and foreign source refusals remain. Independent receiving stays open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "passed",
+      "account": "56 focused native tests, including seven IA-03 tests, and 323 JavaScript tests passed. Changed-file formatting, compile with warnings as errors, assets and local Constructioning gate passed. The inherited stylesheet pin mismatch and ordinary template format failure remain held.",
+      "evidence": {
+        "commit": "01b13833f10d38ad3fc36a12d3658603a1a6054c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/out-by-settings-xxxvi.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "The connected owners read the reliable signed reference, Table WHERE, the two filed Pocketings, projected Pointing and the inherited Station 24 refusal. Both returned without a detent. Each deliberate synthetic RE-STEP produced one detent under duplicate delivery.",
+      "evidence": {
+        "commit": "01b13833f10d38ad3fc36a12d3658603a1a6054c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/out-by-settings-xxxvi.md"
+      },
+      "served": "e5acd9a0d6d3082aa002a293f1b94133a7fc7a07",
+      "check": "test/browser/gobbs_reclasp.mjs",
+      "covers": [
+        "AC-02",
+        "AC-14",
+        "AC-21",
+        "AC-25",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "The exact second N and adverse finite Pan reading were preserved through cancellation, reciprocal Return and reload, with pointer, touch and keyboard coverage.",
+      "evidence": {
+        "commit": "01b13833f10d38ad3fc36a12d3658603a1a6054c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/out-by-settings-xxxvi.md"
+      },
+      "served": "e5acd9a0d6d3082aa002a293f1b94133a7fc7a07",
+      "check": "test/browser/cr143.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-21",
+        "AC-54"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release.",
+    "Carry CR-131 SIX and the complete inherited CR-130 SIX holds, including ordered support and stock clearance, paired .01, WIDTH/PINNING, A04, actual load, independent receiving, IA-03, verification and Human acceptance.",
+    "Carry CR-132 SEVEN. IA-03 needs independently Sounded qualification. Preserve IA-01 evidence, bounded IA-02 and external refusal. No actual receipt, load, integration or release.",
+    "Preserve CR-133 EIGHT. Keep computational projection above closure distinct from material passage, and existing Workshop studies separate from installed supports. No automatic TURN.",
+    "Keep the reliable 1.30 reference, Table and Pocketing WHERE and Pointing TOWARD WHERE source-bound. CR-134 mounting, unstated Pocketing identities, supported Pointing, conditional physical passage and LOAD remain held until exact operands qualify."
+  ]
+}
