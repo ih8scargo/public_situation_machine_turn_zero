@@ -751,3 +751,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-158 · EARLINE FROM HERE, Head A · [Integrated CR-157 exact carried Return](earline-head-cr158-carried.md) · [Connected and sealed-packet match](earline-head-cr158-carried.json)
 
 - CR-158 · EARLINE FROM HERE, Head A · [Exact Outward Sounding and continuing Hourglass Collar addendum](earline-head-cr158-exact.md) · [Signed Center, Bunting, CUBICAL and ordinary evidence](earline-head-cr158-exact.json)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-158 Hourglass Collar addendum and exact Center/Bunting re-anchor](earline-tail-cr158-addendum/README.md) · 6ade4796 / daff7f3f, 34 focused tests, B-first touch and A-first pointer, exact ordinary Center/Bunting packets, signed .040 opposed face checks, owner-local File and bounded Collar. Fitted waist and acquired Segmentationing held.

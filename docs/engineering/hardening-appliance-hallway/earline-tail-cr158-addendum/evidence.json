@@ -1,0 +1,2638 @@
+{
+  "served_executable": "6ade4796f4df9cd747c0fe9d24fc82b7b48200a4",
+  "seal": "daff7f3f81d1bc0829b3b2fe332fbae5515cec92",
+  "source_cube": "Existing CR-153 Monitor-centered finite comparison. Actual .04 Hourglass location is held.",
+  "full_edge_cubical": {
+    "A": {
+      "depth": {
+        "glass": [
+          -0.03400000000000003,
+          -0.02499999999999991
+        ],
+        "cube": [
+          -0.02,
+          0.02
+        ],
+        "axial_overlap": 0,
+        "mounted_clearance": null,
+        "signed_gap": 0.004999999999999893
+      },
+      "vertices": [
+        [
+          2.98,
+          2.38,
+          -1.02
+        ],
+        [
+          3.02,
+          2.38,
+          -1.02
+        ],
+        [
+          3.02,
+          2.42,
+          -1.02
+        ],
+        [
+          2.98,
+          2.42,
+          -1.02
+        ],
+        [
+          2.98,
+          2.38,
+          -0.98
+        ],
+        [
+          3.02,
+          2.38,
+          -0.98
+        ],
+        [
+          3.02,
+          2.42,
+          -0.98
+        ],
+        [
+          2.98,
+          2.42,
+          -0.98
+        ]
+      ],
+      "edge": 0.04,
+      "edges": 12,
+      "center": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse_residual": 3.004629197474319e-17,
+      "faces": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "order": [
+            1,
+            4,
+            3,
+            2
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "order": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "order": [
+            1,
+            2,
+            6,
+            5
+          ]
+        },
+        {
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "order": [
+            2,
+            3,
+            7,
+            6
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "order": [
+            3,
+            4,
+            8,
+            7
+          ]
+        },
+        {
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "order": [
+            4,
+            1,
+            5,
+            8
+          ]
+        }
+      ],
+      "area": 0.0016,
+      "signed_offsets": [
+        -0.02,
+        0.02
+      ],
+      "volume": 6.400000000000001e-05
+    },
+    "B": {
+      "depth": {
+        "glass": [
+          -0.03400000000000003,
+          -0.02499999999999991
+        ],
+        "cube": [
+          -0.02,
+          0.02
+        ],
+        "axial_overlap": 0,
+        "mounted_clearance": null,
+        "signed_gap": 0.004999999999999893
+      },
+      "vertices": [
+        [
+          5.98,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          5.98,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -2.02
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -2.02
+        ]
+      ],
+      "edge": 0.04,
+      "edges": 12,
+      "center": [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "inverse_residual": 6.037535533326008e-16,
+      "faces": [
+        {
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "order": [
+            1,
+            4,
+            3,
+            2
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "order": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "order": [
+            1,
+            2,
+            6,
+            5
+          ]
+        },
+        {
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "order": [
+            2,
+            3,
+            7,
+            6
+          ]
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "order": [
+            3,
+            4,
+            8,
+            7
+          ]
+        },
+        {
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "order": [
+            4,
+            1,
+            5,
+            8
+          ]
+        }
+      ],
+      "area": 0.0016,
+      "signed_offsets": [
+        -0.02,
+        0.02
+      ],
+      "volume": 6.400000000000001e-05
+    }
+  },
+  "distinct_sensitivity_cube": {
+    "depth": {
+      "glass": [
+        -0.03400000000000003,
+        -0.02499999999999991
+      ],
+      "cube": [
+        -0.04,
+        0.04
+      ],
+      "axial_overlap": 0.009000000000000119,
+      "mounted_clearance": null,
+      "signed_gap": -0.015000000000000124
+    },
+    "vertices": [
+      [
+        2.96,
+        2.36,
+        -1.04
+      ],
+      [
+        3.04,
+        2.36,
+        -1.04
+      ],
+      [
+        3.04,
+        2.44,
+        -1.04
+      ],
+      [
+        2.96,
+        2.44,
+        -1.04
+      ],
+      [
+        2.96,
+        2.36,
+        -0.96
+      ],
+      [
+        3.04,
+        2.36,
+        -0.96
+      ],
+      [
+        3.04,
+        2.44,
+        -0.96
+      ],
+      [
+        2.96,
+        2.44,
+        -0.96
+      ]
+    ],
+    "edge": 0.08,
+    "edges": 12,
+    "center": [
+      3.0,
+      2.4,
+      -1.0
+    ],
+    "basis": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "inverse_residual": 6.009258394948638e-17,
+    "faces": [
+      {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "order": [
+          1,
+          4,
+          3,
+          2
+        ]
+      },
+      {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "order": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "order": [
+          1,
+          2,
+          6,
+          5
+        ]
+      },
+      {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "order": [
+          2,
+          3,
+          7,
+          6
+        ]
+      },
+      {
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "order": [
+          3,
+          4,
+          8,
+          7
+        ]
+      },
+      {
+        "normal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "order": [
+          4,
+          1,
+          5,
+          8
+        ]
+      }
+    ],
+    "area": 0.0064,
+    "signed_offsets": [
+      -0.04,
+      0.04
+    ],
+    "volume": 0.0005120000000000001
+  },
+  "finite_face_tests": {
+    "opposed_axis_face_traversal": [
+      {
+        "face": 1,
+        "t_A": 0.020000000000000018,
+        "t_B": 0.020000000000000018,
+        "hit_A": [
+          3.0,
+          2.4,
+          -1.02
+        ],
+        "hit_B": [
+          6.0,
+          3.9999999999999996,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": true
+      },
+      {
+        "face": 2,
+        "t_A": 0.06000000000000005,
+        "t_B": 0.05999999999999961,
+        "hit_A": [
+          3.0,
+          2.4,
+          -0.98
+        ],
+        "hit_B": [
+          6.0,
+          4.039999999999999,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": true
+      }
+    ],
+    "reverse_face_order": [
+      {
+        "face": 2,
+        "t_A": 0.020000000000000018,
+        "t_B": 0.020000000000000462,
+        "hit_A": [
+          3.0,
+          2.4,
+          -0.98
+        ],
+        "hit_B": [
+          6.0,
+          4.039999999999999,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": true
+      },
+      {
+        "face": 1,
+        "t_A": 0.06000000000000005,
+        "t_B": 0.06000000000000005,
+        "hit_A": [
+          3.0,
+          2.4,
+          -1.02
+        ],
+        "hit_B": [
+          6.0,
+          3.9999999999999996,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": true
+      }
+    ],
+    "inside_off_center": [
+      {
+        "face": 1,
+        "t_A": 0.020000000000000018,
+        "t_B": 0.020000000000000018,
+        "hit_A": [
+          3.01,
+          2.4,
+          -1.02
+        ],
+        "hit_B": [
+          6.01,
+          3.9999999999999996,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.009999999999999787,
+          0.0
+        ],
+        "finite_margin": 0.010000000000000214,
+        "forward_finite": true
+      },
+      {
+        "face": 2,
+        "t_A": 0.06000000000000005,
+        "t_B": 0.05999999999999961,
+        "hit_A": [
+          3.01,
+          2.4,
+          -0.98
+        ],
+        "hit_B": [
+          6.01,
+          4.039999999999999,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.009999999999999787,
+          0.0
+        ],
+        "finite_margin": 0.010000000000000214,
+        "forward_finite": true
+      }
+    ],
+    "outside_off_center": [
+      {
+        "face": 1,
+        "t_A": 0.020000000000000018,
+        "t_B": 0.020000000000000018,
+        "hit_A": [
+          3.021,
+          2.4,
+          -1.02
+        ],
+        "hit_B": [
+          6.021,
+          3.9999999999999996,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.020999999999999908,
+          0.0
+        ],
+        "finite_margin": -0.0009999999999999072,
+        "forward_finite": false
+      },
+      {
+        "face": 2,
+        "t_A": 0.06000000000000005,
+        "t_B": 0.05999999999999961,
+        "hit_A": [
+          3.021,
+          2.4,
+          -0.98
+        ],
+        "hit_B": [
+          6.021,
+          4.039999999999999,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.020999999999999908,
+          0.0
+        ],
+        "finite_margin": -0.0009999999999999072,
+        "forward_finite": false
+      }
+    ],
+    "reversed_ray_from_unchanged_start": [
+      {
+        "face": 1,
+        "t_A": -0.020000000000000018,
+        "t_B": -0.020000000000000018,
+        "hit_A": [
+          3.0,
+          2.4,
+          -1.02
+        ],
+        "hit_B": [
+          6.0,
+          3.9999999999999996,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": false
+      },
+      {
+        "face": 2,
+        "t_A": -0.06000000000000005,
+        "t_B": -0.05999999999999961,
+        "hit_A": [
+          3.0,
+          2.4,
+          -0.98
+        ],
+        "hit_B": [
+          6.0,
+          4.039999999999999,
+          -2.0
+        ],
+        "tangent_local_offset": [
+          0.0,
+          0.0
+        ],
+        "finite_margin": 0.02,
+        "forward_finite": false
+      }
+    ],
+    "parallel_ray": [
+      {
+        "face": 1,
+        "parameter": null,
+        "refusal": "parallel"
+      },
+      {
+        "face": 2,
+        "parameter": null,
+        "refusal": "parallel"
+      }
+    ],
+    "face_to_face_length": 0.040000000000000036,
+    "direction_A": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "direction_B": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "scope": "Use only the inherited Monitor cube basis for numeric finite comparisons. Actual Hourglass-axis election and fitted Collar section NIL."
+  },
+  "stock": {
+    "glass_axial_gap_full_cube": 0.004999999999999893,
+    "glass_overlap_full_cube": 0,
+    "glass_overlap_sensitivity_cube": 0.009000000000000119,
+    "monitor_overlap_full_cube": 0.02,
+    "axial_open_gap": 0.015,
+    "axial_full_edge_shortfall": 0.025,
+    "mounted_passage": null
+  },
+  "collar": {
+    "prepared_context": {
+      "profile_bearing": 50.71059313749963,
+      "cold_bearing": 0,
+      "cold_signed_degrees": 50.71059313749964
+    },
+    "signed_angle": 101.42118627499926,
+    "inverse_comparison_angle": -101.42118627499926,
+    "A": {
+      "apertureNormalIncidence": 0.9999999999999998,
+      "approach": [
+        0.9801980198019802,
+        0.0,
+        -0.19801980198019764
+      ],
+      "axis": [
+        -0.0,
+        0.9999999999999999,
+        0.0
+      ],
+      "collar": [
+        2.25,
+        1.275,
+        -1.425
+      ],
+      "collarBasis": [
+        [
+          -0.19801980198019764,
+          0.0,
+          -0.9801980198019802
+        ],
+        [
+          0.0,
+          0.9999999999999997,
+          0.0
+        ],
+        [
+          0.9801980198019802,
+          0.0,
+          -0.19801980198019764
+        ]
+      ],
+      "collarSource": "/piece/fittings/collar/0",
+      "cup": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "cupBasis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cupSource": "/tongue/cup/center",
+      "inverseResidual": 0.0,
+      "nativeCollarAxis": [
+        -0.5345224838248479,
+        0.8017837257372732,
+        -0.2672612419124259
+      ],
+      "purchases": [
+        [
+          2.52,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          2.03,
+          -3.49
+        ],
+        [
+          2.52,
+          2.03,
+          -3.49
+        ]
+      ],
+      "recovered": [
+        [
+          2.52,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          1.81,
+          -3.49
+        ],
+        [
+          3.48,
+          2.03,
+          -3.49
+        ],
+        [
+          2.52,
+          2.03,
+          -3.49
+        ]
+      ],
+      "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+      "signedDegrees": 101.42118627499926,
+      "transported": [
+        [
+          2.5410891089108905,
+          1.275,
+          -0.994108910891089
+        ],
+        [
+          2.350990099009901,
+          1.275,
+          -1.93509900990099
+        ],
+        [
+          2.350990099009901,
+          1.4949999999999997,
+          -1.93509900990099
+        ],
+        [
+          2.5410891089108905,
+          1.4949999999999997,
+          -0.994108910891089
+        ]
+      ]
+    },
+    "B": {
+      "apertureNormalIncidence": 0.9999999999999998,
+      "approach": [
+        0.9801980198019802,
+        -0.1980198019801973,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "collar": [
+        5.25,
+        3.5949999999999998,
+        -0.875
+      ],
+      "collarBasis": [
+        [
+          -0.19801980198019775,
+          -0.9801980198019802,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.9999999999999996
+        ],
+        [
+          0.9801980198019802,
+          -0.1980198019801973,
+          0.0
+        ]
+      ],
+      "collarSource": "/piece/fittings/collar/0",
+      "cup": [
+        6.0,
+        1.3299999999999996,
+        -1.4100000000000001
+      ],
+      "cupBasis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "cupSource": "/tongue/cup/center",
+      "inverseResidual": 0.0,
+      "nativeCollarAxis": [
+        -0.5345224838248477,
+        -0.2672612419124256,
+        -0.8017837257372733
+      ],
+      "purchases": [
+        [
+          5.52,
+          1.5299999999999994,
+          -1.4100000000000001
+        ],
+        [
+          6.48,
+          1.5299999999999994,
+          -1.4100000000000001
+        ],
+        [
+          6.48,
+          1.5299999999999994,
+          -1.63
+        ],
+        [
+          5.52,
+          1.5299999999999994,
+          -1.63
+        ]
+      ],
+      "recovered": [
+        [
+          5.52,
+          1.5299999999999994,
+          -1.4100000000000001
+        ],
+        [
+          6.48,
+          1.5299999999999994,
+          -1.4100000000000001
+        ],
+        [
+          6.48,
+          1.5299999999999994,
+          -1.63
+        ],
+        [
+          5.52,
+          1.5299999999999994,
+          -1.63
+        ]
+      ],
+      "sailclothSource": "/piece/fittings/sail/0/0\u20133",
+      "signedDegrees": 101.42118627499926,
+      "transported": [
+        [
+          5.5410891089108905,
+          4.02589108910891,
+          -0.875
+        ],
+        [
+          5.350990099009901,
+          3.0849009900990096,
+          -0.875
+        ],
+        [
+          5.350990099009901,
+          3.0849009900990096,
+          -1.0949999999999998
+        ],
+        [
+          5.5410891089108905,
+          4.02589108910891,
+          -1.0949999999999998
+        ]
+      ]
+    },
+    "actual_hourglass_waist_and_flares": null,
+    "supported_section": null,
+    "own_source_line_A": [
+      [
+        [
+          2.25,
+          1.275,
+          -1.425
+        ],
+        [
+          2.0629171306613032,
+          1.5556243040080455,
+          -1.518541434669349
+        ]
+      ]
+    ],
+    "own_source_line_B": [
+      [
+        [
+          5.25,
+          3.5949999999999998,
+          -0.875
+        ],
+        [
+          5.062917130661303,
+          3.5014585653306503,
+          -1.1556243040080456
+        ]
+      ]
+    ],
+    "registered_placement_of_cube_in_collar": null,
+    "earthly_survey_note": "Native Cup/Collar comparison on the same producer, four ordered purchases. The two historical Wings and Hourglass shape require the exact same-occurrence attachment before an occupied fit."
+  },
+  "quadrangling": [
+    {
+      "office": "grounded-HERE",
+      "A_boundary": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "B_boundary": [
+        [
+          4.0,
+          4.02,
+          0.3999999999999999
+        ],
+        [
+          8.0,
+          4.02,
+          0.3999999999999999
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          0.3999999999999999
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          0.3999999999999999
+        ],
+        [
+          4.0,
+          4.02,
+          0.3999999999999999
+        ]
+      ],
+      "proposed_corner_count": 4,
+      "mounted_receiver": null
+    },
+    {
+      "office": "constitutional:HERE",
+      "A_boundary": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ]
+      ],
+      "B_boundary": [
+        [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        [
+          8.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ],
+        [
+          8.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        [
+          4.0,
+          4.649224496302082,
+          -2.3760882046863023
+        ],
+        [
+          4.0,
+          1.215775503697917,
+          -0.3239117953136976
+        ]
+      ],
+      "proposed_corner_count": 4,
+      "mounted_receiver": null
+    },
+    {
+      "office": "monitor-FOUR-projected-HERE",
+      "A_boundary": [
+        [
+          1,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          4.4,
+          -1
+        ],
+        [
+          1,
+          4.4,
+          -1
+        ],
+        [
+          1,
+          0.3999999999999999,
+          -1
+        ]
+      ],
+      "B_boundary": [
+        [
+          4.0,
+          4.02,
+          0.0
+        ],
+        [
+          8.0,
+          4.02,
+          0.0
+        ],
+        [
+          8.0,
+          4.02,
+          -4.0
+        ],
+        [
+          4.0,
+          4.02,
+          -4.0
+        ],
+        [
+          4.0,
+          4.02,
+          0.0
+        ]
+      ],
+      "proposed_corner_count": 4,
+      "mounted_receiver": null
+    },
+    {
+      "office": "field-side",
+      "A_boundary": [
+        [
+          4,
+          2.906411795313697,
+          -4.066724496302083
+        ],
+        [
+          8,
+          2.906411795313697,
+          -4.066724496302083
+        ],
+        [
+          8,
+          4.958588204686302,
+          -0.6332755036979174
+        ],
+        [
+          4,
+          4.958588204686302,
+          -0.6332755036979174
+        ],
+        [
+          4,
+          2.906411795313697,
+          -4.066724496302083
+        ]
+      ],
+      "B_boundary": [
+        [
+          7.0,
+          0.9532755036979168,
+          -2.506411795313697
+        ],
+        [
+          11.0,
+          0.9532755036979168,
+          -2.506411795313697
+        ],
+        [
+          11.0,
+          4.386724496302082,
+          -4.558588204686302
+        ],
+        [
+          7.0,
+          4.386724496302082,
+          -4.558588204686302
+        ],
+        [
+          7.0,
+          0.9532755036979168,
+          -2.506411795313697
+        ]
+      ],
+      "proposed_corner_count": 4,
+      "mounted_receiver": null
+    }
+  ],
+  "ordered_sixteen_intervals": [
+    {
+      "index": 0,
+      "signed": -8,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 1,
+      "signed": -7,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 2,
+      "signed": -6,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 3,
+      "signed": -5,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 4,
+      "signed": -4,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 5,
+      "signed": -3,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 6,
+      "signed": -2,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 7,
+      "signed": -1,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 8,
+      "signed": 0,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 9,
+      "signed": 1,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 10,
+      "signed": 2,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 11,
+      "signed": 3,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 12,
+      "signed": 4,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 13,
+      "signed": 5,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 14,
+      "signed": 6,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 15,
+      "signed": 7,
+      "zero": 8,
+      "intervals": 16
+    },
+    {
+      "index": 16,
+      "signed": 8,
+      "zero": 8,
+      "intervals": 16
+    }
+  ],
+  "signed_groundward": {
+    "descriptor": {
+      "id": "garden-notes",
+      "label": "Garden Notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "scope": "personal",
+      "source": "priv/grounding/garden-notes.txt"
+    },
+    "computer_A": {
+      "chart": "A",
+      "real_pretend": {
+        "standing": "Source Filing apparatus through its little lateral Door.",
+        "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+        "point": {
+          "native": [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          "signed": [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+          "inverse_residual": 0.0
+        }
+      },
+      "pretend_pretend": {
+        "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+        "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+        "point": {
+          "native": [
+            6,
+            1.5,
+            -2
+          ],
+          "signed": [
+            6,
+            1.5,
+            -2
+          ],
+          "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+          "inverse_residual": 0.0
+        }
+      },
+      "door_assignment": {
+        "required": "Signed Door-to-computer face identification.",
+        "standing": "held"
+      },
+      "real_real": {
+        "source": "Grounding.ordinary_resources/6",
+        "standing": "Elect a current File through the authorized Groundward Folder.",
+        "office": "REAL REAL TERRESTRIAL COMPUTER",
+        "point": null
+      }
+    },
+    "computer_B": {
+      "chart": "B",
+      "real_pretend": {
+        "standing": "Source Filing apparatus through its little lateral Door.",
+        "office": "REAL PRETEND TERRESTRIAL COMPUTER",
+        "point": {
+          "native": [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          "signed": [
+            6.0,
+            1.9680000000000004,
+            -0.06199999999999983
+          ],
+          "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+          "inverse_residual": 1.1102230246251565e-16
+        }
+      },
+      "pretend_pretend": {
+        "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+        "office": "PRETEND PRETEND TERRESTRIAL COMPUTER",
+        "point": {
+          "native": [
+            6,
+            1.5,
+            -2
+          ],
+          "signed": [
+            9.0,
+            3.0199999999999996,
+            -1.1
+          ],
+          "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+          "inverse_residual": 0.0
+        }
+      },
+      "door_assignment": {
+        "required": "Signed Door-to-computer face identification.",
+        "standing": "held"
+      },
+      "real_real": {
+        "source": "Grounding.ordinary_resources/6",
+        "standing": "Elect a current File through the authorized Groundward Folder.",
+        "office": "REAL REAL TERRESTRIAL COMPUTER",
+        "point": null
+      }
+    },
+    "pointer_A": {
+      "text": "THE PUBLIC SITUATION MACHINE\u2019S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER\u2019S POINTER TO THIS FILE.",
+      "source": "Grounding.ordinary_resources/6",
+      "material_pinning": "held"
+    },
+    "pointer_B": {
+      "text": "THE PUBLIC SITUATION MACHINE\u2019S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER\u2019S POINTER TO THIS FILE.",
+      "source": "Grounding.ordinary_resources/6",
+      "material_pinning": "held"
+    },
+    "source_descriptor_world_point": null,
+    "published_owner_personal_data": false
+  },
+  "segmentationing": {
+    "prepared_sources": {
+      "reverse": 9,
+      "extent": {
+        "footing": 3,
+        "framing": 6,
+        "alternatives": [
+          3,
+          12
+        ]
+      },
+      "interference": "occupied_common_aperture_contact",
+      "intervals": [
+        {
+          "first": 12,
+          "last": 24,
+          "developed": 0.6791901970263493,
+          "chord": 0.6624618488527765
+        },
+        {
+          "first": 36,
+          "last": 48,
+          "developed": 0.6791901970263492,
+          "chord": 0.6624618488527764
+        }
+      ],
+      "filed": {
+        "acquiredCeiling": [
+          6.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "approachingFloor": [
+          6.0,
+          3.0199999999999996,
+          -5.6
+        ],
+        "residual": 0.0
+      },
+      "trials": [
+        {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "acquired": false,
+          "extent": 3,
+          "station": 12,
+          "margin": 0.06450179112211352,
+          "support": null,
+          "awake": false,
+          "minimum_center_height": 1.5,
+          "material_length": 5.721096079278531
+        },
+        {
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "acquired": false,
+          "extent": 3,
+          "station": 24,
+          "margin": 0.07125260046875193,
+          "support": null,
+          "awake": false,
+          "minimum_center_height": 0.75,
+          "material_length": 6.729213159856411
+        }
+      ],
+      "wedges": 8
+    },
+    "signed_card_addresses": {
+      "A": [
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/across/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/across/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/across/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/here/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/across/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/across/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/here/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/across/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/across/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/here/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/across/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/across/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/here/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/across/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/here/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/across/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/across/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/across/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/here/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/across/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/across/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/here/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": null,
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/across/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        }
+      ],
+      "B": [
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/here/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/across/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/here/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/here/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/1",
+            "register": "rail-line/1",
+            "returnTo": "eighteenth:configuration/across/1",
+            "source": {
+              "entry": "rail-line/1",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/here/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/here/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/2",
+            "register": "rail-line/2",
+            "returnTo": "eighteenth:configuration/across/2",
+            "source": {
+              "entry": "rail-line/2",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/here/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/here/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/3",
+            "register": "rail-line/3",
+            "returnTo": "eighteenth:configuration/across/3",
+            "source": {
+              "entry": "rail-line/3",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/here/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/here/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/4",
+            "register": "rail-line/4",
+            "returnTo": "eighteenth:configuration/across/4",
+            "source": {
+              "entry": "rail-line/4",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/here/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/5",
+            "register": "rail-line/5",
+            "returnTo": "eighteenth:configuration/across/5",
+            "source": {
+              "entry": "rail-line/5",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/here/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/here/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/6",
+            "register": "rail-line/6",
+            "returnTo": "eighteenth:configuration/across/6",
+            "source": {
+              "entry": "rail-line/6",
+              "path": "docs/architecture/geometry/six-extent-framing.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/here/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/here/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/7",
+            "register": "rail-line/7",
+            "returnTo": "eighteenth:configuration/across/7",
+            "source": {
+              "entry": "rail-line/7",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/here/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/8",
+            "register": "rail-line/8",
+            "returnTo": "eighteenth:configuration/across/8",
+            "source": {
+              "entry": "rail-line/8",
+              "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        {
+          "next": null,
+          "from": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/0",
+            "register": "rail-line/0",
+            "returnTo": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "station": null,
+          "toward": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/across/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "reciprocal": {
+            "anchoredTurnIndex": null,
+            "id": "eighteenth:configuration/here/9",
+            "register": "rail-line/9",
+            "returnTo": "eighteenth:configuration/across/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        }
+      ]
+    },
+    "verified_fixed_bunting_source_points": 225,
+    "actual_authorized_acquired_source_line": null,
+    "first_missing_same_occurrence_joint": "Signed current owner-local authored descriptor and TERM/TURN/material registration must bind the existing finite center/Collar and ordered Segmentationing. Real Real remains a local computer office with no assigned world point."
+  },
+  "held_origin": "Keep separately appointed Human origin and machine frame. No second Rod or native advance.",
+  "connected": [
+    {
+      "owner": 2,
+      "input": "touch",
+      "order": [
+        "B",
+        "A",
+        "B"
+      ],
+      "centers": [
+        {
+          "chart": "B",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        },
+        {
+          "chart": "A",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        },
+        {
+          "chart": "B",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        }
+      ],
+      "groundward_source": "garden-notes.txt",
+      "comparison_source": "garden-log.json",
+      "edited_intermediate_yaw": -0.09026159689382252,
+      "returned_intermediate_yaw": 0.3217505543966422,
+      "inside_outside": true,
+      "selected_sample_sequence": [
+        96,
+        97,
+        96,
+        120
+      ],
+      "prepared_sample_1": 84,
+      "selected_door": "ROOMING/04",
+      "exact_station_and_door_preview_returns": true,
+      "upper_moved_lower_held": true,
+      "card_preview": 9,
+      "prepared_cage_preview": 25,
+      "turn": 0,
+      "settled_and_reload": true
+    },
+    {
+      "owner": 1,
+      "input": "pointer",
+      "order": [
+        "A",
+        "B",
+        "A"
+      ],
+      "centers": [
+        {
+          "chart": "A",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        },
+        {
+          "chart": "B",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        },
+        {
+          "chart": "A",
+          "station": 84,
+          "bunting_visible": true,
+          "unchanged_pose": true
+        }
+      ],
+      "groundward_source": "garden-notes.txt",
+      "comparison_source": "garden-log.json",
+      "edited_intermediate_yaw": -0.9870892009885308,
+      "returned_intermediate_yaw": -0.9870892009885308,
+      "inside_outside": true,
+      "selected_sample_sequence": [
+        96,
+        97,
+        96,
+        120
+      ],
+      "prepared_sample_1": 84,
+      "selected_door": "ROOMING/04",
+      "exact_station_and_door_preview_returns": true,
+      "upper_moved_lower_held": true,
+      "card_preview": 9,
+      "prepared_cage_preview": 25,
+      "turn": 0,
+      "settled_and_reload": true
+    }
+  ],
+  "exact_center_bunting_packet_match": true,
+  "focused_native_tests": 34
+}
