@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-155 · Registrationing and FIFTH Purchase",
+  "authority": {
+    "commit": "39ae83b03267b0f4552dd417918e2a01ab66e07c",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-cr155-invitationing-registrationing-resounding-fifth-purchase-2026-12-21.md",
+    "section": "Gobbs — Constructioning and Bobbining",
+    "sha256": "df32fab39294abe0baa81cab7c2fb0958976ec7b9247ced5ac59faa24616e6fb"
+  },
+  "antecedent": "3eec4e1f85d902caabc6a39ebc10be44b2111d19",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry ordinary Hallway authority and publish bounded synthetic Registrationing, Invitationing/Resounding and exact source FIFTH Gagings with no disclosure, acquisition or change in authority.",
+      "plan": "carry"
+    }
+  ]
+}
