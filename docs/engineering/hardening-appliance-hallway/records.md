@@ -1051,3 +1051,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-138 Receiving Return
 
 [Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr138-xxvi.md) · ONE Flag OVER ACROSS.
+
+## Bill Green XXV · CR-138 Reciprocal Table and Transverse COB
+
+[Signed Return](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxv.md) · Seat-rooted plan and elevations, signed reciprocal COB and Ray/Light, SEVENTH and EIGHTH finite controls.
