@@ -1,0 +1,2902 @@
+{
+  "exact_build": "0883138343057fff9e6e123442884e203354fca3",
+  "Gobbs_seal": "51f9349e76fa1f83e33270cb535f5bf28c758fed",
+  "finished_predecessor_witness": {
+    "CR": 156,
+    "matched_8_native_axle_studies": true,
+    "connected": [
+      {
+        "owner_ordinal": 2,
+        "input": "touch",
+        "chart_reads": [
+          {
+            "chart": "B",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          },
+          {
+            "chart": "A",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          },
+          {
+            "chart": "B",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          }
+        ],
+        "nested_returns": [
+          {
+            "label": "Near/Far Aperture Return",
+            "exact_view": true
+          },
+          {
+            "label": "Macaroni Return",
+            "exact_view": true
+          },
+          {
+            "label": "Outreading Return",
+            "exact_view": true
+          }
+        ],
+        "ordinary_atlas_selections": [
+          {
+            "chart": "B",
+            "index": 8,
+            "address": 0,
+            "returned": 0,
+            "finite": 96
+          },
+          {
+            "chart": "B",
+            "index": 9,
+            "address": 0.5,
+            "returned": 2.220446049250313e-16,
+            "finite": 90
+          },
+          {
+            "chart": "B",
+            "index": 10,
+            "address": 1,
+            "returned": 0,
+            "finite": 84
+          }
+        ],
+        "edited_intermediate_camera_preserved": false,
+        "yaw": {
+          "entering": 0.3217505543966422,
+          "edited": -0.09026159689382252,
+          "reentry": 0.3217505543966422
+        },
+        "settled_conjoint_return": true,
+        "settled_folder_return": true,
+        "reload_state_equal": true,
+        "turn": 0
+      },
+      {
+        "owner_ordinal": 1,
+        "input": "pointer",
+        "chart_reads": [
+          {
+            "chart": "A",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          },
+          {
+            "chart": "B",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          },
+          {
+            "chart": "A",
+            "plate_counts": [
+              16,
+              8,
+              8,
+              8
+            ],
+            "matches_exact_Gobbs_axle_export": true
+          }
+        ],
+        "nested_returns": [
+          {
+            "label": "Near/Far Aperture Return",
+            "exact_view": true
+          },
+          {
+            "label": "Macaroni Return",
+            "exact_view": true
+          },
+          {
+            "label": "Outreading Return",
+            "exact_view": true
+          }
+        ],
+        "ordinary_atlas_selections": [
+          {
+            "chart": "A",
+            "index": 8,
+            "address": 0,
+            "returned": 0,
+            "finite": 96
+          },
+          {
+            "chart": "A",
+            "index": 9,
+            "address": 0.5,
+            "returned": 2.220446049250313e-16,
+            "finite": 90
+          },
+          {
+            "chart": "A",
+            "index": 10,
+            "address": 1,
+            "returned": 0,
+            "finite": 84
+          }
+        ],
+        "edited_intermediate_camera_preserved": true,
+        "yaw": {
+          "entering": -0.35877067027057225,
+          "edited": -0.9870892009885308,
+          "reentry": -0.9870892009885308
+        },
+        "settled_conjoint_return": true,
+        "settled_folder_return": true,
+        "reload_state_equal": true,
+        "turn": 0
+      }
+    ]
+  },
+  "entered_CR": 157,
+  "focused_native_tests": 67,
+  "native_compact_points": {
+    "unchanged": true,
+    "cards": [
+      {
+        "chart": "B",
+        "ordinal": 0,
+        "face": {
+          "id": "eighteenth:configuration/across/0",
+          "object": "sacral",
+          "ordinal": 0,
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Groundward ancestry"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 0,
+        "face": {
+          "id": "eighteenth:configuration/here/0",
+          "object": "sacral",
+          "ordinal": 0,
+          "source": {
+            "entry": "rail-line/0",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Originating Needle Purchase"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 1,
+        "face": {
+          "id": "eighteenth:configuration/across/1",
+          "object": "seat",
+          "ordinal": 1,
+          "source": {
+            "entry": "rail-line/1",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Seated bearing"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 1,
+        "face": {
+          "id": "eighteenth:configuration/here/1",
+          "object": "seat",
+          "ordinal": 1,
+          "source": {
+            "entry": "rail-line/1",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Seated locality"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 2,
+        "face": {
+          "id": "eighteenth:configuration/across/2",
+          "object": "cross",
+          "ordinal": 2,
+          "source": {
+            "entry": "rail-line/2",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Projectioning Cross"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 2,
+        "face": {
+          "id": "eighteenth:configuration/here/2",
+          "object": "cross",
+          "ordinal": 2,
+          "source": {
+            "entry": "rail-line/2",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Opening to the Projectioning Cross"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 3,
+        "face": {
+          "id": "eighteenth:configuration/across/3",
+          "object": "seam",
+          "ordinal": 3,
+          "source": {
+            "entry": "rail-line/3",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Particular Table readback"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 3,
+        "face": {
+          "id": "eighteenth:configuration/here/3",
+          "object": "seam",
+          "ordinal": 3,
+          "source": {
+            "entry": "rail-line/3",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "SEAM TOWARD Fashioning"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 4,
+        "face": {
+          "id": "eighteenth:configuration/across/4",
+          "object": "here-square",
+          "ordinal": 4,
+          "source": {
+            "entry": "rail-line/4",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Transverse reference"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 4,
+        "face": {
+          "id": "eighteenth:configuration/here/4",
+          "object": "here-square",
+          "ordinal": 4,
+          "source": {
+            "entry": "rail-line/4",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Intervening reciprocal Relationing"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 5,
+        "face": {
+          "id": "eighteenth:configuration/across/5",
+          "object": "five",
+          "ordinal": 5,
+          "source": {
+            "entry": "rail-line/5",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Return THROUGH FOUR"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 5,
+        "face": {
+          "id": "eighteenth:configuration/here/5",
+          "object": "five",
+          "ordinal": 5,
+          "source": {
+            "entry": "rail-line/5",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Reciprocal Regarding"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 6,
+        "face": {
+          "id": "eighteenth:configuration/across/6",
+          "object": "six",
+          "ordinal": 6,
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Reliable AT REST"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 6,
+        "face": {
+          "id": "eighteenth:configuration/here/6",
+          "object": "six",
+          "ordinal": 6,
+          "source": {
+            "entry": "rail-line/6",
+            "path": "docs/architecture/geometry/six-extent-framing.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Reliable AT REST"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 7,
+        "face": {
+          "id": "eighteenth:configuration/across/7",
+          "object": "seven",
+          "ordinal": 7,
+          "source": {
+            "entry": "rail-line/7",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "SEVEN Projectioning"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 7,
+        "face": {
+          "id": "eighteenth:configuration/here/7",
+          "object": "seven",
+          "ordinal": 7,
+          "source": {
+            "entry": "rail-line/7",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Particular Deformationing"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 8,
+        "face": {
+          "id": "eighteenth:configuration/across/8",
+          "object": "ninth",
+          "ordinal": 8,
+          "source": {
+            "entry": "rail-line/8",
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Bow String inquiry"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Bellows Camera section 1",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Bellows Camera section 2",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Bellows Camera section 3",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Bellows Camera section 4",
+            "operation": "slice"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 8,
+        "face": {
+          "id": "eighteenth:configuration/here/8",
+          "object": "ninth",
+          "ordinal": 8,
+          "source": {
+            "entry": "rail-line/8",
+            "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Bow String"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Bellows Camera section 1",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Bellows Camera section 2",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Bellows Camera section 3",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Bellows Camera section 4",
+            "operation": "slice"
+          }
+        ]
+      },
+      {
+        "chart": "B",
+        "ordinal": 9,
+        "face": {
+          "id": "eighteenth:configuration/across/9",
+          "object": "ninth",
+          "ordinal": 9,
+          "source": {
+            "entry": "rail-line/9",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "Perch and resource inquiry"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Bellows Camera section 1",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Bellows Camera section 2",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Bellows Camera section 3",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Bellows Camera section 4",
+            "operation": "slice"
+          },
+          {
+            "input": {},
+            "label": "Stage Apron down from folded",
+            "operation": "apron"
+          }
+        ]
+      },
+      {
+        "chart": "A",
+        "ordinal": 9,
+        "face": {
+          "id": "eighteenth:configuration/here/9",
+          "object": "ninth",
+          "ordinal": 9,
+          "source": {
+            "entry": "rail-line/9",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          },
+          "title": "NINTH Perch and doorway"
+        },
+        "operations": [
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Motor \u00b7 grounded-HERE \u00b7 FROM OUT OF THE GROUND FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Motor \u00b7 constitutional:HERE \u00b7 UP OVER ACROSS FROM HERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Motor \u00b7 monitor-FOUR-projected-HERE \u00b7 HERE HERE \u00b7 transverse purchase",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Motor \u00b7 field-side \u00b7 THROUGH FROM HERE OVER ACROSS TOWARD THERE",
+            "operation": "square"
+          },
+          {
+            "input": {
+              "delta": -90
+            },
+            "label": "waist -90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": 90
+            },
+            "label": "waist 90\u00b0 \u00b7 cross held at 0\u00b0",
+            "operation": "waist"
+          },
+          {
+            "input": {
+              "delta": -45
+            },
+            "label": "cross -45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "delta": 45
+            },
+            "label": "cross 45\u00b0 \u00b7 waist held at 0\u00b0",
+            "operation": "cross"
+          },
+          {
+            "input": {
+              "index": 0
+            },
+            "label": "Bellows Camera section 1",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 1
+            },
+            "label": "Bellows Camera section 2",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 2
+            },
+            "label": "Bellows Camera section 3",
+            "operation": "slice"
+          },
+          {
+            "input": {
+              "index": 3
+            },
+            "label": "Bellows Camera section 4",
+            "operation": "slice"
+          },
+          {
+            "input": {},
+            "label": "Stage Apron down from folded",
+            "operation": "apron"
+          }
+        ]
+      }
+    ],
+    "helix": {
+      "A": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "sample_readings": [
+          {
+            "index": 0,
+            "ordinal": 0,
+            "point": {
+              "a": [
+                4.5,
+                -1,
+                -3.0000000000000004
+              ],
+              "inverse": [
+                4.5,
+                -1,
+                -3.0000000000000004
+              ],
+              "regarded": [
+                4.5,
+                -1,
+                -3.0000000000000004
+              ]
+            },
+            "basis": [
+              [
+                1.0,
+                0,
+                -2.4492935982947064e-16
+              ],
+              [
+                -2.435621963539652e-16,
+                0.10551104075352305,
+                -0.9944181315116437
+              ],
+              [
+                2.5842751666701588e-17,
+                0.9944181315116437,
+                0.10551104075352305
+              ]
+            ],
+            "degrees": 0,
+            "ray": [
+              0.4954273889074922,
+              -0.868649355217803,
+              -1.466759717853386e-16
+            ],
+            "sample": 96
+          },
+          {
+            "index": 1,
+            "ordinal": 1,
+            "point": {
+              "a": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ],
+              "inverse": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ],
+              "regarded": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ]
+            },
+            "basis": [
+              [
+                0.7071067811865474,
+                0,
+                -0.7071067811865477
+              ],
+              [
+                -0.7031598041267394,
+                0.10551104075352305,
+                -0.703159804126739
+              ],
+              [
+                0.07460757240686634,
+                0.9944181315116436,
+                0.0746075724068663
+              ]
+            ],
+            "degrees": 45,
+            "ray": [
+              0.3632690771201467,
+              -0.8579458929422958,
+              -0.363269077120147
+            ],
+            "sample": 84
+          },
+          {
+            "index": 8,
+            "ordinal": 0,
+            "point": {
+              "a": [
+                4.5,
+                0,
+                -3.0
+              ],
+              "inverse": [
+                4.5,
+                0,
+                -3.0
+              ],
+              "regarded": [
+                4.5,
+                0,
+                -3.0
+              ]
+            },
+            "basis": [
+              [
+                1.0,
+                0,
+                -2.4492935982947064e-16
+              ],
+              [
+                -2.435621963539652e-16,
+                0.10551104075352305,
+                -0.9944181315116437
+              ],
+              [
+                2.5842751666701588e-17,
+                0.9944181315116437,
+                0.10551104075352305
+              ]
+            ],
+            "degrees": 360,
+            "ray": [
+              0.6771543229827597,
+              -0.7358410309745987,
+              0.0
+            ],
+            "sample": 96
+          }
+        ],
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "independent_light": {
+          "a": [
+            3,
+            3.63,
+            -1
+          ],
+          "inverse": [
+            3,
+            3.63,
+            -1
+          ],
+          "regarded": [
+            3,
+            3.63,
+            -1
+          ]
+        },
+        "station_step": {
+          "up": [
+            0.0,
+            0.125,
+            5.551115123125783e-17
+          ],
+          "degrees": 45
+        },
+        "mounted_wheel": null,
+        "gauge_station_binding": null,
+        "available_ordinals": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "B": {
+        "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+        "sample_readings": [
+          {
+            "index": 0,
+            "ordinal": 0,
+            "point": {
+              "a": [
+                4.5,
+                -1,
+                -3.0000000000000004
+              ],
+              "inverse": [
+                4.5,
+                -1.0,
+                -3.0000000000000004
+              ],
+              "regarded": [
+                7.5,
+                2.019999999999999,
+                1.4
+              ]
+            },
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -4.440892098500626e-16,
+                -0.9944181315116438,
+                -0.10551104075352313
+              ],
+              [
+                0.0,
+                0.10551104075352313,
+                -0.9944181315116438
+              ]
+            ],
+            "degrees": 0,
+            "ray": [
+              0.49542738890749227,
+              0.0,
+              0.8686493552178027
+            ],
+            "sample": 96
+          },
+          {
+            "index": 1,
+            "ordinal": 1,
+            "point": {
+              "a": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ],
+              "inverse": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ],
+              "regarded": [
+                7.060660171779821,
+                0.9593398282201777,
+                1.275
+              ]
+            },
+            "basis": [
+              [
+                0.7071067811865475,
+                -0.7071067811865479,
+                0.0
+              ],
+              [
+                -0.7031598041267393,
+                -0.7031598041267388,
+                -0.10551104075352313
+              ],
+              [
+                0.07460757240686622,
+                0.07460757240686622,
+                -0.9944181315116436
+              ]
+            ],
+            "degrees": 45,
+            "ray": [
+              0.36326907712014656,
+              -0.36326907712014744,
+              0.8579458929422956
+            ],
+            "sample": 84
+          },
+          {
+            "index": 8,
+            "ordinal": 0,
+            "point": {
+              "a": [
+                4.5,
+                0,
+                -3.0
+              ],
+              "inverse": [
+                4.5,
+                0.0,
+                -3.0
+              ],
+              "regarded": [
+                7.5,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            },
+            "basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -4.440892098500626e-16,
+                -0.9944181315116438,
+                -0.10551104075352313
+              ],
+              [
+                0.0,
+                0.10551104075352313,
+                -0.9944181315116438
+              ]
+            ],
+            "degrees": 360,
+            "ray": [
+              0.6771543229827595,
+              0.0,
+              0.7358410309745986
+            ],
+            "sample": 96
+          }
+        ],
+        "fixed_eye": {
+          "a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "inverse": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "regarded": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "independent_light": {
+          "a": [
+            3,
+            3.63,
+            -1
+          ],
+          "inverse": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "regarded": [
+            6.0,
+            4.02,
+            -3.23
+          ]
+        },
+        "station_step": {
+          "up": [
+            0.0,
+            0.0,
+            -0.125
+          ],
+          "degrees": 45
+        },
+        "mounted_wheel": null,
+        "gauge_station_binding": null,
+        "available_ordinals": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    "chart": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "native": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "seventeenth-c-quarter.mjs \u00b7 proper \u221290\u00b0 X image and ONE UP",
+      "table": [
+        6,
+        4.02,
+        -2
+      ]
+    },
+    "doors": [
+      {
+        "draftBay": 0,
+        "draftSource": "ca-door-draft-0",
+        "floor": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            5.717356518251885,
+            0,
+            0.9430402395075528
+          ],
+          [
+            6.294243704427226,
+            0,
+            0.23795590084880286
+          ],
+          [
+            6.826163448243326,
+            0,
+            -0.41216823048198653
+          ],
+          [
+            2.534941632722929,
+            0,
+            2.003845201350538
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "floorSource": "responsive-registration.json#/floor/0",
+        "id": "ROOMING/01",
+        "points": [
+          [
+            6.294243704427226,
+            0,
+            0.23795590084880286
+          ],
+          [
+            6.826163448243326,
+            0,
+            -0.41216823048198653
+          ],
+          [
+            6.826163448243326,
+            2.05,
+            -0.41216823048198653
+          ],
+          [
+            6.294243704427226,
+            2.05,
+            0.23795590084880286
+          ]
+        ],
+        "threshold": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "thresholdSource": "responsive-registration.json#/doors/0/threshold",
+        "intrinsic_rectangle": [
+          0.8399999999999997,
+          2.05
+        ],
+        "signed_B_corners": [
+          [
+            9.294243704427226,
+            5.257955900848803,
+            0.4
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            0.4
+          ],
+          [
+            9.826163448243326,
+            4.607831769518013,
+            -1.65
+          ],
+          [
+            9.294243704427226,
+            5.257955900848803,
+            -1.65
+          ]
+        ]
+      },
+      {
+        "draftBay": 1,
+        "draftSource": "ca-door-draft-1",
+        "floor": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            2.534941632722929,
+            0,
+            2.003845201350538
+          ],
+          [
+            4.056200738496239,
+            0,
+            1.4967588327594352
+          ],
+          [
+            4.85309470885867,
+            0,
+            1.2311275093052914
+          ],
+          [
+            -1.0934877303550268,
+            0,
+            -0.011948889248326822
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "floorSource": "responsive-registration.json#/floor/1",
+        "id": "ROOMING/02",
+        "points": [
+          [
+            4.056200738496239,
+            0,
+            1.4967588327594352
+          ],
+          [
+            4.85309470885867,
+            0,
+            1.2311275093052914
+          ],
+          [
+            4.85309470885867,
+            2.05,
+            1.2311275093052914
+          ],
+          [
+            4.056200738496239,
+            2.05,
+            1.4967588327594352
+          ]
+        ],
+        "threshold": [
+          3.948683298050514,
+          1.63,
+          -0.15395010584845892
+        ],
+        "thresholdSource": "responsive-registration.json#/doors/1/threshold",
+        "intrinsic_rectangle": [
+          0.8399999999999995,
+          2.05
+        ],
+        "signed_B_corners": [
+          [
+            7.056200738496239,
+            6.516758832759435,
+            0.4
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            0.4
+          ],
+          [
+            7.85309470885867,
+            6.251127509305291,
+            -1.65
+          ],
+          [
+            7.056200738496239,
+            6.516758832759435,
+            -1.65
+          ]
+        ]
+      }
+    ],
+    "copper_open_sheet": {
+      "first": {
+        "back_world": [
+          [
+            -0.12,
+            5.96630859375,
+            0.03369140625
+          ],
+          [
+            0.12,
+            5.96630859375,
+            0.03369140625
+          ],
+          [
+            0.12,
+            6.0,
+            0.0
+          ],
+          [
+            -0.12,
+            6.0,
+            0.0
+          ]
+        ],
+        "world": [
+          [
+            -0.12,
+            6.0,
+            0.0
+          ],
+          [
+            0.12,
+            6.0,
+            0.0
+          ],
+          [
+            0.12,
+            5.96630859375,
+            0.03369140625
+          ],
+          [
+            -0.12,
+            5.96630859375,
+            0.03369140625
+          ]
+        ],
+        "drawing": "246.16,158.0 253.84,158.0 253.84,158.84228515625 246.16,158.84228515625"
+      },
+      "last": {
+        "back_world": [
+          [
+            -0.12,
+            0.0,
+            2.0
+          ],
+          [
+            0.12,
+            0.0,
+            2.0
+          ],
+          [
+            0.08630859375,
+            9.974659986866641e-18,
+            2.0
+          ],
+          [
+            -0.15369140625,
+            9.974659986866641e-18,
+            2.0
+          ]
+        ],
+        "world": [
+          [
+            -0.15369140625,
+            9.974659986866641e-18,
+            2.0
+          ],
+          [
+            0.08630859375,
+            9.974659986866641e-18,
+            2.0
+          ],
+          [
+            0.12,
+            0.0,
+            2.0
+          ],
+          [
+            -0.12,
+            0.0,
+            2.0
+          ]
+        ],
+        "drawing": "245.081875,336.0 252.761875,336.0 253.84,336.0 246.16,336.0"
+      },
+      "face_pairs": 208,
+      "reversed_same_mesh": true,
+      "physical_envelope": null
+    },
+    "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+    "turn": 0,
+    "cage": {
+      "source": "ribbon-source-25",
+      "letters": [
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-1",
+          "index": 1,
+          "interval": [
+            0.0,
+            0.04
+          ],
+          "letter": "T",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-2",
+          "index": 2,
+          "interval": [
+            0.04,
+            0.08
+          ],
+          "letter": "H",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-3",
+          "index": 3,
+          "interval": [
+            0.08,
+            0.12
+          ],
+          "letter": "E",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925062,
+          "id": "inscription-letter-4",
+          "index": 4,
+          "interval": [
+            0.12,
+            0.16
+          ],
+          "letter": "P",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.27889837679250623,
+          "id": "inscription-letter-5",
+          "index": 5,
+          "interval": [
+            0.16,
+            0.2
+          ],
+          "letter": "U",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.278898376792506,
+          "id": "inscription-letter-6",
+          "index": 6,
+          "interval": [
+            0.2,
+            0.24
+          ],
+          "letter": "B",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-7",
+          "index": 7,
+          "interval": [
+            0.24,
+            0.28
+          ],
+          "letter": "L",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925063,
+          "id": "inscription-letter-8",
+          "index": 8,
+          "interval": [
+            0.28,
+            0.32
+          ],
+          "letter": "I",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-9",
+          "index": 9,
+          "interval": [
+            0.32,
+            0.36
+          ],
+          "letter": "C",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.27889837679250634,
+          "id": "inscription-letter-10",
+          "index": 10,
+          "interval": [
+            0.36,
+            0.4
+          ],
+          "letter": "S",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.27889837679250606,
+          "id": "inscription-letter-11",
+          "index": 11,
+          "interval": [
+            0.4,
+            0.44
+          ],
+          "letter": "I",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925065,
+          "id": "inscription-letter-12",
+          "index": 12,
+          "interval": [
+            0.44,
+            0.48
+          ],
+          "letter": "T",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925059,
+          "id": "inscription-letter-13",
+          "index": 13,
+          "interval": [
+            0.48,
+            0.52
+          ],
+          "letter": "U",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.27889837679250623,
+          "id": "inscription-letter-14",
+          "index": 14,
+          "interval": [
+            0.52,
+            0.56
+          ],
+          "letter": "A",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.278898376792506,
+          "id": "inscription-letter-15",
+          "index": 15,
+          "interval": [
+            0.56,
+            0.6
+          ],
+          "letter": "T",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.27889837679250623,
+          "id": "inscription-letter-16",
+          "index": 16,
+          "interval": [
+            0.6,
+            0.64
+          ],
+          "letter": "I",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925063,
+          "id": "inscription-letter-17",
+          "index": 17,
+          "interval": [
+            0.64,
+            0.68
+          ],
+          "letter": "O",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.2788983767925061,
+          "id": "inscription-letter-18",
+          "index": 18,
+          "interval": [
+            0.68,
+            0.72
+          ],
+          "letter": "N",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.3582863235305852,
+          "id": "inscription-letter-19",
+          "index": 19,
+          "interval": [
+            0.72,
+            0.76
+          ],
+          "letter": "M",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.3582863235305853,
+          "id": "inscription-letter-20",
+          "index": 20,
+          "interval": [
+            0.76,
+            0.8
+          ],
+          "letter": "A",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.35828632353058476,
+          "id": "inscription-letter-21",
+          "index": 21,
+          "interval": [
+            0.8,
+            0.84
+          ],
+          "letter": "C",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.3582863235305856,
+          "id": "inscription-letter-22",
+          "index": 22,
+          "interval": [
+            0.84,
+            0.88
+          ],
+          "letter": "H",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.35828632353058515,
+          "id": "inscription-letter-23",
+          "index": 23,
+          "interval": [
+            0.88,
+            0.92
+          ],
+          "letter": "I",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.35828632353058515,
+          "id": "inscription-letter-24",
+          "index": 24,
+          "interval": [
+            0.92,
+            0.96
+          ],
+          "letter": "N",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        },
+        {
+          "glyphSpan": 0.3582863235305852,
+          "id": "inscription-letter-25",
+          "index": 25,
+          "interval": [
+            0.96,
+            1.0
+          ],
+          "letter": "E",
+          "source": "civic-registration.json#/registration/inscription/letters"
+        }
+      ]
+    },
+    "globe": {
+      "body": [
+        6,
+        4,
+        -2
+      ],
+      "globe": {
+        "kind": "globe",
+        "center": [
+          3,
+          6.13,
+          1.5
+        ],
+        "radius": 0.18999999999999995
+      },
+      "axle": [
+        [
+          2.94,
+          0,
+          -3.06
+        ],
+        [
+          3.06,
+          0.94,
+          -2.94
+        ]
+      ],
+      "fitted_ball": null,
+      "supported_tip": null,
+      "pointing_gap": 0.02499999999999991,
+      "story": "GIRAFFE-VIDEO-ONE.md \u00b7 Movement Six \u00b7 YT axle and Little Crystal Ball"
+    },
+    "native_helix": {
+      "length": 8.150282364316192,
+      "samples": 145,
+      "purchases": 6
+    },
+    "return_refusal": "COB ONWARD requires the acquired source and its signed receipt. The prepared Eye course remains available for Regarding."
+  },
+  "ordinary_civic": [
+    {
+      "owner": 2,
+      "input": "touch",
+      "cage_count": 25,
+      "letter_sequence": [
+        "inscription-letter-1",
+        "inscription-letter-2",
+        "inscription-letter-1"
+      ],
+      "stable_catalogue": true,
+      "edge_view": "edge",
+      "doors": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "sources": [
+        "ca-door-draft-0",
+        "ca-door-draft-1",
+        "ca-door-draft-0"
+      ],
+      "source_ball_fitted": null,
+      "promotion": null,
+      "exact_return": true,
+      "reload_turn": 0
+    },
+    {
+      "owner": 1,
+      "input": "pointer",
+      "cage_count": 25,
+      "letter_sequence": [
+        "inscription-letter-1",
+        "inscription-letter-2",
+        "inscription-letter-1"
+      ],
+      "stable_catalogue": true,
+      "edge_view": "edge",
+      "doors": [
+        "ROOMING/01",
+        "ROOMING/02",
+        "ROOMING/01"
+      ],
+      "sources": [
+        "ca-door-draft-0",
+        "ca-door-draft-1",
+        "ca-door-draft-0"
+      ],
+      "source_ball_fitted": null,
+      "promotion": null,
+      "exact_return": true,
+      "reload_turn": 0
+    }
+  ],
+  "synthetic_pathway": {
+    "two_way_hailing": true,
+    "foreign_refused": true,
+    "guarded_regard_preserved_standing": true,
+    "withdrawal_refused": true,
+    "separate_receipt_passed": true,
+    "post_receipt_replay_refused": true,
+    "anonymous_regard_and_receive_refused": true,
+    "altered_envelope_regard_and_receive_refused": true,
+    "original_envelope_retained_until_withdrawal": true
+  },
+  "reviewed_historical_sources": {
+    "storybook": {
+      "commit": "4d312b228fe9d5132b1a248e9a1bf01a7c4e0196",
+      "axle_endpoint_lines": [
+        2124,
+        2128
+      ],
+      "elevator_lines": [
+        2894,
+        2934
+      ],
+      "slice_selection_lines": [
+        4623,
+        4657
+      ]
+    },
+    "December_7": {
+      "commit": "228914382f9ecd304c3a379eae099083f5b56502",
+      "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+      "heading_line": 670,
+      "furnishing_line": 672
+    }
+  },
+  "first_missing_native_join": "The elected helix source station must resolve to a currently eligible surveyed Door and its source-addressed Flat for the same owner-local occurrence, with build and geometry revision carried atomically.",
+  "first_missing_reciprocal_authority": "An independently elected B-authored Return bound to the same receiving occurrence, current A recipient, source, Holding and TERM/TURN, then a distinct A acceptance.",
+  "actual_same_occurrence_resounding": null,
+  "physical_Crystal_Ball_fit": null,
+  "occupied_Elevator_fit": null,
+  "Rod_custody": "Last evidenced with Head A at S"
+}
