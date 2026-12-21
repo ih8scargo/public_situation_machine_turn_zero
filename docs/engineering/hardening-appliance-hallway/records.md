@@ -1319,3 +1319,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-152 ONE Motor signed source Return
 
 [Signed source Return](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.md) · [Orthographic plate](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.svg) · [Interface ledger](bill-xxii-janusite-atlas/one-motor-cr152-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr152-source-audit/return.json). Native 4ce6a3dc reference read preserves both ZERO offices and the separate Folder relation. Two negative support margins at the sacral-through-Groundward trial. Actual load, originating and Groundward support, and consequential TURN remain held.
+
+## Bill Green XXV · CR-152 whole Motor reciprocal Closure Return
+
+[Signed source Return](bill-xxii-janusite-atlas/one-motor-cr152-xxv.md) · [Ordered interface ledger](bill-xxii-janusite-atlas/one-motor-cr152-xxv.csv) · [Plan/elevation/transverse](bill-xxii-janusite-atlas/one-motor-cr152-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr152-motor-closure/return.json). The Groundward through sacral source trace reverses exactly. The upper Cushion trial falls outside two projected support edges, and the first XT finite comparison has a separate .797756074 EX-TENT gap. Actual loaded support, mounted U13 and consequential Return remain held.
