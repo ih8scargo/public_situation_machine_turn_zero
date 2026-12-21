@@ -1295,3 +1295,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-150 forward successor Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr150-successor-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-successor-receiving/return.json). ONE Flag OVER ACROSS. Human hand-delivery and predecessor relinquishment verified at the appointed Bill locality. Mounted U13 evidence and operative Return remain held. AT REST YELLOW.
+
+## Bill Green XXV · CR-150 forward Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr150-forward-xxv.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr150-forward-restanding/return.json). Human RE-APPOINTMENTING received, exact outgoing custody and role Returns recovered. The same-occurrence U13 joint, finite Closure and inherited holds carry forward. AT REST YELLOW.
