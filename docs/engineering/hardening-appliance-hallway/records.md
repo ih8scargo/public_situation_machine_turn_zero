@@ -1019,3 +1019,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-136 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr136-xxv.md) · Continuing .01 purchases, reciprocal .04 and retained references.
+
+## Bill Green XXVI · CR-136 Paired Projectioning purchases THROUGH .04
+
+[Signed Return](bill-xxii-janusite-atlas/projectioning-purchases-cr136-xxvi.md) · Exact ONE/.98 and .31 partitions, two signed WITHIN purchases, independent THROUGH skins and ordered Valve/Collar refusal.
