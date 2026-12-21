@@ -941,3 +941,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-146 Interim Engineering Return · SEVENTH through NINTH plane Relationing](gobbs-groundward-standing/seventh-ninth-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-147 Receiving Return](gobbs-groundward-standing/deterministic-outreading-xxxvi.md#receiving-return)
 - Gobbs · [CR-147 Interim Engineering Return · Deterministic Outreading](gobbs-groundward-standing/deterministic-outreading-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-148 Receiving Return](gobbs-groundward-standing/embodying-digits-xxxvi.md#receiving-return)
