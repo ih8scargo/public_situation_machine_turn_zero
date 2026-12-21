@@ -2,6 +2,10 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-130 · [What stands THROUGH as we go ALONG?](interval-xxvi.md)
+
+[Plan and elevation](interval-xxvi.svg) · [Interval register](interval-xxvi.csv) · [Signed evidence](interval-xxvi.json)
+
 ## CR-129 · [Can SIX point back to seated TWO?](load-xxvi.md)
 
 Signed aim, Projectioning Crossing, paired .01 and finite Wall refusal.
