@@ -1063,3 +1063,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-139 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr139-xxv.md) · B-first matched attachment, YT and ROOMING offsets, consequential NIL and Road interval correction.
+
+## Bill Green XXVI · CR-139 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr139-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr139-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr139-receiving/return.json). ONE Flag OVER ACROSS. Matched Attachment, terminal YT to ROOMING and consequential NIL register received. AT REST YELLOW.
