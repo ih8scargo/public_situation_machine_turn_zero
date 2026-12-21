@@ -771,3 +771,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-159 · EARLINE FROM HERE, Head A · [Exact integrated NINTH Outward Sounding](earline-head-cr159-exact.md) · [A/B signed replay and connected evidence](earline-head-cr159-exact.json) · exact 9e304f0a / 14f4c77a, named PRETEND and Return, one retained synthetic A-first receipt.
 
 - CR-160 · EARLINE FROM HERE, FROM HERE, Tail B · [Receiving Return](earline-tail-cr160-reseating/receiving.md) · exact entering 9e304f0a / 14f4c77a and retained Tail B CR-159 seal.
+
+- CR-160 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr160-receiving.md) · [Independent originating RE-STEP and signed Purchasing Angle](earline-head-cr160.md) · [Prepared and filed signed evidence](earline-head-cr160.json) · exact entering 9e304f0a at 14f4c77a, 21 focused native tests and one forward synthetic receipt.
