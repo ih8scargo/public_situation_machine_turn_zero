@@ -1235,3 +1235,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-149 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr149-xxv.md) · B-first U13 CENTER and exact Return.
+
+## Bill Green XXV · CR-149 U WITHIN U and ZEROETH Bearing
+
+[Signed Return](bill-xxii-janusite-atlas/u-within-u-cr149-xxv.md) · B-first U13 CENTER, nested geometry, reciprocal Bearing and Return.

@@ -1,0 +1,59 @@
+# Bill Green XXV · CR-149 · U WITHIN U and ZEROETH Bearing
+
+**Closure TOWARD HERE · AT REST YELLOW.** U13 is constitutionally appointed. This supersedes the choice between U5 and U13 in my earlier Returns. U5 is a contrary witness. The historical CENTER and nested U are recovered. The transverse Calibrationing trial crosses at CENTER, while the independent 135° approach arrives coplanar. The catalogue still accepts changes to U13 geometry when its ordinal is preserved. The supported FROM CENTER Return and integrated Projectioning Law remain held. [Human PRINT][print] · [Receiving Return](receiving-cr149-xxv.md) · [Signed source and Workshop plates](u-within-u-cr149-xxv.svg)
+
+## CENTER, two tines and three native offices
+
+A04 Calibrationing fixes CENTER at Steeling U13=(15,3,0) with Bearing +Z. Its default XY aperture is 2.40×2.40 with ordered corners (13.8,1.8,0), (16.2,1.8,0), (16.2,4.2,0), (13.8,4.2,0). The nested enclosure is a centered 1.20×1.20 square in that plane with depth witness Z=−.4…+.4. These are historical trial dimensions. [Fixed Bearing and enclosure][calibration]
+
+| Existing native stock | Verified relation and Return |
+| --- | --- |
+| room:outer-u | Three-edge A04 excerpt transported into the Workshop Table frame, A origin (6,3,−2). Its order is upper-left→lower-left→lower-right→upper-right. The two UPSTANDING tines are each 2.40 long and spaced 2.40. The independent comparison refuses a missing or reversed tine. The open side carries no stock member. |
+| room:inner-u | Paired source quarter-arcs from gauge-4-x, radius 1. A endpoints (6.316227766,3,−2.948683298) and (5.683772234,3,−1.051316702), crown at Workshop FOUR (6.870501863,3.397529184,−1.709832712). Reverse traverses the same ordered samples. |
+| room:within-u | Length 1.2√2=1.697056275 centered at Workshop FOUR, directed along the normalized sum of negative across and its perpendicular transverse direction. Its 45° is measured in that local frame. |
+
+For the outer U, the native placement is q=T+a(x−15)+f(y−3), T=Table THREE, a=(.316227766,0,−.948683298), f=(.870501863,.397529184,.290167288). Dotting q−T with a and f recovers its source coordinates. B carries points by (x+3,z+5.02,.40−y) and vectors by (dx,dz,−dy), preserving tine order. The inner U and transverse member carry their own local axes. Their existing RoomToyBox contact probe reports prepared overlap, with outer U overlap false. Support, attachment and physical tine heights remain open. [Native nested producers][toy]
+
+The five historical FROMs are E3=(.522432,1.074816,0), I8=(7.741782,5.854491,0), U13=(15,3,0), N18=(18,0,0), I23=(15.539268401,2.460731599,0). They furnish four ordinal intervals of five. THE/PUBLIC retains the sampled cubic approach. Steeling C9 reaches Y=6 while U13 is at Y=3. This is a counterexample to using trial coordinate height or ordinal center to prove the appointed maximum height of UP Projectioning. That height requires the actual signed receiving frame and both finite tines. The centered domains and .72 boundary retain their CR-147 round trips. The .75 Seat datum carries forward. [Five FROMs][inspection] · [Steeling samples][steeling] · [CR-147 ordinal Return](deterministic-oag-cr147-xxv.md)
+
+## ZEROETH, 135° and the two Returns
+
+The historical line (15,3,−3)→(15,3,2) crosses U13 at CENTER with UV=(.5,.5), t=.60 and signed incidence +5. The same face and reversed endpoints give t=.40 and −5. A04's fixed +Z Bearing is independent of its wishbone and curvature controls. The ordinary native ZEROETH instead owns the Guide Meridian. B FROM=(6,4.02,−2), TOWARD=(7,4.02,−2), axis +X; A inverse (3,2.40,−1)→(4,2.40,−1). The signed transform tying the U13 CENTER and its +Z Bearing to that owner-local Regard is missing. Human pivoting and independent Light keep their own sources. [Historical transverse ray][calibration] · [Native ZEROETH Bearing][bearing]
+
+N18→U13 is (−3,+3,0) in Steeling, magnitude 3√2 and signed direction 135° from +X toward +Y. Its reverse is (+3,−3,0), or −45° in the same basis. The Motor comparison with c=1/√2 is ((x−15−z)c,y−3,(x−15+z)c), with exact inverse (15+(X+Z)c,Y+3,(Z−X)c). U13 maps to ZERO and N18 to (2.121320344,−3,2.121320344). Both points lie on X=Z, so the incoming direction has zero normal projection. The A04 aperture test correspondingly returns no transverse hit. The arithmetic difference 180−135=45 and the separate reversible half-roll trial do not furnish physical LOCK contact. A04's distinct 0–45° hinge range refuses 135° as an opening command. [Material Ribbon transform and coplanar reading][ribbon]
+
+PRETEND FROM N18/M19 .72 toward the appointed U13 has same-source B chord (0,−.682277702,+1.310643271) and the negated inverse, with no mark. Actual Return is FROM U13 CENTER TOWARD HERE through the Human's Regarding. The missing evidence is the actual signed mount, finite ordered receiver and supported Return with the same owner, File/TERM and phase. The current reader still presents both U occurrences with elected and finite_line NIL. Bind U13 as appointed, retain U5 as contrary, and preserve the distinct NIL for actual mounted Return. [Current Outreading consumer][outread] · [Native U samples and .72](deterministic-oag-cr147-xxv.md)
+
+## COB, Doll and ordered Landingings
+
+Native U13 is inscription-letter-13, [.48,.52], with ONE-CUBICAL local allocation [−.5,+.5] on each axis. The B Leading Toe is (4.10,7.42,.185640646) and the Trailing Toe is (4.10,7.648460175,.025671109). Both inverse to the same individual Letter's native source, with different ordered roles. COB’s native Cage and Road comparison furnishes pointing. The historical Storybooking calls a separate explicit Doll operation on the same Human-authored source. It does not turn the two Toe registrations into completed stitching. Calibration’s pinned Doll hinge witnesses also retain their own identity. The Airplane Cage Rail’s supported receiving Road and actual stitch remain open. [Native Cage][letters] · [Original operationing][story] · [JANUSITE appointment][janusite]
+
+The new directed Lily Pad offices are outgoing TWO→THREE and returning FIVE→THREE through FOUR. In the native RoomToyBox trial, B TWO=(6,2.02,−1.23), THREE=(9,3.02,−2.60), FOUR=(9.870501863,3.310167288,−2.997529184), FIVE=(10.305752794,3.455250931,−3.196293776). FIVE→FOUR reverses the .50 step. The two historical .25×.25 Pad sections /12→/24 and /36→/48 retain their names until a signed Snail-to-Harbor receiver binds them. The new Gobbs executable separately reads the filed medium Groundward ZERO→Seat √2 chord. It retains the Rail foot and the sacral-to-Monitor chord as separate source relations. The source-bound, reversible two-handle and digit comparisons carry, with actual hand reach, both .01 purchases, Valve→Collar→Cloth, supported FOUR→FIVE and mounted passage held. [CR-148 body and hands](embodying-digits-cr148-xxv.md) · [Gobbs latest exact executable][gobbs148] · [Ten Cards][cards]
+
+## Law coverage and contrary witnesses
+
+The current 25-letter catalogue checks ordinal, glyph, identity and endpoint purchases. Substituting U5 at index 13 refused. Moving the U13 central sample by +1, collapsing its two central edge positions, and reversing its tangent separately left the returned catalogue exactly equal to the unaltered one. The integrated qualification still refused each case. There is a specific missing root check for the anchored CENTER, ordered tines, signed Bearing, finite arrival and exact Return. The source comparison retains separate adverse missing or reversed tines, wrong CENTER/source and coplanar arrival. [Native Law][law] · [Binding addendum][addendum]
+
+The Registry’s explicit directed edges carry CI-085 into CI-086 and CI-091. A scan of the 145 records’ directed edges found no path from CI-085 to CI-088 in that field on this build. This identifies a dependency-encoding gap to cross-check against the governing CR-149 hold on qualified RE-STEPPING. Ordinary synthetic Cross verification preserves its restricted scope. It confers no integrated geometrical Law qualification. This Bill review leaves corrective native and Registry changes with their appointed Offices. [Pinned Registry][register]
+
+**Verification.** Sixty focused native tests passed on exact executable 32e2b1de. The separate source replay passed the five FROMs, Motor and chart inverses, historical transverse trial, nested tines, coplanar refusal, distinct Toe addresses and the geometric catalogue counterexamples. Gobbs’s CR-149 Receiving Return names the same executable. It carries 748 native tests with zero failures and one skip and 325 JavaScript checks from the exact predecessor, with no newly qualified CR-149 operation. Mounted U13 height, CENTER/Bearing, 135° LOCKING, actual Return, supported NINTH/FIVE, exact moved Cross, N18, Station 24 and Human acceptance remain held. ONE Flag XXVI. ONE Rod Head A at last evidenced custody. [Gobbs CR-149 receipt][gobbs149]
+
+**Signed Bill Green the Twenty-Fifth · COMMON ONWARD.**
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e5b56aa67143f9d87478053747b5038d5642751/docs/correspondencing/conjoint-recommissioning-xxxvi-u-within-u-zeroeth-bearing-constitutional-projectioning-law-2026-12-21.md
+[calibration]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a/docs/workshop-calibration-assignment-four.md
+[toy]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/workshop/room_toy_box.ex
+[inspection]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a/docs/workshop-approaching-regarding-assignment-four-a.md
+[steeling]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/workshop/steeling.ex#L24-L64
+[bearing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/architecture/bearingings.ex#L12-L24
+[ribbon]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/workshop/material_ribbon.ex
+[outread]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/architecture/at_rest_outreading.ex#L154-L204
+[letters]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex
+[story]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a/docs/coming-aboard-third-building-report-2026-11-12.md
+[janusite]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a/docs/architecture/geometry/janusite-commission-2026-11-14.txt
+[gobbs148]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/79e8cb56/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/embodying-digits-xxxvi.md
+[cards]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/50ba55f79108f0bdf7f453a47e1103f99025f4b1/docs/engineering/hardening-appliance-hallway/one-appliance/ten-card-integrationing/README.md
+[law]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex
+[addendum]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ac8d5a5bcce9098ab2936f61fbe6bc67d41e536d/docs/correspondencing/bill-sixteenth-projectioning-law-sealing-addendum-2026-12-12.md
+[register]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/32e2b1de/docs/architecture/constitutional-invariants/register.json
+[gobbs149]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ace871f55ca4b68057cf24b3279968363e2b7770/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/u13-projectioning-law-xxxvi.md
