@@ -1439,3 +1439,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-159 COB PINNING
 
 - [Receiving Return](bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr159-cob-pinning/entry.json). Independent B-first appointed PINNING, YT Return, locked WHERE and CENTER-PINNING.
+
+- [CR-159 independent PINNING and WHERE Return](bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.md) · [Signed replay](bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr159-cob-pinning/return.json). Exact B-first appointed P, distinct retained terminals, finite Near Aperture and optics, and inherited locked Square with current CENTER-PINNING and nonvisual ordinary trace held.
