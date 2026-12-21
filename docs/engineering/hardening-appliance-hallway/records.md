@@ -1367,3 +1367,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-156 Closure TOWARD HERE
 
 - [CR-156 Receiving Return](bill-xxii-janusite-atlas/square-axle-cr156-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr156-reciprocal-bobbining/entry.json). B-first finite enclosure, PANE and same-occurrence Bobbining under the ONE Diorama.
+
+- [Verified CR-156 reciprocal Return and eight views](bill-xxii-janusite-atlas/square-axle-cr156-xxv.md#exact-reciprocal-witness) · [Numerical replay](bill-xxii-janusite-atlas/cr156-xxv-views/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr156-reciprocal-bobbining/return.json). Exact Gobbs `08831383`, both native charts reproduced. FOUR, rear PANE, 1.46 YT gap and independent Copper source/mesh preserved. Particular PIN address, fitted joint and TURN held.
