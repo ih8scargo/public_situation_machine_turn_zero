@@ -743,3 +743,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-157 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr157-sounding.md) · [Source and connected replay](earline-head-cr157-evidence.json)
 
 - CR-158 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr158-receiving.md)
+
+- CR-158 · EARLINE FROM HERE, Head A · [Entering Outward Sounding](earline-head-cr158-sounding.md) · [Signed source, Bunting and replay](earline-head-cr158-evidence.json)
