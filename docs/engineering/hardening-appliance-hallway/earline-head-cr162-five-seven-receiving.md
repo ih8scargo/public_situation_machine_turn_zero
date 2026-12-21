@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · Head A · Continuing CR-162 Receiving Return
+
+Received the FIVE, SEVEN and 31 authored addresses PRINT at the BEARINGING ARCHWAY as the continuation of CR-162. ONE Sounding Rod last evidenced with Head A at S, A (3, 1.63, −3), B (6, 2.02, −1.23). Relinquishment and acknowledged custody passage remain unevidenced. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/92de1c5fecdccedb211f8785d73479e91eeb56f0/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr162-five-seven-31-authored-addresses-2026-12-21.md#earline-from-here) · [Archway receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7930658263) · [Base Receiving Return](earline-head-cr162-receiving.md)
+
+Independent Sounding on the verified integrated `057a98376de25379ea069bb8c4c61104d2e2f288` at Gobbs seal `7968f2ba3cb7bae764b2922516ae8bb6f752ffbb` returned the fixed diameter, reciprocal ideal points, equal native halves and both apparent inequalities. Both HEREs returned the full authored order after one guarded synthetic RE-STEP. The independent historical 17 and 16 adjacencies stand. Twenty-seven focused native tests passed. [Engineering Return and ordered ledger](earline-head-cr162-five-seven.md) · [Evidence](earline-head-cr162-five-seven.json)
+
+AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. The individual spatial witnesses, actual FT Eye and mounted course remain held. COMMON ONWARD.
