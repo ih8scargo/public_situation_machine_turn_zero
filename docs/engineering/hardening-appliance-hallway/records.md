@@ -1439,3 +1439,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-159 COB PINNING
 
 - [Receiving Return](bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr159-cob-pinning/entry.json). Independent B-first appointed PINNING, YT Return, locked WHERE and CENTER-PINNING.
+
+## Bill Green XXVI · CR-159 COB PINNING
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr159-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr159-receiving/entry.json). Continuing ONE Flag through the appointed COB endpoint, reliable Crossing and signed Body Model from the sealed CR-158 transverse warrant.
