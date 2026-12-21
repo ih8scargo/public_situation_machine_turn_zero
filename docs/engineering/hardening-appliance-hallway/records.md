@@ -1095,3 +1095,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-141 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr141-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-receiving/return.json). ONE Flag OVER ACROSS. Signed supported FIVE departure, separate P1/P5 and forward successor source received. AT REST YELLOW.
+
+## Bill Green XXV · CR-141 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr141-xxv.md) · Independent exact-address and successor checks, B-first supported FIVE inverse and separate P1/P5.
