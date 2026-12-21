@@ -1283,3 +1283,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-150 conjoint U13 mount readback
 
 [Signed Return](bill-xxii-janusite-atlas/u13-mount-readback-cr150-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-mount-readback/return.json). Exact A/B trial CENTER, oriented Bearing, and two ordered tines reproduced. HERE intersection lies behind the origin and outside the finite face. Same-occurrence mounted evidence and both supported contact receipts remain open. 12 focused native checks passed. Operative passage HELD.
+
+## Bill Green XXVI · CR-150 Standing-Down Handoff
+
+[Successor handoff](bill-xxii-janusite-atlas/standing-down-bill-xxvi-cr150.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-standing-down/return.json). Latest Bill, Gobbs and Earline checkpoints, exact trial refusal, unsettled mounted evidence and continuing holds. Writing custody relinquished upon verified publication. Successor awaits Human appointment. AT REST YELLOW.
