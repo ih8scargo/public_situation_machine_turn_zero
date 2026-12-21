@@ -989,3 +989,6 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Gobbs · CR-156 FOUR enclosure, reciprocal PANE and Square Axle
 
 - [CR-156 Receiving Return](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr156-square-axle-xxxvi.json)
+- [Old Copper Tunnel and PIN addendum](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#old-copper-tunnel-and-pin-addendum)
+- [CR-156 eight OAG Gagings](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#eight-oag-gagings) · [Vector Plates](gobbs-groundward-standing/square-axle-cr156-plates.svg) · [A/B replay](gobbs-groundward-standing/square-axle-cr156-a-b.json)
+- [CR-156 interim Engineering checkpoint](gobbs-groundward-standing/square-axle-cr156-xxxvi.md#interim-engineering-checkpoint)
