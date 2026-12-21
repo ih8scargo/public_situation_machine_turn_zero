@@ -1219,3 +1219,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-148 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr148-xxv.md) · B-first body geometry and finite paired references.
+
+## Bill Green XXV · CR-148 Embodiment and DIGITS
+
+[Signed Return](bill-xxii-janusite-atlas/embodying-digits-cr148-xxv.md) · B-first body geometry, reversible paired input, and finite remainders.
