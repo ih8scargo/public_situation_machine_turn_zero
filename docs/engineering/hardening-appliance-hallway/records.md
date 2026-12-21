@@ -691,3 +691,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-149 Receiving Return](earline-head-cr149-receiving.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-149 B-first Source Return](earline-tail-cr149-u-within-u.md#b-first-source-return) · U13 Bearing and signed plates, separate Cupping and Toe offices, and executable conformity boundary.
 - [EARLINE FROM HERE · Head A · XXXVI · CR-149 Independent Sounding Return](earline-head-cr149-sounding.md)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-149 Registry readback addendum](earline-tail-cr149-registry-readback.md#b-first-source-return-addendum) · latest PRINT check and exact declared-versus-expanded Projectioning Law ancestry.
