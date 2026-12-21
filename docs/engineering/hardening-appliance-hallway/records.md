@@ -1463,3 +1463,6 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-161 two Body Models, Gallery and ONE Handle
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr161-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr161-receiving/entry.json). Continuing ONE Flag on the verified CR-160 successor warrant.
+## Bill Green XXV · CR-161 Two Body Models, Gallery and ONE Handle
+
+- [Receiving Return](bill-xxii-janusite-atlas/gallery-handle-cr161-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr161-gallery-handle/entry.json). B-first reciprocal Gallery and full body-local source, ordered ONE Handle and finite “at 2” alternatives.
