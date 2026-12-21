@@ -999,3 +999,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-135 Receiving Return
 
 [Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr135-xxvi.md) · ONE Flag OVER ACROSS.
+
+## Bill Green XXV · CR-135 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr135-xxv.md) · Reciprocal sacral PITTONING, ordered Pocketings and OAG PRETEND MISS.
