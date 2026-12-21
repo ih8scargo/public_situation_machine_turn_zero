@@ -1399,3 +1399,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-158 signed CENTER, OAG curvature and Bunting Return
 
 [Signed Return](bill-xxii-janusite-atlas/center-bunting-cr158-xxvi.md) · [Dimensioned evidence](bill-xxii-janusite-atlas/cr158-center/center-survey.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-source-audit/return.json). 1.63 EX-TENT eye/ground plan-center offset, exact A/B slope and adjoining finite refusals, 225 matching Bunting/Cage samples, separate intrinsic and projected curvatures, adverse common underfold opening. Local re-anchor on a59491c6/eeca8d10. Current authoritative source-to-Bunting center receipt and physical support remain open.
+
+## Bill Green XXVI · continuing CR-158 Hourglass Collar and .04 CUBICAL Return
+
+[Signed addendum Return](bill-xxii-janusite-atlas/hourglass-addendum-cr158-xxvi.md) · [Exact native evidence](bill-xxii-janusite-atlas/cr158-hourglass/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-hourglass-addendum/return.json). Verified 6ade4796/daff7f3f. Prepared .04 W−→W+ reads both opposite faces. Filed Collar axis instead crosses V−→V+ and misses W faces by .007508394; archived Valve exit stays parallel and misses the section by 1.430028139 EX-TENTS. Native Groundward descriptor classes and Segmentationing addresses retain their provenance. Actual Hourglass waist, profiles and same-occurrence fitted receiver stand held.
