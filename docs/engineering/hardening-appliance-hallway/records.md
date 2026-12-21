@@ -1167,3 +1167,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-145 signed Field Side and NINTH Return
 
 [Signed Return](bill-xxii-janusite-atlas/field-side-groundward-cr145-xxvi.md) · [Scaled A/B plate](bill-xxii-janusite-atlas/field-side-groundward-cr145-xxvi.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr145-audit/return.json). Field Side center→Groundward ZERO reaches the exact (−2,−2) face at t=.497412106 with +1.088220461 nearest edge margin. Invariant Table support marks, one-unit diameter divisions, oblique OAG and the NINTH read remain source-addressed. The paired election and mark-to-authoring join remain open. 25 focused native tests passed on 7d515d8e. AT REST YELLOW.
+
+## Bill Green XXV · CR-145 Field Side and NINTH
+
+[Signed Return](bill-xxii-janusite-atlas/standing-through-fold-cr145-xxv.md) · B-first Field Side, finite minus-two pair and OAG reference.
