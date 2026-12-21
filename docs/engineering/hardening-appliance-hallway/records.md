@@ -1279,3 +1279,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-150 signed Braining Stemming source Return
 
 [Signed Return](bill-xxii-janusite-atlas/braining-stemming-cr150-xxvi.md) · [Signed source matrix](bill-xxii-janusite-atlas/braining-stemming-cr150-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-source-audit/return.json). Sixteen source corner comparisons return exactly on both charts within floating-point tolerance. Inherited Bar Inscriptionings and declared versus expanded Registry dependencies read back. 33 focused native tests passed on c44b49b3. Measured same-occurrence mounting, operative Return and protected succession remain held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-150 conjoint U13 mount readback
+
+[Signed Return](bill-xxii-janusite-atlas/u13-mount-readback-cr150-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-mount-readback/return.json). Exact A/B trial CENTER, oriented Bearing, and two ordered tines reproduced. HERE intersection lies behind the origin and outside the finite face. Same-occurrence mounted evidence and both supported contact receipts remain open. 12 focused native checks passed. Operative passage HELD.
