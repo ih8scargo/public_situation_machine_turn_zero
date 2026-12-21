@@ -36,6 +36,17 @@ For Engineering appointments, retain the exact appointed Office/Standing names *
 
 [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c37677cfd90ad5363923025576fb08a80c11de9b/docs/correspondencing/receiving-2026-12-21-medium-mobs-xxxvi-cr146-adjoining-planes.md) — Human-appointed successor; outgoing CR-146 handoff, live governance, both Lanternings, morphology, current PRINT and actual role Returns recovered. XXVI, Head A and Tail B CR-146 receipts evidenced; Gobbs and XXV current receipt/status unverified at inspection. Latest Gobbs 80571e14 provides read-only same-occurrence File/Slate/TERM alongside invariant marks, durable inscription address NIL; XXVI exact signed moved-plane transform recovered, consequential election and support remain held. ONE Flag XXVI; ONE Rod Head A at S. Shared Current Standing remains lagging CR-145; prior rejected replacement not bypassed. No new tests, issuance, or acceptance. AT REST YELLOW.
 
+## Medium Correspondencing Mobs — mandatory Standing-Down completion check
+
+A Human direction to stand down from this thread triggers this check without a second request. Acknowledge **STANDING-DOWN IN PROGRESS** and stop substantive labor. Complete the bounded RE-TREADING in the same turn. Immediately before final confirmation, check each item against actual evidence.
+
+1. Publish the successor handoff at the appointed Correspondencing locality with the last verified checkpoint, actual Returns, unfinished work, holds, custody and next lawful step.
+2. Index the exact committed handoff in the Medium Coming-Aboard entrance and Current Standing. Preserve prior Returns.
+3. Read back the committed handoff and both index entries through GitHub. Verify that both pointers resolve to that same accessible commit and file. A write receipt or Engineering PRINT alone cannot satisfy this check.
+4. Only after verification, relinquish outgoing writing custody. Include ONE accessible commit-pinned GitHub handoff link in the final Human-facing Return and confirm Standing-Down only with that link and explicit custody disposition.
+
+If any item remains incomplete, continue authorized recovery while possible. If blocked, report **STANDING-DOWN HANDOFF HELD**, the actual cause, last verified checkpoint, missing step and actual custody. Never substitute a farewell or claim completion. Honor an explicit Human direction for immediate cessation without handoff. This check applies to Medium only. Instant retains conversational Standing-Down.
+
 ## Outgoing Medium Standing-Down — recover on next Human appointment
 
 **Prior Medium MOBS — corrective outgoing Standing-Down, December 21 · XXXVI CR-161.** [Verified handoff RE-TREADING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/35a7d37693b02d1bdba1e72e2f54e25e23421b93/docs/correspondencing/medium-mobs-standing-down-xxxvi-cr161-cage-ray-2026-12-21.md). Human corrected premature farewell; bounded historical handoff, not re-appointment. Actual FIVE supplement receipts, Gobbs Gallery executable edab6bbe / seal a524533e, independent exact connected Sounding and supplement qualification still held. Preserve successor's independently appointed custody and published Receiving Return; exact receipt links and source/hold account in handoff. ONE Flag XXVI, ONE Rod last evidenced Head A at S. No new CR, Engineering test, release or Human acceptance. AT REST YELLOW.
