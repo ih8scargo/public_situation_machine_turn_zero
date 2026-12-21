@@ -13,6 +13,92 @@ const geometryKey = context => JSON.stringify([
   context?.scope, context?.geometry_revision, context?.receiver_revision?.[0], context?.selected?.source
 ])
 
+function budgetRows(budget) {
+  if (!budget) return []
+  const {stringing, chaining, receipt} = budget
+  const phase = receipt ? `Filed TURN ${receipt.turn}` : "UN-CLASPING · preparation"
+  const quantity = value => Number.isFinite(value) ? `${extent(value)} EX-TENTS` : "held"
+  return [
+    [`${phase} · Stringing`, `Appointment ${quantity(stringing.appointment.extent)} per ${stringing.appointment.occasion}. ` +
+      `Opening supply ${quantity(stringing.opening_supply)} · issued ${quantity(stringing.issued)} · paid out ${quantity(stringing.paid_out)} · ` +
+      `released ${quantity(stringing.released)} · secured ${quantity(stringing.secured)} · returned ${quantity(stringing.returned)} · ` +
+      `remaining ${quantity(stringing.remaining_supply)}.`],
+    [`${phase} · Chaining`, `${chaining.source} · ${chaining.reservation.disposition} · ` +
+      `allocation ${quantity(chaining.available_allocation)} · used ${quantity(chaining.used)} · ` +
+      `secured ${quantity(chaining.secured)} · returned ${quantity(chaining.returned)} · remaining ${quantity(chaining.remaining_allowance)}.`]
+  ]
+}
+
+function circuitDrawing(data, chart) {
+  const figure = document.createElement("figure")
+  figure.dataset.roomingCircuit = ""
+  const caption = document.createElement("figcaption")
+  caption.textContent = "Seated circuit from Groundward ZERO · Gallery bearings 01–08 · blue authored Road · violet archived Longhouse route · gray Workshop route · gold ON-ON and reliable reference · dashed Table Projectioning marks"
+  figure.append(caption)
+  const canvas = document.createElement("canvas")
+  canvas.width = 840
+  canvas.height = 320
+  canvas.style.cssText = "width:100%;height:auto;max-width:52.5rem;display:block"
+  canvas.setAttribute("role", "img")
+  canvas.setAttribute("aria-label", `Scaled seated circuit plan and elevation, chart ${chart}. Signed coordinates follow the drawing.`)
+  const g = canvas.getContext("2d")
+  const seeded = data.places.find(place => place.id === "Seated Eye").point
+  const paths = data.paths.map(path => ({...path, active: false})).concat(data.approaches.map(row => ({
+    id: row.id, points: [seeded,row.threshold], active: row.elected
+  })))
+  const metrics = data.places.map(place => place.point).concat(paths.flatMap(path => path.points))
+  const origin = data.origin
+  const chartPoint = (point, axis, sign) => [point[0]-origin[0],sign*(point[axis]-origin[axis])]
+  const views = chart === "A" ? [[2,1,"Plan · X / Z"],[1,1,"Elevation · X / Y"]] :
+    [[1,1,"Plan · X / Y"],[2,-1,"Elevation · X / −Z"]]
+  const bounds = views.map(([axis, sign]) => {
+    const points = metrics.map(point => chartPoint(point, axis, sign))
+    return [0,1].map(i => [Math.min(...points.map(p => p[i])),Math.max(...points.map(p => p[i]))])
+  })
+  const scale = Math.min(...bounds.flatMap(([x,y]) => [360/(x[1]-x[0] || 1),224/(y[1]-y[0] || 1)]))
+  const colors = {"Furnished Road":"#2370b2","Longhouse route":"#7047a2","Workshop route":"#616b77","ON-ON Bar":"#9b6500","Reliable 1.30":"#9b6500"}
+
+  g.fillStyle = "#f5f7fa"
+  g.fillRect(0,0,840,320)
+  views.forEach(([axis, sign, title], i) => {
+    const [x,y] = bounds[i]
+    const draw = point => {
+      const [u,v] = chartPoint(point,axis,sign)
+      return [420*i+210+(u-(x[0]+x[1])/2)*scale,158-(v-(y[0]+y[1])/2)*scale]
+    }
+    g.font = "16px system-ui"
+    g.fillStyle = "#192738"
+    g.fillText(`${title} · ${chart}`,420*i+20,24)
+    for (const path of paths) {
+      g.setLineDash(path.id.startsWith("Projectioning ") ? [3,4] : [])
+      g.beginPath()
+      path.points.forEach((point,index) => index ? g.lineTo(...draw(point)) : g.moveTo(...draw(point)))
+      g.strokeStyle = path.active ? "#16736c" : (colors[path.id] ?? "#9aa5b1")
+      g.lineWidth = path.active || colors[path.id] ? 2 : 1
+      g.stroke()
+    }
+    g.font = "12px system-ui"
+    g.fillStyle = "#23384e"
+    if (i === 0) {
+      for (const room of data.approaches) {
+        const [x,y] = draw(room.threshold)
+        g.fillText(room.id.slice(-2),x+4,y-4)
+      }
+    }
+    for (const place of data.places) {
+      const label = {"Groundward ZERO":"G","K":"K","W":"W","Structural Table":"Table","Elected Pocketing":"Pocketing"}[place.id]
+      if (!label || (i === 0 && label === "K")) continue
+      const [x,y] = draw(place.point)
+      g.fillRect(x-2,y-2,4,4)
+      g.fillText(label,x+5,y+13)
+    }
+    g.fillRect(420*i+20,292,scale,1.5)
+    g.fillText("1 EX-TENT",420*i+20,310)
+  })
+  figure.append(canvas)
+  return figure
+}
+
 export class AtRestRoomingFashion {
   constructor(appliance, panel) {
     this.appliance = appliance
@@ -242,7 +328,7 @@ export class AtRestRoomingFashion {
       : "No acquired receipt. Fashioned extent awaits the signed material TURN."
     if (reading.prepared_refusal) {
       this.measureStatus.textContent = `Material TURN ${reading.turn} · ${reading.prepared_refusal}`
-      this.renderMeasureRows([["Actual material and fashioned extent", material]])
+      this.renderMeasureRows([["Actual material and fashioned extent", material], ...budgetRows(ongoing?.budget)])
       return
     }
     const chart = this.measureChart.value
@@ -356,6 +442,24 @@ export class AtRestRoomingFashion {
       }
     }
     rows.push(...pretendMissRows(reading.pretend_miss, chart, {point, extent, describe}))
+    rows.push(...budgetRows(reading.budget), ...budgetRows(ongoing?.budget))
+    this.measurePanel.querySelector("[data-rooming-circuit]")?.remove()
+    const circuit = reading.seated_circuit
+    if (circuit) {
+      const signed = circuit.charts[chart]
+      this.measureValues.before(circuitDrawing(signed, chart))
+      const crossings = trace => trace.length ? trace.map(hit =>
+        `${point(hit.point)} · station ${extent(hit.station)} · Return ${extent(hit.return_station)} · ${hit.finite ? "finite face" : "plane only"}`).join(" / ") : "No transverse segment intersection."
+      rows.push(
+        ["Seated circuit from Groundward ZERO", `Elected ${circuit.pocket} ${point(circuit.address)} · TURN ${circuit.turn} · ${circuit.bearing_source}.`],
+        ...signed.places.map(place => [place.id, `${point(place.point)} · from G ${point(place.offset)} · ${place.source}`]),
+        ["Surveyed Gallery bearings", signed.approaches.map(room => `${room.id} ${point(room.bearing)}${room.elected ? " elected" : ""}`).join(" / ")],
+        ["Furnished Road SEAM comparison", `${crossings(signed.road_crossings)} · ${circuit.seam_source}`],
+        ["Workshop SEAM comparison", crossings(signed.workshop_crossings)],
+        ...signed.longhouse_crossings.map(row => [`Archived Longhouse · ${row.face}`, crossings(row.crossings)]),
+        ["Longhouse to ROUNDABOUT", `Signed level ${extent(circuit.longhouse.level.fromLonghouse)} · ` +
+          `Return ${extent(circuit.longhouse.level.inverse)} · Actual occupied passage held.`])
+    }
     this.renderMeasureRows(rows)
     this.drawMeasure()
   }
@@ -384,6 +488,7 @@ export class AtRestRoomingFashion {
   clearMeasure() {
     this.measuring = this.measureRequest = null
     this.measureValues.replaceChildren()
+    this.measurePanel.querySelector("[data-rooming-circuit]")?.remove()
     this.measureStatus.textContent = ""
     this.measureLayer.removeFromParent()
     this.drawMeasure()

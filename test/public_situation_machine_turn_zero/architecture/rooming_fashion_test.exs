@@ -144,6 +144,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert settings.native_ordinates == [0.075, -0.05, 0]
     assert is_nil(settings.mounted)
 
+    circuit = reading.seated_circuit
+
+    assert {circuit.frame, circuit.road, circuit.pocket, circuit.address, circuit.term} ==
+             {settings.frame, settings.road, settings.receiver, address, settings.revision}
+
+    assert is_nil(circuit.material_transfer)
+
+    native_circuit = circuit.charts["A"]
+    reciprocal_circuit = circuit.charts["B"]
+    assert native_circuit.origin == [3, 0, -3]
+    assert_vectors(reciprocal_circuit.origin, [6, 2.02, 0.40])
+
+    native_places = Map.new(native_circuit.places, &{&1.id, &1})
+    assert native_places["World ZERO"].offset == [0, 0, 1]
+    assert native_places["Seat ONE"].offset == [0, 1, 0]
+    assert_vectors(native_places["Sacral PITTONING"].offset, [0, 1.10, -0.175])
+    assert_vectors(native_places["K"].offset, [0, 1.10, 2])
+    assert native_places["Structural Table"].offset == [3, 3, 1]
+    assert native_places["Elected Pocketing"].point == reading.two_froms.charts["A"].seat.toward
+    assert length(native_circuit.approaches) == 8
+    assert [%{id: "ROOMING/01"}] = Enum.filter(native_circuit.approaches, & &1.elected)
+    assert circuit.longhouse.authorized == false
+    assert circuit.longhouse.receipt == nil
+    assert_in_delta circuit.longhouse.level["fromLonghouse"], -0.598198052, 1.0e-9
+    [here_crossings, monitor_crossings, staging_crossings] = native_circuit.longhouse_crossings
+    assert [%{finite: true, point: here_point, segment: 8}] = here_crossings.crossings
+    assert_vectors(here_point, [3, 2.4, -1.035])
+    assert [%{finite: false, parameter: monitor_parameter}] = monitor_crossings.crossings
+    assert_in_delta monitor_parameter, 0.099094544, 1.0e-9
+    assert [%{finite: false}, %{finite: false}] = staging_crossings.crossings
+
+    for {native, reciprocal} <- Enum.zip(native_circuit.places, reciprocal_circuit.places) do
+      assert reciprocal.point == CardRelationings.point(native.point, "B")
+      [x, y, z] = native.offset
+      assert_vectors(reciprocal.offset, [x, z, -y])
+    end
+
+    for {native, reciprocal} <-
+          Enum.zip(native_circuit.workshop_crossings, reciprocal_circuit.workshop_crossings) do
+      assert reciprocal.point == CardRelationings.point(native.point, "B")
+      assert native.station == reciprocal.station
+      assert native.return_station == reciprocal.return_station
+    end
+
+    assert reading.budget.phase == :prepared
+    assert reading.budget.stringing.paid_out == nil
+    assert reading.budget.chaining.used == nil
+
     a = settings.charts["A"]
     b = settings.charts["B"]
     [x, y, z] = a.reliable.from

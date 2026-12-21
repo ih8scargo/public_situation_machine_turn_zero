@@ -102,6 +102,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeStringing do
   defp disposition(true, nil), do: "prospective reservation"
   defp disposition(true, _result), do: "retained computational reservation"
 
+  @doc "Read budget quantities without changing the filed custody or treating a reservation as payout."
+  def budget(%{"stringing" => stringing, "chaining" => chaining} = custody, road, phase)
+      when phase in [:prepared, :held, :filed] and is_map(road) do
+    %{
+      phase: phase,
+      term: custody["term"],
+      pocket: custody["pocket"],
+      receiver: get_in(custody, ["receiver", "address"]),
+      head: get_in(custody, ["humanDatum", "head"]),
+      tail: get_in(custody, ["humanDatum", "tail"]),
+      receipt: if(phase == :filed, do: custody["result"]),
+      stringing: %{
+        appointment: Map.take(stringing, ~w(appointment extent occasion scope)),
+        road: Map.take(road, ~w(registration interval developed chord)),
+        opening_supply: nil,
+        issued: stringing["physicalIssue"],
+        paid_out: nil,
+        released: nil,
+        secured: nil,
+        gathered: stringing["physicalGather"],
+        returned: nil,
+        remaining_supply: nil
+      },
+      chaining: %{
+        source: chaining["source"],
+        available_allocation: nil,
+        reservation: Map.take(chaining, ~w(road disposition)),
+        used: nil,
+        returned: nil,
+        secured: chaining["physicalSecuring"],
+        remaining_allowance: nil
+      }
+    }
+  end
+
+  def budget(_, _, _), do: nil
+
   @doc "Bill's ordered comparison on the filed Table bore and reliable seam."
   def joint(chart) do
     [ring, _, [start, finish]] = Computatorium.stringing_sections()["table-bore"]

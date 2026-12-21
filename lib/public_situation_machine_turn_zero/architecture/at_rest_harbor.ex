@@ -9,14 +9,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     ClaspedSections,
     Computatorium,
     EmbodiedRegarding,
+    FurnishingSurface,
     NinthPerch,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ResponsiveApproach,
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RailRecovery
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @operating Path.expand(
+               "../../../docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+               __DIR__
+             )
+  @external_resource @operating
+  @longhouse @operating
+             |> File.read!()
+             |> Jason.decode!()
+             |> Map.fetch!("route")
+             |> Map.take(~w(nativeRoute level actualCourseAuthorized receipt))
+  @seam_tolerance 1.0e-9
 
   def read(sources) do
     world = Computatorium.native_world()
@@ -65,6 +81,179 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       face: Enum.map(local, &add(&1, origin)),
       half_width: width
     }
+  end
+
+  @doc "Re-reference the existing circuit to this Holding's comparative ZERO."
+  def seated_circuit(issuance, occurrence, plan, road) do
+    source = ResponsiveApproach.source()
+    medium = TraversalingPurchase.medium()
+    body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
+    frame = FurnishingSurface.geometry(0)
+    reliable = ProjectioningManifold.reliable()
+    valve = ClaspedSections.valve()
+    table = Computatorium.registration().optics
+    ground = medium["groundward"]
+    [world | _] = Computatorium.native_world()["fixed"]["zero_one"]
+    [rim, bore | _] = source["table"]["paths"]
+    workshop_path = Enum.map(ClaspedSections.course("A").sections, & &1.center)
+    longhouse_path = @longhouse["nativeRoute"]
+
+    projectioning_marks =
+      Enum.map([1, 2, 3], fn diameter ->
+        points =
+          Enum.map(
+            rim,
+            &add(table.finished_table, scale(sub(&1, table.finished_table), diameter / 3))
+          )
+
+        {"Projectioning #{diameter}", points,
+         "Storybooking steering/closure.mjs · TABLE_DIVISION_DIAMETERS"}
+      end)
+
+    places = [
+      {"Groundward ZERO", ground, "lawful-relationings.json#/groundward"},
+      {"World ZERO", world, "source-world.json#/fixed/zero_one/0"},
+      {"Seat ONE", issuance["seat"], "FirstXtLineage.issuing_origin/2 · signed Seat occasion"},
+      {"Sacral PITTONING", issuance["sacral"], "lawful-relationings.json#/pivot"},
+      {"Seated Eye", body["eye"]["origin"], "EmbodiedRegarding.read/4 · seated registration"},
+      {"K", frame.seam_center, "FurnishingSurface.geometry/1 · seated seam"},
+      {"W", reliable["guide"]["origin"], "ProjectioningManifold.reliable/0 · Guide origin"},
+      {"Valve sample", List.last(valve.route.closure_rail), Enum.at(valve.route.addresses, 1)},
+      {"Structural Table", table.structural_table, table.source},
+      {"Sounding Cup", medium["soundCup"], "TraversalingPurchase.medium/0 · tongue cup"},
+      {"Elected Pocketing", road["receivingFrame"]["center"], road["registration"]}
+    ]
+
+    paths =
+      [
+        {"Gallery Floor", source["floor"] ++ [hd(source["floor"])],
+         "responsive-registration.json#/floor"},
+        {"Table rim", rim, "responsive-registration.json#/table/paths/0"},
+        {"Table bore", bore, "responsive-registration.json#/table/paths/1"},
+        {"ON-ON Bar", frame.bar, "Computatorium.reference/0 · transverse Bar"},
+        {"Reliable 1.30", [frame.seam_center, reliable["guide"]["origin"]],
+         "ProjectioningManifold.reliable/0"},
+        {"FIFTH Return", Enum.reverse(TheatreStanding.five_reference()),
+         "TheatreStanding.five_reference/0"},
+        {"Furnished Road", road["path"], road["registration"]},
+        {"Workshop route", workshop_path, "operating-witness.json#/route/ribbon"},
+        {"Longhouse route", longhouse_path, "operating-witness.json#/route/nativeRoute"}
+      ] ++ projectioning_marks
+
+    approaches =
+      Enum.with_index(source["doors"], fn door, index ->
+        %{
+          id: door["id"],
+          threshold: door["threshold"],
+          bearing: door["bearing"],
+          source: "responsive-registration.json#/doors/#{index}",
+          elected:
+            "responsive-registration.json#/doors/#{index}/threshold" == occurrence.opening_slice
+        }
+      end)
+
+    crossing = reliable["monitor"]["corners"]
+    road_trace = seam_trace(road["path"], crossing)
+    workshop_trace = seam_trace(workshop_path, crossing)
+
+    longhouse_traces =
+      for {label, key} <- [{"HERE", "here"}, {"Monitor", "monitor"}, {"Staging", "staging"}] do
+        %{face: label, crossings: seam_trace(longhouse_path, reliable[key]["corners"])}
+      end
+
+    %{
+      frame: occurrence.frame,
+      opening_slice: occurrence.opening_slice,
+      road: occurrence.road,
+      turn: plan["from"],
+      term: plan["draftDigest"],
+      pocket: occurrence.pocket,
+      address: occurrence.address,
+      bearing: plan["bearing"],
+      bearing_source: plan["bearingSource"],
+      eye_pivot: get_in(plan, ["opticalPurchase", "pivot"]),
+      longhouse: %{
+        level: @longhouse["level"],
+        authorized: @longhouse["actualCourseAuthorized"],
+        receipt: @longhouse["receipt"]
+      },
+      charts:
+        Map.new(["A", "B"], fn chart ->
+          {chart,
+           circuit_chart(chart, ground, places, paths, approaches, %{
+             road: road_trace,
+             workshop: workshop_trace,
+             longhouse: longhouse_traces
+           })}
+        end),
+      seam_source: "ProjectioningManifold.reliable/0 · finite Monitor face",
+      material_transfer: nil
+    }
+  end
+
+  defp circuit_chart(chart, ground, places, paths, approaches, traces) do
+    origin = CardRelationings.point(ground, chart)
+    point = &CardRelationings.point(&1, chart)
+    trace = &Enum.map(&1, fn hit -> Map.update!(hit, :point, point) end)
+
+    %{
+      origin: origin,
+      places:
+        Enum.map(places, fn {id, native, source} ->
+          %{id: id, point: point.(native), offset: sub(point.(native), origin), source: source}
+        end),
+      paths:
+        Enum.map(paths, fn {id, points, source} ->
+          %{id: id, points: Enum.map(points, point), source: source}
+        end),
+      approaches:
+        Enum.map(approaches, fn row ->
+          row
+          |> Map.update!(:threshold, point)
+          |> Map.update!(:bearing, &ClaspedSections.vector(&1, chart))
+        end),
+      road_crossings: trace.(traces.road),
+      workshop_crossings: trace.(traces.workshop),
+      longhouse_crossings: Enum.map(traces.longhouse, &Map.update!(&1, :crossings, trace))
+    }
+  end
+
+  defp seam_trace(path, face) do
+    segments = Enum.chunk_every(Enum.dedup(path), 2, 1, :discard)
+    last = length(segments)
+
+    {hits, extent} =
+      Enum.map_reduce(Enum.with_index(segments, 1), 0, fn {[from, toward], ordinal}, station ->
+        direction = sub(toward, from)
+        length = norm(direction)
+        hit = ProjectioningManifold.incidence(face, from, direction)
+
+        crossing =
+          case hit do
+            %{parameter: raw}
+            when raw >= -@seam_tolerance and
+                   (raw < 1 - @seam_tolerance or
+                      (ordinal == last and raw <= 1 + @seam_tolerance)) ->
+              t = min(1, max(0, raw))
+
+              %{
+                point: add(from, scale(direction, t)),
+                finite: hit.inside,
+                segment: ordinal,
+                parameter: t,
+                return_parameter: 1 - t,
+                station: station + t * length,
+                direction: if(hit.signed > 0, do: :positive, else: :negative)
+              }
+
+            _ ->
+              nil
+          end
+
+        {crossing, station + length}
+      end)
+
+    for %{} = hit <- hits, do: Map.put(hit, :return_station, extent - hit.station)
   end
 
   @doc "Regard the filed Eye and Light against the same finite Pocketing as the elected aim."

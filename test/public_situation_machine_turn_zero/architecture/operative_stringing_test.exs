@@ -36,12 +36,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeStringingTest do
     assert prepared["stringing"]["physicalIssue"] == nil
     assert prepared["result"] == nil
 
+    budget = OperativeStringing.budget(prepared, road, :prepared)
+    assert budget.term == plan["draftDigest"]
+    assert budget.receiver == plan["address"]
+    assert budget.stringing.appointment["extent"] == 1.5
+    assert budget.stringing.road["developed"] == road["developed"]
+    assert budget.stringing.road["chord"] == road["chord"]
+    assert budget.chaining.reservation["disposition"] == "prospective reservation"
+    assert budget.receipt == nil
+
+    assert Enum.all?(
+             Map.take(budget.stringing, [
+               :opening_supply,
+               :issued,
+               :paid_out,
+               :released,
+               :secured,
+               :gathered,
+               :returned,
+               :remaining_supply
+             ]),
+             fn {_, value} -> is_nil(value) end
+           )
+
+    assert Enum.all?(
+             Map.take(budget.chaining, [
+               :available_allocation,
+               :used,
+               :returned,
+               :secured,
+               :remaining_allowance
+             ]),
+             fn {_, value} -> is_nil(value) end
+           )
+
+    held = OperativeStringing.budget(prepared, road, :held)
+    assert Map.put(held, :phase, :prepared) == budget
+
     result = %{"turn" => 1, "revision" => plan["draftDigest"], "material" => "test material"}
     acquired = OperativeStringing.read(plan, road, Map.put(string, "result", result), nil)
 
     assert acquired["result"] == result
     assert acquired["stringing"] == prepared["stringing"]
     assert acquired["chaining"]["disposition"] == "retained computational reservation"
+    filed = OperativeStringing.budget(acquired, road, :filed)
+    assert filed.receipt == result
+    assert filed.stringing == budget.stringing
+    assert filed.chaining.used == nil
+    assert filed.chaining.secured == nil
 
     refused_string =
       put_in(string, ["receiving", "finite", "standing"], "refused finite contact")

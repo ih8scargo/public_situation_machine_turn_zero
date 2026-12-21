@@ -157,6 +157,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
           token =
             if local && local.command == command(cards, holding, plan), do: local.token
 
+          custody =
+            OperativeStringing.read(
+              plan,
+              road,
+              string,
+              FurnishingSurface.read(cards)["draftSource"]
+            )
+
           {%{
              pocket: plan["pocket"],
              address: plan["address"],
@@ -169,6 +177,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              head: string["head"],
              tail: string["tail"],
              reservation: Map.take(road, ~w(registration interval developed)),
+             budget:
+               OperativeStringing.budget(custody, road, if(token, do: :held, else: :prepared)),
              optical: plan["opticalPurchase"],
              fifth: RetainedFifth.prospective(cards, plan),
              mark_count: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"]),
@@ -197,6 +207,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
             stringing_custody: receipt["stringingCustody"],
+            budget:
+              OperativeStringing.budget(
+                receipt["stringingCustody"],
+                FurnishingSurface.acquired_road(turn),
+                :filed
+              ),
             saved_rooming: receipt["savedRooming"],
             optical: receipt["opticalPurchase"],
             prior_eye_to_tail: receipt["priorEyeToTail"],
@@ -251,6 +267,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       froms = two_froms(cards, holding, frame, plan, road)
       setoff = projectioning_setoff(references.cob)
 
+      custody =
+        OperativeStringing.read(plan, road, string, FurnishingSurface.read(viewed)["draftSource"])
+
       {:ok,
        %{
          turn: plan["from"],
@@ -272,6 +291,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            prepared_fraction: get_in(plan, ["ordinaryInterpolation", "fraction"]),
            supported_accommodation: nil
          },
+         budget: OperativeStringing.budget(custody, road, :prepared),
+         seated_circuit: seated_circuit(cards, holding, froms, plan, road),
          two_froms: froms,
          out_by_settings: out_by_settings(frame, plan, road, string),
          inaugural_wedging: inaugural_wedging(cards, holding, frame, froms),
@@ -317,13 +338,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            address: string["receiving"]["address"],
            contact: match?(%{"standing" => "finite comparative contact"}, finite)
          },
-         custody:
-           OperativeStringing.read(
-             plan,
-             road,
-             string,
-             FurnishingSurface.read(viewed)["draftSource"]
-           ),
+         custody: custody,
          accounts: %{
            source: "human-apparatus-inspectioning.md#f--taking-on-reserving-and-holding-extent",
            stringing: "ONE-AND-A-HALF extents for a newly appointed Pocketing",
@@ -356,6 +371,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         error
     end
   end
+
+  defp seated_circuit(cards, holding, %{} = froms, plan, road) do
+    if issuance = FirstXtLineage.issuing_origin(cards, holding) do
+      AtRestHarbor.seated_circuit(issuance, froms, plan, road)
+    end
+  end
+
+  defp seated_circuit(_, _, _, _, _), do: nil
 
   defp projectioning_setoff(%{rise: [[_, structure, _], [_, cob, _]], source: source}) do
     table = ResponsiveApproach.source()["table"]
@@ -825,7 +848,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   defp signed_point(nil, _chart), do: nil
   defp signed_point(point, chart), do: CardRelationings.point(point, chart)
 
-  defp interpolation_acquired(%{"index" => index, "reciprocalSuccession" => receipt}) do
+  defp interpolation_acquired(%{"index" => index, "reciprocalSuccession" => receipt} = turn) do
     %{
       turn: index,
       material: receipt["material"],
@@ -833,7 +856,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       road: get_in(receipt, ["road", "registration"]),
       interval: get_in(receipt, ["fashioningInterval", "interval"]),
       head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"]),
-      stringing_custody: receipt["stringingCustody"]
+      stringing_custody: receipt["stringingCustody"],
+      budget:
+        OperativeStringing.budget(
+          receipt["stringingCustody"],
+          FurnishingSurface.acquired_road(turn),
+          :filed
+        )
     }
   end
 
