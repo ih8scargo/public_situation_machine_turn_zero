@@ -244,6 +244,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "NINTH Crossing pins the appointed PRETEND continuation and preserves the native terminal" do
+    a = read(CardMotor.initial(), "A").tupleship.ninth_crossing
+    b = read(CardMotor.initial(), "B").tupleship.ninth_crossing
+    assert a.pinning.p == a.pinning.standing_from.toward
+    assert a.pinning.p == a.pinning.return.from
+    assert a.pinning.p == a.pinning.pretend_continuation.from
+    assert a.pinning.native_continuation.from != a.pinning.p
+    assert a.pinning.native_endpoint_residual > 0
+    assert b.pinning.p == CardRelationings.point(a.pinning.p, "B")
+    assert b.pinning.native_a == a.pinning.p
+    assert a.pinning.mounted_joint == nil
+    assert a.allocations.here.toward == a.allocations.over_across.from
+    assert_in_delta a.allocations.here.length, 1.5, 1.0e-9
+    assert_in_delta a.allocations.over_across.length, 1.5, 1.0e-9
+    assert a.one.direction == [0, 1, 0]
+    assert length(a.aperture.near) == 4
+    assert a.aperture.area > 0
+    assert a.aperture.axial_depth > 0
+    assert_in_delta a.body.offset.length, :math.sqrt(2), 1.0e-9
+    assert a.retained == nil
+  end
+
   test "transverse SEAM keeps the appointed half-span, prepared rotations and finite Ribbon separate" do
     a = read(CardMotor.initial(), "A").tupleship.transverse
     b = read(CardMotor.initial(), "B").tupleship.transverse

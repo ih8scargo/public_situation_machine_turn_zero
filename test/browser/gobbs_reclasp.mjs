@@ -11,6 +11,7 @@ const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
 const planeOnly = process.env.PSM_CR158_PLANE_ONLY === "1"
 const akimboOnly = process.env.PSM_CR158_AKIMBO_ONLY === "1"
 const transverseOnly = process.env.PSM_CR158_TRANSVERSE_ONLY === "1"
+const ninthCrossingOnly = process.env.PSM_CR159_NINTH_CROSSING === "1"
 const cubicalOnly = process.env.PSM_CR158_CUBICAL_ONLY === "1"
 const centerRegardOnly = process.env.PSM_CR158_CENTER_REGARD_ONLY === "1"
 const tupleOnly = process.env.PSM_CR157_TUPLESHIP_ONLY === "1"
@@ -1016,6 +1017,45 @@ async function regardMotor(actor, firstChart) {
     assert.deepEqual((await snapshot()).state, entering)
     await button(detail.locator(":scope > summary"))
   }
+  const exerciseNinthCrossing = async ({tuple}, chartName) => {
+    if (!ninthCrossingOnly) return
+    const report = tuple.ninth_crossing
+    assert.equal(report.chart, chartName)
+    assert.ok(report.pinning.native_endpoint_residual > 0)
+    const detail = panel.locator("[data-conjoint-tupleship]")
+    await open(detail)
+    await detail.getByText(/Own TupleShip/).waitFor()
+    const control = key => detail.locator(`[data-tuple-action="ninth-${key}"]`)
+    const output = detail.locator("[data-tuple-reading]")
+    const text = detail.locator("[data-tuple-crossing-details]")
+    const pose = await view()
+    await button(control("coincide"))
+    await output.getByText(/PRETEND coincidence at P/).waitFor()
+    const cdp = await page.context().newCDPSession(page)
+    try {
+      const {nodes} = await cdp.send("Accessibility.getFullAXTree")
+      assert.ok(nodes.some(node => node.role?.value === "button" &&
+        node.name?.value === "PRETEND HERE and OVER ACROSS coincide at P"))
+      assert.ok(nodes.some(node => node.name?.value?.includes("PRETEND coincidence at P")))
+    } finally {
+      await cdp.detach()
+    }
+    await control("separate").press("Enter")
+    await output.getByText(/Actual HERE and OVER ACROSS references shown separately/).waitFor()
+    await control("miss").press("Enter")
+    await output.getByText(/PRETEND COB miss/).waitFor()
+    await detail.locator("[data-tuple-crossing-view]").focus()
+    await page.keyboard.press("End")
+    await page.keyboard.press("Enter")
+    await text.getByText(/transverse.*UP BY/s).waitFor()
+    await control("pivot").press("Enter")
+    await control("return").press("Enter")
+    await output.getByText(/Returned to the actual HERE and OVER ACROSS references/).waitFor()
+    assert.equal(await view(), pose)
+    assert.deepEqual((await snapshot()).tuple.ninth_crossing, report)
+    assert.deepEqual((await snapshot()).state, entering)
+    await button(detail.locator(":scope > summary"))
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
@@ -1030,8 +1070,9 @@ async function regardMotor(actor, firstChart) {
   await exercisePlanes(first,firstChart)
   await exerciseAkimbo(first,firstChart)
   await exerciseTransverse(first,firstChart)
+  await exerciseNinthCrossing(first,firstChart)
   let pivotedPose=filedPose
-  if (oagOnly || axleOnly || centerRegardOnly || planeOnly || akimboOnly || transverseOnly) {
+  if (oagOnly || axleOnly || centerRegardOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly) {
     const mouth=panel.locator("[data-conjoint-zero-lower]")
     const lowerOrigin=await mouth.getAttribute("data-native-origin")
     await page.locator("#at-rest-canvas").press("ArrowRight")
@@ -1055,6 +1096,7 @@ async function regardMotor(actor, firstChart) {
   await exercisePlanes(reciprocal,across)
   await exerciseAkimbo(reciprocal,across)
   await exerciseTransverse(reciprocal,across)
+  await exerciseNinthCrossing(reciprocal,across)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -1064,8 +1106,8 @@ async function regardMotor(actor, firstChart) {
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
   if (fifthOnly) assert.deepEqual(returned.fifth,first.fifth)
   if (axleOnly) assert.deepEqual(returned.axle,first.axle)
-  if (tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly) assert.deepEqual(returned.tuple,first.tuple)
-  if (oagOnly || axleOnly || centerRegardOnly || planeOnly || akimboOnly || transverseOnly) {
+  if (tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly) assert.deepEqual(returned.tuple,first.tuple)
+  if (oagOnly || axleOnly || centerRegardOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly) {
     assert.deepEqual(returned.oag,first.oag)
     const expected=firstChart==="B"?filedPose:pivotedPose
     await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view===pose,expected)
@@ -1085,11 +1127,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(transverseOnly ? "CR-158 transverse exact settled Return/reload" : akimboOnly ? "CR-158 AKIMBO exact settled Return/reload" : planeOnly ? "CR-158 Every Plane exact settled Return/reload" : cubicalOnly ? "CR-158 addendum .04 CUBICAL exact settled Return/reload" : centerRegardOnly ? "CR-158 center and Bunting exact settled Return/reload" : tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(ninthCrossingOnly ? "CR-159 NINTH Crossing exact settled Return/reload" : transverseOnly ? "CR-158 transverse exact settled Return/reload" : akimboOnly ? "CR-158 AKIMBO exact settled Return/reload" : planeOnly ? "CR-158 Every Plane exact settled Return/reload" : cubicalOnly ? "CR-158 addendum .04 CUBICAL exact settled Return/reload" : centerRegardOnly ? "CR-158 center and Bunting exact settled Return/reload" : tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly) {
+  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

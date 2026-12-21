@@ -6,6 +6,8 @@ const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
+const ninthCrossingOnly = process.env.PSM_CR159_NINTH_RESTEP === "1"
+const isolatedWitness = akimboOnly || ninthCrossingOnly
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -202,6 +204,12 @@ async function furnish(actor) {
     }
     const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
     assert.equal((await state()).isolated,true)
+    if (ninthCrossingOnly) {
+      const foreign = await send("at-rest-rooming-fashion",
+        {action:"read", source:"foreign-crossing-reference", holding:"foreign-holding"})
+      assert.ok(foreign.refusal)
+      assert.equal((await state()).acquired, null)
+    }
     await opticalRegard(9)
     const saved=await savePending()
     await act("material-lock")
@@ -214,7 +222,7 @@ async function furnish(actor) {
     assert.equal(await regard(actor,"B"),null)
     assert.deepEqual(await state(),lock)
     const sweep = {action:"restep-sweep", token:lock.token, from:[300,0], toward:[300,54]}
-    if (akimboOnly) {
+    if (isolatedWitness) {
       const moved = await send("at-rest-native-iii", {...sweep, face:"A", paired_preview:[1,0]})
       assert.match(moved.refusal, /no exact election/)
       assert.ok((await send("at-rest-native-iii",{...sweep, face:"B"})).refusal)
@@ -231,7 +239,7 @@ async function furnish(actor) {
     assert.deepEqual(a.receiver.native,b.receiver.native)
     assert.notDeepEqual(b.seventh.source,b.seventh.carried)
     assert.deepEqual(b.receiver.forward.uv.map(n=>n.toFixed(6)),["0.500000","0.500000"])
-    if (akimboOnly) {
+    if (isolatedWitness) {
       assert.deepEqual(acquired.signed_corners, lock.elected_line.charts)
       assert.deepEqual(acquired.plane.basis, lock.prepared.plane.basis)
       const duplicate = await send("at-rest-native-iii",{...sweep, face:"A"})
@@ -289,7 +297,7 @@ async function receive(actor,name,{token,id},source) {
 try {
   const a=await approach(fixture.teacher,layouts[0])
   const b=await approach(fixture.pupil,layouts[0])
-  if (akimboOnly) {
+  if (isolatedWitness) {
     const other=await b.snapshot()
     const result=await furnish(a)
     await b.page.reload()
@@ -299,7 +307,9 @@ try {
     assert.deepEqual((await b.snapshot()).standing,other.standing)
     assert.deepEqual(errors,[])
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result}))
-    console.log("CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
+    console.log(ninthCrossingOnly ?
+      "CR-159 NINTH one synthetic RE-STEP, exact signed Square and reciprocal Return ·" :
+      "CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
   } else {
     const resume=process.env.PSM_RESUME
     const first=resume ? await regard(a,"B") : await furnish(a)

@@ -20,6 +20,9 @@ export class AtRestTupleship {
     this.cubeAxis = panel.querySelector("[data-tuple-cubical-axis]")
     this.plane = panel.querySelector("[data-tuple-plane]")
     this.corner = panel.querySelector("[data-tuple-corner]")
+    this.crossingView = panel.querySelector("[data-tuple-crossing-view]")
+    this.crossingTarget = panel.querySelector("[data-tuple-crossing-target]")
+    this.crossingDetails = panel.querySelector("[data-tuple-crossing-details]")
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -52,6 +55,8 @@ export class AtRestTupleship {
         this.mode = "plane-register"
       } else if (field === this.corner) {
         this.mode = "rail-corners"
+      } else if (field === this.crossingView || field === this.crossingTarget) {
+        this.mode = "ninth-crossing"
       } else if (field === this.cubeAxis) {
         this.mode = "cubical"
       } else if (field === this.centerStation) {
@@ -149,6 +154,31 @@ export class AtRestTupleship {
         this.address.value = quarters.find(quarter => quarter > index) ?? index
       } else if (action === "approach") {
         this.approach(stations[index].a)
+      }
+    } else if (action.startsWith("ninth-")) {
+      this.mode = "ninth-crossing"
+      const operation = action.slice("ninth-".length)
+      if (operation === "pivot") {
+        const target = this.ninthTarget()
+        if (target) this.approach(this.native(target))
+      } else if (operation === "fashioning") {
+        const section = this.appliance.root.querySelector("#at-rest-native-iii")
+        if (section) {
+          for (let parent = section; parent && parent !== this.appliance.root; parent = parent.parentElement) {
+            if (parent.tagName === "DETAILS") parent.open = true
+          }
+          const lock = section.querySelector('[data-native-iii="material-lock"]:not([hidden])')
+          if (lock) lock.focus()
+          else {
+            this.output.textContent = "Fashioning held. Recover the signed authored File and current Pocketing."
+            return
+          }
+        }
+      } else if (operation === "return") {
+        this.crossingElection = "return"
+        this.restore()
+      } else {
+        this.crossingElection = operation
       }
     } else if (action.startsWith("transverse-")) {
       this.mode = "transverse"
@@ -290,13 +320,85 @@ export class AtRestTupleship {
     this.planeDetail.textContent = JSON.stringify(reading, null, 2)
   }
 
+  presentNinthCrossing() {
+    const {chart, pinning, one, allocations, aperture, where, retained, reference_lines, body} =
+      this.reading.ninth_crossing
+    if (!pinning) {
+      this.output.textContent = "COB PINNING held. The signed XT toward YT source is unavailable."
+      this.crossingDetails.textContent = ""
+      return
+    }
+    const choice = this.crossingElection ?? "return"
+    const pretend = choice === "coincide"
+    const continuation = pretend ? pinning.pretend_continuation : pinning.native_continuation
+    const line = choice === "return" ? pinning.return : pinning.standing_from
+    const coordinates = point => point.map(value => Number(value.toFixed(6))).join(", ")
+    const signed = points => points.map(point => this.native(point))
+    const axes = {
+      plan: chart === "A" ? [0, 2] : [0, 1],
+      elevation: chart === "A" ? [0, 1] : [0, 2],
+      transverse: chart === "A" ? [2, 1] : [1, 2]
+    }[this.crossingView.value]
+    const view = point => coordinates(axes.map(axis => point[axis]))
+    const local = point => body.akimbo.basis.map(axis =>
+      axis.reduce((sum, value, index) => sum + value * (point[index] - body.akimbo.origin[index]), 0))
+    this.layer.add(stroke(signed([line.from, line.toward]), 0x8ddfcc))
+    this.layer.add(stroke(signed([continuation.from, continuation.toward]), 0xf7c776))
+    this.layer.add(stroke(signed(aperture.near), 0xd4b4ff, {closed: true}))
+    this.output.textContent = pretend
+      ? `PRETEND coincidence at P, ${coordinates(pinning.p)}. Native terminal is ${pinning.native_endpoint_residual.toFixed(6)} EX-TENTS from P.`
+      : choice === "return"
+        ? "Returned to the actual HERE and OVER ACROSS references. No TURN from Regarding."
+        : choice === "miss"
+          ? "PRETEND COB miss. Read the independent finite Eye and Light outcomes below."
+          : "Actual HERE and OVER ACROSS references shown separately. No TURN from Regarding."
+
+    const miss = where?.pretend_miss?.rays
+    const rayResult = (name, ray) => {
+      const hit = ray?.hit ?? ray?.finite
+      if (!hit) return `${name} has no registered finite intersection.`
+      return `${name} ${hit.inside ? "inside" : "outside"} the face at signed parameter ${hit.parameter.toFixed(6)}.`
+    }
+    const lines = [
+      `Chart ${chart}, ${this.crossingView.value}. P ${coordinates(pinning.p)}. Projected reading ${view(pinning.p)}.`,
+      `Line from ${coordinates(line.from)} toward ${coordinates(line.toward)}. Length ${line.length.toFixed(6)} EX-TENTS. UP BY ${line.oag.up_by.toFixed(6)}. OUT BY ${line.oag.out_by.toFixed(6)}.`,
+      `Continuation from ${coordinates(continuation.from)} toward ${coordinates(continuation.toward)}. P in Hip–Sacral coordinates ${coordinates(local(pinning.p))}.`,
+      `Appointed ONE goes from ${coordinates(one.groundward)} toward ${coordinates(one.monitor_projected)}.`,
+      `1.50 FOR HERE from ${coordinates(allocations.here.from)} toward ${coordinates(allocations.here.toward)}. 1.50 FOR OVER ACROSS toward ${coordinates(allocations.over_across.toward)}.`,
+      `Near Aperture area ${aperture.area.toFixed(6)} square EX-TENTS. Ordered corners ${aperture.near.map(coordinates).join(" through ")}.`,
+      rayResult("Eye", miss?.eye ?? reference_lines.regarding),
+      rayResult("Independent Light", miss?.light ?? reference_lines.projectioning)
+    ]
+    const target = this.ninthTarget()
+    if (target) lines.splice(1, 0, `Selected reference ${this.crossingTarget.selectedOptions[0].textContent}. Signed WHERE ${coordinates(target)}. Projected reading ${view(target)}.`)
+    else lines.splice(1, 0, "Selected WHERE is held pending the authorized current authored source.")
+    if (where) {
+      this.layer.add(stroke(signed(where.corners), 0x8ddfcc, {closed: true, dashed: true}))
+      const basis = where.basis.map(coordinates).join(" then ")
+      lines.push(`Prepared WHERE ${where.source_address}, address ${where.address?.join(", ") ?? "unregistered"}. Center ${coordinates(where.center)}. Orientation ${basis}. Body-relative ordered corners ${where.corners.map(point => coordinates(local(point))).join(" through ")}.`)
+    }
+    if (retained) {
+      const writing = retained.writing ? coordinates(retained.writing) : "unregistered"
+      lines.push(`Retained TURN ${retained.turn}. Filed Square corners ${retained.corners.map(coordinates).join(" through ")}. Writing origin ${writing}. Authored addresses ${retained.mark_count ?? "unregistered"}. Mounted receipt held.`)
+    }
+    this.crossingDetails.textContent = lines.join("\n")
+  }
+
+  ninthTarget() {
+    const crossing = this.reading.ninth_crossing
+    return this.crossingTarget.value === "fashioning" ? crossing.where?.center : crossing.pinning?.p
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
     this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
     this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo", "transverse"].includes(this.mode)
-    if (this.mode === "transverse") {
+    this.crossingDetails.hidden = this.mode !== "ninth-crossing"
+    if (this.mode === "ninth-crossing") {
+      this.presentNinthCrossing()
+    } else if (this.mode === "transverse") {
       this.presentTransverse()
     } else if (this.mode === "akimbo") {
       this.presentAkimbo()

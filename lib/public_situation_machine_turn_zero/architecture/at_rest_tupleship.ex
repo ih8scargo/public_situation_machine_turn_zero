@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     AtRestCenterRegarding,
     AtRestConjoint,
     AtRestCubicalRegarding,
+    AtRestNinthCrossing,
     AtRestPlaneRegister,
     AtRestTableGauge,
     AtRestTransverseRegarding,
@@ -151,6 +152,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :planes, AtRestPlaneRegister.read(reading, &1)))
     |> Map.put(:akimbo, AtRestAkimbo.read(reading, chart))
     |> then(&Map.put(&1, :transverse, AtRestTransverseRegarding.read(reading, &1)))
+    |> then(&Map.put(&1, :ninth_crossing, AtRestNinthCrossing.read(reading, &1, cards)))
   end
 
   defp draft_state(%{"text" => text}, phase) do
