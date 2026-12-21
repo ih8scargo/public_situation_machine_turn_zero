@@ -940,8 +940,8 @@ async function regardMotor(actor, firstChart) {
   await checkAxle(first)
   await exerciseTuple(first,firstChart)
   await exerciseCenter(first,firstChart)
-  await exerciseCubical(first,firstChart)
   const filedPose=await view()
+  await exerciseCubical(first,firstChart)
   let pivotedPose=filedPose
   if (oagOnly || axleOnly || centerRegardOnly) {
     await page.locator("#at-rest-canvas").press("ArrowRight")
