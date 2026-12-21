@@ -28,7 +28,8 @@ function macaroniReading(model, chart, station) {
     " · station "+number(frame.sweep_station)+". Bellows .62 section · developed "+number(model.bend.analytic_developed)+
     " · sampled "+number(model.bend.polyline_developed)+" · chord "+number(model.bend.chord)+
     " · radius "+number(model.bend.measured_radius)+". Civic tube developed "+number(model.civic.developed)+
-    " has its own endpoints. FOUR HERE and FOUR OVER ACROSS give eight straight reference extents. "+
+    " has its own endpoints. FOUR OVER ACROSS → W → FOUR HERE gives eight straight reference extents · "+
+    signed.four_endpoints.map(point).join(" → ")+". "+
     distinct("Traveling Eye",signed.eye)+". "+distinct("Projectioning Light",signed.light)+
     ". Reciprocal Eye "+cut(signed.reciprocal_monitor)+" · plane separation "+number(signed.eye_to_reciprocal)+
     " · Eye to Light "+number(signed.eye_to_light)+". "+aim+
@@ -623,6 +624,8 @@ export class RecursiveRegarding {
         line(m.candidate,color.blocked,comparison)
         line(m.bellows,color.active)
         panel(m.monitor,color.six)
+        panel(m.four_here,color.six)
+        line(m.four_endpoints,color.six,comparison)
         for(const face of [...m.glass,...m.monitor_stock]) line(face,color.blocked,outlined)
         panel(m.crossing,color.outer)
         for(const outline of m.outlines) line(outline.corners,color.outer,outlined)

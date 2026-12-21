@@ -154,7 +154,10 @@ async function furnish(actor, firstChart) {
     assert.equal(first.chart,firstChart)
     assert.match(first.note,/Filed transport.*sampled.*chord.*Traveling Eye.*Projectioning Light/)
     assert.equal(first.macaroni.sampled_glass_cuts.length,10)
+    assert.equal(first.macaroni.sampled_monitor_cuts.length,10)
     assert.ok(first.macaroni.target)
+    assert.equal(first.macaroni.monitor_stock_incidence.aimed_light.length,2)
+    assert.deepEqual(first.macaroni.four_endpoints[1],first.macaroni.w)
     assert.deepEqual(first.macaroni.candidate_return,first.macaroni.candidate.toReversed())
     const poses = []
     for (const view of ["plan","front","transverse"]) {
@@ -177,6 +180,7 @@ async function furnish(actor, firstChart) {
     assert.deepEqual(await state(),beforeAtlas)
     assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
     assert.equal(await $("detent").textContent(),"")
+    console.log("Macaroni exact Return",firstChart,reciprocalView.chart,firstChart,"·",build)
     const room = $("rooming-fashion")
     await open(room)
     const measures = room.locator("[data-rooming-measuring]")

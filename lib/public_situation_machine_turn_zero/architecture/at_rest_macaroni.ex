@@ -97,6 +97,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestMacaroni do
              sacral: point.(body["sacral"]),
              w: w,
              four_c: center(face),
+             four_here: path.(registered["here"]["corners"]),
+             four_endpoints: [
+               opposite_edge(face),
+               w,
+               opposite_edge(path.(registered["here"]["corners"]))
+             ],
              monitor: face,
              monitor_normal: normal(face),
              monitor_stock: stock_planes,
@@ -143,16 +149,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestMacaroni do
 
   defp elected_optics(nil), do: nil
 
-  defp elected_optics(cards) do
-    if get_in(cards, ["pocket_reference", "address"]) do
-      get_in(FurnishingSurface.ordinary_proposal(cards), ["opticalPurchase"])
-    end
-  end
+  defp elected_optics(cards),
+    do: FurnishingSurface.ordinary_proposal(cards)["opticalPurchase"]
 
   defp card_boundary(nil), do: nil
   defp card_boundary(cards), do: InauguralComingAboard.successor_boundary(cards)
 
   defp center([a, _, c, _]), do: scale(add(a, c), 0.5)
+
+  defp opposite_edge([_, _, c, d]), do: scale(add(c, d), 0.5)
 
   defp centerline([[x, low, z], [xx, high, zz]]) do
     cx = (x + xx) / 2
