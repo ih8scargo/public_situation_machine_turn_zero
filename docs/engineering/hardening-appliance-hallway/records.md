@@ -755,3 +755,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - Continuing CR-158 · EARLINE FROM HERE, Head A · [Every Plane and outward RAIL corner Sounding](earline-head-cr158-every-plane.md) · [Signed Body Model comparison, finite sweep and exception register](earline-head-cr158-every-plane.json)
 - Continuing CR-158 · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Every Plane and Cornering](earline-tail-cr158-planes/README.md) · [Approach/Return, signed Body Model register and exception measurements](earline-tail-cr158-planes/evidence.json) · exact d0111419/d325458d, B-first ordinary replay, 16 native tests.
+
+- Continuing CR-158 · EARLINE FROM HERE, Head A · [AKIMBO Outward Sounding and single synthetic Square receipt](earline-head-cr158-akimbo.md) · [Signed body, Holding, Pointings, exact Return and exceptions](earline-head-cr158-akimbo.json)
