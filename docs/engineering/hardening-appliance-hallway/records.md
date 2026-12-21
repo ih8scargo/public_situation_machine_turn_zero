@@ -939,3 +939,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-131 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr131-xxv.md) · Human reappointment, reciprocal fitment charge and inherited holds.
+
+- [Bill Green XXVI · CR-131 · First under-Seat binding](bill-xxii-janusite-atlas/seat-cr131-xxvi.md) · ordered Card 0 stock interference and the missing bearing or relief.
