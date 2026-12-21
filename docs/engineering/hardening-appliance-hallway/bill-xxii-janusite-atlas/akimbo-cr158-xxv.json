@@ -1,0 +1,2129 @@
+{
+  "akimbo": {
+    "A": [
+      [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    ],
+    "B": [
+      [
+        6.187101451878825,
+        1.8983202279143248,
+        -0.78
+      ],
+      [
+        6.0,
+        1.8449999999999998,
+        -0.7
+      ],
+      [
+        5.842418738324553,
+        1.95909709009775,
+        -0.78
+      ]
+    ],
+    "B_L_minus_R": [
+      0.34468271355427227,
+      -0.060776862183425706,
+      0.0
+    ],
+    "B_first_recovery": [
+      [
+        3.187101451878825,
+        1.18,
+        -3.121679772085675
+      ],
+      [
+        3.0,
+        1.0999999999999999,
+        -3.175
+      ],
+      [
+        2.842418738324553,
+        1.18,
+        -3.0609029099022496
+      ]
+    ],
+    "area": 0.02042708067737528,
+    "body_to_physical_handle": null,
+    "inverse_residuals": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_L_minus_R": [
+      0.34468271355427227,
+      0.0,
+      -0.06077686218342526
+    ],
+    "ordered": [
+      "L",
+      "S",
+      "R"
+    ]
+  },
+  "bar_candidates": [
+    {
+      "common": 0.0,
+      "corner_error": 0.0,
+      "cuts": {
+        "forward": {
+          "inside": true,
+          "parameter": 1.0000000000000007,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "signed": 0.3651492736100005,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        },
+        "reverse": {
+          "inside": true,
+          "parameter": -6.080926924208732E-16,
+          "point": [
+            3.0,
+            1.75,
+            -2.0874999999999995
+          ],
+          "signed": 0.3651492736100005,
+          "uv": [
+            0.5,
+            0.5000000000000002
+          ]
+        }
+      },
+      "differential": 0.0,
+      "margins": [
+        1.2,
+        1.2
+      ],
+      "residual": 0.0,
+      "station_arrival": null,
+      "stations": [
+        0,
+        0
+      ],
+      "width": null
+    },
+    {
+      "common": 0.5,
+      "corner_error": 0.627672765822759,
+      "cuts": null,
+      "differential": -0.5,
+      "margins": [
+        0.8000000000000003,
+        1.2
+      ],
+      "residual": 4.440892098500626E-16,
+      "station_arrival": null,
+      "stations": [
+        1,
+        0
+      ],
+      "width": null
+    },
+    {
+      "common": 0.5,
+      "corner_error": 0.6276727658227585,
+      "cuts": null,
+      "differential": 0.5,
+      "margins": [
+        1.2,
+        0.8000000000000003
+      ],
+      "residual": 4.440892098500626E-16,
+      "station_arrival": null,
+      "stations": [
+        0,
+        1
+      ],
+      "width": null
+    },
+    {
+      "common": 1.0,
+      "corner_error": 0.0,
+      "cuts": {
+        "forward": {
+          "inside": true,
+          "parameter": 0.5291031438508922,
+          "point": [
+            3.0,
+            1.693492377262107,
+            -2.5171933812360607
+          ],
+          "signed": 0.22849458337936257,
+          "uv": [
+            0.4,
+            0.3532505137828584
+          ]
+        },
+        "reverse": {
+          "inside": true,
+          "parameter": 0.4708968561491083,
+          "point": [
+            3.0,
+            1.6934923772621069,
+            -2.517193381236061
+          ],
+          "signed": 0.22849458337936257,
+          "uv": [
+            0.6000000000000001,
+            0.3532505137828583
+          ]
+        }
+      },
+      "differential": 0.0,
+      "margins": [
+        0.8000000000000003,
+        0.8000000000000003
+      ],
+      "residual": 4.440892098500626E-16,
+      "station_arrival": null,
+      "stations": [
+        1,
+        1
+      ],
+      "width": null
+    },
+    {
+      "common": 0.0,
+      "corner_error": 1.2514757203218465,
+      "cuts": null,
+      "differential": 1.0,
+      "margins": [
+        0.8,
+        0.8000000000000003
+      ],
+      "residual": 4.440892098500626E-16,
+      "station_arrival": null,
+      "stations": [
+        -1,
+        1
+      ],
+      "width": null
+    },
+    {
+      "common": 0.0,
+      "corner_error": 1.2514757203218465,
+      "cuts": null,
+      "differential": -1.0,
+      "margins": [
+        0.8000000000000003,
+        0.8
+      ],
+      "residual": 4.440892098500626E-16,
+      "station_arrival": null,
+      "stations": [
+        1,
+        -1
+      ],
+      "width": null
+    }
+  ],
+  "build": "60e0268dc2843fab088ed995dec1ce427c2c3825",
+  "commissioned_elections": {
+    "left": {
+      "bound_furnishing": null,
+      "prepared_read": true
+    },
+    "right": {
+      "bound_furnishing": null,
+      "prepared_read": true
+    },
+    "simultaneous_material_furnishing": null
+  },
+  "controls": {
+    "at_rest_acquisition": false,
+    "missing_lock_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "reciprocal_lock_refusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "reverse_upper_sweep_accepted": false,
+    "turn": 0,
+    "unbound_extent_refusal": "Return to the signed developed Holding FOR Furnishing."
+  },
+  "distinct_origins_gap": 2.143105223734943,
+  "plane_register": {
+    "A": {
+      "context_equal": true,
+      "same_build": true,
+      "signed_packet_equal": true
+    },
+    "B": {
+      "context_equal": true,
+      "same_build": true,
+      "signed_packet_equal": true
+    }
+  },
+  "pointings": {
+    "AR-08 seated near": {
+      "A": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3,
+          1.63,
+          -2.5
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          6.0,
+          2.5199999999999996,
+          -1.23
+        ]
+      ],
+      "B_first_return": [
+        [
+          3.0,
+          1.63,
+          -2.5
+        ],
+        [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      ],
+      "authorized_extension": null,
+      "common_holding": null,
+      "delta_A": [
+        0,
+        0.0,
+        0.5
+      ],
+      "delta_B": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "extent": 0.5,
+      "native_gauge_coefficients": [
+        0,
+        -0.5,
+        0.7071067811865476
+      ],
+      "native_gauge_reverse_coefficients": [
+        0,
+        0.5,
+        -0.7071067811865476
+      ],
+      "source": "AR-08"
+    },
+    "Cross-centered COB OUT": {
+      "A": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        [
+          6.0,
+          4.3735533905932735,
+          -2.3535533905932735
+        ]
+      ],
+      "B_first_return": [
+        [
+          3.0,
+          2.7535533905932734,
+          -0.646446609406726
+        ],
+        [
+          3.0,
+          2.4,
+          -1.0
+        ]
+      ],
+      "authorized_extension": null,
+      "common_holding": null,
+      "delta_A": [
+        0.0,
+        0.3535533905932735,
+        0.35355339059327406
+      ],
+      "delta_B": [
+        0.0,
+        0.35355339059327395,
+        -0.3535533905932735
+      ],
+      "extent": 0.5,
+      "native_gauge_coefficients": [
+        0.0,
+        -5.551115123125783E-16,
+        0.5000000000000004
+      ],
+      "native_gauge_reverse_coefficients": [
+        0.0,
+        5.551115123125783E-16,
+        -0.5000000000000004
+      ],
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+    }
+  },
+  "scope": "Read-only startup-free public synthetic fixture; no session or material election",
+  "signed_comparison_receivers": {
+    "rooming:pretend/01/pocketing/01": [
+      {
+        "A": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "B": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "address": [
+          0,
+          0
+        ]
+      },
+      {
+        "A": [
+          4.113443114535687,
+          1.5799999999999998,
+          -1.9920965171738567
+        ],
+        "B": [
+          7.113443114535687,
+          3.027903482826143,
+          -1.18
+        ],
+        "address": [
+          0.25,
+          -0.25
+        ]
+      }
+    ],
+    "rooming:pretend/01/pocketing/02": [
+      {
+        "A": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "B": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "address": [
+          0,
+          0
+        ]
+      },
+      {
+        "A": [
+          5.450868481866213,
+          1.5799999999999998,
+          -0.8978393984488803
+        ],
+        "B": [
+          8.450868481866213,
+          4.122160601551119,
+          -1.18
+        ],
+        "address": [
+          0.25,
+          -0.25
+        ]
+      }
+    ]
+  },
+  "table": {
+    "axis_A": [
+      1,
+      0.0,
+      0
+    ],
+    "axis_B": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "exact_pretend_return": true,
+    "pivot_A": [
+      3.7507660503249376,
+      1.025,
+      -0.017704853047303033
+    ],
+    "pivot_B": [
+      6.750766050324938,
+      5.002295146952696,
+      -0.625
+    ],
+    "rim_changes": true,
+    "source": {
+      "entry": "table",
+      "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "support": null,
+    "trial_degrees": 12
+  },
+  "tamping": {
+    "A": [
+      {
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "authored": null,
+        "axis": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "chart": "A",
+        "displacement": [
+          0,
+          0.0,
+          0.0
+        ],
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "independent_camera": {
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "available": false,
+          "blocker": null,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "image": null,
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "extent": 0.9999999999999998,
+          "from": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ]
+        },
+        "inverse_residual": 0.0,
+        "joint": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "material_section": null,
+        "native_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "native_center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "native_reference_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "position": "square",
+        "projectioning": {
+          "crossing": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "regarding": {
+          "crossing": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT"
+      },
+      {
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "authored": null,
+        "axis": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ],
+        "center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "chart": "A",
+        "displacement": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "independent_camera": {
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "available": false,
+          "blocker": null,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "image": null,
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "extent": 0.9999999999999998,
+          "from": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ]
+        },
+        "inverse_residual": 0.0,
+        "joint": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "material_section": null,
+        "native_boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ],
+        "native_center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "native_reference_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "position": "tamp",
+        "projectioning": {
+          "crossing": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "regarding": {
+          "crossing": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT"
+      }
+    ],
+    "B": [
+      {
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "authored": null,
+        "axis": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "boundary": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        ],
+        "center": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "chart": "B",
+        "displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "held_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "independent_camera": {
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "available": false,
+          "blocker": null,
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "image": null,
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "extent": 0.9999999999999998,
+          "from": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "toward": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ]
+        },
+        "inverse_residual": 0.0,
+        "joint": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "material_section": null,
+        "native_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "native_center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "native_reference_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "position": "square",
+        "projectioning": {
+          "crossing": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "regarding": {
+          "crossing": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT"
+      },
+      {
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "authored": null,
+        "axis": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "boundary": [
+          [
+            4.0,
+            2.0741377518489585,
+            -0.836955897656849
+          ],
+          [
+            8.0,
+            2.0741377518489585,
+            -0.836955897656849
+          ],
+          [
+            8.0,
+            5.507586744453124,
+            -2.8891323070294535
+          ],
+          [
+            4.0,
+            5.507586744453124,
+            -2.8891323070294535
+          ]
+        ],
+        "center": [
+          6.0,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "chart": "B",
+        "displacement": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "held_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "independent_camera": {
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "available": false,
+          "blocker": null,
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "image": null,
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "extent": 0.9999999999999998,
+          "from": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "toward": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ]
+        },
+        "inverse_residual": 2.220446049250313E-16,
+        "joint": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "material_section": null,
+        "native_boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ],
+        "native_center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "native_reference_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "position": "tamp",
+        "projectioning": {
+          "crossing": {
+            "inside": false,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "signed": 0.6968493900160698,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection"
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "regarding": {
+          "crossing": {
+            "inside": true,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "inside": true,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "signed": 0.5130441023431512,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          },
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+        },
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT"
+      }
+    ],
+    "pull_at_start_refusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval.",
+    "push_twice_refusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval."
+  },
+  "where": {
+    "equal": {
+      "charts": {
+        "A": {
+          "candidate": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "ordinary": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "reliable": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "return": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ]
+        },
+        "B": {
+          "candidate": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "ordinary": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "reliable": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "return": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        }
+      },
+      "comparison": {
+        "gaps": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "maximum": 0.0,
+        "ordered_equal": true
+      },
+      "elected": null,
+      "ordered_stations": [
+        0,
+        1
+      ],
+      "ordinary": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ],
+      "phase": "PRETEND",
+      "refusal": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+      "result": null,
+      "source": {
+        "pocket": "prepared comparison",
+        "preceding": 0,
+        "road": null
+      }
+    },
+    "reordered": {
+      "charts": {
+        "A": {
+          "candidate": [
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ]
+          ],
+          "ordinary": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "reliable": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "return": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ]
+        },
+        "B": {
+          "candidate": [
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ]
+          ],
+          "ordinary": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "reliable": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "return": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        }
+      },
+      "comparison": {
+        "gaps": [
+          4.0,
+          3.999999999999999,
+          4.0,
+          3.999999999999999
+        ],
+        "maximum": 4.0,
+        "ordered_equal": false
+      },
+      "elected": null,
+      "ordered_stations": [
+        0,
+        1
+      ],
+      "ordinary": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ],
+      "phase": "PRETEND",
+      "refusal": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+      "result": null,
+      "source": {
+        "pocket": "prepared comparison",
+        "preceding": 0,
+        "road": null
+      }
+    },
+    "shifted": {
+      "charts": {
+        "A": {
+          "candidate": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              3.2891323070294534,
+              0.4875867444531241
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "ordinary": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "reliable": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ],
+          "return": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ]
+        },
+        "B": {
+          "candidate": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              5.507586744453124,
+              -2.8891323070294535
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "ordinary": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "reliable": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ],
+          "return": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        }
+      },
+      "comparison": {
+        "gaps": [
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0
+        ],
+        "maximum": 0.9999999999999998,
+        "ordered_equal": false
+      },
+      "elected": null,
+      "ordered_stations": [
+        0,
+        1
+      ],
+      "ordinary": [
+        [
+          1,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ],
+      "phase": "PRETEND",
+      "refusal": "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return.",
+      "result": null,
+      "source": {
+        "pocket": "prepared comparison",
+        "preceding": 0,
+        "road": null
+      }
+    }
+  }
+}

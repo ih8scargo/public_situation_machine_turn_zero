@@ -1419,3 +1419,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · continuing CR-158 AKIMBO
 
 - [AKIMBO Receiving Return](bill-xxii-janusite-atlas/akimbo-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-akimbo/entry.json). B-first Hip–Sacral THREE, Holding, Pointing and exact WHERE closure.
+
+- [AKIMBO independent Closure and exceptions](bill-xxii-janusite-atlas/akimbo-cr158-xxv.md) · [Signed witness](bill-xxii-janusite-atlas/akimbo-cr158-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-akimbo/return.json). Exact Every Plane re-anchor, B-first ordered hips, separate Pointings, one-sided rigid-section refusals and same-WHERE controls. Physical Handle and sourced one-of-two furnishing remain held.
