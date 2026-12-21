@@ -1335,3 +1335,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-153 finite SEAM reciprocal Regarding Plates
 
 [Signed Closing Return and nine Plates](bill-xxii-janusite-atlas/finite-seam-cr153-xxv.md) · [Ordered evidence](bill-xxii-janusite-atlas/cr153-xxv-plates/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr153-reciprocal-plates/return.json). The full one-extent Folder preview overhangs .060660, and the finite Glass/Monitor depth is .015. Both cube conventions and the native stock remain distinct. Folder binding, actual Ring throat and mounted Closure remain held.
+
+## Bill Green XXVI · CR-154 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr154-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr154-receiving/return.json). ZEROETH bearing change received at continuing Bill locality. Warranted Gobbs executable d2e4bf43, seal d2648068. Actual Bar, SEAM and consequential TURN remain held.
