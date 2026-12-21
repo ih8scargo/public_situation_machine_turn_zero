@@ -242,7 +242,7 @@
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Committed preflight passed with 138 dependencies.",
+      "account": "Committed preflight passed with 137 dependencies.",
       "evidence": {
         "commit": "e7071eabd78f412edbef5e90da8e8002933abab6",
         "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr143-audit/entry.json"
