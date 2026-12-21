@@ -1039,3 +1039,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-137 Seated ZERO, Longhouse circuit and two budgets
 
 [Signed Return](bill-xxii-janusite-atlas/zero-circuit-cr137-xxvi.md) · [Scaled plan and elevation](bill-xxii-janusite-atlas/zero-circuit-cr137-xxvi.svg) · [Finite crossing register](bill-xxii-janusite-atlas/zero-seam-crossings-cr137-xxvi.csv)
+
+## Bill Green XXV · CR-137 Seated Reference and Reciprocal SEAM
+
+[Signed Return](bill-xxii-janusite-atlas/seated-reference-cr137-xxv.md) · Seat-rooted B, finite gate and SEAM inventory, guarded RE-STEP and separate Stringing and Chaining accounts.
