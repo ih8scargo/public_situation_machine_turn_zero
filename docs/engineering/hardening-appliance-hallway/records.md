@@ -1327,3 +1327,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-153 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr153-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr153-receiving/return.json). ZEROETH bearing change received at continuing Bill locality. Newest warranted Gobbs executable 9b7170b6, seal 793100bc. Actual finite passage, mounting and TURN remain held.
+
+## Bill Green XXVI · CR-153 finite SEAM signed source Return
+
+[Signed Return and sixteen Regarding Plates](bill-xxii-janusite-atlas/finite-seam-cr153-xxvi.md) · [Exact signed operands](bill-xxii-janusite-atlas/finite-seam-cr153/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr153-source-audit/return.json). Exact 9b7170b6 native read. Full edge .04 leaves .005 to registered Glass, while half extent .04 overlaps .009. Source-backed .80 PRETEND Square with signed .052 Groundward offset. Actual Ring opening, mounted SEAM and consequential TURN remain held.

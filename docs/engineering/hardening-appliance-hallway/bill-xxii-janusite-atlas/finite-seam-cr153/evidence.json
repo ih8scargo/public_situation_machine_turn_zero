@@ -1,0 +1,1209 @@
+{
+  "native_optical_stock_planes": {
+    "eye": {
+      "cb:glass": [
+        {
+          "parameter": 0.4368888888888889,
+          "point_A": [
+            3.655333333333333,
+            3.757648888888889,
+            -1.034
+          ],
+          "point_B": [
+            6.655333333333333,
+            3.9859999999999998,
+            -3.357648888888889
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.707648888888889,
+          "return_parameter": 0.5631111111111111
+        },
+        {
+          "parameter": 0.4388888888888889,
+          "point_A": [
+            3.658333333333333,
+            3.7673888888888887,
+            -1.025
+          ],
+          "point_B": [
+            6.658333333333333,
+            3.9949999999999997,
+            -3.3673888888888888
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.7173888888888889,
+          "return_parameter": 0.5611111111111111
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": 0.44222222222222224,
+          "point_A": [
+            3.663333333333333,
+            3.783622222222222,
+            -1.01
+          ],
+          "point_B": [
+            6.663333333333333,
+            4.01,
+            -3.3836222222222223
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.4836222222222224,
+          "return_parameter": 0.5577777777777777
+        },
+        {
+          "parameter": 0.4466666666666666,
+          "point_A": [
+            3.67,
+            3.8052666666666664,
+            -0.9900000000000002
+          ],
+          "point_B": [
+            6.67,
+            4.029999999999999,
+            -3.4052666666666664
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.5052666666666665,
+          "return_parameter": 0.5533333333333335
+        }
+      ]
+    },
+    "light": {
+      "cb:glass": [
+        {
+          "parameter": -0.013600000000000011,
+          "point_A": [
+            2.9796,
+            3.5909679999999997,
+            -1.034
+          ],
+          "point_B": [
+            5.9796,
+            3.9859999999999998,
+            -3.190968
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.5409679999999999,
+          "return_parameter": 1.0136
+        },
+        {
+          "parameter": -0.009999999999999964,
+          "point_A": [
+            2.985,
+            3.6013,
+            -1.025
+          ],
+          "point_B": [
+            5.984999999999999,
+            3.9949999999999997,
+            -3.2013000000000003
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.5513000000000003,
+          "return_parameter": 1.01
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": -0.0040000000000000036,
+          "point_A": [
+            2.9939999999999998,
+            3.6185199999999997,
+            -1.01
+          ],
+          "point_B": [
+            5.994,
+            4.01,
+            -3.21852
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.3185199999999999,
+          "return_parameter": 1.004
+        },
+        {
+          "parameter": 0.0040000000000000036,
+          "point_A": [
+            3.0060000000000002,
+            3.64148,
+            -0.99
+          ],
+          "point_B": [
+            6.006,
+            4.029999999999999,
+            -3.24148
+          ],
+          "inside_face": false,
+          "signed_edge_margin": -0.34148000000000023,
+          "return_parameter": 0.996
+        }
+      ]
+    }
+  },
+  "detached_center_probe": {
+    "cb:glass": [
+      {
+        "parameter": 0.35652173913043417,
+        "point_A": [
+          3.0,
+          2.4,
+          -1.034
+        ],
+        "point_B": [
+          6.0,
+          3.9859999999999998,
+          -2.0
+        ],
+        "inside_face": true,
+        "signed_edge_margin": 0.6499999999999999,
+        "return_parameter": 0.6434782608695658
+      },
+      {
+        "parameter": 0.4347826086956526,
+        "point_A": [
+          3.0,
+          2.4,
+          -1.025
+        ],
+        "point_B": [
+          6.0,
+          3.9949999999999997,
+          -2.0
+        ],
+        "inside_face": true,
+        "signed_edge_margin": 0.6499999999999999,
+        "return_parameter": 0.5652173913043474
+      }
+    ],
+    "cb:monitor": [
+      {
+        "parameter": 0.5652173913043474,
+        "point_A": [
+          3.0,
+          2.4,
+          -1.01
+        ],
+        "point_B": [
+          6.0,
+          4.01,
+          -2.0
+        ],
+        "inside_face": true,
+        "signed_edge_margin": 0.8999999999999999,
+        "return_parameter": 0.43478260869565255
+      },
+      {
+        "parameter": 0.7391304347826084,
+        "point_A": [
+          3.0,
+          2.4,
+          -0.99
+        ],
+        "point_B": [
+          6.0,
+          4.029999999999999,
+          -2.0
+        ],
+        "inside_face": true,
+        "signed_edge_margin": 0.8999999999999999,
+        "return_parameter": 0.2608695652173916
+      }
+    ]
+  },
+  "native_YT_distinct_ring": {
+    "center_A": [
+      3,
+      3.6,
+      -3
+    ],
+    "offset_from_Monitor_A": [
+      0.0,
+      1.2000000000000002,
+      -2.0
+    ],
+    "centerline_radius": 1.3,
+    "outer_radius": 0.055,
+    "inner_radius": 0.035
+  },
+  "build": "9b7170b6cc41c8ed5ad9fc806d3352399142d725",
+  "seal": "793100bcba26f962598dd8b1a8278322201918d9",
+  "center_A": [
+    3.0,
+    2.4,
+    -1.0
+  ],
+  "center_B": [
+    6.0,
+    4.02,
+    -2.0
+  ],
+  "stock_bounds_A": {
+    "cb:glass": [
+      [
+        2.2,
+        3.8
+      ],
+      [
+        1.75,
+        3.05
+      ],
+      [
+        -1.034,
+        -1.025
+      ]
+    ],
+    "cb:monitor": [
+      [
+        1.8,
+        4.2
+      ],
+      [
+        1.5,
+        3.3
+      ],
+      [
+        -1.01,
+        -0.99
+      ]
+    ],
+    "cb:pivot-three": [
+      [
+        5.68,
+        6.32
+      ],
+      [
+        2.94,
+        3.06
+      ],
+      [
+        -2.32,
+        -1.68
+      ]
+    ],
+    "cb:table": [
+      [
+        4.5,
+        7.5
+      ],
+      [
+        2.98,
+        3.02
+      ],
+      [
+        -3.5,
+        -0.5
+      ]
+    ],
+    "cb:yt-pipe": [
+      [
+        1.645,
+        4.3549999999999995
+      ],
+      [
+        3.545,
+        3.6550000000000002
+      ],
+      [
+        -4.3549999999999995,
+        -1.645
+      ]
+    ]
+  },
+  "rp_point_A": [
+    3,
+    0.46199999999999986,
+    -3.051999999999999
+  ],
+  "pp_point_A": [
+    6,
+    1.5,
+    -2
+  ],
+  "computer_bounds_A": [
+    [
+      [
+        2.6,
+        3.4
+      ],
+      [
+        0.12,
+        0.85
+      ],
+      [
+        -3.4,
+        -2.6
+      ]
+    ],
+    [
+      [
+        4.5,
+        7.5
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        -3.5,
+        -0.5
+      ]
+    ]
+  ],
+  "rp_to_pp_A": [
+    3,
+    1.0380000000000003,
+    1.0519999999999992
+  ],
+  "rp_to_pp_B": [
+    3,
+    1.0519999999999992,
+    -1.0380000000000003
+  ],
+  "folder_square": {
+    "status": "PRETEND comparison, dimensional and binding election pending",
+    "center_A": [
+      3,
+      0,
+      -3.051999999999999
+    ],
+    "center_B": [
+      6,
+      1.9680000000000004,
+      0.4
+    ],
+    "offset_A": [
+      0,
+      0,
+      -0.05199999999999916
+    ],
+    "offset_B": [
+      0,
+      -0.05199999999999916,
+      0
+    ],
+    "reverse_offset_A": [
+      0,
+      0,
+      0.05199999999999916
+    ],
+    "reverse_offset_B": [
+      0,
+      0.05199999999999916,
+      0
+    ],
+    "basis_A": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "basis_B": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "edge": 0.7999999999999998,
+    "corners_A": [
+      [
+        2.6,
+        0,
+        -2.6519999999999992
+      ],
+      [
+        3.4,
+        0,
+        -2.6519999999999992
+      ],
+      [
+        3.4,
+        0,
+        -3.451999999999999
+      ],
+      [
+        2.6,
+        0,
+        -3.451999999999999
+      ]
+    ],
+    "corners_B": [
+      [
+        5.6,
+        2.3680000000000003,
+        0.4
+      ],
+      [
+        6.4,
+        2.3680000000000003,
+        0.4
+      ],
+      [
+        6.4,
+        1.5680000000000005,
+        0.4
+      ],
+      [
+        5.6,
+        1.5680000000000005,
+        0.4
+      ]
+    ],
+    "residual": 4.440892098500626e-16,
+    "nearest_ground_edge": 1.548000000000001,
+    "folder_binding": null,
+    "physical_pin": null
+  },
+  "pocket_comparator_size": [
+    0.2999999999999997,
+    0.20000000000000018
+  ],
+  "cubes": [
+    {
+      "edge": 0.04,
+      "half": 0.02,
+      "area": 0.0016,
+      "volume": 6.400000000000001e-05,
+      "vertices_A": [
+        [
+          2.98,
+          2.38,
+          -1.02
+        ],
+        [
+          3.02,
+          2.38,
+          -1.02
+        ],
+        [
+          3.02,
+          2.42,
+          -1.02
+        ],
+        [
+          2.98,
+          2.42,
+          -1.02
+        ],
+        [
+          2.98,
+          2.38,
+          -0.98
+        ],
+        [
+          3.02,
+          2.38,
+          -0.98
+        ],
+        [
+          3.02,
+          2.42,
+          -0.98
+        ],
+        [
+          2.98,
+          2.42,
+          -0.98
+        ]
+      ],
+      "vertices_B": [
+        [
+          5.98,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -1.98
+        ],
+        [
+          6.02,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          5.98,
+          3.9999999999999996,
+          -2.02
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -1.98
+        ],
+        [
+          6.02,
+          4.039999999999999,
+          -2.02
+        ],
+        [
+          5.98,
+          4.039999999999999,
+          -2.02
+        ]
+      ],
+      "offset_vertices": [
+        [
+          -0.02,
+          -0.02,
+          -0.02
+        ],
+        [
+          0.02,
+          -0.02,
+          -0.02
+        ],
+        [
+          0.02,
+          0.02,
+          -0.02
+        ],
+        [
+          -0.02,
+          0.02,
+          -0.02
+        ],
+        [
+          -0.02,
+          -0.02,
+          0.02
+        ],
+        [
+          0.02,
+          -0.02,
+          0.02
+        ],
+        [
+          0.02,
+          0.02,
+          0.02
+        ],
+        [
+          -0.02,
+          0.02,
+          0.02
+        ]
+      ],
+      "faces": [
+        {
+          "name": "entry −Z",
+          "indices": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "normal_A": [
+            0,
+            0,
+            -1
+          ],
+          "normal_B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "exit +Z",
+          "indices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "normal_A": [
+            0,
+            0,
+            1
+          ],
+          "normal_B": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "lateral −X",
+          "indices": [
+            0,
+            4,
+            7,
+            3
+          ],
+          "normal_A": [
+            -1,
+            0,
+            0
+          ],
+          "normal_B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "lateral +X",
+          "indices": [
+            1,
+            2,
+            6,
+            5
+          ],
+          "normal_A": [
+            1,
+            0,
+            0
+          ],
+          "normal_B": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "lateral −Y",
+          "indices": [
+            0,
+            1,
+            5,
+            4
+          ],
+          "normal_A": [
+            0,
+            -1,
+            0
+          ],
+          "normal_B": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "lateral +Y",
+          "indices": [
+            3,
+            7,
+            6,
+            2
+          ],
+          "normal_A": [
+            0,
+            1,
+            0
+          ],
+          "normal_B": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "edge_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "positive_bearing_incidence": [
+        -1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "z_interval_A": [
+        -1.02,
+        -0.98
+      ],
+      "glass_gap_and_overlap": [
+        0.004999999999999893,
+        0
+      ],
+      "monitor_gap_and_overlap": [
+        0,
+        0.020000000000000018
+      ]
+    },
+    {
+      "edge": 0.08,
+      "half": 0.04,
+      "area": 0.0064,
+      "volume": 0.0005120000000000001,
+      "vertices_A": [
+        [
+          2.96,
+          2.36,
+          -1.04
+        ],
+        [
+          3.04,
+          2.36,
+          -1.04
+        ],
+        [
+          3.04,
+          2.44,
+          -1.04
+        ],
+        [
+          2.96,
+          2.44,
+          -1.04
+        ],
+        [
+          2.96,
+          2.36,
+          -0.96
+        ],
+        [
+          3.04,
+          2.36,
+          -0.96
+        ],
+        [
+          3.04,
+          2.44,
+          -0.96
+        ],
+        [
+          2.96,
+          2.44,
+          -0.96
+        ]
+      ],
+      "vertices_B": [
+        [
+          5.96,
+          3.9799999999999995,
+          -1.96
+        ],
+        [
+          6.04,
+          3.9799999999999995,
+          -1.96
+        ],
+        [
+          6.04,
+          3.9799999999999995,
+          -2.04
+        ],
+        [
+          5.96,
+          3.9799999999999995,
+          -2.04
+        ],
+        [
+          5.96,
+          4.06,
+          -1.96
+        ],
+        [
+          6.04,
+          4.06,
+          -1.96
+        ],
+        [
+          6.04,
+          4.06,
+          -2.04
+        ],
+        [
+          5.96,
+          4.06,
+          -2.04
+        ]
+      ],
+      "offset_vertices": [
+        [
+          -0.04,
+          -0.04,
+          -0.04
+        ],
+        [
+          0.04,
+          -0.04,
+          -0.04
+        ],
+        [
+          0.04,
+          0.04,
+          -0.04
+        ],
+        [
+          -0.04,
+          0.04,
+          -0.04
+        ],
+        [
+          -0.04,
+          -0.04,
+          0.04
+        ],
+        [
+          0.04,
+          -0.04,
+          0.04
+        ],
+        [
+          0.04,
+          0.04,
+          0.04
+        ],
+        [
+          -0.04,
+          0.04,
+          0.04
+        ]
+      ],
+      "faces": [
+        {
+          "name": "entry −Z",
+          "indices": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "normal_A": [
+            0,
+            0,
+            -1
+          ],
+          "normal_B": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "exit +Z",
+          "indices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "normal_A": [
+            0,
+            0,
+            1
+          ],
+          "normal_B": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "lateral −X",
+          "indices": [
+            0,
+            4,
+            7,
+            3
+          ],
+          "normal_A": [
+            -1,
+            0,
+            0
+          ],
+          "normal_B": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "lateral +X",
+          "indices": [
+            1,
+            2,
+            6,
+            5
+          ],
+          "normal_A": [
+            1,
+            0,
+            0
+          ],
+          "normal_B": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "lateral −Y",
+          "indices": [
+            0,
+            1,
+            5,
+            4
+          ],
+          "normal_A": [
+            0,
+            -1,
+            0
+          ],
+          "normal_B": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "lateral +Y",
+          "indices": [
+            3,
+            7,
+            6,
+            2
+          ],
+          "normal_A": [
+            0,
+            1,
+            0
+          ],
+          "normal_B": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "edge_indices": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "positive_bearing_incidence": [
+        -1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "z_interval_A": [
+        -1.04,
+        -0.96
+      ],
+      "glass_gap_and_overlap": [
+        0,
+        0.009000000000000119
+      ],
+      "monitor_gap_and_overlap": [
+        0,
+        0.020000000000000018
+      ]
+    }
+  ],
+  "cab_historical_interval_A": [
+    -1.075,
+    -1.035
+  ],
+  "cab_to_glass_gap": 0.0009999999999998899,
+  "same_axis_004_section_in_004_opening_margin": 0,
+  "actual_ring_section": null,
+  "actual_ribbon_passage": null,
+  "actual_finite_line": null,
+  "same_occurrence_binding": null,
+  "native_reverse_residual_upper_bound": 9.485749680535094e-16,
+  "historical_U13_X_minimum_gaps": [
+    10,
+    10,
+    10,
+    7
+  ],
+  "cushion_support_margins": [
+    0.11320131292716785,
+    -0.02319473953894334,
+    -0.027539882582141254
+  ],
+  "source_ids": {
+    "filing": "priv/grounding/eighteenth/configurationings.json",
+    "world": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "ground": "AtRestOutreading.face_references/2#/grounded-HERE",
+    "stock": "Workshop.CoBuilding.model/1",
+    "receiving": "GroundwardUpstanding.plate/1#/receiving",
+    "Motor": "AtRestConjoint.read/6#/motor_course/interfaces"
+  },
+  "native_motor_interfaces": [
+    {
+      "from": "Appointed tip and EX-TENT",
+      "toward": "U13 CENTER and four faces",
+      "source": "ProjectioningLawU13.read/2 · AtRestOutreading.face_references/2",
+      "relation": "Signed geometry",
+      "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Upper ZERO Ray",
+      "toward": "Lower ZERO Voicing Boxing",
+      "source": "ConjointZero.regard/6 · Human two-ZERO addendum",
+      "relation": "Differentiated reference",
+      "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Sacral PITTONING and two hips",
+      "toward": "Seat, Pan and Cushion",
+      "source": "ConjointZero.cushion_probe/2 · WorkshopNeedleCollar.read/3",
+      "relation": "Physical support",
+      "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Voice, Needle and Valve",
+      "toward": "Collar, Cloth and ordered XT/YT",
+      "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT · WorkshopNeedleCollar.read/3",
+      "relation": "Signed transmission",
+      "required": "Loaded Needle support, two physical XT attachments, Valve–Collar coupling and measured Cloth travel.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Sacral support",
+      "toward": "Groundward Standing",
+      "source": "AtRestBodilySection.read/0 · source-world.json#/fixed/zero_one/0 · ConjointZero.regard/6",
+      "relation": "Physical support",
+      "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Groundward Standing",
+      "toward": "Groundward Folder and File",
+      "source": "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+      "relation": "Provenance",
+      "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+      "fitted_joint": null
+    },
+    {
+      "from": "Entering Card Motor Standing",
+      "toward": "Next FROM upon qualified RE-STEP",
+      "source": "CardMotor.command/4 · ConjointTurnRegard.read/4",
+      "relation": "Lawful succession",
+      "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+      "fitted_joint": null
+    }
+  ]
+}

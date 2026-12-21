@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="849.6pt" height="439.2pt" viewBox="0 0 849.6 439.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>CR-153 source or PRETEND comparison. See plate legend and evidence.json.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 439.2
+L 849.6 439.2
+L 849.6 0
+L 0 0
+z
+" style="fill: #f9fbfc"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 76.464 201.87
+L 259.128 201.87
+L 259.128 179.07
+L 76.464 179.07
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172e48" x="167.796" y="193.229375" transform="rotate(-0 167.796 193.229375)">Card order</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 259.128 201.87
+L 441.792 201.87
+L 441.792 179.07
+L 259.128 179.07
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172e48" x="350.46" y="193.229375" transform="rotate(-0 350.46 193.229375)">Entering A</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 441.792 201.87
+L 624.456 201.87
+L 624.456 179.07
+L 441.792 179.07
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172e48" x="533.124" y="193.229375" transform="rotate(-0 533.124 193.229375)">Signed B</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 624.456 201.87
+L 807.12 201.87
+L 807.12 179.07
+L 624.456 179.07
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172e48" x="715.788" y="193.229375" transform="rotate(-0 715.788 193.229375)">Recovered A</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 76.464 224.67
+L 259.128 224.67
+L 259.128 201.87
+L 76.464 201.87
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="240.8616" y="216.029375" transform="rotate(-0 240.8616 216.029375)">C1</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 259.128 224.67
+L 441.792 224.67
+L 441.792 201.87
+L 259.128 201.87
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="423.5256" y="216.029375" transform="rotate(-0 423.5256 216.029375)">(2.6, 0, -2.652)</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 441.792 224.67
+L 624.456 224.67
+L 624.456 201.87
+L 441.792 201.87
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="606.1896" y="216.029375" transform="rotate(-0 606.1896 216.029375)">(5.6, 2.368, 0.4)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 624.456 224.67
+L 807.12 224.67
+L 807.12 201.87
+L 624.456 201.87
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="788.8536" y="216.029375" transform="rotate(-0 788.8536 216.029375)">(2.6, 0, -2.652)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 76.464 247.47
+L 259.128 247.47
+L 259.128 224.67
+L 76.464 224.67
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="240.8616" y="238.829375" transform="rotate(-0 240.8616 238.829375)">C2</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 259.128 247.47
+L 441.792 247.47
+L 441.792 224.67
+L 259.128 224.67
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="423.5256" y="238.829375" transform="rotate(-0 423.5256 238.829375)">(3.4, 0, -2.652)</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 441.792 247.47
+L 624.456 247.47
+L 624.456 224.67
+L 441.792 224.67
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="606.1896" y="238.829375" transform="rotate(-0 606.1896 238.829375)">(6.4, 2.368, 0.4)</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 624.456 247.47
+L 807.12 247.47
+L 807.12 224.67
+L 624.456 224.67
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="788.8536" y="238.829375" transform="rotate(-0 788.8536 238.829375)">(3.4, 0, -2.652)</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 76.464 270.27
+L 259.128 270.27
+L 259.128 247.47
+L 76.464 247.47
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="240.8616" y="261.629375" transform="rotate(-0 240.8616 261.629375)">C3</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 259.128 270.27
+L 441.792 270.27
+L 441.792 247.47
+L 259.128 247.47
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="423.5256" y="261.629375" transform="rotate(-0 423.5256 261.629375)">(3.4, 0, -3.452)</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 441.792 270.27
+L 624.456 270.27
+L 624.456 247.47
+L 441.792 247.47
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="606.1896" y="261.629375" transform="rotate(-0 606.1896 261.629375)">(6.4, 1.568, 0.4)</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 624.456 270.27
+L 807.12 270.27
+L 807.12 247.47
+L 624.456 247.47
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="788.8536" y="261.629375" transform="rotate(-0 788.8536 261.629375)">(3.4, 0, -3.452)</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 76.464 293.07
+L 259.128 293.07
+L 259.128 270.27
+L 76.464 270.27
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="240.8616" y="284.429375" transform="rotate(-0 240.8616 284.429375)">C4</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 259.128 293.07
+L 441.792 293.07
+L 441.792 270.27
+L 259.128 270.27
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="423.5256" y="284.429375" transform="rotate(-0 423.5256 284.429375)">(2.6, 0, -3.452)</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 441.792 293.07
+L 624.456 293.07
+L 624.456 270.27
+L 441.792 270.27
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="606.1896" y="284.429375" transform="rotate(-0 606.1896 284.429375)">(5.6, 1.568, 0.4)</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 624.456 293.07
+L 807.12 293.07
+L 807.12 270.27
+L 624.456 270.27
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172e48" x="788.8536" y="284.429375" transform="rotate(-0 788.8536 284.429375)">(2.6, 0, -3.452)</text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172e48" x="441.792" y="114.78" transform="rotate(-0 441.792 114.78)">Maximum residual 4.44e-16 EX-TENT   ·   reverse ΔA (0, 0, 0.052)</text>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #157989" x="46.728" y="24.156" transform="rotate(-0 46.728 24.156)">CR-153  /  12    REGARDING PLATE</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172e48" x="46.728" y="51.8256" transform="rotate(-0 46.728 51.8256)">Reciprocal Return to the originating Square</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172e48" transform="translate(46.728 78.838188)">A source-level reciprocal control. B transports the ordered Grounding candidate and returns the same original A coordinates</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #172e48" transform="translate(46.728 90.036)">and orientation.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172e48" x="46.728" y="393.9624" transform="rotate(-0 46.728 393.9624)">Chart B → A   ·   EX-TENTS   ·   exact executable 9b7170b6cc41c8ed5ad9fc806d3352399142d725</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #405970" x="46.728" y="414.1656" transform="rotate(-0 46.728 414.1656)">Filed proper chart · grounded-HERE basis · proposed Folder-square corners</text>
+  </g>
+ </g>
+</svg>
