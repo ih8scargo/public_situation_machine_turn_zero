@@ -909,3 +909,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-131 Interim Engineering Return · first Seat binding](gobbs-groundward-standing/operative-fitmenting-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-132 Receiving Return](gobbs-groundward-standing/ia03-fitmenting-xxxvi.md#receiving-return)
 - Gobbs · [CR-132 Interim Engineering Return · IA-03 and finite Pan refusal](gobbs-groundward-standing/ia03-fitmenting-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-133 Receiving Return](gobbs-groundward-standing/conditional-landing-xxxvi.md#receiving-return)
