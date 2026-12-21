@@ -1405,3 +1405,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · continuing CR-158 Hourglass Collar and .04 CUBICAL Return
 
 [Signed addendum Return](bill-xxii-janusite-atlas/hourglass-addendum-cr158-xxvi.md) · [Exact native evidence](bill-xxii-janusite-atlas/cr158-hourglass/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-hourglass-addendum/return.json). Verified 6ade4796/daff7f3f. Prepared .04 W−→W+ reads both opposite faces. Filed Collar axis instead crosses V−→V+ and misses W faces by .007508394; archived Valve exit stays parallel and misses the section by 1.430028139 EX-TENTS. Native Groundward descriptor classes and Segmentationing addresses retain their provenance. Actual Hourglass waist, profiles and same-occurrence fitted receiver stand held.
+
+## Bill Green XXV · continuing CR-158 Every Plane
+
+- [Every Plane Receiving Return](bill-xxii-janusite-atlas/every-plane-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-every-plane/entry.json). Signed Body Model plane inventory and independent B-first corner closure.
