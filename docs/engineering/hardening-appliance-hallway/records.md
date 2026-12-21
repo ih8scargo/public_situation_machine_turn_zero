@@ -1079,3 +1079,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-140 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr140-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-receiving/return.json). ONE Flag OVER ACROSS. Pulling through ZERO, ONE toward SEVENTH and Purchasing Tipping FROM FIVE received. AT REST YELLOW.
+
+## Bill Green XXV · CR-140 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr140-xxv.md) · B-first pulling, finite Collar and FIVE, ONE to SEVENTH and exact Return.
