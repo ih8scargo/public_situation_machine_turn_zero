@@ -331,8 +331,30 @@ export class AtRestRoomingFashion {
     }
     const setoff = reading.projectioning_setoff
     rows.push(["Table Projectioning reference", `Faces ${point(setoff.table_interval)} · thickness ${extent(setoff.table_thickness)} · ` +
+      `structural rise ${extent(setoff.structural_rise)} · finished rise ${extent(setoff.finished_rise)} · difference ${extent(setoff.rise_difference)} · ` +
       `shortfalls ${point(setoff.shortfalls)} · midpoint ${extent(setoff.midpoint)} · offsets ${point(setoff.offsets)} · ` +
       `intermediate level ${extent(setoff.intermediate_level)}. Mounted centerline held.`])
+    const purchases = reading.paired_projectioning
+    if (purchases) {
+      const signed = purchases.charts[chart]
+      const purchase = (label, course) => [label, course ?
+        `${describe(course)} · ${course.source} · native heights ${point(course.native_height)} · ` +
+        `Table height gap ${extent(course.table_height_gap)} · Valve height gap ${extent(course.valve_height_gap)}.` :
+        "Exact terminal segment held."]
+      rows.push(
+        purchase(".01 HERE · authored Road", signed.here),
+        purchase(".01 OVER ACROSS · filed Glass", signed.over_across),
+        ["Resolutioning THROUGH .04", `Scalar divisions ${point(purchases.scalar_partition)} · ` +
+          `purchase terminal separation ${extent(purchases.terminal_separation)} · total Table-normal extent ${extent(purchases.total_table_normal_extent)} · ` +
+          `mounted accommodation held.`],
+        ["Valve closure on the filed rail", `${purchases.valve_rail_source.join(" → ")} · ${pair(signed.valve_rail)} · ` +
+          `forward ${point(signed.valve_cuts.map(cut => cut.forward))} · ` +
+          `Return ${point(signed.valve_cuts.toReversed().map(cut => cut.returning))} · ` +
+          `occupied Pan interval ${point(purchases.pan_rail_interval)}.`])
+      if (signed.upstanding_to_collar) {
+        rows.push(["UPSTANDING sample to elected Collar", `${describe(signed.upstanding_to_collar)} · Occupied Valve exit and Collar entry held.`])
+      }
+    }
     rows.push(...pretendMissRows(reading.pretend_miss, chart, {point, extent, describe}))
     this.renderMeasureRows(rows)
     this.drawMeasure()

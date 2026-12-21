@@ -690,14 +690,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.PlacedInscriptions do
 
   defp here_purchase(turn, chart) do
     receipt = turn["reciprocalSuccession"]
-    extent = AtRestFitment.reservations().here
 
-    with [last, before | _] <- Enum.reverse(receipt["road"]["path"]),
-         %{"point" => ^last, "from" => ^before, "direction" => direction} <-
-           receipt["headTail"]["tail"],
-         true <- norm(sub(last, before)) >= extent,
-         ^direction <- unit(sub(last, before)) do
-      points = signed([sub(last, scale(direction, extent)), last], chart)
+    with %{from: start, toward: tip, extent: extent} <-
+           AtRestFitment.road_reservation(receipt["road"], receipt["headTail"]["tail"]) do
+      points = signed([start, tip], chart)
 
       [
         row(

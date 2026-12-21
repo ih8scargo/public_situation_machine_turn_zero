@@ -65,6 +65,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
         origin: onward["point"],
         toward: upstanding["point"],
         direction: unit(sub(upstanding["point"], onward["point"])),
+        closure_rail: [onward["point"], valve["point"]],
         addresses: Enum.map([onward, valve, upstanding], &ribbon_address(&1["id"]))
       },
       installed_actuation: nil
@@ -73,6 +74,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
 
   @doc "Read the appointed lower closure in the native PAN chart and retain the measured occupied refusal."
   def seat_pan(point, face), do: seat_pan(point, face, valve())
+
+  @doc "Locate the scalar closure divisions on the existing finite /15→/16 witness rail."
+  def valve_partition(valve, offsets) do
+    [from, toward] = endpoints = valve.route.closure_rail
+    [_, height, _] = from
+    [_, rise, _] = direction = sub(toward, from)
+    [_, [_, pan_top, _]] = valve.native_pan
+    parameter = &((&1 - height) / rise)
+
+    cuts =
+      Enum.map(offsets, fn offset ->
+        t = parameter.(valve.lower + offset)
+        %{point: add(from, scale(direction, t)), forward: t, returning: 1 - t}
+      end)
+
+    %{
+      endpoints: endpoints,
+      source: Enum.take(valve.route.addresses, 2),
+      cuts: cuts,
+      pan_interval: [parameter.(valve.upper), parameter.(pan_top)],
+      mounted: nil
+    }
+  end
 
   @doc "Read the three appointed sections and the distinct projected and occupied conditions."
   def landing_section(face) do

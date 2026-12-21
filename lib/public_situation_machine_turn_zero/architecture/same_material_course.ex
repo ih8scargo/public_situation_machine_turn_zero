@@ -21,7 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   alias PublicSituationMachineTurnZero.Workshop.OneCubicalDoorway
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   def read(cards, chart, token, address, helical \\ nil)
 
@@ -131,23 +131,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   end
 
   defp terminal(%{"headTail" => head, "road" => road}, chart, helical, frame) do
-    %{here: here} = reservations = AtRestFitment.reservations()
-
-    with [tip, previous | _] <- Enum.reverse(road["path"]),
-         true <- norm(sub(tip, previous)) >= here,
-         %{"from" => ^previous, "point" => ^tip, "direction" => direction} = tail <- head["tail"],
-         true <- direction == unit(sub(tip, previous)),
+    with %{from: start, toward: tip} <- AtRestFitment.road_reservation(road, head["tail"]),
          [leading, trailing | _] <- frame.faces_and_toes,
          true <- head["carrier"]["nativeToes"] == List.last(frame.native.paths) do
       sign = &CardRelationings.point(&1, chart)
-      start = add(tip, scale(direction, -here))
 
       station =
         Enum.min_by((helical || HelicalNext.reference()).stations, &norm(sub(&1.point, tip)))
 
       %{
-        reservations: reservations,
-        signed: tail["charts"][chart],
+        reservations: AtRestFitment.reservations(),
+        signed: head["tail"]["charts"][chart],
         road_comparison: Enum.map([start, tip], sign),
         nearest_sample: station.index,
         sample_distance: norm(sub(station.point, tip)),

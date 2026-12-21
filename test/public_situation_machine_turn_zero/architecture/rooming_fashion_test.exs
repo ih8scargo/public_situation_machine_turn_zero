@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
   alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
     AtRestRestep,
     CardMotor,
     CardRelationings,
@@ -193,7 +194,64 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert_in_delta setoff.midpoint, 0.31, 1.0e-12
     assert_vectors(setoff.offsets, [-0.01, 0.01])
     assert_in_delta setoff.intermediate_level, 3.01, 1.0e-12
+    assert_in_delta setoff.structural_rise, 1.0, 1.0e-12
+    assert_in_delta setoff.finished_rise, 0.98, 1.0e-12
+    assert_in_delta setoff.rise_difference, 0.02, 1.0e-12
     assert is_nil(setoff.mounted_centerline)
+
+    purchases = reading.paired_projectioning
+
+    assert {purchases.frame, purchases.opening_slice, purchases.road, purchases.pocket,
+            purchases.address} ==
+             {settings.frame, settings.opening_slice, settings.road, settings.receiver, address}
+
+    assert purchases.revision == reading.term
+    assert_vectors(purchases.scalar_partition, [0, 0.01, 0.02, 0.03, 0.04])
+    assert_vectors(purchases.valve_interval, [1, 1.04])
+    assert is_nil(purchases.mounted)
+
+    here = purchases.charts["A"].here
+    across = purchases.charts["A"].over_across
+    assert here.toward == a.elected_address.toward
+    assert_vectors(across.toward, [2.080761184, 3.6, -2.080761184])
+    assert here.table_height_gap < 0
+    assert across.table_height_gap > 0
+    assert here.valve_height_gap > 0
+    assert across.valve_height_gap > 0
+    assert purchases.terminal_separation > 4
+    assert purchases.total_table_normal_extent < setoff.rise_difference
+    assert purchases.charts["A"].upstanding_to_collar.length > 0
+
+    cuts = purchases.charts["A"].valve_cuts
+    reciprocal_cuts = purchases.charts["B"].valve_cuts
+    assert_vectors(Enum.map(cuts, & &1.forward), [8 / 27, 1 / 3, 10 / 27, 11 / 27, 4 / 9])
+
+    assert_vectors(Enum.map(Enum.reverse(cuts), & &1.returning), [
+      5 / 9,
+      16 / 27,
+      17 / 27,
+      2 / 3,
+      19 / 27
+    ])
+
+    assert_vectors(purchases.pan_rail_interval, [4 / 9, 2 / 3])
+
+    for {native, reciprocal} <- Enum.zip(cuts, reciprocal_cuts) do
+      assert reciprocal.point == CardRelationings.point(native.point, "B")
+      assert_in_delta reciprocal.forward + reciprocal.returning, 1, 1.0e-12
+    end
+
+    for office <- [:here, :over_across] do
+      native = purchases.charts["A"][office]
+      reciprocal = purchases.charts["B"][office]
+      assert_in_delta native.length, 0.01, 1.0e-12
+      assert_in_delta native.length, reciprocal.length, 1.0e-12
+      assert reciprocal.from == CardRelationings.point(native.from, "B")
+      assert reciprocal.toward == CardRelationings.point(native.toward, "B")
+      assert reciprocal.return_from == reciprocal.toward
+      assert reciprocal.return_toward == reciprocal.from
+      assert reciprocal.return_components == Enum.map(reciprocal.components, &(-&1))
+    end
 
     miss = reading.pretend_miss
 
@@ -238,6 +296,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     end
 
     assert Grounding.diorama_standing(owner).cards == cards
+  end
+
+  test "the terminal HERE reservation requires the filed tangent and enough actual Road" do
+    tip = [0, 0, 0]
+    preceding = [-0.02, 0, 0]
+    tail = %{"from" => preceding, "point" => tip, "direction" => [1.0, 0.0, 0.0]}
+    road = %{"path" => [preceding, tip]}
+
+    assert %{from: start, toward: ^tip} = AtRestFitment.road_reservation(road, tail)
+    assert_vectors(start, [-0.01, 0.0, 0.0])
+    assert is_nil(AtRestFitment.road_reservation(road, %{tail | "direction" => [-1.0, 0.0, 0.0]}))
+
+    short = [-0.005, 0, 0]
+
+    assert is_nil(
+             AtRestFitment.road_reservation(%{"path" => [short, tip]}, %{tail | "from" => short})
+           )
   end
 
   defp assert_vectors(actual, expected) do

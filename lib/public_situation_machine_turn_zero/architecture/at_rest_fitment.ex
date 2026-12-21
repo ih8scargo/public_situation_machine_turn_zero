@@ -15,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [scale: 2, add: 2, sub: 2, dot: 2, norm: 1, cross: 2]
+    only: [scale: 2, add: 2, sub: 2, dot: 2, norm: 1, cross: 2, unit: 1]
 
   @authority "5d7962620f51a98b9c8957cc60a0fc7f208a5644"
   @tuple RoomToyBox.new()
@@ -24,6 +24,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
          |> Map.take([:contract, :relations, :operation])
 
   def reservations, do: %{here: 0.01, over_across: 0.01}
+
+  @doc "Recover HERE along the exact terminal Road segment and its matching registered Tail."
+  def road_reservation(%{"path" => path}, tail) when is_list(path) do
+    extent = reservations().here
+
+    with [tip, preceding | _] <- Enum.reverse(path),
+         %{"from" => ^preceding, "point" => ^tip, "direction" => direction} <- tail,
+         step = sub(tip, preceding),
+         true <- norm(step) >= extent,
+         ^direction <- unit(step) do
+      %{from: sub(tip, scale(direction, extent)), toward: tip, extent: extent}
+    else
+      _ -> nil
+    end
+  end
+
+  def road_reservation(_, _), do: nil
 
   def read(assembly, air, chart) when chart in ["A", "B"] do
     [[x, y, z] = start, _] = shaft = TraversalingPurchase.medium()["needle"]

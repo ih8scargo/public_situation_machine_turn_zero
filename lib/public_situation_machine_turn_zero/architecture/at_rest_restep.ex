@@ -4,6 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
+    AtRestGlass,
     AtRestHarbor,
     AtRestNativeIII,
     CardRelationings,
@@ -247,6 +249,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       opening = references.opening
       zero = string["circle"]
       froms = two_froms(cards, holding, frame, plan, road)
+      setoff = projectioning_setoff(references.cob)
 
       {:ok,
        %{
@@ -273,7 +276,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          out_by_settings: out_by_settings(frame, plan, road, string),
          inaugural_wedging: inaugural_wedging(cards, holding, frame, froms),
          pretend_miss: pretend_miss(cards, frame, plan, road, string, froms),
-         projectioning_setoff: projectioning_setoff(references.cob),
+         projectioning_setoff: setoff,
+         paired_projectioning: paired_projectioning(cards, plan, road, string, froms, setoff),
          charts:
            Map.new(["A", "B"], fn chart ->
              {chart,
@@ -369,12 +373,115 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       table_source: table["filing"],
       table_interval: [bottom, top],
       table_thickness: top - bottom,
+      structural_rise: cob - structure,
+      finished_rise: cob - top,
+      rise_difference: top - structure,
       shortfalls: shortfalls,
       midpoint: midpoint,
       offsets: Enum.map(shortfalls, &(&1 - midpoint)),
       intermediate_level: cob - (length - midpoint),
       mounted_centerline: nil
     }
+  end
+
+  defp paired_projectioning(cards, plan, road, string, %{} = froms, table) do
+    tail = get_in(string, ["roadTerminal", "tail"]) || string["tail"]
+    here = AtRestFitment.road_reservation(road, tail)
+    across = AtRestGlass.traversaling_reservation("A")
+    valve = ClaspedSections.valve()
+    valve_interval = [valve.lower, valve.upper]
+    collar = signed_receiving_fitment(plan, road["receivingFrame"]["center"])
+    reserved = AtRestFitment.reservations()
+
+    partition =
+      Enum.scan(
+        [0, reserved.here, reserved.over_across, reserved.here, reserved.over_across],
+        &+/2
+      )
+
+    valve_rail = ClaspedSections.valve_partition(valve, partition)
+
+    %{
+      frame: froms.frame,
+      opening_slice: froms.opening_slice,
+      file: plan_file(cards),
+      pocket: froms.pocket,
+      address: froms.address,
+      turn: plan["from"],
+      revision: plan["draftDigest"],
+      road: road["registration"],
+      table_interval: table.table_interval,
+      valve_interval: valve_interval,
+      scalar_partition: partition,
+      valve_rail_source: valve_rail.source,
+      pan_rail_interval: valve_rail.pan_interval,
+      terminal_separation: if(here && across, do: norm(sub(here.toward, across.toward))),
+      total_table_normal_extent:
+        if(here && across,
+          do: Enum.sum(Enum.map([here, across], &abs(Enum.at(sub(&1.toward, &1.from), 1))))
+        ),
+      mounted: nil,
+      charts:
+        Map.new(["A", "B"], fn chart ->
+          {chart,
+           %{
+             here:
+               purchase_read(
+                 here,
+                 road["registration"],
+                 table.table_interval,
+                 valve_interval,
+                 chart
+               ),
+             over_across:
+               purchase_read(
+                 across,
+                 "AtRestGlass.traversaling_reservation/1 · filed glass-particular",
+                 table.table_interval,
+                 valve_interval,
+                 chart
+               ),
+             upstanding_to_collar:
+               if(collar, do: directed_read(valve.route.toward, collar.toward, chart)),
+             valve_rail: signed_pair(valve_rail.endpoints, chart),
+             valve_cuts:
+               Enum.map(
+                 valve_rail.cuts,
+                 &Map.update!(&1, :point, fn point -> signed_point(point, chart) end)
+               )
+           }}
+        end)
+    }
+  end
+
+  defp paired_projectioning(_, _, _, _, _, _), do: nil
+
+  defp purchase_read(%{from: from, toward: toward}, source, table, valve, chart) do
+    span = Enum.sort([Enum.at(from, 1), Enum.at(toward, 1)])
+
+    Map.merge(directed_read(from, toward, chart), %{
+      source: source,
+      native_height: span,
+      table_height_gap: section_gap(span, table),
+      valve_height_gap: section_gap(span, valve)
+    })
+  end
+
+  defp purchase_read(nil, _, _, _, _), do: nil
+
+  defp section_gap([low, high], [bottom, top]) do
+    cond do
+      high < bottom -> high - bottom
+      low > top -> low - top
+      true -> 0.0
+    end
+  end
+
+  defp plan_file(cards) do
+    Map.take(
+      get_in(FurnishingSurface.read(cards), ["draftSource", "descriptor"]),
+      ~w(id source revision)
+    )
   end
 
   defp pretend_miss(
@@ -397,11 +504,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         rooming: froms.rooming,
         opening_slice: froms.opening_slice,
         road: road["registration"],
-        file:
-          Map.take(
-            get_in(FurnishingSurface.read(cards), ["draftSource", "descriptor"]),
-            ~w(id source revision)
-          ),
+        file: plan_file(cards),
         turn: plan["from"],
         revision: plan["draftDigest"],
         pocket: pocket,
