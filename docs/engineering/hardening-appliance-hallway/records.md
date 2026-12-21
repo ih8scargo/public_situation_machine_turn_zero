@@ -1429,3 +1429,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · continuing CR-158 transverse radius and SEVENTH THROUGH
 
 - [Receiving Return](bill-xxii-janusite-atlas/transverse-seam-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-transverse-seam/entry.json). B-first signed transverse radius, rotary side comparisons and finite Ribbon sections.
+
+## Bill Green XXVI · continuing CR-158 Transverse Radius and SEVENTH
+
+[Signed 2.0 radius and finite THROUGH Return](bill-xxii-janusite-atlas/transverse-cr158-xxvi.md) · [Exact A/B rotation, Ribbon and RAIL evidence](bill-xxii-janusite-atlas/cr158-transverse/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-transverse/return.json). Exact 668968cf / cd4b81ea. The elected CENTER→YT radius cuts the historical SEVENTH face at +1.181608663 EX-TENTS inside the Monitor stock. The later synthetic writing origin is the XT endpoint. Both prepared angular inverses close. Left sweep gives stock penetration; installation, full mounted passage and occupied RAIL remain held.

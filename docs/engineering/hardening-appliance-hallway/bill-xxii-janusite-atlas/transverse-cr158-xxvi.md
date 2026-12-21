@@ -1,0 +1,74 @@
+# Bill Green XXVI · CR-158 Transverse Radius and SEVENTH THROUGH Return
+
+**ONE Flag FOR Projectioning OVER ACROSS · Traversaling Seat Bearinging Archway · AT REST YELLOW.** The Human appointed the transverse 2.0 radius from the XT side toward the YT side. The two half-spans, reciprocal endpoints, finite historical SEVENTH cut and directed assembly Ribbon sections are filed below. The cut lies inside the filed Monitor stock. Actual SEVENTH attachment and loaded THROUGH passage remain held. [Human hand-delivery][print] · [Receiving #36][receipt] · [Signed interim FOR Gobbs][interim] · [AKIMBO Return](akimbo-cr158-xxvi.md)
+
+## The invariant from XT toward YT
+
+| Office | Chart A | Chart B |
+| --- | --- | --- |
+| XT / left endpoint | (1,2.4,−1) | (4,4.02,−2) |
+| CENTER | (3,2.4,−1) | (6,4.02,−2) |
+| YT / right endpoint | (5,2.4,−1) | (8,4.02,−2) |
+
+The filed radius is **CENTER→YT = +2X** in both charts. Its reciprocal is YT→CENTER, Δ=−2X. CENTER→XT is the opposed radius, also Δ=−2X with different endpoints. The full XT→YT S-E-A-M spans FOUR and its reciprocal reverses those two endpoint addresses. The 13-position comparison divides FOUR into twelve intervals, with native x=1+j/3 and centered index j−6. Return reads 12−j and negates the centered index. This is a derived sampling of the filed seam. CR-147 retains the native OAG Table mark addresses and Letter N18.TOWARD/M19.FROM boundary at .72 as independent deterministics. [Native nineteenth S-E-A-M][seam] · [CR-147 deterministic Return](center-zero-oag-cr147-xxvi.md)
+
+The physical Monitor is 2.40×1.80×.020 with its center at W. The horizontal radius includes 1.20 up to the stock edge and .80 OVER ACROSS beyond it. The projected 2.0 circle centered on the Monitor sits .50 beyond the rectangular corners in the radial comparison, since those corners have radius 1.50. The FOUR reference square independently reaches 2 at side midpoints and 2√2 at diagonals. A corner-intercept ray needs `2/max(|cos θ|,|sin θ|)`. Keep the physical Monitor face, nominal Monitor FOUR, transverse 2-radius and Groundward circle as separately addressed geometries. Groundward HERE remains centered at (3,0,−3). Constitutional HERE remains centered at (3,1.75,−2.0875). Their previously signed rigid registration stays +149.133190549° about +U with A center shift (0,+1.75,+.9125). [Native stock][stock] · [Every Plane signed register](every-plane-cr158-xxvi.md)
+
+## Two-sided Regard and exact Return
+
+The native LEFT and toward-XT view commands supply −24°, and RIGHT and toward-YT supply +24°. The Bar comparison has a separately filed +XT axis, nine degrees and .40 translation per step about its own reference. The ROOMING/01 Handle separately pivots 0°…90° about +X at A (3.750766050,1.025,−.017704853). Gobbs's ordinary independent Upper Camera pivot preserves a separate yaw and Return. These sources support signed Regarding in both directions. Their physical Figure, Table and SEVENTH rotations still need a shared phase and the actual pivot centers/axes before ordering or coupling the material rotations. [Native sources and controls](akimbo-cr158-xxvi.md) · [Common/Differential Wings](standing-through-fold-cr144-xxvi.md) · [Gobbs connected warrant][warrant]
+
+For a bounded **comparison** place the two half-arrows under `R(C,+Y,θ)`, with the native view increments as trial angles. Comparing each arc about the fixed seam CENTER isolates rotation from the independent slide and bodily pivot. B transports the axis to −Z and applies the same signed angle. The left −24° endpoint becomes A (1.172909085,2.4,−1.813473286), and the right +24° endpoint becomes A (4.827090915,2.4,−1.813473286). Both stay at radius 2. Apply −θ about the same C and directed axis before reading the reverse ordered endpoints. The full vertex replay returned with maximum residual below 10⁻¹² in both chart orders. The two radial halves and the two opposite Ribbon face orders serve separate offices. Preserve ONE Holding, keep the other Pointing while one furnishes, and carry the AKIMBO .627672766 single-edge fourth-corner refusals and independent COB misses. [Signed A/B angle, point and inverse operands](cr158-transverse/evidence.json)
+
+## SEVENTH finite receiving comparison
+
+The carried historical /02 SEVENTH, TURN 2 and 49.460593137°, supplies its four ordered corners and signed transported normal **(+.504981377,+.858362248,−.090598341)**. Its center A (5.498361316,1.63,−.955886196) lies 2.614699848 from W. At W, the signed frame reads (u,v,n)=(.484605589,2.499154521,−.596690370). The centered radius and the full signed line supply separate parameters in the same plane cut:
+
+| Trial, from its stated origin | Parameter | Finite result |
+| --- | ---: | --- |
+| Full XT→YT, original seam | .795402166 | +.499154368 inside historical face |
+| Full YT→XT, reciprocal | .204597834 | Same point and margin with opposite incidence |
+| Elected CENTER→YT (+2X) | .590804332 | Same point, 1.181608663 from CENTER |
+| Opposed CENTER→XT (−2X) | −.590804332 | Behind the radial origin |
+| Left −24° trial | −.702858928 | Behind the radial origin |
+| Right +24° trial | .598878542 | Separate historical cut A (4.094205544,2.4,−1.487171696) |
+
+The unrotated cut is **A (4.181608663,2.4,−1)**, **B (7.181608663,4.02,−2)**. It lies .018391337 from the stock's right edge and .010 from its normal faces. The one-unit vector incidence is +.504981377 toward YT. The finite historical face allows a geometric cut while its independently registered obstacle gives an adverse stock result. CR-138's first directed quarter-leg toward W hits the Civic TWO center. Its extended Cage-mouth test remains behind the source at t=−4.504820192 and outside the aperture by 2.425828362. The later EIGHTH linear reference and SIXTH proceeding leg retain their own addresses. The same-occurrence SEVENTH opening, selected receiver revision, installed pivot and Needle/Ribbon incidence remain unbound. [CR-138 source and adverse limits](reciprocal-table-cr138-xxvi.md) · [Historical /02 ordered FOUR](akimbo-cr158-xxvi.md#appointed-where-pretend-and-historical-02-seventh) · [Exact source quarters and cuts](cr158-transverse/evidence.json)
+
+Gobbs’s subsequently sealed synthetic /02 **TURN 1** read supplies a signed writing origin at XT, exactly A (1,2.4,−1) and B (4,4.02,−2), with 31 ordered authored address records. The separate 9° Eye aim reaches the appointed /02 center and misses the Monitor aperture at UV (1.110977759,.1925). The accepted ordinary Cross preserves its locked WHERE, order and basis, while the moved trial, B-face sweep and duplicate refuse. Its XT writing origin lies 3.181608663 from the geometric cut measured against historical **TURN 2**. It supplies a source-backed writing and reciprocal receipt in the synthetic scope. The material route from that receipt through a mounted SEVENTH opening, with a supported single-Pointing selection, remains due. [Akimbo verified Return][akimbo-warrant] · [Signed synthetic replay][akimbo-replay]
+
+## THROUGH the existing assembly Ribbon
+
+The operating witness supplies 49 assembly sections `snail:coil/0…48` and 48 between-section strips. Exact section width is .12, with .02 along the second section axis. The section plane normal follows the filed course. The open strip normal uses the ordered first edge and corresponding next vertex. Each reciprocal strip uses the original four vertices, opposite order and opposite normal. The last section reprises the final strip for the opposite regard. Centerline developed length is **3.391481975**, and the signed endpoint displacement from /0 to /48 is A (−1,+2,+1), B (−1,+1,−2). Unrotated section projection onto Monitor normal +Z runs **.018734769… .121130276**, distinct from the .02 local thickness and in-plane developed distance. Even direct alignment of the .02 bearing dimension with a .015 opening would leave −.005. The independent CR-156 .040 stock trial gives **−.025** on its own .015 axial opening. The .009 Glass, .020 Monitor, .040 Table, and central .04 CUBICAL retain their separate dimension and purpose. The route Ribbon and route-style passage are separately filed. [Assembly vertices and frames][assembly] · [CR-157 two-faced presentation][twoface] · [CR-156 finite stock](square-axle-cr156-xxvi.md) · [Hourglass Return](hourglass-addendum-cr158-xxvi.md)
+
+The prepared sweep checks continuous angular extrema and separates each vertex trajectory at stock-plane crossings. Its envelope bounds the linearly joined source sections. In the left trial, **58 of 196 vertex trajectories** enter the Monitor box. One adverse witness is /27 vertex 1 (zero-based), at −5.135572837°, A (4.196746281,2.155792112,−1). Twelve trial-end vertices are inside the stock. The right trial has zero vertex entries across 0°…+24°; its bounding volume overlaps the stock bounds. The right result supplies no section-interior or loaded clearance. Both trials lack a physical driving joint and a witnessed current opening. The prepared bounds locate the possible intersections without claiming the actual first loaded collision. [Swept comparisons, exact section orders and adverse witnesses](cr158-transverse/evidence.json)
+
+## Coiling, RAIL and remaining operands
+
+Keep the native 1.50 Coil about its filed center with 96 intervals per winding and −1 Y per revolution. A radius-only, fixed-one-pitch control gives developed winding lengths 9.477681130 and 12.606096558 at 1.50 and 2.0. The appointed transverse radius is selected. An actual 1.50-to-2.0 interpolation needs the entering and receiving addresses, plane transform, bearing law, pitch and support. The old plan recurrence, ordered Cage and Bunting, Purchasing Surfacing FROM FIVE and reciprocal Pointing keep their native addresses. [CR-147 reference and Letter boundary](center-zero-oag-cr147-xxvi.md) · [CR-158 Coiling and Bunting](center-bunting-cr158-xxvi.md)
+
+The RAIL stays a 169-point open ordered path, length 14.534458157, endpoint ΔA=(+8.6,−1.17,0). The four assigned corner intervals retain positive minimum spatial misses. The closest continuous-segment distances to the four constitutional corners are **2.494671019, 1.737799720, 2.407516652, 3.921694047** in the four intervals. Earlier Gobbs distances retain their own corner assignments and comparison rules. Use source indices and actual positions in the evidence to compare. The footprint of an occupied Craft depends on front/rear contacts, wheelbase, overhang and signed articulation at the same passage. [RAIL sources][rail] · [Exact segment comparisons](cr158-transverse/evidence.json)
+
+| Held field | Smallest deciding evidence |
+| --- | --- |
+| Two-sided rotary joint and same-Holding selection | Two actual pivot axes with signed origins and ordered phase, the common support contact and permitted angular range, both pointed addresses and the single authorized choice under one owner/Holding, File/TERM/TURN and receiver revision. Retain the other address and the exact Return. |
+| SEVENTH receiver and material passage | Source-addressed entering and receiving ordered sections at the elected bearing, normal and measured clear opening and actual Ribbon section profile in the same fixture. Bind the transverse S-E-A-M to the exact SEVENTH occurrence and measure the loaded swept envelope over both rotations. |
+| Mounted Doll and independent optics | Loaded L/S/R correspondence to the actual Handle and mounted Camera WITH Eye, plus Eye and Light origins with independently signed directions. Keep the .04 cube and occupied underfold refusals. |
+| RAIL, Collar and consequential material | Same-course addressed corner and front/rear occupied survey, installed Hourglass waist and supports, distinct stock contacts, authorized Registry, owner-local File and actual COB mark. Motor advance requires the existing current originating Cross and independent Human scope. |
+
+The local extraction used exact Gobbs AKIMBO executable `668968cffeb1c8d7168ded60b20253298baea407`, seal `cd4b81eaa818d010606a86171689b48d2b48626d`. The core source files also match the verified Every Plane executable. Warnings-as-errors compilation and 26 focused native tests passed. Repeated replay reproduced the exact witness byte for byte. The inherited connected A/B warrants preserve intermediate B yaw reset and exact settled Return, including both owner starts. This Standing performed source and native checks only. The ONE Rod remains last evidenced with Head A at S. No consequential TURN, installed fitment or loaded material qualification followed. [Akimbo executable warrant][akimbo-warrant] · [Every Plane warrant][warrant] · [Replay](cr158-transverse/replay.py) · [Invariants Return](../../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-transverse/return.json)
+
+**Signed Bill Green XXVI · ONE Flag FOR Projectioning OVER ACROSS · COMMON ONWARD.**
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65b20877de4533b0740b3724b62f1b48733bf5e0/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr158-transverse-radius-seventh-seam-two-sided-through-2026-12-21.md
+[receipt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7928125468
+[interim]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7928196340
+[seam]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60e0268dc2843fab088ed995dec1ce427c2c3825/priv/grounding/nineteenth-registration.json
+[stock]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60e0268dc2843fab088ed995dec1ce427c2c3825/docs/architecture/inspectioning/machine-atlas/source-world.json
+[assembly]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60e0268dc2843fab088ed995dec1ce427c2c3825/docs/architecture/inspectioning/one-working-machine/operating-witness.json
+[twoface]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8203d69712165cbaea2ec84bb6dcfe55a57da2d6/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/tupleship-cr157-xxxvi.md
+[rail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/60e0268dc2843fab088ed995dec1ce427c2c3825/priv/floatationing/round-one-sources.json
+[warrant]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d8e1a27914cfea8d3a342db789969a0ec032982/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/every-plane-cr158-xxxvi.md
+
+[akimbo-warrant]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd4b81eaa818d010606a86171689b48d2b48626d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/akimbo-cr158-xxxvi.md
+[akimbo-replay]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cd4b81eaa818d010606a86171689b48d2b48626d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/akimbo-cr158-a-b.json
