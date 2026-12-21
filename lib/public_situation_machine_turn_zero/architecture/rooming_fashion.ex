@@ -229,7 +229,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     text = FurnishingSurface.read(cards)["text"]
 
     if identity == frame["identity"] and digest == FurnishingSurface.digest(text) do
-      AtRestRestep.interpolation_read(cards, frame["holding"], request["index"])
+      AtRestRestep.interpolation_read(cards, frame["holding"], request["index"], frame)
     else
       {:error, "Recover the current ROOMING Framing and signed String before measuring."}
     end

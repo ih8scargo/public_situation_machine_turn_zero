@@ -256,12 +256,22 @@ export class AtRestRoomingFashion {
     this.measureStatus.textContent = `View ${chart} · material TURN ${reading.turn} · TERM ${reading.term} · ` +
       (reading.formation === null ? "Current signed reading." : "FOR INTERPOLATIONING · prepared trial. Relinquish with Exact Return.")
     const custody = reading.custody
+    const landing = places.conditional_landing
+    const froms = reading.two_froms
+    const resolution = reading.resolutioning
     const rows = [
       ["FROM STANDING · Road spatial chord", `${extent(reading.road.chord)} source extents · ${pair(places.road)}`],
       ["Developed String", `${extent(reading.road.developed)} sampled source extents · ${reading.road.source} · ${reading.road.registration}`],
       ["Projected incidence", `${reading.projection.incidence ?? "YELLOW"} · ${point(places.incidence)} · parameter ${extent(reading.projection.parameter)} · ${reading.road.receivingAddress?.join(" · ") ?? reading.pocket}`],
       ["Prepared Fashioning", `${extent(reading.projection.presented)} projected developed source extents · ${reading.projection.source} · selected fraction ${fraction ?? "awaiting election"}`],
       ["Closure-conditioned read", `Available difference ${extent(condition.available)} · prepared particularization ${extent(condition.particular)} · remainder ${extent(condition.remaining)} · reciprocal residual ${extent(condition.reciprocalResidual)}. Mounted closure maximum · YELLOW.`],
+      ["Resolutioning", `${resolution.for_here} EX-TENTS FOR HERE · ${resolution.for_over_across} FOR OVER ACROSS · THROUGH ${resolution.through}. ` +
+        `Prepared fraction ${extent(resolution.prepared_fraction)}. Supported accommodation held.`],
+      ["Conditional LANDING", landing.intervals.map(section =>
+        `${section.office} ${extent(section.extent)} · ${point(section.from)} → ${point(section.toward)}`).join("; ") +
+        `. Station 24 stock margin ${extent(landing.boundary.nativeStation24.margin)}. ` +
+        (landing.above.projectedContinuationAvailable ? "Projected continuation above closure is available. " : "Projected continuation is held. ") +
+        "Occupied passage at Station 24 is refused."],
       ["Reserved Road interval", `${interval(reading.road.interval)} source extents · native Footing fraction ${reading.reservation_fraction} · ${reading.road.registration}`],
       ["Registered quarter opening", `${reading.opening_degrees}° · origin ${point(opening.origin)} · axis ${point(opening.axis)} · direction ${point(opening.from)} → ${point(opening.toward)} · ${reading.opening_source}`],
       ["Detached HALF comparison", `HALF FOR HERE ${vector(halfFrom, halfJoint)} · HALF FOR HERE FROM OVER ACROSS FROM HERE ${vector(halfJoint, halfToward)} · common point ${point(halfJoint)} · ${reading.half_source}`],
@@ -273,6 +283,14 @@ export class AtRestRoomingFashion {
       ["Regarding bearing", `${degrees}° · ${reading.bearing_source}. NAV STEP elects a locality.`],
       ["Actual material and fashioned extent", material]
     ]
+    if (froms) {
+      const signed = froms.charts[chart]
+      const describe = (label, course) => [label,
+        `${point(course.from)} → ${point(course.toward)} · ACROSS / UP BY / OUT BY ${point(course.components)} · ` +
+        `Return ${point(course.return_components)} · physical length ${extent(course.length)}`]
+      rows.unshift(["ROOMING Opening Slice", `${froms.rooming} · ${froms.opening_slice} · ${froms.pocket} · ${point(froms.address)}`],
+        describe("FROM OUT OF Traversaling Seat", signed.seat), describe("FROM OUT OF Ground FROM HERE", signed.ground))
+    }
     this.renderMeasureRows(rows)
     this.drawMeasure()
   }

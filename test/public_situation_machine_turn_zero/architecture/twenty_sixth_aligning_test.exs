@@ -99,6 +99,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwentySixthAligningTest do
     assert SeamContacts.read(Computatorium.reference().seam, "B")["distinctContacts"] == 1
   end
 
+  test "the native Landing retains the signed .06/.04/.06 stack and separates projected and occupied conditions" do
+    a = ClaspedSections.landing_section("A")
+    b = ClaspedSections.landing_section("B")
+
+    assert Enum.map(a.intervals, & &1.office) == [
+             "Mixing Region",
+             "Valve closure · LANDING",
+             "Seat Pan"
+           ]
+
+    assert_in_delta a.total_extent, 0.16, 1.0e-12
+
+    for {section, reciprocal, extent} <- Enum.zip([a.intervals, b.intervals, [0.06, 0.04, 0.06]]) do
+      assert_in_delta section.extent, extent, 1.0e-12
+      assert reciprocal.from == CardRelationings.point(section.from, "B")
+      assert reciprocal.toward == CardRelationings.point(section.toward, "B")
+    end
+
+    for chart <- [a, b] do
+      refute chart.approach["projectedContinuationAvailable"]
+      refute chart.boundary["projectedContinuationAvailable"]
+      assert chart.above["projectedContinuationAvailable"]
+      assert_in_delta chart.boundary["nativeStation24"]["margin"], -0.15, 1.0e-12
+      refute chart.above["nativeStation24"]["occupiedPassageAvailable"]
+      assert is_nil(chart.mounted_opening)
+    end
+  end
+
   test "dated Regardings survive separately and only the exact qualified election acquires" do
     {:ok, cards} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => "synthetic"})

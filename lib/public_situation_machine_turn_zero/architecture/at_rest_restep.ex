@@ -6,7 +6,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     CardRelationings,
+    ClaspedSections,
     Computatorium,
+    FirstXtLineage,
     FurnishingSurface,
     GroundwardUpstanding,
     HeadTailRegistration,
@@ -221,7 +223,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   @doc "Regards a signed existing Road and Head/Tail in a disposable interpolation reading."
-  def interpolation_read(cards, holding, index) do
+  def interpolation_read(cards, holding, index, frame \\ nil) do
     turn = TheatreStanding.current_turn(cards)
 
     with {:ok, viewed} <- interpolation_view(cards, index),
@@ -253,6 +255,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          half_source: references.re_step.source,
          reservation_fraction: road["fraction"],
          zero_source: zero["source"],
+         resolutioning: %{
+           for_here: 6,
+           for_over_across: 6,
+           through: 4,
+           prepared_fraction: get_in(plan, ["ordinaryInterpolation", "fraction"]),
+           supported_accommodation: nil
+         },
+         two_froms: two_froms(cards, holding, frame, plan, road),
          charts:
            Map.new(["A", "B"], fn chart ->
              {chart,
@@ -266,6 +276,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
                   axis: signed_vector(opening.axis, chart)
                 },
                 zero: signed_point(zero["center"], chart),
+                conditional_landing: ClaspedSections.landing_section(chart),
                 head: signed_pair([needle["point"], needle["toward"]], chart),
                 tail: if(tail["from"], do: signed_pair([tail["from"], tail["point"]], chart)),
                 incidence: signed_point(get_in(finite, ["contact", :point]), chart)
@@ -329,6 +340,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       error ->
         error
     end
+  end
+
+  defp two_froms(cards, holding, %{"holding" => holding} = frame, plan, road) do
+    with %{"seat" => seat, "seatOccasion" => occasion, "zeroToOne" => [ground | _]} <-
+           FirstXtLineage.issuing_origin(cards, holding),
+         %{"center" => receiver} <- road["receivingFrame"] do
+      %{
+        frame: frame["identity"],
+        rooming: frame["room"]["id"],
+        opening_slice: frame["room"]["thresholdSource"],
+        pocket: plan["pocket"],
+        address: plan["address"],
+        road: road["registration"],
+        antecedent: frame["antecedent"],
+        charts:
+          Map.new(["A", "B"], fn chart ->
+            {chart,
+             %{
+               seat: Map.put(directed_read(seat, receiver, chart), :occasion, occasion),
+               ground: directed_read(ground, receiver, chart)
+             }}
+          end)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp two_froms(_, _, _, _, _), do: nil
+
+  defp directed_read(from, toward, chart) do
+    [first, last] = signed_pair([from, toward], chart)
+    [dx, dy, dz] = sub(last, first)
+    diagonal = :math.sqrt(2)
+    up_by = dy - dz
+    out_by = diagonal * dz
+    components = [dx, up_by, out_by]
+    restored = [dx, up_by + out_by / diagonal, out_by / diagonal]
+
+    %{
+      from: first,
+      toward: last,
+      components: components,
+      return_components: Enum.map(components, &(-&1)),
+      length: norm(restored),
+      inverse_residual: norm(sub(restored, sub(last, first)))
+    }
   end
 
   defp interpolation_view(cards, nil), do: {:ok, cards}

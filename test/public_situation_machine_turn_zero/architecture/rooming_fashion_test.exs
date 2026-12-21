@@ -5,7 +5,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
   alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRestep,
     CardMotor,
+    CardRelationings,
     InauguralComingAboard,
     ResponsiveApproach,
     RoomingFashion,
@@ -29,6 +31,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
         do: System.put_env("PSM_COMPOSITION_FIXTURE_DB", prior_db),
         else: System.delete_env("PSM_COMPOSITION_FIXTURE_DB")
     end)
+  end
+
+  test "interpolation keeps the two signed departures and the conditional Landing at the same ROOMING" do
+    owner = seat()
+    assert {:ok, _} = operate(owner, "ordinary_aboard", %{})
+    draft(owner, ["garden"], "garden-notes", "A signed Rooming measurement")
+    cards = Grounding.diorama_standing(owner).cards
+    assert {:ok, _} = AtRestRestep.regard(owner, cards, "personal", 9)
+    cards = Grounding.diorama_standing(owner).cards
+    current = read(owner)
+    frame = current["frame"]
+    request = %{"frame" => frame["identity"], "digest" => current["stringRevision"]}
+
+    assert {:ok, reading} =
+             Grounding.rooming_fashion(owner, "personal", {:interpolation_read, request}, nil)
+
+    assert reading.two_froms.frame == frame["identity"]
+    assert reading.two_froms.opening_slice == frame["room"]["thresholdSource"]
+    assert reading.two_froms.rooming == frame["room"]["id"]
+    assert reading.two_froms.pocket == reading.pocket
+    assert reading.two_froms.antecedent == frame["antecedent"]
+
+    assert %{for_here: 6, for_over_across: 6, through: 4, supported_accommodation: nil} =
+             reading.resolutioning
+
+    a = reading.two_froms.charts["A"]
+    b = reading.two_froms.charts["B"]
+    refute a.seat.from == a.ground.from
+    assert a.seat.toward == a.ground.toward
+
+    for departure <- [:seat, :ground] do
+      assert b[departure].from == CardRelationings.point(a[departure].from, "B")
+      assert b[departure].toward == CardRelationings.point(a[departure].toward, "B")
+      assert_in_delta b[departure].length, a[departure].length, 1.0e-12
+
+      for chart <- [a, b] do
+        assert chart[departure].return_components == Enum.map(chart[departure].components, &(-&1))
+        assert chart[departure].inverse_residual < 1.0e-12
+      end
+    end
+
+    assert reading.charts["A"].conditional_landing.above["projectedContinuationAvailable"]
+
+    refute reading.charts["A"].conditional_landing.boundary["nativeStation24"][
+             "occupiedPassageAvailable"
+           ]
+
+    assert is_nil(reading.acquired)
+    assert Grounding.diorama_standing(owner).cards == cards
+
+    stale = %{request | "digest" => "unrelated"}
+
+    assert {:error, _} =
+             Grounding.rooming_fashion(owner, "personal", {:interpolation_read, stale}, nil)
   end
 
   test "the one Groundward writer saves both localities, keeps distinct correspondence and refuses material Confirmationing" do

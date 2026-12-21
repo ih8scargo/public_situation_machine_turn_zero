@@ -102,8 +102,13 @@ async function inscribedOverride(options) {
     assert.equal(await page.locator("#inspection-fixture-override").count(), 0)
     const foreignHost = await page.request.get(entrance.href, {headers: {host: "localhost:" + machine.port}})
     assert.equal(foreignHost.status(), 404)
-    await press(page, '#inaugural-inspectioning a[href="/machine#machine-gallery"]', options.hasTouch)
-    await page.waitForURL("**/machine#machine-gallery")
+    const [gallery] = await Promise.all([
+      page.waitForResponse(response => new URL(response.url()).pathname === "/machine/engineering/history"),
+      press(page, '#inaugural-inspectioning a[href="/machine/engineering/history#machine-gallery"]', options.hasTouch)
+    ])
+    assert.equal(gallery.status(), 200)
+    await page.waitForURL("**/machine/engineering/history#machine-gallery")
+    await page.locator("#machine-gallery-pathway #machine-gallery").waitFor()
     assert.deepEqual(issues, [])
   } finally {
     await context.close()

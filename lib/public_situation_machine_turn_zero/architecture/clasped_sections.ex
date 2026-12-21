@@ -72,8 +72,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.ClaspedSections do
   end
 
   @doc "Read the appointed lower closure in the native PAN chart and retain the measured occupied refusal."
-  def seat_pan([_, y, _] = point, face) do
+  def seat_pan(point, face), do: seat_pan(point, face, valve())
+
+  @doc "Read the three appointed sections and the distinct projected and occupied conditions."
+  def landing_section(face) do
     valve = valve()
+    [[_, _, _], [_, axle_top, _]] = @route["stock"]["cb:square-axle"]["bounds"]
+    [_, [_, pan_top, _]] = valve.native_pan
+    [x, _, z] = valve.references["Tongue return"]
+
+    intervals = [
+      {"Mixing Region", axle_top, valve.lower},
+      {"Valve closure · LANDING", valve.lower, valve.upper},
+      {"Seat Pan", valve.upper, pan_top}
+    ]
+
+    %{
+      intervals:
+        Enum.map(intervals, fn {office, lower, upper} ->
+          %{
+            office: office,
+            from: CardRelationings.point([x, lower, z], face),
+            toward: CardRelationings.point([x, upper, z], face),
+            extent: upper - lower
+          }
+        end),
+      total_extent: pan_top - axle_top,
+      approach: seat_pan(valve.route.origin, face, valve),
+      boundary: seat_pan(valve.references["Station 24"], face, valve),
+      above: seat_pan(valve.flap.site, face, valve),
+      mounted_opening: valve.installed_actuation
+    }
+  end
+
+  defp seat_pan([_, y, _] = point, face, valve) do
     height = y - valve.lower
     beyond = y - valve.upper
 

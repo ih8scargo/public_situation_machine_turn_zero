@@ -54,7 +54,10 @@ defmodule PublicSituationMachineTurnZeroWeb.TenthInspectioningLive do
     <Layouts.app flash={@flash} active_locality={:workshop} show_navigation={false}>
       <main id="inaugural-inspectioning" class="mx-auto max-w-3xl space-y-6 px-5 py-8">
         <header>
-          <.link href="/machine#machine-gallery" class="text-sm underline underline-offset-4">
+          <.link
+            href="/machine/engineering/history#machine-gallery"
+            class="text-sm underline underline-offset-4"
+          >
             Return to the Engineering Gallery
           </.link>
           <h1 class="mt-4 text-3xl font-semibold">Inaugural Inspectioning</h1>
