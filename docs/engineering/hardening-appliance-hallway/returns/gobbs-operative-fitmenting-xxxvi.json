@@ -1,0 +1,129 @@
+{
+  "office": "Gobbs · XXXVI · CR-131 · First Seat binding",
+  "entry": {
+    "commit": "f542d4eaed4a24dd7c5a1796d0e55447223f666b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-operative-fitmenting-xxxvi.json"
+  },
+  "candidate": "acc4916a1df4053428a6188caf2f718919020198",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Ordinary elected Cages and signed reciprocal Return remain available."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The finite shaft MISS persists beside the prepared stock evidence."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "unresolved",
+      "account": "The prepared profile starts in Seat stock and its lawful bearing or relief remains unbound."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft election remains separate from the retained filed occurrence."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "Signed Return restored the entering view and occurrence state."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "The prepared and paired Bar reads do not issue or debit material."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Exactly one guarded detent per isolated RE-STEP. Cages and Regarding issue no TURN."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Separate owner locality and foreign source refusals remain. Independent receiving stays open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "323 JavaScript and 30 focused native tests passed, as did assets and the local Constructioning gate. Repository-wide formatting and native verification did not pass. See the exact verification record.",
+      "evidence": {
+        "commit": "fb1e0fc4b2e675c8a7df00cd9fb64c050aa21d11",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/operative-fitmenting-xxxvi.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Prepared second N, same Holding and receiver, signed Seat and Table evidence, ordered XT gaps, refused elections, cancellation, Return and reload.",
+      "evidence": {
+        "commit": "fb1e0fc4b2e675c8a7df00cd9fb64c050aa21d11",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/operative-fitmenting-xxxvi.md"
+      },
+      "served": "acc4916a1df4053428a6188caf2f718919020198",
+      "check": "test/browser/cr143.mjs",
+      "covers": [
+        "AC-02",
+        "AC-05",
+        "AC-14",
+        "AC-21",
+        "AC-54"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Fresh isolated owners retained one RE-STEP and one detent despite duplicate callback delivery. Wrong-face and replay requests were refused.",
+      "evidence": {
+        "commit": "fb1e0fc4b2e675c8a7df00cd9fb64c050aa21d11",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/operative-fitmenting-xxxvi.md"
+      },
+      "served": "acc4916a1df4053428a6188caf2f718919020198",
+      "check": "test/browser/gobbs_reclasp.mjs",
+      "covers": [
+        "AC-21",
+        "AC-25",
+        "AC-46",
+        "AC-54"
+      ],
+      "encompassing": false
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Paired Bar preview and Return in desktop and portrait, including cancellation and lost capture.",
+      "evidence": {
+        "commit": "fb1e0fc4b2e675c8a7df00cd9fb64c050aa21d11",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/operative-fitmenting-xxxvi.md"
+      },
+      "served": "acc4916a1df4053428a6188caf2f718919020198",
+      "check": "test/browser/gobbs_paired_bar.mjs",
+      "covers": [
+        "AC-02",
+        "AC-14",
+        "AC-21",
+        "AC-25"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release.",
+    "Carry CR-131 SIX and the complete inherited CR-130 SIX holds, including ordered support and stock clearance, paired .01, WIDTH/PINNING, A04, actual load, independent receiving, IA-03, verification and Human acceptance."
+  ]
+}
