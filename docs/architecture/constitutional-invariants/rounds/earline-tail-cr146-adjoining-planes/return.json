@@ -1,0 +1,553 @@
+{
+  "entry": {
+    "commit": "bfcda40c72c83efa2d826458cb758653a09551ea",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr146-adjoining-planes/entry.json"
+  },
+  "candidate": "32251b7c021a110f28bba6e362dd6c9cdf3d38e4",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr146-adjoining-planes/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr146-adjoining-planes-evidence.csv",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr146-adjoining-planes.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "ced9b448172387397480608788264bb9b2067794",
+    "profile": "Earline documentary baseline. Detached independent native source witness on exact Gobbs executable 80571e14c01e59dadbcdfb9473f3d857d88dd01b."
+  },
+  "register": {
+    "commit": "32251b7c021a110f28bba6e362dd6c9cdf3d38e4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-015": {
+      "standing": "held",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "The transverse swinging bar retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-019": {
+      "standing": "held",
+      "account": "COMMON ONWARD retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "CLASPED and UN-CLASPED Standing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-026": {
+      "standing": "held",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "In the NINTH read the Flat origin and existing interfaces remain invariant; the return follows the same authored occurrence."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-029": {
+      "standing": "held",
+      "account": "The ordered EIGHT, ZERO locality retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-030": {
+      "standing": "held",
+      "account": "The ordered ZERO, EIGHT locality retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "UP OVER Regarding of the Diorama retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "The invariant Camera THREE UP FROM the Table retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-037": {
+      "standing": "held",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-039": {
+      "standing": "held",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The transverse Ribbon-shaped SEAM retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-041": {
+      "standing": "held",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-042": {
+      "standing": "held",
+      "account": "The hinged NINTH Plane retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-047": {
+      "standing": "held",
+      "account": "The original suspended Stringing and hollow square tab retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "The originating Theatre Groundward Standing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Groundward ZERO retains its own departure and endpoint relation, distinct from the Floor square and prepared receiver."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "The EIGHT Gallery Doors retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-055": {
+      "standing": "held",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-057": {
+      "standing": "held",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-058": {
+      "standing": "held",
+      "account": "The successively furnished variable number of particular Pocketings retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "The originating UP OVER succession of newly furnished Pocketings retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-061": {
+      "standing": "held",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE is the finite +45 degree candidate. The Wall/Rail references retain their own source."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "The native RE-Surfacing Table retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "The continuing Globular and Square COB retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "Local ZERO TO ONE XT TO XT retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "The Head and Tail of String and their differentiated offices retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Recovered Human seal for ordered 25 Letters, inaugural THE, N18/M19, the Bar and signed bend. N18 MISS carries its independent scope."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Exact native source and the explicit existing consequential guard carry. The paired PRETEND delivers no election or material receipt."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "NAV-STEP and its differentiated Regarding office retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "RE-ZIPPERING and continuing material custody retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "RE-SOUNDING retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-094": {
+      "standing": "held",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "The particular TOWARD File File retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-100": {
+      "standing": "held",
+      "account": "The situated Affordmentings retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Same-occurrence File/Slate/TERM comparison was verified. A durable signed mark address in the authored TERM remains open."
+    },
+    "CI-103": {
+      "standing": "held",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Lanterning Bugs and their differentiated appointments retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "THE OBSERVATIONING CLASS BELL retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "Observationary Netting retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-111": {
+      "standing": "held",
+      "account": "Tidings retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-112": {
+      "standing": "held",
+      "account": "Correspondencing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-117": {
+      "standing": "held",
+      "account": "Deferred, prospective and consequential records retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "Authorized returning and continuing Situationing retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "Differentiated CUBICAL and Crossing offices retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "Hamster Wheel and the NINE Regarding arc retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The invariant aperture and its shared projected picking retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Verified invariant Table S1-to-S3 source, oblique components and reverse. Fixed Eye and Light remain independently sourced."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The finite paired FOUR is a PRETEND candidate with its precise corners. No registered installed receiving transform or election was produced."
+    },
+    "CI-138": {
+      "standing": "held",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Recovered Projectioning Law seal and measured unrelated finite incidence without displacing the ordered source law."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its inherited source and stated qualification in this read-only round."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The fixed and aimed ray data retain separate endpoints; no signed material String Line/Eye joint was appointed by a source hit."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The scoped preflight passed. All 26 targeted tests passed on exact 80571e14.",
+      "evidence": {
+        "commit": "32251b7c021a110f28bba6e362dd6c9cdf3d38e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr146-adjoining-planes.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Tail B did not run a connected or operative Sounding witness. Gobbs’s connected predecessor evidence is independently addressed."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Verified B-chart ordered frames and inverse, fixed and aimed Rays, both synthetic Holdings and the NINTH signed return. Actual support remains unregistered.",
+      "evidence": {
+        "commit": "32251b7c021a110f28bba6e362dd6c9cdf3d38e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr146-adjoining-planes-evidence.csv"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Receiving artifact, index and issue pointer verified. The source Return publication is independently verified after seal."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Recovered the exact public Projectioning Law, Wall Cards, Cloth, Bellows, Folder and Teacher–Student sources without changes to the archive.",
+      "evidence": {
+        "commit": "32251b7c021a110f28bba6e362dd6c9cdf3d38e4",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr146-adjoining-planes.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Head A retains the ONE Sounding Rod at S. Tail B source Regarding only.",
+    "Preserve the CR-146 qualification list, including exact moved pairing/election and receipt, /03, R62 mounted FIVE, N18, Station 24, Bellows/Monitor, SIX-to-seated, P1/P5, WIDTH/PINNING, second XT, TWELVE, CI-085/086, both .01 purchases, separate THROUGH skin, conditional .04, Road-to-OAG, durable mark-to-Inscriptioning address, separate Stringing and Chaining, balance/LOAD, budgets, full assurance and Human acceptance."
+  ]
+}
