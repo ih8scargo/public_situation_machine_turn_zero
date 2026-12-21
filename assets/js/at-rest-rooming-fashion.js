@@ -29,48 +29,103 @@ function budgetRows(budget) {
   ]
 }
 
-function circuitDrawing(data, chart) {
+function reciprocalRows(read, chart) {
+  if (!read) return []
+  const {table,cob_rise,two,four,out_from_five,filed_circuit,transverse,optical,seventh,eighth,oag_axes} = read.charts[chart]
+  const rows = [
+    ["THREE Table EX-TENTS · flat PRETEND", `ZERO → ONE → TWO → THREE ${pair(table.marks)} · Return ${pair(table.returning)} · normal ${point(table.normal)} · native Table tilt ${table.native_tilt}°.`],
+    ["COB UP BY ONE", `${pair(cob_rise)} · FOUR frame ${point(four.size)} · TWO Crossing ${point(two.size)}.`],
+    ["OUT FROM Purchasing FIVE", `${pair(out_from_five)} · elected address ${point(read.address)} · supported purchase held.`],
+    ["Transported OAG axes", `ACROSS ${point(oag_axes.across)} · UP BY ${point(oag_axes.up)} · OUT BY ${point(oag_axes.out)}.`],
+    ["Transverse Bearing Regarding", `Bar station ${transverse.station} · ${transverse.degrees}° · held end ${point(transverse.held)} · ` +
+      `developed ${extent(transverse.developed)} · chord ${extent(transverse.chord)} · seat-local beginning and end ` +
+      `${pair([transverse.local[0], transverse.local.at(-1)])} · Return ${pair([transverse.returning[0], transverse.returning.at(-1)])}.`],
+    ...filed_circuit.map(leg => [leg.title, `${pair(leg.outbound)} · Return ${pair(leg.returning)} · length ${extent(leg.span)} · ${leg.source}.`]),
+    [seventh.office, `${seventh.finite ?? "held"} · Head ${point(seventh.head)} · Tail ${point(seventh.tail)} · ` +
+      `Tail plane parameter ${extent(seventh.tail_contact?.parameter)} · mounted SEVENTH held.`],
+    ["Archived ribbon · SEVENTH receiver comparison", `${seventh.ribbon_crossings.filter(hit => hit.finite).length} finite intersections · ` +
+      `${seventh.ribbon_crossings.filter(hit => !hit.finite).length} plane-only · ${seventh.ribbon_source}.`],
+    [eighth.office, `Phase ${eighth.phase}° · ${pair([eighth.points[0], eighth.points.at(-1)])} · ` +
+      `Return ${pair([eighth.returning[0], eighth.returning.at(-1)])} · ${eighth.source}.`]
+  ]
+  if (optical) {
+    const ray = (name, course) => [name, `${pair(course.path)} · Return ${pair(course.returning)} · ` +
+      `elected face ${course.addressed_face?.inside ? "finite" : "held"} · ` +
+      `Monitor ${course.monitor?.inside && course.monitor.parameter > 0 && course.monitor.parameter < 1 ? "finite on segment" : "passage held"} · ` +
+      `Longhouse Wall ${course.wall_on_segment ? "finite on segment" : "passage held"}.`]
+    rows.push(["YT TOWARD YT · elected Ray and Light", `Common address ${point(optical.target)} · ` +
+      `separate origins ${extent(optical.source_separation)} apart · included angle ${extent(optical.angle)}° · physical passage held.`],
+      ray("Ray FOR Regarding", optical.eye), ray("Light FOR Projectioning", optical.light))
+  }
+  if (read.charts[chart].material_yt) {
+    const yt = read.charts[chart].material_yt
+    rows.push(["YT TOWARD YT · elected material reference", `${pair(yt.outbound)} · Return ${pair(yt.returning)} · ${yt.source}. Mounted support held.`])
+  }
+  return rows
+}
+
+function circuitDrawing(data, chart, regarding) {
   const figure = document.createElement("figure")
   figure.dataset.roomingCircuit = ""
   const caption = document.createElement("figcaption")
-  caption.textContent = "Seated circuit from Groundward ZERO · Gallery bearings 01–08 · blue authored Road · violet archived Longhouse route · gray Workshop route · gold ON-ON and reliable reference · dashed Table Projectioning marks"
+  caption.textContent = "Seated circuit from Groundward ZERO · Gallery bearings 01–08 · blue Road · violet Longhouse · gold Table and ON-ON reference · green COB rise and transverse arc · ochre Ray and Light"
   figure.append(caption)
-  const canvas = document.createElement("canvas")
-  canvas.width = 840
-  canvas.height = 320
-  canvas.style.cssText = "width:100%;height:auto;max-width:52.5rem;display:block"
-  canvas.setAttribute("role", "img")
-  canvas.setAttribute("aria-label", `Scaled seated circuit plan and elevation, chart ${chart}. Signed coordinates follow the drawing.`)
-  const g = canvas.getContext("2d")
+  const plates = document.createElement("div")
+  plates.style.cssText = "display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:.5rem"
+  plates.setAttribute("role", "img")
+  plates.setAttribute("aria-label", `Scaled seated circuit plan and elevation, chart ${chart}. Signed coordinates follow the drawing.`)
   const seeded = data.places.find(place => place.id === "Seated Eye").point
   const paths = data.paths.map(path => ({...path, active: false})).concat(data.approaches.map(row => ({
     id: row.id, points: [seeded,row.threshold], active: row.elected
   })))
-  const metrics = data.places.map(place => place.point).concat(paths.flatMap(path => path.points))
   const origin = data.origin
-  const chartPoint = (point, axis, sign) => [point[0]-origin[0],sign*(point[axis]-origin[axis])]
-  const views = chart === "A" ? [[2,1,"Plan · X / Z"],[1,1,"Elevation · X / Y"]] :
-    [[1,1,"Plan · X / Y"],[2,-1,"Elevation · X / −Z"]]
-  const bounds = views.map(([axis, sign]) => {
-    const points = metrics.map(point => chartPoint(point, axis, sign))
+  const axisProjection = (axis, sign) => point => [point[0]-origin[0],sign*(point[axis]-origin[axis])]
+  const views = chart === "A" ? [["Plan · X / Z", axisProjection(2,1)],["Elevation · X / Y", axisProjection(1,1)]] :
+    [["Plan · X / Y", axisProjection(1,1)],["Elevation · X / −Z", axisProjection(2,-1)]]
+  if (regarding) {
+    const {table,cob_rise,transverse,two,four,seventh,eighth,optical} = regarding
+    const closed = points => [...points, points[0]]
+    paths.push(
+      {id:"Table EX-TENTS", points:table.marks}, {id:"COB rise", points:cob_rise},
+      {id:"Transverse arc", points:transverse.approaching}, {id:"TWO crossing", points:closed(two.points)},
+      {id:"FOUR frame", points:closed(four.points)}, {id:"SEVENTH face", points:closed(seventh.aperture)},
+      {id:"EIGHTH SEAM", points:eighth.points})
+    if (optical) paths.push({id:"Ray", points:optical.eye.path}, {id:"Light", points:optical.light.path})
+    if (regarding.material_yt) paths.push({id:"Material YT", points:regarding.material_yt.outbound})
+    views.push(["Transverse Bearing · receiving XT / YT", point => {
+      const delta = point.map((value,i) => value-transverse.seat_origin[i])
+      return transverse.receiving_basis.slice(0,2).map(axis => axis.reduce((sum,value,i) => sum+value*delta[i],0))
+    }])
+  }
+  const metrics = data.places.map(place => place.point).concat(paths.flatMap(path => path.points))
+  const bounds = views.map(([,project]) => {
+    const points = metrics.map(project)
     return [0,1].map(i => [Math.min(...points.map(p => p[i])),Math.max(...points.map(p => p[i]))])
   })
   const scale = Math.min(...bounds.flatMap(([x,y]) => [360/(x[1]-x[0] || 1),224/(y[1]-y[0] || 1)]))
-  const colors = {"Furnished Road":"#2370b2","Longhouse route":"#7047a2","Workshop route":"#616b77","ON-ON Bar":"#9b6500","Reliable 1.30":"#9b6500"}
+  const colors = {"Furnished Road":"#2370b2","Longhouse route":"#7047a2","Workshop route":"#616b77","ON-ON Bar":"#9b6500","Reliable 1.30":"#9b6500",
+    "COB rise":"#14665b","Transverse arc":"#14665b","Ray":"#a25227","Light":"#847100","Table EX-TENTS":"#9b6500","SEVENTH face":"#41769a","EIGHTH SEAM":"#6d4775","Material YT":"#376b86"}
 
-  g.fillStyle = "#f5f7fa"
-  g.fillRect(0,0,840,320)
-  views.forEach(([axis, sign, title], i) => {
+  views.forEach(([title, project], i) => {
+    const canvas = document.createElement("canvas")
+    canvas.width = 420
+    canvas.height = 320
+    canvas.style.cssText = "width:100%;height:auto;display:block"
+    canvas.setAttribute("aria-hidden", "true")
+    plates.append(canvas)
+    const g = canvas.getContext("2d")
+    g.fillStyle = "#f5f7fa"
+    g.fillRect(0,0,420,320)
     const [x,y] = bounds[i]
     const draw = point => {
-      const [u,v] = chartPoint(point,axis,sign)
-      return [420*i+210+(u-(x[0]+x[1])/2)*scale,158-(v-(y[0]+y[1])/2)*scale]
+      const [u,v] = project(point)
+      return [210+(u-(x[0]+x[1])/2)*scale,158-(v-(y[0]+y[1])/2)*scale]
     }
     g.font = "16px system-ui"
     g.fillStyle = "#192738"
-    g.fillText(`${title} · ${chart}`,420*i+20,24)
+    g.fillText(`${title} · ${chart}`,20,24)
     for (const path of paths) {
-      g.setLineDash(path.id.startsWith("Projectioning ") ? [3,4] : [])
+      g.setLineDash(path.id.startsWith("Projectioning ") || path.id === "Transverse arc" ? [3,4] : [])
       g.beginPath()
       path.points.forEach((point,index) => index ? g.lineTo(...draw(point)) : g.moveTo(...draw(point)))
       g.strokeStyle = path.active ? "#16736c" : (colors[path.id] ?? "#9aa5b1")
@@ -92,10 +147,10 @@ function circuitDrawing(data, chart) {
       g.fillRect(x-2,y-2,4,4)
       g.fillText(label,x+5,y+13)
     }
-    g.fillRect(420*i+20,292,scale,1.5)
-    g.fillText("1 EX-TENT",420*i+20,310)
+    g.fillRect(20,292,scale,1.5)
+    g.fillText("1 EX-TENT",20,310)
   })
-  figure.append(canvas)
+  figure.append(plates)
   return figure
 }
 
@@ -328,7 +383,7 @@ export class AtRestRoomingFashion {
       : "No acquired receipt. Fashioned extent awaits the signed material TURN."
     if (reading.prepared_refusal) {
       this.measureStatus.textContent = `Material TURN ${reading.turn} · ${reading.prepared_refusal}`
-      this.renderMeasureRows([["Actual material and fashioned extent", material], ...budgetRows(ongoing?.budget)])
+      this.renderMeasureRows([["Actual material and fashioned extent", material], ...budgetRows(ongoing?.budget), ...this.filedSeventhRows(ongoing)])
       return
     }
     const chart = this.measureChart.value
@@ -443,11 +498,12 @@ export class AtRestRoomingFashion {
     }
     rows.push(...pretendMissRows(reading.pretend_miss, chart, {point, extent, describe}))
     rows.push(...budgetRows(reading.budget), ...budgetRows(ongoing?.budget))
+    rows.push(...reciprocalRows(reading.reciprocal_regarding, chart), ...this.filedSeventhRows(ongoing))
     this.measurePanel.querySelector("[data-rooming-circuit]")?.remove()
     const circuit = reading.seated_circuit
     if (circuit) {
       const signed = circuit.charts[chart]
-      this.measureValues.before(circuitDrawing(signed, chart))
+      this.measureValues.before(circuitDrawing(signed, chart, reading.reciprocal_regarding?.charts[chart]))
       const crossings = trace => trace.length ? trace.map(hit =>
         `${point(hit.point)} · station ${extent(hit.station)} · Return ${extent(hit.return_station)} · ${hit.finite ? "finite face" : "plane only"}`).join(" / ") : "No transverse segment intersection."
       rows.push(
@@ -462,6 +518,13 @@ export class AtRestRoomingFashion {
     }
     this.renderMeasureRows(rows)
     this.drawMeasure()
+  }
+
+  filedSeventhRows(ongoing) {
+    const filed = ongoing?.seventh_material
+    if (!filed) return []
+    return [["SEVENTH · filed material Particularizationing", `TURN ${filed.receipt.turn} · ${filed.aperture} ${point(filed.address)} · ` +
+      `carried fraction ${extent(filed.phase.carried)} · TERM ${filed.receipt.revision} · mounted continuity held.`]]
   }
 
   renderMeasureRows(rows) {

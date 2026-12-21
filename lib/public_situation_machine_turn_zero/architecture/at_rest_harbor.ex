@@ -3,17 +3,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestAxleSection,
+    AtRestRegarding,
     AtRestTableGauge,
+    Bearingings,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    CollarRegistration,
     Computatorium,
+    ConstitutionalAlignment,
     EmbodiedRegarding,
     FurnishingSurface,
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
     TheatreStanding,
+    TransverseCircuit,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -254,6 +260,219 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       end)
 
     for %{} = hit <- hits, do: Map.put(hit, :return_station, extent - hit.station)
+  end
+
+  @doc "Read the flat Table and transverse Regard of the same elected native course."
+  def reciprocal_regarding(cards, occurrence, plan, road, string, cob) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    reference = Computatorium.reference()
+    curve = TransverseRegarding.locked_curve(reference, pose, plan, "A")
+    arc = Bearingings.arc(curve.approaching, "A")
+    seat = occurrence.charts["A"].seat.from
+    basis = plan["plane"]["basis"]
+    axes = Computatorium.axes()
+    finished = Computatorium.registration().optics.finished_table
+    radius = ClaspedSections.table("A").radius
+    marks = Enum.map(0..3, &add(finished, scale(axes.across, 2 * radius * &1 / 3 - radius)))
+    rooms = AtRestRegarding.standings("A")
+    [two, four | _] = rooms
+    fifth = FurnishingSurface.geometry(0).fifth
+    wall = TransverseCircuit.longhouse_wall()
+    filed_circuit = TransverseCircuit.ordinary("A", "forward").legs
+    rays = receiving_rays(plan, road, wall.face["corners"])
+    material_yt = receiving_yt(cards, plan, road)
+    seam = CardThreshold.source()["seam"]
+    eighth = Enum.flat_map(seam["halfSections"], & &1["path"]) |> Enum.dedup()
+    fifth_and_receiver = [fifth, road["receivingFrame"]["center"]]
+    tail_contact = get_in(string, ["receiving", "finite", "contact"])
+    ribbon = Enum.map(ClaspedSections.course("A").sections, & &1.center)
+    ribbon_hits = seam_trace(ribbon, plan["plane"]["corners"])
+
+    %{
+      frame: occurrence.frame,
+      opening_slice: occurrence.opening_slice,
+      pocket: occurrence.pocket,
+      address: occurrence.address,
+      road: road["registration"],
+      term: plan["draftDigest"],
+      turn: plan["from"],
+      material_contact: nil,
+      charts:
+        Map.new(["A", "B"], fn chart ->
+          point = &CardRelationings.point(&1, chart)
+          vector = &ClaspedSections.vector(&1, chart)
+          path = &Enum.map(&1, point)
+          optical = signed_receiving_rays(rays, chart)
+
+          {chart,
+           %{
+             table: %{
+               source: "Computatorium.registration/0 · finished Table across the filed THREE",
+               marks: path.(marks),
+               returning: path.(Enum.reverse(marks)),
+               normal: vector.(axes.up),
+               across: vector.(axes.across),
+               native_tilt: pose.table_tilt
+             },
+             cob_rise: path.(cob.rise),
+             half_ahead: cob.prospective && path.(cob.prospective),
+             two: %{source: two.source, points: path.(two.corners), size: [two.width, two.height]},
+             four: %{
+               source: four.source,
+               points: path.(four.corners),
+               size: [four.width, four.height]
+             },
+             out_from_five: path.(fifth_and_receiver),
+             filed_circuit:
+               Enum.map(filed_circuit, fn leg ->
+                 outbound = path.([leg.from, leg.toward])
+
+                 %{
+                   title: leg.title,
+                   source: leg.source,
+                   span: leg.span,
+                   outbound: outbound,
+                   returning: Enum.reverse(outbound)
+                 }
+               end),
+             oag_axes: Map.new(axes, fn {id, axis} -> {id, vector.(axis)} end),
+             transverse: %{
+               source: curve.source,
+               station: curve.station,
+               degrees: curve.degrees,
+               held: point.(curve.held),
+               axis: vector.(curve.axis),
+               developed: arc["developed"],
+               chord: arc["chord"],
+               approaching: path.(curve.approaching),
+               returning: path.(curve.returning),
+               seat_origin: point.(seat),
+               receiving_basis: Enum.map(basis, vector),
+               local: Enum.map(curve.approaching, &CardThreshold.chart(&1, seat, basis)),
+               physical_traversal: nil
+             },
+             optical: optical,
+             material_yt:
+               if(material_yt,
+                 do: %{
+                   source: "CollarRegistration.prospective/3 · elected receiving YT",
+                   outbound: path.(material_yt),
+                   returning: path.(Enum.reverse(material_yt)),
+                   mounted: nil
+                 }
+               ),
+             seventh: %{
+               office: "SEVENTH · prepared material-facing receiver",
+               source: road["registration"],
+               aperture: path.(plan["plane"]["corners"]),
+               finite: string["receiving"]["finite"]["standing"],
+               tail_contact: signed_contact(tail_contact, point),
+               ribbon_source: "operating-witness.json#/route/ribbon · archival centerline",
+               ribbon_crossings: Enum.map(ribbon_hits, &Map.update!(&1, :point, point)),
+               head: point.(string["head"]["projected"]["point"]),
+               tail: point.(string["tail"]["point"]),
+               mounted: nil
+             },
+             eighth: %{
+               office: "EIGHTH · continuing filed SEAM",
+               source: "twentieth-c-relationings.json#/seam/halfSections",
+               phase: seam["eighth"],
+               points: path.(eighth),
+               returning: path.(Enum.reverse(eighth))
+             }
+           }}
+        end)
+    }
+  end
+
+  defp signed_contact(%{point: native, parameter: parameter, inside: inside}, point),
+    do: %{point: point.(native), parameter: parameter, inside: inside}
+
+  defp signed_contact(%{"point" => native, "parameter" => parameter, "inside" => inside}, point),
+    do: %{point: point.(native), parameter: parameter, inside: inside}
+
+  defp signed_contact(_, _), do: nil
+
+  defp receiving_yt(cards, plan, road) do
+    alignment = ConstitutionalAlignment.read(cards, "A")
+    key = plan["pocket"]
+    address = plan["address"]
+
+    with %{
+           "pocket" => %{"source" => ^key, "sourceAddress" => ^address},
+           "ytTowardYt" => [terminal, _] = line
+         } <- CollarRegistration.prospective(plan, alignment, "A"),
+         true <- norm(sub(terminal, road["receivingFrame"]["center"])) < @seam_tolerance do
+      line
+    else
+      _ -> nil
+    end
+  end
+
+  defp receiving_rays(plan, road, wall) do
+    key = plan["pocket"]
+    address = plan["address"]
+
+    with %{"pocket" => ^key, "address" => ^address, "face" => "A", "target" => target} = aim <-
+           plan["opticalPurchase"],
+         true <- norm(sub(target, road["receivingFrame"]["center"])) < @seam_tolerance do
+      %{
+        target: target,
+        source: aim["source"],
+        angle: aim["includedAngle"],
+        eye: finite_ray(aim["eye"], target, wall),
+        light: finite_ray(aim["projection"], target, wall)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp finite_ray(ray, target, wall) do
+    origin = ray["origin"]
+    hit = ProjectioningManifold.incidence(wall, origin, sub(target, origin))
+
+    %{
+      origin: origin,
+      direction: ray["direction"],
+      addressed_face: ray["receiving"],
+      monitor: ray["aperture"],
+      wall: hit,
+      wall_on_segment: match?(%{inside: true, parameter: t} when t > 0 and t <= 1, hit)
+    }
+  end
+
+  defp signed_receiving_rays(nil, _), do: nil
+
+  defp signed_receiving_rays(%{eye: eye, light: light} = read, chart) do
+    point = &CardRelationings.point(&1, chart)
+    vector = &ClaspedSections.vector(&1, chart)
+    target = point.(read.target)
+
+    ray = fn source ->
+      origin = point.(source.origin)
+
+      %{
+        path: [origin, target],
+        returning: [target, origin],
+        direction: vector.(source.direction),
+        addressed_face:
+          source.addressed_face && Map.update!(source.addressed_face, "point", point),
+        monitor: source.monitor && Map.update!(source.monitor, "point", point),
+        wall: source.wall && Map.update!(source.wall, :point, point),
+        wall_on_segment: source.wall_on_segment
+      }
+    end
+
+    %{
+      target: target,
+      source: read.source,
+      angle: read.angle,
+      eye: ray.(eye),
+      light: ray.(light),
+      source_separation: norm(sub(eye.origin, light.origin)),
+      physical_passage: nil
+    }
   end
 
   @doc "Regard the filed Eye and Light against the same finite Pocketing as the elected aim."

@@ -207,6 +207,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
             stringing_custody: receipt["stringingCustody"],
+            seventh_material: filed_seventh(turn),
             budget:
               OperativeStringing.budget(
                 receipt["stringingCustody"],
@@ -293,6 +294,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
          },
          budget: OperativeStringing.budget(custody, road, :prepared),
          seated_circuit: seated_circuit(cards, holding, froms, plan, road),
+         reciprocal_regarding:
+           if(froms,
+             do:
+               AtRestHarbor.reciprocal_regarding(
+                 viewed,
+                 froms,
+                 plan,
+                 road,
+                 string,
+                 references.cob
+               )
+           ),
          two_froms: froms,
          out_by_settings: out_by_settings(frame, plan, road, string),
          inaugural_wedging: inaugural_wedging(cards, holding, frame, froms),
@@ -857,6 +870,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       interval: get_in(receipt, ["fashioningInterval", "interval"]),
       head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"]),
       stringing_custody: receipt["stringingCustody"],
+      seventh_material: filed_seventh(turn),
       budget:
         OperativeStringing.budget(
           receipt["stringingCustody"],
@@ -867,6 +881,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   defp interpolation_acquired(_), do: nil
+
+  defp filed_seventh(%{"index" => index, "reciprocalSuccession" => receipt} = turn) do
+    with %{} = phase <-
+           PublicSituationMachineTurnZero.Architecture.AtRestStorybooking.phase(turn),
+         {:ok, %{}} <-
+           PublicSituationMachineTurnZero.Architecture.AtRestStorybooking.replay(turn),
+         %{"turn" => ^index, "material" => material, "revision" => term} = claim <-
+           get_in(receipt, ["headTail", "result"]),
+         true <- material == receipt["material"] and term == receipt["revision"] do
+      %{
+        receipt: claim,
+        phase: phase,
+        aperture: turn["aperture"],
+        address: turn["address"],
+        mounted: nil
+      }
+    else
+      _ -> nil
+    end
+  end
 
   defp eligibility(cards, holding) do
     %{first: first, successor: successor} = AtRestNativeIII.locative_receipts(cards)

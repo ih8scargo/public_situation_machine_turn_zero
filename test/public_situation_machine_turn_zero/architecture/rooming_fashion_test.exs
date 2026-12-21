@@ -192,6 +192,79 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert reading.budget.stringing.paid_out == nil
     assert reading.budget.chaining.used == nil
 
+    regarding = reading.reciprocal_regarding
+
+    assert {regarding.frame, regarding.road, regarding.pocket, regarding.address, regarding.term} ==
+             {settings.frame, settings.road, settings.receiver, address, settings.revision}
+
+    assert regarding.material_contact == nil
+    forward = regarding.charts["A"]
+    reciprocal = regarding.charts["B"]
+
+    assert forward.table.marks == [
+             [4.5, 3.02, -2],
+             [5.5, 3.02, -2],
+             [6.5, 3.02, -2],
+             [7.5, 3.02, -2]
+           ]
+
+    assert forward.table.returning == Enum.reverse(forward.table.marks)
+
+    assert reciprocal.table.marks ==
+             Enum.map(forward.table.marks, &CardRelationings.point(&1, "B"))
+
+    assert reciprocal.table.returning == Enum.reverse(reciprocal.table.marks)
+    assert forward.cob_rise == [[6, 3, -2], [6, 4, -2]]
+    assert reciprocal.cob_rise == Enum.map(forward.cob_rise, &CardRelationings.point(&1, "B"))
+    assert forward.transverse.returning == Enum.reverse(forward.transverse.approaching)
+
+    assert reciprocal.transverse.approaching ==
+             Enum.map(forward.transverse.approaching, &CardRelationings.point(&1, "B"))
+
+    assert length(forward.filed_circuit) == 5
+    assert Enum.all?(forward.filed_circuit, &(&1.returning == Enum.reverse(&1.outbound)))
+    assert forward.optical.eye.addressed_face["inside"]
+    assert forward.optical.light.addressed_face["inside"]
+    assert forward.optical.source_separation > 0
+    assert forward.optical.physical_passage == nil
+    assert forward.optical.target == reading.two_froms.charts["A"].seat.toward
+    assert forward.optical.angle > 0
+
+    assert [yt_from, yt_toward] = forward.material_yt.outbound
+    assert yt_from == forward.optical.target
+    assert_vectors(yt_toward, List.update_at(yt_from, 1, &(&1 + 6)))
+    assert forward.material_yt.returning == [yt_toward, yt_from]
+
+    assert reciprocal.material_yt.outbound ==
+             Enum.map([yt_from, yt_toward], &CardRelationings.point(&1, "B"))
+
+    assert is_nil(forward.material_yt.mounted)
+
+    for office <- [:eye, :light] do
+      assert reciprocal.optical[office].path ==
+               Enum.map(forward.optical[office].path, &CardRelationings.point(&1, "B"))
+
+      assert reciprocal.optical[office].returning == Enum.reverse(reciprocal.optical[office].path)
+    end
+
+    assert forward.seventh.aperture != forward.eighth.points
+    assert forward.eighth.phase == -45
+    assert forward.eighth.returning == Enum.reverse(forward.eighth.points)
+    assert is_nil(forward.seventh.mounted)
+
+    pivoted = put_in(cards, ["native", "A", "bar_scan"], 2)
+
+    assert {:ok, altered} =
+             AtRestRestep.interpolation_read(pivoted, "personal", nil, current["frame"])
+
+    pivoted_regarding = altered.reciprocal_regarding.charts["A"]
+    assert_in_delta pivoted_regarding.transverse.degrees, 18, 1.0e-12
+    assert pivoted_regarding.transverse.approaching != forward.transverse.approaching
+    assert pivoted_regarding.table == forward.table
+    assert pivoted_regarding.cob_rise == forward.cob_rise
+    assert pivoted_regarding.eighth == forward.eighth
+    assert_in_delta pivoted_regarding.transverse.developed, forward.transverse.developed, 1.0e-12
+
     a = settings.charts["A"]
     b = settings.charts["B"]
     [x, y, z] = a.reliable.from
