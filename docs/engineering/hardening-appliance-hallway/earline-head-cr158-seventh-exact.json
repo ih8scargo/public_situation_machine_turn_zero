@@ -1,0 +1,1030 @@
+{
+  "build": "63e6b8f67519bee8971598213ac79b9e24add990",
+  "seal": "33b6c752f9b12863fd7b8ccc44f05e0e89e3d8e2",
+  "matched_packets": {
+    "A": {
+      "checks": "complete signed native packet exact to the seal, earlier independent geometry reproduced",
+      "across": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "center_in_eye_comparator": [
+          0.0,
+          -2.0,
+          0.77
+        ],
+        "center_in_groundward": [
+          0.0,
+          -2.0,
+          2.4
+        ],
+        "center_in_hip_comparator": [
+          -1.0457064103485962,
+          2.2484005768684163,
+          -0.5213616300550189
+        ],
+        "elected_half": {
+          "from": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "radius": 2.0,
+          "toward": [
+            5,
+            2.4,
+            -1
+          ]
+        },
+        "monitor": {
+          "extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "native_bounds": [
+            [
+              1.8,
+              1.5,
+              -1.01
+            ],
+            [
+              4.2,
+              3.3,
+              -0.99
+            ]
+          ],
+          "source": "a88eb119656f5fcb96f46c367ea7b78d5ee647c39a72c56f709ded42e622bc6a"
+        },
+        "oag": {
+          "bar": {
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "extent": 2.4000000000000004,
+            "forward": {
+              "elevation": 0.0,
+              "horizontal": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0,
+              "vector": [
+                2.4000000000000004,
+                0.0,
+                0
+              ]
+            },
+            "inverse": [
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "inverse_residual": 0.0,
+            "reverse": {
+              "elevation": 0.0,
+              "horizontal": [
+                -2.4000000000000004,
+                0.0,
+                -0.0
+              ],
+              "native_azimuth": 180.0,
+              "preview_azimuth": 270.0,
+              "vector": [
+                -2.4000000000000004,
+                -0.0,
+                0
+              ]
+            },
+            "source": "Computatorium.reference/0 · bar"
+          },
+          "directed_candidates": [
+            {
+              "actual_support": null,
+              "bar_angle": 90.0,
+              "bar_angle_reverse": -90.0,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  3,
+                  0,
+                  -2
+                ],
+                [
+                  3,
+                  0,
+                  -3
+                ]
+              ],
+              "extent": 1.0,
+              "forward": {
+                "elevation": 0.0,
+                "horizontal": [
+                  0,
+                  0,
+                  -1
+                ],
+                "native_azimuth": 270.0,
+                "preview_azimuth": 0.0,
+                "vector": [
+                  0,
+                  0,
+                  -1
+                ]
+              },
+              "forward_cut": {
+                "inside": false,
+                "parameter": -1.0,
+                "point": [
+                  3.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed": -1.0,
+                "uv": [
+                  0.5,
+                  -0.09999999999999998
+                ],
+                "within_signed_segment": false
+              },
+              "id": "xt-to-xt",
+              "inverse": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  0,
+                  -2
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "reverse": {
+                "elevation": 0.0,
+                "horizontal": [
+                  0,
+                  0,
+                  1
+                ],
+                "native_azimuth": 90.0,
+                "preview_azimuth": 180.0,
+                "vector": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "reverse_cut": {
+                "inside": false,
+                "parameter": 2.0,
+                "point": [
+                  3.0,
+                  0.0,
+                  -1.0
+                ],
+                "signed": 1.0,
+                "uv": [
+                  0.5,
+                  -0.09999999999999998
+                ],
+                "within_signed_segment": false
+              },
+              "source": "source-world.json#/fixed/zero_one/0–1"
+            },
+            {
+              "actual_support": null,
+              "bar_angle": null,
+              "bar_angle_reverse": null,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.0,
+                  8.4,
+                  -3.0
+                ]
+              ],
+              "extent": 6.0,
+              "forward": {
+                "elevation": 90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0.0,
+                  6.0,
+                  0.0
+                ]
+              },
+              "forward_cut": null,
+              "id": "xt-toward-yt",
+              "inverse": [
+                [
+                  3.0,
+                  8.4,
+                  -3.0
+                ],
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "reverse": {
+                "elevation": -90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  -0.0,
+                  -6.0,
+                  -0.0
+                ]
+              },
+              "reverse_cut": null,
+              "source": "CollarRegistration.prospective/3 · xtTowardYt"
+            },
+            {
+              "actual_support": null,
+              "bar_angle": null,
+              "bar_angle_reverse": null,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "extent": 6.0,
+              "forward": {
+                "elevation": 90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0.0,
+                  6.0,
+                  0.0
+                ]
+              },
+              "forward_cut": null,
+              "id": "yt-toward-yt",
+              "inverse": [
+                [
+                  4.1609359488049815,
+                  7.63,
+                  -2.0501433146141057
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "reverse": {
+                "elevation": -90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  -0.0,
+                  -6.0,
+                  -0.0
+                ]
+              },
+              "reverse_cut": null,
+              "source": "CollarRegistration.prospective/3 · ytTowardYt"
+            }
+          ]
+        },
+        "opposite_half": {
+          "from": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "radius": 2.0,
+          "toward": [
+            1,
+            2.4,
+            -1
+          ]
+        },
+        "outward": {
+          "office": "XT TOWARD YT · LEFT toward RIGHT",
+          "points": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ]
+          ]
+        },
+        "reciprocal": {
+          "office": "YT TOWARD XT · RIGHT toward LEFT",
+          "points": [
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              3.0,
+              2.4,
+              -1.0
+            ],
+            [
+              1,
+              2.4,
+              -1
+            ]
+          ]
+        },
+        "same_occurrence_material_interface": null,
+        "source": "priv/grounding/nineteenth-registration.json#/seam",
+        "span": 4.0
+      },
+      "rotary": {
+        "left": {
+          "angle": -24,
+          "axis": [
+            1,
+            0.0,
+            0
+          ],
+          "pivot": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "inverse_residual": 2.220446049250313e-16,
+          "regard_alias": "regard-toward-xt"
+        },
+        "right": {
+          "angle": 24,
+          "axis": [
+            1,
+            0.0,
+            0
+          ],
+          "pivot": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "inverse_residual": 2.220446049250313e-16,
+          "regard_alias": "regard-toward-yt"
+        }
+      },
+      "developed_centerline": 3.3914819748755,
+      "finite_sections": 49,
+      "signed_historical_cut": {
+        "forward": {
+          "inside": true,
+          "parameter": 0.7954021657658262,
+          "point": [
+            4.1816086630633045,
+            2.4,
+            -1.0
+          ],
+          "signed": 2.019925509879749,
+          "uv": [
+            0.568986396366908,
+            0.875211407987779
+          ]
+        },
+        "occurrence": {
+          "address": [
+            0,
+            0
+          ],
+          "bearing": 49.460593137499636,
+          "pocketing": "rooming:pretend/01/pocketing/02",
+          "turn": 2
+        },
+        "ordered_corners": [
+          [
+            7.541286237625805,
+            0.6039117953136977,
+            0.7095268944153457
+          ],
+          [
+            6.8349271515594054,
+            0.6039117953136977,
+            -3.2276112593114745
+          ],
+          [
+            3.4554363946452114,
+            2.656088204686302,
+            -2.6212992861936044
+          ],
+          [
+            4.161795480711611,
+            2.656088204686302,
+            1.3158388675332158
+          ]
+        ],
+        "reciprocal": {
+          "inside": true,
+          "parameter": 0.20459783423417385,
+          "point": [
+            4.1816086630633045,
+            2.4,
+            -1.0
+          ],
+          "signed": -2.019925509879749,
+          "uv": [
+            0.568986396366908,
+            0.875211407987779
+          ]
+        },
+        "source": "docs/engineering/hardening-appliance-hallway/gobbs-camera-monitor-incidence/hip-sacral-verification.json#/acquired/seventh/carried_corners",
+        "stock_margin": [
+          0.0183913369366957,
+          0.8999999999999999,
+          0.010000000000000009
+        ],
+        "supported_passage": null
+      },
+      "shortfall": 0.025,
+      "motor_advanced": false
+    },
+    "B": {
+      "checks": "complete signed native packet exact to the seal, earlier independent geometry reproduced",
+      "across": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "center_in_eye_comparator": [
+          0.0,
+          -2.0,
+          0.77
+        ],
+        "center_in_groundward": [
+          0.0,
+          -2.0,
+          2.4
+        ],
+        "center_in_hip_comparator": [
+          -1.0457064103485962,
+          2.2484005768684163,
+          -0.5213616300550189
+        ],
+        "elected_half": {
+          "from": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "radius": 2.0,
+          "toward": [
+            8.0,
+            4.02,
+            -2.0
+          ]
+        },
+        "monitor": {
+          "extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "native_bounds": [
+            [
+              1.8,
+              1.5,
+              -1.01
+            ],
+            [
+              4.2,
+              3.3,
+              -0.99
+            ]
+          ],
+          "source": "a88eb119656f5fcb96f46c367ea7b78d5ee647c39a72c56f709ded42e622bc6a"
+        },
+        "oag": {
+          "bar": {
+            "endpoints": [
+              [
+                4.8,
+                4.02,
+                -0.7
+              ],
+              [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            ],
+            "extent": 2.4000000000000004,
+            "forward": {
+              "elevation": 0.0,
+              "horizontal": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ],
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0,
+              "vector": [
+                2.4000000000000004,
+                0.0,
+                0.0
+              ]
+            },
+            "inverse": [
+              [
+                7.2,
+                4.02,
+                -0.7
+              ],
+              [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "inverse_residual": 2.220446049250313e-16,
+            "reverse": {
+              "elevation": 0.0,
+              "horizontal": [
+                -2.4000000000000004,
+                -0.0,
+                0.0
+              ],
+              "native_azimuth": 180.0,
+              "preview_azimuth": 270.0,
+              "vector": [
+                -2.4000000000000004,
+                -0.0,
+                -0.0
+              ]
+            },
+            "source": "Computatorium.reference/0 · bar"
+          },
+          "directed_candidates": [
+            {
+              "actual_support": null,
+              "bar_angle": 90.0,
+              "bar_angle_reverse": -90.0,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  6.0,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "extent": 1.0,
+              "forward": {
+                "elevation": 0.0,
+                "horizontal": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                "native_azimuth": 270.0,
+                "preview_azimuth": 0.0,
+                "vector": [
+                  0.0,
+                  -1.0,
+                  0.0
+                ]
+              },
+              "forward_cut": {
+                "inside": false,
+                "parameter": -1.0,
+                "point": [
+                  6.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "signed": -1.0,
+                "uv": [
+                  0.5,
+                  -0.09999999999999998
+                ],
+                "within_signed_segment": false
+              },
+              "id": "xt-to-xt",
+              "inverse": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  3.0199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "reverse": {
+                "elevation": 0.0,
+                "horizontal": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "native_azimuth": 90.0,
+                "preview_azimuth": 180.0,
+                "vector": [
+                  -0.0,
+                  1.0,
+                  -0.0
+                ]
+              },
+              "reverse_cut": {
+                "inside": false,
+                "parameter": 2.0,
+                "point": [
+                  6.0,
+                  4.02,
+                  0.3999999999999999
+                ],
+                "signed": 1.0,
+                "uv": [
+                  0.5,
+                  -0.09999999999999998
+                ],
+                "within_signed_segment": false
+              },
+              "source": "source-world.json#/fixed/zero_one/0–1"
+            },
+            {
+              "actual_support": null,
+              "bar_angle": null,
+              "bar_angle_reverse": null,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -8.0
+                ]
+              ],
+              "extent": 6.0,
+              "forward": {
+                "elevation": 90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0.0,
+                  0.0,
+                  -6.0
+                ]
+              },
+              "forward_cut": null,
+              "id": "xt-toward-yt",
+              "inverse": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -8.0
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "inverse_residual": 0.0,
+              "reverse": {
+                "elevation": -90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  -0.0,
+                  -0.0,
+                  6.0
+                ]
+              },
+              "reverse_cut": null,
+              "source": "CollarRegistration.prospective/3 · xtTowardYt"
+            },
+            {
+              "actual_support": null,
+              "bar_angle": null,
+              "bar_angle_reverse": null,
+              "comparator": "monitor-FOUR-projected-HERE",
+              "endpoints": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ]
+              ],
+              "extent": 6.0,
+              "forward": {
+                "elevation": 90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  0.0,
+                  0.0,
+                  -6.0
+                ]
+              },
+              "forward_cut": null,
+              "id": "yt-toward-yt",
+              "inverse": [
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -7.23
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ],
+              "inverse_residual": 8.881784197001252e-16,
+              "reverse": {
+                "elevation": -90.0,
+                "horizontal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "native_azimuth": null,
+                "preview_azimuth": null,
+                "vector": [
+                  -0.0,
+                  -0.0,
+                  6.0
+                ]
+              },
+              "reverse_cut": null,
+              "source": "CollarRegistration.prospective/3 · ytTowardYt"
+            }
+          ]
+        },
+        "opposite_half": {
+          "from": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "radius": 2.0,
+          "toward": [
+            4.0,
+            4.02,
+            -2.0
+          ]
+        },
+        "outward": {
+          "office": "XT TOWARD YT · LEFT toward RIGHT",
+          "points": [
+            [
+              4.0,
+              4.02,
+              -2.0
+            ],
+            [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            [
+              8.0,
+              4.02,
+              -2.0
+            ]
+          ]
+        },
+        "reciprocal": {
+          "office": "YT TOWARD XT · RIGHT toward LEFT",
+          "points": [
+            [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            [
+              4.0,
+              4.02,
+              -2.0
+            ]
+          ]
+        },
+        "same_occurrence_material_interface": null,
+        "source": "priv/grounding/nineteenth-registration.json#/seam",
+        "span": 4.0
+      },
+      "rotary": {
+        "left": {
+          "angle": -24,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "inverse_residual": 2.220446049250313e-16,
+          "regard_alias": "regard-toward-xt"
+        },
+        "right": {
+          "angle": 24,
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "pivot": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "inverse_residual": 2.220446049250313e-16,
+          "regard_alias": "regard-toward-yt"
+        }
+      },
+      "developed_centerline": 3.3914819748755005,
+      "finite_sections": 49,
+      "signed_historical_cut": {
+        "forward": {
+          "inside": true,
+          "parameter": 0.7954021657658262,
+          "point": [
+            7.1816086630633045,
+            4.02,
+            -2.0
+          ],
+          "signed": 2.019925509879749,
+          "uv": [
+            0.568986396366908,
+            0.875211407987779
+          ]
+        },
+        "occurrence": {
+          "address": [
+            0,
+            0
+          ],
+          "bearing": 49.460593137499636,
+          "pocketing": "rooming:pretend/01/pocketing/02",
+          "turn": 2
+        },
+        "ordered_corners": [
+          [
+            10.541286237625805,
+            5.729526894415345,
+            -0.20391179531369774
+          ],
+          [
+            9.834927151559405,
+            1.792388740688525,
+            -0.20391179531369774
+          ],
+          [
+            6.455436394645211,
+            2.398700713806395,
+            -2.2560882046863022
+          ],
+          [
+            7.161795480711611,
+            6.335838867533216,
+            -2.2560882046863022
+          ]
+        ],
+        "reciprocal": {
+          "inside": true,
+          "parameter": 0.20459783423417385,
+          "point": [
+            7.1816086630633045,
+            4.02,
+            -2.0
+          ],
+          "signed": -2.019925509879749,
+          "uv": [
+            0.568986396366908,
+            0.875211407987779
+          ]
+        },
+        "source": "docs/engineering/hardening-appliance-hallway/gobbs-camera-monitor-incidence/hip-sacral-verification.json#/acquired/seventh/carried_corners",
+        "stock_margin": [
+          0.0183913369366957,
+          0.8999999999999999,
+          0.010000000000000009
+        ],
+        "supported_passage": null
+      },
+      "shortfall": 0.025,
+      "motor_advanced": false
+    }
+  }
+}
