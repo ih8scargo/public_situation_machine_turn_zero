@@ -1455,3 +1455,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-160 RE-SEATING and Purchasing Angle
 
 - [Receiving Return](bill-xxii-janusite-atlas/reseating-cr160-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr160-reseating/entry.json). Owner-local B-first Regard, signed Head/Tail, pending Hailing provenance and single-occurrence accounting.
+
+- [Independent Closure TOWARD HERE](bill-xxii-janusite-atlas/reseating-cr160-xxv.md#independent-closure-toward-here) · [Signed replay](bill-xxii-janusite-atlas/reseating-cr160-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr160-reseating/return.json). B-first signed inverse, +64.58698724363488° on one inherited guarded fixture, repeat receipt and phase-specific accounting. Appointed opposed mounting, authorized TF-to-FT Hailing and the CR-160 material purchase remain held.
