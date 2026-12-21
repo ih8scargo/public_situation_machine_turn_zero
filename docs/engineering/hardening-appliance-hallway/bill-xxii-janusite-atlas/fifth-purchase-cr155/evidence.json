@@ -1,0 +1,1214 @@
+{
+  "executable": "09eae29bd99b3e261cbacc5e82bdd23ef48ef1dd",
+  "seal": "3eec4e1f85d902caabc6a39ebc10be44b2111d19",
+  "registration": {
+    "synthetic_only": true,
+    "records": {
+      "Owner A": {
+        "anchor": [
+          120,
+          45,
+          7
+        ],
+        "preview_m": [
+          122.87846096908265,
+          44.814359353944894,
+          6.3
+        ],
+        "local_ex_tents": [
+          1.2,
+          -0.35,
+          0.8
+        ],
+        "inverse_residual": 1.793620188084545e-15
+      },
+      "Owner B": {
+        "anchor": [
+          140,
+          32,
+          8
+        ],
+        "preview_m": [
+          142.87846096908265,
+          31.814359353944898,
+          7.3
+        ],
+        "local_ex_tents": [
+          1.2,
+          -0.35,
+          0.8
+        ],
+        "inverse_residual": 1.1102230246251565e-16
+      }
+    },
+    "frame_columns": [
+      [
+        0.8660254037844387,
+        0.49999999999999994,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0.49999999999999994,
+        -0.8660254037844387,
+        0
+      ]
+    ],
+    "m_per_ex_tent": 2,
+    "synthetic_tick": 12,
+    "valid_for_synthetic_ticks": 5,
+    "illustrative_accuracy_m": 0.5,
+    "sample_direction": [
+      0.6,
+      0,
+      -0.8
+    ],
+    "preview_local_heading": 36.86989764584402,
+    "preview_survey_heading": 6.869897645844026,
+    "vertical_or_zero_heading": null,
+    "foreign_anchor_inverse_error": 11.937336386313321,
+    "confirmed_registration": null,
+    "authorized_disclosure": null,
+    "prospective_fixture_controls": [
+      [
+        "Coordinate alone",
+        "Heading and owner consent remain unset"
+      ],
+      [
+        "Valid scoped outgoing preview",
+        "Human reviews recipient, precision, duration and exact payload"
+      ],
+      [
+        "Wrong, missing or forwarded recipient",
+        "Refuse rather than fall back to another account"
+      ],
+      [
+        "Stale, withdrawn or replayed scope",
+        "Refuse future retrieval. Retained copies are outside revocation"
+      ],
+      [
+        "No independently authorized B→A disclosure",
+        "Keep B’s private state and original A Standing"
+      ]
+    ]
+  },
+  "native_A_B_max_inverse": 4.440892098500626e-16,
+  "oag_controls": {
+    "A": {
+      "count": 8,
+      "native": [
+        0.0,
+        270.0,
+        90.0,
+        180.0,
+        null
+      ],
+      "preview": [
+        90.0,
+        0.0,
+        180.0,
+        270.0,
+        null
+      ],
+      "basis": {
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "east": [
+          1,
+          0,
+          0
+        ],
+        "native_convention": "Plan atan2(south, east), increasing from native +X toward +Z",
+        "north": [
+          0,
+          0,
+          -1
+        ],
+        "preview_convention": "Unelected local preview atan2(east, north), increasing from −Z toward +X"
+      }
+    },
+    "B": {
+      "count": 8,
+      "native": [
+        0.0,
+        270.0,
+        90.0,
+        180.0,
+        null
+      ],
+      "preview": [
+        90.0,
+        0.0,
+        180.0,
+        270.0,
+        null
+      ],
+      "basis": {
+        "up": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "east": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "native_convention": "Plan atan2(south, east), increasing from native +X toward +Z",
+        "north": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "preview_convention": "Unelected local preview atan2(east, north), increasing from −Z toward +X"
+      }
+    }
+  },
+  "rays": {
+    "NINTH Eye": [
+      [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      [
+        4.5,
+        6.5,
+        1.5
+      ]
+    ],
+    "Independent Light": [
+      [
+        3,
+        3.63,
+        -1
+      ],
+      [
+        4.5,
+        6.5,
+        1.5
+      ]
+    ],
+    "Voicing first leg": [
+      [
+        3,
+        1.568,
+        -2.9570000000000003
+      ],
+      [
+        3,
+        1.5,
+        -3.055
+      ]
+    ],
+    "Bellows 0 sight": [
+      [
+        3,
+        1.63,
+        -3
+      ],
+      [
+        3,
+        2.4,
+        -1.035
+      ]
+    ]
+  },
+  "planes": {
+    "NINTH Eye": {
+      "cb:glass": [
+        {
+          "parameter": 0.4368888888888889,
+          "reverse_parameter": 0.5631111111111111,
+          "plane_point_A": [
+            3.655333333333333,
+            3.757648888888889,
+            -1.034
+          ],
+          "plane_point_B": [
+            6.655333333333333,
+            3.9859999999999998,
+            -3.357648888888889
+          ],
+          "unit_incidence": 0.6619300659025645,
+          "reverse_unit_incidence": -0.6619300659025645,
+          "rectangular_edge_margin": -0.707648888888889,
+          "finite_forward_point": null,
+          "inside_source_segment": true
+        },
+        {
+          "parameter": 0.4388888888888889,
+          "reverse_parameter": 0.5611111111111111,
+          "plane_point_A": [
+            3.658333333333333,
+            3.7673888888888887,
+            -1.025
+          ],
+          "plane_point_B": [
+            6.658333333333333,
+            3.9949999999999997,
+            -3.3673888888888888
+          ],
+          "unit_incidence": 0.6619300659025645,
+          "reverse_unit_incidence": -0.6619300659025645,
+          "rectangular_edge_margin": -0.7173888888888889,
+          "finite_forward_point": null,
+          "inside_source_segment": true
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": 0.44222222222222224,
+          "reverse_parameter": 0.5577777777777777,
+          "plane_point_A": [
+            3.663333333333333,
+            3.783622222222222,
+            -1.01
+          ],
+          "plane_point_B": [
+            6.663333333333333,
+            4.01,
+            -3.3836222222222223
+          ],
+          "unit_incidence": 0.6619300659025645,
+          "reverse_unit_incidence": -0.6619300659025645,
+          "rectangular_edge_margin": -0.4836222222222224,
+          "finite_forward_point": null,
+          "inside_source_segment": true
+        },
+        {
+          "parameter": 0.4466666666666666,
+          "reverse_parameter": 0.5533333333333333,
+          "plane_point_A": [
+            3.67,
+            3.8052666666666664,
+            -0.9900000000000002
+          ],
+          "plane_point_B": [
+            6.67,
+            4.029999999999999,
+            -3.4052666666666664
+          ],
+          "unit_incidence": 0.6619300659025645,
+          "reverse_unit_incidence": -0.6619300659025645,
+          "rectangular_edge_margin": -0.5052666666666665,
+          "finite_forward_point": null,
+          "inside_source_segment": true
+        }
+      ]
+    },
+    "Independent Light": {
+      "cb:glass": [
+        {
+          "parameter": -0.013600000000000011,
+          "reverse_parameter": 1.0135999999999998,
+          "plane_point_A": [
+            2.9796,
+            3.5909679999999997,
+            -1.034
+          ],
+          "plane_point_B": [
+            5.9796,
+            3.9859999999999998,
+            -3.190968
+          ],
+          "unit_incidence": 0.6110862306004766,
+          "reverse_unit_incidence": -0.6110862306004766,
+          "rectangular_edge_margin": -0.5409679999999999,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        },
+        {
+          "parameter": -0.009999999999999964,
+          "reverse_parameter": 1.01,
+          "plane_point_A": [
+            2.985,
+            3.6013,
+            -1.025
+          ],
+          "plane_point_B": [
+            5.984999999999999,
+            3.9949999999999997,
+            -3.2013000000000003
+          ],
+          "unit_incidence": 0.6110862306004766,
+          "reverse_unit_incidence": -0.6110862306004766,
+          "rectangular_edge_margin": -0.5513000000000003,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": -0.0040000000000000036,
+          "reverse_parameter": 1.004,
+          "plane_point_A": [
+            2.9939999999999998,
+            3.6185199999999997,
+            -1.01
+          ],
+          "plane_point_B": [
+            5.994,
+            4.01,
+            -3.21852
+          ],
+          "unit_incidence": 0.6110862306004766,
+          "reverse_unit_incidence": -0.6110862306004766,
+          "rectangular_edge_margin": -0.3185199999999999,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        },
+        {
+          "parameter": 0.0040000000000000036,
+          "reverse_parameter": 0.9960000000000001,
+          "plane_point_A": [
+            3.0060000000000002,
+            3.64148,
+            -0.99
+          ],
+          "plane_point_B": [
+            6.006,
+            4.029999999999999,
+            -3.24148
+          ],
+          "unit_incidence": 0.6110862306004766,
+          "reverse_unit_incidence": -0.6110862306004766,
+          "rectangular_edge_margin": -0.34148000000000023,
+          "finite_forward_point": null,
+          "inside_source_segment": true
+        }
+      ]
+    },
+    "Voicing first leg": {
+      "cb:glass": [
+        {
+          "parameter": -19.622448979591866,
+          "reverse_parameter": 20.622448979591866,
+          "plane_point_A": [
+            3.0,
+            2.902326530612248,
+            -1.034
+          ],
+          "plane_point_B": [
+            6.0,
+            3.9859999999999998,
+            -2.502326530612248
+          ],
+          "unit_incidence": -0.8215881135914234,
+          "reverse_unit_incidence": 0.8215881135914234,
+          "rectangular_edge_margin": 0.14767346938775194,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        },
+        {
+          "parameter": -19.714285714285744,
+          "reverse_parameter": 20.714285714285744,
+          "plane_point_A": [
+            3.0,
+            2.908571428571432,
+            -1.0250000000000001
+          ],
+          "plane_point_B": [
+            6.0,
+            3.994999999999999,
+            -2.508571428571432
+          ],
+          "unit_incidence": -0.8215881135914234,
+          "reverse_unit_incidence": 0.8215881135914234,
+          "rectangular_edge_margin": 0.1414285714285679,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": -19.86734693877554,
+          "reverse_parameter": 20.867346938775537,
+          "plane_point_A": [
+            3.0,
+            2.918979591836738,
+            -1.01
+          ],
+          "plane_point_B": [
+            6.0,
+            4.01,
+            -2.518979591836738
+          ],
+          "unit_incidence": -0.8215881135914234,
+          "reverse_unit_incidence": 0.8215881135914234,
+          "rectangular_edge_margin": 0.38102040816326177,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        },
+        {
+          "parameter": -20.0714285714286,
+          "reverse_parameter": 21.071428571428605,
+          "plane_point_A": [
+            3.0,
+            2.932857142857146,
+            -0.99
+          ],
+          "plane_point_B": [
+            6.0,
+            4.029999999999999,
+            -2.532857142857146
+          ],
+          "unit_incidence": -0.8215881135914234,
+          "reverse_unit_incidence": 0.8215881135914234,
+          "rectangular_edge_margin": 0.3671428571428539,
+          "finite_forward_point": null,
+          "inside_source_segment": false
+        }
+      ]
+    },
+    "Bellows 0 sight": {
+      "cb:glass": [
+        {
+          "parameter": 1.0005089058524173,
+          "reverse_parameter": -0.0005089058524172467,
+          "plane_point_A": [
+            3.0,
+            2.400391857506361,
+            -1.034
+          ],
+          "plane_point_B": [
+            6.0,
+            3.9859999999999998,
+            -2.000391857506361
+          ],
+          "unit_incidence": 0.9310679007483234,
+          "reverse_unit_incidence": -0.9310679007483234,
+          "rectangular_edge_margin": 0.6496081424936389,
+          "finite_forward_point": [
+            3.0,
+            2.400391857506361,
+            -1.034
+          ],
+          "inside_source_segment": false
+        },
+        {
+          "parameter": 1.005089058524173,
+          "reverse_parameter": -0.005089058524173033,
+          "plane_point_A": [
+            3.0,
+            2.403918575063613,
+            -1.0250000000000001
+          ],
+          "plane_point_B": [
+            6.0,
+            3.994999999999999,
+            -2.0039185750636133
+          ],
+          "unit_incidence": 0.9310679007483234,
+          "reverse_unit_incidence": -0.9310679007483234,
+          "rectangular_edge_margin": 0.6460814249363867,
+          "finite_forward_point": [
+            3.0,
+            2.403918575063613,
+            -1.0250000000000001
+          ],
+          "inside_source_segment": false
+        }
+      ],
+      "cb:monitor": [
+        {
+          "parameter": 1.0127226463104326,
+          "reverse_parameter": -0.012722646310432524,
+          "plane_point_A": [
+            3.0,
+            2.409796437659033,
+            -1.0099999999999998
+          ],
+          "plane_point_B": [
+            6.0,
+            4.01,
+            -2.009796437659033
+          ],
+          "unit_incidence": 0.9310679007483234,
+          "reverse_unit_incidence": -0.9310679007483234,
+          "rectangular_edge_margin": 0.8902035623409668,
+          "finite_forward_point": [
+            3.0,
+            2.409796437659033,
+            -1.0099999999999998
+          ],
+          "inside_source_segment": false
+        },
+        {
+          "parameter": 1.0229007633587786,
+          "reverse_parameter": -0.022900763358778588,
+          "plane_point_A": [
+            3.0,
+            2.417633587786259,
+            -0.9900000000000002
+          ],
+          "plane_point_B": [
+            6.0,
+            4.029999999999999,
+            -2.0176335877862592
+          ],
+          "unit_incidence": 0.9310679007483234,
+          "reverse_unit_incidence": -0.9310679007483234,
+          "rectangular_edge_margin": 0.8823664122137407,
+          "finite_forward_point": [
+            3.0,
+            2.417633587786259,
+            -0.9900000000000002
+          ],
+          "inside_source_segment": false
+        }
+      ]
+    }
+  },
+  "stock_spans": {
+    "cb:glass": [
+      -1.034,
+      -1.025
+    ],
+    "cb:monitor": [
+      -1.01,
+      -0.99
+    ]
+  },
+  "open_axial_interval": 0.014999999999999902,
+  "ribbon_nominal_excess": 0.0250000000000001,
+  "eye_to_voicing_signed_plane_difference_A": [
+    -0.6553333333333331,
+    -0.8553223582766409,
+    0.0
+  ],
+  "difference_is_a_comparison_only": true,
+  "bellows": [
+    {
+      "index": 0,
+      "angle": 0,
+      "center_A": [
+        3.0,
+        2.4,
+        -1.035
+      ],
+      "center_B": [
+        6.0,
+        3.9849999999999994,
+        -2.0
+      ],
+      "ordered_corners_A": [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ]
+      ],
+      "ordered_corners_B": [
+        [
+          5.6899999999999995,
+          3.9849999999999994,
+          -1.69
+        ],
+        [
+          6.3100000000000005,
+          3.9849999999999994,
+          -1.69
+        ],
+        [
+          6.3100000000000005,
+          3.9849999999999994,
+          -2.31
+        ],
+        [
+          5.6899999999999995,
+          3.9849999999999994,
+          -2.31
+        ]
+      ],
+      "normal_A": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "normal_B": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "edges": [
+        0.6200000000000001,
+        0.6200000000000001
+      ],
+      "filed_fit": true,
+      "native_occlusion": null,
+      "mounted_FIFTH": null
+    },
+    {
+      "index": 1,
+      "angle": 12,
+      "center_A": [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      "center_B": [
+        6.0196671593395745,
+        4.172120521735983,
+        -2.0
+      ],
+      "ordered_corners_A": [
+        [
+          2.7164414031120954,
+          2.09,
+          -0.7834268541105112
+        ],
+        [
+          3.3228929155670546,
+          2.09,
+          -0.9123321024175219
+        ],
+        [
+          3.3228929155670546,
+          2.71,
+          -0.9123321024175219
+        ],
+        [
+          2.7164414031120954,
+          2.71,
+          -0.7834268541105112
+        ]
+      ],
+      "ordered_corners_B": [
+        [
+          5.716441403112095,
+          4.236573145889489,
+          -1.69
+        ],
+        [
+          6.322892915567055,
+          4.107667897582478,
+          -1.69
+        ],
+        [
+          6.322892915567055,
+          4.107667897582478,
+          -2.31
+        ],
+        [
+          5.716441403112095,
+          4.236573145889489,
+          -2.31
+        ]
+      ],
+      "normal_A": [
+        0.20791169081775943,
+        -0.0,
+        0.9781476007338057
+      ],
+      "normal_B": [
+        0.20791169081775943,
+        0.9781476007338057,
+        0.0
+      ],
+      "edges": [
+        0.6199999999999997,
+        0.6200000000000001
+      ],
+      "filed_fit": true,
+      "native_occlusion": [
+        3.0181856205033464,
+        2.3419954410192547,
+        -1.01
+      ],
+      "mounted_FIFTH": null
+    },
+    {
+      "index": 2,
+      "angle": 24,
+      "center_A": [
+        3.077809088121659,
+        2.4,
+        -0.6689370212317798
+      ],
+      "center_B": [
+        6.0778090881216595,
+        4.35106297876822,
+        -2.0
+      ],
+      "ordered_corners_A": [
+        [
+          2.794609996252453,
+          2.09,
+          -0.5428486618782817
+        ],
+        [
+          3.3610081799908653,
+          2.09,
+          -0.7950253805852778
+        ],
+        [
+          3.3610081799908653,
+          2.71,
+          -0.7950253805852778
+        ],
+        [
+          2.794609996252453,
+          2.71,
+          -0.5428486618782817
+        ]
+      ],
+      "ordered_corners_B": [
+        [
+          5.794609996252452,
+          4.477151338121718,
+          -1.69
+        ],
+        [
+          6.361008179990865,
+          4.224974619414722,
+          -1.69
+        ],
+        [
+          6.361008179990865,
+          4.224974619414722,
+          -2.31
+        ],
+        [
+          5.794609996252452,
+          4.477151338121718,
+          -2.31
+        ]
+      ],
+      "normal_A": [
+        0.40673664307580026,
+        -0.0,
+        0.913545457642601
+      ],
+      "normal_B": [
+        0.40673664307580026,
+        0.913545457642601,
+        0.0
+      ],
+      "edges": [
+        0.6199999999999999,
+        0.6200000000000001
+      ],
+      "filed_fit": true,
+      "native_occlusion": [
+        3.066424668390522,
+        2.287339597409632,
+        -1.01
+      ],
+      "mounted_FIFTH": null
+    },
+    {
+      "index": 3,
+      "angle": 36,
+      "center_A": [
+        3.1718847050625474,
+        2.4,
+        -0.5059932729367741
+      ],
+      "center_B": [
+        6.171884705062547,
+        4.514006727063226,
+        -2.0
+      ],
+      "ordered_corners_A": [
+        [
+          2.9210894368063136,
+          2.09,
+          -0.32377984472610744
+        ],
+        [
+          3.422679973318781,
+          2.09,
+          -0.6882067011474408
+        ],
+        [
+          3.422679973318781,
+          2.71,
+          -0.6882067011474408
+        ],
+        [
+          2.9210894368063136,
+          2.71,
+          -0.32377984472610744
+        ]
+      ],
+      "ordered_corners_B": [
+        [
+          5.921089436806314,
+          4.696220155273892,
+          -1.69
+        ],
+        [
+          6.422679973318781,
+          4.331793298852559,
+          -1.69
+        ],
+        [
+          6.422679973318781,
+          4.331793298852559,
+          -2.31
+        ],
+        [
+          5.921089436806314,
+          4.696220155273892,
+          -2.31
+        ]
+      ],
+      "normal_A": [
+        0.587785252292473,
+        -0.0,
+        0.8090169943749476
+      ],
+      "normal_B": [
+        0.587785252292473,
+        0.8090169943749476,
+        0.0
+      ],
+      "edges": [
+        0.6200000000000001,
+        0.6200000000000001
+      ],
+      "filed_fit": true,
+      "native_occlusion": [
+        3.1371490138189184,
+        2.2443928897113814,
+        -1.01
+      ],
+      "mounted_FIFTH": null
+    }
+  ],
+  "default_pocket_FOUR": {
+    "center_A": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "normal_A": [
+      0.7739572992033212,
+      -0.0,
+      0.6332377902572627
+    ],
+    "corners_A": [
+      [
+        2.8944603682904564,
+        -0.3700000000000001,
+        -0.5022287162074637
+      ],
+      [
+        5.427411529319507,
+        -0.3700000000000001,
+        -3.5980579130207477
+      ],
+      [
+        5.427411529319507,
+        3.63,
+        -3.5980579130207477
+      ],
+      [
+        2.8944603682904564,
+        3.63,
+        -0.5022287162074637
+      ]
+    ],
+    "corners_B": [
+      [
+        5.894460368290456,
+        4.517771283792536,
+        0.77
+      ],
+      [
+        8.427411529319507,
+        1.4219420869792518,
+        0.77
+      ],
+      [
+        8.427411529319507,
+        1.4219420869792518,
+        -3.23
+      ],
+      [
+        5.894460368290456,
+        4.517771283792536,
+        -3.23
+      ]
+    ],
+    "receiver": [
+      "rooming:pretend/01/pocketing/01",
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "OUT_comparison": {
+    "A": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.7535533905932734,
+        -0.6464466094067259
+      ]
+    ],
+    "B": [
+      [
+        6.0,
+        4.02,
+        -2.0
+      ],
+      [
+        6.0,
+        4.3735533905932735,
+        -2.3535533905932735
+      ]
+    ],
+    "reciprocal_A": [
+      [
+        3,
+        2.4,
+        -1
+      ],
+      [
+        3.0,
+        2.0464466094067264,
+        -1.353553390593274
+      ]
+    ],
+    "from_bellows_center_A": [
+      0.0,
+      0.3535533905932735,
+      0.388553390593274
+    ],
+    "from_bellows_center_B": [
+      0.0,
+      0.388553390593274,
+      -0.3535533905932735
+    ],
+    "hit_default_FOUR_plane": {
+      "parameter": 1.043062831254881,
+      "reverse_parameter": -0.04306283125488117,
+      "plane_point_A": [
+        3.0,
+        2.7687784005919824,
+        -0.6312215994080167
+      ],
+      "plane_point_B": [
+        6.0,
+        4.388778400591983,
+        -2.3687784005919825
+      ],
+      "unit_incidence": 0.4477667355944955,
+      "reverse_unit_incidence": -0.4477667355944955,
+      "rectangular_edge_margin": null,
+      "finite_forward_point": null,
+      "inside_source_segment": false,
+      "ordered_FOUR_uv": [
+        0.04166666666666655,
+        0.7846946001479956
+      ],
+      "inside_ordered_FOUR": true
+    },
+    "hit_bellows_plane": {
+      "parameter": -0.09899494936611634,
+      "reverse_parameter": 1.0989949493661164,
+      "plane_point_A": [
+        3.0,
+        2.365,
+        -1.035
+      ],
+      "plane_point_B": [
+        6.0,
+        3.9849999999999994,
+        -1.9650000000000003
+      ],
+      "unit_incidence": 0.7071067811865481,
+      "reverse_unit_incidence": -0.7071067811865481,
+      "rectangular_edge_margin": null,
+      "finite_forward_point": null,
+      "inside_source_segment": false
+    },
+    "actual_FIFTH": null
+  },
+  "curvature": {
+    "addresses": [
+      95,
+      96,
+      97
+    ],
+    "points_A": [
+      [
+        4.496788384857905,
+        -0.9895833333333333,
+        -3.0981046938452157
+      ],
+      [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      [
+        4.496788384857905,
+        -1.0104166666666667,
+        -2.901895306154785
+      ]
+    ],
+    "points_B": [
+      [
+        7.496788384857905,
+        1.9218953061547839,
+        1.3895833333333334
+      ],
+      [
+        7.5,
+        2.019999999999999,
+        1.4
+      ],
+      [
+        7.496788384857905,
+        2.1181046938452144,
+        1.4104166666666669
+      ]
+    ],
+    "menger_curvature_per_ex_tent": 0.6592423264385472,
+    "radius_ex_tents": 1.5168928933952746,
+    "tangent_A": [
+      0.0,
+      -0.10558556779863283,
+      0.9944102211223698
+    ],
+    "normal_A": [
+      -1.0,
+      -0.0,
+      0.0
+    ],
+    "binormal_A": [
+      0.0,
+      -0.9944102211223698,
+      -0.10558556779863285
+    ],
+    "tangent_B": [
+      0.0,
+      0.9944102211223698,
+      0.10558556779863283
+    ],
+    "normal_B": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "binormal_B": [
+      0.0,
+      -0.10558556779863285,
+      0.9944102211223698
+    ],
+    "physical_FIFTH_binding": null
+  },
+  "curvature_stride2": {
+    "addresses": [
+      94,
+      96,
+      98
+    ],
+    "points_A": [
+      [
+        4.4871672920607155,
+        -0.9791666666666667,
+        -3.1957892883300776
+      ],
+      [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      [
+        4.4871672920607155,
+        -1.0208333333333335,
+        -2.8042107116699233
+      ]
+    ],
+    "points_B": [
+      [
+        7.4871672920607155,
+        1.824210711669922,
+        1.3791666666666669
+      ],
+      [
+        7.5,
+        2.019999999999999,
+        1.4
+      ],
+      [
+        7.4871672920607155,
+        2.2157892883300763,
+        1.4208333333333334
+      ]
+    ],
+    "menger_curvature_per_ex_tent": 0.6592344585817669,
+    "radius_ex_tents": 1.5169109972669412,
+    "tangent_A": [
+      0.0,
+      -0.10580958595447296,
+      0.9943864095612647
+    ],
+    "normal_A": [
+      -1.0,
+      -8.533818286120276e-15,
+      -9.08057240910496e-16
+    ],
+    "binormal_A": [
+      8.581994086067106e-15,
+      -0.9943864095612645,
+      -0.10580958595447293
+    ],
+    "tangent_B": [
+      0.0,
+      0.9943864095612647,
+      0.10580958595447296
+    ],
+    "normal_B": [
+      -1.0,
+      -9.08057240910496e-16,
+      8.533818286120276e-15
+    ],
+    "binormal_B": [
+      8.581994086067106e-15,
+      -0.10580958595447293,
+      0.9943864095612645
+    ],
+    "physical_FIFTH_binding": null
+  },
+  "matched_footing_face_count": 180,
+  "finiteness": {
+    "physical_Wedging": null,
+    "loaded_Footing_clearance": null,
+    "actual_resounding": null,
+    "registration_to_disclosure_contract": null,
+    "actual_FIFTH_contact": null,
+    "actual_finite_line": null
+  }
+}

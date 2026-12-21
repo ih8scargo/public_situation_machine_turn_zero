@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="835.2pt" height="446.4pt" viewBox="0 0 835.2 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>CR-155 public-source and synthetic comparator only.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4
+L 835.2 446.4
+L 835.2 0
+L 0 0
+z
+" style="fill: #f7fafb"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 83.52 195.456
+L 279.95904 195.456
+L 279.95904 172.656
+L 83.52 172.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a3048" x="181.73952" y="186.539438" transform="rotate(-0 181.73952 186.539438)">Motion of evidence</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 279.95904 195.456
+L 560.58624 195.456
+L 560.58624 172.656
+L 279.95904 172.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a3048" x="420.27264" y="186.539438" transform="rotate(-0 420.27264 186.539438)">Required source/authority</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 560.58624 195.456
+L 785.088 195.456
+L 785.088 172.656
+L 560.58624 172.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a3048" x="672.83712" y="186.539438" transform="rotate(-0 672.83712 186.539438)">Return</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 83.52 218.256
+L 279.95904 218.256
+L 279.95904 195.456
+L 83.52 195.456
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="103.163904" y="209.339438" transform="rotate(-0 103.163904 209.339438)">No Resounding</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 279.95904 218.256
+L 560.58624 218.256
+L 560.58624 195.456
+L 279.95904 195.456
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="308.02176" y="209.339438" transform="rotate(-0 308.02176 209.339438)">Private owner-local Pocketings</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 560.58624 218.256
+L 785.088 218.256
+L 785.088 195.456
+L 560.58624 195.456
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="583.036416" y="209.339438" transform="rotate(-0 583.036416 209.339438)">Read-only owner-local Return</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 83.52 241.056
+L 279.95904 241.056
+L 279.95904 218.256
+L 83.52 218.256
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="103.163904" y="232.139438" transform="rotate(-0 103.163904 232.139438)">A → B</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 279.95904 241.056
+L 560.58624 241.056
+L 560.58624 218.256
+L 279.95904 218.256
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="308.02176" y="232.139438" transform="rotate(-0 308.02176 232.139438)">A furnishing and specific eligible B receiver</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 560.58624 241.056
+L 785.088 241.056
+L 785.088 218.256
+L 560.58624 218.256
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="583.036416" y="232.139438" transform="rotate(-0 583.036416 232.139438)">B receives only the allowed source</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 83.52 263.856
+L 279.95904 263.856
+L 279.95904 241.056
+L 83.52 241.056
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="103.163904" y="254.939438" transform="rotate(-0 103.163904 254.939438)">B → A</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 279.95904 263.856
+L 560.58624 263.856
+L 560.58624 241.056
+L 279.95904 241.056
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="308.02176" y="254.939438" transform="rotate(-0 308.02176 254.939438)">Separate B furnishing and eligible A receiver</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 560.58624 263.856
+L 785.088 263.856
+L 785.088 241.056
+L 560.58624 241.056
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="583.036416" y="254.939438" transform="rotate(-0 583.036416 254.939438)">A recovers the original source context</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 83.52 286.656
+L 279.95904 286.656
+L 279.95904 263.856
+L 83.52 263.856
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="103.163904" y="277.739438" transform="rotate(-0 103.163904 277.739438)">No B authorization</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 279.95904 286.656
+L 560.58624 286.656
+L 560.58624 263.856
+L 279.95904 263.856
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="308.02176" y="277.739438" transform="rotate(-0 308.02176 277.739438)">No B provenance or location disclosed</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 560.58624 286.656
+L 785.088 286.656
+L 785.088 263.856
+L 560.58624 263.856
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="583.036416" y="277.739438" transform="rotate(-0 583.036416 277.739438)">A still has private Regarding</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 83.52 309.456
+L 279.95904 309.456
+L 279.95904 286.656
+L 83.52 286.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="103.163904" y="300.539438" transform="rotate(-0 103.163904 300.539438)">Wrong or withdrawn receiver</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 279.95904 309.456
+L 560.58624 309.456
+L 560.58624 286.656
+L 279.95904 286.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="308.02176" y="300.539438" transform="rotate(-0 308.02176 300.539438)">Refuse future access</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 560.58624 309.456
+L 785.088 309.456
+L 785.088 286.656
+L 560.58624 286.656
+z
+" style="fill: #ffffff; stroke: #a6b8c5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="583.036416" y="300.539438" transform="rotate(-0 583.036416 300.539438)">Previously observed copies remain external</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #187789" x="45.936" y="26.784" transform="rotate(-0 45.936 26.784)">CR-155  /  03    REGARDING GAGING</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="45.936" y="54.9072" transform="rotate(-0 45.936 54.9072)">Pocketings and optional A–B–A Resounding</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1a3048" transform="translate(45.936 84.778188)">Without Resounding, each owner's private Pocketings remain at that owner's Standing. Each outward furnishing requires its own</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #1a3048" transform="translate(45.936 95.976)">authorization.</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="45.936" y="401.76" transform="rotate(-0 45.936 401.76)">Owner A / Owner B   ·   executable 09eae29bd99b3e261cbacc5e82bdd23ef48ef1dd   ·   seal 3eec4e1f85d9</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a3048" x="45.936" y="423.1872" transform="rotate(-0 45.936 423.1872)">ReceivedHailing · existing source/receiver checks · CR-155 bounded synthetic Storybooking</text>
+  </g>
+ </g>
+</svg>

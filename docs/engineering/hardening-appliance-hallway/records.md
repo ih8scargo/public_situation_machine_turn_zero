@@ -1351,3 +1351,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-155 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr155-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr155-receiving/return.json). ZEROETH receipt at continuing Bill locality. Warranted executable 09eae29b, seal 3eec4e1f. Bounded synthetic Registrationing and signed FIFTH inquiry received.
+
+## Bill Green XXVI · CR-155 Registrationing and FIFTH signed source Return
+
+[Signed Return and eight Gagings](bill-xxii-janusite-atlas/fifth-purchase-cr155-xxvi.md) · [Signed public-source and synthetic replay evidence](bill-xxii-janusite-atlas/fifth-purchase-cr155/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr155-source-audit/return.json). Exact 09eae29b. Signed Bellows 0 and finite .50 OUT end before their respective compared receiver planes. Source coil curvature at 96 recovered. Human disclosure, actual FIFTH, swept mounting and consequential TURN remain held.
