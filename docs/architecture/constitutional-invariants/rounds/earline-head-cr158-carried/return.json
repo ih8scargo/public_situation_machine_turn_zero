@@ -1,0 +1,267 @@
+{
+  "entry": {
+    "commit": "1afad41e58332ea5d667ae778318162278b8af5b",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr158-carried/entry.json"
+  },
+  "candidate": "80624821615557424d80fffcc4e63ef440c40633",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-head-cr158-carried/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr158-carried.json",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr158-carried.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "13c761f62fb0e469e99aa66261273e415ae5ad9b",
+    "profile": "Documentary baseline. Integrated Gobbs CR-157 executable a59491c6a1ca9e98c908e6ea491c9f9b56fffcae, warranted at seal eeca8d10b00a8b4c999dbf3eab0b21ab49d4030b."
+  },
+  "register": {
+    "commit": "80624821615557424d80fffcc4e63ef440c40633",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Carry the existing lawful Quadranglingmenting source."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Carry the separate SIX CUBICAL framing and Groundward Standing."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Keep actual seated Eye, lower ZERO and the independent Light in exact native and finite source-comparison scopes."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Retain the appointed Camera locality and entering-state witness."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Actual two-Toe stitching and signed native mount remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Keep signed JANUSITE material intervals and conservation in their exact scope."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Carry appointed U13, U5 contrary evidence and the physical mount hold."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve the N18/M19 and directed half-turn witnesses and outstanding integrated operands."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Retain the declared Registry gap and the existing consequential guard."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "ONE Rod last evidenced with Head A at S. No release or reciprocal acknowledgment occurred during this witness."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Three exact authored centerings and N13│E14 preserved. The E-Merging-Menting physical binding remains unappointed."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Preserve fixed Table and particular Camera references."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Finite centered and adverse source probes retain separate center and face bounds. Human issuing basis, shared machine frame, source-bound Bunting and supported mounted passage remain held."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Own draft/Folder and authored source preserved with exact settled Return and TURN zero. No material or reciprocal consent receipt elected by Regarding."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "137 dependencies; 78 focused and 760 aggregate native with zero failures and one skip, 325 JS, assets and warnings-as-errors compiled on a59491c6.",
+      "evidence": {
+        "commit": "80624821615557424d80fffcc4e63ef440c40633",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-carried.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both independent owner chart orders open exact CR-157 TupleShip, Caging, Ribbon sides, explicit Door and helical previews, and regain exact settled state and TURN 0. No grant or material advancement observed. Intermediate B yaw reset reproduced.",
+      "evidence": {
+        "commit": "80624821615557424d80fffcc4e63ef440c40633",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-carried.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Both native packets match Gobbs seal. Isolated CR-158 center, coil, Table, optics, Bunting and Cage source fields compare identical with 08831383.",
+      "evidence": {
+        "commit": "80624821615557424d80fffcc4e63ef440c40633",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr158-carried.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back immutable published Return, study plates, public index and exact issue pointer after publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Documentary independent evidence and bounded synthetic ordinary witness."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Sounding Rod with Head A at S. Future reciprocal passage requires explicit release and acknowledgment at the actual station.",
+    "Mounted U13 CENTER, two contacts, signed Bearing and transverse axis, maximum UP, actual CENTER→HERE, 135° LOCKING, physical stitching and integrated qualification held.",
+    "Actual finite mounted support, loaded travel, XT attachments, supported Collar/Valve and cloth, lawful positional Filing, prior motor restraints and all sixteen operative slots remain held.",
+    "CR-153 dimensional election, actual finite Glass/Ribbon/Ring fit, actual PRETEND Folder-square binding and consequential advancement remain held.",
+    "CR-154 N│E physical registration, E-Merging-Menting attachment, mounted azimuth bearing, finite swept SEAM and loaded traversal remain held.",
+    "Human-confirmed Registrationing and scoped owner-to-owner Invitationing or Resounding cannot be inferred from native OAG, an ordinary opening or chart reciprocity.",
+    "FIFTH source purchase, curvature transmission and supported Footing/Valve/Collar fit are pending exact evidence.",
+    "CR-156 Y4 is a Human-elected PRETEND vertical bound. Finite horizontal registration, actual seatedCeiling, rear furnished PANE, supported YT-through-XT, native same-occurrence inflow and authorized material passage remain held.",
+    "CR-157 independent Letter Cage, upper/lower ZERO, Flat/Ribbon lineage and view-only action preserve source, owners and TURN. Crystal Ball registered envelope, actual Elevator/coil fitting and occurrence-relative PIN remain held. Mere chart transport gives no authority or reciprocal release.",
+    "CR-158 same-occurrence Human (0,0) and machine (0,0) common signed frame transform, through-center OAG-to-Bunting source/revision connection, mounted curvature/receiver and acquired material remain held pending their exact evidence."
+  ],
+  "id": "earline-head-cr158-carried"
+}
