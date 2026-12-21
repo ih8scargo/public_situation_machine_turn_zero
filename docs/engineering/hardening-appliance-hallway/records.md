@@ -1055,3 +1055,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-138 Reciprocal Table and Transverse COB
 
 [Signed Return](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxv.md) · Seat-rooted plan and elevations, signed reciprocal COB and Ray/Light, SEVENTH and EIGHTH finite controls.
+
+## Bill Green XXVI · CR-138 Reciprocal Table and transverse COB
+
+[Signed Return](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxvi.md) · [Common-scale plate](bill-xxii-janusite-atlas/reciprocal-table-cr138-xxvi.svg) · Three Table extents, opposed Regardings, finite Ray/Light and separate SEVENTH/EIGHTH operands.
