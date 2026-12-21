@@ -1,0 +1,232 @@
+{
+  "entry": {
+    "commit": "d6e056ea7fb4ac5f3aac317189bc65ecb8606d55",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr159-cob-pinning/entry.json"
+  },
+  "candidate": "f3d50d867e0156eba4f9d8758017c74891845238",
+  "executable": {
+    "commit": "ce467aa5641a743c50e52a9e9d71141e9c2ceff2",
+    "profile": "Documentary Bill baseline. Enter with exact Gobbs 63e6b8f67519bee8971598213ac79b9e24add990 / 33b6c752f9b12863fd7b8ccc44f05e0e89e3d8e2."
+  },
+  "register": {
+    "commit": "f3d50d867e0156eba4f9d8758017c74891845238",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr159-cob-pinning/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Carry the originating common CENTER and governing source authority."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Keep consequential RE-STEPPING held for signed, finite, supported same-occurrence placement and the existing election."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Keep independent Sounding within Earline custody and the acknowledged Rod requirements."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve the authored text, exact word and position order, and source identity."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "The shared P of outgoing and reciprocal SIX is exact within each registered occurrence. The associated longer PRETEND source can append to P. Existing continuation starts, installed support and acquired same-occurrence CENTER-PINNING remain separate."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Apply CR-159 4fe7546f, respect appointed P and retain ordinary ONE and paired 1.50, finite Near Aperture, independent rays and guarded ONE forward Motor action."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Keep integrated Projectioning Law and protected Registry correction held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve inherited reciprocal source, chart order and finite constraints."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "21 focused tests on exact 63e6b8f6. B-first prospect and acquired/retained PINNING, exact appointed P and explicit nonzero native continuation gaps, phase and finite-ray control, fixture WHERE and archived synthetic mark; byte repeat passed.",
+      "evidence": {
+        "commit": "f3d50d867e0156eba4f9d8758017c74891845238",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Exact CR-158 connected transverse Return/reload carried. A dedicated CR-159 continuous ordinary NINTH and nonvisual witness was unavailable on the entering executable."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "XXV work is recorded in the local lane. Separate Earline Sounding is in its own custody."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted runtime unexecuted. GitHub publication is documentary."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "137-dependency Entry preflight passed; changes scoped to XXV documentary witnesses.",
+      "evidence": {
+        "commit": "f3d50d867e0156eba4f9d8758017c74891845238",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cob-pinning-cr159-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Installed support at P, physical acquisition, body/Handle fit, supported material path and actual consequential operation stay held.",
+    "CR-159 carries CR-158 transverse/Every Plane/AKIMBO and antecedent holds. ONE Flag with XXVI. ONE Rod last evidenced Head A at S."
+  ]
+}
