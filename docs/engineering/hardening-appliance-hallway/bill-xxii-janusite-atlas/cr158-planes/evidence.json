@@ -1,0 +1,1953 @@
+{
+  "body_reference": {
+    "axes": [
+      [
+        0.9999999999999999,
+        0.0,
+        0.0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "cushion_probe": {
+      "actual_contact": null,
+      "grounding_line": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      ],
+      "inside_cushion_face": true,
+      "inside_projected_support": false,
+      "parameter": 1.1636363636363638,
+      "point": [
+        3.0,
+        1.28,
+        -3.2036363636363636
+      ],
+      "pressure_law": null,
+      "projected_support": [
+        [
+          3.187101451878825,
+          1.28,
+          -3.121679772085675
+        ],
+        [
+          2.842418738324553,
+          1.28,
+          -3.0609029099022496
+        ],
+        [
+          3,
+          1.28,
+          -3.175
+        ]
+      ],
+      "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+      "support_edge_margins": [
+        0.11320131292716785,
+        -0.02319473953894334,
+        -0.027539882582141254
+      ],
+      "support_minimum": -0.027539882582141254,
+      "three_native_pittons": [
+        [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      ]
+    },
+    "filed_scope": "Archived synthetic engineering comparison, with provisional anatomical dimensions in World extents.",
+    "landmarks": {
+      "Lankle": [
+        3.175,
+        0.245,
+        -2.57
+      ],
+      "Lear": [
+        3.074,
+        1.6,
+        -3.0450000000000004
+      ],
+      "Lelbow": [
+        3.175,
+        1.2295607120819532,
+        -2.8191131948729535
+      ],
+      "Leye": [
+        3.035,
+        1.63,
+        -3
+      ],
+      "Lfingers": [
+        3.175,
+        1.35,
+        -2.5180000000000002
+      ],
+      "Lhip": [
+        3.175,
+        1.18,
+        -3.09
+      ],
+      "Lknee": [
+        3.175,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "Lseat": [
+        3.175,
+        1.0999999999999999,
+        -3.09
+      ],
+      "Lshoulder": [
+        3.175,
+        1.43,
+        -2.96
+      ],
+      "Ltoe": [
+        3.175,
+        0.21,
+        -2.4349999999999996
+      ],
+      "Lwrist": [
+        3.175,
+        1.36,
+        -2.6
+      ],
+      "Rankle": [
+        2.825,
+        0.245,
+        -2.57
+      ],
+      "Rear": [
+        2.926,
+        1.6,
+        -3.0450000000000004
+      ],
+      "Relbow": [
+        2.825,
+        1.2295607120819532,
+        -2.8191131948729535
+      ],
+      "Reye": [
+        2.965,
+        1.63,
+        -3
+      ],
+      "Rfingers": [
+        2.825,
+        1.35,
+        -2.5180000000000002
+      ],
+      "Rhip": [
+        2.825,
+        1.18,
+        -3.09
+      ],
+      "Rknee": [
+        2.825,
+        0.7853753470121125,
+        -2.7513683664301434
+      ],
+      "Rseat": [
+        2.825,
+        1.0999999999999999,
+        -3.09
+      ],
+      "Rshoulder": [
+        2.825,
+        1.43,
+        -2.96
+      ],
+      "Rtoe": [
+        2.825,
+        0.21,
+        -2.4349999999999996
+      ],
+      "Rwrist": [
+        2.825,
+        1.36,
+        -2.6
+      ],
+      "back": [
+        3,
+        1.3399999999999999,
+        -3.08
+      ],
+      "chest": [
+        3,
+        1.43,
+        -2.96
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "head": [
+        3,
+        1.6,
+        -3.0450000000000004
+      ],
+      "hip": [
+        3,
+        1.18,
+        -3.09
+      ],
+      "mouth": [
+        3,
+        1.568,
+        -2.9570000000000003
+      ],
+      "neck": [
+        3,
+        1.5,
+        -3.055
+      ]
+    },
+    "native_support": {
+      "chest": [
+        3,
+        1.43,
+        -2.96
+      ],
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "locality": "FROM TWO",
+      "mouth": [
+        3,
+        1.568,
+        -2.9570000000000003
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "to_screen": {
+        "chest": {
+          "extent": 2.1868927728629037,
+          "signed": [
+            0,
+            0.97,
+            1.96
+          ]
+        },
+        "eye": {
+          "extent": 2.143105223734943,
+          "signed": [
+            0,
+            0.77,
+            2
+          ]
+        },
+        "sacral": {
+          "extent": 2.533895222774612,
+          "signed": [
+            0,
+            1.3,
+            2.175
+          ]
+        },
+        "seat": {
+          "extent": 2.4413111231467406,
+          "signed": [
+            0,
+            1.4,
+            2
+          ]
+        }
+      }
+    },
+    "origin": [
+      3,
+      1.63,
+      -3
+    ],
+    "unbound_openings": {
+      "human": {
+        "embodied_to_axial": null,
+        "issue_basis": null,
+        "issue_point": null,
+        "office": "FROM WITHIN the Constitutioning Human through the lungs and chest"
+      },
+      "machine": {
+        "aperture": null,
+        "basis": null,
+        "common_mount": null,
+        "office": "Nozzle camera FROM XT TOWARD YT by way of OUT FROM XT TO XT FROM HERE",
+        "pupil": null,
+        "required": "Installed Nozzle aperture, pupil, signed camera basis and common mounting transform.",
+        "standing": "held",
+        "table_reference": {
+          "inverse_residual": 0.0,
+          "native": [
+            6,
+            3.02,
+            -2
+          ],
+          "signed": [
+            6,
+            3.02,
+            -2
+          ],
+          "source": "AtRestTableGauge.table/0#finished_table"
+        }
+      }
+    }
+  },
+  "build": "d01114196d8c2cb6122ccb5111febc6752600dd7",
+  "constitutional_registration": {
+    "A_displacement": [
+      0,
+      1.75,
+      0.9125000000000001
+    ],
+    "A_rotation_degrees_about_positive_X": 149.13319054886293,
+    "B_displacement": [
+      0,
+      0.9125000000000001,
+      -1.75
+    ],
+    "eye_in_constitutional_frame": [
+      0.0,
+      -0.8448208437190036,
+      -0.3651492736100005
+    ],
+    "ground_in_constitutional_frame": [
+      0.0,
+      -1.68108273053834,
+      1.0339811908761967
+    ],
+    "machine_to_body_mount": null
+  },
+  "counts": {
+    "Assembly Ribbon": 49,
+    "Assembly Ribbon sides": 98,
+    "Bunting transported": 225,
+    "Bunting trial": 225,
+    "CUBICAL": 6,
+    "CUBICAL Letter Cage": 850,
+    "CUBICAL inherited monitor comparison": 12,
+    "Coil dense": 145,
+    "Coil prepared": 17,
+    "Cup / Sailcloth / Collar": 3,
+    "HERE": 2,
+    "OVER ACROSS and Table": 3,
+    "PANE": 1,
+    "Purchasing FROM FIVE": 9,
+    "RAIL entrances and receivers": 8,
+    "RAIL station sections": 169,
+    "Segmentationing": 32,
+    "Square Cylinder": 3,
+    "Valve": 1,
+    "bodily support": 18,
+    "body witness contact": 2,
+    "lawful Quadrangling": 5,
+    "manifold": 3,
+    "near aperture": 6,
+    "optical duplicate": 4,
+    "optical sections": 3,
+    "stock": 37,
+    "unresolved ledger": 15
+  },
+  "exceptions": [
+    [
+      "Constitutional HERE / Body",
+      "mounted origin and rotation",
+      "nineteenth-registration.json#/planes; CR-025 body-witness and live neutral model",
+      "Eye-anchored comparator exists. Sacral and hip midpoint give different origin offsets.",
+      "Elect three noncollinear same-occurrence body/receiver marks with posture and axis, or explicitly elect Eye for digital comparison only.",
+      "Physical body attachment and pressure remain held for the digital choice."
+    ],
+    [
+      "Seat/Pan/Cushion",
+      "load contact and occupied envelope",
+      "SeatEqualization.read/1; CR-025; WorkshopNeedleCollar support_sections",
+      "Cushion hit is on the face, outside the supported triangle by .027539883. The closed Pan margin is −.15.",
+      "Measure contact patch and loading/displacement in the elected posture, including phase extrema.",
+      "The prepared signed incidence is readable. A nonpositive loaded margin refuses passage."
+    ],
+    [
+      "Eye, Light, Voicing",
+      "mounted section and common pupil",
+      "EmbodiedRegarding, ConjointZero and AtRestAxleRegard optics",
+      "Separate ray origins and independent finite misses; a direction alone supplies no installed section outline.",
+      "Supply each ordered aperture rim, independently measured pupil, axis and finite receiver.",
+      "Independent rays remain readable. Coincidence and shared optical mount remain held."
+    ],
+    [
+      "Machine and human openings",
+      "issuing section through chest / camera",
+      "AtRestConjoint appointed_body.openings; CR-025 Bellows/Camera",
+      "Chest and Eye are positioned; no signed chest issuing basis or camera pupil/installation.",
+      "Supply pupil, ordered four or surveyed rim points and one same-occurrence camera/body placement.",
+      "A chosen visual origin cannot substitute for physical camera ray passage."
+    ],
+    [
+      "Monitor, Glass, PANE",
+      "fitted receiver and occupied depth",
+      "source-world.json stock, AtRestFifth and AtRestAxle readings",
+      "The .015 opening is .025 smaller than the .040 Ribbon. Rear PANE comparison is −2.305 signed Z; two stock faces independently known.",
+      "Survey installed ordered receiver faces, material thickness and swept minimum clearance.",
+      "The known adverse interval refuses any claim of physical THROUGH passage."
+    ],
+    [
+      "Table, Wheel and Bar",
+      "common bearing and occupied longitudinal sweep",
+      "CR-025 sealed ledger; world stock; AtRestFitment pivots",
+      "Wheel and Bar axes are skew with .40 separation. Prepared Table envelope and marks are separate.",
+      "Survey same-occurrence wheel/Bar contact pair, signed linkage axis, permitted travel and Table stop under load.",
+      "Keep steady independent pivot/Regard and refuse a forced straight shared axis."
+    ],
+    [
+      "Purchasing FROM FIVE",
+      "through section and support",
+      "AtRestFitment.read/3 course; AtRestFifthRegarding studies 06",
+      "Mixing to RAIL approach minimum signed advance −.48 and corner margin −.54; supported actual FIFTH NIL.",
+      "Measure ordered receiving face/profile and first positive occupied interval at that junction.",
+      "Negative witness remains. A future supported positive same-source cut might qualify the next preview only."
+    ],
+    [
+      "Sailcloth/Cup/Valve/Hourglass",
+      "opposite flares, installed waist and loaded receiver",
+      "Movement FIVE; CollarRegistration; CR-158 first addendum; latest .04 reader",
+      "Prepared .96×.22 section at W=.20, offset V=.11, archived Valve exit 1.430028139 miss, native W-face miss .007508394.",
+      "Survey the waist center, actual axis, two flare boundaries and matching Valve exit/load section.",
+      "The prepared .04 W ray is reversible. Direct fitted passage remains refused by the current operands."
+    ],
+    [
+      "Square Cylinder and .04 CUBICAL",
+      "mounted shape and common receiver",
+      "Floatationing.Diorama sections; AtRestCubicalRegarding; CR-153",
+      "Native three section charts and six dimensional faces present. No supported Cylinder-to-waist or common mounted .04 section.",
+      "Elect which source section participates, then survey its ordered common receiver and actual face axis.",
+      "Digital face navigation may proceed; new radius or new objects are unnecessary."
+    ],
+    [
+      "Lawful Quadrangling / THREE, FOUR, SEVENTH",
+      "common corner-to-station transform",
+      "native four square register, AtRestOutreading, ProjectioningManifold, CR-144, Floatationing.SEVENTH regions",
+      "Four ordered Crossing offices, 16 corner addresses, 17 prepared helix positions. SEVENTH pipe 24→28 and current FOUR roof/THREE structural sources have distinct frames.",
+      "Name the exact signed entrance, corner/receiver IDs, station interval and authorized scene occurrence.",
+      "A numbered coincidence cannot establish a coupled lead or fitted path."
+    ],
+    [
+      "Civic Cage and Bunting",
+      "same authored File and occupied frame",
+      "InscriptionResolution.curved_cages/0, AtRestCenterRegarding.bunting, CR-158",
+      "25 glyphs, 225 trial/placed samples, exact N18/M19 seam. Source-local cage facets and runtime placed sections have separate frames.",
+      "Bind immutable authored revision, directed section and geometry, with authorized owner and same center receipt.",
+      "Filed digital Presentationing can proceed without borrowing authored identity or installing a twist."
+    ],
+    [
+      "Segmentationing and Coil",
+      "installed section and source-bound supply",
+      "Diorama EIGHTH facets, LayeringZero, AtRestCenterRegarding and AtRestFootings",
+      "32 source facets; prepared radius 1.50 and source-local .85; first underfold contact occurs at both initial segments.",
+      "Survey exact intermediate section and positive occupied clearance under load at the selected station.",
+      "The existing occupied control refuses common aperture supply. Digital curvature survives."
+    ],
+    [
+      "RAIL versus Crossing corners",
+      "front/rear geometry, same occurrence and closure",
+      "Storybook 4699–4728, 5426–5444; Diorama #/rail; CR-025; ProjectioningManifold.corner_regard",
+      "Registered rail endpoints, tangents and a candidate interval map; none establishes a closed path or vehicle envelope.",
+      "Give front/rear contact offsets, rear articulation limit/phase and occupied cross sections, then elect precise corner address/physical width.",
+      "A centerline span is testable; Craft sweep, corner fit and Storybook loop closure remain separate."
+    ],
+    [
+      "1.50→2.00 interpolation",
+      "what is being changed and how the section is held",
+      "LayeringZero coil radius 1.50; FOUR ground boundary; Human addendum",
+      "2.00 can mean ground-plan radius or separate structural span. Radial interpolation reaches side midpoints, never all corners.",
+      "Elect plan radius or another named measurement, then provide the allowed receiver and any stock length/conservation constraint.",
+      "Plan-radius preview changes shape/length. A bearing-dependent corner track is a different path."
+    ],
+    [
+      "REAL REAL / Groundward Folder / File File",
+      "authorized descriptor and actual locality",
+      "CI-093/096/097; AtRestLive.conjoint_groundward; Grounding.ordinary_resources",
+      "REAL REAL spatial point is NIL. Neutral fixture has no selected descriptor; PRETEND square remains separate.",
+      "Use the existing owner-local election for exact Folder path and File revision with scoped authority. No real location is needed for the display.",
+      "Only acquired authority enables source-bound disclosure. No synthetic alias can stand for private custody."
+    ]
+  ],
+  "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+  "interpolation": {
+    "authoritative_interpolation": null,
+    "boundary_ray": "2/max(|cos(theta)|,|sin(theta)|)",
+    "circle_controls": [
+      {
+        "cardinal_margin": 0.5,
+        "corner_deficit": 1.3284271247461903,
+        "one_repeat_plan_delta_A": [
+          0,
+          -1,
+          0
+        ],
+        "one_repeat_plan_delta_B": [
+          0,
+          0,
+          1
+        ],
+        "one_winding_developed_preview": 9.477681130413927,
+        "r": 1.5
+      },
+      {
+        "cardinal_margin": 0.375,
+        "corner_deficit": 1.2034271247461903,
+        "one_repeat_plan_delta_A": [
+          0,
+          -1,
+          0
+        ],
+        "one_repeat_plan_delta_B": [
+          0,
+          0,
+          1
+        ],
+        "one_winding_developed_preview": 10.259029997348987,
+        "r": 1.625
+      },
+      {
+        "cardinal_margin": 0.25,
+        "corner_deficit": 1.0784271247461903,
+        "one_repeat_plan_delta_A": [
+          0,
+          -1,
+          0
+        ],
+        "one_repeat_plan_delta_B": [
+          0,
+          0,
+          1
+        ],
+        "one_winding_developed_preview": 11.04095348750934,
+        "r": 1.75
+      },
+      {
+        "cardinal_margin": 0.125,
+        "corner_deficit": 0.9534271247461903,
+        "one_repeat_plan_delta_A": [
+          0,
+          -1,
+          0
+        ],
+        "one_repeat_plan_delta_B": [
+          0,
+          0,
+          1
+        ],
+        "one_winding_developed_preview": 11.823337595210544,
+        "r": 1.875
+      },
+      {
+        "cardinal_margin": 0.0,
+        "corner_deficit": 0.8284271247461903,
+        "one_repeat_plan_delta_A": [
+          0,
+          -1,
+          0
+        ],
+        "one_repeat_plan_delta_B": [
+          0,
+          0,
+          1
+        ],
+        "one_winding_developed_preview": 12.606096557516516,
+        "r": 2.0
+      }
+    ],
+    "dense_return": {
+      "A": [
+        4.5,
+        -1.0,
+        -3.0000000000000004
+      ],
+      "B": [
+        7.5,
+        2.019999999999999,
+        1.4
+      ]
+    },
+    "interpretation": "Radius-only comparison in placed coil's Groundward plan chart; pitch retained as a preview, no same-stock assertion.",
+    "prepared_return": {
+      "A": [
+        4.5,
+        0,
+        -3.0
+      ],
+      "B": [
+        7.5,
+        2.0199999999999996,
+        0.4
+      ]
+    },
+    "transverse_ranges": {
+      "Groundward": [
+        1,
+        5
+      ],
+      "Monitor": [
+        1.8,
+        4.2
+      ],
+      "placed_bunting": [
+        1.5,
+        4.5
+      ]
+    }
+  },
+  "maximum_chart_inverse_residual": 8.881784197001252e-16,
+  "nonplanar_boundary_count": 98,
+  "rail": {
+    "authoritative_closed_join": null,
+    "displayed_000_040": {
+      "A": [
+        [
+          3.0,
+          1.63,
+          -2.62
+        ],
+        [
+          4.622222222222222,
+          1.3362962962962963,
+          -1.12
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.3999999999999995,
+          -1.23
+        ],
+        [
+          7.622222222222222,
+          3.8999999999999995,
+          -0.9362962962962963
+        ]
+      ],
+      "bearing_delta_degrees": 67.84184326765876,
+      "delta_A": [
+        1.6222222222222218,
+        -0.2937037037037036,
+        1.5
+      ],
+      "delta_B": [
+        1.6222222222222218,
+        1.5,
+        0.2937037037037036
+      ],
+      "developed": 2.7246415557475037,
+      "from": "flick-to-approach-v2/000",
+      "height_range": [
+        1.3362962962962963,
+        1.63
+      ],
+      "nearest_groundward_corners": [
+        {
+          "distance": 2.5737909783041824,
+          "plan_cut": [
+            3.0,
+            -2.62
+          ],
+          "segment_offset": 0,
+          "t": 0
+        },
+        {
+          "distance": 0.3963786691822813,
+          "plan_cut": [
+            4.622222222222222,
+            -1.12
+          ],
+          "segment_offset": 39,
+          "t": 1
+        },
+        {
+          "distance": 2.537772386419026,
+          "plan_cut": [
+            3.8425925925925926,
+            -2.741527777777778
+          ],
+          "segment_offset": 19,
+          "t": 1
+        },
+        {
+          "distance": 3.1087618113969424,
+          "plan_cut": [
+            3.0,
+            -2.62
+          ],
+          "segment_offset": 0,
+          "t": 0
+        }
+      ],
+      "plan_bounds": [
+        [
+          3.0,
+          4.622222222222222
+        ],
+        [
+          -2.7755555555555556,
+          -1.12
+        ]
+      ],
+      "plan_chord": 2.2094354342844245,
+      "reverse_A": [
+        -1.6222222222222218,
+        0.2937037037037036,
+        -1.5
+      ],
+      "reverse_B": [
+        -1.6222222222222218,
+        -1.5,
+        -0.2937037037037036
+      ],
+      "spatial_chord": 2.2288711949865734,
+      "toward": "flick-to-approach-v2/040"
+    },
+    "intervals": [
+      {
+        "A": [
+          [
+            3.0,
+            1.63,
+            -2.62
+          ],
+          [
+            3.4733796296296298,
+            1.573504050925926,
+            -2.7263368055555555
+          ]
+        ],
+        "B": [
+          [
+            6.0,
+            2.3999999999999995,
+            -1.23
+          ],
+          [
+            6.47337962962963,
+            2.293663194444444,
+            -1.173504050925926
+          ]
+        ],
+        "bearing_delta_degrees": 23.165687356295727,
+        "candidate_wedge": {
+          "entries": [
+            "flick-to-approach-v2/000",
+            "flick-to-approach-v2/010"
+          ],
+          "id": "aperture:wedge/1",
+          "interval": [
+            0,
+            10
+          ],
+          "office": "XT FROM HERE",
+          "order": 1,
+          "signed_tangent": [
+            1,
+            0,
+            0
+          ],
+          "status": "YELLOW · candidate rail correspondence"
+        },
+        "delta_A": [
+          0.47337962962962976,
+          -0.05649594907407396,
+          -0.10633680555555536
+        ],
+        "delta_B": [
+          0.47337962962962976,
+          -0.10633680555555536,
+          0.05649594907407396
+        ],
+        "developed": 0.49234516192631894,
+        "from": "flick-to-approach-v2/000",
+        "height_range": [
+          1.573504050925926,
+          1.63
+        ],
+        "nearest_groundward_corners": [
+          {
+            "distance": 2.5737909783041824,
+            "plan_cut": [
+              3.0,
+              -2.62
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 2.304519151893845,
+            "plan_cut": [
+              3.4733796296296298,
+              -2.7263368055555555
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 2.7386336149622283,
+            "plan_cut": [
+              3.4733796296296298,
+              -2.7263368055555555
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 3.1087618113969424,
+            "plan_cut": [
+              3.0,
+              -2.62
+            ],
+            "segment_offset": 0,
+            "t": 0
+          }
+        ],
+        "plan_bounds": [
+          [
+            3.0,
+            3.4733796296296298
+          ],
+          [
+            -2.7263368055555555,
+            -2.62
+          ]
+        ],
+        "plan_chord": 0.48517604017927907,
+        "receiver_control": {
+          "crossing_A": [
+            [
+              2.8944603682904564,
+              -0.3700000000000001,
+              -0.5022287162074637
+            ],
+            [
+              2.8944603682904564,
+              3.63,
+              -0.5022287162074637
+            ]
+          ],
+          "crossing_offset_A": [
+            [
+              -0.10553963170954361,
+              -2.0,
+              2.1177712837925364
+            ],
+            [
+              -0.5789192613391734,
+              2.056495949074074,
+              2.224108089348092
+            ]
+          ],
+          "same_endpoints": false
+        },
+        "reverse_A": [
+          -0.47337962962962976,
+          0.05649594907407396,
+          0.10633680555555536
+        ],
+        "reverse_B": [
+          -0.47337962962962976,
+          0.10633680555555536,
+          -0.05649594907407396
+        ],
+        "spatial_chord": 0.4884542785418363,
+        "toward": "flick-to-approach-v2/010"
+      },
+      {
+        "A": [
+          [
+            3.4733796296296298,
+            1.573504050925926,
+            -2.7263368055555555
+          ],
+          [
+            3.8425925925925926,
+            1.4662268518518518,
+            -2.741527777777778
+          ]
+        ],
+        "B": [
+          [
+            6.47337962962963,
+            2.293663194444444,
+            -1.173504050925926
+          ],
+          [
+            6.842592592592593,
+            2.278472222222222,
+            -1.0662268518518516
+          ]
+        ],
+        "bearing_delta_degrees": 43.83652344368047,
+        "candidate_wedge": {
+          "entries": [
+            "flick-to-approach-v2/010",
+            "flick-to-approach-v2/020"
+          ],
+          "id": "aperture:wedge/2",
+          "interval": [
+            10,
+            20
+          ],
+          "office": "YT THROUGH",
+          "order": 2,
+          "signed_tangent": [
+            0.9193710938630424,
+            -0.2283172683321383,
+            -0.320356078060684
+          ],
+          "status": "YELLOW · candidate rail correspondence"
+        },
+        "delta_A": [
+          0.3692129629629628,
+          -0.10727719907407418,
+          -0.015190972222222321
+        ],
+        "delta_B": [
+          0.3692129629629628,
+          -0.015190972222222321,
+          0.10727719907407418
+        ],
+        "developed": 0.3957065480060824,
+        "from": "flick-to-approach-v2/010",
+        "height_range": [
+          1.4662268518518518,
+          1.573504050925926
+        ],
+        "nearest_groundward_corners": [
+          {
+            "distance": 3.0162635094571173,
+            "plan_cut": [
+              3.4733796296296298,
+              -2.7263368055555555
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 2.0910549747658815,
+            "plan_cut": [
+              3.8425925925925926,
+              -2.741527777777778
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 2.537772386419026,
+            "plan_cut": [
+              3.8425925925925926,
+              -2.741527777777778
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 3.3596355626820777,
+            "plan_cut": [
+              3.4733796296296298,
+              -2.7263368055555555
+            ],
+            "segment_offset": 0,
+            "t": 0
+          }
+        ],
+        "plan_bounds": [
+          [
+            3.4733796296296298,
+            3.8425925925925926
+          ],
+          [
+            -2.7755555555555556,
+            -2.7263368055555555
+          ]
+        ],
+        "plan_chord": 0.369525341021352,
+        "receiver_control": {
+          "crossing_A": [
+            [
+              2.8944603682904564,
+              3.63,
+              -0.5022287162074637
+            ],
+            [
+              5.427411529319507,
+              3.63,
+              -3.5980579130207477
+            ]
+          ],
+          "crossing_offset_A": [
+            [
+              -0.5789192613391734,
+              2.056495949074074,
+              2.224108089348092
+            ],
+            [
+              1.584818936726914,
+              2.163773148148148,
+              -0.85653013524297
+            ]
+          ],
+          "same_endpoints": false
+        },
+        "reverse_A": [
+          -0.3692129629629628,
+          0.10727719907407418,
+          0.015190972222222321
+        ],
+        "reverse_B": [
+          -0.3692129629629628,
+          0.015190972222222321,
+          -0.10727719907407418
+        ],
+        "spatial_chord": 0.3847822437406968,
+        "toward": "flick-to-approach-v2/020"
+      },
+      {
+        "A": [
+          [
+            3.8425925925925926,
+            1.4662268518518518,
+            -2.741527777777778
+          ],
+          [
+            4.2359375,
+            1.391953125,
+            -2.18640625
+          ]
+        ],
+        "B": [
+          [
+            6.842592592592593,
+            2.278472222222222,
+            -1.0662268518518516
+          ],
+          [
+            7.2359375,
+            2.8335937499999995,
+            -0.9919531249999999
+          ]
+        ],
+        "bearing_delta_degrees": 43.186496378486346,
+        "candidate_wedge": {
+          "entries": [
+            "flick-to-approach-v2/020",
+            "flick-to-approach-v2/030"
+          ],
+          "id": "aperture:wedge/3",
+          "interval": [
+            20,
+            30
+          ],
+          "office": "XT AROUND ABOUT",
+          "order": 3,
+          "signed_tangent": [
+            0.8738192260237536,
+            -0.2366593737147666,
+            0.4247732348726583
+          ],
+          "status": "YELLOW · candidate rail correspondence"
+        },
+        "delta_A": [
+          0.3933449074074078,
+          -0.07427372685185185,
+          0.5551215277777777
+        ],
+        "delta_B": [
+          0.3933449074074078,
+          0.5551215277777777,
+          0.07427372685185185
+        ],
+        "developed": 0.7008739982147243,
+        "from": "flick-to-approach-v2/020",
+        "height_range": [
+          1.391953125,
+          1.4662268518518518
+        ],
+        "nearest_groundward_corners": [
+          {
+            "distance": 3.3336543984393288,
+            "plan_cut": [
+              3.8425925925925926,
+              -2.741527777777778
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 1.4111524701269216,
+            "plan_cut": [
+              4.2359375,
+              -2.18640625
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 2.537772386419026,
+            "plan_cut": [
+              3.8425925925925926,
+              -2.741527777777778
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 3.6305687469061456,
+            "plan_cut": [
+              3.8425925925925926,
+              -2.741527777777778
+            ],
+            "segment_offset": 0,
+            "t": 0
+          }
+        ],
+        "plan_bounds": [
+          [
+            3.8425925925925926,
+            4.2359375
+          ],
+          [
+            -2.741527777777778,
+            -2.18640625
+          ]
+        ],
+        "plan_chord": 0.6803529428066555,
+        "receiver_control": {
+          "crossing_A": [
+            [
+              5.427411529319507,
+              3.63,
+              -3.5980579130207477
+            ],
+            [
+              5.427411529319507,
+              -0.3700000000000001,
+              -3.5980579130207477
+            ]
+          ],
+          "crossing_offset_A": [
+            [
+              1.584818936726914,
+              2.163773148148148,
+              -0.85653013524297
+            ],
+            [
+              1.1914740293195063,
+              -1.761953125,
+              -1.4116516630207476
+            ]
+          ],
+          "same_endpoints": false
+        },
+        "reverse_A": [
+          -0.3933449074074078,
+          0.07427372685185185,
+          -0.5551215277777777
+        ],
+        "reverse_B": [
+          -0.3933449074074078,
+          -0.5551215277777777,
+          -0.07427372685185185
+        ],
+        "spatial_chord": 0.6843951441135009,
+        "toward": "flick-to-approach-v2/030"
+      },
+      {
+        "A": [
+          [
+            4.2359375,
+            1.391953125,
+            -2.18640625
+          ],
+          [
+            4.622222222222222,
+            1.3362962962962963,
+            -1.12
+          ]
+        ],
+        "B": [
+          [
+            7.2359375,
+            2.8335937499999995,
+            -0.9919531249999999
+          ],
+          [
+            7.622222222222222,
+            3.8999999999999995,
+            -0.9362962962962963
+          ]
+        ],
+        "bearing_delta_degrees": 0.7532798753760277,
+        "candidate_wedge": {
+          "entries": [
+            "flick-to-approach-v2/030",
+            "flick-to-approach-v2/040"
+          ],
+          "id": "aperture:wedge/4",
+          "interval": [
+            30,
+            40
+          ],
+          "office": "YT INHERITANCE",
+          "order": 4,
+          "signed_tangent": [
+            0.3691208804217029,
+            -0.05256790469453903,
+            0.9278935235428324
+          ],
+          "status": "YELLOW · candidate rail correspondence"
+        },
+        "delta_A": [
+          0.38628472222222143,
+          -0.05565682870370359,
+          1.06640625
+        ],
+        "delta_B": [
+          0.38628472222222143,
+          1.06640625,
+          0.05565682870370359
+        ],
+        "developed": 1.1357158476003781,
+        "from": "flick-to-approach-v2/030",
+        "height_range": [
+          1.3362962962962963,
+          1.391953125
+        ],
+        "nearest_groundward_corners": [
+          {
+            "distance": 3.4465709471800103,
+            "plan_cut": [
+              4.2359375,
+              -2.18640625
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 0.3963786691822813,
+            "plan_cut": [
+              4.622222222222222,
+              -1.12
+            ],
+            "segment_offset": 9,
+            "t": 1
+          },
+          {
+            "distance": 2.9154933191392005,
+            "plan_cut": [
+              4.2359375,
+              -2.18640625
+            ],
+            "segment_offset": 0,
+            "t": 0
+          },
+          {
+            "distance": 4.288076642732183,
+            "plan_cut": [
+              4.2359375,
+              -2.18640625
+            ],
+            "segment_offset": 0,
+            "t": 0
+          }
+        ],
+        "plan_bounds": [
+          [
+            4.2359375,
+            4.622222222222222
+          ],
+          [
+            -2.18640625,
+            -1.12
+          ]
+        ],
+        "plan_chord": 1.1342125800137122,
+        "receiver_control": {
+          "crossing_A": [
+            [
+              5.427411529319507,
+              -0.3700000000000001,
+              -3.5980579130207477
+            ],
+            [
+              2.8944603682904564,
+              -0.3700000000000001,
+              -0.5022287162074637
+            ]
+          ],
+          "crossing_offset_A": [
+            [
+              1.1914740293195063,
+              -1.761953125,
+              -1.4116516630207476
+            ],
+            [
+              -1.7277618539317654,
+              -1.7062962962962964,
+              0.6177712837925364
+            ]
+          ],
+          "same_endpoints": false
+        },
+        "reverse_A": [
+          -0.38628472222222143,
+          0.05565682870370359,
+          -1.06640625
+        ],
+        "reverse_B": [
+          -0.38628472222222143,
+          -1.06640625,
+          -0.05565682870370359
+        ],
+        "spatial_chord": 1.135577324202414,
+        "toward": "flick-to-approach-v2/040"
+      }
+    ],
+    "loaded_craft_sweep": null,
+    "remaining_040_168": {
+      "A": [
+        [
+          4.622222222222222,
+          1.3362962962962963,
+          -1.12
+        ],
+        [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ]
+      ],
+      "B": [
+        [
+          7.622222222222222,
+          3.8999999999999995,
+          -0.9362962962962963
+        ],
+        [
+          14.6,
+          2.3999999999999995,
+          -0.05999999999999994
+        ]
+      ],
+      "bearing_delta_degrees": 67.84184326765876,
+      "delta_A": [
+        6.977777777777778,
+        -0.8762962962962964,
+        -1.5
+      ],
+      "delta_B": [
+        6.977777777777778,
+        -1.5,
+        0.8762962962962964
+      ],
+      "developed": 11.809816601557175,
+      "from": "flick-to-approach-v2/040",
+      "height_range": [
+        0.4414814814814816,
+        1.3362962962962963
+      ],
+      "nearest_groundward_corners": [
+        {
+          "distance": 3.624209407189448,
+          "plan_cut": [
+            4.622222222222222,
+            -1.12
+          ],
+          "segment_offset": 0,
+          "t": 0
+        },
+        {
+          "distance": 0.2944414027913085,
+          "plan_cut": [
+            4.737115466352343,
+            -0.8673822725026277
+          ],
+          "segment_offset": 2,
+          "t": 0.6557944096726496
+        },
+        {
+          "distance": 2.389841914036255,
+          "plan_cut": [
+            7.257617187499999,
+            -4.21609375
+          ],
+          "segment_offset": 52,
+          "t": 1
+        },
+        {
+          "distance": 5.308002809641352,
+          "plan_cut": [
+            4.622222222222222,
+            -1.12
+          ],
+          "segment_offset": 0,
+          "t": 0
+        }
+      ],
+      "plan_bounds": [
+        [
+          4.622222222222222,
+          11.6
+        ],
+        [
+          -4.83552734375,
+          -0.3026895254629629
+        ]
+      ],
+      "plan_chord": 7.13718310792496,
+      "reverse_A": [
+        -6.977777777777778,
+        0.8762962962962964,
+        1.5
+      ],
+      "reverse_B": [
+        -6.977777777777778,
+        1.5,
+        -0.8762962962962964
+      ],
+      "spatial_chord": 7.190777281695769,
+      "toward": "flick-to-approach-v2/168"
+    },
+    "whole_000_168": {
+      "A": [
+        [
+          3.0,
+          1.63,
+          -2.62
+        ],
+        [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.3999999999999995,
+          -1.23
+        ],
+        [
+          14.6,
+          2.3999999999999995,
+          -0.05999999999999994
+        ]
+      ],
+      "bearing_delta_degrees": 0.0,
+      "delta_A": [
+        8.6,
+        -1.17,
+        0.0
+      ],
+      "delta_B": [
+        8.6,
+        0.0,
+        1.17
+      ],
+      "developed": 14.534458157304678,
+      "from": "flick-to-approach-v2/000",
+      "height_range": [
+        0.4414814814814816,
+        1.63
+      ],
+      "nearest_groundward_corners": [
+        {
+          "distance": 2.5737909783041824,
+          "plan_cut": [
+            3.0,
+            -2.62
+          ],
+          "segment_offset": 0,
+          "t": 0
+        },
+        {
+          "distance": 0.2944414027913085,
+          "plan_cut": [
+            4.737115466352343,
+            -0.8673822725026277
+          ],
+          "segment_offset": 42,
+          "t": 0.6557944096726496
+        },
+        {
+          "distance": 2.389841914036255,
+          "plan_cut": [
+            7.257617187499999,
+            -4.21609375
+          ],
+          "segment_offset": 92,
+          "t": 1
+        },
+        {
+          "distance": 3.1087618113969424,
+          "plan_cut": [
+            3.0,
+            -2.62
+          ],
+          "segment_offset": 0,
+          "t": 0
+        }
+      ],
+      "plan_bounds": [
+        [
+          3.0,
+          11.6
+        ],
+        [
+          -4.83552734375,
+          -0.3026895254629629
+        ]
+      ],
+      "plan_chord": 8.6,
+      "reverse_A": [
+        -8.6,
+        1.17,
+        -0.0
+      ],
+      "reverse_B": [
+        -8.6,
+        -0.0,
+        -1.17
+      ],
+      "spatial_chord": 8.679222315392089,
+      "toward": "flick-to-approach-v2/168"
+    }
+  },
+  "rows": 1951,
+  "three_four_seventh": {
+    "FOUR_reliable_corners": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      [
+        1.0,
+        2.4,
+        -5.0
+      ]
+    ],
+    "SEVENTH": {
+      "common_station": 28,
+      "comparison": {
+        "compared_clearances": [
+          1.25,
+          0.75
+        ],
+        "first_contact": "Y=0 ground contact persists from rest",
+        "id": "room:SIX/translation-x",
+        "inverse": [
+          -0.25,
+          0,
+          0
+        ],
+        "offset": [
+          0.25,
+          0,
+          0
+        ],
+        "receiving": [
+          "atlas:EIGHT/face/-X",
+          "atlas:EIGHT/face/+X"
+        ],
+        "rest_clearances": [
+          1,
+          1
+        ],
+        "source": "room:SIX"
+      },
+      "high_margin": [
+        1.0,
+        2,
+        1.0
+      ],
+      "historical_sixth_target": [
+        3,
+        6,
+        3
+      ],
+      "low_margin": [
+        1.0,
+        0,
+        1.0
+      ],
+      "regions": [
+        {
+          "id": "cb:EIGHT-region-7",
+          "points": [
+            [
+              1.7,
+              3.6,
+              -3.0000000000000004
+            ],
+            [
+              1.7249791354758004,
+              3.6,
+              -2.746382581379033
+            ],
+            [
+              1.7989566077353274,
+              3.6,
+              -2.502511537925383
+            ],
+            [
+              1.9190895040066909,
+              3.6,
+              -2.2777586970745176
+            ],
+            [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ]
+          ],
+          "stations": [
+            24,
+            28
+          ],
+          "within_six": true
+        },
+        {
+          "id": "cb:EIGHT-region-8",
+          "points": [
+            [
+              2.0807611844574883,
+              3.6,
+              -2.0807611844574883
+            ],
+            [
+              2.277758697074517,
+              3.6,
+              -1.919089504006691
+            ],
+            [
+              2.5025115379253826,
+              3.6,
+              -1.7989566077353274
+            ],
+            [
+              2.7463825813790326,
+              3.6,
+              -1.7249791354758006
+            ],
+            [
+              2.9999999999999996,
+              3.6,
+              -1.7
+            ]
+          ],
+          "stations": [
+            28,
+            32
+          ],
+          "within_six": true
+        }
+      ],
+      "trial": {
+        "at_rest_relative_coordinates": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.029999999999999805,
+            0.0
+          ],
+          [
+            0.0,
+            0.06000000000000005,
+            0.0
+          ],
+          [
+            0.0,
+            0.029999999999999805,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "invariant_endpoints": true,
+        "law": null,
+        "native": [
+          [
+            1.7,
+            3.6,
+            -3.0000000000000004
+          ],
+          [
+            1.7249791354758004,
+            3.6,
+            -2.746382581379033
+          ],
+          [
+            1.7989566077353274,
+            3.6,
+            -2.502511537925383
+          ],
+          [
+            1.9190895040066909,
+            3.6,
+            -2.2777586970745176
+          ],
+          [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ]
+        ],
+        "prior_length": [
+          1.0193782594274308,
+          1.0280300529585382
+        ],
+        "proposal": "persist optional displacement reference in SEVENTH and keep SIX human frame separate; no constitutive JANUSITE law",
+        "sampled_original_length": 1.0193782594274308,
+        "sampled_trial_length": 1.0264170866627749,
+        "trial": [
+          [
+            1.7,
+            3.6,
+            -3.0000000000000004
+          ],
+          [
+            1.7249791354758004,
+            3.63,
+            -2.746382581379033
+          ],
+          [
+            1.7989566077353274,
+            3.66,
+            -2.502511537925383
+          ],
+          [
+            1.9190895040066909,
+            3.63,
+            -2.2777586970745176
+          ],
+          [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ]
+        ]
+      }
+    },
+    "THREE_structural_table": {
+      "a_bounds": [
+        [
+          4.5,
+          2.98,
+          -3.5
+        ],
+        [
+          7.5,
+          3.02,
+          -0.5
+        ]
+      ],
+      "dimensions": [
+        3.0,
+        0.040000000000000036,
+        3.0
+      ],
+      "foot": [
+        [
+          4.5,
+          2.98,
+          -3.5
+        ],
+        [
+          4.5,
+          2.98,
+          -0.5
+        ],
+        [
+          7.5,
+          2.98,
+          -0.5
+        ],
+        [
+          7.5,
+          2.98,
+          -3.5
+        ],
+        [
+          4.5,
+          2.98,
+          -3.5
+        ]
+      ],
+      "lower": [
+        [
+          4.5,
+          2.98,
+          -3.5
+        ],
+        [
+          7.5,
+          2.98,
+          -3.5
+        ],
+        [
+          7.5,
+          3.02,
+          -3.5
+        ],
+        [
+          4.5,
+          3.02,
+          -3.5
+        ]
+      ],
+      "profile": [
+        [
+          4.5,
+          2.98,
+          -3.5
+        ],
+        [
+          4.5,
+          3.02,
+          -3.5
+        ],
+        [
+          4.5,
+          3.02,
+          -0.5
+        ],
+        [
+          4.5,
+          2.98,
+          -0.5
+        ],
+        [
+          4.5,
+          2.98,
+          -3.5
+        ]
+      ],
+      "revision": "9fbdd69c6e0a11e359936e74255daa6718e92f8a2ab532a48bdaa037a831457a",
+      "source": "source-world.json#/stock/cb:table",
+      "upper": [
+        [
+          4.5,
+          2.98,
+          -0.5
+        ],
+        [
+          7.5,
+          2.98,
+          -0.5
+        ],
+        [
+          7.5,
+          3.02,
+          -0.5
+        ],
+        [
+          4.5,
+          3.02,
+          -0.5
+        ]
+      ]
+    },
+    "prepared_cloth": {
+      "appointed_seventh_elevation": 35.264389683,
+      "loaded_deformation": null,
+      "ordered_purchases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prepared_elevation": 45,
+      "signed_elevation_difference": -9.735610317000003,
+      "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+      "width_and_height": [
+        0.96,
+        0.22
+      ]
+    },
+    "source_axis_link": null
+  },
+  "turn": 0,
+  "validated_source_counts": {
+    "Bunting transported": 225,
+    "Bunting trial": 225,
+    "CUBICAL Letter Cage": 850,
+    "Coil dense": 145,
+    "Coil prepared": 17,
+    "HERE": 2,
+    "RAIL entrances and receivers": 8,
+    "RAIL station sections": 169,
+    "Segmentationing": 32,
+    "lawful Quadrangling": 5,
+    "near aperture": 6,
+    "stock": 37
+  }
+}
