@@ -1211,3 +1211,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-147 Deterministic OAG and Return
 
 [Signed Return](bill-xxii-janusite-atlas/deterministic-oag-cr147-xxv.md) · B-first signed ZERO, U occurrences and reciprocal Return.
+
+## Bill Green XXVI · CR-148 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr148-xxvi.md) · ONE Flag OVER ACROSS. Fundamental placement, two-hand geometry and bounded reciprocal inquiry received.
