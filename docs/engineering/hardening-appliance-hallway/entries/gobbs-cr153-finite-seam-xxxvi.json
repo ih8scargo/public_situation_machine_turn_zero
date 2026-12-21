@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-153 · finite SEAM and Grounding Square",
+  "authority": {
+    "commit": "965ea23c8471204e9d227e8a707cfc08084e40bd",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-cr153-finite-seam-diorama-grounding-square-2026-12-21.md",
+    "section": "Gobbs — Constructioning and Bobbining",
+    "sha256": "cffdec8a97e2eb156b5ecff0b240952bf9ae5baf70990ad904529cf2519f0d81"
+  },
+  "antecedent": "26e4949f369bbd7d3ae153e8d0dbb0f4eadd1784",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Furnish source-addressed finite SEAM and owner-local PRETEND Folder Square via the existing ordinary conjoint read, preserving exact Return and all operative holds.",
+      "plan": "carry"
+    }
+  ]
+}
