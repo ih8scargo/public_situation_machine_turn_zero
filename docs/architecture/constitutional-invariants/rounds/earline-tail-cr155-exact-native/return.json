@@ -1,0 +1,352 @@
+{
+  "entry": {
+    "commit": "77a6f0e5b1350c3b752550036abedeb11a270648",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr155-exact-native/entry.json"
+  },
+  "candidate": "fa20ba19e5f86f78972466527790a31629370515",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr155-exact-native/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr155/exact-native.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr155/exact-native.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "84733bf177e03095a04e0721bc0f996173ffc58f",
+    "profile": "Earline read-only exact independently served Gobbs executable fe65816ac4ad4e86262f577ca2a6b9d3d23e5728, verified seal f5f4847ed52a81f884732c63a7c5a0912d3b1b2e."
+  },
+  "register": {
+    "commit": "fa20ba19e5f86f78972466527790a31629370515",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-003": {
+      "standing": "held",
+      "account": "Preserve the prepared Road and separately acquired finite Approach/Landing and its authority."
+    },
+    "CI-005": {
+      "standing": "held",
+      "account": "Separate the finite Eye/Light comparisons from the unresolved signed Voicing basis and fitted Wedgings."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Carry separate PITTONING axes and finite loaded support."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Retain the three bodily points, adverse support margins and actual Cushion travel hold."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Ordinary OAG and chart Regarding retain their read-only scope. Actual CLASP and proceeding TURN stay held."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Both Monitor and Glass stock faces retained separately; only the neutral seated Eye had a directed pair of finite Monitor hits."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Native seated Eye and independent Projectioning Light reproduced. Human furnishing and operative Voicing remain held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Both local ZERO offices reproduced in independent ordinary owner sessions; neither chart elects a new source."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Verified proper signed transport and inverse. Both settled Returns restored entering state. Edited B intermediate camera adverse retained."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "Retain the native Groundward datum and exact trial, with surveyed attachment still held."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Preserve World ZERO and the distinct axle foot."
+    },
+    "CI-060": {
+      "standing": "held",
+      "account": "Ordinary Folder and chart Regarding remain local. No actual reciprocal Pocketing or outside disclosure was elected."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "No source-backed Ring or SEAM attachment was qualified for finite passage."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "Recovered source profile and mathematical Bellows reference curvature. Fitted Footing, actual Fifth contact and material curvature transfer remain held."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The scalar clearances and exact reciprocal affine transforms do not furnish installed bore or pivot fit."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Preserve separately filed native, Doll and COB source witnesses and the physical two-Toe stitching hold."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "Retain direct first-XT refusal, separate signed second XT and required installed support."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Preserve appointed U13, U5 refusal and the exact mounted-geometry hold."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Preserve historical N18/M19, directed half-turn and the four inherited integrated conditions."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Preserve the declared ancestry gap and conditioned RE-STEP authority under protected succession."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Head A remains the last evidenced custodian of the ONE Rod at S. No actual transfer is recorded."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Measured Bar station interpolation and exact inverse remain separate from Motor TURN registration."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Verified owner-local Garden Notes and separate Garden Log native comparison before the exact Return."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Both authored owner-local Files and their separate addressed Hailing scopes retained through Return; foreign, stale and withdrawn authority refused."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Preserve File/Slate/TERM readback, source identity and the separate durable inscription hold."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Ordinary Coming-Aboard serves independent owner-local ROOMINGs; the authored Pathway uses existing Hailing and explicit receive."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "Synthetic positioning and explicit receipt were scoped to existing authority. No permission for publication of locality, production, or same-course COB Return is evidenced."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its exact source and inherited qualification through CR-155 reciprocal review."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Retain U13 appointment and actual finite Return hold."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "No proposed compass relation, preview geometry or chart change acquires authority for material advance."
+    },
+    "CI-141": {
+      "standing": "held",
+      "account": "Read-only Regarding preserves the existing guarded writer and TURN 0."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Verified Gobbs Return; preflight and 39 focused tests on the exact successor.",
+      "evidence": {
+        "commit": "fa20ba19e5f86f78972466527790a31629370515",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr155/exact-native.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Both connected owner/chart starts, sixteen inherited plates, eight OAG and eight FIFTH studies. Exact settled view/state and reload at TURN 0; edited intermediate B camera adverse retained. The separate Harbor browser run stopped at sign-in. Direct native Pathway checks verified both independently authorized Hailing directions.",
+      "evidence": {
+        "commit": "fa20ba19e5f86f78972466527790a31629370515",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr155/exact-native.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Compared exact native reciprocal source and sign, separate Voicing comparison direction, all four finite faces, Bellows and sampled Footing against the warranted ledger. Disclosure, installation and operative returns NIL.",
+      "evidence": {
+        "commit": "fa20ba19e5f86f78972466527790a31629370515",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr155/exact-native.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Verify immutable candidate and Return, live Hallway index and #37 pointer after public publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "Read-only witness and Hallway documentation; protected archive, physical transfers and release remain held."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "ONE Sounding Rod last evidenced with Head A at S. Tail B source inquiry and read-only Regarding only pending evidenced release and acknowledgment at the actual station.",
+    "Preserve the CR-146 qualification list, including exact moved pairing/election and receipt, /03, R62 mounted FIVE, N18, Station 24, Bellows/Monitor, SIX-to-seated, P1/P5, WIDTH/PINNING, second XT, TWELVE, CI-085/086, both .01 purchases, separate THROUGH skin, conditional .04, Road-to-OAG, durable mark-to-Inscriptioning address, separate Stringing and Chaining, balance/LOAD, budgets, full assurance and Human acceptance.",
+    "CR-148 model and input proposals remain PRETEND. Current body placement, .75 datum, .72 Regarding scope, existing writer/turn guard and Rod custody carry.",
+    "U13 stands appointed. Complete U13 mounting, current ZEROETH Bearing and actual Return, physical maximum Projectioning height and tines, 135 degree LOCKING, physical stitching and integrated constitutional qualification remain held.",
+    "Whole Motor loaded continuity, finite sacral-to-Groundward support, both installed XT joints, physical PINNING and exact authorized authored occurrence remain held wherever their evidence is unavailable.",
+    "Hold dimensional election, actual Folder-square registration and physical PIN, lawful Weddinging Ring/seam attachment and finite Ribbon clearance.",
+    "Physical N13│E14-to-Road/Bar registration, mounted same-occurrence oriented azimuth, finite opposed Ribbon clearance and consequential TURN remain held.",
+    "Hold actual independently authorized reciprocal COB Resounding and any private spatial disclosure pending an exact eligible receiving-and-returning contract. Synthetic source inquiry and ordinary chart read only."
+  ]
+}

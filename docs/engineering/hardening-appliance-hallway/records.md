@@ -725,5 +725,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-155 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr155-receiving.md)
 
 - CR-155 · EARLINE FROM HERE, Head A · [Outward Sounding Return](earline-head-cr155-sounding.md) · [Eight-view evidence](earline-head-cr155-evidence.json)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-155 reciprocal Return](earline-tail-cr155/README.md) · exact 09eae29b independent Groundward witness, two-owner addressed Hailing, separate consent, settled TURN 0 and eight source-addressed studies. Same-course COB Return, fitted Cup and Fifth material purchase held.
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-155 exact native follow-through](earline-tail-cr155/exact-native.md) · re-anchored fe65816a under f5f4847e, 39 focused tests, both settled owner/chart courses, exact prepared FOUR inverse with different fixture bounds, B intermediate camera adverse, separate native consent checks.
 
 - CR-155 · EARLINE FROM HERE, Head A · [Exact newer native follow-through](earline-head-cr155-exact.md) · [Signed replay](earline-head-cr155-exact.json)
