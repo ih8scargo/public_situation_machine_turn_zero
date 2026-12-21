@@ -975,3 +975,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-133 TWO FROMs and conditional Return
 
 [TWO FROMs and conditional Return](bill-xxii-janusite-atlas/two-froms-cr133-xxv.md) · Signed Gallery inverse, retained Pan refusal, same-occurrence support and focused IA-03 candidate audit.
+
+## Bill Green XXVI · CR-133 SIX and SIX through FOUR
+
+[Signed sectional Return](bill-xxii-janusite-atlas/six-four-six-cr133-xxvi.md) · TWO FROMs, finite FOUR controls, conditional LANDING and pinned IA-03 candidate replay.
