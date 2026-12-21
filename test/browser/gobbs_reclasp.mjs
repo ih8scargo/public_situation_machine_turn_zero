@@ -155,6 +155,9 @@ async function furnish(actor) {
     const w=(await state()).wedging
     assert.equal(w.binding.phase,"filed")
     assert.equal(w.cob.turn,1)
+    assert.deepEqual(w.cob.phase,acquired.seventh_phase)
+    assert.ok(w.cob.phase)
+    assert.deepEqual(w.charts.B.second,lock.wedging.charts.B.second)
     assert.deepEqual(w.charts.A.second,lock.wedging.charts.A.second)
     assert.notEqual(w.reference,lock.wedging.reference)
     assert.equal(w.support.loaded_axle,null)

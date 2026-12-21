@@ -59,6 +59,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeatedWedging do
         delta: V.sub(anchor, nearest),
         gap: V.norm(V.sub(anchor, nearest)),
         inverse: V.norm(V.sub(nearest, CardRelationings.point(local, chart))),
+        interval: shaft[:interval],
         crossing: shaft.crossing,
         support: nil,
         load: nil,

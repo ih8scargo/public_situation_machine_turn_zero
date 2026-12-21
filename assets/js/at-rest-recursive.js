@@ -257,6 +257,11 @@ export class RecursiveRegarding {
     if (!this.focus || this.section!=="diorama") return null
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
     const d = a.bearings[this.door], face = a.cards[this.card][this.side]
+    const interval=face.interval
+    const through=interval?.spans.length && interval.spans.every(s=>s.stock)
+      ? " · cb:table stock "+interval.spans[0].bounds[0].toFixed(6)+" → "+interval.spans.at(-1).bounds[1].toFixed(6)+
+        " · outside bore by ≥ "+Math.min(...interval.spans.map(s=>s.bore_margin)).toFixed(5)+". Passage held."
+      : ""
     const r=a.seating, idx=this.stage
     const ground=r.ground_course[this.side]
     const square=r.binding.squares[idx%4], step=a.scissors[idx%a.scissors.length], node=r.point_course[idx%r.point_course.length]
@@ -357,7 +362,12 @@ export class RecursiveRegarding {
       doors:[d.id+" · "+d.yaw.toFixed(3)+"°",[d.id,"regarding-eye","ninth-perch"],
         "Opening "+(d.opening.inside?"inside":"miss")+" · Cloth "+(d.prepared.inside?"inside":d.prepared.parameter<0?"behind":"outside")+" · t "+d.prepared.parameter.toFixed(4)+". Bearing changes only the comparison."],
       cards:["Card "+this.card+" · "+face.title,["ninth-perch","table","seat"],
-        face.id+" · "+this.side+" ["+face.path[0].map(n=>n.toFixed(2)).join(", ")+"] · Next follows Card order. NINE needs the signed SEAM assignment."]
+        face.id+" · "+this.side+" "+fmt(face.path[0])+(interval ?
+          " → "+fmt(face.path.at(-1))+" · "+interval.thing+" · "+interval.bounds.join(" → ")+
+          " · offset "+fmt(interval.offset)+" · "+interval.office+
+          interval.cuts.map(c=>" · "+c.label+" "+c.at.toFixed(6)+" "+fmt(c.point)).join("")+through+
+          " · inverse "+interval.inverse.toExponential(2)+" · STAGING only. Bearing "+d.id+" is separate. No TURN." : "")+
+          " Next follows Card order. NINE needs the signed SEAM assignment."]
     }
     const [title,ids,note] = this.focus==="pairs"?this.pairedRead(a.pairs,side):joints[this.focus]
     const bindings = ids.map(id=>{

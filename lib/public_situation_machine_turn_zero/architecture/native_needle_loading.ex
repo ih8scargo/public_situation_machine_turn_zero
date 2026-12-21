@@ -183,7 +183,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
         }
       end
 
+    # Project every endpoint of the ordered materialFace strips on the
+    # elected normal. A separated interval excludes the entire linear strip
+    # mesh from the filed segment. Overlap alone proves no contact.
+    depth = fn point -> dot(sub(point, anchor), normal) end
+    {low, high} = cage.native.edges |> Enum.concat() |> Enum.map(depth) |> Enum.min_max()
+    {first, last} = Enum.min_max([depth.(from), depth.(toward)])
+    separation = max(low - last, first - high)
+
     %{
+      interval: %{
+        bounds: [0, 1],
+        offset: sub(project.(toward), project.(from)),
+        length: norm(delta),
+        shaft_depth: [first, last],
+        face_depth: [low, high],
+        edges: length(cage.native.edges),
+        separated_by: if(separation > 1.0e-9, do: separation),
+        clearance: nil
+      },
       source: needle["source"],
       cage: cage["id"],
       cage_anchor: project.(anchor),

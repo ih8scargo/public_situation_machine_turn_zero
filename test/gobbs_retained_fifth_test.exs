@@ -116,6 +116,41 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     end
   end
 
+  test "the two filed Card rails resolve the same Table stock throughout the clipped span" do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestRecursive
+    rows = AtRestRecursive.card_intervals()
+    assert length(rows) == 10
+
+    for {row, i} <- Enum.with_index(rows), chart <- ~w(A B) do
+      face = row[chart]
+      assert face.id == CardMotor.face(i, chart)["id"]
+      assert length(face.path) == 9
+      assert face.interval.bounds == [i, i + 1]
+      assert face.interval.inverse < 1.0e-12
+      assert is_nil(face.interval.support) and is_nil(face.interval.passage)
+      if i > 0, do: assert(hd(face.path) == List.last(Enum.at(rows, i - 1)[chart].path))
+      if i != 5, do: assert(face.interval.spans == [])
+    end
+
+    assert_in_delta hd(Enum.at(rows, 3)["A"].interval.cuts).at, 3.777468, 1.0e-6
+    row = Enum.at(rows, 5)
+
+    for chart <- ~w(A B) do
+      [a, b] = row[chart].interval.spans
+      assert a.stock and b.stock
+      assert [lo, 5.5] = a.bounds
+      assert [5.5, hi] = b.bounds
+      assert_in_delta lo, 5.4628, 1.0e-6
+      assert_in_delta hi, 5.579030, 1.0e-6
+      assert a.bore_margin > 0.72 and b.bore_margin > 0.72
+      assert a.rim_margin > 0.41 and b.rim_margin > 0.41
+    end
+
+    for {a, b} <- Enum.zip(row["A"].interval.cuts, row["B"].interval.cuts) do
+      assert CardRelationings.point(a.point, "B") == b.point
+    end
+  end
+
   test "mobile comparison inherits only the current local occurrence", s do
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
 

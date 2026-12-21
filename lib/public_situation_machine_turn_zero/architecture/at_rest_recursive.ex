@@ -88,21 +88,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
         )
       end
 
-    cards =
-      for n <- 0..9 do
-        Map.new(~w(A B), fn side ->
-          face = CardMotor.face(n, side)
-          path = hd(face[if(side == "A", do: "paths", else: "across")])
-
-          {side,
-           %{
-             id: face["id"],
-             title: face["title"],
-             path: path,
-             world: Enum.map(path, &CardRelationings.native_point(&1, side))
-           }}
-        end)
-      end
+    cards = card_intervals()
 
     seating = AtRestWall.seated(sources)
     seal = ground_section(seating)
@@ -131,6 +117,108 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
           {id, %{source: t.source, a: t.origin, b: reciprocal(t.origin)}}
         end)
     }
+  end
+
+  @doc "The existing ten Card rails. One unit per Card, independent of winding and TURN."
+  def card_intervals do
+    alias PublicSituationMachineTurnZero.Architecture.{EncompassingCards, VolumetricStanding}
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: V
+
+    [[left, bottom, _], [right, top, _]] =
+      Computatorium.native_world()["stock"]["cb:table"]["bounds"]
+
+    [x, middle, z] = Computatorium.registration().optics.structural_table
+    bore = VolumetricStanding.registration()["axial"]["boreRadius"]
+    # CoBuilding uses G.pipe/4 with 16 sides. Its inscribed circle suffices
+    # for a positive stock witness. Never infer clearance outside that circle.
+    apothem = (right - left) / 2 * :math.cos(:math.pi() / 16)
+    [_, here, _] = ProjectioningManifold.reliable()["here"]["center"]
+
+    cuts = [
+      {"Reliable HERE", here},
+      {"Table underside", bottom},
+      {"Structural THREE", middle},
+      {"Finished Table", top}
+    ]
+
+    for %{ordinal: n, title: title} <- EncompassingCards.index() do
+      native = hd(CardMotor.face(n, "A")["paths"])
+
+      stations =
+        for {label, height} <- cuts,
+            {[a = [_, y, _], b = [_, yy, _]], i} <-
+              Enum.with_index(Enum.chunk_every(native, 2, 1, :discard)),
+            y <= height and height < yy do
+          t = (height - y) / (yy - y)
+
+          %{
+            label: label,
+            at: n + (i + t) / (length(native) - 1),
+            point: V.add(a, V.scale(V.sub(b, a), t))
+          }
+        end
+
+      # Bound the complete clipped chord, including its interior, against
+      # both cylinders. Retain each original sample inside the stock.
+      spans =
+        for {[a, b], i} <- Enum.with_index(Enum.chunk_every(native, 2, 1, :discard)),
+            delta = V.sub(b, a),
+            {lo, hi} <- [
+              stock_interval(a, delta, [
+                [left, bottom, z - (right - left) / 2],
+                [right, top, z + (right - left) / 2]
+              ])
+            ],
+            hi > lo do
+          radial = fn t ->
+            [u, _, v] = V.add(a, V.scale(delta, t))
+            [u - x, 0, v - z]
+          end
+
+          p = radial.(lo)
+          q = radial.(hi)
+          d = V.sub(q, p)
+          f = if V.dot(d, d) > 0, do: min(1, max(0, -V.dot(p, d) / V.dot(d, d))), else: 0
+          inner = V.norm(V.add(p, V.scale(d, f))) - bore
+          outer = apothem - max(V.norm(p), V.norm(q))
+
+          %{
+            bounds: Enum.map([lo, hi], &(n + (i + &1) / (length(native) - 1))),
+            bore_margin: inner,
+            rim_margin: outer,
+            stock: inner > 0 and outer > 0
+          }
+        end
+
+      Map.new(~w(A B), fn side ->
+        face = CardMotor.face(n, side)
+        path = hd(face[if(side == "A", do: "paths", else: "across")])
+
+        world = Enum.map(path, &CardRelationings.native_point(&1, side))
+        residual = Enum.zip_with(world, native, &V.norm(V.sub(&1, &2))) |> Enum.max()
+
+        {side,
+         %{
+           id: face["id"],
+           title: face["title"],
+           path: path,
+           world: world,
+           interval: %{
+             bounds: [n, n + 1],
+             thing: title,
+             office: face["office"],
+             source: face["source"],
+             offset: V.sub(List.last(path), hd(path)),
+             inverse: residual,
+             cuts:
+               Enum.map(stations, fn c -> %{c | point: CardRelationings.point(c.point, side)} end),
+             spans: spans,
+             passage: nil,
+             support: nil
+           }
+         }}
+      end)
+    end
   end
 
   # All stock clipping is in the native frame. Map the resulting points,

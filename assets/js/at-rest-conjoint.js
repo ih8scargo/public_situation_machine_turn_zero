@@ -850,6 +850,15 @@ export class AtRestConjoint {
     const w = this.loading?.seated
     if (w) {
       const hit = w.crossing
+      const span = w.interval
+      if (span) {
+        const depth = values => values.map(n=>n.toFixed(6)).join(" … ")
+        this.loadingStatus.textContent += " Elected shaft [0,1] · "+span.length.toFixed(4)+
+          " EX-TENT · offset ["+span.offset.map(n=>n.toFixed(4)).join(", ")+"] · depth "+depth(span.shaft_depth)+
+          " · "+span.edges+" Cage sections "+depth(span.face_depth)+
+          (span.separated_by ? " · normal separation "+span.separated_by.toFixed(6) : " · contact unresolved")+
+          ". Mounted clearance held."
+      }
       const plane = hit ? "plane parameter " + hit.shaft_parameter.toFixed(5) +
         (hit.inside_filed_segment ? " within shaft" : " outside shaft") : "no unique plane crossing"
       this.loadingStatus.textContent += " Seated TURN " + w.turn + " · Needle occasion " + w.occasion +

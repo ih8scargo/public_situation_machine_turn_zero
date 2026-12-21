@@ -442,6 +442,15 @@ async function checkPrepared(profile, layout) {
   assert.equal(a.registered_extent, null)
   assert.equal(a.refusal, "registered-Loading-extent-unavailable")
   const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} ≠ ${expected}`)
+  const interval=a.seated.interval
+  assert.deepEqual(interval.bounds,[0,1])
+  near(interval.length,0.35)
+  assert.ok(interval.edges>1 && interval.separated_by>0)
+  assert.ok(interval.shaft_depth[1]<interval.face_depth[0])
+  assert.equal(interval.clearance,null)
+  assert.equal(a.seated.load,null)
+  assert.equal(a.seated.consequential_turn,null)
+  assert.match(await cages.locator("[data-loading-status]").textContent(),/normal separation/)
   const geometry = a.prepared_monitor_to_seat
   near(geometry.normal_offset, 2)
   geometry.foot_uv.forEach((value, axis) => near(value, [0.5, 0.35][axis]))
@@ -456,6 +465,10 @@ async function checkPrepared(profile, layout) {
   const b = (await send("inscriptioning", {occurrence})).native_loading
   assert.deepEqual(b.source, a.source)
   assert.deepEqual(b.mark, a.mark)
+  assert.equal(a.seated.reference,b.seated.reference)
+  near(a.seated.interval.separated_by,b.seated.interval.separated_by)
+  assert.notDeepEqual(a.seated.interval.offset,b.seated.interval.offset)
+  near(a.seated.gap,b.seated.gap)
   const reciprocal = b.prepared_monitor_to_seat
   assert.notDeepEqual(reciprocal.signed.seat, geometry.signed.seat)
   for (const endpoint of ["monitor", "seat", "foot", "normal"]) {
