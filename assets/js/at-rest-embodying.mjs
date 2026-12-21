@@ -20,6 +20,7 @@ export class EmbodyingPreview {
     this.scope = null
     this.tracking = new Map()
     this.plane = 1
+    this.anchor = null
   }
 
   occupy(scope) {
@@ -58,11 +59,18 @@ export class EmbodyingPreview {
     this.scope = null
   }
 
+  point(u, v) {
+    if (![u,v].every(n=>Number.isFinite(n) && n>=0 && n<=1)) return false
+    this.anchor = [u,v]
+    return true
+  }
+
   select(index, count) {
     if (!Number.isInteger(index) || index < 0 || index >= count) return false
     this.active.clear()
     this.tracking.clear()
     this.plane = index
+    this.anchor = null
     return true
   }
 
@@ -76,7 +84,7 @@ export class EmbodyingPreview {
     const feet = [1, 2, 3, 4].filter(index => motion.has("foot-" + index))
     return {left, right, common:(left+right)/2, differential:(right-left)/2,
       feet, pointer:motion.get("pointer") ?? 0, curve:motion.has("curve"),
-      active:[...this.active.values()], plane:this.plane}
+      active:[...this.active.values()], plane:this.plane, anchor:this.anchor}
   }
 }
 
@@ -87,7 +95,8 @@ export function previewLine(plane, read) {
   const center = .5 + .15 * read.common
   const rise = .15 * read.differential
   const control = center + (read.curve ? .18 : 0)
-  const uv = [[.2,center-rise],[(.2+end)/2,control],[end,center+rise]]
+  const start = read.anchor ?? [.2,center-rise]
+  const uv = [start,[(start[0]+end)/2,control],[end,center+rise]]
   const toPoint = ([u,v]) => a.map((value,i) => value+u*(b[i]-value)+v*(d[i]-value))
   const points = Array.from({length:9}, (_,i) => {
     const t = i/8

@@ -205,7 +205,7 @@ export class RecursiveRegarding {
   control(action, value) {
     if (["atlas-focus","atlas-return","framing-panel","side"].includes(action)) {
       this.embodying.clear()
-      if (action !== "side") this.embodying.plane = 1
+      if (action !== "side") this.embodying.select(1,3)
     }
     if (action === "atlas-embodying-plane" && this.focus === "embodying")
       this.embodying.select(Number(value),this.source.atlas.embodying.charts.A.planes.length)
@@ -320,6 +320,12 @@ export class RecursiveRegarding {
     const at = new THREE.Vector2(2*(event.clientX-bounds.left)/bounds.width-1,
       1-2*(event.clientY-bounds.top)/bounds.height)
     this.ray.setFromCamera(at, camera)
+    if (this.focus === "embodying") {
+      const hit = this.embodyingFace && this.ray.intersectObject(this.embodyingFace,false)[0]
+      if (!hit?.uv || !this.embodying.point(hit.uv.x,hit.uv.y)) return false
+      this.draw()
+      return true
+    }
     const hit = this.ray.intersectObjects(this.cornerObjects, false)[0]
     if (!hit) return false
     this.control("framing-corner", hit.object.userData.corner)
@@ -390,7 +396,8 @@ export class RecursiveRegarding {
         model.scope+" "+model.pocket+" · section "+plane.index+" at signed depth "+plane.depth.toFixed(4)+
         " · widths "+fmt(plane.widths)+" · ordered axes "+plane.basis.map(fmt).join(" / ")+
         ". XT L "+input.left.toFixed(2)+" · YT R "+input.right.toFixed(2)+" · Common "+input.common.toFixed(2)+" · Differential "+input.differential.toFixed(2)+
-        ". "+(input.curve?"Curvature":"Line")+" on finite UV [0,1] × [0,1]. Roller Feet "+
+        ". "+(input.curve?"Curvature":"Line")+" on finite UV [0,1] × [0,1]. "+
+        (input.anchor?"Pointed "+fmt(input.anchor)+". ":"Point on the section to place the start. ")+"Roller Feet "+
         (input.feet.join(", ")||"released")+". PRETEND only." :
         "Recover the exact registered Pocketing to regard a finite section."
       return {title:"Embodying · two hands and digits",note,bindings:[
@@ -560,8 +567,11 @@ export class RecursiveRegarding {
       line(points,ink,outlined)
       const geo = new THREE.BufferGeometry().setFromPoints(points.map(vector))
       geo.setIndex([0,1,2,0,2,3])
-      group.add(new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:ink,side:THREE.DoubleSide,
-        transparent:true,opacity:.15,depthWrite:false})))
+      geo.setAttribute("uv",new THREE.Float32BufferAttribute([0,0,1,0,1,1,0,1],2))
+      const face=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({color:ink,side:THREE.DoubleSide,
+        transparent:true,opacity:.15,depthWrite:false}))
+      group.add(face)
+      return face
     }
     const r=a.seating
     const sw=a.sweep
@@ -590,7 +600,7 @@ export class RecursiveRegarding {
         for (const section of body.planes) line(section.corners,color.six,outlined)
         const first=body.planes[0].corners, last=body.planes.at(-1).corners
         for (let i=0;i<4;i++) line([first[i],last[i]],color.outer)
-        panel(plane.corners)
+        this.embodyingFace = panel(plane.corners)
         for (const foot of input.feet) mark(plane.corners[foot-1],color.blocked)
         line(previewLine(plane,input).points,color.active)
       }
