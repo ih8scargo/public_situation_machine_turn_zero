@@ -81,6 +81,7 @@ export class AtRestConjoint {
     this.seamPlates = panel.querySelector("[data-conjoint-seam-plates]")
     this.oagStudies = panel.querySelector("[data-conjoint-oag-studies]")
     this.fifthStudies = panel.querySelector("[data-conjoint-fifth-studies]")
+    this.axleStudies = panel.querySelector("[data-conjoint-axle-studies]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
@@ -1062,7 +1063,7 @@ export class AtRestConjoint {
   renderStudies(container, reading, group) {
     if (!container || !reading) return
     const heldOpen=new Set([...container.querySelectorAll("details[open]")].map(item=>item.dataset.plate))
-    container.replaceChildren(...reading[group].map(({id,title,evidence}) => {
+    container.replaceChildren(...reading[group].map(({id,title,summary,evidence,diagram}) => {
       const plate=document.createElement("details")
       plate.dataset.plate=String(id)
       plate.open=heldOpen.has(plate.dataset.plate)
@@ -1071,9 +1072,73 @@ export class AtRestConjoint {
       const data=document.createElement("pre")
       data.style.whiteSpace="pre-wrap"
       data.textContent=reading.units+"\n"+JSON.stringify(evidence,null,2)
-      plate.append(label,data)
+      plate.append(label)
+      if (diagram) {
+        const measures = document.createElement("details")
+        const measureLabel = document.createElement("summary")
+        measureLabel.textContent = "Signed source and measurements"
+        measures.append(measureLabel, data)
+        plate.append(this.studyDiagram(diagram, title, summary), measures)
+      } else {
+        plate.append(data)
+      }
       return plate
     }))
+  }
+
+  studyDiagram(diagram, title, summary) {
+    const figure = document.createElement("figure")
+    figure.style.margin = "0"
+    const caption = document.createElement("figcaption")
+    caption.textContent = summary
+    const canvas = document.createElement("canvas")
+    canvas.width = 640
+    canvas.height = 320
+    canvas.style.width = "100%"
+    canvas.style.maxWidth = "640px"
+    canvas.setAttribute("role", "img")
+    canvas.setAttribute("aria-label", title)
+    const context = canvas.getContext("2d")
+    const paths = diagram.paths.filter(path => path.points.length)
+    const points = paths.flatMap(path => path.points)
+    const [minX, minY] = [0, 1].map(axis => Math.min(...points.map(point => point[axis])))
+    const [maxX, maxY] = [0, 1].map(axis => Math.max(...points.map(point => point[axis])))
+    const scale = Math.min(576 / Math.max(maxX - minX, 0.01), 256 / Math.max(maxY - minY, 0.01))
+    const project = ([x, y]) => [
+      320 + (x - (minX + maxX) / 2) * scale,
+      160 - (y - (minY + maxY) / 2) * scale
+    ]
+    const colors = ["#75ded0", "#ffba76", "#96b9f5", "#dea2ef", "#ebdf88", "#e3e8ed", "#ffa8a8"]
+    const legend = document.createElement("ul")
+    context.fillStyle = "#101d29"
+    context.fillRect(0, 0, canvas.width, canvas.height)
+    context.font = "15px system-ui"
+    context.fillStyle = "#e3e8ed"
+    context.fillText(`EX-TENT · horizontal [${diagram.basis[0]}] · vertical [${diagram.basis[1]}]`, 14, 21)
+    for (const [index, path] of paths.entries()) {
+      context.strokeStyle = colors[index % colors.length]
+      context.lineWidth = 2
+      context.setLineDash(path.trial ? [7, 5] : [])
+      context.beginPath()
+      const [first, ...rest] = path.points
+      context.moveTo(...project(first))
+      for (const point of rest) context.lineTo(...project(point))
+      context.stroke()
+      context.fillStyle = context.strokeStyle
+      for (const point of [first, rest.at(-1) ?? first]) {
+        const [x, y] = project(point)
+        context.fillRect(x - 2, y - 2, 4, 4)
+      }
+      const key = document.createElement("li")
+      const mark = document.createElement("span")
+      mark.setAttribute("aria-hidden", "true")
+      mark.style.color = context.strokeStyle
+      mark.textContent = path.trial ? "┄ " : "━ "
+      key.append(mark, document.createTextNode(path.label + (path.trial ? " · trial" : "")))
+      legend.append(key)
+    }
+    figure.append(caption, canvas, legend)
+    return figure
   }
 
   presentCageLayer() {
@@ -1459,6 +1524,7 @@ export class AtRestConjoint {
     this.renderStudies(this.seamPlates, reading.seam_regarding, "plates")
     this.renderStudies(this.oagStudies, reading.oag_regarding, "studies")
     this.renderStudies(this.fifthStudies, reading.fifth_regarding, "studies")
+    this.renderStudies(this.axleStudies, reading.axle_regarding, "studies")
     this.motorInterfaces?.replaceChildren(...(reading.motor_course?.interfaces ?? []).map(joint => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -2062,6 +2128,7 @@ export class AtRestConjoint {
     this.seamPlates?.replaceChildren()
     this.oagStudies?.replaceChildren()
     this.fifthStudies?.replaceChildren()
+    this.axleStudies?.replaceChildren()
     this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()

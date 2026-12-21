@@ -244,6 +244,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "FOUR, rear PANE and adjacent Copper Tunnel comparisons preserve one finite source" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").axle_regarding
+    b = read(cards, "B").axle_regarding
+
+    [four, axle, pane, seat, coil, balance, adjoining, exercise] =
+      Enum.map(a.studies, & &1.evidence)
+
+    assert length(b.studies) == 8
+    assert four.horizontal_dimensions == [4.0, 4.0]
+    assert four.six_horizontal_dimensions == [6.0, 6.0]
+    assert four.forward == [0, 4, 0]
+    assert four.seated_ceiling == nil
+    assert four.candidate_to_protected_six == 2
+    assert Enum.map(four.four, &CardRelationings.point(&1, "B")) == hd(b.studies).evidence.four
+    assert_in_delta axle.yt_to_xt.axial_gap, 1.46, 1.0e-10
+    assert axle.yt_to_xt.axle_intersections == []
+    assert axle.mounted_passage == nil
+    assert_in_delta pane.signed_aperture_to_rear, -2.305, 1.0e-10
+    assert pane.incidence.monitor.eye.forward_finite
+    refute pane.incidence.candidate.eye.forward_finite
+    assert pane.candidate.stock == nil and seat.actual_seat_cup == nil
+    assert coil.station_count == 145
+    assert_in_delta coil.frame.curvature, 0.659242326, 1.0e-9
+    assert_in_delta coil.signed_winding_turns, -1.5, 1.0e-10
+    assert coil.copper_tunnel.native_profile.purchases == 6
+
+    assert_in_delta coil.copper_tunnel.native_profile.analytic_developed_length,
+                    8.150282364,
+                    1.0e-8
+
+    assert coil.copper_tunnel.standing =~ "Recovered inherited Tunnel"
+    assert coil.copper_tunnel.exact_pin_plate == nil
+    refute coil.copper_tunnel.registry_mutation
+    assert balance.inward_balance == [0.0, 0.0, 0.0]
+    assert balance.ideal_vanishing.finite_endpoint == nil
+    assert Enum.map(adjoining.states, & &1.station) == [96, 97]
+
+    assert Enum.all?(
+             adjoining.states,
+             &(abs(&1.balance_residual) < 1.0e-10 && &1.point == &1.shared_endpoint)
+           )
+
+    assert adjoining.payout == nil and exercise.continuity.entering_turn == 0
+    assert not a.motor_turned and not b.motor_turned
+  end
+
   test "Registrationing and FIFTH comparisons keep both owners and the finite material holds separate" do
     cards = CardMotor.initial()
     a = read(cards, "A").fifth_regarding
