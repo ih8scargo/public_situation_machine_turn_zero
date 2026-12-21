@@ -1147,3 +1147,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-144 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr144-xxv.md) · B-first reciprocal Card and Fold, lawful receiver, next Standing and SIX Return.
+
+## Bill Green XXV · CR-144 Standing Through the Fold
+
+[Signed Return](bill-xxii-janusite-atlas/standing-through-fold-cr144-xxv.md) · B-first Crossing order, distinct FOUR/FIVE and SIX, and exact receiver chronology.
