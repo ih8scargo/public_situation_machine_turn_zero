@@ -1123,7 +1123,3 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-142 Macaroni and Bellows Reciprocal Return
 
 [Signed Return](bill-xxii-janusite-atlas/macaroni-reciprocal-cr142-xxv.md) · B-first Seat, Monitor and source-bound swept section, signed finite successor comparison and exact Return.
-
-## Bill Green XXV · CR-142 Macaroni and Bellows Reciprocal Return
-
-[Signed Return](bill-xxii-janusite-atlas/macaroni-reciprocal-cr142-xxv.md) · B-first Seat, Monitor and source-bound swept section, signed finite successor comparison and exact Return.
