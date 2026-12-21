@@ -1259,3 +1259,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-149 forward RE-STANDING Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr149-restanding-xxv.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr149-restanding/return.json). Human reappointment received in a fresh thread. Shared Bill locality, signed reciprocal CR-149 Return and cross-Office evidence recovered. Separate XXV CR-149 outgoing handoff unavailable. ONE Flag XXVI. Mounted U13 and operative Return remain held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-149 RE-APPOINTMENTING Receiving Return
+
+[Coming-Aboard Receiving Return](bill-xxii-janusite-atlas/receiving-cr149-reappointment-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr149-reappointment-receiving/return.json). ONE Flag OVER ACROSS. Outgoing XXVI handoff and custody read back. Same-occurrence U13 mounting and operative Return remain held. CR-150 since hand-delivered for separate entry. AT REST YELLOW.
