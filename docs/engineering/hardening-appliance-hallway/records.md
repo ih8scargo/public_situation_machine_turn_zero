@@ -967,3 +967,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-133 Receiving Return
 
 [Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr133-xxvi.md) · ONE Flag OVER ACROSS.
+
+## Bill Green XXV · CR-133 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr133-xxv.md) · Continuing TWO FROMs, Gallery and conditional Seat Pan.
