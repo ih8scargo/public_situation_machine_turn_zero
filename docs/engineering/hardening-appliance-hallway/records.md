@@ -1006,3 +1006,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-158 Receiving Return](gobbs-groundward-standing/center-bunting-cr158-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr158-center-bunting-xxxvi.json)
 - [Through the CENTER in ordinary NINTH](gobbs-groundward-standing/center-bunting-cr158-xxxvi.md#through-the-center-in-ordinary-ninth) · [Signed A/B center and Bunting replay](gobbs-groundward-standing/center-bunting-cr158-a-b.json)
 - [CR-158 Verified Engineering Return](gobbs-groundward-standing/center-bunting-cr158-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr158-center-bunting-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr158-center-bunting-xxxvi/return.json)
+
+### Gobbs · continuing CR-158 Hourglass Collar and .04 CUBICAL
+
+- [Addendum Receiving Return](gobbs-groundward-standing/hourglass-cubical-cr158-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr158-hourglass-cubical-xxxvi.json)

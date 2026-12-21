@@ -1,0 +1,7 @@
+# Gobbs · continuing CR-158 · Hourglass Collar and .04 CUBICAL
+
+## Receiving Return
+
+Gobbs acknowledged the addendum at the continuing Engineering Hallway on `codex/gobbs-atlas-native-fitment`. The entering executable is `6ade4796f4df9cd747c0fe9d24fc82b7b48200a4` at seal `daff7f3f81d1bc0829b3b2fe332fbae5515cec92`. The existing CR-158 Center and Bunting wiring, exact witnesses and unresolved joints carry forward. This is the additional Engineering scope under the same CR and Office. [Human addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/05df8bddcdb6c131722cb737a915db6b8136f21c/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr158-hourglass-collar-004-cubical-groundward-segmentationing-2026-12-21.md#gobbs--constructioning) · [ZEROETH #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7927099229) · [Entering CR-158 Return](center-bunting-cr158-xxxvi.md)
+
+Recovered development governance `763e07a8b2788a23691b5689c624e50506f3ca95`, AGENTS blob `a91cffa5508d131c401fd8e0763903b8acc10c3e`, the Engineering Lanternings and existing Groundward, Collar, Quadrangling and stock sources. Preflight passed for a native PRETEND full-edge .04 CUBICAL and signed face-to-face/Center Regard. Physical Hourglass/CUBICAL placement, File acquisition, authority, motor and supported material passage remain held. [Addendum Invariants Entry](../../../architecture/constitutional-invariants/rounds/gobbs-cr158-hourglass-cubical-xxxvi/entry.json)
