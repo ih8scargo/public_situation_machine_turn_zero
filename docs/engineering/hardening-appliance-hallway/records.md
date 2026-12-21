@@ -1385,3 +1385,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-157 Three Entrances signed source Return
 
 [December 7 recovery and signed three-entrance Return](bill-xxii-janusite-atlas/three-entrances-cr157-xxvi.md) · [Native replay evidence](bill-xxii-janusite-atlas/cr157-entrances/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr157-source-audit/return.json). Exact Gobbs 08831383. The inherited Voicing/Cage, paired Flats, indexed helix and surveyed Door readers provide bounded ordinary operands. The next composed wire needs the current source/material/station-to-Door receipt and differentiated owner-local authority. The actual globular envelope, mounted Elevator, reciprocal release and TURN remain held.
+
+## Bill Green XXVI · CR-158 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr158-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-receiving/return.json). Continuing Traversaling Seat Archway, verified common executable 08831383 and Gobbs seal 51f9349e. Central differentiated frames, reciprocal OAG curvature and Bunting source inquiry received.
