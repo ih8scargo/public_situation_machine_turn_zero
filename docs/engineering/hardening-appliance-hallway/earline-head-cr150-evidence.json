@@ -1,0 +1,1859 @@
+{
+  "native_source_and_cases": {
+    "position": 0.5,
+    "catalogue_cases": [
+      {
+        "case": "authored baseline",
+        "catalogue_accepted": true,
+        "u13_refusal": null,
+        "integrated_refusals": [
+          "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+          "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+          "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+          "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+          "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
+        ]
+      },
+      {
+        "case": "literal U5 identity",
+        "catalogue_accepted": false,
+        "u13_refusal": "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required.",
+        "integrated_refusals": [
+          "The ordered native 25-letter Cage with inaugural THE and N18/M19 adjacency is required."
+        ]
+      },
+      {
+        "case": "displaced centre reading",
+        "catalogue_accepted": true,
+        "u13_refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated_refusals": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "changed edge",
+        "catalogue_accepted": true,
+        "u13_refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated_refusals": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "collapsed first edge sample",
+        "catalogue_accepted": true,
+        "u13_refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated_refusals": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      },
+      {
+        "case": "wrong authored word",
+        "catalogue_accepted": true,
+        "u13_refusal": "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration.",
+        "integrated_refusals": [
+          "The appointed U13 CENTER and its fixed source Bearing, two tines and Return must agree with registration."
+        ]
+      }
+    ],
+    "derived_cases": [
+      {
+        "case": "changed height",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      },
+      {
+        "case": "reversed fixed Bearing",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      },
+      {
+        "case": "missing tine",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      },
+      {
+        "case": "reversed tine order",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      },
+      {
+        "case": "duplicated tine",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      },
+      {
+        "case": "invented finite Return",
+        "integrated_refusals": [
+          "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+        ],
+        "source_registered": false
+      }
+    ],
+    "center": [
+      15,
+      3,
+      0
+    ],
+    "executable": "c44b49b389076726d17292896b1ace8c958edbc8",
+    "fixed_bearing": {
+      "line": [
+        [
+          15,
+          3,
+          0
+        ],
+        [
+          15,
+          3,
+          2
+        ]
+      ],
+      "source": "u-bearing",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "charts": {
+      "A": {
+        "center": [
+          15,
+          3,
+          0
+        ],
+        "tines": [
+          {
+            "office": "left UPSTANDING",
+            "endpoints": [
+              [
+                13.8,
+                1.8,
+                0
+              ],
+              [
+                13.8,
+                4.2,
+                0
+              ]
+            ]
+          },
+          {
+            "office": "right UPSTANDING",
+            "endpoints": [
+              [
+                16.2,
+                1.8,
+                0
+              ],
+              [
+                16.2,
+                4.2,
+                0
+              ]
+            ]
+          }
+        ],
+        "historical_return": [
+          [
+            15,
+            3,
+            0
+          ],
+          [
+            15,
+            3,
+            -3
+          ]
+        ],
+        "historical_inverse": [
+          [
+            15,
+            3,
+            -3
+          ],
+          [
+            15,
+            3,
+            0
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "mounting": {
+          "history": {
+            "source": "Calibration.registry/2 · A04 HERE landing",
+            "fixed_bearing": {
+              "hit": null,
+              "separation": 3.0
+            },
+            "landing": [
+              15,
+              0,
+              -1.5
+            ],
+            "waypoint": {
+              "reverse": [
+                [
+                  15,
+                  0,
+                  -1.5
+                ],
+                [
+                  15,
+                  2.5,
+                  -1.5
+                ],
+                [
+                  15,
+                  3,
+                  0
+                ]
+              ],
+              "source": "cob-return-from-N18",
+              "forward": [
+                [
+                  15,
+                  3,
+                  0
+                ],
+                [
+                  15,
+                  2.5,
+                  -1.5
+                ],
+                [
+                  15,
+                  0,
+                  -1.5
+                ]
+              ],
+              "forward_cut": {
+                "signed": 2.5,
+                "parameter": 1.0,
+                "inside": true,
+                "point": [
+                  15.0,
+                  0.0,
+                  -1.5
+                ],
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "reciprocal_cut": {
+                "signed": -2.5,
+                "parameter": -0.0,
+                "inside": true,
+                "point": [
+                  15.0,
+                  0.0,
+                  -1.5
+                ],
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "receiver": {
+            "source": "ProjectioningManifold.inherited_plane/1 · unshifted HERE",
+            "forward": {
+              "reverse": [
+                0.0,
+                0.0,
+                2.0
+              ],
+              "extent": 2.0,
+              "reciprocal": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ],
+              "endpoints": [
+                [
+                  3,
+                  2.4,
+                  -1
+                ],
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "vector": [
+                0.0,
+                0.0,
+                -2.0
+              ]
+            },
+            "center": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "extent": [
+              4.0,
+              4.0
+            ],
+            "corners": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -5.0
+              ],
+              [
+                1.0,
+                2.4,
+                -5.0
+              ]
+            ],
+            "incidence": 0.0,
+            "angle": 90.0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0.0,
+              -2.0
+            ],
+            "ordered_basis": [
+              [
+                1,
+                0.0,
+                0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              [
+                -0.0,
+                1.0,
+                0.0
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0.0
+            ],
+            "signed_local": [
+              0.0,
+              2.0
+            ]
+          },
+          "actual_return": {
+            "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+            "origin": null,
+            "target": [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            "direction": null,
+            "finite_line": null
+          },
+          "locking": {
+            "line": [
+              [
+                18,
+                0,
+                0
+              ],
+              [
+                15,
+                3,
+                0
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 · N18 → U13",
+            "direction": [
+              -3,
+              3,
+              0
+            ],
+            "angle": 135.0,
+            "operative": null,
+            "reciprocal_line": [
+              [
+                15,
+                3,
+                0
+              ],
+              [
+                18,
+                0,
+                0
+              ]
+            ],
+            "return_angle": -45.0,
+            "return_direction": [
+              3,
+              -3,
+              0
+            ]
+          },
+          "placement": {
+            "origin": [
+              6.0,
+              3.0,
+              -1.9999999999999998
+            ],
+            "source": "RoomToyBox.model/1 · room:outer-u · ordered two-tine trial",
+            "tines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147004
+                  ],
+                  "extent": 2.3999999999999995,
+                  "reciprocal": [
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ],
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ]
+                  ],
+                  "endpoints": [
+                    [
+                      4.575924445457744,
+                      2.5229649792029303,
+                      -1.2097807874467343
+                    ],
+                    [
+                      6.665128916101845,
+                      3.4770350207970697,
+                      -0.5133792972320339
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147004
+                  ]
+                },
+                "inverse_residual": 8.886119947416683e-16,
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    4.575924445457744,
+                    2.5229649792029303,
+                    -1.2097807874467343
+                  ],
+                  [
+                    6.665128916101845,
+                    3.4770350207970697,
+                    -0.5133792972320339
+                  ]
+                ],
+                "restored": [
+                  [
+                    13.8,
+                    1.8000000000000003,
+                    5.551115123125783e-17
+                  ],
+                  [
+                    13.8,
+                    4.199999999999999,
+                    -2.7755575615628914e-17
+                  ]
+                ],
+                "placement_residual": 2.220446049250313e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644101,
+                    -0.9540700415941394,
+                    -0.6964014902147007
+                  ],
+                  "extent": 2.3999999999999995,
+                  "reciprocal": [
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ],
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ]
+                  ],
+                  "endpoints": [
+                    [
+                      5.334871083898155,
+                      2.5229649792029303,
+                      -3.486620702767966
+                    ],
+                    [
+                      7.424075554542256,
+                      3.4770350207970697,
+                      -2.790219212553265
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644101,
+                    0.9540700415941394,
+                    0.6964014902147007
+                  ]
+                },
+                "inverse_residual": 8.899114524108741e-16,
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    5.334871083898155,
+                    2.5229649792029303,
+                    -3.486620702767966
+                  ],
+                  [
+                    7.424075554542256,
+                    3.4770350207970697,
+                    -2.790219212553265
+                  ]
+                ],
+                "restored": [
+                  [
+                    16.2,
+                    1.8000000000000003,
+                    0.0
+                  ],
+                  [
+                    16.2,
+                    4.199999999999999,
+                    -5.551115123125783e-17
+                  ]
+                ],
+                "placement_residual": 0.0
+              }
+            ],
+            "basis": [
+              [
+                0.31622776601683794,
+                0.0,
+                -0.9486832980505137
+              ],
+              [
+                0.8705018627683756,
+                0.39752918399755816,
+                0.2901672875894586
+              ],
+              [
+                0.3771292973461331,
+                -0.9175895312557985,
+                0.1257097657820444
+              ]
+            ],
+            "mounted": null,
+            "determinant": 1.0
+          },
+          "guide_ray": {
+            "origin": [
+              3,
+              2.4,
+              -1
+            ],
+            "hit": null,
+            "toward": [
+              4,
+              2.4,
+              -1
+            ],
+            "separation_from_here": 2.0
+          },
+          "placement_bearing": {
+            "direction": [
+              -0.3771292973461331,
+              0.9175895312557985,
+              -0.1257097657820444
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "inside": false,
+              "point": [
+                6.2466,
+                2.4,
+                -1.9177999999999997
+              ],
+              "uv": [
+                1.31165,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          }
+        }
+      },
+      "B": {
+        "center": [
+          18.0,
+          5.02,
+          -2.6
+        ],
+        "tines": [
+          {
+            "office": "left UPSTANDING",
+            "endpoints": [
+              [
+                16.8,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                16.8,
+                5.02,
+                -3.8000000000000003
+              ]
+            ]
+          },
+          {
+            "office": "right UPSTANDING",
+            "endpoints": [
+              [
+                19.2,
+                5.02,
+                -1.4000000000000001
+              ],
+              [
+                19.2,
+                5.02,
+                -3.8000000000000003
+              ]
+            ]
+          }
+        ],
+        "historical_return": [
+          [
+            18.0,
+            5.02,
+            -2.6
+          ],
+          [
+            18.0,
+            2.0199999999999996,
+            -2.6
+          ]
+        ],
+        "historical_inverse": [
+          [
+            18.0,
+            2.0199999999999996,
+            -2.6
+          ],
+          [
+            18.0,
+            5.02,
+            -2.6
+          ]
+        ],
+        "inverse_residual": 0.0,
+        "mounting": {
+          "history": {
+            "source": "Calibration.registry/2 · A04 HERE landing",
+            "fixed_bearing": {
+              "hit": null,
+              "separation": 3.0
+            },
+            "landing": [
+              18.0,
+              3.5199999999999996,
+              0.3999999999999999
+            ],
+            "waypoint": {
+              "reverse": [
+                [
+                  18.0,
+                  3.5199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  18.0,
+                  3.5199999999999996,
+                  -2.1
+                ],
+                [
+                  18.0,
+                  5.02,
+                  -2.6
+                ]
+              ],
+              "source": "cob-return-from-N18",
+              "forward": [
+                [
+                  18.0,
+                  5.02,
+                  -2.6
+                ],
+                [
+                  18.0,
+                  3.5199999999999996,
+                  -2.1
+                ],
+                [
+                  18.0,
+                  3.5199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "forward_cut": {
+                "signed": 2.5,
+                "parameter": 1.0,
+                "inside": true,
+                "point": [
+                  18.0,
+                  3.5199999999999996,
+                  0.3999999999999999
+                ],
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "reciprocal_cut": {
+                "signed": -2.5,
+                "parameter": -0.0,
+                "inside": true,
+                "point": [
+                  18.0,
+                  3.5199999999999996,
+                  0.3999999999999999
+                ],
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              }
+            }
+          },
+          "receiver": {
+            "source": "ProjectioningManifold.inherited_plane/1 · unshifted HERE",
+            "forward": {
+              "reverse": [
+                0.0,
+                2.0,
+                0.0
+              ],
+              "extent": 2.0,
+              "reciprocal": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ],
+              "endpoints": [
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "vector": [
+                0.0,
+                -2.0,
+                0.0
+              ]
+            },
+            "center": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "extent": [
+              4.0,
+              4.0
+            ],
+            "corners": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                0.019999999999999574,
+                -2.0
+              ],
+              [
+                4.0,
+                0.019999999999999574,
+                -2.0
+              ]
+            ],
+            "incidence": 0.0,
+            "angle": 90.0,
+            "center_uv": [
+              0.5,
+              0.5
+            ],
+            "inverse_local": [
+              0.0,
+              -2.0
+            ],
+            "ordered_basis": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "seam_uv": [
+              0.5,
+              0.0
+            ],
+            "signed_local": [
+              0.0,
+              2.0
+            ]
+          },
+          "actual_return": {
+            "missing": "A supported signed placement of the appointed CENTER and both tines, with its elected HERE-directed Bearing.",
+            "origin": null,
+            "target": [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            "direction": null,
+            "finite_line": null
+          },
+          "locking": {
+            "line": [
+              [
+                21.0,
+                5.02,
+                0.3999999999999999
+              ],
+              [
+                18.0,
+                5.02,
+                -2.6
+              ]
+            ],
+            "missing": "Same-occurrence moving axis, phase, receiving face, swept clearance and same-Letter ASSENT.",
+            "source": "Steeling.model/1 · N18 → U13",
+            "direction": [
+              -3.0,
+              0.0,
+              -3.0
+            ],
+            "angle": 135.0,
+            "operative": null,
+            "reciprocal_line": [
+              [
+                18.0,
+                5.02,
+                -2.6
+              ],
+              [
+                21.0,
+                5.02,
+                0.3999999999999999
+              ]
+            ],
+            "return_angle": -45.00000000000001,
+            "return_direction": [
+              3.0,
+              0.0,
+              3.0000000000000004
+            ]
+          },
+          "placement": {
+            "origin": [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            "source": "RoomToyBox.model/1 · room:outer-u · ordered two-tine trial",
+            "tines": [
+              {
+                "source": [
+                  [
+                    13.8,
+                    1.8,
+                    0
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147002,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "reciprocal": [
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ],
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "endpoints": [
+                    [
+                      7.575924445457744,
+                      3.8102192125532652,
+                      -2.1229649792029304
+                    ],
+                    [
+                      9.665128916101846,
+                      4.5066207027679654,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147002,
+                    -0.9540700415941394
+                  ]
+                },
+                "inverse_residual": 4.996003610813204e-16,
+                "office": "left UPSTANDING",
+                "endpoints": [
+                  [
+                    7.575924445457744,
+                    3.8102192125532652,
+                    -2.1229649792029304
+                  ],
+                  [
+                    9.665128916101846,
+                    4.5066207027679654,
+                    -3.07703502079707
+                  ]
+                ],
+                "restored": [
+                  [
+                    13.8,
+                    1.8,
+                    1.6653345369377348e-16
+                  ],
+                  [
+                    13.8,
+                    4.2,
+                    4.996003610813204e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              },
+              {
+                "source": [
+                  [
+                    16.2,
+                    1.8,
+                    0
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    0
+                  ]
+                ],
+                "segment": {
+                  "reverse": [
+                    -2.089204470644102,
+                    -0.6964014902147007,
+                    0.9540700415941394
+                  ],
+                  "extent": 2.4000000000000004,
+                  "reciprocal": [
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ],
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ]
+                  ],
+                  "endpoints": [
+                    [
+                      8.334871083898154,
+                      1.5333792972320337,
+                      -2.1229649792029304
+                    ],
+                    [
+                      10.424075554542256,
+                      2.2297807874467344,
+                      -3.07703502079707
+                    ]
+                  ],
+                  "vector": [
+                    2.089204470644102,
+                    0.6964014902147007,
+                    -0.9540700415941394
+                  ]
+                },
+                "inverse_residual": 5.4672143489065705e-16,
+                "office": "right UPSTANDING",
+                "endpoints": [
+                  [
+                    8.334871083898154,
+                    1.5333792972320337,
+                    -2.1229649792029304
+                  ],
+                  [
+                    10.424075554542256,
+                    2.2297807874467344,
+                    -3.07703502079707
+                  ]
+                ],
+                "restored": [
+                  [
+                    16.2,
+                    1.7999999999999998,
+                    -4.996003610813204e-16
+                  ],
+                  [
+                    16.2,
+                    4.2,
+                    -1.1102230246251565e-16
+                  ]
+                ],
+                "placement_residual": 8.881784197001252e-16
+              }
+            ],
+            "basis": [
+              [
+                0.316227766016838,
+                -0.948683298050514,
+                0.0
+              ],
+              [
+                0.8705018627683758,
+                0.2901672875894583,
+                -0.3975291839975581
+              ],
+              [
+                0.3771292973461331,
+                0.1257097657820445,
+                0.9175895312557985
+              ]
+            ],
+            "mounted": null,
+            "determinant": 1.0000000000000007
+          },
+          "guide_ray": {
+            "origin": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "hit": null,
+            "toward": [
+              7.0,
+              4.02,
+              -2.0
+            ],
+            "separation_from_here": 2.0
+          },
+          "placement_bearing": {
+            "direction": [
+              -0.3771292973461331,
+              -0.1257097657820445,
+              -0.9175895312557985
+            ],
+            "hit": {
+              "signed": 0.9175895312557985,
+              "parameter": -0.6538871462263193,
+              "inside": false,
+              "point": [
+                9.2466,
+                3.1022,
+                -2.0
+              ],
+              "uv": [
+                1.3116500000000002,
+                0.22944999999999993
+              ]
+            },
+            "separation_from_here": 3.1401903862931206
+          }
+        }
+      }
+    },
+    "observed_separation": {
+      "closed_eye_inside": true,
+      "closed_light_inside_a": false,
+      "closed_light_inside_b": false,
+      "seat_pan_margin": -0.1499999999999999
+    }
+  },
+  "independent_geometry": {
+    "square_comparators": [
+      {
+        "source": "grounded-HERE",
+        "A": {
+          "center": [
+            3,
+            0,
+            -3
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "corners": [
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -1
+            ],
+            [
+              5,
+              0,
+              -5
+            ],
+            [
+              1,
+              0,
+              -5
+            ]
+          ]
+        },
+        "B": {
+          "center": [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              0.3999999999999999
+            ],
+            [
+              8.0,
+              4.02,
+              0.3999999999999999
+            ],
+            [
+              8.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ],
+            [
+              4.0,
+              0.019999999999999574,
+              0.3999999999999999
+            ]
+          ]
+        },
+        "vertex_local": [
+          [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            -2.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "frame_round_trip_peak": 0.0,
+        "chart_round_trip_peak": 0.0,
+        "face_resolutioning": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "source": "constitutional:HERE",
+        "A": {
+          "center": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ],
+            [
+              0.0,
+              -0.8583622481510416,
+              0.5130441023431512
+            ]
+          ],
+          "corners": [
+            [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          ]
+        },
+        "B": {
+          "center": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.8583622481510416,
+              -0.5130441023431512
+            ],
+            [
+              0.0,
+              0.5130441023431512,
+              0.8583622481510416
+            ]
+          ],
+          "corners": [
+            [
+              4.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            [
+              8.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            [
+              4.0,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          ]
+        },
+        "vertex_local": [
+          [
+            -2.0,
+            -2.0,
+            2.220446049250313e-16
+          ],
+          [
+            2.0,
+            -2.0,
+            2.220446049250313e-16
+          ],
+          [
+            2.0,
+            1.9999999999999998,
+            -1.1102230246251565e-16
+          ],
+          [
+            -2.0,
+            1.9999999999999998,
+            -1.1102230246251565e-16
+          ]
+        ],
+        "frame_round_trip_peak": 2.220446049250313e-16,
+        "chart_round_trip_peak": 0.0,
+        "face_resolutioning": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "source": "monitor-FOUR-projected-HERE",
+        "A": {
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "corners": [
+            [
+              1,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              0.3999999999999999,
+              -1
+            ],
+            [
+              5,
+              4.4,
+              -1
+            ],
+            [
+              1,
+              4.4,
+              -1
+            ]
+          ]
+        },
+        "B": {
+          "center": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "corners": [
+            [
+              4.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              -4.0
+            ],
+            [
+              4.0,
+              4.02,
+              -4.0
+            ]
+          ]
+        },
+        "vertex_local": [
+          [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            2.0000000000000004,
+            0.0
+          ],
+          [
+            -2.0,
+            2.0000000000000004,
+            0.0
+          ]
+        ],
+        "frame_round_trip_peak": 0.0,
+        "chart_round_trip_peak": 0.0,
+        "face_resolutioning": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "source": "field-side",
+        "A": {
+          "center": [
+            6,
+            3.9324999999999997,
+            -2.35
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.5130441023431515,
+              0.8583622481510416
+            ],
+            [
+              0.0,
+              -0.8583622481510416,
+              0.5130441023431515
+            ]
+          ],
+          "corners": [
+            [
+              4,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8,
+              2.906411795313697,
+              -4.066724496302083
+            ],
+            [
+              8,
+              4.958588204686302,
+              -0.6332755036979174
+            ],
+            [
+              4,
+              4.958588204686302,
+              -0.6332755036979174
+            ]
+          ]
+        },
+        "B": {
+          "center": [
+            9.0,
+            2.6699999999999995,
+            -3.5324999999999998
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.8583622481510416,
+              -0.5130441023431515
+            ],
+            [
+              0.0,
+              0.5130441023431515,
+              0.8583622481510416
+            ]
+          ],
+          "corners": [
+            [
+              7.0,
+              0.9532755036979168,
+              -2.506411795313697
+            ],
+            [
+              11.0,
+              0.9532755036979168,
+              -2.506411795313697
+            ],
+            [
+              11.0,
+              4.386724496302082,
+              -4.558588204686302
+            ],
+            [
+              7.0,
+              4.386724496302082,
+              -4.558588204686302
+            ]
+          ]
+        },
+        "vertex_local": [
+          [
+            -2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          [
+            2.0,
+            2.0,
+            0.0
+          ],
+          [
+            -2.0,
+            2.0,
+            0.0
+          ]
+        ],
+        "frame_round_trip_peak": 4.440892098500626e-16,
+        "chart_round_trip_peak": 0.0,
+        "face_resolutioning": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "difference_sign_control": {
+      "input": [
+        -2,
+        1
+      ],
+      "common": -0.5,
+      "appointed_differential": 1.5,
+      "recovered": [
+        -2.0,
+        1.0
+      ],
+      "reversed_differential": -1.5,
+      "recovered_with_unchanged_inverse": [
+        1.0,
+        -2.0
+      ]
+    }
+  },
+  "registry_and_lexical": {
+    "record_count": 145,
+    "paths_to_CI_085": {
+      "CI-086": {
+        "declared": [
+          "CI-086",
+          "CI-085"
+        ],
+        "expanded": [
+          "CI-086",
+          "CI-085"
+        ]
+      },
+      "CI-088": {
+        "declared": null,
+        "expanded": [
+          "CI-088",
+          "CI-083",
+          "CI-085"
+        ]
+      },
+      "CI-091": {
+        "declared": [
+          "CI-091",
+          "CI-085"
+        ],
+        "expanded": [
+          "CI-091",
+          "CI-085"
+        ]
+      },
+      "CI-139": {
+        "declared": [
+          "CI-139",
+          "CI-085"
+        ],
+        "expanded": [
+          "CI-139",
+          "CI-085"
+        ]
+      },
+      "CI-141": {
+        "declared": null,
+        "expanded": [
+          "CI-141",
+          "CI-039",
+          "CI-085"
+        ]
+      }
+    },
+    "lexical": [
+      {
+        "text": "THE PUBLIC SITUATION MACHINE",
+        "word_lengths": [
+          3,
+          6,
+          9,
+          7
+        ],
+        "spaces": 3,
+        "letter_count": 25,
+        "intervening_letter_intervals": 24,
+        "center": "U"
+      },
+      {
+        "text": "THIS ONE MACHINE FOR EVERY ONE",
+        "word_lengths": [
+          4,
+          3,
+          7,
+          3,
+          5,
+          3
+        ],
+        "spaces": 5,
+        "letter_count": 25,
+        "intervening_letter_intervals": 24,
+        "center": "N"
+      },
+      {
+        "text": "THIS ONE MACHINE FOUR EVERY ONE",
+        "word_lengths": [
+          4,
+          3,
+          7,
+          4,
+          5,
+          3
+        ],
+        "spaces": 5,
+        "letter_count": 26,
+        "intervening_letter_intervals": 25,
+        "center": "NE"
+      }
+    ]
+  },
+  "ordinary_connected": [
+    {
+      "entered_chart": "A",
+      "reads": [
+        {
+          "focus": "u13-mount",
+          "chart_order": [
+            "A",
+            "B"
+          ],
+          "actual_finite_line": null,
+          "exact_return": true,
+          "detent": null
+        },
+        {
+          "focus": "u13-law",
+          "chart_order": [
+            "A",
+            "B"
+          ],
+          "actual_finite_line": null,
+          "exact_return": true,
+          "detent": null
+        }
+      ]
+    },
+    {
+      "entered_chart": "B",
+      "reads": [
+        {
+          "focus": "u13-mount",
+          "chart_order": [
+            "B",
+            "A"
+          ],
+          "actual_finite_line": null,
+          "exact_return": true,
+          "detent": null
+        },
+        {
+          "focus": "u13-law",
+          "chart_order": [
+            "B",
+            "A"
+          ],
+          "actual_finite_line": null,
+          "exact_return": true,
+          "detent": null
+        }
+      ]
+    }
+  ],
+  "native_focused": {
+    "seed": 150,
+    "tests": 31,
+    "failures": 0
+  },
+  "javascript": {
+    "tests": 325,
+    "failures": 0
+  }
+}
