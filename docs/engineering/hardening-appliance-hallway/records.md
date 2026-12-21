@@ -1135,3 +1135,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-143 signed hinge and PRETEND Line Return
 
 [Signed Return](bill-xxii-janusite-atlas/pretending-line-cr143-xxvi.md) · [Scaled A/B plate](bill-xxii-janusite-atlas/pretending-line-cr143-xxvi.svg) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr143-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr143-audit/return.json). Two disposable owners and 32 focused native tests on 340ffc02. Ordinary /02 elected corners exactly reproduce TURN 2. The paired PRETEND preserves entering state and every measured nonzero pair differs from that result. Its ordered contacts and finite corners still need exact source-bound election through the existing guard. AT REST YELLOW.
+
+## Bill Green XXV · CR-143 PRETEND Line and Guarded RE-STEP
+
+[Signed Return](bill-xxii-janusite-atlas/pretending-guarded-line-cr143-xxv.md) · B-first signed edge, native source and guarded consequential history.
