@@ -1203,3 +1203,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-147 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr147-xxv.md) · B-first OAG, ZERO and native U references.
+
+## Bill Green XXVI · CR-147 signed center ZERO and OAG Return
+
+[Signed Return](bill-xxii-janusite-atlas/center-zero-oag-cr147-xxvi.md) · [Scaled Letter and Gallery plate](bill-xxii-janusite-atlas/center-zero-oag-cr147-xxvi.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr147-audit/return.json). Exact N18.TOWARD/M19.FROM .72 source, distinct U5/U13 addresses, center ZERO inverses and signed Gallery half-stations. The shared Letter boundary has a 1.018001193° tangent difference. Physical source binding and mounted Return stay held. 33 focused native tests passed on bd7005b8. AT REST YELLOW.
