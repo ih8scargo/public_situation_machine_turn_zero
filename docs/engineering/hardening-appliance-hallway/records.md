@@ -1496,3 +1496,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-162 FIVE, SEVEN and authored addresses
 
 - [Receiving Return](bill-xxii-janusite-atlas/five-seven-addresses-cr162-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-five-seven-addresses/entry.json). B-first Table/OAG and distinct 31/30 and 17/16 phase and order accounts.
+
+## Bill Green XXVI · Continuing CR-162 Table territories and authored addresses
+
+[Signed Receiving and Engineering Return](bill-xxii-janusite-atlas/territories-addresses-cr162-xxvi.md) · [31 authored addresses and independent 17](bill-xxii-janusite-atlas/cr162-territories/addresses.csv) · [Ordered native evidence](bill-xxii-janusite-atlas/cr162-territories/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr162-territories/return.json). Table diameter, opposing View trials and reversible OAG on entering 55581d3d and successor 057a9837. All 30 and 16 adjacencies retain separate custody from six geometric Road samples. 33 focused successor tests passed. Actual per-address spatial binding and supported mounted SEVENTH remain held.
