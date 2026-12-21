@@ -513,8 +513,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
          preceding_turn: (turn && turn["index"]) || 0,
          inscription_binding: nil,
          mounted_gauge: nil,
-         why:
-           "The selected marks are readable alongside the current File. A signed mark address in the existing authored TERM is unregistered."
+         why: "A persistent Table mark address in the authored TERM remains unregistered."
        }}
     else
       _ -> {:error, "Elect two registered invariant Table marks at NINTH."}
@@ -522,6 +521,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   end
 
   defp mark(id, label, point, source), do: %{id: id, label: label, point: point, source: source}
+
+  @doc "Place a regarded mark alongside the current authored occurrence without changing its ledger."
+  def alongside_authorship(cards, holding, %{descriptor: file, path: path}, reference) do
+    draft = FurnishingSurface.read(cards)
+    turn = reference.preceding_turn
+
+    with %{"path" => ^path, "descriptor" => %{"id" => id, "revision" => file_revision}} = source <-
+           draft["draftSource"],
+         %{"id" => ^id, "revision" => ^file_revision} <- file,
+         %{"holding" => ^holding, "turn" => ^turn} = region <- draft["draftRegion"],
+         %{
+           "source" => ^source,
+           "region" => ^region,
+           "revision" => revision,
+           "termOrder" => %{"count" => count, "digest" => digest}
+         } <- draft["authoredMarks"],
+         true <- revision == FurnishingSurface.digest(draft["text"]) do
+      slate = CardThreshold.source()["slate"]
+
+      %{
+        from: reference.from,
+        toward: reference.toward,
+        file: file,
+        term: %{revision: revision, ordinal: count, digest: digest, region: region},
+        slate: %{
+          source: "twentieth-c-relationings.json#/slate",
+          writing_reference: FurnishingSurface.writing_reference(),
+          centers: Map.new(~w(A B), &{&1, CardRelationings.point(slate["center"], &1)})
+        }
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def alongside_authorship(_, _, _, _), do: nil
 
   def signed_half do
     origin = Computatorium.registration().optics.finished_table

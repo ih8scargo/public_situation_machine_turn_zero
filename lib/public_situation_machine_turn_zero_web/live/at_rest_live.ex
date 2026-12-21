@@ -1223,7 +1223,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-on-on", %{"operation" => "table-reference"} = params, socket) do
     socket = refresh_context(socket)
-    %{context: context, cards: cards, identity: identity, holding: holding} = socket.assigns
+
+    %{context: context, cards: cards, identity: identity, holding: holding, owner: owner} =
+      socket.assigns
 
     with true <- current_packet?(socket, params),
          :recognized <- identity,
@@ -1232,8 +1234,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- params["source"] == source,
          {:ok, reference} <-
            AtRestTableGauge.table_reference(cards, params["from"], params["toward"]) do
+      file =
+        conjoint_file(
+          AtRestConjoint.file_origin(cards),
+          owner,
+          holding,
+          context.standing.turn,
+          Enum.take(context.receiver_revision, 3)
+        )
+
       reference =
-        Map.merge(reference, %{perch_source: source, receiver_revision: context.receiver_revision})
+        Map.merge(reference, %{
+          perch_source: source,
+          receiver_revision: context.receiver_revision,
+          alongside: AtRestTableGauge.alongside_authorship(cards, holding, file, reference)
+        })
 
       {:reply, %{table_reference: reference}, socket}
     else

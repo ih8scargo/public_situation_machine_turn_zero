@@ -102,6 +102,17 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert read.authored_file == @source["descriptor"]
     assert read.preceding_turn == 1
     assert read.inscription_binding == nil
+    file = %{descriptor: @source["descriptor"], path: @source["path"]}
+    alongside = AtRestTableGauge.alongside_authorship(s.draft, @holding, file, read)
+    assert alongside.from == read.from and alongside.toward == read.toward
+    assert alongside.term.revision == FurnishingSurface.read(s.draft)["authoredMarks"]["revision"]
+
+    assert alongside.slate.centers["B"] ==
+             CardRelationings.point(alongside.slate.centers["A"], "B")
+
+    assert is_nil(AtRestTableGauge.alongside_authorship(s.draft, "foreign", file, read))
+    stale = put_in(s.draft, ~w(furnishing_surface text), "Changed outside the accepted TERM")
+    assert is_nil(AtRestTableGauge.alongside_authorship(stale, @holding, file, read))
     assert read.mounted_gauge == nil
     assert read.inverse_residual < 1.0e-12
     assert read.versus_return == back.offset

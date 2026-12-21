@@ -3061,11 +3061,14 @@ class Aperture {
     const coordinate = p => "["+p.map(x=>x.toFixed(6)).join(", ")+"]"
     const endpoints = [reference.from,reference.toward].map(id=>signed.marks.find(mark=>mark.id===id))
     const {across, up_by, out_by} = reference.offset
-    const file = reference.authored_file
+    const alongside = reference.alongside
+    const authored = alongside
+      ? `File ${alongside.file.label ?? alongside.file.id} · Slate ${coordinate(alongside.slate.centers[chart])} · TERM ${alongside.term.ordinal} (${alongside.term.digest.slice(0,12)}) · preceding TURN ${reference.preceding_turn}. `
+      : "Current File and TERM could not be read together. "
     output.textContent = this.architecture.tableReferenceRefusal ??
       `View ${chart} · ${endpoints.map(m=>m.label+" "+coordinate(m.point)+" · "+m.source).join(" → ")}. `+
       `ACROSS ${across.toFixed(6)} · UP BY ${up_by.toFixed(6)} · OUT BY ${out_by.toFixed(6)} EX-TENTS. `+
-      (file ? `Current File ${file.name ?? file.id} · TURN ${reference.preceding_turn}. ` : "Originating File unelected. ")+
+      authored+
       reference.why
   }
 
