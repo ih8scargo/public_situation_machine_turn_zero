@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>Seat, Cup, Table and sacral support</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    04</text>
+<text x="43.00" y="75.00" font-size="31">Seat, Cup, Table and sacral support</text>
+<text x="43.00" y="103.00" font-size="15">A side and plan. Historical Cup outlines use their filed composition coordinates.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A elevation · Z / Y</text>
+<polyline points="57.000,607.000 123.000,607.000" class="aux" fill="none"/>
+<text x="131.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="237.000,353.320 435.000,353.320 435.000,350.680 237.000,350.680 237.000,353.320" class="native" fill="#dbeae4"/>
+<polyline points="246.900,481.360 293.100,481.360 293.100,477.400 246.900,477.400 246.900,481.360" class="native" fill="#dbeae4"/>
+<polyline points="243.600,477.400 247.560,477.400 247.560,434.500 243.600,434.500 243.600,477.400" class="native" fill="#dbeae4"/>
+<polyline points="266.040,550.000 273.960,550.000 273.960,487.960 266.040,487.960 266.040,550.000" class="native" fill="#dbeae4"/>
+<polyline points="272.838,446.512 258.450,477.400 270.000,550.000" class="preview" fill="none" marker-end="url(#tip)"/>
+<circle cx="224.460" cy="430.540" r="3.8" fill="#075864"/>
+<text x="232.46" y="422.54" font-size="12">Cup</text>
+<polyline points="234.629,430.540 230.343,430.540 230.343,416.020 234.629,416.020 234.629,430.540" class="aux" fill="none"/>
+<polyline points="261.969,465.520 265.980,465.520 258.450,465.520 261.969,465.520" class="held" fill="none"/>
+<circle cx="258.450" cy="477.400" r="3.8" fill="#075864"/>
+<text x="266.45" y="469.40" font-size="12">Sacral</text>
+<circle cx="336.000" cy="352.000" r="3.8" fill="#075864"/>
+<text x="344.00" y="344.00" font-size="12">Table THREE</text>
+<rect x="465" y="145" width="405" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">A plan · X / Z</text>
+<polyline points="479.000,607.000 545.000,607.000" class="aux" fill="none"/>
+<text x="553.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="659.000,496.000 857.000,496.000 857.000,298.000 659.000,298.000 659.000,496.000" class="native" fill="#dbeae4"/>
+<polyline points="536.900,486.100 583.100,486.100 583.100,439.900 536.900,439.900 536.900,486.100" class="native" fill="#dbeae4"/>
+<polyline points="536.900,489.400 583.100,489.400 583.100,485.440 536.900,485.440 536.900,489.400" class="native" fill="#dbeae4"/>
+<polyline points="556.040,466.960 563.960,466.960 563.960,459.040 556.040,459.040 556.040,466.960" class="native" fill="#dbeae4"/>
+<polyline points="560.000,460.162 560.000,474.550 560.000,463.000" class="preview" fill="none" marker-end="url(#tip)"/>
+<circle cx="560.000" cy="508.540" r="3.8" fill="#075864"/>
+<text x="568.00" y="500.54" font-size="12">Cup</text>
+<polyline points="528.320,498.371 591.680,502.657 591.680,502.657 528.320,498.371 528.320,498.371" class="aux" fill="none"/>
+<polyline points="572.349,471.031 549.600,467.020 560.000,474.550 572.349,471.031" class="held" fill="none"/>
+<circle cx="560.000" cy="474.550" r="3.8" fill="#075864"/>
+<text x="568.00" y="466.55" font-size="12">Sacral</text>
+<circle cx="758.000" cy="397.000" r="3.8" fill="#075864"/>
+<text x="766.00" y="389.00" font-size="12">Table THREE</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard the filed Cup witness, the independent prepared Cloth and the same Seat/Table.</text>
+<text x="43.00" y="703.00" font-size="14">Preview the sacral course and the separate Seat-to-Monitor comparison. Load stays held.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS rotates the ordered contact references. Return without a material receipt.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

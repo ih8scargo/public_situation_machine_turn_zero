@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>Square axle, Bar and YT Return</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    02</text>
+<text x="43.00" y="75.00" font-size="31">Square axle, Bar and YT Return</text>
+<text x="43.00" y="103.00" font-size="15">The plan separates +X Bar, −Z Groundward XT and the vertically directed Collar lines.</text>
+<rect x="43" y="145" width="405" height="232" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A plan · +X / −Z</text>
+<polyline points="57.000,357.000 132.000,357.000" class="aux" fill="none"/>
+<text x="140.00" y="362.00" font-size="12">1 EX-TENT</text>
+<polyline points="270.500,337.500 279.500,337.500 279.500,328.500 270.500,328.500 270.500,337.500" class="native" fill="#dbeae4"/>
+<polyline points="185.000,183.000 365.000,183.000" class="native" fill="none" marker-end="url(#tip)"/>
+<polyline points="275.000,258.000 275.000,333.000" class="native" fill="none" marker-end="url(#tip)"/>
+<circle cx="275.000" cy="333.000" r="3.8" fill="#075864"/>
+<text x="283.00" y="325.00" font-size="12">YT aligns in plan</text>
+<circle cx="362.070" cy="261.761" r="3.8" fill="#075864"/>
+<text x="370.07" y="253.76" font-size="12">Separate YT</text>
+<rect x="465" y="145" width="412" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">A elevation · signed YT course</text>
+<polyline points="479.000,607.000 521.000,607.000" class="aux" fill="none"/>
+<text x="529.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="722.480,550.000 727.520,550.000 727.520,510.520 722.480,510.520 722.480,550.000" class="native" fill="#dbeae4"/>
+<polyline points="725.000,197.200 725.000,449.200" class="native" fill="none" marker-end="url(#tip)"/>
+<polyline points="725.000,449.200 725.000,510.520" class="held" fill="none"/>
+<circle cx="725.000" cy="481.960" r="3.8" fill="#075864"/>
+<text x="733.00" y="473.96" font-size="12">1.46 gap</text>
+<rect x="43" y="394" width="405" height="233" class="field"/>
+<text x="56.00" y="418.00" font-size="15">A bore detail · Y=.12… .16</text>
+<polyline points="57.000,607.000 113.500,607.000" class="aux" fill="none"/>
+<text x="121.50" y="612.00" font-size="12">0.1 EX-TENT</text>
+<polyline points="148.500,571.500 261.500,571.500 261.500,458.500 148.500,458.500 148.500,571.500" class="aux" fill="none"/>
+<polyline points="171.100,548.900 238.900,548.900 238.900,481.100 171.100,481.100 171.100,548.900" class="native" fill="#dbeae4"/>
+<circle cx="238.900" cy="515.000" r="3.8" fill="#075864"/>
+<text x="246.90" y="507.00" font-size="12">.04 side</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard the fixed axle, .20 bore, .12 section and unjoined Bar.</text>
+<text x="43.00" y="703.00" font-size="14">Preview the signed return and enlarged bore. Occupied Ribbon passage stays held.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS preserves the .04 nominal sides and 1.46 axial gap. Return along the comparison.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>From your Bearinging Archway and back</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    08</text>
+<text x="43.00" y="75.00" font-size="31">From your Bearinging Archway and back</text>
+<text x="43.00" y="103.00" font-size="15">A and B plan of the filed Gallery course and Groundward square. Use the ordinary NINTH controls.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A · ordinary Gallery source</text>
+<polyline points="57.000,607.000 118.000,607.000" class="aux" fill="none"/>
+<text x="126.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="106.000,274.000 350.000,274.000 350.000,518.000 106.000,518.000 106.000,274.000" class="aux" fill="none"/>
+<polyline points="279.850,371.600 309.740,396.000 305.470,378.310 281.680,316.700 228.000,276.135" class="native" fill="none" marker-end="url(#tip)"/>
+<circle cx="279.850" cy="371.600" r="3.8" fill="#075864"/>
+<text x="287.85" y="363.60" font-size="12">Archway course</text>
+<circle cx="228.000" cy="276.135" r="3.8" fill="#075864"/>
+<text x="236.00" y="268.13" font-size="12">Aperture</text>
+<circle cx="228.000" cy="396.000" r="3.8" fill="#075864"/>
+<text x="236.00" y="388.00" font-size="12">Eye</text>
+<rect x="465" y="145" width="405" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">B · ordinary Gallery source</text>
+<polyline points="479.000,607.000 540.000,607.000" class="aux" fill="none"/>
+<text x="548.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="504.000,304.780 748.000,304.780 748.000,548.780 504.000,548.780 504.000,304.780" class="aux" fill="none"/>
+<polyline points="677.850,402.380 707.740,426.780 703.470,409.090 679.680,347.480 626.000,306.915" class="native" fill="none" marker-end="url(#tip)"/>
+<circle cx="677.850" cy="402.380" r="3.8" fill="#075864"/>
+<text x="685.85" y="394.38" font-size="12">Archway course</text>
+<circle cx="626.000" cy="306.915" r="3.8" fill="#075864"/>
+<text x="634.00" y="298.92" font-size="12">Aperture</text>
+<circle cx="626.000" cy="426.780" r="3.8" fill="#075864"/>
+<text x="634.00" y="418.78" font-size="12">Eye</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Enter through your own Archway. Regard the existing source and note your starting view.</text>
+<text x="43.00" y="703.00" font-size="14">Preview along the Gallery, read OVER ACROSS, then use ordinary Return and compare the starting view.</text>
+<text x="43.00" y="725.00" font-size="14">TURN 0 is the control. Keep the known intermediate B pivot reset separate from settled Return.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

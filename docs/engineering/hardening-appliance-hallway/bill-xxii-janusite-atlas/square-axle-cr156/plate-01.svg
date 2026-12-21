@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>Groundward to FOUR, beside SIX</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    01</text>
+<text x="43.00" y="75.00" font-size="31">Groundward to FOUR, beside SIX</text>
+<text x="43.00" y="103.00" font-size="15">A elevation (Z, Y) and plan (X, Z). The two roofs carry different footprints.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A elevation · seat axis and bank</text>
+<polyline points="57.000,607.000 106.000,607.000" class="aux" fill="none"/>
+<text x="114.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="226.060,550.000 231.940,550.000 231.940,503.940 226.060,503.940 226.060,550.000" class="native" fill="#dbeae4"/>
+<polyline points="211.850,499.040 246.150,499.040 246.150,496.100 211.850,496.100 211.850,499.040" class="native" fill="#dbeae4"/>
+<polyline points="209.400,496.100 212.340,496.100 212.340,464.250 209.400,464.250 209.400,496.100" class="native" fill="#dbeae4"/>
+<polyline points="326.510,476.500 327.490,476.500 327.490,388.300 326.510,388.300 326.510,476.500" class="native" fill="#dbeae4"/>
+<polyline points="323.325,469.150 325.285,469.150 325.285,395.650 323.325,395.650 323.325,469.150" class="preview" fill="none"/>
+<polyline points="229.000,550.000 229.000,256.000" class="aux" fill="none"/>
+<polyline points="229.000,501.000 229.000,354.000 229.000,256.000" class="preview" fill="none" marker-end="url(#tip)"/>
+<polyline points="229.000,256.000 229.000,496.100 229.000,550.000" class="preview" fill="none" marker-end="url(#tip)"/>
+<polyline points="131.000,550.000 327.000,550.000" class="native" fill="none"/>
+<circle cx="131.000" cy="550.000" r="3.8" fill="#075864"/>
+<text x="136.00" y="542.00" font-size="12">Groundward</text>
+<polyline points="131.000,354.000 327.000,354.000" class="preview" fill="none"/>
+<circle cx="131.000" cy="354.000" r="3.8" fill="#075864"/>
+<text x="136.00" y="346.00" font-size="12">FOUR · Y=4</text>
+<polyline points="106.500,256.000 400.500,256.000" class="native" fill="none"/>
+<circle cx="106.500" cy="256.000" r="3.8" fill="#075864"/>
+<text x="111.50" y="248.00" font-size="12">SIX · Y=6</text>
+<rect x="465" y="145" width="412" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">A plan · finite footprint and ceiling</text>
+<polyline points="479.000,607.000 528.000,607.000" class="aux" fill="none"/>
+<text x="536.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="508.500,243.500 802.500,243.500 802.500,537.500 508.500,537.500 508.500,243.500" class="native" fill="none"/>
+<polyline points="484.000,317.000 680.000,317.000 680.000,513.000 484.000,513.000 484.000,317.000" class="preview" fill="none"/>
+<polyline points="557.500,292.500 753.500,292.500 753.500,488.500 557.500,488.500 557.500,292.500" class="aux" fill="none"/>
+<circle cx="582.000" cy="415.000" r="3.8" fill="#075864"/>
+<text x="590.00" y="407.00" font-size="12">Groundward / FOUR center</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard the registered ground footprint and SIX frame from your own NINTH.</text>
+<text x="43.00" y="703.00" font-size="14">Preview the translated 4 × 4 cap and the source Seat → Y4 → Y6 → bank course.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS maps A +Y to B −Z. Return to the same originating Regard.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

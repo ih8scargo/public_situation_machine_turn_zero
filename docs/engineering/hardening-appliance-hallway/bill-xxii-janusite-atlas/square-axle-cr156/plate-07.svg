@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>Adjacent Regarding on one material course</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    07</text>
+<text x="43.00" y="75.00" font-size="31">Adjacent Regarding on one material course</text>
+<text x="43.00" y="103.00" font-size="15">Each frame shows the same source stations 91–102 at the same enlargement.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">Prospective cut 96 · A (Z, Y) · TURN 0</text>
+<polyline points="57.000,607.000 88.000,607.000" class="aux" fill="none"/>
+<text x="96.00" y="612.00" font-size="12">0.1 EX-TENT</text>
+<polyline points="103.531,273.854 132.649,277.083 162.283,280.312 192.305,283.542 222.588,286.771 253.000,290.000" class="native" fill="none"/>
+<polyline points="253.000,290.000 283.412,293.229 313.695,296.458 343.717,299.688 373.351,302.917 402.469,306.146 430.948,309.375" class="preview" fill="none" marker-end="url(#tip)"/>
+<circle cx="253.000" cy="290.000" r="3.8" fill="#075864"/>
+<text x="261.00" y="282.00" font-size="12">96 · shared end</text>
+<rect x="465" y="145" width="405" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">Prospective cut 97 · A (Z, Y) · TURN 0</text>
+<polyline points="479.000,607.000 510.000,607.000" class="aux" fill="none"/>
+<text x="518.00" y="612.00" font-size="12">0.1 EX-TENT</text>
+<polyline points="525.531,273.854 554.649,277.083 584.283,280.312 614.305,283.542 644.588,286.771 675.000,290.000 705.412,293.229" class="native" fill="none"/>
+<polyline points="705.412,293.229 735.695,296.458 765.717,299.688 795.351,302.917 824.469,306.146 852.948,309.375" class="preview" fill="none" marker-end="url(#tip)"/>
+<circle cx="705.412" cy="293.229" r="3.8" fill="#075864"/>
+<text x="713.41" y="285.23" font-size="12">97 · shared end</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard a frozen section. Move the preview cut by one source sample along the same stock.</text>
+<text x="43.00" y="703.00" font-size="14">The sampled length across prefix and suffix stays 14.214012620 EX-TENTS in both reads.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS reverses the directed reading at the shared boundary. Return without payout or TURN.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

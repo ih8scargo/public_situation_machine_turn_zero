@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>Equal Roundabout and both regards</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    06</text>
+<text x="43.00" y="75.00" font-size="31">Equal Roundabout and both regards</text>
+<text x="43.00" y="103.00" font-size="15">A plan and reciprocal B plan of the same four angular samples and separate Eye/Light directions.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A plan · signed directions</text>
+<polyline points="57.000,607.000 119.000,607.000" class="aux" fill="none"/>
+<text x="127.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="328.000,382.000 327.801,375.918 327.204,369.861 326.213,363.857 324.831,357.930 323.065,352.106 320.921,346.410 318.409,340.867 315.540,335.500 312.327,330.332 308.782,325.385 304.921,320.681 300.761,316.239 296.319,312.079 291.615,308.218 286.668,304.673 281.500,301.460 276.133,298.591 270.590,296.079 264.894,293.935 259.070,292.169 253.143,290.787 247.139,289.796 241.082,289.199 235.000,289.000 228.918,289.199 222.861,289.796 216.857,290.787 210.930,292.169 205.106,293.935 199.410,296.079 193.867,298.591 188.500,301.460 183.332,304.673 178.385,308.218 173.681,312.079 169.239,316.239 165.079,320.681 161.218,325.385 157.673,330.332 154.460,335.500 151.591,340.867 149.079,346.410 146.935,352.106 145.169,357.930 143.787,363.857 142.796,369.861 142.199,375.918 142.000,382.000 142.199,388.082 142.796,394.139 143.787,400.143 145.169,406.070 146.935,411.894 149.079,417.590 151.591,423.133 154.460,428.500 157.673,433.668 161.218,438.615 165.079,443.319 169.239,447.761 173.681,451.921 178.385,455.782 183.332,459.327 188.500,462.540 193.867,465.409 199.410,467.921 205.106,470.065 210.930,471.831 216.857,473.213 222.861,474.204 228.918,474.801 235.000,475.000 241.082,474.801 247.139,474.204 253.143,473.213 259.070,471.831 264.894,470.065 270.590,467.921 276.133,465.409 281.500,462.540 286.668,459.327 291.615,455.782 296.319,451.921 300.761,447.761 304.921,443.319 308.782,438.615 312.327,433.668 315.540,428.500 318.409,423.133 320.921,417.590 323.065,411.894 324.831,406.070 326.213,400.143 327.204,394.139 327.801,388.082 328.000,382.000" class="native" fill="none"/>
+<polyline points="235.000,382.000 328.000,382.000" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="328.000" cy="382.000" r="3.8" fill="#075864"/>
+<text x="336.00" y="374.00" font-size="12">0</text>
+<polyline points="235.000,382.000 235.000,289.000" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="235.000" cy="289.000" r="3.8" fill="#075864"/>
+<text x="243.00" y="281.00" font-size="12">24</text>
+<polyline points="235.000,382.000 142.000,382.000" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="142.000" cy="382.000" r="3.8" fill="#075864"/>
+<text x="150.00" y="374.00" font-size="12">48</text>
+<polyline points="235.000,382.000 235.000,475.000" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="235.000" cy="475.000" r="3.8" fill="#075864"/>
+<text x="243.00" y="467.00" font-size="12">72</text>
+<polyline points="235.000,382.000 235.000,258.000" class="preview" fill="none" marker-end="url(#tip)"/>
+<polyline points="235.000,382.000 235.000,506.000" class="held" fill="none" marker-end="url(#tip)"/>
+<polyline points="235.000,258.000 215.096,201.702" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="235.000" cy="382.000" r="3.8" fill="#075864"/>
+<text x="243.00" y="374.00" font-size="12">Eye plan</text>
+<rect x="465" y="145" width="405" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">B plan · signed directions</text>
+<polyline points="479.000,607.000 541.000,607.000" class="aux" fill="none"/>
+<text x="549.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="712.000,409.760 711.801,403.678 711.204,397.621 710.213,391.617 708.831,385.690 707.065,379.866 704.921,374.170 702.409,368.627 699.540,363.260 696.327,358.092 692.782,353.145 688.921,348.441 684.761,343.999 680.319,339.839 675.615,335.978 670.668,332.433 665.500,329.220 660.133,326.351 654.590,323.839 648.894,321.695 643.070,319.929 637.143,318.547 631.139,317.556 625.082,316.959 619.000,316.760 612.918,316.959 606.861,317.556 600.857,318.547 594.930,319.929 589.106,321.695 583.410,323.839 577.867,326.351 572.500,329.220 567.332,332.433 562.385,335.978 557.681,339.839 553.239,343.999 549.079,348.441 545.218,353.145 541.673,358.092 538.460,363.260 535.591,368.627 533.079,374.170 530.935,379.866 529.169,385.690 527.787,391.617 526.796,397.621 526.199,403.678 526.000,409.760 526.199,415.842 526.796,421.899 527.787,427.903 529.169,433.830 530.935,439.654 533.079,445.350 535.591,450.893 538.460,456.260 541.673,461.428 545.218,466.375 549.079,471.079 553.239,475.521 557.681,479.681 562.385,483.542 567.332,487.087 572.500,490.300 577.867,493.169 583.410,495.681 589.106,497.825 594.930,499.591 600.857,500.973 606.861,501.964 612.918,502.561 619.000,502.760 625.082,502.561 631.139,501.964 637.143,500.973 643.070,499.591 648.894,497.825 654.590,495.681 660.133,493.169 665.500,490.300 670.668,487.087 675.615,483.542 680.319,479.681 684.761,475.521 688.921,471.079 692.782,466.375 696.327,461.428 699.540,456.260 702.409,450.893 704.921,445.350 707.065,439.654 708.831,433.830 710.213,427.903 711.204,421.899 711.801,415.842 712.000,409.760" class="native" fill="none"/>
+<polyline points="619.000,409.760 712.000,409.760" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="712.000" cy="409.760" r="3.8" fill="#075864"/>
+<text x="720.00" y="401.76" font-size="12">0</text>
+<polyline points="619.000,409.760 619.000,316.760" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="619.000" cy="316.760" r="3.8" fill="#075864"/>
+<text x="627.00" y="308.76" font-size="12">24</text>
+<polyline points="619.000,409.760 526.000,409.760" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="526.000" cy="409.760" r="3.8" fill="#075864"/>
+<text x="534.00" y="401.76" font-size="12">48</text>
+<polyline points="619.000,409.760 619.000,502.760" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="619.000" cy="502.760" r="3.8" fill="#075864"/>
+<text x="627.00" y="494.76" font-size="12">72</text>
+<polyline points="619.000,409.760 619.000,285.760" class="preview" fill="none" marker-end="url(#tip)"/>
+<polyline points="619.000,409.760 619.000,533.760" class="held" fill="none" marker-end="url(#tip)"/>
+<polyline points="619.000,285.760 599.096,229.462" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="619.000" cy="409.760" r="3.8" fill="#075864"/>
+<text x="627.00" y="401.76" font-size="12">Eye plan</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard equal-angle samples at constant radius and both opposed Vanishing directions.</text>
+<text x="43.00" y="703.00" font-size="14">Preview opposite orientations on the same ideal line. Near P-I referent needs its source.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS transforms directions without translation at infinity. Return from the finite Regard.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>

@@ -1367,3 +1367,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-156 Closure TOWARD HERE
 
 - [CR-156 Receiving Return](bill-xxii-janusite-atlas/square-axle-cr156-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr156-reciprocal-bobbining/entry.json). B-first finite enclosure, PANE and same-occurrence Bobbining under the ONE Diorama.
+
+## Bill Green XXVI · CR-156 signed Square Axle and Old Copper Tunnel Return
+
+[Signed Return and eight NINTH/OAG Gagings](bill-xxii-janusite-atlas/square-axle-cr156-xxvi.md) · [Replay evidence](bill-xxii-janusite-atlas/square-axle-cr156/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr156-source-audit/return.json). The Old Copper Tunnel is recovered and registerable under its inherited lineage. The exact Human-identified PIN plate is open. Signed FOUR/SIX, rear PANE, .040 Ribbon/.015 opening and 1.46 YT-to-axle gap retain their finite dispositions. The common supported receiver, joint, seatedCeiling and consequential TURN remain held.

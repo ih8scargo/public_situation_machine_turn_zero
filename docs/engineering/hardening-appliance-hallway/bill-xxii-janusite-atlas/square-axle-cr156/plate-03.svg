@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" role="img">
+<title>The rear PANE and finite stock</title>
+<rect width="920" height="790" fill="#f5f2e9"/>
+<style>text{font-family:system-ui,sans-serif;fill:#172d33}.field{fill:#fffdf6;stroke:#b1beb9}.native{stroke:#075864;stroke-width:2.5}.preview{stroke:#946108;stroke-width:2.5;stroke-dasharray:7 5}.held{stroke:#a63e35;stroke-width:2.5;stroke-dasharray:3 4}.aux{stroke:#657a79;stroke-width:1.4}</style>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect width="920" height="122" fill="#dbeae4"/>
+<text x="43.00" y="35.00" font-size="15">NINTH / ONE DIORAMA    ·    CR-156    /    03</text>
+<text x="43.00" y="75.00" font-size="31">The rear PANE and finite stock</text>
+<text x="43.00" y="103.00" font-size="15">A (X, Y) stock outlines and A (Z, Y) ray cuts. B maps the +Z plane normal to +Y.</text>
+<rect x="43" y="145" width="405" height="482" class="field"/>
+<text x="56.00" y="169.00" font-size="15">A face view · projected footprints</text>
+<polyline points="57.000,607.000 167.000,607.000" class="aux" fill="none"/>
+<text x="175.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="108.000,385.000 372.000,385.000 372.000,187.000 108.000,187.000 108.000,385.000" class="native" fill="#dbeae4"/>
+<polyline points="141.000,368.500 339.000,368.500 339.000,203.500 141.000,203.500 141.000,368.500" class="preview" fill="none"/>
+<polyline points="201.500,429.000 278.500,429.000 278.500,357.500 201.500,357.500 201.500,429.000" class="native" fill="#dbeae4"/>
+<circle cx="240.000" cy="363.000" r="3.8" fill="#075864"/>
+<text x="248.00" y="355.00" font-size="12">.070 overlap</text>
+<rect x="60" y="457" width="370" height="145" class="field"/>
+<text x="73.00" y="481.00" font-size="15">Depth detail · Z to the right · separate lanes</text>
+<polyline points="74.000,582.000 108.000,582.000" class="aux" fill="none"/>
+<text x="116.00" y="587.00" font-size="12">0.01 EX-TENT</text>
+<polyline points="144.400,523.000 175.000,523.000" class="native" fill="none"/>
+<circle cx="175.000" cy="523.000" r="3.8" fill="#075864"/>
+<text x="179.00" y="517.00" font-size="12">Glass</text>
+<polyline points="226.000,523.000 294.000,523.000" class="native" fill="none"/>
+<circle cx="294.000" cy="523.000" r="3.8" fill="#075864"/>
+<text x="298.00" y="517.00" font-size="12">Monitor</text>
+<polyline points="192.000,550.200 328.000,550.200" class="held" fill="none"/>
+<circle cx="328.000" cy="550.200" r="3.8" fill="#075864"/>
+<text x="332.00" y="544.20" font-size="12">.040 edge</text>
+<polyline points="175.000,509.400 226.000,509.400" class="aux" fill="none"/>
+<circle cx="175.000" cy="509.400" r="3.8" fill="#075864"/>
+<text x="180.00" y="506.40" font-size="12">.015</text>
+<rect x="465" y="145" width="412" height="482" class="field"/>
+<text x="478.00" y="169.00" font-size="15">A depth · Eye / Light / Voicing</text>
+<polyline points="479.000,607.000 580.000,607.000" class="aux" fill="none"/>
+<text x="588.00" y="612.00" font-size="12">1 EX-TENT</text>
+<polyline points="750.990,403.500 753.010,403.500 753.010,221.700 750.990,221.700 750.990,403.500" class="native" fill="#dbeae4"/>
+<polyline points="744.425,388.350 748.465,388.350 748.465,236.850 744.425,236.850 744.425,388.350" class="preview" fill="none"/>
+<polyline points="509.600,443.900 515.660,443.900 515.660,378.250 509.600,378.250 509.600,443.900" class="native" fill="#dbeae4"/>
+<polyline points="543.940,555.000 556.060,555.000 556.060,460.060 543.940,460.060 543.940,555.000" class="native" fill="#dbeae4"/>
+<polyline points="550.000,390.370 777.250,390.370" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="550.000" cy="390.370" r="3.8" fill="#075864"/>
+<text x="557.00" y="383.37" font-size="12">eye</text>
+<polyline points="752.000,188.370 770.342,193.806" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="752.000" cy="188.370" r="3.8" fill="#075864"/>
+<text x="759.00" y="181.37" font-size="12">light</text>
+<polyline points="554.343,396.632 532.325,443.900" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="554.343" cy="396.632" r="3.8" fill="#075864"/>
+<text x="561.34" y="411.63" font-size="12">voicing</text>
+<polyline points="748.465,312.600 767.364,312.600" class="aux" fill="none" marker-end="url(#tip)"/>
+<circle cx="748.465" cy="312.600" r="3.8" fill="#075864"/>
+<text x="755.47" y="305.60" font-size="12">bellows0</text>
+<polyline points="43.000,655.000 877.000,655.000" class="aux" fill="none"/>
+<text x="43.00" y="681.00" font-size="14">Regard the rear Seat stock and distinct axle wall. Seat back front is 2.305 behind the aperture.</text>
+<text x="43.00" y="703.00" font-size="14">Preview the aperture footprint on the rear Seat face and its finite margins.</text>
+<text x="43.00" y="725.00" font-size="14">OVER ACROSS carries the separate origins and plane signs. Return to your original chart.</text>
+<text x="43.00" y="774.00" font-size="12">Solid  native source     /     Ochre dash  preview     /     Red dash  held joint</text>
+</svg>
