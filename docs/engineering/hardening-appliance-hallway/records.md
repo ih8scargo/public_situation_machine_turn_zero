@@ -1488,4 +1488,6 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 
 - [Receiving Return](bill-xxii-janusite-atlas/invariant-gallery-cr162-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-invariant-gallery/entry.json). B-first role exchange and fixed Gallery, Letter handedness and finite receiving controls.
 
+## Bill Green XXVI · CR-162 signed reciprocal Gallery Return
+
 [Signed XXVI reciprocal Gallery Return](bill-xxii-janusite-atlas/reciprocal-gallery-cr162-xxvi.md) · [B-first and reciprocal A plans](bill-xxii-janusite-atlas/cr162-gallery/reciprocal-plan.svg) · [Exact native evidence](bill-xxii-janusite-atlas/cr162-gallery/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr162-reciprocal-gallery/return.json). On Gobbs 55581d3d / 058a9e0e, 31 focused tests passed. Distinct survey stations 1.50 / 3.00 / 4.60, shared historical gallery-door:1, four owner-relative Regardings, conserved section winding, separate guarded −50.710593137° and Civic TWO stock lower bound 1.608228839. Survey-to-historical mounted join, signed transverse material transfer and physical RE-CLASPING remain held.
