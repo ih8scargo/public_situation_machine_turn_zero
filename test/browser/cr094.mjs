@@ -7,7 +7,8 @@ const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
 const ninthCrossingOnly = process.env.PSM_CR159_NINTH_RESTEP === "1"
-const isolatedWitness = akimboOnly || ninthCrossingOnly
+const reseatingOnly = process.env.PSM_CR160_PURCHASE_RESTEP === "1"
+const isolatedWitness = akimboOnly || ninthCrossingOnly || reseatingOnly
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -204,7 +205,7 @@ async function furnish(actor) {
     }
     const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
     assert.equal((await state()).isolated,true)
-    if (ninthCrossingOnly) {
+    if (ninthCrossingOnly || reseatingOnly) {
       const foreign = await send("at-rest-rooming-fashion",
         {action:"read", source:"foreign-crossing-reference", holding:"foreign-holding"})
       assert.ok(foreign.refusal)
@@ -245,6 +246,29 @@ async function furnish(actor) {
       const duplicate = await send("at-rest-native-iii",{...sweep, face:"A"})
       assert.ok(duplicate.refusal)
       assert.deepEqual((await state()).acquired,acquired)
+      if (reseatingOnly) {
+        const conjoint = page.locator("#at-rest-conjoint")
+        const tuple = conjoint.locator("[data-conjoint-tupleship]")
+        const read = () => actor.hook.evaluate(el => window.liveSocket.owner(el).getHook(el)
+          .appliance.conjointRegard.measurement?.tupleship?.reseating_purchase?.acquired)
+        await open(conjoint)
+        await conjoint.and(page.locator('[data-chart="A"]')).waitFor()
+        await open(tuple)
+        await tuple.locator('[data-tuple-action="reseating-purchase"]').press("Enter")
+        await tuple.locator("[data-tuple-reading]").getByText(/Filed TURN 1/).waitFor()
+        const original = await read()
+        assert.equal(original.turn, 1)
+        assert.equal(original.section.signed_degrees, -original.section.reversed_degrees)
+        assert.deepEqual(original.section.receiver.corners, acquired.signed_corners.A)
+        await conjoint.locator('[data-conjoint-action="B"]').press("Enter")
+        await conjoint.and(page.locator('[data-chart="B"]')).waitFor()
+        await tuple.locator('[data-tuple-action="reseating-reciprocal"]').press("Enter")
+        await tuple.locator("[data-tuple-reading]").getByText(/Reciprocal Regard of TURN 1/).waitFor()
+        const reciprocal = await read()
+        assert.deepEqual(reciprocal.budget, original.budget)
+        assert.deepEqual(reciprocal.section.receiver.corners, acquired.signed_corners.B)
+        assert.deepEqual((await state()).acquired, acquired)
+      }
       return {turn: b.turn, address: acquired.address, signedCorners: acquired.signed_corners,
         basis: acquired.plane.basis, optical: acquired.optical, marks: acquired.marks}
     }
@@ -307,7 +331,7 @@ try {
     assert.deepEqual((await b.snapshot()).standing,other.standing)
     assert.deepEqual(errors,[])
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result}))
-    console.log(ninthCrossingOnly ?
+    console.log(reseatingOnly ? "CR-160 one synthetic RE-STEP and exact reciprocal Purchase ·" : ninthCrossingOnly ?
       "CR-159 NINTH one synthetic RE-STEP, exact signed Square and reciprocal Return ·" :
       "CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
   } else {

@@ -244,6 +244,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "reciprocal RE-SEATING preserves body-local geometry and leaves the purchase unfiled" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").tupleship.reseating_purchase
+    b = read(cards, "B").tupleship.reseating_purchase
+    assert a.acquired == nil
+    assert b.acquired == nil
+    assert a.prepared.budget.phase == :prepared
+    assert a.prepared.section.signed_degrees == b.prepared.section.signed_degrees
+    assert a.prepared.section.signed_degrees == -a.prepared.section.reversed_degrees
+
+    assert a.prepared.section.toes |> Enum.map(&CardRelationings.point(&1, "B")) ==
+             b.prepared.section.toes
+
+    assert Enum.zip_with(a.body.local_screen_offset, b.body.local_screen_offset, &abs(&1 - &2))
+           |> Enum.max() < 1.0e-9
+
+    assert a.body.same_apparatus_comparison.restored_screen_offset == a.body.local_screen_offset
+    assert a.body.same_apparatus_comparison.installed_pose == nil
+    assert a.prepared.budget.stringing.paid_out == nil
+    assert a.prepared.budget.chaining.used == nil
+    refute a.advances_on_regard or b.advances_on_regard
+  end
+
   test "NINTH Crossing pins the appointed PRETEND continuation and preserves the native terminal" do
     a = read(CardMotor.initial(), "A").tupleship.ninth_crossing
     b = read(CardMotor.initial(), "B").tupleship.ninth_crossing

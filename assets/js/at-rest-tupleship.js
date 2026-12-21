@@ -23,6 +23,7 @@ export class AtRestTupleship {
     this.crossingView = panel.querySelector("[data-tuple-crossing-view]")
     this.crossingTarget = panel.querySelector("[data-tuple-crossing-target]")
     this.crossingDetails = panel.querySelector("[data-tuple-crossing-details]")
+    this.reseatingDetails = panel.querySelector("[data-tuple-reseating-details]")
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -154,6 +155,16 @@ export class AtRestTupleship {
         this.address.value = quarters.find(quarter => quarter > index) ?? index
       } else if (action === "approach") {
         this.approach(stations[index].a)
+      }
+    } else if (action.startsWith("reseating-")) {
+      this.mode = "reseating"
+      this.reseatingOffice = action.slice("reseating-".length)
+      if (this.reseatingOffice === "harbor") {
+        const harbor = this.appliance.root.querySelector("[data-en-harbor]")
+        for (let parent = harbor; parent && parent !== this.appliance.root; parent = parent.parentElement) {
+          if (parent.tagName === "DETAILS") parent.open = true
+        }
+        harbor?.querySelector(":scope > summary")?.focus()
       }
     } else if (action.startsWith("ninth-")) {
       this.mode = "ninth-crossing"
@@ -390,6 +401,54 @@ export class AtRestTupleship {
     return this.crossingTarget.value === "fashioning" ? crossing.where?.center : crossing.pinning?.p
   }
 
+  presentReseating() {
+    const {prepared, acquired, body, correspondence, holding} = this.reading.reseating_purchase
+    const office = this.reseatingOffice
+    const filed = office === "purchase" || office === "reciprocal"
+    const current = filed ? acquired : prepared
+    const reciprocal = office === "reciprocal"
+    if (!current) {
+      this.output.textContent = "Purchasing is held. This Standing has no filed RE-STEP receipt."
+      this.reseatingDetails.textContent = correspondence.required
+      return
+    }
+
+    const format = value => Array.isArray(value)
+      ? value.map(component => Number(component.toFixed(6))).join(", ")
+      : "unregistered"
+    const section = current.section
+    const points = section.receiver.corners.map(point => this.native(point))
+    const held = !filed && Boolean(this.appliance.context?.restep?.token)
+    if (office !== "return") {
+      this.layer.add(stroke(points, 0xf7c776, {closed: true}))
+      if (section.toes.length === 2) this.layer.add(stroke(section.toes.map(point => this.native(point)), 0x8ddfcc))
+      if (section.tail?.from && section.tail?.point) {
+        const order = reciprocal ? [section.tail.point, section.tail.from] : [section.tail.from, section.tail.point]
+        this.layer.add(stroke(order.map(point => this.native(point)), 0xd4b4ff))
+      }
+    }
+    this.output.textContent = office === "return"
+      ? "Returned to your own HERE. Receipt, budget and TURN remained in place."
+      : filed
+        ? `${reciprocal ? "Reciprocal Regard of" : "Filed"} TURN ${current.turn}. The native Purchasing Angle is a computational reading.`
+        : `${held ? "Held" : "Prepared"} RE-SEATING affords Regard. Purchase awaits an eligible forward RE-STEP.`
+    const angle = reciprocal ? section.reversed_degrees : section.signed_degrees
+    const budget = held ? current.held_budget : current.budget
+    const funded = budget?.stringing
+    const reserve = budget?.chaining
+    this.reseatingDetails.textContent = [
+      `Own chart ${this.reading.chart}. Pocket ${current.pocket}. Address ${current.address?.join(", ") ?? "unregistered"}.`,
+      `Holding from ${holding.rooming ?? "unregistered ROOMING"} toward Table ${format(holding.table)}. Both Pointings remain available for Regard.`,
+      `Body-local Screen offset ${format(body.local_screen_offset)}. The opposed body position has an appointed 180° comparison. ${body.required}`,
+      `Prepared Eye origin ${format(prepared.origin)}, direction ${format(prepared.direction)}. Prepared bearing ${prepared.bearing ?? "unregistered"} degrees. Exact physical Head viewpoint is held.`,
+      `Head ${format(section.head.point)}. Tail ${format(section.tail?.point)}. Leading and trailing native marks ${section.toes.map(format).join(" through ") || "unregistered"}.`,
+      `${filed ? "Filed" : "Prospective"} Tail-to-receiver angle ${angle == null ? "unregistered" : Number(angle.toFixed(6)) + " degrees"}. Axis ${format(section.receiver.axis)}. Receiver ${format(section.receiver.pivot)}. Physical connection held.`,
+      `Stringing appointment ${funded?.appointment?.extent ?? "unregistered"} EX-TENTS. Developed Road ${funded?.road?.developed ?? "unregistered"}. Chord ${funded?.road?.chord ?? "unregistered"}. Physical issue, payout, gather and balance remain unregistered.`,
+      `Chaining ${reserve?.reservation?.disposition ?? "unregistered"}. Physical allocation, use and securing remain unregistered. Reciprocal Regard adds no expenditure.`,
+      `${correspondence.approaching_role}. ${correspondence.receiving_role}. ${correspondence.local_authorization}`
+    ].join("\n")
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
@@ -397,7 +456,10 @@ export class AtRestTupleship {
     this.bunting.hidden = !["center", "groundward-course"].includes(this.mode)
     this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo", "transverse"].includes(this.mode)
     this.crossingDetails.hidden = this.mode !== "ninth-crossing"
-    if (this.mode === "ninth-crossing") {
+    this.reseatingDetails.hidden = this.mode !== "reseating"
+    if (this.mode === "reseating") {
+      this.presentReseating()
+    } else if (this.mode === "ninth-crossing") {
       this.presentNinthCrossing()
     } else if (this.mode === "transverse") {
       this.presentTransverse()
@@ -655,6 +717,7 @@ export class AtRestTupleship {
     this.bunting.hidden = true
     this.planeDetail.hidden = true
     this.crossingDetails.hidden = true
+    this.reseatingDetails.hidden = true
     this.appliance.invalidate()
   }
 
@@ -666,5 +729,6 @@ export class AtRestTupleship {
     delete this.panel.dataset.mode
     this.state.textContent = this.output.textContent = this.planeDetail.textContent = ""
     this.crossingDetails.textContent = ""
+    this.reseatingDetails.textContent = ""
   }
 }
