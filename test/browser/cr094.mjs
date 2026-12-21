@@ -125,7 +125,7 @@ async function regard(actor,face,reference="") {
   }
   if (story) {
     const original=await actor.snapshot()
-    if (story.phase === "acquired") {
+    if (story.phase === "acquired" && !reseatingOnly) {
       await part("helmet-address").fill("1")
       await button(control("helmet-bind"))
       await part("helmet-course-status").getByText(/Ready to RE-SEAT/).waitFor()
