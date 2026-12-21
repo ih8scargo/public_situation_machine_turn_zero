@@ -1,0 +1,394 @@
+{
+  "entry": {
+    "commit": "da429bb5bc9fe656f80271e99414f63a10257fcb",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr141-exact-address/entry.json"
+  },
+  "candidate": "c55ee7a53376abb4cd3d9750e73648391699f1e2",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr141-exact-address/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tail-cr141-exact-address.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "d4946cc8a5fadb535055ac92d7f4c76f1a7bffa9",
+    "profile": "Earline documentation and independent controlled source diagnostics on named Gobbs exact revisions. Head A retains operative Sounding custody."
+  },
+  "register": {
+    "commit": "c55ee7a53376abb4cd3d9750e73648391699f1e2",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-016": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-023": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-026": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-027": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-031": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-033": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-047": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-080": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-089": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The independent review preserves signed source, exact predecessor, scoped authority and all filed receipts."
+    },
+    "CI-105": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-124": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The source probes carry the inherited adverse results and held operations. Qualified native correction, actual /03 and material support require their own evidence."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Entry preflight covered 138 dependencies. Exact 2d4e5f97 passed 17 focused native tests and reproduced the two independent owner address matrices.",
+      "evidence": {
+        "commit": "c55ee7a53376abb4cd3d9750e73648391699f1e2",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr141-exact-address.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The exact Gobbs branch inspected carries the unchanged guard. Corrected connected owner-local confirmation, cancel, Return and reload are pending their ordinary witness."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Historical /03 PRETEND has an exact predecessor and reciprocal Return. Native /03 refused. R62 and prepared native B/A/B readback identified missing FIVE, P1 and P5 support separately.",
+      "evidence": {
+        "commit": "c55ee7a53376abb4cd3d9750e73648391699f1e2",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr141-exact-address.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Read back the published documentary seal, records index and Earline issue pointer after publication."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "This independent source round changes only its permitted documentary records."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Head A retains the ONE Sounding Rod at S. No operative Sounding by Tail B before an explicit witnessed transfer and receipt.",
+    "Carry scoped IA-03 GREEN and explicit earliest missing receiver/support, N18 and Station 24 refusals, unqualified /03, actual FIVE mount, P1/P5, SEVENTH, physical balances, LOAD, full assurance and Human acceptance holds."
+  ]
+}
