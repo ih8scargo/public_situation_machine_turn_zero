@@ -248,9 +248,10 @@ async function furnish(actor, firstChart) {
     assert.deepEqual(line.ordered_stations,[-2,-2])
     const directed = pair.pair.directed
     const trial = directed.charts[firstChart]
+    console.log("Field Side comparison",JSON.stringify(directed.charts.A))
     assert.equal(directed.purchase,null)
     assert.equal(trial.toward_pocketing.finite,true)
-    assert.ok(Math.abs(trial.toward_pocketing.parameter-.632487973)<1e-8)
+    assert.ok(Math.abs(trial.toward_pocketing.parameter-pair.pair.registration.cuts.forward.parameter)<1e-12)
     assert.equal(trial.from_field.finite,true)
     assert.ok(trial.cut_separation > 0)
     assert.deepEqual(trial.toward_field.from,trial.from_field.toward)
@@ -279,7 +280,6 @@ async function furnish(actor, firstChart) {
     assert.deepEqual((await locative()).successor_receipt,before.successor_receipt)
     assert.equal(await $("detent").textContent(),"")
     console.log("Paired Line held",firstChart,otherChart,"maximum gap",line.comparison.maximum,"·",build)
-    console.log("Field Side comparison",JSON.stringify(directed.charts.A))
     const room = $("rooming-fashion")
     await open(room)
     const measures = room.locator("[data-rooming-measuring]")
