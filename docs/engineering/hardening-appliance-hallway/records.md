@@ -762,3 +762,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-158 · EARLINE FROM HERE, Head A · [Transverse radius and SEVENTH Outward Sounding](earline-head-cr158-seventh.md) · [Signed numeric evidence](earline-head-cr158-seventh.json) · [Registered radius, stock and prepared sweep plate](earline-head-cr158-seventh.svg)
 
 - Continuing CR-158 · EARLINE FROM HERE, Head A · [Exact integrated transverse and SEVENTH witness](earline-head-cr158-seventh-exact.md) · [A/B native re-anchor](earline-head-cr158-seventh-exact.json)
+- Continuing CR-158 · EARLINE FROM HERE, FROM HERE, Tail B · [Transverse radius and SEVENTH S-E-A-M reciprocal Return](earline-tail-cr158-planes/transverse-seam.md) · [49 signed finite Ribbon sections, swept comparison and held measurements](earline-tail-cr158-planes/transverse-seam-evidence.json) · 26 focused predecessor tests and exact integrated transverse Return on 63e6b8f6.
