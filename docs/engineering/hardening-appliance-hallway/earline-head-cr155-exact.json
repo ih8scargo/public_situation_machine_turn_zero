@@ -1,0 +1,3123 @@
+{
+  "executable": "fe65816ac4ad4e86262f577ca2a6b9d3d23e5728",
+  "seal": "f5f4847ed52a81f884732c63a7c5a0912d3b1b2e",
+  "entering_executable": "09eae29bd99b3e261cbacc5e82bdd23ef48ef1dd",
+  "orthogonal_transport": {
+    "Q": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "t": [
+      3,
+      5.02,
+      0.4
+    ]
+  },
+  "coordinate_tolerance_ex_tent": 1e-12,
+  "shared_source_blobs": {
+    "priv/grounding/twentieth/twentieth-c-relationings.json": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d",
+    "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex": "4de83ad9527635e0eb12ca5dc299cd1e06feb207",
+    "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex": "22967d4ccd81e71cb8246bb187b01282b83b9993",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex": "68edda0a6ecbc074aa8feb68143a72ce0ac1e665",
+    "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex": "bc69bb5fd8c90489ac9f195e8b61eb32229bf614",
+    "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex": "279d2af93e24b01457a5b7d7310f148691801d0e",
+    "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex": "457e0b9de36776d4ce4f4e71559dfe61e81025ba",
+    "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex": "b0015cbe670bec550f2692a5c34763086024a7b5",
+    "lib/public_situation_machine_turn_zero/workshop/room_ribbon.ex": "2ea77b5ab8f843515e0e0d16c23e449fb2434840",
+    "lib/public_situation_machine_turn_zero/workshop/snail_body.ex": "720e8176eddcc06f113b9c5653d3df914239078e"
+  },
+  "independent_numeric_replay": {
+    "A": {
+      "checked_incidence": [
+        {
+          "source": "cb:monitor",
+          "face": "lower Z",
+          "corners": [
+            [
+              1.8,
+              1.5,
+              -1.01
+            ],
+            [
+              1.8,
+              3.3,
+              -1.01
+            ],
+            [
+              4.2,
+              3.3,
+              -1.01
+            ],
+            [
+              4.2,
+              1.5,
+              -1.01
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.9899999999999998,
+              "point": [
+                3.0,
+                1.63,
+                -1.0100000000000002
+              ],
+              "uv": [
+                0.07222222222222217,
+                0.49999999999999994
+              ],
+              "forward_inside": true,
+              "reverse_parameter": -1.9899999999999998
+            },
+            "Light": {
+              "parameter": -0.011012859261812448,
+              "point": [
+                3.0035355339059326,
+                3.632963624321753,
+                -1.01
+              ],
+              "uv": [
+                1.184979791289863,
+                0.5014731391274718
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.011012859261812448
+            },
+            "Voicing comparison": {
+              "parameter": -19.86734693877554,
+              "point": [
+                3.0,
+                2.918979591836738,
+                -1.01
+              ],
+              "uv": [
+                0.7883219954648545,
+                0.49999999999999994
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.86734693877554
+            }
+          }
+        },
+        {
+          "source": "cb:monitor",
+          "face": "upper Z",
+          "corners": [
+            [
+              1.8,
+              1.5,
+              -0.99
+            ],
+            [
+              4.2,
+              1.5,
+              -0.99
+            ],
+            [
+              4.2,
+              3.3,
+              -0.99
+            ],
+            [
+              1.8,
+              3.3,
+              -0.99
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 2.01,
+              "point": [
+                3.0,
+                1.63,
+                -0.9900000000000002
+              ],
+              "uv": [
+                0.49999999999999994,
+                0.07222222222222217
+              ],
+              "forward_inside": true,
+              "reverse_parameter": -2.01
+            },
+            "Light": {
+              "parameter": 0.011012859261812448,
+              "point": [
+                2.9964644660940674,
+                3.6270363756782467,
+                -0.99
+              ],
+              "uv": [
+                0.49852686087252795,
+                1.181686875376804
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -0.011012859261812448
+            },
+            "Voicing comparison": {
+              "parameter": -20.071428571428598,
+              "point": [
+                3.0,
+                2.932857142857146,
+                -0.9900000000000004
+              ],
+              "uv": [
+                0.49999999999999994,
+                0.7960317460317479
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 20.071428571428598
+            }
+          }
+        },
+        {
+          "source": "cb:glass",
+          "face": "lower Z",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.034
+            ],
+            [
+              2.2,
+              3.05,
+              -1.034
+            ],
+            [
+              3.8,
+              3.05,
+              -1.034
+            ],
+            [
+              3.8,
+              1.75,
+              -1.034
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.9660000000000002,
+              "point": [
+                3.0,
+                1.63,
+                -1.0339999999999998
+              ],
+              "uv": [
+                -0.0923076923076924,
+                0.5
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -1.9660000000000002
+            },
+            "Light": {
+              "parameter": -0.03744372149016233,
+              "point": [
+                3.0120208152801715,
+                3.6400763226939614,
+                -1.034
+              ],
+              "uv": [
+                1.45390486361074,
+                0.5075130095501073
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.03744372149016233
+            },
+            "Voicing comparison": {
+              "parameter": -19.622448979591866,
+              "point": [
+                3.0,
+                2.902326530612248,
+                -1.034
+              ],
+              "uv": [
+                0.8864050235478831,
+                0.5
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.622448979591866
+            }
+          }
+        },
+        {
+          "source": "cb:glass",
+          "face": "upper Z",
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              3.05,
+              -1.025
+            ],
+            [
+              2.2,
+              3.05,
+              -1.025
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.975,
+              "point": [
+                3.0,
+                1.63,
+                -1.025
+              ],
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -1.975
+            },
+            "Light": {
+              "parameter": -0.027532148154531,
+              "point": [
+                3.008838834764832,
+                3.637409060804383,
+                -1.025
+              ],
+              "uv": [
+                0.50552427172802,
+                1.4518531236956795
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.027532148154531
+            },
+            "Voicing comparison": {
+              "parameter": -19.714285714285744,
+              "point": [
+                3.0,
+                2.908571428571432,
+                -1.0250000000000001
+              ],
+              "uv": [
+                0.5,
+                0.8912087912087939
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.714285714285744
+            }
+          }
+        }
+      ],
+      "prepared_four_edge_lengths": [
+        4.0,
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996
+      ],
+      "prepared_four_structural_reference": {
+        "parameter": -0.5955148816025514,
+        "plane_point": [
+          4.808970236794897,
+          2.157814777842664,
+          -2.842185222157336
+        ],
+        "uv": [
+          0.7558416040389195,
+          0.6319536944606661
+        ],
+        "directed_inside": false,
+        "finite_authored_segment": false
+      },
+      "sampled_curvature": 1.136607763766911
+    },
+    "B": {
+      "checked_incidence": [
+        {
+          "source": "cb:monitor",
+          "face": "lower Z",
+          "corners": [
+            [
+              4.8,
+              4.01,
+              -1.1
+            ],
+            [
+              4.8,
+              4.01,
+              -2.9
+            ],
+            [
+              7.2,
+              4.01,
+              -2.9
+            ],
+            [
+              7.2,
+              4.01,
+              -1.1
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.9900000000000002,
+              "point": [
+                6.0,
+                4.01,
+                -1.23
+              ],
+              "uv": [
+                0.07222222222222217,
+                0.5
+              ],
+              "forward_inside": true,
+              "reverse_parameter": -1.9900000000000002
+            },
+            "Light": {
+              "parameter": -0.0110128592618122,
+              "point": [
+                6.003535533905933,
+                4.01,
+                -3.232963624321753
+              ],
+              "uv": [
+                1.184979791289863,
+                0.5014731391274722
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.0110128592618122
+            },
+            "Voicing comparison": {
+              "parameter": -19.867346938775544,
+              "point": [
+                6.0,
+                4.01,
+                -2.5189795918367386
+              ],
+              "uv": [
+                0.7883219954648548,
+                0.5
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.867346938775544
+            }
+          }
+        },
+        {
+          "source": "cb:monitor",
+          "face": "upper Z",
+          "corners": [
+            [
+              4.8,
+              4.029999999999999,
+              -1.1
+            ],
+            [
+              7.2,
+              4.029999999999999,
+              -1.1
+            ],
+            [
+              7.2,
+              4.029999999999999,
+              -2.9
+            ],
+            [
+              4.8,
+              4.029999999999999,
+              -2.9
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 2.01,
+              "point": [
+                6.0,
+                4.029999999999999,
+                -1.23
+              ],
+              "uv": [
+                0.5,
+                0.07222222222222217
+              ],
+              "forward_inside": true,
+              "reverse_parameter": -2.01
+            },
+            "Light": {
+              "parameter": 0.0110128592618122,
+              "point": [
+                5.996464466094067,
+                4.029999999999999,
+                -3.2270363756782467
+              ],
+              "uv": [
+                0.4985268608725279,
+                1.181686875376804
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -0.0110128592618122
+            },
+            "Voicing comparison": {
+              "parameter": -20.071428571428598,
+              "point": [
+                6.0,
+                4.029999999999999,
+                -2.532857142857146
+              ],
+              "uv": [
+                0.5,
+                0.7960317460317479
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 20.071428571428598
+            }
+          }
+        },
+        {
+          "source": "cb:glass",
+          "face": "lower Z",
+          "corners": [
+            [
+              5.2,
+              3.9859999999999998,
+              -1.35
+            ],
+            [
+              5.2,
+              3.9859999999999998,
+              -2.65
+            ],
+            [
+              6.8,
+              3.9859999999999998,
+              -2.65
+            ],
+            [
+              6.8,
+              3.9859999999999998,
+              -1.35
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.9660000000000002,
+              "point": [
+                6.0,
+                3.9859999999999998,
+                -1.23
+              ],
+              "uv": [
+                -0.0923076923076924,
+                0.5
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -1.9660000000000002
+            },
+            "Light": {
+              "parameter": -0.03744372149016207,
+              "point": [
+                6.012020815280171,
+                3.9859999999999998,
+                -3.2400763226939615
+              ],
+              "uv": [
+                1.45390486361074,
+                0.5075130095501069
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.03744372149016207
+            },
+            "Voicing comparison": {
+              "parameter": -19.62244897959187,
+              "point": [
+                6.0,
+                3.9859999999999998,
+                -2.5023265306122484
+              ],
+              "uv": [
+                0.8864050235478834,
+                0.5
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.62244897959187
+            }
+          }
+        },
+        {
+          "source": "cb:glass",
+          "face": "upper Z",
+          "corners": [
+            [
+              5.2,
+              3.9949999999999997,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9949999999999997,
+              -1.35
+            ],
+            [
+              6.8,
+              3.9949999999999997,
+              -2.65
+            ],
+            [
+              5.2,
+              3.9949999999999997,
+              -2.65
+            ]
+          ],
+          "hits": {
+            "Eye": {
+              "parameter": 1.975,
+              "point": [
+                6.0,
+                3.9949999999999997,
+                -1.23
+              ],
+              "uv": [
+                0.5,
+                -0.0923076923076924
+              ],
+              "forward_inside": false,
+              "reverse_parameter": -1.975
+            },
+            "Light": {
+              "parameter": -0.02753214815453099,
+              "point": [
+                6.008838834764831,
+                3.9949999999999997,
+                -3.2374090608043833
+              ],
+              "uv": [
+                0.5055242717280196,
+                1.4518531236956795
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 0.02753214815453099
+            },
+            "Voicing comparison": {
+              "parameter": -19.714285714285744,
+              "point": [
+                6.0,
+                3.994999999999999,
+                -2.508571428571432
+              ],
+              "uv": [
+                0.5,
+                0.8912087912087939
+              ],
+              "forward_inside": false,
+              "reverse_parameter": 19.714285714285744
+            }
+          }
+        }
+      ],
+      "prepared_four_edge_lengths": [
+        4.0,
+        3.9999999999999996,
+        4.0,
+        3.9999999999999996
+      ],
+      "prepared_four_structural_reference": {
+        "parameter": -0.5955148816025514,
+        "plane_point": [
+          7.808970236794897,
+          2.1778147778426638,
+          -1.7578147778426638
+        ],
+        "uv": [
+          0.7558416040389195,
+          0.631953694460666
+        ],
+        "directed_inside": false,
+        "finite_authored_segment": false
+      },
+      "sampled_curvature": 1.136607763766706
+    }
+  },
+  "native_isolated_studies": {
+    "A": {
+      "share": null,
+      "chart": "A",
+      "authority": "39ae83b03267b0f4552dd417918e2a01ab66e07c",
+      "units": "EX-TENT; curvature in inverse EX-TENT",
+      "motor_turned": false,
+      "studies": [
+        {
+          "id": "01",
+          "title": "ONE ordinary Coming-Aboard",
+          "evidence": {
+            "source": "Ordinary NINTH entrance · Grounding.situation_pathway/5",
+            "standing": [
+              {
+                "owner": "Synthetic A",
+                "cob": "A's own COB",
+                "locality": "A's TupleShip"
+              },
+              {
+                "owner": "Synthetic B",
+                "cob": "B's own COB",
+                "locality": "B's TupleShip"
+              }
+            ],
+            "story": "A may furnish a particular Regarding. B approaches the Bobbing Thing from B's own Perch. B's own COB may point toward an authorized source.",
+            "offered_regard": null,
+            "received_regard": null
+          }
+        },
+        {
+          "id": "02",
+          "title": "Synthetic Registrationing",
+          "evidence": {
+            "source": "Synthetic local fixture · CardRelationings point map and OAG direction basis",
+            "confirmed": false,
+            "heading_basis": {
+              "up": [
+                0,
+                1,
+                0
+              ],
+              "east": [
+                1,
+                0,
+                0
+              ],
+              "north": [
+                0,
+                0,
+                -1
+              ]
+            },
+            "heading_comparison": {
+              "elevation": 0.0,
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0
+            },
+            "heading_residual": 0.0,
+            "local_heading": [
+              1,
+              0,
+              0
+            ],
+            "local_position": [
+              0.25,
+              0,
+              1
+            ],
+            "position_residual": 0.0,
+            "publication_preview": {
+              "precision": null,
+              "duration": null,
+              "recipient": null
+            },
+            "published": false,
+            "returned_heading": [
+              1,
+              0,
+              0
+            ],
+            "returned_position": [
+              0.25,
+              0,
+              1
+            ],
+            "signed_heading": [
+              1,
+              0,
+              0
+            ],
+            "signed_position": [
+              0.25,
+              0,
+              1
+            ],
+            "synthetic_uncertainty": 0.05,
+            "terrestrial_position": null,
+            "terrestrial_transform": null,
+            "validity": "Fixture only; no device sample or timestamp"
+          }
+        },
+        {
+          "id": "03",
+          "title": "A–B–A Resounding",
+          "evidence": {
+            "source": "Grounding.situation_pathway/5 · read, offer, receive, withdrawal",
+            "standing": [
+              {
+                "owner": "Synthetic A",
+                "cob": "A's own COB",
+                "locality": "A's TupleShip"
+              },
+              {
+                "owner": "Synthetic B",
+                "cob": "B's own COB",
+                "locality": "B's TupleShip"
+              }
+            ],
+            "order": [
+              "A offers",
+              "B independently receives within scope",
+              "A separately receives a permitted Return"
+            ],
+            "authorized_exchange": null,
+            "current_consent": null,
+            "held_requirements": [
+              "Current authenticated recipient and source",
+              "Separate reciprocal permission",
+              "Current expiry and withdrawal check"
+            ],
+            "ordinary_pocketings": "Stay with their originating TupleShip.",
+            "return_receipt": null
+          }
+        },
+        {
+          "id": "04",
+          "title": "Seated sources and finite .04 incidence",
+          "evidence": {
+            "light": {
+              "origin": [
+                3,
+                3.63,
+                -1
+              ],
+              "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+              ]
+            },
+            "eye": {
+              "origin": [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "surfaces": [
+              {
+                "source": "cb:monitor",
+                "face": "lower Z",
+                "corners": [
+                  [
+                    1.8,
+                    1.5,
+                    -1.01
+                  ],
+                  [
+                    1.8,
+                    3.3,
+                    -1.01
+                  ],
+                  [
+                    4.2,
+                    3.3,
+                    -1.01
+                  ],
+                  [
+                    4.2,
+                    1.5,
+                    -1.01
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": -1.0,
+                    "parameter": 1.99,
+                    "point": [
+                      3.0,
+                      1.63,
+                      -1.01
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.07222222222222217,
+                      0.49999999999999994
+                    ],
+                    "forward_inside": true,
+                    "reverse_parameter": -1.99
+                  },
+                  "Light": {
+                    "signed": -0.9080294011088863,
+                    "parameter": -0.011012859261812448,
+                    "point": [
+                      3.0035355339059326,
+                      3.632963624321753,
+                      -1.01
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      1.184979791289863,
+                      0.5014731391274718
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.011012859261812448
+                  },
+                  "Voicing comparison": {
+                    "signed": 0.09799999999999986,
+                    "parameter": -19.86734693877554,
+                    "point": [
+                      3.0,
+                      2.918979591836738,
+                      -1.01
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.7883219954648545,
+                      0.49999999999999994
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.86734693877554
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:monitor",
+                "face": "upper Z",
+                "corners": [
+                  [
+                    1.8,
+                    1.5,
+                    -0.99
+                  ],
+                  [
+                    4.2,
+                    1.5,
+                    -0.99
+                  ],
+                  [
+                    4.2,
+                    3.3,
+                    -0.99
+                  ],
+                  [
+                    1.8,
+                    3.3,
+                    -0.99
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": 1.0,
+                    "parameter": 2.01,
+                    "point": [
+                      3.0,
+                      1.63,
+                      -0.9900000000000002
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.49999999999999994,
+                      0.07222222222222217
+                    ],
+                    "forward_inside": true,
+                    "reverse_parameter": -2.01
+                  },
+                  "Light": {
+                    "signed": 0.9080294011088863,
+                    "parameter": 0.011012859261812448,
+                    "point": [
+                      2.9964644660940674,
+                      3.6270363756782467,
+                      -0.99
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.49852686087252795,
+                      1.181686875376804
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -0.011012859261812448
+                  },
+                  "Voicing comparison": {
+                    "signed": -0.09799999999999986,
+                    "parameter": -20.0714285714286,
+                    "point": [
+                      3.0,
+                      2.932857142857146,
+                      -0.99
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.49999999999999994,
+                      0.7960317460317479
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 20.0714285714286
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:glass",
+                "face": "lower Z",
+                "corners": [
+                  [
+                    2.2,
+                    1.75,
+                    -1.034
+                  ],
+                  [
+                    2.2,
+                    3.05,
+                    -1.034
+                  ],
+                  [
+                    3.8,
+                    3.05,
+                    -1.034
+                  ],
+                  [
+                    3.8,
+                    1.75,
+                    -1.034
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": -1.0,
+                    "parameter": 1.966,
+                    "point": [
+                      3.0,
+                      1.63,
+                      -1.034
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      -0.0923076923076924,
+                      0.5
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -1.966
+                  },
+                  "Light": {
+                    "signed": -0.9080294011088863,
+                    "parameter": -0.03744372149016233,
+                    "point": [
+                      3.0120208152801715,
+                      3.6400763226939614,
+                      -1.034
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      1.45390486361074,
+                      0.5075130095501073
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.03744372149016233
+                  },
+                  "Voicing comparison": {
+                    "signed": 0.09799999999999986,
+                    "parameter": -19.622448979591866,
+                    "point": [
+                      3.0,
+                      2.902326530612248,
+                      -1.034
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.8864050235478831,
+                      0.5
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.622448979591866
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:glass",
+                "face": "upper Z",
+                "corners": [
+                  [
+                    2.2,
+                    1.75,
+                    -1.025
+                  ],
+                  [
+                    3.8,
+                    1.75,
+                    -1.025
+                  ],
+                  [
+                    3.8,
+                    3.05,
+                    -1.025
+                  ],
+                  [
+                    2.2,
+                    3.05,
+                    -1.025
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": 1.0,
+                    "parameter": 1.975,
+                    "point": [
+                      3.0,
+                      1.63,
+                      -1.025
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      -0.0923076923076924
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -1.975
+                  },
+                  "Light": {
+                    "signed": 0.9080294011088863,
+                    "parameter": -0.027532148154531,
+                    "point": [
+                      3.008838834764832,
+                      3.637409060804383,
+                      -1.025
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.50552427172802,
+                      1.4518531236956795
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.027532148154531
+                  },
+                  "Voicing comparison": {
+                    "signed": -0.09799999999999986,
+                    "parameter": -19.714285714285744,
+                    "point": [
+                      3.0,
+                      2.908571428571432,
+                      -1.0250000000000001
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      0.8912087912087939
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.714285714285744
+                  }
+                },
+                "eye_to_voicing": null
+              }
+            ],
+            "stock": {
+              "ribbon": 0.04,
+              "excess": 0.025,
+              "open_axial": 0.015
+            },
+            "clearance": null,
+            "voicing": {
+              "path": [
+                [
+                  3,
+                  1.568,
+                  -2.9570000000000003
+                ],
+                [
+                  3,
+                  1.5,
+                  -3.055
+                ],
+                [
+                  3,
+                  1.81,
+                  -3.69
+                ]
+              ],
+              "origin": [
+                3,
+                1.568,
+                -2.9570000000000003
+              ],
+              "direction": [
+                0,
+                -0.06800000000000006,
+                -0.09799999999999986
+              ]
+            },
+            "supported_wedging": null
+          }
+        },
+        {
+          "id": "05",
+          "title": "Sailcloth, Sounding Cup and Valve–Collar",
+          "evidence": {
+            "reverse": [
+              [
+                3.0,
+                1.92,
+                -3.49
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ]
+            ],
+            "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT · WorkshopNeedleCollar.read/3",
+            "cloth": {
+              "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+              "appointed_seventh_elevation": 35.264389683,
+              "loaded_deformation": null,
+              "prepared_elevation": 45,
+              "ordered_purchases": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "signed_elevation_difference": -9.735610317000003,
+              "width_and_height": [
+                0.96,
+                0.22
+              ]
+            },
+            "residual": 0.0,
+            "loaded_joint": null,
+            "physical_cup_receiver": null,
+            "prepared_needle": [
+              [
+                3.0,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.0,
+                1.92,
+                -3.49
+              ]
+            ],
+            "reciprocal_material_receipt": null
+          }
+        },
+        {
+          "id": "06",
+          "title": "Bellows FOUR and FIFTH OUT",
+          "evidence": {
+            "reference": {
+              "reverse": [
+                -2.0000000000000004,
+                -1.4142135623730951,
+                -1.414213562373095
+              ],
+              "forward": [
+                2.0000000000000004,
+                1.4142135623730951,
+                1.414213562373095
+              ],
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                8.0,
+                4.414213562373095,
+                -0.5857864376269051
+              ],
+              "returned": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "inverse_residual": 0.0,
+              "tangent": [
+                0.7071067811865476,
+                0.5,
+                0.4999999999999999
+              ],
+              "angle_radians": 0.7853981633974483
+            },
+            "source": "FurnishingSurface.fifth_projection/0 · RetainedFifth.read/3",
+            "bellows": {
+              "source": "CardThreshold.source/0#/bellows",
+              "section": 0,
+              "sight": [
+                [
+                  3,
+                  1.63,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1.035
+                ]
+              ],
+              "comparator": [
+                [
+                  3,
+                  2.4,
+                  -1.1849999999999998
+                ],
+                [
+                  3,
+                  2.4,
+                  -0.8849999999999999
+                ]
+              ],
+              "projection_axis": [
+                1,
+                0,
+                0
+              ]
+            },
+            "actual_support": null,
+            "actual_fifth": null,
+            "retained_four": null,
+            "surrounding_four": [
+              [
+                2.8944603682904564,
+                -0.3700000000000001,
+                -0.5022287162074637
+              ],
+              [
+                5.427411529319507,
+                -0.3700000000000001,
+                -3.5980579130207477
+              ],
+              [
+                5.427411529319507,
+                3.63,
+                -3.5980579130207477
+              ],
+              [
+                2.8944603682904564,
+                3.63,
+                -0.5022287162074637
+              ]
+            ]
+          }
+        },
+        {
+          "id": "07",
+          "title": "JANUSITE and Footing curvature",
+          "evidence": {
+            "source": "snail-radial-arc-v1",
+            "points": [
+              [
+                0.05559265984562178,
+                -0.7895833333333333,
+                0.8481800847528129
+              ],
+              [
+                5.204748896376251e-17,
+                -0.8,
+                0.85
+              ],
+              [
+                -0.055592659845621485,
+                -0.8104166666666667,
+                0.8481800847528129
+              ]
+            ],
+            "stations": [
+              23,
+              24,
+              25
+            ],
+            "tangent": [
+              -0.9828944594955242,
+              -0.1841697084023361,
+              0.0
+            ],
+            "binormal": [
+              0.18416970840233607,
+              -0.982894459495524,
+              -2.1065828239406876e-14
+            ],
+            "occupied_clearance": null,
+            "lattice_join": null,
+            "material_curvature_binding": null,
+            "reference_curvature": 1.136607763766911
+          }
+        },
+        {
+          "id": "08",
+          "title": "ONE Diorama from Groundward",
+          "evidence": {
+            "groundward": {
+              "foot": [
+                3,
+                0,
+                -3
+              ],
+              "gap": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "through_sacral_comparison": [
+                [
+                  3,
+                  1.568,
+                  -2.9570000000000003
+                ],
+                [
+                  3,
+                  1.0999999999999999,
+                  -3.175
+                ],
+                [
+                  3,
+                  0,
+                  -3
+                ]
+              ],
+              "world_zero": [
+                3,
+                0,
+                -2
+              ]
+            },
+            "seat_and_body": {
+              "sacral": [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              "left_hip": [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              "right_hip": [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ]
+            },
+            "zero": {
+              "upper": [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              "lower": [
+                3,
+                1.568,
+                -2.9570000000000003
+              ],
+              "comparison": {
+                "prepared": 45,
+                "difference": -9.735610317000003,
+                "reciprocal": 9.735610317000003,
+                "sixth": "invariant SIXTH",
+                "appointed_seventh": 35.264389683,
+                "material_head_confirmation": null,
+                "material_tail_pinning": null
+              }
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  4.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  2.98,
+                  -0.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -3.5
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -0.5
+                ]
+              ],
+              "center": [
+                6.0,
+                3.0,
+                -2.0
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "read_only": true
+          }
+        }
+      ],
+      "synthetic": true
+    },
+    "B": {
+      "share": null,
+      "chart": "B",
+      "authority": "39ae83b03267b0f4552dd417918e2a01ab66e07c",
+      "units": "EX-TENT; curvature in inverse EX-TENT",
+      "motor_turned": false,
+      "studies": [
+        {
+          "id": "01",
+          "title": "ONE ordinary Coming-Aboard",
+          "evidence": {
+            "source": "Ordinary NINTH entrance · Grounding.situation_pathway/5",
+            "standing": [
+              {
+                "owner": "Synthetic A",
+                "cob": "A's own COB",
+                "locality": "A's TupleShip"
+              },
+              {
+                "owner": "Synthetic B",
+                "cob": "B's own COB",
+                "locality": "B's TupleShip"
+              }
+            ],
+            "story": "A may furnish a particular Regarding. B approaches the Bobbing Thing from B's own Perch. B's own COB may point toward an authorized source.",
+            "offered_regard": null,
+            "received_regard": null
+          }
+        },
+        {
+          "id": "02",
+          "title": "Synthetic Registrationing",
+          "evidence": {
+            "source": "Synthetic local fixture · CardRelationings point map and OAG direction basis",
+            "confirmed": false,
+            "heading_basis": {
+              "up": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "east": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "north": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "heading_comparison": {
+              "elevation": 0.0,
+              "native_azimuth": 0.0,
+              "preview_azimuth": 90.0
+            },
+            "heading_residual": 0.0,
+            "local_heading": [
+              1,
+              0,
+              0
+            ],
+            "local_position": [
+              0.25,
+              0,
+              1
+            ],
+            "position_residual": 0.0,
+            "publication_preview": {
+              "precision": null,
+              "duration": null,
+              "recipient": null
+            },
+            "published": false,
+            "returned_heading": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "returned_position": [
+              0.25,
+              0.0,
+              1.0
+            ],
+            "signed_heading": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "signed_position": [
+              3.25,
+              6.02,
+              0.3999999999999999
+            ],
+            "synthetic_uncertainty": 0.05,
+            "terrestrial_position": null,
+            "terrestrial_transform": null,
+            "validity": "Fixture only; no device sample or timestamp"
+          }
+        },
+        {
+          "id": "03",
+          "title": "A–B–A Resounding",
+          "evidence": {
+            "source": "Grounding.situation_pathway/5 · read, offer, receive, withdrawal",
+            "standing": [
+              {
+                "owner": "Synthetic A",
+                "cob": "A's own COB",
+                "locality": "A's TupleShip"
+              },
+              {
+                "owner": "Synthetic B",
+                "cob": "B's own COB",
+                "locality": "B's TupleShip"
+              }
+            ],
+            "order": [
+              "A offers",
+              "B independently receives within scope",
+              "A separately receives a permitted Return"
+            ],
+            "authorized_exchange": null,
+            "current_consent": null,
+            "held_requirements": [
+              "Current authenticated recipient and source",
+              "Separate reciprocal permission",
+              "Current expiry and withdrawal check"
+            ],
+            "ordinary_pocketings": "Stay with their originating TupleShip.",
+            "return_receipt": null
+          }
+        },
+        {
+          "id": "04",
+          "title": "Seated sources and finite .04 incidence",
+          "evidence": {
+            "light": {
+              "origin": [
+                6.0,
+                4.02,
+                -3.23
+              ],
+              "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+              ]
+            },
+            "eye": {
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "surfaces": [
+              {
+                "source": "cb:monitor",
+                "face": "lower Z",
+                "corners": [
+                  [
+                    4.8,
+                    4.01,
+                    -1.1
+                  ],
+                  [
+                    4.8,
+                    4.01,
+                    -2.9
+                  ],
+                  [
+                    7.2,
+                    4.01,
+                    -2.9
+                  ],
+                  [
+                    7.2,
+                    4.01,
+                    -1.1
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": -1.0,
+                    "parameter": 1.9900000000000002,
+                    "point": [
+                      6.0,
+                      4.01,
+                      -1.23
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.07222222222222217,
+                      0.5
+                    ],
+                    "forward_inside": true,
+                    "reverse_parameter": -1.9900000000000002
+                  },
+                  "Light": {
+                    "signed": -0.9080294011088865,
+                    "parameter": -0.0110128592618122,
+                    "point": [
+                      6.003535533905933,
+                      4.01,
+                      -3.232963624321753
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      1.184979791289863,
+                      0.5014731391274722
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.0110128592618122
+                  },
+                  "Voicing comparison": {
+                    "signed": 0.09799999999999986,
+                    "parameter": -19.867346938775544,
+                    "point": [
+                      6.0,
+                      4.01,
+                      -2.5189795918367386
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.7883219954648548,
+                      0.5
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.867346938775544
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:monitor",
+                "face": "upper Z",
+                "corners": [
+                  [
+                    4.8,
+                    4.029999999999999,
+                    -1.1
+                  ],
+                  [
+                    7.2,
+                    4.029999999999999,
+                    -1.1
+                  ],
+                  [
+                    7.2,
+                    4.029999999999999,
+                    -2.9
+                  ],
+                  [
+                    4.8,
+                    4.029999999999999,
+                    -2.9
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": 1.0,
+                    "parameter": 2.01,
+                    "point": [
+                      6.0,
+                      4.029999999999999,
+                      -1.23
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      0.07222222222222217
+                    ],
+                    "forward_inside": true,
+                    "reverse_parameter": -2.01
+                  },
+                  "Light": {
+                    "signed": 0.9080294011088865,
+                    "parameter": 0.0110128592618122,
+                    "point": [
+                      5.996464466094067,
+                      4.029999999999999,
+                      -3.2270363756782467
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.4985268608725279,
+                      1.181686875376804
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -0.0110128592618122
+                  },
+                  "Voicing comparison": {
+                    "signed": -0.09799999999999986,
+                    "parameter": -20.0714285714286,
+                    "point": [
+                      6.0,
+                      4.029999999999999,
+                      -2.5328571428571465
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      0.7960317460317481
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 20.0714285714286
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:glass",
+                "face": "lower Z",
+                "corners": [
+                  [
+                    5.2,
+                    3.9859999999999998,
+                    -1.35
+                  ],
+                  [
+                    5.2,
+                    3.9859999999999998,
+                    -2.65
+                  ],
+                  [
+                    6.8,
+                    3.9859999999999998,
+                    -2.65
+                  ],
+                  [
+                    6.8,
+                    3.9859999999999998,
+                    -1.35
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": -1.0,
+                    "parameter": 1.9660000000000002,
+                    "point": [
+                      6.0,
+                      3.9859999999999998,
+                      -1.23
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      -0.0923076923076924,
+                      0.5
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -1.9660000000000002
+                  },
+                  "Light": {
+                    "signed": -0.9080294011088865,
+                    "parameter": -0.03744372149016207,
+                    "point": [
+                      6.012020815280171,
+                      3.9859999999999998,
+                      -3.2400763226939615
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      1.45390486361074,
+                      0.5075130095501069
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.03744372149016207
+                  },
+                  "Voicing comparison": {
+                    "signed": 0.09799999999999986,
+                    "parameter": -19.62244897959187,
+                    "point": [
+                      6.0,
+                      3.9859999999999998,
+                      -2.5023265306122484
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.8864050235478834,
+                      0.5
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.62244897959187
+                  }
+                },
+                "eye_to_voicing": null
+              },
+              {
+                "source": "cb:glass",
+                "face": "upper Z",
+                "corners": [
+                  [
+                    5.2,
+                    3.9949999999999997,
+                    -1.35
+                  ],
+                  [
+                    6.8,
+                    3.9949999999999997,
+                    -1.35
+                  ],
+                  [
+                    6.8,
+                    3.9949999999999997,
+                    -2.65
+                  ],
+                  [
+                    5.2,
+                    3.9949999999999997,
+                    -2.65
+                  ]
+                ],
+                "hits": {
+                  "Eye": {
+                    "signed": 1.0,
+                    "parameter": 1.975,
+                    "point": [
+                      6.0,
+                      3.9949999999999997,
+                      -1.23
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      -0.0923076923076924
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": -1.975
+                  },
+                  "Light": {
+                    "signed": 0.9080294011088865,
+                    "parameter": -0.02753214815453099,
+                    "point": [
+                      6.008838834764831,
+                      3.9949999999999997,
+                      -3.2374090608043833
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5055242717280196,
+                      1.4518531236956795
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 0.02753214815453099
+                  },
+                  "Voicing comparison": {
+                    "signed": -0.09799999999999986,
+                    "parameter": -19.714285714285744,
+                    "point": [
+                      6.0,
+                      3.994999999999999,
+                      -2.508571428571432
+                    ],
+                    "inverse_residual": 0.0,
+                    "uv": [
+                      0.5,
+                      0.8912087912087939
+                    ],
+                    "forward_inside": false,
+                    "reverse_parameter": 19.714285714285744
+                  }
+                },
+                "eye_to_voicing": null
+              }
+            ],
+            "stock": {
+              "ribbon": 0.04,
+              "excess": 0.025,
+              "open_axial": 0.015
+            },
+            "clearance": null,
+            "voicing": {
+              "path": [
+                [
+                  6.0,
+                  2.0629999999999993,
+                  -1.1680000000000001
+                ],
+                [
+                  6.0,
+                  1.9649999999999994,
+                  -1.1
+                ],
+                [
+                  6.0,
+                  1.3299999999999996,
+                  -1.4100000000000001
+                ]
+              ],
+              "origin": [
+                6.0,
+                2.0629999999999993,
+                -1.1680000000000001
+              ],
+              "direction": [
+                0.0,
+                -0.09799999999999986,
+                0.06800000000000006
+              ]
+            },
+            "supported_wedging": null
+          }
+        },
+        {
+          "id": "05",
+          "title": "Sailcloth, Sounding Cup and Valve–Collar",
+          "evidence": {
+            "reverse": [
+              [
+                6.0,
+                1.5299999999999994,
+                -1.52
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.0,
+                1.816363636363636,
+                -0.8800000000000001
+              ]
+            ],
+            "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT · WorkshopNeedleCollar.read/3",
+            "cloth": {
+              "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+              "appointed_seventh_elevation": 35.264389683,
+              "loaded_deformation": null,
+              "prepared_elevation": 45,
+              "ordered_purchases": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "signed_elevation_difference": -9.735610317000003,
+              "width_and_height": [
+                0.96,
+                0.22
+              ]
+            },
+            "residual": 4.440892098500626e-16,
+            "loaded_joint": null,
+            "physical_cup_receiver": null,
+            "prepared_needle": [
+              [
+                6.0,
+                1.816363636363636,
+                -0.8800000000000001
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.0,
+                1.5299999999999994,
+                -1.52
+              ]
+            ],
+            "reciprocal_material_receipt": null
+          }
+        },
+        {
+          "id": "06",
+          "title": "Bellows FOUR and FIFTH OUT",
+          "evidence": {
+            "reference": {
+              "reverse": [
+                -2.0,
+                -1.414213562373095,
+                1.4142135623730951
+              ],
+              "forward": [
+                2.0,
+                1.414213562373095,
+                -1.4142135623730951
+              ],
+              "from": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "toward": [
+                11.0,
+                4.4342135623730945,
+                -4.0142135623730955
+              ],
+              "returned": [
+                9.0,
+                3.0199999999999996,
+                -2.6000000000000005
+              ],
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "inverse_residual": 4.440892098500626e-16,
+              "tangent": [
+                0.7071067811865475,
+                0.4999999999999999,
+                -0.5
+              ],
+              "angle_radians": 0.7853981633974483
+            },
+            "source": "FurnishingSurface.fifth_projection/0 · RetainedFifth.read/3",
+            "bellows": {
+              "source": "CardThreshold.source/0#/bellows",
+              "section": 0,
+              "sight": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -1.23
+                ],
+                [
+                  6.0,
+                  3.9849999999999994,
+                  -2.0
+                ]
+              ],
+              "comparator": [
+                [
+                  6.0,
+                  3.835,
+                  -2.0
+                ],
+                [
+                  6.0,
+                  4.135,
+                  -2.0
+                ]
+              ],
+              "projection_axis": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "actual_support": null,
+            "actual_fifth": null,
+            "retained_four": null,
+            "surrounding_four": [
+              [
+                5.894460368290456,
+                4.517771283792536,
+                0.77
+              ],
+              [
+                8.427411529319507,
+                1.4219420869792518,
+                0.77
+              ],
+              [
+                8.427411529319507,
+                1.4219420869792518,
+                -3.23
+              ],
+              [
+                5.894460368290456,
+                4.517771283792536,
+                -3.23
+              ]
+            ]
+          }
+        },
+        {
+          "id": "07",
+          "title": "JANUSITE and Footing curvature",
+          "evidence": {
+            "source": "snail-radial-arc-v1",
+            "points": [
+              [
+                3.0555926598456216,
+                5.8681800847528125,
+                1.1895833333333332
+              ],
+              [
+                3.0,
+                5.869999999999999,
+                1.2000000000000002
+              ],
+              [
+                2.9444073401543784,
+                5.8681800847528125,
+                1.2104166666666667
+              ]
+            ],
+            "stations": [
+              23,
+              24,
+              25
+            ],
+            "tangent": [
+              -0.9828944594955242,
+              0.0,
+              0.18416970840233615
+            ],
+            "binormal": [
+              0.18416970840233615,
+              -2.1316282072803006e-14,
+              0.9828944594955238
+            ],
+            "occupied_clearance": null,
+            "lattice_join": null,
+            "material_curvature_binding": null,
+            "reference_curvature": 1.136607763766911
+          }
+        },
+        {
+          "id": "08",
+          "title": "ONE Diorama from Groundward",
+          "evidence": {
+            "groundward": {
+              "foot": [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "gap": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  5.513602075535627,
+                  5.395741082975283,
+                  -2.822282026605916
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              },
+              "through_sacral_comparison": [
+                [
+                  6.0,
+                  2.0629999999999993,
+                  -1.1680000000000001
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.7
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ]
+              ],
+              "world_zero": [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            },
+            "seat_and_body": {
+              "sacral": [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ],
+              "left_hip": [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              "right_hip": [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ]
+            },
+            "zero": {
+              "upper": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ],
+              "lower": [
+                6.0,
+                2.0629999999999993,
+                -1.1680000000000001
+              ],
+              "comparison": {
+                "prepared": 45,
+                "difference": -9.735610317000003,
+                "reciprocal": 9.735610317000003,
+                "sixth": "invariant SIXTH",
+                "appointed_seventh": 35.264389683,
+                "material_head_confirmation": null,
+                "material_tail_pinning": null
+              }
+            },
+            "table": {
+              "source": "cb:table",
+              "corners": [
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  7.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  4.52,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.58
+                ],
+                [
+                  10.5,
+                  1.5199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  4.52,
+                  -2.62
+                ]
+              ],
+              "center": [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              "dimensions": [
+                3.0,
+                0.040000000000000036,
+                3.0
+              ]
+            },
+            "continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "read_only": true
+          }
+        }
+      ],
+      "synthetic": true
+    }
+  },
+  "connected": {
+    "build": "fe65816ac4ad4e86262f577ca2a6b9d3d23e5728",
+    "two_profiles": 2,
+    "grounding_rows_equal": true,
+    "anonymous_private_reader_visible": false,
+    "ordinary_invitation_acquisition": null,
+    "external_publication": null,
+    "people_location": null,
+    "owner_runs": [
+      {
+        "owner": 1,
+        "input": "pointer",
+        "chart_order": [
+          "A",
+          "B",
+          "A"
+        ],
+        "camera_return": true,
+        "state_return": true,
+        "reload_source_exact": true,
+        "detent_empty": true,
+        "intermediate": {
+          "pivotExact": true,
+          "before": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.9870892009885308,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -9.443233196570638,
+              12.699398604151499,
+              6.709223409865032
+            ]
+          },
+          "after": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.9870892009885308,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -9.443233196570638,
+              12.699398604151499,
+              6.709223409865032
+            ]
+          },
+          "entryReturnExact": true,
+          "beforePivotFour": [
+            [
+              4.556975552765377,
+              -0.3700000000000001,
+              -0.08974727501014534
+            ],
+            [
+              3.764896344844586,
+              -0.3700000000000001,
+              -4.010539354218066
+            ],
+            [
+              3.764896344844586,
+              3.63,
+              -4.010539354218066
+            ],
+            [
+              4.556975552765377,
+              3.63,
+              -0.08974727501014534
+            ]
+          ],
+          "reenteredFour": [
+            [
+              4.556975552765377,
+              -0.3700000000000001,
+              -0.08974727501014534
+            ],
+            [
+              3.764896344844586,
+              -0.3700000000000001,
+              -4.010539354218066
+            ],
+            [
+              3.764896344844586,
+              3.63,
+              -4.010539354218066
+            ],
+            [
+              4.556975552765377,
+              3.63,
+              -0.08974727501014534
+            ]
+          ],
+          "beforePivotFourComparison": {
+            "corners": [
+              [
+                4.556975552765377,
+                -0.3700000000000001,
+                -0.08974727501014534
+              ],
+              [
+                3.764896344844586,
+                -0.3700000000000001,
+                -4.010539354218066
+              ],
+              [
+                3.764896344844586,
+                3.63,
+                -4.010539354218066
+              ],
+              [
+                4.556975552765377,
+                3.63,
+                -0.08974727501014534
+              ]
+            ],
+            "parameter": -1.066869147054921,
+            "uv": [
+              0.8720262316799654,
+              0.4653047957393787
+            ],
+            "finite": false
+          }
+        },
+        "authored_folder_return": true,
+        "controls": {
+          "blankInvite": true,
+          "blankRecipient": true,
+          "acquiredDefault": false,
+          "pairedDefault": false,
+          "previewAvailable": true
+        },
+        "turn": 0,
+        "views": {
+          "A": {
+            "fifth_packets": [
+              [
+                "01",
+                "ONE ordinary Coming-Aboard"
+              ],
+              [
+                "02",
+                "Synthetic Registrationing"
+              ],
+              [
+                "03",
+                "A–B–A Resounding"
+              ],
+              [
+                "04",
+                "Seated sources and finite .04 incidence"
+              ],
+              [
+                "05",
+                "Sailcloth, Sounding Cup and Valve–Collar"
+              ],
+              [
+                "06",
+                "Bellows FOUR and FIFTH OUT"
+              ],
+              [
+                "07",
+                "JANUSITE and Footing curvature"
+              ],
+              [
+                "08",
+                "ONE Diorama from Groundward"
+              ]
+            ],
+            "oag_packets": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "seam_plates": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "prepared_four_structural_reference": {
+              "corners": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "parameter": -1.066869147054921,
+              "uv": [
+                0.8720262316799654,
+                0.4653047957393787
+              ],
+              "finite": false
+            },
+            "diorama_continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "mounted_source": null,
+            "lower_pinning": null,
+            "upper_mounted_ray": null
+          },
+          "B": {
+            "fifth_packets": [
+              [
+                "01",
+                "ONE ordinary Coming-Aboard"
+              ],
+              [
+                "02",
+                "Synthetic Registrationing"
+              ],
+              [
+                "03",
+                "A–B–A Resounding"
+              ],
+              [
+                "04",
+                "Seated sources and finite .04 incidence"
+              ],
+              [
+                "05",
+                "Sailcloth, Sounding Cup and Valve–Collar"
+              ],
+              [
+                "06",
+                "Bellows FOUR and FIFTH OUT"
+              ],
+              [
+                "07",
+                "JANUSITE and Footing curvature"
+              ],
+              [
+                "08",
+                "ONE Diorama from Groundward"
+              ]
+            ],
+            "oag_packets": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "seam_plates": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "prepared_four_structural_reference": {
+              "corners": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ],
+              "parameter": -1.0668691470549212,
+              "uv": [
+                0.8720262316799655,
+                0.4653047957393786
+              ],
+              "finite": false
+            },
+            "diorama_continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "mounted_source": null,
+            "lower_pinning": null,
+            "upper_mounted_ray": null
+          }
+        }
+      },
+      {
+        "owner": 2,
+        "input": "touch",
+        "chart_order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "camera_return": true,
+        "state_return": true,
+        "reload_source_exact": true,
+        "detent_empty": true,
+        "intermediate": {
+          "pivotExact": false,
+          "before": {
+            "center": [
+              3,
+              1.63,
+              -3
+            ],
+            "yaw": -0.09026159689382252,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              2.572432781299808,
+              6.5,
+              1.7241069286684212
+            ]
+          },
+          "after": {
+            "center": [
+              3,
+              1.63,
+              -3
+            ],
+            "yaw": 0.3217505543966422,
+            "elevation": 0.7985647826693716,
+            "range": 6.79830125840272,
+            "zoom": 1,
+            "eye": [
+              4.5,
+              6.5,
+              1.5
+            ]
+          },
+          "entryReturnExact": true,
+          "beforePivotFour": [
+            [
+              7.556975552765377,
+              4.930252724989854,
+              0.77
+            ],
+            [
+              6.764896344844586,
+              1.0094606457819335,
+              0.77
+            ],
+            [
+              6.764896344844586,
+              1.0094606457819335,
+              -3.23
+            ],
+            [
+              7.556975552765377,
+              4.930252724989854,
+              -3.23
+            ]
+          ],
+          "reenteredFour": [
+            [
+              7.556975552765377,
+              4.930252724989854,
+              0.77
+            ],
+            [
+              6.764896344844586,
+              1.0094606457819335,
+              0.77
+            ],
+            [
+              6.764896344844586,
+              1.0094606457819335,
+              -3.23
+            ],
+            [
+              7.556975552765377,
+              4.930252724989854,
+              -3.23
+            ]
+          ],
+          "beforePivotFourComparison": {
+            "corners": [
+              [
+                7.556975552765377,
+                4.930252724989854,
+                0.77
+              ],
+              [
+                6.764896344844586,
+                1.0094606457819335,
+                0.77
+              ],
+              [
+                6.764896344844586,
+                1.0094606457819335,
+                -3.23
+              ],
+              [
+                7.556975552765377,
+                4.930252724989854,
+                -3.23
+              ]
+            ],
+            "parameter": -1.0668691470549212,
+            "uv": [
+              0.8720262316799655,
+              0.4653047957393786
+            ],
+            "finite": false
+          }
+        },
+        "authored_folder_return": true,
+        "controls": {
+          "blankInvite": true,
+          "blankRecipient": true,
+          "acquiredDefault": false,
+          "pairedDefault": false,
+          "previewAvailable": true
+        },
+        "turn": 0,
+        "views": {
+          "B": {
+            "fifth_packets": [
+              [
+                "01",
+                "ONE ordinary Coming-Aboard"
+              ],
+              [
+                "02",
+                "Synthetic Registrationing"
+              ],
+              [
+                "03",
+                "A–B–A Resounding"
+              ],
+              [
+                "04",
+                "Seated sources and finite .04 incidence"
+              ],
+              [
+                "05",
+                "Sailcloth, Sounding Cup and Valve–Collar"
+              ],
+              [
+                "06",
+                "Bellows FOUR and FIFTH OUT"
+              ],
+              [
+                "07",
+                "JANUSITE and Footing curvature"
+              ],
+              [
+                "08",
+                "ONE Diorama from Groundward"
+              ]
+            ],
+            "oag_packets": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "seam_plates": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "prepared_four_structural_reference": {
+              "corners": [
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  0.77
+                ],
+                [
+                  6.764896344844586,
+                  1.0094606457819335,
+                  -3.23
+                ],
+                [
+                  7.556975552765377,
+                  4.930252724989854,
+                  -3.23
+                ]
+              ],
+              "parameter": -1.0668691470549212,
+              "uv": [
+                0.8720262316799655,
+                0.4653047957393786
+              ],
+              "finite": false
+            },
+            "diorama_continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "mounted_source": null,
+            "lower_pinning": null,
+            "upper_mounted_ray": null
+          },
+          "A": {
+            "fifth_packets": [
+              [
+                "01",
+                "ONE ordinary Coming-Aboard"
+              ],
+              [
+                "02",
+                "Synthetic Registrationing"
+              ],
+              [
+                "03",
+                "A–B–A Resounding"
+              ],
+              [
+                "04",
+                "Seated sources and finite .04 incidence"
+              ],
+              [
+                "05",
+                "Sailcloth, Sounding Cup and Valve–Collar"
+              ],
+              [
+                "06",
+                "Bellows FOUR and FIFTH OUT"
+              ],
+              [
+                "07",
+                "JANUSITE and Footing curvature"
+              ],
+              [
+                "08",
+                "ONE Diorama from Groundward"
+              ]
+            ],
+            "oag_packets": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "seam_plates": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "prepared_four_structural_reference": {
+              "corners": [
+                [
+                  4.556975552765377,
+                  -0.3700000000000001,
+                  -0.08974727501014534
+                ],
+                [
+                  3.764896344844586,
+                  -0.3700000000000001,
+                  -4.010539354218066
+                ],
+                [
+                  3.764896344844586,
+                  3.63,
+                  -4.010539354218066
+                ],
+                [
+                  4.556975552765377,
+                  3.63,
+                  -0.08974727501014534
+                ]
+              ],
+              "parameter": -1.066869147054921,
+              "uv": [
+                0.8720262316799654,
+                0.4653047957393787
+              ],
+              "finite": false
+            },
+            "diorama_continuity": {
+              "entering_turn": 0,
+              "filed_preceding": null,
+              "filed_succession": {}
+            },
+            "mounted_source": null,
+            "lower_pinning": null,
+            "upper_mounted_ray": null
+          }
+        }
+      }
+    ],
+    "route": "/machine/at-rest",
+    "release_authorization": null
+  },
+  "checks": {
+    "compilation_with_warnings_as_errors": "passed",
+    "asset_build": "passed",
+    "focused_native": {
+      "tests": 48,
+      "failures": 0,
+      "skipped": 0
+    },
+    "aggregate_native": {
+      "tests": 758,
+      "failures": 0,
+      "skipped": 1
+    },
+    "javascript": {
+      "tests": 325,
+      "failures": 0
+    }
+  }
+}
