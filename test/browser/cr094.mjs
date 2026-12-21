@@ -46,7 +46,7 @@ async function approach(profile, [width,height,input]) {
   const snapshot = () => hook.evaluate(el => {
     const app = window.liveSocket.owner(el).getHook(el).appliance
     return {standing:app.context.standing, receiver:app.context.receiver_revision,
-      view:app.aperture.dataset.view, source:app.context.selected.source}
+      view:app.aperture.dataset.view, source:app.context.selected?.source}
   })
   const panel = page.locator("[data-docent-furnishing]")
   const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
