@@ -909,3 +909,4 @@ Signed Push and Pull, ordered inverses, H and A04 limits. Local source and JS re
 
 Seated B inverse, finite XT and YT sections, floor and axle contact, continuous interference proof. AT REST YELLOW.
 - [CR-128 Forward Corrective · XXVI · Seat, COB and both XT contacts](bill-xxii-janusite-atlas/seat-cob-xxvi.md)
+- [CR-129 · XXVI · Signed SIX aim and Projectioning Crossing](bill-xxii-janusite-atlas/load-xxvi.md)

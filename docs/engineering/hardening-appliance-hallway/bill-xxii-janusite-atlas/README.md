@@ -2,6 +2,10 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-129 · [Can SIX point back to seated TWO?](load-xxvi.md)
+
+Signed aim, Projectioning Crossing, paired .01 and finite Wall refusal.
+
 ## CR-128 Forward Corrective · [Shared Seat, COB and both XT contacts](seat-cob-xxvi.md)
 
 WEDGING IS RE-STEPPING. Signed openings and finite stock clearance.
