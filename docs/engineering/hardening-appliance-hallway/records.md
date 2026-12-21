@@ -610,3 +610,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-130 · Tail Receiving Return](earline-tail-through-xxxvi.md#receiving-return)
 - [EARLINE FROM HERE · CR-130 · Continuing at placed 96](earline-through-xxxvi.md#receiving-return)
 - [EARLINE FROM HERE · CR-129 · Finite shaft distances and two-owner Return](earline-load-xxxvi.md#native-head-return--finite-load)
+- [EARLINE FROM HERE, FROM HERE · CR-130 · Reciprocal intervals and what stands through FIVE](earline-tail-through-xxxvi.md#what-stands-through-five-on-the-return)
