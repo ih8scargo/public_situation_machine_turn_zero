@@ -731,3 +731,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-155 · EARLINE FROM HERE, Head A · [Exact newer native follow-through](earline-head-cr155-exact.md) · [Signed replay](earline-head-cr155-exact.json)
 
 - CR-156 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr156-receiving.md)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-156 reciprocal Return and Copper Tunnel addendum](earline-tail-cr156/README.md) · exact fe65816a, 64 focused tests, both settled owner/chart courses, signed B-first enclosure and PANE, continued coil and recovered Copper identity. Human-identified PIN exact source and fitted reciprocal joint remain open.
