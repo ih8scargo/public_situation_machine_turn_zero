@@ -955,3 +955,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-150 Verified Engineering Return · Braining Stemming](gobbs-groundward-standing/braining-stemming-cr150-xxxvi.md#verified-cr-150-return) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr150-braining-stemming-xxxvi/return.json)
 - Gobbs · [XXXVI Standing-Down Handoff after CR-150](gobbs-groundward-standing/standing-down-xxxvi-cr150.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-standing-down-xxxvi-cr150/return.json)
 - Gobbs · [XXXVI CR-150 Forward Successor Receiving Return](gobbs-groundward-standing/receiving-xxxvi-cr150-successor.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-coming-aboard-xxxvi-cr150/return.json)
+
+### Gobbs · CR-151 ONE CENTER THROUGHBY FOUR faces
+
+- [CR-151 Receiving Return](gobbs-groundward-standing/one-center-cr151-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr151-one-center-xxxvi.json)
+- [CR-151 interim source recovery and sixteen-slot matrix](gobbs-groundward-standing/one-center-cr151-xxxvi.md#interim-source-recovery)
+- [CR-151 Verified Engineering Return](gobbs-groundward-standing/one-center-cr151-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr151-one-center-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr151-one-center-xxxvi/return.json)
