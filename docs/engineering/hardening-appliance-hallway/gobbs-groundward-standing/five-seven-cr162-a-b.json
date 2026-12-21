@@ -1,0 +1,5757 @@
+{
+  "build": "10429fed8203683229db68378c7488942164ef42",
+  "charts": {
+    "A": {
+      "context": {
+        "build": "10429fed8203683229db68378c7488942164ef42",
+        "turn": 0,
+        "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+        "card": 0
+      },
+      "five_seven": {
+        "chart": "A",
+        "authority": "92de1c5fecdccedb211f8785d73479e91eeb56f0",
+        "authored": {
+          "turn": 0,
+          "retained": null,
+          "current_draft": null,
+          "phase_reference": "Authored order is a grapheme ledger. A survey or Road station needs its own signed binding."
+        },
+        "oag": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "source": "AtRestOagRegarding · seated Eye · East, North, UP",
+          "here": {
+            "from": [
+              2.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "toward": [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "reciprocal": {
+              "up": 0.0,
+              "from": [
+                4.2803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              "bearing": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "toward": [
+                2.7803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              "extent": 1.5,
+              "east": -1.5,
+              "north": 0.0
+            },
+            "invariant": 1.5,
+            "trials": [
+              {
+                "from": [
+                  3.0303300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.25,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.25,
+                "zero_shift": 0.25
+              },
+              {
+                "from": [
+                  2.7803300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.5,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.5,
+                "zero_shift": 0.0
+              },
+              {
+                "from": [
+                  2.5303300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.75,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.75,
+                "zero_shift": -0.25
+              }
+            ],
+            "east_north_up": {
+              "up": 0.77,
+              "range": 2.341120485757805,
+              "degrees": 146.84624035430383,
+              "radians": 2.5629503883575664
+            }
+          },
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "units": "EX-TENT",
+          "over_across": {
+            "from": [
+              4.2803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "toward": [
+              5.7803300858899105,
+              2.4,
+              -1.040000000000001
+            ],
+            "reciprocal": {
+              "up": 0.0,
+              "from": [
+                5.7803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              "bearing": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "toward": [
+                4.2803300858899105,
+                2.4,
+                -1.040000000000001
+              ],
+              "extent": 1.5,
+              "east": -1.5,
+              "north": 0.0
+            },
+            "invariant": 1.5,
+            "trials": [
+              {
+                "from": [
+                  4.5303300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.25,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.25,
+                "zero_shift": 0.25
+              },
+              {
+                "from": [
+                  4.2803300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.5,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.5,
+                "zero_shift": 0.0
+              },
+              {
+                "from": [
+                  4.0303300858899105,
+                  2.4,
+                  -1.040000000000001
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.75,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.75,
+                "zero_shift": -0.25
+              }
+            ],
+            "east_north_up": {
+              "up": 0.77,
+              "range": 3.4017400527530897,
+              "degrees": 125.18200973107483,
+              "radians": 2.184838234070837
+            }
+          },
+          "crossing_source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+          "azimuth": "atan2(East, North) · radians and degrees",
+          "displaced_control": {
+            "source": "Deliberate .25 EX-TENT East shift of the reading reference",
+            "reading": {
+              "up": 0.77,
+              "range": 2.2143125537940453,
+              "degrees": 152.2700551255501,
+              "radians": 2.657613814134117
+            },
+            "fixed": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "displaced": [
+              3.25,
+              1.63,
+              -3.0
+            ],
+            "matching_origin_residual": 0.0,
+            "wrong_fixed_origin_residual": 0.25
+          },
+          "ordinary_table_allocations": [
+            1.5,
+            1.5
+          ]
+        },
+        "diameter": {
+          "length": 3.0,
+          "source": "AtRestTableGauge.table_reference/3 · table-left → table-right",
+          "from": [
+            4.5,
+            3.02,
+            -2
+          ],
+          "toward": [
+            7.5,
+            3.02,
+            -2
+          ],
+          "center": [
+            6,
+            3.02,
+            -2
+          ],
+          "inverse_residual": 0.0,
+          "both_views": {
+            "A": {
+              "return": [
+                [
+                  7.5,
+                  3.02,
+                  -2
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -2
+                ]
+              ],
+              "endpoints": [
+                [
+                  4.5,
+                  3.02,
+                  -2
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -2
+                ]
+              ],
+              "mounted_vanishing": null,
+              "vanishing_from": {
+                "finite": null,
+                "direction": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "homogeneous": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "vanishing_toward": {
+                "finite": null,
+                "direction": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "homogeneous": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "B": {
+              "return": [
+                [
+                  10.5,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ],
+              "endpoints": [
+                [
+                  7.5,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ],
+              "mounted_vanishing": null,
+              "vanishing_from": {
+                "finite": null,
+                "direction": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "homogeneous": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "vanishing_toward": {
+                "finite": null,
+                "direction": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "homogeneous": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "current_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "oag_offsets": {
+            "across": 3.0,
+            "out_by": 0.0,
+            "up_by": 0.0
+          },
+          "reverse_offsets": {
+            "across": -3.0,
+            "out_by": -0.0,
+            "up_by": -0.0
+          }
+        },
+        "territories": {
+          "five": {
+            "source": "AtRestStorybooking.following/2 · prepared FIFTH; CollarRegistration · TWO→THREE",
+            "mounted": null,
+            "from_table": [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            "civic_two_corners": [
+              [
+                2,
+                1.4,
+                -1
+              ],
+              [
+                4,
+                1.4,
+                -1
+              ],
+              [
+                4,
+                3.4,
+                -1
+              ],
+              [
+                2,
+                3.4,
+                -1
+              ]
+            ],
+            "prospective_five": [
+              8.0,
+              4.414213562373095,
+              -0.5857864376269051
+            ],
+            "subsequent_four": [
+              3.0,
+              2.4000000000000004,
+              -1.0
+            ],
+            "through_three": [
+              6,
+              3.02,
+              -2
+            ],
+            "through_two": [
+              3,
+              1,
+              -3
+            ]
+          },
+          "seven": {
+            "source": "CollarRegistration · THREE compared to native projected FOUR",
+            "carried_comparison": null,
+            "four_toward_three": {
+              "up": 0.6199999999999997,
+              "from": [
+                3.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              "bearing": [
+                0.9309589906908562,
+                0.1923981914094435,
+                -0.31031966356361873
+              ],
+              "toward": [
+                6,
+                3.02,
+                -2
+              ],
+              "extent": 3.222483514310042,
+              "east": 3.0,
+              "north": 1.0
+            },
+            "loaded_pushing_joint": null,
+            "three_toward_four": {
+              "up": -0.6199999999999997,
+              "from": [
+                6,
+                3.02,
+                -2
+              ],
+              "bearing": [
+                -0.9309589906908562,
+                -0.1923981914094435,
+                0.31031966356361873
+              ],
+              "toward": [
+                3.0,
+                2.4000000000000004,
+                -1.0
+              ],
+              "extent": 3.222483514310042,
+              "east": -3.0,
+              "north": -1.0
+            }
+          }
+        }
+      }
+    },
+    "B": {
+      "context": {
+        "build": "10429fed8203683229db68378c7488942164ef42",
+        "turn": 0,
+        "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+        "card": 0
+      },
+      "five_seven": {
+        "chart": "B",
+        "authority": "92de1c5fecdccedb211f8785d73479e91eeb56f0",
+        "authored": {
+          "turn": 0,
+          "retained": null,
+          "current_draft": null,
+          "phase_reference": "Authored order is a grapheme ledger. A survey or Road station needs its own signed binding."
+        },
+        "oag": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "source": "AtRestOagRegarding · seated Eye · East, North, UP",
+          "here": {
+            "from": [
+              5.7803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "toward": [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "reciprocal": {
+              "up": 0.0,
+              "from": [
+                7.2803300858899105,
+                3.9799999999999986,
+                -2.0
+              ],
+              "bearing": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "toward": [
+                5.7803300858899105,
+                3.9799999999999986,
+                -2.0
+              ],
+              "extent": 1.5,
+              "east": -1.5,
+              "north": 0.0
+            },
+            "invariant": 1.5,
+            "trials": [
+              {
+                "from": [
+                  6.0303300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.25,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.25,
+                "zero_shift": 0.25
+              },
+              {
+                "from": [
+                  5.7803300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.5,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.5,
+                "zero_shift": 0.0
+              },
+              {
+                "from": [
+                  5.5303300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.75,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.75,
+                "zero_shift": -0.25
+              }
+            ],
+            "east_north_up": {
+              "up": 0.77,
+              "range": 2.341120485757805,
+              "degrees": 146.84624035430383,
+              "radians": 2.5629503883575664
+            }
+          },
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "units": "EX-TENT",
+          "over_across": {
+            "from": [
+              7.2803300858899105,
+              3.9799999999999986,
+              -2.0
+            ],
+            "toward": [
+              8.780330085889911,
+              3.9799999999999986,
+              -2.0
+            ],
+            "reciprocal": {
+              "up": 0.0,
+              "from": [
+                8.780330085889911,
+                3.9799999999999986,
+                -2.0
+              ],
+              "bearing": [
+                -1.0,
+                0.0,
+                0.0
+              ],
+              "toward": [
+                7.2803300858899105,
+                3.9799999999999986,
+                -2.0
+              ],
+              "extent": 1.5000000000000009,
+              "east": -1.5000000000000009,
+              "north": 0.0
+            },
+            "invariant": 1.5000000000000009,
+            "trials": [
+              {
+                "from": [
+                  7.5303300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.2500000000000009,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.2500000000000009,
+                "zero_shift": 0.25
+              },
+              {
+                "from": [
+                  7.2803300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.5000000000000009,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.5000000000000009,
+                "zero_shift": 0.0
+              },
+              {
+                "from": [
+                  7.0303300858899105,
+                  3.9799999999999986,
+                  -2.0
+                ],
+                "reading": {
+                  "up": 0.0,
+                  "range": 1.7500000000000009,
+                  "degrees": 90.0,
+                  "radians": 1.5707963267948966
+                },
+                "inverse_residual": 0.0,
+                "apparent": 1.7500000000000009,
+                "zero_shift": -0.25
+              }
+            ],
+            "east_north_up": {
+              "up": 0.77,
+              "range": 3.4017400527530905,
+              "degrees": 125.18200973107483,
+              "radians": 2.184838234070837
+            }
+          },
+          "crossing_source": "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+          "azimuth": "atan2(East, North) · radians and degrees",
+          "displaced_control": {
+            "source": "Deliberate .25 EX-TENT East shift of the reading reference",
+            "reading": {
+              "up": 0.77,
+              "range": 2.2143125537940453,
+              "degrees": 152.2700551255501,
+              "radians": 2.657613814134117
+            },
+            "fixed": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "displaced": [
+              6.25,
+              2.0199999999999996,
+              -1.23
+            ],
+            "matching_origin_residual": 0.0,
+            "wrong_fixed_origin_residual": 0.25
+          },
+          "ordinary_table_allocations": [
+            1.5,
+            1.5
+          ]
+        },
+        "diameter": {
+          "length": 3.0,
+          "source": "AtRestTableGauge.table_reference/3 · table-left → table-right",
+          "from": [
+            7.5,
+            3.0199999999999996,
+            -2.62
+          ],
+          "toward": [
+            10.5,
+            3.0199999999999996,
+            -2.62
+          ],
+          "center": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ],
+          "inverse_residual": 0.0,
+          "both_views": {
+            "A": {
+              "return": [
+                [
+                  7.5,
+                  3.02,
+                  -2
+                ],
+                [
+                  4.5,
+                  3.02,
+                  -2
+                ]
+              ],
+              "endpoints": [
+                [
+                  4.5,
+                  3.02,
+                  -2
+                ],
+                [
+                  7.5,
+                  3.02,
+                  -2
+                ]
+              ],
+              "mounted_vanishing": null,
+              "vanishing_from": {
+                "finite": null,
+                "direction": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "homogeneous": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "vanishing_toward": {
+                "finite": null,
+                "direction": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "homogeneous": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "B": {
+              "return": [
+                [
+                  10.5,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                [
+                  7.5,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ],
+              "endpoints": [
+                [
+                  7.5,
+                  3.0199999999999996,
+                  -2.62
+                ],
+                [
+                  10.5,
+                  3.0199999999999996,
+                  -2.62
+                ]
+              ],
+              "mounted_vanishing": null,
+              "vanishing_from": {
+                "finite": null,
+                "direction": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "homogeneous": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "vanishing_toward": {
+                "finite": null,
+                "direction": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "homogeneous": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "current_direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "oag_offsets": {
+            "across": 3.0,
+            "out_by": 0.0,
+            "up_by": 0.0
+          },
+          "reverse_offsets": {
+            "across": -3.0,
+            "out_by": -0.0,
+            "up_by": -0.0
+          }
+        },
+        "territories": {
+          "five": {
+            "source": "AtRestStorybooking.following/2 · prepared FIFTH; CollarRegistration · TWO→THREE",
+            "mounted": null,
+            "from_table": [
+              6.750766050324938,
+              5.002295146952696,
+              -0.625
+            ],
+            "civic_two_corners": [
+              [
+                5.0,
+                4.02,
+                -1.0
+              ],
+              [
+                7.0,
+                4.02,
+                -1.0
+              ],
+              [
+                7.0,
+                4.02,
+                -3.0
+              ],
+              [
+                5.0,
+                4.02,
+                -3.0
+              ]
+            ],
+            "prospective_five": [
+              11.0,
+              4.4342135623730945,
+              -4.0142135623730955
+            ],
+            "subsequent_four": [
+              6.0,
+              4.02,
+              -2.0
+            ],
+            "through_three": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "through_two": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ]
+          },
+          "seven": {
+            "source": "CollarRegistration · THREE compared to native projected FOUR",
+            "carried_comparison": null,
+            "four_toward_three": {
+              "up": 0.6200000000000001,
+              "from": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "bearing": [
+                0.9309589906908562,
+                -0.31031966356361873,
+                -0.19239819140944364
+              ],
+              "toward": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              "extent": 3.222483514310042,
+              "east": 3.0,
+              "north": 1.0
+            },
+            "loaded_pushing_joint": null,
+            "three_toward_four": {
+              "up": -0.6200000000000001,
+              "from": [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ],
+              "bearing": [
+                -0.9309589906908562,
+                0.31031966356361873,
+                0.19239819140944364
+              ],
+              "toward": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "extent": 3.222483514310042,
+              "east": -3.0,
+              "north": -1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixture": "Unoccupied synthetic source comparison. No acquired File or mounting.",
+  "new_31_phase_history": [
+    {
+      "phase": "before authored save",
+      "turn": 0,
+      "authored_address_order": [],
+      "purchasing_angle": "unfiled"
+    },
+    {
+      "phase": "after authored save",
+      "turn": 0,
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "purchasing_angle": "unfiled"
+    },
+    {
+      "phase": "before election",
+      "turn": 0,
+      "locked": false,
+      "head": {
+        "direction": [
+          0.47089314768550505,
+          0.43671457971834265,
+          0.7665115911219273
+        ],
+        "point": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": null,
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": false,
+      "budget": {
+        "phase": "prepared",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "prospective reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": null
+    },
+    {
+      "phase": "approach and RE-SEATING",
+      "turn": 0,
+      "locked": false,
+      "head": {
+        "direction": [
+          0.47089314768550505,
+          0.43671457971834265,
+          0.7665115911219273
+        ],
+        "point": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": null,
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": false,
+      "budget": {
+        "phase": "prepared",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "prospective reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": {
+        "origin": [
+          2.9726239686179596,
+          1.63,
+          -3.0021545403958507
+        ],
+        "direction": [
+          0.7770005153529663,
+          0,
+          0.6294999596038309
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": -3.2505873007304653,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "phase": "immediately before guarded RE-STEP",
+      "turn": 0,
+      "locked": true,
+      "head": {
+        "direction": [
+          0.47089314768550505,
+          0.43671457971834265,
+          0.7665115911219273
+        ],
+        "point": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "lockedSquare": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "lockedAddress": [
+        0,
+        0
+      ],
+      "acquiredSquare": null,
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": false,
+      "budget": {
+        "phase": "held",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "prospective reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": {
+        "origin": [
+          2.9726239686179596,
+          1.63,
+          -3.0021545403958507
+        ],
+        "direction": [
+          0.7770005153529663,
+          0,
+          0.6294999596038309
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": -3.2505873007304653,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "phase": "immediately after guarded RE-STEP",
+      "turn": 1,
+      "locked": false,
+      "head": null,
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": true,
+      "budget": {
+        "phase": "filed",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "retained computational reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": null
+    },
+    {
+      "phase": "reciprocal Regarding",
+      "turn": 1,
+      "locked": false,
+      "head": null,
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": true,
+      "budget": {
+        "phase": "filed",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "retained computational reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": null
+    },
+    {
+      "phase": "Return",
+      "turn": 1,
+      "locked": false,
+      "head": null,
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": true,
+      "budget": {
+        "phase": "filed",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "retained computational reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": null
+    },
+    {
+      "phase": "reload",
+      "turn": 1,
+      "locked": false,
+      "head": null,
+      "lockedSquare": null,
+      "lockedAddress": null,
+      "acquiredSquare": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "authored_address_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "same_authored_term_as_save": true,
+      "filed_budget_present": true,
+      "budget": {
+        "phase": "filed",
+        "stringing": {
+          "released": null,
+          "returned": null,
+          "appointment": {
+            "appointment": "rooming:pretend/01/pocketing/02",
+            "extent": 1.5,
+            "occasion": "newly appointed Pocketing",
+            "scope": "Human apparatus · taking on, reserving and holding extent"
+          },
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "issued": null,
+          "gathered": null,
+          "opening_supply": null,
+          "paid_out": null,
+          "remaining_supply": null,
+          "secured": null
+        },
+        "chaining": {
+          "used": null,
+          "source": "Globular reservations FOR Projectioning",
+          "returned": null,
+          "reservation": {
+            "disposition": "retained computational reservation",
+            "road": {
+              "developed": 3.592112571238583,
+              "identity": "ribbon-source-25",
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            }
+          },
+          "secured": null,
+          "available_allocation": null,
+          "remaining_allowance": null
+        }
+      },
+      "head_eye": null
+    }
+  ],
+  "archived_occurrences_read_without_new_advance": [
+    "original_31",
+    "retained_17"
+  ],
+  "address_occurrences": {
+    "original_31": {
+      "turn": 1,
+      "preceding": 0,
+      "where": [
+        0.0,
+        0.0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "adjacencies": 30,
+      "same_file_term_and_shape": true,
+      "receipts_by_chart": {
+        "A": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          "tail": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              -0.20274205695560443,
+              0.0,
+              -0.9792321779544473
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "writing": [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          "locked_bearing": 50.98675990920441,
+          "signed_angle": 129.43144043187002,
+          "return_angle": -129.43144043187002,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "reciprocal": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        },
+        "B": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550494,
+              0.7665115911219278,
+              -0.4367145797183427
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "tail": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "direction": [
+              0.6385514145359776,
+              0.3357317510046105,
+              0.6924855827824001
+            ],
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "writing": [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          "locked_bearing": 50.98675990920441,
+          "signed_angle": 129.43144043186996,
+          "return_angle": -129.43144043186996,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "reciprocal": [
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        }
+      },
+      "ordered_square": {
+        "faceA": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "faceB": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "inverseToA": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ]
+      },
+      "left_writing": {
+        "A": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "B": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "inverseToA": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+      },
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "issued": null,
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      },
+      "carried_territory": {
+        "A": {
+          "inverse": 5.438959822042073e-16,
+          "turn": 1,
+          "four": [
+            [
+              1.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              4.4,
+              -1.0
+            ],
+            [
+              1.0,
+              4.4,
+              -1.0
+            ]
+          ],
+          "three": [
+            6,
+            3.02,
+            -2
+          ],
+          "seventh": [
+            [
+              7.5849172975083565,
+              0.6039117953136977,
+              0.6545259044134071
+            ],
+            [
+              6.773949069685939,
+              0.6039117953136977,
+              -3.2624028074043823
+            ],
+            [
+              3.4118053347626596,
+              2.656088204686302,
+              -2.5662982961916656
+            ],
+            [
+              4.222773562585077,
+              2.656088204686302,
+              1.3506304156261233
+            ]
+          ],
+          "two": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "B": {
+          "inverse": 5.438959822042073e-16,
+          "turn": 1,
+          "four": [
+            [
+              4.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              -4.0
+            ],
+            [
+              4.0,
+              4.02,
+              -4.0
+            ]
+          ],
+          "three": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ],
+          "seventh": [
+            [
+              10.584917297508357,
+              5.674525904413406,
+              -0.20391179531369774
+            ],
+            [
+              9.773949069685939,
+              1.7575971925956173,
+              -0.20391179531369774
+            ],
+            [
+              6.41180533476266,
+              2.453701703808334,
+              -2.2560882046863022
+            ],
+            [
+              7.222773562585077,
+              6.370630415626123,
+              -2.2560882046863022
+            ]
+          ],
+          "two": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      },
+      "address_rows": [
+        {
+          "address": 1,
+          "predecessor": null,
+          "successor": 2,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored Head",
+          "glyph": "A",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "B": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+          "signed_head_frame": {
+            "A": {
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                [
+                  -0.4693081143855965,
+                  0.8597332918765335,
+                  -0.2015156584758992
+                ],
+                [
+                  -0.7470003595947414,
+                  -0.2648377667565016,
+                  0.6097962119140756
+                ]
+              ],
+              "origin": [
+                4.648628436558801,
+                0.6279710494103822,
+                -3.251941580864328
+              ]
+            },
+            "B": {
+              "origin": [
+                7.648628436558801,
+                1.7680584191356714,
+                -0.22797104941038215
+              ],
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.7665115911219273,
+                  -0.43671457971834265
+                ],
+                [
+                  -0.4693081143855965,
+                  -0.2015156584758992,
+                  -0.8597332918765335
+                ],
+                [
+                  -0.7470003595947414,
+                  0.6097962119140756,
+                  0.2648377667565016
+                ]
+              ]
+            }
+          },
+          "position_oag": {
+            "A": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            },
+            "B": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            }
+          },
+          "transverse_letter_orientation": null,
+          "missing": "The actual same-letter received material orientation is unregistered."
+        },
+        {
+          "address": 2,
+          "predecessor": 1,
+          "successor": 3,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 3,
+          "predecessor": 2,
+          "successor": 4,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "r",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 4,
+          "predecessor": 3,
+          "successor": 5,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 5,
+          "predecessor": 4,
+          "successor": 6,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "p",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 6,
+          "predecessor": 5,
+          "successor": 7,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 7,
+          "predecessor": 6,
+          "successor": 8,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "a",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 8,
+          "predecessor": 7,
+          "successor": 9,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "t",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 9,
+          "predecessor": 8,
+          "successor": 10,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 10,
+          "predecessor": 9,
+          "successor": 11,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "d",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 11,
+          "predecessor": 10,
+          "successor": 12,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 12,
+          "predecessor": 11,
+          "successor": 13,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "A",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 13,
+          "predecessor": 12,
+          "successor": 14,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 14,
+          "predecessor": 13,
+          "successor": 15,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "·",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 15,
+          "predecessor": 14,
+          "successor": 16,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 16,
+          "predecessor": 15,
+          "successor": 17,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "s",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 17,
+          "predecessor": 16,
+          "successor": 18,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "a",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 18,
+          "predecessor": 17,
+          "successor": 19,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "m",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 19,
+          "predecessor": 18,
+          "successor": 20,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 20,
+          "predecessor": 19,
+          "successor": 21,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 21,
+          "predecessor": 20,
+          "successor": 22,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "s",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 22,
+          "predecessor": 21,
+          "successor": 23,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 23,
+          "predecessor": 22,
+          "successor": 24,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "g",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 24,
+          "predecessor": 23,
+          "successor": 25,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "n",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 25,
+          "predecessor": 24,
+          "successor": 26,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 26,
+          "predecessor": 25,
+          "successor": 27,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "d",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 27,
+          "predecessor": 26,
+          "successor": 28,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 28,
+          "predecessor": 27,
+          "successor": 29,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "F",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 29,
+          "predecessor": 28,
+          "successor": 30,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 30,
+          "predecessor": 29,
+          "successor": 31,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "l",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 31,
+          "predecessor": 30,
+          "successor": null,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored terminus",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        }
+      ]
+    },
+    "replay_31": {
+      "turn": 1,
+      "preceding": 0,
+      "where": [
+        0.0,
+        0.0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "adjacencies": 30,
+      "same_file_term_and_shape": true,
+      "receipts_by_chart": {
+        "A": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          "tail": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              -0.20274205695560443,
+              0.0,
+              -0.9792321779544473
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "writing": [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          "locked_bearing": 50.98675990920441,
+          "signed_angle": 129.43144043187002,
+          "return_angle": -129.43144043187002,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "reciprocal": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        },
+        "B": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550494,
+              0.7665115911219278,
+              -0.4367145797183427
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "tail": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "direction": [
+              0.6385514145359776,
+              0.3357317510046105,
+              0.6924855827824001
+            ],
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                8.903845430046717,
+                6.022578160019765,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                0.77
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019756,
+                -3.23
+              ],
+              [
+                8.903845430046717,
+                6.022578160019765,
+                -3.23
+              ]
+            ]
+          },
+          "writing": [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          "locked_bearing": 50.98675990920441,
+          "signed_angle": 129.43144043186996,
+          "return_angle": -129.43144043186996,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+              "reciprocal": [
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        }
+      },
+      "ordered_square": {
+        "faceA": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "faceB": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "inverseToA": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ]
+      },
+      "left_writing": {
+        "A": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "B": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "inverseToA": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+      },
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "issued": null,
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+        },
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      },
+      "carried_territory": {
+        "A": {
+          "inverse": 5.438959822042073e-16,
+          "turn": 1,
+          "four": [
+            [
+              1.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              4.4,
+              -1.0
+            ],
+            [
+              1.0,
+              4.4,
+              -1.0
+            ]
+          ],
+          "three": [
+            6,
+            3.02,
+            -2
+          ],
+          "seventh": [
+            [
+              7.5849172975083565,
+              0.6039117953136977,
+              0.6545259044134071
+            ],
+            [
+              6.773949069685939,
+              0.6039117953136977,
+              -3.2624028074043823
+            ],
+            [
+              3.4118053347626596,
+              2.656088204686302,
+              -2.5662982961916656
+            ],
+            [
+              4.222773562585077,
+              2.656088204686302,
+              1.3506304156261233
+            ]
+          ],
+          "two": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "B": {
+          "inverse": 5.438959822042073e-16,
+          "turn": 1,
+          "four": [
+            [
+              4.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              -4.0
+            ],
+            [
+              4.0,
+              4.02,
+              -4.0
+            ]
+          ],
+          "three": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ],
+          "seventh": [
+            [
+              10.584917297508357,
+              5.674525904413406,
+              -0.20391179531369774
+            ],
+            [
+              9.773949069685939,
+              1.7575971925956173,
+              -0.20391179531369774
+            ],
+            [
+              6.41180533476266,
+              2.453701703808334,
+              -2.2560882046863022
+            ],
+            [
+              7.222773562585077,
+              6.370630415626123,
+              -2.2560882046863022
+            ]
+          ],
+          "two": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      },
+      "address_rows": [
+        {
+          "address": 1,
+          "predecessor": null,
+          "successor": 2,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored Head",
+          "glyph": "A",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "B": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+          "signed_head_frame": {
+            "A": {
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                [
+                  -0.4693081143855965,
+                  0.8597332918765335,
+                  -0.2015156584758992
+                ],
+                [
+                  -0.7470003595947414,
+                  -0.2648377667565016,
+                  0.6097962119140756
+                ]
+              ],
+              "origin": [
+                4.648628436558801,
+                0.6279710494103822,
+                -3.251941580864328
+              ]
+            },
+            "B": {
+              "origin": [
+                7.648628436558801,
+                1.7680584191356714,
+                -0.22797104941038215
+              ],
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.7665115911219273,
+                  -0.43671457971834265
+                ],
+                [
+                  -0.4693081143855965,
+                  -0.2015156584758992,
+                  -0.8597332918765335
+                ],
+                [
+                  -0.7470003595947414,
+                  0.6097962119140756,
+                  0.2648377667565016
+                ]
+              ]
+            }
+          },
+          "position_oag": {
+            "A": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            },
+            "B": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            }
+          },
+          "transverse_letter_orientation": null,
+          "missing": "The actual same-letter received material orientation is unregistered."
+        },
+        {
+          "address": 2,
+          "predecessor": 1,
+          "successor": 3,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 3,
+          "predecessor": 2,
+          "successor": 4,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "r",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 4,
+          "predecessor": 3,
+          "successor": 5,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 5,
+          "predecessor": 4,
+          "successor": 6,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "p",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 6,
+          "predecessor": 5,
+          "successor": 7,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 7,
+          "predecessor": 6,
+          "successor": 8,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "a",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 8,
+          "predecessor": 7,
+          "successor": 9,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "t",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 9,
+          "predecessor": 8,
+          "successor": 10,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 10,
+          "predecessor": 9,
+          "successor": 11,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "d",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 11,
+          "predecessor": 10,
+          "successor": 12,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 12,
+          "predecessor": 11,
+          "successor": 13,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "A",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 13,
+          "predecessor": 12,
+          "successor": 14,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 14,
+          "predecessor": 13,
+          "successor": 15,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "·",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 15,
+          "predecessor": 14,
+          "successor": 16,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 16,
+          "predecessor": 15,
+          "successor": 17,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "s",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 17,
+          "predecessor": 16,
+          "successor": 18,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "a",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 18,
+          "predecessor": 17,
+          "successor": 19,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "m",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 19,
+          "predecessor": 18,
+          "successor": 20,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 20,
+          "predecessor": 19,
+          "successor": 21,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 21,
+          "predecessor": 20,
+          "successor": 22,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "s",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 22,
+          "predecessor": 21,
+          "successor": 23,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 23,
+          "predecessor": 22,
+          "successor": 24,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "g",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 24,
+          "predecessor": 23,
+          "successor": 25,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "n",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 25,
+          "predecessor": 24,
+          "successor": 26,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 26,
+          "predecessor": 25,
+          "successor": 27,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "d",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 27,
+          "predecessor": 26,
+          "successor": 28,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 28,
+          "predecessor": 27,
+          "successor": 29,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "F",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 29,
+          "predecessor": 28,
+          "successor": 30,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 30,
+          "predecessor": 29,
+          "successor": 31,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "l",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 31,
+          "predecessor": 30,
+          "successor": null,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored terminus",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        }
+      ]
+    },
+    "retained_17": {
+      "turn": 1,
+      "preceding": 0,
+      "where": [
+        0.0,
+        0.0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "adjacencies": 16,
+      "same_file_term_and_shape": true,
+      "receipts_by_chart": {
+        "A": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ]
+          },
+          "tail": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              -0.20319492226169522,
+              0.0,
+              -0.9791383066590049
+            ],
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "corners": [
+              [
+                5.904751160658899,
+                -0.3700000000000001,
+                1.0023904174288805
+              ],
+              [
+                5.091971471612117,
+                -0.3700000000000001,
+                -2.914162809207139
+              ],
+              [
+                5.091971471612117,
+                3.63,
+                -2.914162809207139
+              ],
+              [
+                5.904751160658899,
+                3.63,
+                1.0023904174288805
+              ]
+            ]
+          },
+          "writing": [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          "locked_bearing": 51.013258746343,
+          "signed_angle": 129.45793926900856,
+          "return_angle": -129.45793926900856,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "9c96d652d38a2a7c40a00bde6352f17c49f1bbd012dc7f7c9ceb3cecdfcabd60",
+              "reciprocal": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  4.519750077955546,
+                  2.4731790671944003,
+                  -1.552563716375612
+                ],
+                [
+                  3.9788823931769075,
+                  2.6392377215706224,
+                  -1.9953320975813427
+                ],
+                [
+                  3.459013423462734,
+                  2.614208282968721,
+                  -2.490463056130661
+                ],
+                [
+                  3.0,
+                  2.4,
+                  -3.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        },
+        "B": {
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "direction": [
+              0.47089314768550494,
+              0.7665115911219278,
+              -0.4367145797183427
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "tail": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "direction": [
+              0.6385514145359776,
+              0.3357317510046105,
+              0.6924855827824001
+            ],
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "receiving": {
+            "pivot": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              -0.20319492226169533,
+              -0.9791383066590047,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "corners": [
+              [
+                8.904751160658899,
+                6.0223904174288805,
+                0.77
+              ],
+              [
+                8.091971471612117,
+                2.1058371907928604,
+                0.77
+              ],
+              [
+                8.091971471612117,
+                2.1058371907928604,
+                -3.23
+              ],
+              [
+                8.904751160658899,
+                6.0223904174288805,
+                -3.23
+              ]
+            ]
+          },
+          "writing": [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          "locked_bearing": 51.013258746343,
+          "signed_angle": 129.45793926900856,
+          "return_angle": -129.45793926900856,
+          "road": {
+            "geometry": {
+              "forward": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "9c96d652d38a2a7c40a00bde6352f17c49f1bbd012dc7f7c9ceb3cecdfcabd60",
+              "reciprocal": [
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  7.519750077955546,
+                  3.4674362836243873,
+                  -2.0731790671944004
+                ],
+                [
+                  6.9788823931769075,
+                  3.024667902418657,
+                  -2.2392377215706225
+                ],
+                [
+                  6.459013423462734,
+                  2.5295369438693385,
+                  -2.214208282968721
+                ],
+                [
+                  6.0,
+                  2.0199999999999996,
+                  -2.0
+                ]
+              ],
+              "developed": 3.592112571238583
+            },
+            "shape": {
+              "developed": 3.592112571238583,
+              "end_chord": 3.318600685547896,
+              "excess": 0.2735118856906871
+            },
+            "material_debit": null
+          },
+          "reciprocal_debit": 0
+        }
+      },
+      "ordered_square": {
+        "faceA": [
+          [
+            5.904751160658899,
+            -0.3700000000000001,
+            1.0023904174288805
+          ],
+          [
+            5.091971471612117,
+            -0.3700000000000001,
+            -2.914162809207139
+          ],
+          [
+            5.091971471612117,
+            3.63,
+            -2.914162809207139
+          ],
+          [
+            5.904751160658899,
+            3.63,
+            1.0023904174288805
+          ]
+        ],
+        "faceB": [
+          [
+            8.904751160658899,
+            6.0223904174288805,
+            0.77
+          ],
+          [
+            8.091971471612117,
+            2.1058371907928604,
+            0.77
+          ],
+          [
+            8.091971471612117,
+            2.1058371907928604,
+            -3.23
+          ],
+          [
+            8.904751160658899,
+            6.0223904174288805,
+            -3.23
+          ]
+        ],
+        "inverseToA": [
+          [
+            5.904751160658899,
+            -0.3700000000000001,
+            1.002390417428881
+          ],
+          [
+            5.091971471612117,
+            -0.3700000000000001,
+            -2.914162809207139
+          ],
+          [
+            5.091971471612117,
+            3.63,
+            -2.914162809207139
+          ],
+          [
+            5.904751160658899,
+            3.63,
+            1.002390417428881
+          ]
+        ]
+      },
+      "left_writing": {
+        "A": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "B": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "inverseToA": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+      },
+      "stringing": {
+        "released": null,
+        "returned": null,
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "issued": null,
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "9c96d652d38a2a7c40a00bde6352f17c49f1bbd012dc7f7c9ceb3cecdfcabd60"
+        },
+        "gathered": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "remaining_supply": null,
+        "secured": null
+      },
+      "chaining": {
+        "used": null,
+        "source": "Globular reservations FOR Projectioning",
+        "returned": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "registration": "9c96d652d38a2a7c40a00bde6352f17c49f1bbd012dc7f7c9ceb3cecdfcabd60"
+          }
+        },
+        "secured": null,
+        "available_allocation": null,
+        "remaining_allowance": null
+      },
+      "carried_territory": {
+        "A": {
+          "inverse": 4.965068306494546e-16,
+          "turn": 1,
+          "four": [
+            [
+              1.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              0.3999999999999999,
+              -1.0
+            ],
+            [
+              5.0,
+              4.4,
+              -1.0
+            ],
+            [
+              1.0,
+              4.4,
+              -1.0
+            ]
+          ],
+          "three": [
+            6,
+            3.02,
+            -2
+          ],
+          "seventh": [
+            [
+              7.585661876968153,
+              0.6039117953136977,
+              0.6535607168580309
+            ],
+            [
+              6.772882187921372,
+              0.6039117953136977,
+              -3.262992509777989
+            ],
+            [
+              3.411060755302863,
+              2.656088204686302,
+              -2.5653331086362896
+            ],
+            [
+              4.223840444349644,
+              2.656088204686302,
+              1.35122011799973
+            ]
+          ],
+          "two": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "B": {
+          "inverse": 1.7763568394002505e-15,
+          "turn": 1,
+          "four": [
+            [
+              4.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              0.0
+            ],
+            [
+              8.0,
+              4.02,
+              -4.0
+            ],
+            [
+              4.0,
+              4.02,
+              -4.0
+            ]
+          ],
+          "three": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+          ],
+          "seventh": [
+            [
+              10.585661876968153,
+              5.673560716858031,
+              -0.20391179531369774
+            ],
+            [
+              9.772882187921372,
+              1.7570074902220107,
+              -0.20391179531369774
+            ],
+            [
+              6.411060755302863,
+              2.45466689136371,
+              -2.2560882046863022
+            ],
+            [
+              7.223840444349644,
+              6.37122011799973,
+              -2.2560882046863022
+            ]
+          ],
+          "two": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        }
+      },
+      "address_rows": [
+        {
+          "address": 1,
+          "predecessor": null,
+          "successor": 2,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored Head",
+          "glyph": "B",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "B": [
+              7.27512825676143,
+              2.0729565250927093,
+              -0.09555216603213146
+            ]
+          },
+          "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+          "signed_head_frame": {
+            "A": {
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.43671457971834265,
+                  0.7665115911219273
+                ],
+                [
+                  -0.4693081143855965,
+                  0.8597332918765335,
+                  -0.2015156584758992
+                ],
+                [
+                  -0.7470003595947414,
+                  -0.2648377667565016,
+                  0.6097962119140756
+                ]
+              ],
+              "origin": [
+                4.648628436558801,
+                0.6279710494103822,
+                -3.251941580864328
+              ]
+            },
+            "B": {
+              "origin": [
+                7.648628436558801,
+                1.7680584191356714,
+                -0.22797104941038215
+              ],
+              "basis": [
+                [
+                  0.47089314768550505,
+                  0.7665115911219273,
+                  -0.43671457971834265
+                ],
+                [
+                  -0.4693081143855965,
+                  -0.2015156584758992,
+                  -0.8597332918765335
+                ],
+                [
+                  -0.7470003595947414,
+                  0.6097962119140756,
+                  0.2648377667565016
+                ]
+              ]
+            }
+          },
+          "position_oag": {
+            "A": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            },
+            "B": {
+              "range": 1.2762274345669502,
+              "degrees": 92.37814725564334,
+              "up": -1.1344478339678685,
+              "inverse_residual": 0.0
+            }
+          },
+          "transverse_letter_orientation": null,
+          "missing": "The actual same-letter received material orientation is unregistered."
+        },
+        {
+          "address": 2,
+          "predecessor": 1,
+          "successor": 3,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 3,
+          "predecessor": 2,
+          "successor": 4,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "d",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 4,
+          "predecessor": 3,
+          "successor": 5,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 5,
+          "predecessor": 4,
+          "successor": 6,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "s",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 6,
+          "predecessor": 5,
+          "successor": 7,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "t",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 7,
+          "predecessor": 6,
+          "successor": 8,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 8,
+          "predecessor": 7,
+          "successor": 9,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "n",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 9,
+          "predecessor": 8,
+          "successor": 10,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "c",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 10,
+          "predecessor": 9,
+          "successor": 11,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "t",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 11,
+          "predecessor": 10,
+          "successor": 12,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 12,
+          "predecessor": 11,
+          "successor": 13,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "F",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 13,
+          "predecessor": 12,
+          "successor": 14,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "i",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 14,
+          "predecessor": 13,
+          "successor": 15,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "l",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 15,
+          "predecessor": 14,
+          "successor": 16,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": "e",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 16,
+          "predecessor": 15,
+          "successor": 17,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored interior",
+          "glyph": " ",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        },
+        {
+          "address": 17,
+          "predecessor": 16,
+          "successor": null,
+          "source": "same-occurrence AuthoredMarkAddresses ledger",
+          "authoring_phase": "retained TURN 1",
+          "originating_native_face": "A",
+          "role": "authored terminus",
+          "glyph": "B",
+          "same_identity_in_signed_read": true,
+          "position": {
+            "A": null,
+            "B": null
+          },
+          "position_source": null,
+          "signed_head_frame": null,
+          "position_oag": null,
+          "transverse_letter_orientation": null,
+          "missing": "Individual spatial station and oriented material witness remain unregistered."
+        }
+      ]
+    }
+  },
+  "hailing": {
+    "route": "/machine/at-rest",
+    "controls": {
+      "unelected": true,
+      "foreignReference": true,
+      "reversedElection": true,
+      "alteredInvitation": true,
+      "chartInverse": true,
+      "exactReturn": true,
+      "reload": true,
+      "changedPhaseRefused": true,
+      "unarmedCrossRefused": true,
+      "reverseSweepRefused": true,
+      "repeatedReceiptRefused": true,
+      "returnedHailingHasSameOccurrence": true,
+      "distinctSquareLabels": true,
+      "distinctProspectAndFinitePassage": true
+    },
+    "pairedSeams": {
+      "offices": [
+        "Near Monitor S-E-A-M",
+        "OVER ACROSS Table S-E-A-M through FIVE"
+      ],
+      "independentFiles": true,
+      "commonForwardLight": false,
+      "reconciliation": null,
+      "debit": null
+    },
+    "holds": {
+      "turn": 0,
+      "receipt": null,
+      "tail": null,
+      "occupied": 0,
+      "tone": null,
+      "mounted": null
+    }
+  },
+  "ordinary_witness": {
+    "B_first_touch_then_A_pointer": true,
+    "four_roles_and_all_eight_surveyed": true,
+    "exact_settled_return_reload": true,
+    "keyboard_names_and_status": true,
+    "standalone_speech": "unexecuted",
+    "intermediate_b_yaw": "reset on re-entry",
+    "retained_17_reload_without_advance": true,
+    "other_owner_unchanged": true
+  },
+  "independent_detached_table_facing_reference": {
+    "source": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/97fa3965afbb797dea56947b3efaf25d7fe6e9a6/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/five-seven-addresses-cr162-xxv.md",
+    "projection_degrees": 44,
+    "opposed_vanishing_coordinates": {
+      "A": [
+        -0.90121338,
+        -1.087940749
+      ],
+      "B": [
+        0.90121338,
+        -1.087940749
+      ]
+    },
+    "actual_mounted_eye": null
+  }
+}
