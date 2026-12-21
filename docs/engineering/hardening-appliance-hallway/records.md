@@ -1091,3 +1091,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-140 Pulling TOWARD HERE through ZERO
 
 [Signed Return](bill-xxii-janusite-atlas/pulling-toward-here-cr140-xxv.md) · Neutral and elected finite bounds, FIVE Pointing, signed Bar and actual Return.
+
+## Bill Green XXVI · CR-141 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr141-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-receiving/return.json). ONE Flag OVER ACROSS. Signed supported FIVE departure, separate P1/P5 and forward successor source received. AT REST YELLOW.
