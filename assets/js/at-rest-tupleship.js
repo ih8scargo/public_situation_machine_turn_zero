@@ -1,5 +1,6 @@
-import {Group, Vector3} from "three"
+import {ArrowHelper, Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
+import {drawBunting} from "./workshop/floatationing/bunting"
 
 export class AtRestTupleship {
   constructor(regard, panel) {
@@ -14,6 +15,8 @@ export class AtRestTupleship {
     this.address = panel.querySelector("[data-tuple-address]")
     this.ribbon = panel.querySelector("[data-tuple-ribbon]")
     this.prepared = panel.querySelector("[data-tuple-prepared]")
+    this.centerStation = panel.querySelector("[data-tuple-center-station]")
+    this.bunting = panel.querySelector("[data-tuple-bunting]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
     this.controls = panel.querySelector("[data-tuple-controls]")
@@ -41,6 +44,8 @@ export class AtRestTupleship {
         this.mode = "gallery"
       } else if (field === this.prepared) {
         this.mode = "prepared"
+      } else if (field === this.centerStation) {
+        this.mode = "center"
       } else if (field === this.ribbon) {
         this.mode = "ribbon"
       }
@@ -65,7 +70,7 @@ export class AtRestTupleship {
       return
     }
 
-    const {state, chart, caging, elevator, ribbon} = reading
+    const {state, chart, caging, elevator, ribbon, center} = reading
     const card = this.card.options.length ? this.card.value : state.card
     const station = this.address.options.length ? this.address.value : elevator.signed_quarters[4]
     const section = this.ribbon.options.length ? this.ribbon.value : ribbon.sections[0].id
@@ -79,6 +84,9 @@ export class AtRestTupleship {
     this.options(this.ribbon, ribbon.sections.map(row => [row.id, row.id]), section)
     this.options(this.prepared, elevator.fixed_eye.stations.map(row =>
       [row.index, `Regard ${row.index} · source station ${row.sample}`]), this.prepared.value || 0)
+    this.options(this.centerStation, center.paired.stations.map(row =>
+      [row.index, `Regard ${row.index} · source station ${row.native_sample}`]), this.centerStation.value || 1)
+    this.centerSide ??= "over"
     this.mode ??= "elevator"
     this.side ??= "outside"
     this.state.textContent = `Own TupleShip · View ${chart} · TURN ${state.turn} · elected Card ` +
@@ -125,6 +133,9 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action === "center-over" || action === "center-under") {
+      this.mode = "center"
+      this.centerSide = action === "center-over" ? "over" : "under"
     } else if (action === "approach-door") {
       this.mode = "gallery"
       const corners = this.surveyedDoor().points.map(point => this.native(point))
@@ -189,7 +200,10 @@ export class AtRestTupleship {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
     this.clearLayer()
-    if (this.mode === "card") {
+    this.bunting.hidden = this.mode !== "center"
+    if (this.mode === "center") {
+      this.presentCenter()
+    } else if (this.mode === "card") {
       const row = this.reading.cards[Number(this.card.value)]
       const move = this.move.value === "" ? null : row.controls[Number(this.move.value)]
       const paths = move?.paths ?? row.paths
@@ -252,6 +266,39 @@ export class AtRestTupleship {
     this.appliance.invalidate()
   }
 
+  presentCenter() {
+    const {center, chart} = this.reading
+    const {frames, controls, paired, coil, bunting} = center
+    const station = paired.stations[Number(this.centerStation.value)]
+    const native = point => this.native(point)
+    const path = station[this.centerSide].map(native)
+    const centerline = new Vector3(...path[1]).sub(new Vector3(...path[0]))
+    const endLine = new Vector3(...path[2]).sub(new Vector3(...path[1]))
+
+    this.layer.add(stroke(frames.machine.boundary.map(native), 0x8ddfcc, {closed: true, dashed: true}))
+    this.layer.add(stroke(station.offset_path.map(native), 0xf6be89, {dashed: true}))
+    this.layer.add(marker(native(frames.machine.origin), 0x8ddfcc, 0.045))
+    this.layer.add(marker(native(frames.seated.origin), 0xa4c9ff, 0.040))
+    this.layer.add(new ArrowHelper(centerline.clone().normalize(), new Vector3(...path[0]), centerline.length(),
+      0x8ddfcc, 0.11, 0.055))
+    this.layer.add(new ArrowHelper(endLine.clone().normalize(), new Vector3(...path[1]), endLine.length(),
+      0xa4c9ff, 0.11, 0.055))
+
+    const selected = this.reading.caging.glyphs.find(row => row.id === this.glyph.value)?.index
+    drawBunting(this.bunting, {bunting: {curvature: {letters: bunting.letters}}}, selected ? [selected] : [])
+    const name = this.centerSide === "over" ? "UP OVER · OVER ACROSS" : "FROM DOWN UNDER · FROM HERE"
+    const eye = frames.seated.origin.map(value => value.toFixed(3)).join(", ")
+    const machine = frames.machine.origin.map(value => value.toFixed(3)).join(", ")
+    this.output.textContent = `${name} · View ${chart} · seated (0,0) [${eye}] · Groundward (0,0) [${machine}]. ` +
+      `Seated datum ${frames.seated_height.toFixed(3)} EX-TENT UP. ` +
+      `Source station ${station.native_sample} · placed curvature ${coil.placed_curvature.toFixed(6)} · ` +
+      `plan comparison ${coil.projected_curvature.toFixed(6)} EX-TENT⁻¹. ` +
+      `${bunting.letters.length} ordered Bunting glyphs. ` +
+      `Center comparison ${controls.center.forward_finite ? "inside" : "held"}, ` +
+      `off-center comparison ${controls.off_center.forward_finite ? "inside" : "outside"}. ` +
+      "The Human’s exact frame election, mounted relation and authored Bunting binding remain held."
+  }
+
   surveyedDoor() {
     return this.reading.gallery.surveyed_doors.find(row => row.id === this.door.value)
   }
@@ -281,13 +328,14 @@ export class AtRestTupleship {
     this.entry = this.reading = null
     this.clearLayer()
     this.controls.disabled = true
+    this.bunting.hidden = true
     this.appliance.invalidate()
   }
 
   clear(restore) {
     this.suspend(restore)
-    this.mode = this.side = null
-    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph]) select.replaceChildren()
+    this.mode = this.side = this.centerSide = null
+    for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation]) select.replaceChildren()
     delete this.panel.dataset.mode
     this.state.textContent = this.output.textContent = ""
   }

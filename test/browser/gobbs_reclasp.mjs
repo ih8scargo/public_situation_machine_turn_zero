@@ -8,6 +8,7 @@ const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
 const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const seamOnly = process.env.PSM_CR153_SEAM_REGARD_ONLY === "1"
 const oagOnly = process.env.PSM_CR154_OAG_REGARD_ONLY === "1"
+const centerRegardOnly = process.env.PSM_CR158_CENTER_REGARD_ONLY === "1"
 const tupleOnly = process.env.PSM_CR157_TUPLESHIP_ONLY === "1"
 const axleOnly = process.env.PSM_CR156_AXLE_REGARD_ONLY === "1"
 const fifthOnly = process.env.PSM_CR155_FIFTH_REGARD_ONLY === "1"
@@ -851,6 +852,40 @@ async function regardMotor(actor, firstChart) {
       await output.getByText(new RegExp(`^Station ${expected} ·`)).waitFor()
     }
   }
+  const exerciseCenter = async ({tuple}, chartName) => {
+    if (!centerRegardOnly) return
+    const {center}=tuple
+    assert.equal(center.chart,chartName)
+    assert.equal(center.frames.seated.human_appointed_frame,null)
+    assert.equal(center.frames.actual_mounted_center,null)
+    assert.equal(center.controls.center.forward_finite,true)
+    assert.equal(center.controls.off_center.forward_finite,false)
+    assert.equal(center.controls.eye,null)
+    assert.equal(center.bunting.authored_file_binding,null)
+    assert.equal(center.bunting.letters.length,25)
+    assert.deepEqual(center.bunting.return,[18,19])
+    assert.equal(center.coil.underfold_control.reason,"occupied_common_aperture_contact")
+    const detail=panel.locator("[data-conjoint-tupleship]")
+    await open(detail)
+    await detail.getByText(/Own TupleShip/).waitFor()
+    const pick=key=>detail.locator(`[data-tuple-action="${key}"]`)
+    const output=detail.locator("[data-tuple-reading]")
+    const canvas=detail.locator("[data-tuple-bunting]")
+    const pose=await view()
+    await button(pick("center-over"))
+    await output.getByText(/UP OVER · OVER ACROSS/).waitFor()
+    await canvas.waitFor()
+    assert.ok(await canvas.evaluate(el=>el.getContext("2d").getImageData(0,0,el.width,el.height)
+      .data.some((value,index)=>index%4===3 && value>0)))
+    await detail.locator("[data-tuple-center-station]").selectOption("1")
+    await output.getByText(/Source station 84/).waitFor()
+    await pick("center-under").press("Enter")
+    await output.getByText(/FROM DOWN UNDER · FROM HERE/).waitFor()
+    assert.equal(await view(),pose)
+    assert.deepEqual((await snapshot()).tuple.center,center)
+    assert.deepEqual((await snapshot()).state,entering)
+    await button(detail.locator(":scope > summary"))
+  }
   const first=await snapshot()
   assert.equal(first.reading.chart,firstChart)
   const witness=check(first)
@@ -859,9 +894,10 @@ async function regardMotor(actor, firstChart) {
   await checkFifth(first)
   await checkAxle(first)
   await exerciseTuple(first,firstChart)
+  await exerciseCenter(first,firstChart)
   const filedPose=await view()
   let pivotedPose=filedPose
-  if (oagOnly || axleOnly) {
+  if (oagOnly || axleOnly || centerRegardOnly) {
     await page.locator("#at-rest-canvas").press("ArrowRight")
     await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view!==pose,filedPose)
     pivotedPose=await view()
@@ -877,6 +913,7 @@ async function regardMotor(actor, firstChart) {
   await checkFifth(reciprocal)
   await checkAxle(reciprocal)
   await exerciseTuple(reciprocal,across)
+  await exerciseCenter(reciprocal,across)
   assert.notDeepEqual(witness.center,other.center)
   assert.deepEqual(witness.margins,other.margins)
   await button(action(firstChart))
@@ -886,13 +923,13 @@ async function regardMotor(actor, firstChart) {
   if (seamOnly) assert.deepEqual(returned.seam,first.seam)
   if (fifthOnly) assert.deepEqual(returned.fifth,first.fifth)
   if (axleOnly) assert.deepEqual(returned.axle,first.axle)
-  if (tupleOnly) assert.deepEqual(returned.tuple,first.tuple)
-  if (oagOnly || axleOnly) {
+  if (tupleOnly || centerRegardOnly) assert.deepEqual(returned.tuple,first.tuple)
+  if (oagOnly || axleOnly || centerRegardOnly) {
     assert.deepEqual(returned.oag,first.oag)
     const expected=firstChart==="B"?filedPose:pivotedPose
     await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view===pose,expected)
     const settled=await view()
-    console.log(axleOnly ? "CR-156 intermediate pivot" : "CR-154 intermediate pivot",firstChart,
+    console.log(centerRegardOnly ? "CR-158 intermediate pivot" : axleOnly ? "CR-156 intermediate pivot" : "CR-154 intermediate pivot",firstChart,
       "edited yaw",JSON.parse(pivotedPose).yaw,"re-entry yaw",JSON.parse(settled).yaw)
   }
   await button(action("return"))
@@ -907,11 +944,11 @@ async function regardMotor(actor, firstChart) {
   assert.equal(reloaded.elected_line,null)
   assert.equal(await page.locator("#at-rest-detent").textContent(),"")
   assert.deepEqual(errors,[])
-  console.log(tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+  console.log(centerRegardOnly ? "CR-158 center and Bunting exact settled Return/reload" : tupleOnly ? "CR-157 TupleShip exact settled Return/reload" : axleOnly ? "CR-156 FOUR and Square Axle exact settled Return/reload" : fifthOnly ? "CR-155 Registrationing and FIFTH exact settled Return/reload" : oagOnly ? "CR-154 OAG exact settled Return/reload" : seamOnly ? "CR-153 finite SEAM and Folder exact Return/reload" : "CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
 }
 
 try {
-  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly) {
+  if (motorOnly || seamOnly || oagOnly || fifthOnly || axleOnly || tupleOnly || centerRegardOnly) {
     await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
     await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
   } else {

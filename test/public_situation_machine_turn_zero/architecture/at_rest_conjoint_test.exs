@@ -244,6 +244,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "center read transports separate seated and Groundward zeros and all Bunting intervals" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").tupleship.center
+    b = read(cards, "B").tupleship.center
+
+    assert a.frames.machine.origin == [3, 0, -3]
+    assert a.frames.seated.origin == [3, 1.63, -3]
+    assert CardRelationings.point(a.frames.machine.origin, "B") == b.frames.machine.origin
+    assert CardRelationings.point(a.frames.seated.origin, "B") == b.frames.seated.origin
+    assert a.frames.seated.local_zero == a.frames.machine.local_zero
+    assert a.frames.seated_in_machine == [0, 0, 1.63]
+    assert a.frames.machine_in_seated == [0, 0, -1.63]
+    assert a.frames.seated.human_appointed_frame == nil
+    assert a.frames.actual_mounted_center == nil
+    assert a.controls.center.forward_finite
+    refute a.controls.off_center.forward_finite
+    assert a.controls.eye == nil
+
+    station = Enum.at(a.paired.stations, 1)
+    assert station.native_sample == 84
+    assert station.over == Enum.reverse(station.under)
+    assert CardRelationings.point(station.target, "B") == Enum.at(b.paired.stations, 1).target
+    assert station.eye_path == Enum.reverse(station.reciprocal_eye_path)
+    assert a.paired.rate_residual < 1.0e-12
+    assert_in_delta a.coil.placed_curvature, 0.659242326, 1.0e-9
+    assert_in_delta a.coil.projected_curvature, 2 / 3, 1.0e-9
+    assert abs(a.coil.split_residual) < 1.0e-12
+    assert a.coil.underfold_control.reason == :occupied_common_aperture_contact
+    refute a.motor_advanced
+    assert a.bound_door == nil
+
+    assert Enum.map(a.bunting.letters, & &1.letter) |> Enum.join() == "THEPUBLICSITUATIONMACHINE"
+    assert Enum.map(Enum.chunk_by(a.bunting.letters, & &1.word), &length/1) == [3, 6, 9, 7]
+
+    assert Enum.map(a.bunting.letters, & &1.interval) ==
+             Enum.map(b.bunting.letters, & &1.interval)
+
+    assert Enum.all?(a.bunting.letters, &(length(&1.samples) == 9))
+    assert a.bunting.upward == 13
+    assert a.bunting.return == [18, 19]
+    assert a.bunting.seam_residual < 1.0e-12
+    assert a.bunting.authored_file_binding == nil
+  end
+
   test "ordinary TupleShip binds prepared Cards, independent ZERO and indexed source Regard" do
     {:ok, cards} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})
