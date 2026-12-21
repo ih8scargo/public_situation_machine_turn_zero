@@ -267,6 +267,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert Enum.all?(a.through.eighth_half_sections, &(&1.boundary != []))
     assert_in_delta a.through.shortfall, 0.025, 1.0e-9
     assert a.through.seventh_receiver == nil
+    historical = a.through.historical_seventh_cut
+    assert historical.occurrence["turn"] == 2
+    assert historical.forward.inside and historical.reciprocal.inside
+    assert_in_delta historical.forward.parameter + historical.reciprocal.parameter, 1, 1.0e-9
+    assert_in_delta hd(historical.stock_margin), 0.018391337, 1.0e-9
+    assert historical.supported_passage == nil
     assert a.through.occupied_sweep == nil
     refute a.motor_advanced
   end

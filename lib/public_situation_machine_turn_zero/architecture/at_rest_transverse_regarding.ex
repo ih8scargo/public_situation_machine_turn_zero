@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
     CardThreshold,
     ClaspedSections,
     Computatorium,
+    ProjectioningManifold,
     ReciprocalRegistration,
     ResponsiveApproach
   }
@@ -19,6 +20,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
   @source "priv/grounding/nineteenth-registration.json#/seam"
   @table "ROOMING/01"
   @monitor "cb:monitor"
+  @archive "docs/engineering/hardening-appliance-hallway/gobbs-camera-monitor-incidence/hip-sacral-verification.json"
+  @archive_path Path.expand("../../../" <> @archive, __DIR__)
+  @external_resource @archive_path
+  @historical @archive_path |> File.read!() |> Jason.decode!() |> Map.fetch!("acquired")
 
   def read(reading, tuple) do
     chart = tuple.chart
@@ -78,6 +83,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
         compared_stock_thickness: tuple.cubical.stock.ribbon_thickness,
         shortfall: tuple.cubical.stock.ribbon_thickness - tuple.cubical.stock.open_axial,
         eighth_half_sections: eighth_half_sections(sign),
+        historical_seventh_cut: historical_cut(left, right, monitor["bounds"], sign),
         seventh_receiver: nil,
         mounted_stock_thickness: nil,
         occupied_sweep: nil,
@@ -93,6 +99,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTransverseRegarding 
         fitted_rail_sweep: nil
       },
       motor_advanced: false
+    }
+  end
+
+  defp historical_cut(left, right, [minimum, maximum], sign) do
+    corners = @historical["seventh"]["carried_corners"]
+    forward = ProjectioningManifold.incidence(corners, left, sub(right, left))
+    reciprocal = ProjectioningManifold.incidence(corners, right, sub(left, right))
+
+    %{
+      source: @archive <> "#/acquired/seventh/carried_corners",
+      occurrence: Map.take(@historical["binding"], ~w(turn bearing pocketing address)),
+      ordered_corners: Enum.map(corners, sign),
+      forward: %{forward | point: sign.(forward.point)},
+      reciprocal: %{reciprocal | point: sign.(reciprocal.point)},
+      stock_margin:
+        Enum.zip_with([forward.point, minimum, maximum], fn [x, lo, hi] ->
+          min(x - lo, hi - x)
+        end),
+      supported_passage: nil
     }
   end
 

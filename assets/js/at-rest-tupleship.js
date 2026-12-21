@@ -279,9 +279,11 @@ export class AtRestTupleship {
       const face = returned ? section.inside : section.outside
       this.layer.add(stroke(signed(section.ordered_section), 0xf7c776, {closed: true}))
       this.layer.add(stroke(signed(face.corners), 0xd4b4ff, {closed: true}))
-      const {source, shortfall, archived_opening, compared_stock_thickness, seventh_receiver, required} = through
+      const {source, shortfall, archived_opening, compared_stock_thickness, historical_seventh_cut,
+        seventh_receiver, required} = through
       reading = {course, source, section, face, archived_opening, compared_stock_thickness, shortfall,
-        order: returned ? through.reciprocal : through.forward, seventh_receiver, required}
+        order: returned ? through.reciprocal : through.forward, historical_seventh_cut,
+        seventh_receiver, required}
       output = `${returned ? "Reciprocal THROUGH" : "THROUGH"} · ${section.id} · ${shortfall.toFixed(3)} EX-TENT opening shortfall`
     }
     this.output.textContent = output
