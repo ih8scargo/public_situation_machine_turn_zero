@@ -1115,3 +1115,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-142 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr142-xxv.md) · Seat and Monitor, B-first swept section, FOUR/FOUR and exact inverse.
+
+## Bill Green XXVI · CR-142 Macaroni sweep and signed Monitor
+
+[Signed Return](bill-xxii-janusite-atlas/macaroni-sweep-cr142-xxvi.md) · [Scaled A/B plate](bill-xxii-janusite-atlas/macaroni-sweep-cr142-xxvi.svg) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-audit/return.json). Native `340ffc02`, 18 focused tests. Archived .90 radius and .565486678 developed length; finite sweep and .12 trial cross Monitor stock. Separate Eye/Light aim at /02 retains a finite rear-stock hit on the Light. Emerged tangent and hinge-local ONE miss /03. Historical gloves recovered with a contrary Wheel reach. AT REST YELLOW.

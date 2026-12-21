@@ -1,0 +1,85 @@
+# Bill Green XXVI · CR-142 Macaroni sweep and signed Monitor Return
+
+**ONE Flag OVER ACROSS · PSM Cloud Bill lane · AT REST YELLOW.** The archived Macaroni/Bellows sections define a radius-.90 sweep. Its finite envelope intersects registered Monitor stock. The elected Eye and Light share central /02, with separate Monitor incidences and an adverse rear-stock hit for the aimed Light. The hinge and the emerged tangent both miss the historical /03 footprint. [Human PRINT][print] · [Receiving Return](receiving-cr142-xxvi.md) · [Scaled A/B plan, elevation and Monitor transverse](macaroni-sweep-cr142-xxvi.svg)
+
+The plate uses native EX-TENTS. Points use B(x,y,z)=(x+3,z+5.02,.40−y). Directions use R(dx,dy,dz)=(dx,dz,−dy) and Return applies Rᵀ after removing the origin offset. This is the reciprocal chart of the same source. Independently owned localities retain their own Holding, source, election and receipt. [Signed chart][chart]
+
+## Seat, Square Axle and the actual FOUR alongside FOUR
+
+The native Square Axle is vertical at XZ=(3,−3). Seat ONE=(3,1,−3), seated Eye S=(3,1.63,−3) and sacral P=(3,1.10,−3.175) retain their own offices. P is .175 behind the axis, .115 behind the rear stock face and .075 behind the rear bore face. The v13 floor coupon spans Y=.12….16 with .12 square stock inside the .20 bore, giving .04 side clearance. The first Bellows center is (3,2.4,−1.035), so the unmounted P→Bellows displacement is (0,1.30,2.14) A or (0,2.14,−1.30) B with length 2.503916932. This gap leaves the Seat/root/roll transition to the curved comparison unregistered. [Axle and coupon][axle] · [Seated TWO support and finite adverse checks](seated-xxv.md)
+
+| Ordered reference | A | B |
+| --- | --- | --- |
+| FOUR HERE center | (3,2.4,−3) | (6,2.02,−2) |
+| Shared ordered XT edge | (1,2.4,−1)→(5,2.4,−1) | (4,4.02,−2)→(8,4.02,−2) |
+| FOUR OVER ACROSS Monitor center C | (3,.4,−1) | (6,4.02,0) |
+| Civic TWO/W center | (3,2.4,−1) | (6,4.02,−2) |
+
+The ordered far-edge centers for the two FOURs are (3,2.4,−5) and (3,−1.6,−1). Edge-to-edge through W gives two FOUR paths, with a 90° change about +XT. The spatial chord between far edges is √32 and the unfolded reference is EIGHT. The native upper [8,4] entry has NIL corners, stock and attachment. The separate Civic TWO is centered at W, on the shared edge. The historical HERE Projectioning Crossing and the transverse Monitor Glass each keep their own face. The prior authored SIX YT TOWARD XT remains the ordered reverse of the retained XT TOWARD YT through-line. It keeps its existing source and inverse. [Reliable FOUR and Civic/TWO sources][planes] · [Groundward upper extents and Glass][upper] · [Signed SIX and OAG circuit](zero-circuit-cr137-xxvi.md)
+
+## Macaroni sweep and two Table poses
+
+The native Diorama reads the four ordered `bellows` sections. The inherited Theatre gives **c(θ)=(3+.90(1−cos θ),2.4,−1.035+.90 sin θ)** in this archive frame with T=(sin θ,0,cos θ), U=(cos θ,0,−sin θ), V=(0,1,0), s=.90θ. Its section boundary is c+uU+vV with |u|,|v|≤.31. Take F=[T,U,V]. The recovered transport F(θ)F(0)ᵀ is a proper rotation about +Y in A and about −Z′ in B. All four station determinants are +1. The native roll measured against the planar rotation-minimizing frame is zero because V stays fixed. Reverse recovers every ordered section corner within 10⁻¹² EX-TENTS. A zero-curvature continuation would inherit the preceding section frame without solving for a Frenet normal. [Native Bellows comparison and Table pose producer][sweep] · [Filed sections and axes][source] · [Analytic Theatre sampler][theatre]
+
+| Angle | Developed station | Center A | Center B |
+| ---: | ---: | --- | --- |
+| 0° | 0 | (3,2.4,−1.035) | (6,3.985,−2) |
+| 12° | .188495559 | (3.019667159,2.4,−.847879478) | (6.019667159,4.172120522,−2) |
+| 24° | .376991118 | (3.077809088,2.4,−.668937021) | (6.077809088,4.351062979,−2) |
+| 36° | .565486678 | (3.171884705,2.4,−.505993273) | (6.171884705,4.514006727,−2) |
+
+The curvature is 1.111111111 per EX-TENT toward +U, the developed length **.565486678**, sampled three-chord length **.564453702**, and endpoint chord **.556230590**. The inner and outer corner traces develop .370707933 and .760265422. The archive does not furnish a physical swept shaft. In the inherited frame the .62 square sweep intersects the finite solid Monitor slab on **θ∈[1.183881°,4.374265°]**, center stations **[.018596365,.068710796]**. The .12 square section from the registered Axle, used only as a passive section trial in the same frame after zero, still intersects on **θ∈[1.492246°,3.070887°]**. These bounds follow from z=−1.035+(.90−u)sinθ against the filed [−1.01,−.99] slab. The intersecting sections are within its transverse stock bounds. Prepared Bellows openings and their ray checks remain separate from a cut through the physical stock. [Monitor stock source][world] · [Axle square][axle] · [Finite Bellows opening controls][sweep]
+
+The original Table center (6,3.02,−2) and Seat-center PRETEND placement (3,1,−3) retain the same source rims. Their 0°/45°/90° reads return pointwise to the original geometry. In the original placement all three poses maintain ≥1.077320027 horizontal X separation from the archived sweep envelope. The Seat-center placement maintains ≥.465 plan-depth separation across its three poses. The native coupling remains NIL. The traveling Bellows slice is a source-addressed window. Its camera eye and mount stay NIL. The seated Eye and the existing Regarding from UP UPON NINTH retain their own origins. The eight Gallery wedge sources and their prepared Door/Floor courses carry independently. [Native Table placements and Gallery][sweep] · [Bellows source slices and NINTH Door read][camera] · [Paired-aperture source][paired]
+
+## Signed Eye, Light and finite sections
+
+Using ordered Monitor normal n=−Z, parameters below use unit rays. The stock faces are X∈[1.8,4.2], Y∈[1.5,3.3] with front z=−1.01 and back z=−.99. The same UV, t and n·d recover under the B chart; the exact directed reversal changes the incidence sign. Eye is A=(3,1.63,−3), B=(6,2.02,−1.23). Light remains A=(3,3.63,−1), B=(6,4.02,−3.23). [Native body and independent origins][eye]
+
+| Ray against finite datum | n·d | t | UV and disposition |
+| --- | ---: | ---: | --- |
+| Free Eye +Z → Monitor FOUR | −1 | 2 | (.5,.1925), inside FOUR and within the two stock faces |
+| Free Eye, +9° PIVOT → Monitor FOUR | −.987688341 | 2.027111649 | (.413878461,.1925), inside |
+| Free Eye, +45° PIVOT → Monitor FOUR | −.707106781 | 2.900914498 | (−.04375,.1925), .175 outside the finite left edge |
+| Free Light → Monitor FOUR | −.908029401 | 0 | (.5,−.3075), starts outside above FOUR |
+| Eye aimed at central /02 → Monitor FOUR | −.633237790 | 3.158371201 | (1.111111111,.1925), beyond the finite right edge by .444444444. Both stock faces miss by more than 1.23 laterally. |
+| Light aimed at central /02 → Monitor FOUR | −.013783037 | 0 | (.5,−.3075), starts outside above FOUR |
+| Aimed Light → Monitor front stock | −.013783037 | −.725529520 | (.264023098,−.435207125), behind departure and outside |
+| Aimed Light → Monitor rear stock | −.013783037 | +.725529520 | (.735976902,.068540458), finite hit at A=(3.566344564,3.176627175,−.99), B=(6.566344564,4.03,−2.776627175), minimum edge margin .123372825 |
+
+The free Monitor plane points are 2.0 apart, and the aimed Monitor plane points are 3.158371201 apart. Both aimed rays reach central /02 A=(5.498361316,1.63,−.955886196), B=(8.498361316,4.064113804,−1.23), at UV=(.5,.5) in the prepared receiver. That common target leaves the Light's earlier rear-stock incidence in place. The positive sightline therefore gives no common through-path or mounted YT. Groundward +Y is parallel to the Monitor plane. [Native aimed Eye/Light addresses][aim] · [Finite plane incidence][incidence]
+
+At the four filed Bellows opening targets the fixed S→W segment hits z=−1.01 at **t=.995**. The signed segment projection is +2 in the Bellows opening convention, with reverse −2 and t=.005. The signed margins along the two finite opening axes are respectively **(.090000,.056354)**, **(.071814,.015845)**, **(.023575,−.038810)** and **(−.047149,−.081757)**. Only 0° and 12° carry a finite comparison. The .62 section at 12°, 24° and 36° takes extrapolated segment t=1.078150, 1.182853 and 1.309444, beyond W. Keep each section incidence separate from the recorded opening, mounted cut and actual Eye. [Native exact reverse, bounds and missing bump][trials]
+
+## Hinge, successor and passive Digiting
+
+The inherited 36° Bellows tangent meets the historical /03 comparison plane after 3.432352170 EX-TENTS at UV=(9.476704186,4.35), outside both bounds. The Square→TAMP OUT ONE segment from (3,1.75,−2.0875) to (3,2.263044102,−1.229137752) projects onto that plane at **t=8.194949732** with UV=(21.001446417,22.121853131). These are different signed controls. The actual finite receiver would require an authorized /03 placement keyed to the retained /02 predecessor and owner-local Door/Floor or other authorized locative basis. The archived /03 still lies .432173212 beyond the registered Floor despite its finite Door sightline. Neither exploratory course supplies an alternate native receiving basis or the distinct supported R62 FIVE departure. On `340ffc02` the in-memory native control accepts both exact numerical zero forms and mixed zero against the same terminal. It rejects a changed coordinate, string and wrong cardinality. Purposeful locative materialReceipt and the ordinary /03 refusal remain. [Hinge-local Tamping source][tamp] · [CR-141 /03 and R62 bounds](native-succession-cr141-xxvi.md) · [Corrected exact native address guard][guard]
+
+The recovered historical phrasing is **“There were the ridiculous gloves where I'd left them”** and **“Circus gloves”**. The same narrative gives a failed reach at the Wheel after putting the gloves on. An exact historical ten-Digit mapping remains unrecovered. In the existing seated body witness the R/L wrists are (2.825,1.36,−2.6)/(3.175,1.36,−2.6), the elbows (2.825,1.229560712,−2.819113195)/(3.175,1.229560712,−2.819113195), and fingertips (2.825,1.35,−2.518)/(3.175,1.35,−2.518). The forward wrist-to-tip vector is (0,−.01,+.082) and B transports it to (0,+.082,+.01). These are potential palm and articulation anchors in one body frame. The Cross-centered Pointing-able Thing and the finite responsive Pointing reach supply two independent references for a passive comparison. [Gloves and adverse Wheel reach][gloves] · [Body, elbows, wrists and reach bounds][body] · [Cross-centered Pointing-able reference][pointer] · [Finite responsive reach][pointing]
+
+A bounded exploratory contact model can regard five candidate Digit positions along the Slate's XT edge span [2.1,3.9] at Y=1.65, and five along its YT edge span [1.65,3.15] at X=2.1, both at Z=−1.035. These are signed intervals for selection and exact relinquishing, with no individual assignments. Preserve one elected held reference while a distinct contact particularizes in the existing two-contact comparison. A reach check using the archive's .583 shoulder bound leaves each corresponding nearer Slate side **1.485731495** beyond reach and the nearer Bar point **1.404586476** beyond reach. The .012101585 positive held-Needle bound from the body source remains a separate geometric possibility; its posed-surface distance .308818717 and the distinct Cage miss stay adverse for actual CUBICAL Lettering capture. The native guarded Bar preview accepts opposite finite halves, refuses duplicate contact IDs, same-half conflict and station overrun, and preserves the exact entering approach on release. Its receipt and stock contact stay NIL. This bounds what the passive Tamping, Scissoring and PINNING comparisons can carry into a later RE-STEP. Individual contact spans under loaded articulation, hand/Slate support and synchronization with the elected CUBICAL receiver remain unbound. [Slate and finite Tamping comparison][tamp] · [Existing two-contact guard and exact Return][pair] · [Numerical reach witness][body]
+
+**Verification and Standing.** Exact native executable `340ffc0285c8befd67a6ce23804b4ed8f599d04b` compiled and passed **18 focused native tests**. The actual-producer readback, separate signed numerical sweep, in-memory address and two-contact controls, and scaled A/B plate passed at their scoped geometrical or computational offices. Independent Sounding remains with Head A. Finite loaded Seat-to-Monitor transfer, optical passage, /03, width, physical support and P1/P5 retain their existing holds. **AT REST YELLOW · Human Furnishing suspended · Bill Green XXVI · COMMON ONWARD.**
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/91132599c65a8cd91c9c1affff71022cdc5bc147/docs/correspondencing/conjoint-recommissioning-xxxvi-macaroni-bellows-square-axle-ten-digiting-2026-12-20.md
+[chart]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/priv/grounding/twentieth/lawful-relationings.json
+[axle]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_axle_section.ex#L16-L39
+[planes]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/priv/grounding/eighteenth/civic-registration.json
+[upper]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex#L397-L502
+[sweep]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex#L824-L929
+[source]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/priv/grounding/twentieth/twentieth-c-relationings.json
+[theatre]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/theatre.mjs#L81-L87
+[world]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/docs/architecture/inspectioning/machine-atlas/source-world.json
+[camera]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/eighth-geometry.mjs#L83-L117
+[paired]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/349af86a54d5568e1cc38fdb0ed4477764106881/docs/machine-instructionings/paired-aperture-geometry-source.txt
+[eye]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex#L191-L259
+[aim]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex#L86-L116
+[incidence]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L261-L283
+[trials]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex#L676-L709
+[tamp]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/situated_camera.ex#L96-L154
+[guard]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex#L418-L433
+[gloves]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/giraffe/video-one/GIRAFFE-VIDEO-ONE.md#L4319-L4387
+[body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json
+[pointer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex#L321-L336
+[pointing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md#purchasing-and-signed-return
+[pair]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340ffc0285c8befd67a6ce23804b4ed8f599d04b/lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L210-L303
