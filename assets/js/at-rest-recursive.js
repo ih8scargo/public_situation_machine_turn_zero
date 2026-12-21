@@ -880,9 +880,11 @@ export class RecursiveRegarding {
         marker(reading.tail.point, color.six, .06), marker(reading.grip, color.active, .06))
     }
     if (this.barPair) {
-      const {prior, corners, contacts, registration} = this.barPair
+      const {prior, corners, contacts, registration, line} = this.barPair
       this.group.add(stroke(registration.fixed,color.outer,comparison),marker(registration.fixed[1],color.active,.045))
       this.group.add(stroke(prior, color.outer, comparison), stroke(corners, color.active, outlined))
+      if (line?.ordinary && !line.comparison.ordered_equal)
+        this.group.add(stroke([...line.ordinary, line.ordinary[0]], color.six, comparison))
       for (const [i, contact] of contacts.entries()) {
         const ink = i ? color.six : color.four
         this.group.add(marker(contact.point, ink, .065),
@@ -1012,12 +1014,20 @@ export class RecursiveRegarding {
       const reading = this.onOn
       const pair = this.barPair
       const signed = n => n > 0 ? "+" + n : String(n)
+      const line = pair?.line
+      const comparison = line?.comparison
+      const election = line && (comparison ?
+        ` · Separately prepared ${line.source.pocket} [${line.source.address}] after TURN ${line.source.preceding} · ` +
+          (comparison.ordered_equal ? "exact ordered corners" :
+            `maximum ordered corner gap ${comparison.maximum.toFixed(9)} EX-TENTS`) :
+        " · No ordinary Cross is currently prepared.")
       const paired = pair && `PRETEND · ${pair.side} · ${pair.subject.pocket} [${pair.subject.address}] · TURN ${pair.subject.turn} · ` +
         `L ${signed(pair.contacts[0].delta)} · R ${signed(pair.contacts[1].delta)} · common ${signed(pair.common)} · differential ${signed(pair.differential)} stations · IDs ${pair.contacts.map(c=>c.id).join("/")} · receiver ${pair.receiver_revision} · Release either to return. ` + wallReading(pair.registration,pair.side.toLowerCase()) +
         (pair.wedging ? " · WEDGING IS RE-STEPPING · seated occasion "+pair.wedging.binding.seated+
           " · "+pair.wedging.binding.pocket+" · FOUR separation "+pair.wedging.separation.toFixed(6)+" · two contacts for Regarding only. XT stock coupling held." : "") +
         " · Same grip references on "+(pair.side==="A"?"B":"A")+" "+
-        pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ")
+        pair.registration.grips[pair.side==="A"?"b":"a"].map(p=>"["+p.map(n=>n.toFixed(3)).join(", ")+"]").join(" / ") +
+        (line ? election + ` · Signed stations ${line.ordered_stations.join(" / ")}. ${line.refusal}` : "")
       return {mode: "framing", section: this.section, source, side: this.side, pair,
         instrument: this.source.on_on, readback: reading, refused: this.onOnRefusal, closure: this.closure,
         scan: this.scan ?? null,

@@ -3844,6 +3844,7 @@ class Aperture {
     }
     if (action === "restep-accessible")
       return this.nativeAction("restep-sweep", {from: [300, 0], toward: [300, 54]})
+    if (["material-lock", "restep-sweep"].includes(action) && this.onOnDrag?.pair) return
     if (action === "restep-sweep") Object.assign(data, {
       token: this.context?.restep?.token, face: this.reciprocalNinth ? "B" : "A"
     })

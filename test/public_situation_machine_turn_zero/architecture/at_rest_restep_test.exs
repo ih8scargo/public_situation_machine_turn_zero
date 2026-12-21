@@ -1,7 +1,34 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestepTest do
   use ExUnit.Case, async: true
 
-  alias PublicSituationMachineTurnZero.Architecture.{AtRestRestep, CardMotor}
+  alias PublicSituationMachineTurnZero.Architecture.{AtRestRestep, CardMotor, CardRelationings}
+
+  test "ordered Bar comparison retains both signed Returns without electing even an equal plane" do
+    corners = [[1, 0, -1], [5, 0, -1], [5, 4, -1], [1, 4, -1]]
+    pair = %{corners: corners, prior: corners, station: 1, contacts: [%{delta: 0}, %{delta: 1}]}
+    prepared = %{plane: %{"corners" => corners}, pocket: "ordinary", preceding: 2}
+
+    assert %{comparison: nil, ordinary: nil, elected: nil, result: nil} =
+             AtRestRestep.paired_line(pair, nil)
+
+    equal = AtRestRestep.paired_line(pair, prepared)
+    assert equal.ordered_stations == [1, 2]
+    assert equal.comparison.ordered_equal
+    assert equal.comparison.maximum == 0
+    assert equal.charts["A"].reliable == equal.charts["A"].return
+    assert equal.charts["B"].return == Enum.map(corners, &CardRelationings.point(&1, "B"))
+    assert is_nil(equal.elected)
+    assert is_nil(equal.result)
+
+    moved = List.replace_at(corners, 1, [5, 0, -1 + 1.0e-12])
+    adverse = AtRestRestep.paired_line(%{pair | corners: moved}, prepared)
+    refute adverse.comparison.ordered_equal
+    assert_in_delta adverse.comparison.maximum, 1.0e-12, 1.0e-15
+    assert adverse.charts["A"].ordinary == corners
+    assert adverse.charts["A"].candidate == moved
+    assert adverse.charts["A"].return == corners
+    assert adverse.refusal == equal.refusal
+  end
 
   test "the Monitor sweep starts in the upper band and travels predominantly downward" do
     assert AtRestRestep.upper_sweep?([300, 60], [302, 120])

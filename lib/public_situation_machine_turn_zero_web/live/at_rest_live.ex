@@ -849,6 +849,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         not current_packet?(socket, params) ->
           {:error, "The signed native context has changed. Recover the current occasion."}
 
+        action in ["material-lock", "restep-sweep"] and Map.has_key?(params, "paired_preview") ->
+          {:error, AtRestRestep.paired_line_refusal()}
+
         socket.assigns.docent_pose &&
             action in ["material-lock", "restep-sweep", "material-regard"] ->
           {:error, "Return from the frozen Regarding Stand to the originating Presentationing."}
@@ -1240,7 +1243,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           end
 
         params["operation"] == "pair" ->
-          AtRestOnOn.preview_pair(state, context.receiver_revision, cards, holding, params)
+          with {:ok, held, %{pair: pair}} <-
+                 AtRestOnOn.preview_pair(state, context.receiver_revision, cards, holding, params) do
+            {:ok, held,
+             %{
+               pair: Map.put(pair, :line, AtRestRestep.paired_line(pair, context.restep.prepared))
+             }}
+          end
 
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)

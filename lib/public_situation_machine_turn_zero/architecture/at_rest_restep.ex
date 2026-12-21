@@ -34,6 +34,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
 
   @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective."
   @stale "Recover the current signed Cross LOCK on the originating Face."
+  @unbound_pair "The paired Line has no exact election in the current Cross LOCK. Release the Bar to return."
+
+  @doc "Compare a validated Bar preview with this owner's separately prepared ordinary FOUR."
+  def paired_line(pair, prepared) do
+    ordinary = get_in(prepared, [:plane, "corners"])
+
+    comparison =
+      case ordinary do
+        [_, _, _, _] ->
+          gaps = Enum.zip_with(pair.corners, ordinary, &norm(sub(&1, &2)))
+          %{ordered_equal: pair.corners == ordinary, gaps: gaps, maximum: Enum.max(gaps)}
+
+        _ ->
+          nil
+      end
+
+    %{
+      phase: "PRETEND",
+      ordered_stations: Enum.map(pair.contacts, &(pair.station + &1.delta)),
+      ordinary: ordinary,
+      source:
+        prepared &&
+          prepared
+          |> Map.take([:pocket, :address, :preceding, :draft_revision, :documented_source])
+          |> Map.put(:road, get_in(prepared, [:reservation, "registration"])),
+      comparison: comparison,
+      charts:
+        Map.new(~w(A B), fn chart ->
+          points = &Enum.map(&1, fn point -> CardRelationings.point(point, chart) end)
+
+          {chart,
+           %{
+             reliable: points.(pair.prior),
+             candidate: points.(pair.corners),
+             ordinary: ordinary && points.(ordinary),
+             return: points.(pair.prior)
+           }}
+        end),
+      elected: nil,
+      result: nil,
+      refusal: paired_line_refusal()
+    }
+  end
+
+  def paired_line_refusal, do: @unbound_pair
 
   @doc "The appointed common Wharf office, independently of any offered or acquired material."
   def wharf_receiving do
