@@ -1307,3 +1307,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-151 signed reciprocal Closure Return
 
 [Source Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.md) · [Sixteen-slot matrix](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.csv) · [Source plate](bill-xxii-janusite-atlas/one-center-four-faces-cr151-xxv.svg) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr151-reciprocal-closure/return.json). Both chart orders recover the filed Card corners. The forward historical Bearing meets the constitutional plane outside its finite square. All sixteen operative receivers and Resolutionings, actual CENTER→HERE and separate LOCKING remain held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-151 ONE CENTER signed source Return
+
+[Signed source Return](bill-xxii-janusite-atlas/one-center-cr151-xxvi.md) · [Orthographic plate](bill-xxii-janusite-atlas/one-center-cr151-xxvi.svg) · [Sixteen-slot matrix](bill-xxii-janusite-atlas/one-center-cr151-xxvi.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr151-source-audit/return.json). Both chart orders replay all filed corners on 2b04a114. Historical +Z has a minimum 7 EX-TENT X separation from the closest comparator. All sixteen operative slots and actual finite Return remain NIL. AT REST YELLOW.
