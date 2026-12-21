@@ -995,3 +995,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-134 Signed OUT BY Return
 
 [Table, Pocketing and Pointing settings](bill-xxii-janusite-atlas/out-by-cr134-xxvi.md) · Six Table poses, two source-bound Pocketings and exact reverse, SIX and local HALF, with the reliable 1.30 and open mounting contact chain.
+
+## Bill Green XXVI · CR-135 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr135-xxvi.md) · ONE Flag OVER ACROSS.
