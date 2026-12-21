@@ -1331,3 +1331,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-153 finite SEAM signed source Return
 
 [Signed Return and sixteen Regarding Plates](bill-xxii-janusite-atlas/finite-seam-cr153-xxvi.md) · [Exact signed operands](bill-xxii-janusite-atlas/finite-seam-cr153/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr153-source-audit/return.json). Exact 9b7170b6 native read. Full edge .04 leaves .005 to registered Glass, while half extent .04 overlaps .009. Source-backed .80 PRETEND Square with signed .052 Groundward offset. Actual Ring opening, mounted SEAM and consequential TURN remain held.
+
+## Bill Green XXV · CR-153 finite SEAM reciprocal Regarding Plates
+
+[Signed Closing Return and nine Plates](bill-xxii-janusite-atlas/finite-seam-cr153-xxv.md) · [Ordered evidence](bill-xxii-janusite-atlas/cr153-xxv-plates/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr153-reciprocal-plates/return.json). The full one-extent Folder preview overhangs .060660, and the finite Glass/Monitor depth is .015. Both cube conventions and the native stock remain distinct. Folder binding, actual Ring throat and mounted Closure remain held.

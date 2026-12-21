@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="842.4pt" height="504pt" viewBox="0 0 842.4 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504
+L 842.4 504
+L 842.4 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 54.756 171.675
+L 151.12656 171.675
+L 151.12656 143.64
+L 54.756 143.64
+z
+" style="fill: #225c91; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="64.393056" y="160.582438" transform="rotate(-0 64.393056 160.582438)">Native order</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 151.12656 171.675
+L 514.36944 171.675
+L 514.36944 143.64
+L 151.12656 143.64
+z
+" style="fill: #225c91; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="187.450848" y="160.582438" transform="rotate(-0 187.450848 160.582438)">FROM → TOWARD</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 514.36944 171.675
+L 707.11056 171.675
+L 707.11056 143.64
+L 514.36944 143.64
+z
+" style="fill: #225c91; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="533.643552" y="160.582438" transform="rotate(-0 533.643552 160.582438)">Relation kind</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 707.11056 171.675
+L 796.068 171.675
+L 796.068 143.64
+L 707.11056 143.64
+z
+" style="fill: #225c91; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffffff" x="716.006304" y="160.582438" transform="rotate(-0 716.006304 160.582438)">Fitted</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 54.756 199.71
+L 151.12656 199.71
+L 151.12656 171.675
+L 54.756 171.675
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="188.617438" transform="rotate(-0 64.393056 188.617438)">1</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 151.12656 199.71
+L 514.36944 199.71
+L 514.36944 171.675
+L 151.12656 171.675
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="188.617438" transform="rotate(-0 187.450848 188.617438)">Tip and EX-TENT → U13 and four faces</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 514.36944 199.71
+L 707.11056 199.71
+L 707.11056 171.675
+L 514.36944 171.675
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="188.617438" transform="rotate(-0 533.643552 188.617438)">Signed geometry</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 707.11056 199.71
+L 796.068 199.71
+L 796.068 171.675
+L 707.11056 171.675
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="188.617438" transform="rotate(-0 716.006304 188.617438)">NIL</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 54.756 227.745
+L 151.12656 227.745
+L 151.12656 199.71
+L 54.756 199.71
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="216.652438" transform="rotate(-0 64.393056 216.652438)">2</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 151.12656 227.745
+L 514.36944 227.745
+L 514.36944 199.71
+L 151.12656 199.71
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="216.652438" transform="rotate(-0 187.450848 216.652438)">Upper ZERO → lower ZERO</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 514.36944 227.745
+L 707.11056 227.745
+L 707.11056 199.71
+L 514.36944 199.71
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="216.652438" transform="rotate(-0 533.643552 216.652438)">Differentiated reference</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 707.11056 227.745
+L 796.068 227.745
+L 796.068 199.71
+L 707.11056 199.71
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="216.652438" transform="rotate(-0 716.006304 216.652438)">NIL</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 54.756 255.78
+L 151.12656 255.78
+L 151.12656 227.745
+L 54.756 227.745
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="244.687438" transform="rotate(-0 64.393056 244.687438)">3</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 151.12656 255.78
+L 514.36944 255.78
+L 514.36944 227.745
+L 151.12656 227.745
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="244.687438" transform="rotate(-0 187.450848 244.687438)">Sacral and hips → Seat/Pan/Cushion</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 514.36944 255.78
+L 707.11056 255.78
+L 707.11056 227.745
+L 514.36944 227.745
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="244.687438" transform="rotate(-0 533.643552 244.687438)">Physical support</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 707.11056 255.78
+L 796.068 255.78
+L 796.068 227.745
+L 707.11056 227.745
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="244.687438" transform="rotate(-0 716.006304 244.687438)">NIL</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 54.756 283.815
+L 151.12656 283.815
+L 151.12656 255.78
+L 54.756 255.78
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="272.722438" transform="rotate(-0 64.393056 272.722438)">4</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 151.12656 283.815
+L 514.36944 283.815
+L 514.36944 255.78
+L 151.12656 255.78
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="272.722438" transform="rotate(-0 187.450848 272.722438)">Voice/Needle/Valve → Collar/Cloth/XT–YT</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 514.36944 283.815
+L 707.11056 283.815
+L 707.11056 255.78
+L 514.36944 255.78
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="272.722438" transform="rotate(-0 533.643552 272.722438)">Signed transmission</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 707.11056 283.815
+L 796.068 283.815
+L 796.068 255.78
+L 707.11056 255.78
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="272.722438" transform="rotate(-0 716.006304 272.722438)">NIL</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 54.756 311.85
+L 151.12656 311.85
+L 151.12656 283.815
+L 54.756 283.815
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="300.757437" transform="rotate(-0 64.393056 300.757437)">5</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 151.12656 311.85
+L 514.36944 311.85
+L 514.36944 283.815
+L 151.12656 283.815
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="300.757437" transform="rotate(-0 187.450848 300.757437)">Sacral support → Groundward</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 514.36944 311.85
+L 707.11056 311.85
+L 707.11056 283.815
+L 514.36944 283.815
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="300.757437" transform="rotate(-0 533.643552 300.757437)">Physical support</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 707.11056 311.85
+L 796.068 311.85
+L 796.068 283.815
+L 707.11056 283.815
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="300.757437" transform="rotate(-0 716.006304 300.757437)">NIL</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 54.756 339.885
+L 151.12656 339.885
+L 151.12656 311.85
+L 54.756 311.85
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="328.792438" transform="rotate(-0 64.393056 328.792438)">6</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 151.12656 339.885
+L 514.36944 339.885
+L 514.36944 311.85
+L 151.12656 311.85
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="328.792438" transform="rotate(-0 187.450848 328.792438)">Groundward → Folder and File</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 514.36944 339.885
+L 707.11056 339.885
+L 707.11056 311.85
+L 514.36944 311.85
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="328.792438" transform="rotate(-0 533.643552 328.792438)">Provenance</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 707.11056 339.885
+L 796.068 339.885
+L 796.068 311.85
+L 707.11056 311.85
+z
+" style="fill: #f7fafb; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="328.792438" transform="rotate(-0 716.006304 328.792438)">NIL</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 54.756 367.92
+L 151.12656 367.92
+L 151.12656 339.885
+L 54.756 339.885
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="64.393056" y="356.827437" transform="rotate(-0 64.393056 356.827437)">7</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 151.12656 367.92
+L 514.36944 367.92
+L 514.36944 339.885
+L 151.12656 339.885
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="187.450848" y="356.827437" transform="rotate(-0 187.450848 356.827437)">Entering Standing → next FROM</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 514.36944 367.92
+L 707.11056 367.92
+L 707.11056 339.885
+L 514.36944 339.885
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="533.643552" y="356.827437" transform="rotate(-0 533.643552 356.827437)">Lawful succession</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 707.11056 367.92
+L 796.068 367.92
+L 796.068 339.885
+L 707.11056 339.885
+z
+" style="fill: #edf3f7; stroke: #ffffff; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="716.006304" y="356.827437" transform="rotate(-0 716.006304 356.827437)">NIL</text>
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="54.756" y="113.48" transform="rotate(-0 54.756 113.48)">Exact native row order and disposition</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 46.332 456.12
+L 796.068 456.12
+" style="fill: none; stroke: #d5dfe7; stroke-linecap: square"/>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #225c91" x="46.332" y="30.24" transform="rotate(-0 46.332 30.24)">CR-153   /   REGARDING PLATE 15</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162333" x="46.332" y="60.984" transform="rotate(-0 46.332 60.984)">One Motor · seven native interfaces</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #697b89" x="46.332" y="88.2" transform="rotate(-0 46.332 88.2)">Read from Groundward toward the originating office. The native relation kind controls what can be reversed.</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #697b89" x="46.332" y="471.24" transform="rotate(-0 46.332 471.24)">Source  ·  AtRestConjoint.with_motor_course  ·  source-world  ·  AuthoredOrigin  ·  ContinuityProduction</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #697b89" x="46.332" y="484.344" transform="rotate(-0 46.332 484.344)">Source executable d2e4bf4334f8ccfe37e24fb7ff2422c680fa65b4  ·  EX-TENTS  ·  Bill Green XXV</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #225c91" x="63.18" y="414.288" transform="rotate(-0 63.18 414.288)">RECIPROCAL CHECKPOINT</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #162333" transform="translate(63.18 439.526438)">B foot → sacral (0, −.175, −1.1) → mouth (0, +.218, −.468); reverse in opposite order.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #162333" transform="translate(63.18 453.15575)">Table center A=(6,3,−2) is a separate datum. Folder/File remain provenance; actual PIN and mounted Closure are NIL.</text>
+  </g>
+ </g>
+</svg>
