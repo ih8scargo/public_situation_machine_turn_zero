@@ -153,13 +153,13 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert reading.lettering.appointed_reference == [18, 25]
     assert reading.lettering.bodily_reference == [3, 4]
     assert reading.lettering.pretend.mark == nil
-    assert reading.lettering.actual.elected == nil
+    assert reading.lettering.actual.appointed.id == "inscription-letter-13"
     assert reading.lettering.actual.finite_line == nil
     assert reading.termini.shared_endpoint == nil
     assert reading.charts["A"].fixed_seat == helix.seat
 
-    assert Enum.map(reading.lettering.actual.candidates, & &1.id) ==
-             ["inscription-letter-5", "inscription-letter-13"]
+    assert reading.lettering.actual.contrary.id == "inscription-letter-5"
+    assert Enum.map(reading.charts["B"].pretend_returns, & &1.id) == ["inscription-letter-13"]
 
     for {a, b} <- Enum.zip(reading.charts["A"].coil, reading.charts["B"].coil) do
       assert b.point == CardRelationings.point(a.point, "B")

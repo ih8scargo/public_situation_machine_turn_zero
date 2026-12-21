@@ -20,13 +20,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
 
   def read(helix) do
     source_letters = InscriptionResolution.letters()
-    lettering = lettering(ProjectioningLaw.catalogue(source_letters), source_letters)
+    u13 = ProjectioningLaw.u13(source_letters)
+    lettering = lettering(u13, source_letters)
     marks = AtRestTableGauge.table_marks()
 
     %{
       appointment: @appointment,
       law: @law,
       lettering: lettering,
+      u13: u13,
       boundaries:
         Enum.map(@intervals, fn count ->
           for index <- 0..count, do: boundary(count, index)
@@ -153,20 +155,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
     }
   end
 
-  defp lettering(%{source: source, letters: letters}, native) do
-    candidates =
-      for %{glyph: "U", interval: [first, last]} = letter <- letters do
-        original = Enum.at(native, letter.index - 1)
-        center_purchase = letter.index - 0.5
-        sample = Enum.find(original["samples"], &(&1["purchase"] == center_purchase))
-
-        Map.merge(letter, %{
-          word: original["word"],
-          center: (first + last) / 2,
-          cage_purchase: center_purchase,
-          cage_point: sample && sample["point"]
-        })
-      end
+  defp lettering(
+         %{id: id, cage_center: cage_point, normalized_center: center, contrary: contrary},
+         native
+       ) do
+    source = "civic-registration.json#/registration/inscription/letters"
+    appointed = %{id: id, cage_point: cage_point, center: center}
 
     [n, m] = Enum.slice(native, 17, 2)
     n_terminal = List.last(n["samples"])["point"]
@@ -181,8 +175,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
       },
       appointed_reference: [18, 25],
       bodily_reference: [3, 4],
-      pretend: %{from: [18, 25], toward: "U", mark: nil},
-      actual: %{candidates: candidates, elected: nil, finite_line: nil}
+      pretend: %{from: [18, 25], toward: id, mark: nil},
+      actual: %{appointed: appointed, contrary: contrary, finite_line: nil}
     }
   end
 
@@ -191,7 +185,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
   defp pretend_returns(%{boundary: %{point: [_ | _] = origin}, actual: actual}, chart) do
     from = CardRelationings.point(origin, chart)
 
-    for %{id: id, cage_point: [_ | _] = point} <- actual.candidates do
+    for %{id: id, cage_point: [_ | _] = point} <- [actual.appointed] do
       toward = CardRelationings.point(point, chart)
 
       %{

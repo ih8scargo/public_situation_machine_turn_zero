@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     HelicalNext,
     InscriptionResolution,
     ProjectioningLaw,
+    ProjectioningLawU13,
     RoundaboutRegarding
   }
 
@@ -31,11 +32,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     refute phase.closed_light.a.hit.inside
     refute phase.closed_light.b.hit.inside
     assert law.opening.phase.moving_pan_polygon == nil
-    assert {:error, [bar, opening, half_turn, gallery]} = ProjectioningLaw.require_integrated(law)
+
+    assert {:error, [bar, opening, half_turn, gallery, u13]} =
+             ProjectioningLaw.require_integrated(law)
+
     assert bar =~ "26-to-25"
     assert opening =~ "forward"
     assert half_turn =~ "ASSENT"
     assert gallery =~ "Cage-to-Gallery"
+    assert u13 =~ "Mounted U13 maximum UP height"
 
     letters = InscriptionResolution.letters()
     [first, second | remaining] = letters
@@ -51,6 +56,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
 
       assert refusal =~ "ordered native 25-letter"
     end
+  end
+
+  test "U13 keeps appointed CENTER, two tines, signed Bearing and distinct source Return" do
+    letters = InscriptionResolution.letters()
+    law = ProjectioningLaw.read(%{opened_yt_toward_yt: nil}, letters)
+    u = law.u13
+    assert u.id == "inscription-letter-13"
+    assert u.normalized_center == 0.5
+    assert u.contrary.id == "inscription-letter-5"
+    assert u.center == [15, 3, 0]
+    assert u.zeroeth.direction == [0, 0, 1]
+    assert u.historical_froms == [3, 8, 13, 18, 23]
+    assert length(u.slices) == 25
+    assert u.locking.direction == [-3, 3, 0]
+    assert u.locking.remainder == 45
+    assert u.locking.incidence == :coplanar_arrival_at_U13_not_transverse_passage
+    assert u.actual_return.finite_line == nil
+    assert u.maximum_projectioning_height == nil
+    assert u.workshop_highest["index"] == 9
+    assert u.stitching.performed == nil
+    assert u.stitching.airplane_receiver == nil
+    assert Enum.map(u.native_stock, & &1.id) == ~w(room:outer-u room:inner-u room:within-u)
+
+    assert Enum.map(u.stitching.letters, &Enum.map(&1.toes, fn toe -> toe.id end)) ==
+             List.duplicate(["leading", "trailing"], 4)
+
+    for chart <- ["A", "B"] do
+      signed = u.charts[chart]
+      assert signed.center == CardRelationings.point(u.center, chart)
+      assert signed.historical_return == Enum.reverse(signed.historical_inverse)
+      assert signed.inverse_residual < 1.0e-12
+      assert length(signed.tines) == 2
+      assert Enum.at(signed.slices, 12).point == signed.center
+    end
+
+    for held <- [
+          %{u | id: u.contrary.id},
+          %{u | cage_center: u.contrary.cage_center},
+          %{u | center: [15, 4, 0]},
+          %{u | tines: [hd(u.tines)]},
+          %{u | native_tines: []},
+          %{u | enclosure: []},
+          %{u | tines: [hd(u.tines), hd(u.tines)]},
+          put_in(u.zeroeth.direction, [0, 0, -1]),
+          put_in(u.historical_return.line, [[15, 3, 0], [15, 3, 2]]),
+          put_in(u.actual_return.finite_line, u.historical_return.line),
+          %{u | maximum_projectioning_height: 3}
+        ] do
+      refute ProjectioningLawU13.registered?(held)
+      assert {:error, [refusal]} = ProjectioningLaw.require_integrated(%{law | u13: held})
+      assert refusal =~ "U13"
+    end
+
+    displaced = put_in(letters, [Access.at(12), "samples", Access.at(4), "point"], [3, 3, 3])
+    assert %{refusal: refusal} = ProjectioningLaw.u13(displaced)
+    assert refusal =~ "U13 CENTER"
   end
 
   test "Harbor and Gauge Regarding keep the positive signed read and the actual block" do

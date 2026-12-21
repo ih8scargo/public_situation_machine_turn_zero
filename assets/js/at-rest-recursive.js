@@ -43,19 +43,20 @@ function outreadingReading(model, plane, chart, stage) {
       ". The shared terminal is unelected."
   } else if (stage === 6) {
     title = "PRETEND Return Line · N–M"
-    note = "Regarding TOWARD U. Return FROM the appointed N18/M19 boundary .72 in the ordered Letter register." +
+    note = "Regarding TOWARD appointed U13. Return FROM the appointed N18/M19 boundary .72 in the ordered Letter register." +
       " Prepared Cage comparisons " + signed.pretend_returns.map(candidate =>
         candidate.id + " · from " + fmt(candidate.from) + " · toward " + fmt(candidate.toward) +
         " · signed reverse " + fmt(candidate.reverse)).join(" · ") + ". COB makes no mark."
   } else if (stage === 7) {
-    title = "Actual Return Line · U TOWARD HERE held"
-    const candidates = lettering.actual?.candidates.map(row =>
-      row.id + " " + row.word + " · conditional center " + row.center.toFixed(2) +
-      (row.cage_point ? " · prepared Cage " + fmt(row.cage_point) : "")).join(" and ")
+    title = "Actual Return Line · appointed U13 TOWARD HERE"
+    const actual = lettering.actual
+    const appointed = actual?.appointed
+    const candidate = appointed && (appointed.id + " U13 · center " + appointed.center.toFixed(2) +
+      " · prepared Cage " + fmt(appointed.cage_point) + ". Contrary " + actual.contrary.id + " U5")
     const cuts = Object.entries(plane.rays).map(([name, ray]) =>
       name + " " + fmt(ray.origin) + (ray.hit ? " · near-face t " + ray.hit.parameter.toFixed(6) : " · parallel"))
-    note = (candidates ?? lettering.refusal) +
-      ". The prepared Cage coordinates retain their source frame. Actual U requires an appointed same-occurrence spatial address and a finite directed cut toward seated HERE." +
+    note = (candidate ?? lettering.refusal) +
+      ". The mounted Return is held for a signed same-occurrence transfer and finite cut toward seated HERE." +
       " Light stands independently OVER ACROSS. Existing " + cuts.join(" · ") + "."
   } else if (!coil) {
     const gallery = signed.gallery
@@ -382,7 +383,9 @@ export class RecursiveRegarding {
       const order=lily.intervals.map(row=>(reverse?row.reverse_addresses:row.addresses).join(" → "))
       const note=(reverse?lily.returning:lily.outgoing)+
         ". Workshop source comparisons "+order.join(" and ")+
-        ". Opposite readings reverse each source segment. The installed directional assignment and Snail-to-Harbor receiver remain open."
+        ". "+(reverse?"Returning FIVE → THREE, with FOUR intervening WEDGING.":"Outgoing TWO → THREE.")+
+        " Opposite readings reverse each Workshop segment. The named Motor Card offices have separate source addresses. "+
+        "The installed directional assignment and Snail-to-Harbor receiver remain open."
       return {title:"Lily Pad LANDINGINGS · Workshop source", note, count:2,index:this.stage,
         focus:this.focus,aspect:this.aspect,chart:this.side,
         bindings:endpoints.map((row,i)=>({id:order[i],source:lily.source,point:row[reverse?1:0]}))}
@@ -407,6 +410,34 @@ export class RecursiveRegarding {
         {id:"Monitor",source:"TraversalingPurchase.medium/0 · wedging",point:body.monitor}
       ],focus:this.focus,aspect:this.aspect,chart:this.side,index:null,
         embodying:{input,plane,line,diagonal:body.unit_diagonal,placement:body.sacral_to_monitor}}
+    }
+    if (this.focus==="u13-law") {
+      const model=a.outreading.u13
+      if (model.refusal) return {title:"U13 source held",note:model.refusal,bindings:[],
+        focus:this.focus,aspect:this.aspect,chart:this.side,index:null}
+      const signed=model.charts[this.side], stage=this.stage
+      const slice=signed.slices[stage-4]
+      const fmt=p=>"["+p.map(value=>value.toFixed(6)).join(", ")+"]"
+      const title = slice ? "Transverse slice · "+slice.glyph+slice.index :
+        ["U13 · fixed ZEROETH Bearing","U WITHIN U · native Toy Box","Ordered Workshop curvature","COB course and Doll Toe offices"][stage]
+      const note = slice ?
+        "Source "+slice.id+" · point "+fmt(slice.point)+" · ordered basis "+slice.basis.map(fmt).join(" / ")+
+        ". The neighboring source points retain their order. U13 keeps the fixed governing reference." :
+        [
+          "Appointed U13 · 12 + 1 + 12 · center .50 · fixed Calibrationing axis "+fmt(signed.zeroeth.direction)+
+            ". The two UPSTANDING tines and reversed historical line from CENTER retain the Workshop frame. "+
+            "The actual finite Return and maximum mounted height remain held.",
+          "Three native stocks retain their separate identities. 180° toward 135° leaves 45°. N18→U13 signed "+
+            fmt(signed.locking)+". The historical arrival is coplanar. The mounting and operative LOCKING remain held.",
+          "THE / PUBLIC cubic proceeds through the inherited SITUATION and MACHINE courses. Five FROMs: "+
+            model.historical_froms.join(" · ")+". The historical height comparison and appointed U13 physical office have separate scope.",
+          "The historical ROOM specimen retains the COB pointing course and each distinct Leading and Trailing Toe. "+
+            "The Doll’s stitch and the Airplane’s same-source receiver remain held."
+        ][stage]
+      return {title,note,bindings:[{id:slice?.id ?? model.id,source:model.authority,point:slice?.point ?? signed.center}],
+        count:4+signed.slices.length,index:stage,focus:this.focus,aspect:this.aspect,chart:this.side,
+        u13:{id:model.id,center:signed.center,normalized:model.normalized_center,zeroeth:signed.zeroeth,
+          historical_return:signed.historical_return,actual_return:model.actual_return,inverse_residual:signed.inverse_residual,slice}}
     }
     if (this.focus==="outreading") {
       const read = outreadingReading(a.outreading,a.planes.charts[this.side][0],this.side,this.stage)
@@ -605,6 +636,40 @@ export class RecursiveRegarding {
         for (const foot of input.feet) mark(plane.corners[foot-1],color.blocked)
         line(previewLine(plane,input).points,color.active)
       }
+    }
+    if (this.focus==="u13-law") {
+      const data=a.outreading.u13.charts?.A
+      if (data && this.stage===0) {
+        line(data.enclosure,color.six,outlined)
+        for (const tine of data.tines) line(tine.endpoints,color.four)
+        line(data.zeroeth.line)
+        line(data.historical_return,color.outer,comparison)
+        mark(data.center)
+      } else if (data && this.stage===1) {
+        for (const item of data.native_stock)
+          for (const path of item.lines) line(path,item.id==="room:inner-u"?color.six:color.four)
+      } else if (data && this.stage===3) {
+        line(data.stitching.cob,color.outer)
+        for (const item of data.stitching.letters) {
+          const toes=item.toes.map(toe=>toe.point)
+          line(toes,color.four)
+          mark(toes[0],color.six)
+          mark(toes[1],color.active)
+        }
+      } else if (data) {
+        line(data.opening,color.six)
+        line(data.situation,color.four)
+        line(data.machine,color.outer)
+        const spot=data.slices[this.stage-4]
+        if (spot) {
+          line(spot.bracket,color.outer,comparison)
+          for (const axis of spot.basis)
+            line([spot.point,vector(spot.point).addScaledVector(vector(axis),.65).toArray()],color.active)
+          mark(spot.point)
+        } else {
+          for (const index of a.outreading.u13.historical_froms) mark(data.slices[index-1].point)
+        }
+      } else mark(a.center)
     }
     if (this.focus==="outreading") {
       const native = a.outreading.charts.A

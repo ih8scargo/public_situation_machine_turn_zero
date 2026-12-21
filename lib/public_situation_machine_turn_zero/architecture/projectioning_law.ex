@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     AtRestNativeIII,
     CardRelationings,
     HarborMouthing,
+    ProjectioningLawU13,
     HornTunneling,
     InscriptionResolution
   }
@@ -32,10 +33,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   def read(phase), do: read(phase, InscriptionResolution.letters())
 
   def read(phase, source_letters) do
+    catalogue = catalogue(source_letters)
+
     %{
       authority: @authority,
       obligations: ["CI-085", "CI-086"],
-      catalogue: catalogue(source_letters),
+      catalogue: catalogue,
+      u13: ProjectioningLawU13.read(catalogue, source_letters),
       opening: %{
         address: [18, 19],
         registered_boundary: 18 / 25,
@@ -57,13 +61,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
   @doc "Require native source identity before evaluating the incomplete installed qualification."
   def require_integrated(%{catalogue: %{refusal: refusal}}), do: {:error, [refusal]}
 
-  def require_integrated(%{catalogue: %{letters: [_ | _]}}) do
+  def require_integrated(%{catalogue: %{letters: [_ | _]}, u13: %{refusal: refusal}}),
+    do: {:error, [refusal]}
+
+  def require_integrated(%{catalogue: %{letters: [_ | _]}, u13: u13}) do
+    if ProjectioningLawU13.registered?(u13) do
+      integrated_requirements()
+    else
+      {:error,
+       [
+         "The exact appointed U13 CENTER, two UPSTANDING tines, ZEROETH Bearing and signed Return are required."
+       ]}
+    end
+  end
+
+  def require_integrated(%{catalogue: %{letters: [_ | _]}}),
+    do: {:error, ["The appointed U13 geometric offices are unregistered."]}
+
+  defp integrated_requirements do
     {:error,
      [
        "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
        "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
        "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
-       "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+       "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver.",
+       "Mounted U13 maximum UP height, two UPSTANDING tines, CENTER, ZEROETH Bearing and finite FROM CENTER Return TOWARD HERE."
      ]}
   end
 
@@ -222,6 +244,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
 
   def horn_release(_, _),
     do: {:error, "The Horn refuses the wrong receiving locality."}
+
+  def u13(source_letters) when is_list(source_letters),
+    do: ProjectioningLawU13.read(catalogue(source_letters), source_letters)
 
   def catalogue(source_letters) when is_list(source_letters) do
     identities =
