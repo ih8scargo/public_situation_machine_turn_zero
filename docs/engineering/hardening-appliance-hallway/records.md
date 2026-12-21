@@ -1195,3 +1195,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-146 Standing UPON NINTH
 
 [Signed Return](bill-xxii-janusite-atlas/standing-upon-ninth-cr146-xxv.md) · B-first adjoining planes, signed returns and supported receiver.
+
+## Bill Green XXVI · CR-147 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr147-xxvi.md) · ONE Flag OVER ACROSS. OAG .72, center ZERO and differentiated Return Lines received. AT REST YELLOW.
