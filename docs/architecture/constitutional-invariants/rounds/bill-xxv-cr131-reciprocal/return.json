@@ -1,0 +1,362 @@
+{
+  "entry": {
+    "commit": "f9e9f6d831840423f3f3e9323696603deb572fa4",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr131-reciprocal/entry.json"
+  },
+  "candidate": "6c23dcf7807e44d97bda2db9e493dddb5d4b534d",
+  "executable": {
+    "commit": "9baeb12e8936a2f074545e0959067b58f1e5a3ac",
+    "profile": "Read-only Git source and bounded numerical witness. Compare the pinned CR-130 Bill source ee09d447 with independently published Gobbs executable 6de3993c as external evidence."
+  },
+  "register": {
+    "commit": "6c23dcf7807e44d97bda2db9e493dddb5d4b534d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr131-reciprocal/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-cr131-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Carry the registered office The ZEROETH BEARINGING THROUGH the center of each Square and its existing scoped witnesses forward."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE LAWFUL QUADRANGLING MENTING and its existing scoped witnesses forward."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Carry the registered office The rigid SIX CUBICAL framing and its differentiated Groundward Standing and its existing scoped witnesses forward."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Keep S, the sacral point, shaft foot and prepared rail start distinct."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Keep the filed 45-degree ribbon pose and the finite adverse width."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Sail Cloth installation and material receipt remain held."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant Camera locality at the ceiling of the Snail House and its existing scoped witnesses forward."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant Camera THREE UP FROM the Table and its existing scoped witnesses forward."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Preserve the exact TURN and predecessor through the elected source."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Carry the registered office The FOUR-extent constitutional span of the transverse SEAM and its existing scoped witnesses forward."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Carry the registered office The originating Theatre Groundward Standing and its existing scoped witnesses forward."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The Gallery address remains a prepared comparison pending same-occurrence reception."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Carry the registered office YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE and its existing scoped witnesses forward."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Two finite XT wall cuts and the .085 per-side excess withhold passage for the filed pose."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Carry the registered office The Snail House and its inherited curvature and its existing scoped witnesses forward."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Preserve the rim candidate and the independent finite Table stock interval. The dividing face and bearing remain held."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Recompute the signed +Y unit from the named Table rim candidate to COB."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Carry the registered office The continuing Globular and Square COB and its existing scoped witnesses forward."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Carry the registered office The inherited articulated points of the COB and its existing scoped witnesses forward."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Preserve the paired WEDGE interference, first XT noncontact certificate and the separate YT cuts."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "The elected N18 Cage is separated from the filed Needle shaft. The authored ribbon-to-receiver binding remains open."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Movement Six keeps the Needle assembly while the Wheel and Stringing enter supported Piping. Actual stitching remains held."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Carry the registered office Local ZERO TO ONE XT TO XT and its existing scoped witnesses forward."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Retain the hold on consequential TURN and the same authored occurrence."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Carry the registered office RE-SOUNDING and its existing scoped witnesses forward."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Carry the registered office The Groundward Folder File and GROUNDING EN-STANDING-MENTING and its existing scoped witnesses forward."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "The staged ribbon carries no verified binding to the elected File mark and ordered receiver."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Carry the registered office Observationary Netting and its existing scoped witnesses forward."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Independently clip the same endpoints in both directions and retain custody."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Carry the registered office The invariant aperture and its shared projected picking and its existing scoped witnesses forward."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Recompute signed OAG decomposition and the parked one-vector identity."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Staging retains the pinned File evidence. Actual load and material resolution remain held."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Keep the prepared signed comparison and the held finite native receiver."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Carry the registered office Conjoint fixed Table and particular Snail House Camera offices and its existing scoped witnesses forward."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Carry the registered office Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND and its existing scoped witnesses forward."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "Keep the separate COB reference, stock passages and authored scope. Mounted fitment remains held."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Keep the ordered THROUGH skins and both .01 purchases. The receiving patch remains held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE PROJECTIONING LAW and its existing scoped witnesses forward."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Carry the registered office THE ENABLING-MENTING LAW and its existing scoped witnesses forward."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The parked first reverse displacement does not witness an evolving tick sequence."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Keep the native and signed B receiver endpoints, ordered faces and same-source reverse."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Recomputed bidirectional convex mesh clipping, inverse, N18 supporting separation, Table and helical comparisons and synthetic parked-vector identities. Traced the exact File, mark and receiver join.",
+      "evidence": {
+        "commit": "6c23dcf7807e44d97bda2db9e493dddb5d4b534d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-cr131-xxv.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The read-only XXV witness carries the separate CR-130 ordinary NN and ONMO evidence. Fresh native/browser replay and full Engineering precommit/postflight remain open."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Recovered the published Gobbs and Earline Returns and Tail B custody. Installed support and independent operative Sounding remain held."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Public artifact, index, role pointer and Gobbs delivery readback follow the sealed Return."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The inherited Hallway register check and unchanged Invariants preflight passed.",
+      "evidence": {
+        "commit": "6c23dcf7807e44d97bda2db9e493dddb5d4b534d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-cr131-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Preserve actual mounting and finite passage, independent A/B source and receiver authority, forward Light, File/TERM/TURN, elected Pocketing, LOCK, retained PINNING and material receipt holds.",
+    "Preserve privacy, the Groundward File Explorer bridge hold, and separate acquisition, integration, deployment, release and Human acceptance holds.",
+    "RE-SOUNDING PENDING UN-BUTTONING. Preserve all CR-131 SIX dispositions, including IA-03, full postflight and precommit, and the distinction between staging, supported load and acquired Standing."
+  ]
+}
