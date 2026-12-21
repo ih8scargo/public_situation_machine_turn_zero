@@ -651,3 +651,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-139 Receiving Return](earline-head-cr139-receiving.md)
 - [EARLINE FROM HERE · Head A · XXXVI · CR-139 Independent Sounding Return](earline-head-cr139-sounding.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-140 Receiving Return](earline-tail-cr140-pulling-five.md#receiving-return)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-140 Receiving Return](earline-head-cr140-receiving.md)
