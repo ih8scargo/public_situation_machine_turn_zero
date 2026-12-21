@@ -1,0 +1,3551 @@
+{
+  "build": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+  "charts": {
+    "A": {
+      "context": {
+        "build": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+        "turn": 0,
+        "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+        "card": 0
+      },
+      "reseating_purchase": {
+        "prepared": {
+          "address": [
+            0,
+            0
+          ],
+          "origin": null,
+          "source": "native view",
+          "direction": null,
+          "turn": 0,
+          "office": "AT APPROACH · RE-SEATING affords Regard",
+          "bearing": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                -0.07871697646938046,
+                0.7820168017468047,
+                0.618266414582919
+              ],
+              "toward": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ]
+            },
+            "tail": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.5840137749657793,
+                -0.7988198016367786,
+                0.1442734735257944
+              ],
+              "from": [
+                3.9477805441948335,
+                1.9215560648179282,
+                -2.1028007551440044
+              ],
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "signed": 0.19831786254441763,
+                "parameter": 1.0,
+                "point": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "toward": [
+                0.6332377902572627,
+                0.0,
+                -0.773957299203321
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  2.8944603682904564,
+                  -0.3700000000000001,
+                  -0.5022287162074637
+                ],
+                [
+                  5.427411529319507,
+                  -0.3700000000000001,
+                  -3.5980579130207477
+                ],
+                [
+                  5.427411529319507,
+                  3.63,
+                  -3.5980579130207477
+                ],
+                [
+                  2.8944603682904564,
+                  3.63,
+                  -0.5022287162074637
+                ]
+              ]
+            },
+            "toes": [
+              [
+                3.0,
+                2.8997922421184876,
+                -3.0144123113404784
+              ],
+              [
+                3.0426556567225282,
+                2.9014999181114387,
+                -2.955193273313465
+              ]
+            ],
+            "signed_degrees": 64.58698724363488,
+            "reversed_degrees": -64.58698724363488
+          },
+          "authored": false,
+          "eye_target": null,
+          "body_to_head_viewpoint": null,
+          "budget": {
+            "term": null,
+            "phase": "prepared",
+            "receiver": [
+              0,
+              0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "road": {
+                "chord": 1.6860901518009055,
+                "developed": 1.825054052722123,
+                "interval": [
+                  0,
+                  0.22813175659026538
+                ],
+                "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+              },
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/01",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "secured": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "gathered": null,
+              "remaining_supply": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified"
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 1.825054052722123,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.22813175659026538
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/01",
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            }
+          },
+          "held_budget": {
+            "term": null,
+            "phase": "held",
+            "receiver": [
+              0,
+              0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "road": {
+                "chord": 1.6860901518009055,
+                "developed": 1.825054052722123,
+                "interval": [
+                  0,
+                  0.22813175659026538
+                ],
+                "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+              },
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/01",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "secured": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "gathered": null,
+              "remaining_supply": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified"
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 1.825054052722123,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.22813175659026538
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/01",
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            }
+          }
+        },
+        "acquired": null,
+        "body": {
+          "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+          "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+          "screen": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "native_seated_frame": {
+            "id": "seated-eye-comparison",
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+            "axes": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "local_zero": [
+              0,
+              0
+            ],
+            "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison",
+            "human_appointed_frame": null
+          },
+          "monitor_stock_extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "local_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "original_offset": {
+            "return": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                0,
+                -2
+              ]
+            ],
+            "length": 1.4142135623730951,
+            "from": [
+              3,
+              0,
+              -2
+            ],
+            "toward": [
+              3,
+              1,
+              -3
+            ],
+            "displacement": [
+              0,
+              1,
+              -1
+            ],
+            "oag": {
+              "across": 0,
+              "up_by": 2,
+              "out_by": -1.4142135623730951
+            }
+          },
+          "same_apparatus_comparison": {
+            "degrees": 180,
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ],
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ],
+            "installed_pose": null
+          }
+        },
+        "holding": {
+          "handle": {
+            "source": "Computatorium.reference/0 · working transverse Bar",
+            "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+            "bar": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "native_marks": [
+              [
+                1.8,
+                2.4,
+                -1
+              ],
+              [
+                4.2,
+                2.4,
+                -1
+              ]
+            ],
+            "marks_body_local": [
+              [
+                0.021631084341556583,
+                2.7779235755404295,
+                -0.37854683283166635
+              ],
+              [
+                -2.113043905038749,
+                1.718877578196403,
+                -0.6641764272783716
+              ]
+            ],
+            "table_nozzle": [
+              6,
+              3.02,
+              -2
+            ],
+            "coupling": null
+          },
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "source": "FurnishingSurface.ordinary_proposal/1 · working Table and AKIMBO",
+          "rooming": "ROOMING/01",
+          "pointings": {
+            "left": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  1.4,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.4,
+                  5.050753362380551,
+                  -0.3742621398390765
+                ]
+              ],
+              "stations": [
+                1,
+                0
+              ],
+              "inverse_residual": 0.0,
+              "fold_degrees": [
+                9.0,
+                0.0
+              ],
+              "restored": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "common": 0.5,
+              "differential": -0.5,
+              "corner_error": 0.6276727658227595,
+              "grip_margins": [
+                0.8000000000000003,
+                1.2
+              ],
+              "finite_cut": null,
+              "operative_receipt": null
+            },
+            "right": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.4,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.4,
+                  5.050753362380551,
+                  -0.3742621398390765
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "stations": [
+                0,
+                1
+              ],
+              "inverse_residual": 0.0,
+              "fold_degrees": [
+                0.0,
+                9.0
+              ],
+              "restored": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "common": 0.5,
+              "differential": 0.5,
+              "corner_error": 0.6276727658227595,
+              "grip_margins": [
+                1.2,
+                0.8000000000000003
+              ],
+              "finite_cut": null,
+              "operative_receipt": null
+            }
+          },
+          "authorized_pointing": null
+        },
+        "chart": "A",
+        "authority": "eeffc8238df809411484da1af3ddd1a80319ffb8",
+        "chart_transform": {
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "clasped_purchase": null,
+        "correspondence": {
+          "source": "ReceivedHailing.bind_reseating/4 · authorized Observationing Harbor",
+          "required": "Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence.",
+          "approaching_role": "TF · elected Hailing",
+          "receiving_role": "FT · explicit owner-local receiving",
+          "local_authorization": "Recover the actual Hailing and receiving election in the existing Harbor.",
+          "toe_twist": {
+            "pivot": null,
+            "degrees_appointed": 180,
+            "axis": null,
+            "mounted_receipt": null
+          },
+          "purchasing_point": null
+        },
+        "advances_on_regard": false
+      }
+    },
+    "B": {
+      "context": {
+        "build": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+        "turn": 0,
+        "geometry_revision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+        "card": 0
+      },
+      "reseating_purchase": {
+        "prepared": {
+          "address": [
+            0,
+            0
+          ],
+          "origin": null,
+          "source": "native view",
+          "direction": null,
+          "turn": 0,
+          "office": "AT APPROACH · RE-SEATING affords Regard",
+          "bearing": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                -0.07871697646938047,
+                0.6182664145829193,
+                -0.7820168017468045
+              ],
+              "toward": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "point": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ]
+            },
+            "tail": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "direction": [
+                0.5840137749657792,
+                0.14427347352579467,
+                0.7988198016367787
+              ],
+              "from": [
+                6.947780544194833,
+                2.917199244855995,
+                -1.5215560648179283
+              ],
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "signed": 0.19831786254441763,
+                "parameter": 1.0,
+                "point": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "toward": [
+                0.6332377902572626,
+                -0.773957299203321,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  5.894460368290456,
+                  4.517771283792536,
+                  0.77
+                ],
+                [
+                  8.427411529319507,
+                  1.4219420869792518,
+                  0.77
+                ],
+                [
+                  8.427411529319507,
+                  1.4219420869792518,
+                  -3.23
+                ],
+                [
+                  5.894460368290456,
+                  4.517771283792536,
+                  -3.23
+                ]
+              ]
+            },
+            "toes": [
+              [
+                6.0,
+                2.005587688659521,
+                -2.4997922421184877
+              ],
+              [
+                6.042655656722529,
+                2.0648067266865344,
+                -2.501499918111439
+              ]
+            ],
+            "signed_degrees": 64.58698724363488,
+            "reversed_degrees": -64.58698724363488
+          },
+          "authored": false,
+          "eye_target": null,
+          "body_to_head_viewpoint": null,
+          "budget": {
+            "term": null,
+            "phase": "prepared",
+            "receiver": [
+              0,
+              0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "road": {
+                "chord": 1.6860901518009055,
+                "developed": 1.825054052722123,
+                "interval": [
+                  0,
+                  0.22813175659026538
+                ],
+                "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+              },
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/01",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "secured": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "gathered": null,
+              "remaining_supply": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified"
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 1.825054052722123,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.22813175659026538
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/01",
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            }
+          },
+          "held_budget": {
+            "term": null,
+            "phase": "held",
+            "receiver": [
+              0,
+              0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "road": {
+                "chord": 1.6860901518009055,
+                "developed": 1.825054052722123,
+                "interval": [
+                  0,
+                  0.22813175659026538
+                ],
+                "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+              },
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/01",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "secured": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "gathered": null,
+              "remaining_supply": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified"
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 1.825054052722123,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.22813175659026538
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/01",
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "registration": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            }
+          }
+        },
+        "acquired": null,
+        "body": {
+          "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+          "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+          "screen": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "native_seated_frame": {
+            "id": "seated-eye-comparison",
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+            "axes": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "local_zero": [
+              0,
+              0
+            ],
+            "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison",
+            "human_appointed_frame": null
+          },
+          "monitor_stock_extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "local_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "original_offset": {
+            "return": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "length": 1.4142135623730951,
+            "from": [
+              6.0,
+              3.0199999999999996,
+              0.3999999999999999
+            ],
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            "displacement": [
+              0.0,
+              -1.0,
+              -1.0
+            ],
+            "oag": {
+              "across": 0.0,
+              "up_by": 0.0,
+              "out_by": -1.4142135623730951
+            }
+          },
+          "same_apparatus_comparison": {
+            "degrees": 180,
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ],
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ],
+            "installed_pose": null
+          }
+        },
+        "holding": {
+          "handle": {
+            "source": "Computatorium.reference/0 · working transverse Bar",
+            "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+            "bar": [
+              [
+                4.8,
+                4.02,
+                -0.7
+              ],
+              [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            ],
+            "native_marks": [
+              [
+                4.8,
+                4.02,
+                -2.0
+              ],
+              [
+                7.2,
+                4.02,
+                -2.0
+              ]
+            ],
+            "marks_body_local": [
+              [
+                0.02163108434155675,
+                2.7779235755404295,
+                -0.37854683283166624
+              ],
+              [
+                -2.1130439050387495,
+                1.718877578196403,
+                -0.6641764272783716
+              ]
+            ],
+            "table_nozzle": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ],
+            "coupling": null
+          },
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "source": "FurnishingSurface.ordinary_proposal/1 · working Table and AKIMBO",
+          "rooming": "ROOMING/01",
+          "pointings": {
+            "left": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  4.4,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.4,
+                  4.645737860160923,
+                  -4.65075336238055
+                ]
+              ],
+              "stations": [
+                1,
+                0
+              ],
+              "inverse_residual": 0.0,
+              "fold_degrees": [
+                9.0,
+                0.0
+              ],
+              "restored": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "common": 0.5,
+              "differential": -0.5,
+              "corner_error": 0.6276727658227595,
+              "grip_margins": [
+                0.8000000000000003,
+                1.2
+              ],
+              "finite_cut": null,
+              "operative_receipt": null
+            },
+            "right": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.4,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.4,
+                  4.645737860160923,
+                  -4.65075336238055
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "stations": [
+                0,
+                1
+              ],
+              "inverse_residual": 0.0,
+              "fold_degrees": [
+                0.0,
+                9.0
+              ],
+              "restored": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "common": 0.5,
+              "differential": 0.5,
+              "corner_error": 0.6276727658227595,
+              "grip_margins": [
+                1.2,
+                0.8000000000000003
+              ],
+              "finite_cut": null,
+              "operative_receipt": null
+            }
+          },
+          "authorized_pointing": null
+        },
+        "chart": "B",
+        "authority": "eeffc8238df809411484da1af3ddd1a80319ffb8",
+        "chart_transform": {
+          "origin": [
+            3.0,
+            5.02,
+            0.3999999999999999
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "clasped_purchase": null,
+        "correspondence": {
+          "source": "ReceivedHailing.bind_reseating/4 · authorized Observationing Harbor",
+          "required": "Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence.",
+          "approaching_role": "TF · elected Hailing",
+          "receiving_role": "FT · explicit owner-local receiving",
+          "local_authorization": "Recover the actual Hailing and receiving election in the existing Harbor.",
+          "toe_twist": {
+            "pivot": null,
+            "degrees_appointed": 180,
+            "axis": null,
+            "mounted_receipt": null
+          },
+          "purchasing_point": null
+        },
+        "advances_on_regard": false
+      }
+    }
+  },
+  "fixture": "Unoccupied synthetic source comparison. No acquired File or mounting.",
+  "developed_clasped": {
+    "prepared": {
+      "turn": 3,
+      "charts": {
+        "A": null,
+        "B": null
+      },
+      "supported_receipt": null
+    },
+    "build": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+    "taken": {
+      "turn": 4,
+      "charts": {
+        "A": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": true,
+          "turn": 4,
+          "standing": "PROVISIONALLY PINNED",
+          "chart": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              6.6000000000000005,
+              3.02,
+              -2
+            ],
+            "inherited": [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              7.6000000000000005,
+              3.02,
+              -2.0
+            ],
+            "zeroeth": {
+              "axis": [
+                1,
+                0.0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        },
+        "B": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": true,
+          "turn": 4,
+          "standing": "PROVISIONALLY PINNED",
+          "chart": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              9.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "inherited": [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              10.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "zeroeth": {
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "toward": [
+                7.0,
+                4.02,
+                -2.0
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        }
+      },
+      "supported_receipt": null
+    },
+    "first_opening": {
+      "turn": 4,
+      "charts": {
+        "A": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": false,
+          "turn": 4,
+          "standing": "PROVISIONALLY PINNED",
+          "chart": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              6.6000000000000005,
+              3.02,
+              -2
+            ],
+            "inherited": [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              7.6000000000000005,
+              3.02,
+              -2.0
+            ],
+            "zeroeth": {
+              "axis": [
+                1,
+                0.0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        },
+        "B": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": false,
+          "turn": 4,
+          "standing": "PROVISIONALLY PINNED",
+          "chart": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              9.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "inherited": [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              10.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "zeroeth": {
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "toward": [
+                7.0,
+                4.02,
+                -2.0
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        }
+      },
+      "supported_receipt": null
+    },
+    "carried": {
+      "turn": 5,
+      "charts": {
+        "A": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": true,
+          "turn": 5,
+          "standing": "Retained exact taken Purchase",
+          "chart": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              6.6000000000000005,
+              3.02,
+              -2
+            ],
+            "inherited": [
+              0.6332377902572627,
+              0.0,
+              -0.773957299203321
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              7.6000000000000005,
+              3.02,
+              -2.0
+            ],
+            "zeroeth": {
+              "axis": [
+                1,
+                0.0,
+                0
+              ],
+              "degrees": 0,
+              "face": "A",
+              "from": [
+                3,
+                2.4,
+                -1
+              ],
+              "toward": [
+                4,
+                2.4,
+                -1
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        },
+        "B": {
+          "source": "ClaspedPassage.advance/3 · ClaspedSections.receiving_purchase/1",
+          "taken": true,
+          "turn": 5,
+          "standing": "Retained exact taken Purchase",
+          "chart": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "bearingFromZeroeth": 0.0,
+            "direction": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "fromHERE": [
+              9.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "inherited": [
+              0.6332377902572626,
+              -0.773957299203321,
+              0.0
+            ],
+            "signedDegrees": -50.71059313749964,
+            "toward": [
+              10.600000000000001,
+              3.0199999999999996,
+              -2.62
+            ],
+            "zeroeth": {
+              "axis": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "degrees": 0,
+              "face": "B",
+              "from": [
+                6.0,
+                4.02,
+                -2.0
+              ],
+              "toward": [
+                7.0,
+                4.02,
+                -2.0
+              ],
+              "width": 0
+            }
+          },
+          "preceding": 3,
+          "preceding_bearing": 0,
+          "ordered_toe_addresses": [
+            "Table support begins",
+            "Tail at Table receiving address"
+          ],
+          "reverse_degrees": 50.71059313749964,
+          "through_fit": null
+        }
+      },
+      "supported_receipt": null
+    }
+  },
+  "ordinary_synthetic": {
+    "build": "b79ea5d75c6b1a4fa8923899bbe1a1ab554d8e77",
+    "charts": {
+      "A": {
+        "prepared": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "origin": null,
+          "source": "preceding material TURN",
+          "direction": null,
+          "turn": 1,
+          "office": "AT APPROACH · RE-SEATING affords Regard",
+          "bearing": 50.98675990920441,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ]
+            },
+            "tail": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "signed": 0.40029172580530936,
+                "parameter": 1.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "toward": [
+                -0.20274205695560443,
+                0.0,
+                -0.9792321779544473
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ]
+            },
+            "toes": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_degrees": 129.43144043187002,
+            "reversed_degrees": -129.43144043187002
+          },
+          "authored": false,
+          "budget": {
+            "term": null,
+            "phase": "prepared",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          },
+          "body_to_head_viewpoint": null,
+          "eye_target": null,
+          "held_budget": {
+            "term": null,
+            "phase": "held",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          }
+        },
+        "acquired": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "turn": 1,
+          "office": "RE-STEP · filed computational purchase",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "marks": 31,
+          "writing": [
+            1.0,
+            2.4,
+            -1.0
+          ],
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ]
+            },
+            "tail": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "inside": true,
+                "parameter": 1.0,
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "signed": 0.40029172580530936,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "toward": [
+                -0.20274205695560443,
+                0.0,
+                -0.9792321779544473
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "corners": [
+                [
+                  5.903845430046717,
+                  -0.3700000000000001,
+                  1.0025781600197652
+                ],
+                [
+                  5.092877202224299,
+                  -0.3700000000000001,
+                  -2.914350551798024
+                ],
+                [
+                  5.092877202224299,
+                  3.63,
+                  -2.914350551798024
+                ],
+                [
+                  5.903845430046717,
+                  3.63,
+                  1.0025781600197652
+                ]
+              ]
+            },
+            "toes": [
+              [
+                3.0,
+                2.8609255408575494,
+                -3.1937721491473314
+              ],
+              [
+                3.0917959709832554,
+                2.9037640643574316,
+                -3.0918722130594625
+              ]
+            ],
+            "signed_degrees": 129.43144043187002,
+            "reversed_degrees": -129.43144043187002
+          },
+          "preceding": null,
+          "budget": {
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "phase": "filed",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": {
+              "material": "card-pretend/9",
+              "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+              "turn": 1
+            },
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "retained computational reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          },
+          "bearing_source": "directed optical election",
+          "debit_on_reciprocal_read": 0,
+          "locked_bearing": 50.98675990920441,
+          "mounted_head_tail": null,
+          "preceding_bearing": null
+        },
+        "body": {
+          "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+          "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+          "screen": [
+            3.0,
+            2.4,
+            -1.0
+          ],
+          "local_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "monitor_stock_extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "native_seated_frame": {
+            "id": "seated-eye-comparison",
+            "origin": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+            "axes": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                -1
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "local_zero": [
+              0,
+              0
+            ],
+            "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison",
+            "human_appointed_frame": null
+          },
+          "original_offset": {
+            "return": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                0,
+                -2
+              ]
+            ],
+            "length": 1.4142135623730951,
+            "from": [
+              3,
+              0,
+              -2
+            ],
+            "toward": [
+              3,
+              1,
+              -3
+            ],
+            "displacement": [
+              0,
+              1,
+              -1
+            ],
+            "oag": {
+              "across": 0,
+              "out_by": -1.4142135623730951,
+              "up_by": 2
+            }
+          },
+          "same_apparatus_comparison": {
+            "degrees": 180,
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "installed_pose": null,
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ],
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ]
+          }
+        },
+        "holding": {
+          "handle": {
+            "source": "Computatorium.reference/0 · working transverse Bar",
+            "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+            "bar": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "coupling": null,
+            "marks_body_local": [
+              [
+                0.021631084341556583,
+                2.7779235755404295,
+                -0.37854683283166635
+              ],
+              [
+                -2.113043905038749,
+                1.718877578196403,
+                -0.6641764272783716
+              ]
+            ],
+            "native_marks": [
+              [
+                1.8,
+                2.4,
+                -1
+              ],
+              [
+                4.2,
+                2.4,
+                -1
+              ]
+            ],
+            "table_nozzle": [
+              6,
+              3.02,
+              -2
+            ]
+          },
+          "table": [
+            3.7507660503249376,
+            1.025,
+            -0.017704853047303033
+          ],
+          "source": "FurnishingSurface.ordinary_proposal/1 · working Table and AKIMBO",
+          "rooming": "ROOMING/01",
+          "authorized_pointing": null,
+          "pointings": {
+            "left": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  1.4,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.4,
+                  5.050753362380551,
+                  -0.3742621398390765
+                ]
+              ],
+              "stations": [
+                1,
+                0
+              ],
+              "inverse_residual": 0.0,
+              "common": 0.5,
+              "differential": -0.5,
+              "restored": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "corner_error": 0.6276727658227595,
+              "fold_degrees": [
+                9.0,
+                0.0
+              ],
+              "finite_cut": null,
+              "grip_margins": [
+                0.8000000000000003,
+                1.2
+              ],
+              "operative_receipt": null
+            },
+            "right": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.4,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.4,
+                  5.050753362380551,
+                  -0.3742621398390765
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "stations": [
+                0,
+                1
+              ],
+              "inverse_residual": 0.0,
+              "common": 0.5,
+              "differential": 0.5,
+              "restored": [
+                [
+                  1.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  1.0999999999999996,
+                  -1.0
+                ],
+                [
+                  5.0,
+                  5.1,
+                  -1.0
+                ],
+                [
+                  1.0,
+                  5.1,
+                  -1.0
+                ]
+              ],
+              "corner_error": 0.6276727658227595,
+              "fold_degrees": [
+                0.0,
+                9.0
+              ],
+              "finite_cut": null,
+              "grip_margins": [
+                1.2,
+                0.8000000000000003
+              ],
+              "operative_receipt": null
+            }
+          }
+        },
+        "chart": "A",
+        "authority": "eeffc8238df809411484da1af3ddd1a80319ffb8",
+        "correspondence": {
+          "source": "ReceivedHailing.bind_reseating/4 · authorized Observationing Harbor",
+          "required": "Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence.",
+          "approaching_role": "TF · elected Hailing",
+          "local_authorization": "Recover the actual Hailing and receiving election in the existing Harbor.",
+          "purchasing_point": null,
+          "receiving_role": "FT · explicit owner-local receiving",
+          "toe_twist": {
+            "pivot": null,
+            "axis": null,
+            "mounted_receipt": null,
+            "degrees_appointed": 180
+          }
+        },
+        "clasped_purchase": null,
+        "advances_on_regard": false,
+        "chart_transform": {
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "axes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "B": {
+        "prepared": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "origin": null,
+          "source": "preceding material TURN",
+          "direction": null,
+          "turn": 1,
+          "office": "AT APPROACH · RE-SEATING affords Regard",
+          "bearing": 50.98675990920441,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                0.47089314768550494,
+                0.7665115911219278,
+                -0.4367145797183427
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "point": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ]
+            },
+            "tail": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "signed": 0.40029172580530936,
+                "parameter": 1.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "toward": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  -3.23
+                ],
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  -3.23
+                ]
+              ]
+            },
+            "toes": [
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ],
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ]
+            ],
+            "signed_degrees": 129.43144043186996,
+            "reversed_degrees": -129.43144043186996
+          },
+          "authored": false,
+          "budget": {
+            "term": null,
+            "phase": "prepared",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          },
+          "body_to_head_viewpoint": null,
+          "eye_target": null,
+          "held_budget": {
+            "term": null,
+            "phase": "held",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": null,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "prospective reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          }
+        },
+        "acquired": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "turn": 1,
+          "office": "RE-STEP · filed computational purchase",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "marks": 31,
+          "writing": [
+            4.0,
+            4.02,
+            -2.0
+          ],
+          "section": {
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "direction": [
+                0.47089314768550494,
+                0.7665115911219278,
+                -0.4367145797183427
+              ],
+              "toward": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "point": [
+                7.27512825676143,
+                2.0729565250927093,
+                -0.09555216603213146
+              ]
+            },
+            "tail": {
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "source": "HeadTailRegistration · ordered terminal Road direction to signed receiver U about bearing axis",
+            "finite": {
+              "contact": {
+                "inside": true,
+                "parameter": 1.0,
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "signed": 0.40029172580530936,
+                "uv": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "standing": "finite comparative contact"
+            },
+            "receiver": {
+              "pivot": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "toward": [
+                -0.20274205695560443,
+                -0.9792321779544473,
+                0.0
+              ],
+              "axis": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "corners": [
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  0.77
+                ],
+                [
+                  8.0928772022243,
+                  2.1056494482019756,
+                  -3.23
+                ],
+                [
+                  8.903845430046717,
+                  6.022578160019765,
+                  -3.23
+                ]
+              ]
+            },
+            "toes": [
+              [
+                6.0,
+                1.8262278508526681,
+                -2.4609255408575494
+              ],
+              [
+                6.091795970983256,
+                1.928127786940537,
+                -2.5037640643574317
+              ]
+            ],
+            "signed_degrees": 129.43144043186996,
+            "reversed_degrees": -129.43144043186996
+          },
+          "preceding": null,
+          "budget": {
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "phase": "filed",
+            "receiver": [
+              0.0,
+              0.0
+            ],
+            "receipt": {
+              "material": "card-pretend/9",
+              "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+              "turn": 1
+            },
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "stringing": {
+              "released": null,
+              "returned": null,
+              "appointment": {
+                "appointment": "rooming:pretend/01/pocketing/02",
+                "extent": 1.5,
+                "occasion": "newly appointed Pocketing",
+                "scope": "Human apparatus · taking on, reserving and holding extent"
+              },
+              "issued": null,
+              "road": {
+                "chord": 3.318600685547896,
+                "developed": 3.592112571238583,
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              },
+              "gathered": null,
+              "opening_supply": null,
+              "paid_out": null,
+              "remaining_supply": null,
+              "secured": null
+            },
+            "chaining": {
+              "used": null,
+              "source": "Globular reservations FOR Projectioning",
+              "returned": null,
+              "reservation": {
+                "disposition": "retained computational reservation",
+                "road": {
+                  "developed": 3.592112571238583,
+                  "identity": "ribbon-source-25",
+                  "interval": [
+                    0,
+                    0.44901407140482286
+                  ],
+                  "receivingAddress": [
+                    "rooming:pretend/01/pocketing/02",
+                    [
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+                }
+              },
+              "secured": null,
+              "available_allocation": null,
+              "remaining_allowance": null
+            },
+            "holds": {
+              "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+              "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+              "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+              "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+            }
+          },
+          "bearing_source": "directed optical election",
+          "debit_on_reciprocal_read": 0,
+          "locked_bearing": 50.98675990920441,
+          "mounted_head_tail": null,
+          "preceding_bearing": null
+        },
+        "body": {
+          "source": "CR-160 · 180° opposed NINTH appointment; CR-159 Body Model",
+          "required": "Survey B's own seated origin, supported pivot and up axis, and its same-occurrence screen receiver.",
+          "screen": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "local_screen_offset": [
+            0.0,
+            -2.0,
+            0.77
+          ],
+          "monitor_stock_extents": [
+            2.4000000000000004,
+            1.7999999999999998,
+            0.020000000000000018
+          ],
+          "native_seated_frame": {
+            "id": "seated-eye-comparison",
+            "origin": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "source": "NinthPerch.read/0 · ConjointZero.regard/6",
+            "axes": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            ],
+            "local_zero": [
+              0,
+              0
+            ],
+            "axis_qualification": "Grounded HERE axes parallel-transported to the seated Eye for digital comparison",
+            "human_appointed_frame": null
+          },
+          "original_offset": {
+            "return": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "length": 1.4142135623730951,
+            "from": [
+              6.0,
+              3.0199999999999996,
+              0.3999999999999999
+            ],
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              -0.6000000000000001
+            ],
+            "displacement": [
+              0.0,
+              -1.0,
+              -1.0
+            ],
+            "oag": {
+              "across": 0.0,
+              "out_by": -1.4142135623730951,
+              "up_by": 0.0
+            }
+          },
+          "same_apparatus_comparison": {
+            "degrees": 180,
+            "forward_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "inverse_columns": [
+              [
+                -1,
+                0,
+                0
+              ],
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "installed_pose": null,
+            "local_axis": [
+              0,
+              0,
+              1
+            ],
+            "opposed_screen_offset": [
+              -0.0,
+              2.0,
+              0.77
+            ],
+            "restored_screen_offset": [
+              0.0,
+              -2.0,
+              0.77
+            ]
+          }
+        },
+        "holding": {
+          "handle": {
+            "source": "Computatorium.reference/0 · working transverse Bar",
+            "required": "Supply the common signed Handle contact, load and axis between Table/Nozzle and both appointed Pointing ends.",
+            "bar": [
+              [
+                4.8,
+                4.02,
+                -0.7
+              ],
+              [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            ],
+            "coupling": null,
+            "marks_body_local": [
+              [
+                0.02163108434155675,
+                2.7779235755404295,
+                -0.37854683283166624
+              ],
+              [
+                -2.1130439050387495,
+                1.718877578196403,
+                -0.6641764272783716
+              ]
+            ],
+            "native_marks": [
+              [
+                4.8,
+                4.02,
+                -2.0
+              ],
+              [
+                7.2,
+                4.02,
+                -2.0
+              ]
+            ],
+            "table_nozzle": [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ]
+          },
+          "table": [
+            6.750766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          "source": "FurnishingSurface.ordinary_proposal/1 · working Table and AKIMBO",
+          "rooming": "ROOMING/01",
+          "authorized_pointing": null,
+          "pointings": {
+            "left": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  4.4,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.4,
+                  4.645737860160923,
+                  -4.65075336238055
+                ]
+              ],
+              "stations": [
+                1,
+                0
+              ],
+              "inverse_residual": 0.0,
+              "common": 0.5,
+              "differential": -0.5,
+              "restored": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "corner_error": 0.6276727658227595,
+              "fold_degrees": [
+                9.0,
+                0.0
+              ],
+              "finite_cut": null,
+              "grip_margins": [
+                0.8000000000000003,
+                1.2
+              ],
+              "operative_receipt": null
+            },
+            "right": {
+              "source": "AtRestOnOn.wall_registration/5 · FurnishingSurface.geometry(0).upper",
+              "corners": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.4,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.4,
+                  4.645737860160923,
+                  -4.65075336238055
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "stations": [
+                0,
+                1
+              ],
+              "inverse_residual": 0.0,
+              "common": 0.5,
+              "differential": 0.5,
+              "restored": [
+                [
+                  4.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -0.6999999999999997
+                ],
+                [
+                  8.0,
+                  4.02,
+                  -4.699999999999999
+                ],
+                [
+                  4.0,
+                  4.02,
+                  -4.699999999999999
+                ]
+              ],
+              "corner_error": 0.6276727658227595,
+              "fold_degrees": [
+                0.0,
+                9.0
+              ],
+              "finite_cut": null,
+              "grip_margins": [
+                1.2,
+                0.8000000000000003
+              ],
+              "operative_receipt": null
+            }
+          }
+        },
+        "chart": "B",
+        "authority": "eeffc8238df809411484da1af3ddd1a80319ffb8",
+        "correspondence": {
+          "source": "ReceivedHailing.bind_reseating/4 · authorized Observationing Harbor",
+          "required": "Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence.",
+          "approaching_role": "TF · elected Hailing",
+          "local_authorization": "Recover the actual Hailing and receiving election in the existing Harbor.",
+          "purchasing_point": null,
+          "receiving_role": "FT · explicit owner-local receiving",
+          "toe_twist": {
+            "pivot": null,
+            "axis": null,
+            "mounted_receipt": null,
+            "degrees_appointed": 180
+          }
+        },
+        "clasped_purchase": null,
+        "advances_on_regard": false,
+        "chart_transform": {
+          "origin": [
+            3.0,
+            5.02,
+            0.3999999999999999
+          ],
+          "axes": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "acquired_turn": 1,
+    "second_owner_turn": 0,
+    "writing": {
+      "A": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "B": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "inverseToA": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "source": "civic-registration.json#/cross · ProjectioningManifold.reliable/0 · monitor XT"
+    },
+    "exact_square": {
+      "faceA": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "faceB": [
+        [
+          8.903845430046717,
+          6.022578160019765,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          0.77
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019756,
+          -3.23
+        ],
+        [
+          8.903845430046717,
+          6.022578160019765,
+          -3.23
+        ]
+      ],
+      "inverseToA": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    },
+    "guarded_witness": {
+      "one_turn": true,
+      "protected_basis": [
+        [
+          -0.20274205695560443,
+          0,
+          -0.9792321779544473
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.9792321779544473,
+          0,
+          -0.20274205695560443
+        ]
+      ],
+      "foreign_source_refused": true,
+      "moved_preview_refused": true,
+      "reverse_sweep_refused": true,
+      "duplicate_refused": true
+    }
+  },
+  "authorized_hailing": {
+    "view": "authenticated Chromium keyboard",
+    "controls": {
+      "unelected": true,
+      "foreignReference": true,
+      "reversedElection": true,
+      "alteredInvitation": true,
+      "chartInverse": true,
+      "exactReturn": true,
+      "reload": true,
+      "changedPhaseRefused": true,
+      "unarmedCrossRefused": true,
+      "reverseSweepRefused": true,
+      "repeatedReceiptRefused": true,
+      "returnedHailingHasSameOccurrence": true,
+      "distinctSquareLabels": true,
+      "distinctProspectAndFinitePassage": true
+    },
+    "pairedSeams": {
+      "offices": [
+        "Near Monitor S-E-A-M",
+        "OVER ACROSS Table S-E-A-M through FIVE"
+      ],
+      "independentFiles": true,
+      "commonForwardLight": false,
+      "reconciliation": null,
+      "debit": null
+    },
+    "holds": {
+      "turn": 0,
+      "receipt": null,
+      "tail": null,
+      "occupied": 0,
+      "tone": null,
+      "mounted": null
+    }
+  }
+}

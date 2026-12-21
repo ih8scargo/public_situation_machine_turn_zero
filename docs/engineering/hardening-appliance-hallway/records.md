@@ -1041,3 +1041,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Gobbs · CR-160 Reciprocal Tuple Ships and RE-SEATING
 
 - [Receiving Return](gobbs-groundward-standing/reseating-cr160-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr160-reseating-xxxvi.json)
+- [Ordinary RE-SEATING and filed Purchase](gobbs-groundward-standing/reseating-cr160-xxxvi.md#ordinary-prepared-regard-and-filed-purchase) · [Signed A/B and separate synthetic replays](gobbs-groundward-standing/reseating-cr160-a-b.json)
+- [Verified Engineering Return](gobbs-groundward-standing/reseating-cr160-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr160-reseating-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr160-reseating-xxxvi/return.json)
