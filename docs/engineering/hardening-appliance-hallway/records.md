@@ -1099,3 +1099,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-141 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr141-xxv.md) · Independent exact-address and successor checks, B-first supported FIVE inverse and separate P1/P5.
+
+## Bill Green XXVI · CR-141 Native Succession and Supported FIVE
+
+[Signed Return](bill-xxii-janusite-atlas/native-succession-cr141-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr141-audit/return.json). On exact `2d4e5f97`, 18 native tests and the historical re-step verifier passed. The exact TURN 1 Tail remains bound. Its extended line misses the finite Wall and the prepared center chord occupies .140689161 EX-TENTS of the archived solid candidate. P1 first unmet is the actual bodily origin, and P5 separately needs same-stock thickness and supported entry. Historical /03 clears the Door sightline but stands .432173212 beyond the registered floor. Ordinary /03 refuses with /02 retained. AT REST YELLOW.
