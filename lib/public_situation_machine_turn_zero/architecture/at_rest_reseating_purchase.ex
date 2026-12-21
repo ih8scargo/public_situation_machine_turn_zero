@@ -165,6 +165,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReseatingPurchase do
   defp signed_contact(%{"contact" => %{"point" => point} = contact} = finite, chart),
     do: Map.put(finite, "contact", Map.put(contact, "point", signed_point(point, chart)))
 
+  defp signed_contact(%{"contact" => %{point: point} = contact} = finite, chart),
+    do: Map.put(finite, "contact", %{contact | point: signed_point(point, chart)})
+
   defp signed_contact(finite, _chart), do: finite
 
   defp budget(custody, road, phase) do
