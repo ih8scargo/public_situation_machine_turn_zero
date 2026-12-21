@@ -1107,3 +1107,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-141 Native Succession and Supported FIVE
 
 [Signed Return](bill-xxii-janusite-atlas/native-succession-cr141-xxv.md) · Exact address and ordinary succession, source-bound FIVE, reciprocal support and separate P1/P5.
+
+## Bill Green XXVI · CR-142 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr142-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr142-receiving/return.json). ONE Flag OVER ACROSS. Macaroni sweep, Bellows, Monitor-rooted Square Axle, FOUR alongside FOUR and exploratory Digiting received. AT REST YELLOW.
