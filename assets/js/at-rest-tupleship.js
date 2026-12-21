@@ -24,6 +24,10 @@ export class AtRestTupleship {
     this.crossingTarget = panel.querySelector("[data-tuple-crossing-target]")
     this.crossingDetails = panel.querySelector("[data-tuple-crossing-details]")
     this.reseatingDetails = panel.querySelector("[data-tuple-reseating-details]")
+    this.galleryPlan = panel.querySelector("[data-tuple-survey-plan]")
+    this.galleryDoor = panel.querySelector("[data-tuple-survey-door]")
+    this.galleryView = panel.querySelector("[data-tuple-survey-view]")
+    this.galleryDetails = panel.querySelector("[data-tuple-survey-details]")
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -58,6 +62,9 @@ export class AtRestTupleship {
         this.mode = "rail-corners"
       } else if (field === this.crossingView || field === this.crossingTarget) {
         this.mode = "ninth-crossing"
+      } else if (field === this.galleryDoor || field === this.galleryView) {
+        this.mode = "survey"
+        this.surveyOffice = "out"
       } else if (field === this.cubeAxis) {
         this.mode = "cubical"
       } else if (field === this.centerStation) {
@@ -94,6 +101,7 @@ export class AtRestTupleship {
     this.cardMoves()
     this.options(this.glyph, caging.glyphs.map(row => [row.id, `${row.index} · ${row.letter} · ${row.word}`]), this.glyph.value)
     this.options(this.door, reading.gallery.surveyed_doors.map(row => [row.id, row.id]), this.door.value)
+    this.options(this.galleryDoor, reading.gallery_handle.gallery.surveyed.map(row => [row.id, row.id]), this.galleryDoor.value)
     const quarters = new Set(elevator.signed_quarters)
     this.options(this.address, elevator.stations
       .map(row => [row.index, `Station ${row.index}${quarters.has(row.index) ? " · quarter" : ""}`]), station)
@@ -156,6 +164,9 @@ export class AtRestTupleship {
       } else if (action === "approach") {
         this.approach(stations[index].a)
       }
+    } else if (action.startsWith("survey-")) {
+      this.mode = "survey"
+      this.surveyOffice = action.slice("survey-".length)
     } else if (action.startsWith("reseating-")) {
       this.mode = "reseating"
       this.reseatingOffice = action.slice("reseating-".length)
@@ -462,6 +473,95 @@ export class AtRestTupleship {
     ].join("\n")
   }
 
+  presentSurvey() {
+    const {chart, bodies, gallery, handle, rays, dispositions} = this.reading.gallery_handle
+    const door = gallery.surveyed.find(row => row.id === this.galleryDoor.value)
+    if (!door) return
+    const office = this.surveyOffice
+    const returned = office === "back" || office === "return"
+    const path = returned ? door.reciprocal : door.outward
+    const points = values => values.map(value => this.native(value))
+    const format = point => point.map(n => Number(n.toFixed(6))).join(", ")
+    const edge = [handle.ordered_line.from, handle.ordered_line.toward]
+
+    if (office !== "return") {
+      this.layer.add(stroke(points(path), 0xd4b4ff))
+      this.layer.add(stroke(points(door.opening), 0x8ddfcc, {closed: true}))
+      if (office === "handle") {
+        this.layer.add(stroke(points(edge), 0xf7c776))
+        this.layer.add(stroke(points([handle.issuing_yt.from, handle.issuing_yt.toward]), 0xf7c776, {dashed: true}))
+      }
+    }
+    this.drawSurvey(gallery, bodies, handle, chart, door, path)
+    this.output.textContent = office === "return"
+      ? "Returned to your own HERE. No TURN or material change."
+      : office === "handle"
+        ? "PRETEND Handle and issuing YT TOWARD YT. The retained terminal stays separate."
+        : `${door.id} · ${returned ? "Reciprocal toward HERE" : "From HERE toward the surveyed Door"} · ${door.angle_deg.toFixed(3)}° native bearing`
+    const finite = rays.numerical_two.front.forward
+    this.galleryDetails.textContent = [
+      `Chart ${chart}, ${this.galleryView.value} view. ${door.id}. Ordered points ${path.map(format).join(" through ")}.`,
+      `First point ${door.eye_to_first.toFixed(6)} and threshold ${door.eye_to_threshold.toFixed(6)} EX-TENTS from the seated Eye. Native inverse residual ${door.native_inverse_residual.toFixed(9)}.`,
+      `Closest opposite survey ${door.nearest_opposite.id}. Bearing gap ${door.nearest_opposite.mismatch_degrees.toFixed(6)}°. Earlier flat-plan wedge ${door.nearest_legacy_wedge.index} is an angular comparison.`,
+      `Both bodies have their own HERE and retain L → S → R, ZERO, Eye, Seat and Screen. Entering body-relative Screen ${format(bodies.a.screen_local)}. Opposed comparison ${format(bodies.b.screen_opposed)}.`,
+      `Handle from ${format(handle.ordered_line.from)} toward ${format(handle.ordered_line.toward)}. Length ${handle.ordered_line.length.toFixed(6)} EX-TENTS. Appointed continuation from ${format(handle.issuing_yt.from)} toward ${format(handle.issuing_yt.toward)}.`,
+      `Crossing toward Table placement at ${format(handle.placement.at_1_50)}, exactly 1.50 EX-TENTS from ${format(handle.placement.origin)}. The independent projected Footing purchase is ${format(handle.placement.distinct_footing_purchase)}.`,
+      `Ray: “${rays.appointment}”. Architectural TWO retains its own finite face. Numeric two reaches ${format(rays.numerical_two.eye_at_two)}${finite ? `, ${finite.inside ? "inside" : "outside"} the named Near Aperture` : ""}. Elected opening and closure held.`,
+      gallery.current_authorization, dispositions.unregistered, dispositions.purposeful
+    ].join("\n")
+  }
+
+  drawSurvey(gallery, bodies, handle, chart, selected, path) {
+    const perspective = this.galleryView.value
+    const chartAxes = {
+      A: {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]},
+      B: {plan: [0,1,1], elevation: [0,2,1], transverse: [1,2,1]}
+    }[chart][perspective]
+    const bodyAxes = {plan: [0,2,1], elevation: [0,1,-1], transverse: [2,1,-1]}[perspective]
+    const svg = (tag, attrs, label) => {
+      const node = document.createElementNS("http://www.w3.org/2000/svg", tag)
+      for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value)
+      if (label) node.textContent = label
+      this.galleryPlan.append(node)
+    }
+    const fitted = (values, axes, panel) => {
+      const [x, y, direction] = axes
+      const valuesX = values.map(point => point[x])
+      const valuesY = values.map(point => point[y] * direction)
+      const [left, right] = [Math.min(...valuesX), Math.max(...valuesX)]
+      const [top, bottom] = [Math.min(...valuesY), Math.max(...valuesY)]
+      const scale = Math.min((panel.width - 48) / Math.max(0.25, right - left),
+        188 / Math.max(0.25, bottom - top))
+      return point => [panel.left + panel.width / 2 + (point[x] - (left + right) / 2) * scale,
+        136 + (point[y] * direction - (top + bottom) / 2) * scale]
+    }
+    const line = (values, project, color, closed = false) => svg(closed ? "polygon" : "polyline",
+      {points: values.map(point => project(point).join(",")).join(" "), fill: "none", stroke: color, "stroke-width": 1.8})
+    this.galleryPlan.replaceChildren()
+    const geometry = gallery.surveyed.flatMap(row => [...row.floor, ...row.opening])
+    const handleLine = [handle.ordered_line.from, handle.ordered_line.toward]
+    const project = fitted([...geometry, ...handleLine, gallery.source_eye], chartAxes, {left: 0, width: 430})
+    svg("text", {x: 18, y: 24, fill: "#f0eadf"}, `Surveyed Gallery · ${perspective} · Chart ${chart}`)
+    for (const row of gallery.surveyed) {
+      line(row.floor, project, row.id === selected.id ? "#d4b4ff" : "#567d80")
+      line(row.opening, project, "#91beb0", true)
+      const [x, y] = project(row.threshold)
+      svg("text", {x, y, fill: "#f0eadf", "font-size": 11}, row.id.slice(-2))
+    }
+    line(path, project, "#d4b4ff")
+    line(handleLine, project, "#f7c776")
+    for (const [name, model, left] of [["A", bodies.a, 430], ["B", bodies.b, 660]]) {
+      const body = model.presented_landmarks
+      const toBody = fitted(Object.values(body), bodyAxes, {left, width: 230})
+      svg("text", {x: left + 20, y: 24, fill: "#f0eadf"}, `Tuple Ship ${name} · own HERE`)
+      for (const [, a, b] of model.segments) {
+        if (body[a] && body[b]) line([body[a], body[b]], toBody, "#91beb0")
+      }
+      const [x, y] = toBody(body.eye)
+      svg("circle", {cx: x, cy: y, r: 3, fill: "#f7c776"})
+    }
+  }
+
   present() {
     if (!this.ready()) return
     const {gallery, elevator, ribbon} = this.reading
@@ -470,7 +570,11 @@ export class AtRestTupleship {
     this.planeDetail.hidden = !["plane-register", "rail-corners", "circle-square", "akimbo", "transverse"].includes(this.mode)
     this.crossingDetails.hidden = this.mode !== "ninth-crossing"
     this.reseatingDetails.hidden = this.mode !== "reseating"
-    if (this.mode === "reseating") {
+    this.galleryPlan.style.display = this.mode === "survey" ? "" : "none"
+    this.galleryDetails.hidden = this.mode !== "survey"
+    if (this.mode === "survey") {
+      this.presentSurvey()
+    } else if (this.mode === "reseating") {
       this.presentReseating()
     } else if (this.mode === "ninth-crossing") {
       this.presentNinthCrossing()
@@ -731,6 +835,10 @@ export class AtRestTupleship {
     this.planeDetail.hidden = true
     this.crossingDetails.hidden = true
     this.reseatingDetails.hidden = true
+    this.galleryPlan.style.display = "none"
+    this.galleryDetails.hidden = true
+    this.galleryPlan.style.display = "none"
+    this.galleryDetails.hidden = true
     this.appliance.invalidate()
   }
 
@@ -743,5 +851,8 @@ export class AtRestTupleship {
     this.state.textContent = this.output.textContent = this.planeDetail.textContent = ""
     this.crossingDetails.textContent = ""
     this.reseatingDetails.textContent = ""
+    this.galleryDetails.textContent = ""
+    this.galleryPlan.replaceChildren()
+    this.galleryDetails.textContent = ""
   }
 }

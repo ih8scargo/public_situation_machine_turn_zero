@@ -8,7 +8,8 @@ const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "u
 const akimboOnly = process.env.PSM_CR158_AKIMBO_RESTEP === "1"
 const ninthCrossingOnly = process.env.PSM_CR159_NINTH_RESTEP === "1"
 const reseatingOnly = process.env.PSM_CR160_PURCHASE_RESTEP === "1"
-const isolatedWitness = akimboOnly || ninthCrossingOnly || reseatingOnly
+const galleryHandleOnly = process.env.PSM_CR161_INDEPENDENT_RESTEP === "1"
+const isolatedWitness = akimboOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -125,7 +126,7 @@ async function regard(actor,face,reference="") {
   }
   if (story) {
     const original=await actor.snapshot()
-    if (story.phase === "acquired" && !reseatingOnly) {
+    if (story.phase === "acquired" && !reseatingOnly && !galleryHandleOnly) {
       await part("helmet-address").fill("1")
       await button(control("helmet-bind"))
       await part("helmet-course-status").getByText(/Ready to RE-SEAT/).waitFor()
@@ -205,7 +206,7 @@ async function furnish(actor) {
     }
     const state = () => actor.hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.context.restep)
     assert.equal((await state()).isolated,true)
-    if (ninthCrossingOnly || reseatingOnly) {
+    if (ninthCrossingOnly || reseatingOnly || galleryHandleOnly) {
       const foreign = await send("at-rest-rooming-fashion",
         {action:"read", source:"foreign-crossing-reference", holding:"foreign-holding"})
       assert.ok(foreign.refusal)
@@ -329,11 +330,35 @@ try {
     await b.page.waitForFunction(() => window.liveSocket?.isConnected() &&
       window.liveSocket.owner(document.querySelector("#at-rest-hook"))?.getHook(document.querySelector("#at-rest-hook"))?.appliance?.context?.standing)
     assert.deepEqual((await b.snapshot()).standing,other.standing)
-    assert.deepEqual(errors,[])
-    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result}))
-    console.log(reseatingOnly ? "CR-160 one synthetic RE-STEP and exact reciprocal Purchase ·" : ninthCrossingOnly ?
-      "CR-159 NINTH one synthetic RE-STEP, exact signed Square and reciprocal Return ·" :
-      "CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
+    if (galleryHandleOnly) {
+      await b.open(b.page.locator("#at-rest-things"))
+      await b.button(b.page.locator("#at-rest-choice-ninth-perch"))
+      await b.page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+      const conjoint = b.page.locator("#at-rest-conjoint")
+      await b.open(conjoint)
+      await conjoint.and(b.page.locator('[data-chart="A"]')).waitFor()
+      await conjoint.locator('[data-conjoint-action="B"]').press("Enter")
+      await conjoint.and(b.page.locator('[data-chart="B"]')).waitFor()
+      const tuple = conjoint.locator("[data-conjoint-tupleship]")
+      await b.open(tuple)
+      await tuple.locator('[data-tuple-action="survey-out"]').press("Enter")
+      await tuple.locator("[data-tuple-reading]").getByText(/From HERE toward the surveyed Door/).waitFor()
+      await conjoint.locator('[data-conjoint-action="return"]').press("Enter")
+      const beforeA = await a.snapshot()
+      const independent = await furnish(b)
+      assert.equal(independent.turn, 1)
+      assert.notEqual(independent.marks.revision, result.marks.revision)
+      assert.deepEqual((await a.snapshot()).standing, beforeA.standing)
+      assert.deepEqual(errors,[])
+      await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result,independent}))
+      console.log("CR-161 separate authorized originating receipts, with B-first Regard for the second owner ·", build)
+    } else {
+      assert.deepEqual(errors,[])
+      await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,result}))
+      console.log(reseatingOnly ? "CR-160 one synthetic RE-STEP and exact reciprocal Purchase ·" : ninthCrossingOnly ?
+        "CR-159 NINTH one synthetic RE-STEP, exact signed Square and reciprocal Return ·" :
+        "CR-158 AKIMBO one synthetic RE-STEP, exact signed Square and reciprocal Return ·", build)
+    }
   } else {
     const resume=process.env.PSM_RESUME
     const first=resume ? await regard(a,"B") : await furnish(a)

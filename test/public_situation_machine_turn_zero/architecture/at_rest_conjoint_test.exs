@@ -244,6 +244,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     end
   end
 
+  test "surveyed Gallery and appointed Handle preserve actual Door bearings, two body references and finite refusal" do
+    a = read(CardMotor.initial(), "A").tupleship.gallery_handle
+    b = read(CardMotor.initial(), "B").tupleship.gallery_handle
+    assert Enum.map(a.gallery.surveyed, & &1.id) == Enum.map(1..8, &"ROOMING/0#{&1}")
+    assert length(a.gallery.legacy.wedges) == 8
+    assert a.gallery.legacy_to_survey_transform == nil
+
+    for {forward, reciprocal} <- Enum.zip(a.gallery.surveyed, b.gallery.surveyed) do
+      assert_in_delta forward.eye_to_first, 1.5, 1.0e-9
+      assert_in_delta forward.eye_to_threshold, 3, 1.0e-9
+      assert forward.outward == Enum.reverse(forward.reciprocal)
+      assert reciprocal.threshold == CardRelationings.point(forward.threshold, "B")
+      assert reciprocal.native_inverse_residual < 1.0e-9
+      assert forward.nearest_opposite.mismatch_degrees > 0
+    end
+
+    assert a.bodies.a.screen_local == a.bodies.b.screen_inverse
+    assert a.bodies.a.presented_landmarks["eye"] == a.bodies.b.presented_landmarks["eye"]
+    assert a.bodies.a.presented_landmarks["Lhip"] != a.bodies.b.presented_landmarks["Lhip"]
+    assert a.bodies.supported_world_join == nil
+    assert_in_delta a.handle.ordered_line.length, 6, 1.0e-9
+    assert a.handle.issuing_yt.from == a.handle.ordered_line.toward
+    assert a.handle.retained_yt.from != a.handle.issuing_yt.from
+    assert a.handle.section == nil
+    assert_in_delta a.rays.numerical_two.front.forward.parameter, 2, 1.0e-9
+    refute a.rays.numerical_two.front.forward.inside
+    assert a.rays.elected_closure == nil
+  end
+
   test "reciprocal RE-SEATING preserves body-local geometry and leaves the purchase unfiled" do
     cards = CardMotor.initial()
     a = read(cards, "A").tupleship.reseating_purchase

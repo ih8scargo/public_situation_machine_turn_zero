@@ -1552,6 +1552,20 @@
             <label>Preview Card <select data-tuple-card></select></label>
             <label>Card comparison <select data-tuple-move></select></label>
             <label>Surveyed Gallery Door <select data-tuple-door></select></label>
+            <label>Gallery Plan surveyed ROOMING <select data-tuple-survey-door></select></label>
+            <label>Body and Gallery view
+              <select data-tuple-survey-view>
+                <option value="plan">Plan</option>
+                <option value="elevation">Elevation</option>
+                <option value="transverse">Transverse</option>
+              </select>
+            </label>
+            <div class="at-rest-draft-actions" aria-label="Two Bodies, surveyed Gallery and ONE Handle">
+              <button type="button" data-tuple-action="survey-out">Regard surveyed Gallery from HERE</button>
+              <button type="button" data-tuple-action="survey-back">Regard reciprocal Gallery toward HERE</button>
+              <button type="button" data-tuple-action="survey-handle">Read ONE Handle and issuing YT</button>
+              <button type="button" data-tuple-action="survey-return">Return to my Body and own HERE</button>
+            </div>
             <div class="at-rest-draft-actions">
               <button type="button" data-tuple-action="card">Regard Card</button>
               <button type="button" data-tuple-action="gallery">Gallery Door and Flat</button>
@@ -1635,6 +1649,14 @@
             </div>
           </fieldset>
           <p data-tuple-reading role="status"></p>
+          <svg
+            data-tuple-survey-plan
+            viewBox="0 0 890 255"
+            role="img"
+            aria-label="Signed surveyed Gallery and two separately rooted body comparisons"
+            style="display:none;width:100%;background:#152c30"
+          ></svg>
+          <pre data-tuple-survey-details aria-label="Signed Gallery, Body and Handle reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           <pre data-tuple-crossing-details aria-label="Signed NINTH Crossing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           <pre data-tuple-reseating-details aria-label="Signed RE-SEATING and Purchasing reading" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           <pre data-tuple-plane-detail hidden style="white-space:pre-wrap"></pre>
