@@ -758,3 +758,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - Continuing CR-158 · EARLINE FROM HERE, Head A · [AKIMBO Outward Sounding and single synthetic Square receipt](earline-head-cr158-akimbo.md) · [Signed body, Holding, Pointings, exact Return and exceptions](earline-head-cr158-akimbo.json)
 - Continuing CR-158 · EARLINE FROM HERE, FROM HERE, Tail B · [AKIMBO reciprocal Return](earline-tail-cr158-planes/akimbo.md) · [signed hip and grip controls, Every Plane re-anchor and one exact synthetic Cross](earline-tail-cr158-planes/akimbo-evidence.json) · actual FROM THERE mark and loaded Handle fit remain held.
+
+- Continuing CR-158 · EARLINE FROM HERE, Head A · [Transverse radius and SEVENTH Outward Sounding](earline-head-cr158-seventh.md) · [Signed numeric evidence](earline-head-cr158-seventh.json) · [Registered radius, stock and prepared sweep plate](earline-head-cr158-seventh.svg)
