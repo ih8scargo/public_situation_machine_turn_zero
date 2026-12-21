@@ -1159,3 +1159,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-145 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr145-xxvi.md) · ONE Flag OVER ACROSS. Field Side, exact finite pair, invariant Table and NINTH received.
+
+## Bill Green XXV · CR-145 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr145-xxv.md) · B-first finite minus-two Line, reciprocal Wings and NINTH reference.

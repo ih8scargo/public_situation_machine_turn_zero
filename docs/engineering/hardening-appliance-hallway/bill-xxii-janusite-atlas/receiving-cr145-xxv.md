@@ -1,0 +1,7 @@
+# Bill Green XXV · CR-145 · Receiving Return
+
+**Closure TOWARD HERE.** I receive the Human's CR-145 hand-delivery at the continuing Engineering Office. The CR-144 signed Return and its inherited refusals stand. The Office baseline is fbb98baac6cd076074c398eb87dd5a13fd69ad3e. Gobbs's latest recovered sealed Interim 0193a5f2 carries 7d515d8e. The exact paired election, supported R62 FIVE, installed OAG and full assurance remain open. ONE Flag XXVI. ONE Rod Head A at S. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d3932d0242c309869fe6d3528679dbcab28e6d01/docs/correspondencing/conjoint-recommissioning-xxxvi-field-side-groundward-minus-two-oag-ninth-inscriptioning-2026-12-21.md#seven--bill-green-xxv--closure-toward-here) · [Predecessor Return](standing-through-fold-cr144-xxv.md) · [Gobbs Interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0193a5f2daab0a3a1ba44f2e6ba2bb4126d68649/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/standing-through-fold-xxxvi.md)
+
+First recover the B-first finite −2,−2 and exact reverse against the Field Side and Groundward source planes. Carry the reciprocal Wing permutation, native OAG signs, invariant Table mark identity and existing NINTH read. Give Gobbs the exact receiving operand or precise refusal. Prior independent tests retain their exact previously stated scope.
+
+**AT REST YELLOW. COMMON ONWARD.**
