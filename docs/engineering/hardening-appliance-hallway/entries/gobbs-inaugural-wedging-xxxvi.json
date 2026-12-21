@@ -1,0 +1,129 @@
+{
+  "office": "Gobbs · XXXVI · CR-135 · Inaugural WEDGING, ordered Pocketings and PRETEND MISS",
+  "authority": {
+    "commit": "7bd26a51867d4c8f5ce9df17958ab7a7fc690e64",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-inaugural-wedging-ordered-pocketings-pretend-miss-oag-2026-12-20.md",
+    "section": "Gobbs — Native Constructioning",
+    "sha256": "161db7506ba945bee829394cf5fd89530eb7fffd4638110e109933625bd06416"
+  },
+  "antecedent": "f4db3ff41aba018330bafd0e2caa2773e3fff89b",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-02 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-05 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-14 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-18 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-21 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-25 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-46 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js",
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Preserve AC-54 through the elected owner-local occurrence, signed OAG Regarding, finite refusal and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
