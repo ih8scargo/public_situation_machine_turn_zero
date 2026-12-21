@@ -1035,3 +1035,5 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Gobbs · CR-159 COB PINNING and NINTH Crossing
 
 - [Receiving Return](gobbs-groundward-standing/ninth-crossing-cr159-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr159-ninth-crossing-xxxvi.json)
+- [Ordinary COB PINNING and Crossing](gobbs-groundward-standing/ninth-crossing-cr159-xxxvi.md#ordinary-ninth-and-cob-pinning) · [Signed A/B and guarded synthetic replay](gobbs-groundward-standing/ninth-crossing-cr159-a-b.json)
+- [Verified Engineering Return](gobbs-groundward-standing/ninth-crossing-cr159-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr159-ninth-crossing-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr159-ninth-crossing-xxxvi/return.json)
