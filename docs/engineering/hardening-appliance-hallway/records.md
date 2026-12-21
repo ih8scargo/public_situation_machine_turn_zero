@@ -925,3 +925,5 @@ Paired .01 return, signed OAG, eight prospective selections and finite shaft ref
 [What stands through the return from B?](bill-xxii-janusite-atlas/through-xxv.md) · [Plate](bill-xxii-janusite-atlas/through-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/through-xxv.json) · [Replay](bill-xxii-janusite-atlas/through-xxv.py)
 
 Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and successor eligibility. AT REST YELLOW.
+
+- [Bill Green XXVI · Standing-Down Handoff for Human reappointment as XXVI](bill-xxii-janusite-atlas/standing-down-bill-xxvi.md)
