@@ -43,7 +43,9 @@ function outreadingReading(model, plane, chart, stage) {
   } else if (stage === 6) {
     title = "PRETEND Return Line · N–M"
     note = "Regarding TOWARD U. Return FROM the appointed N18/M19 boundary .72 in the ordered Letter register." +
-      " Normalized reference only. COB makes no mark."
+      " Prepared Cage comparisons " + signed.pretend_returns.map(candidate =>
+        candidate.id + " · from " + fmt(candidate.from) + " · toward " + fmt(candidate.toward) +
+        " · signed reverse " + fmt(candidate.reverse)).join(" · ") + ". COB makes no mark."
   } else if (stage === 7) {
     title = "Actual Return Line · U TOWARD HERE held"
     const candidates = lettering.actual?.candidates.map(row =>
@@ -68,7 +70,10 @@ function outreadingReading(model, plane, chart, stage) {
       " · signed point " + fmt(coil.point) + " · reverse direction " + fmt(coil.reverse) +
       " · inverse index " + coil.return_address.toFixed(6) + ". " +
       coil.degrees.toFixed(1) + "° outgoing / " + (-coil.degrees).toFixed(1) +
-      "° reciprocal from the same origin. A 180° duty spans four inherited station steps." +
+      "° reciprocal from the same origin. Filed sample " + coil.filed.sample +
+      " at winding " + coil.filed.winding + " reads " + fmt(coil.filed.point) +
+      " · distance from the chord " + coil.filed.chord_gap.toFixed(6) + "." +
+      " A 180° duty spans four inherited station steps." +
       " Finite chord Regarding retains both termini. A receiving LANDINGING is held."
     bindings = [{id:"Helical Coiling · " + coil.neighbors.join(" → "),source:signed.coil_source,point:coil.point}]
   }
@@ -528,7 +533,8 @@ export class RecursiveRegarding {
       if (sample) {
         line(native.stations,color.outer)
         line(sample.neighbors.map(index=>native.stations[index]),color.six)
-        mark(sample.point)
+        mark(sample.point,color.six)
+        mark(sample.filed.point)
       } else if (this.stage>=8) {
         const gallery = native.gallery
         line(native.stations,color.outer)

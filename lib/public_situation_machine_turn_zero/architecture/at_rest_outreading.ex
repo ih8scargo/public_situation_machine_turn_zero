@@ -20,13 +20,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
 
   def read(helix) do
     source_letters = InscriptionResolution.letters()
-    catalogue = ProjectioningLaw.catalogue(source_letters)
+    lettering = lettering(ProjectioningLaw.catalogue(source_letters), source_letters)
     marks = AtRestTableGauge.table_marks()
 
     %{
       appointment: @appointment,
       law: @law,
-      lettering: lettering(catalogue, source_letters),
+      lettering: lettering,
       boundaries:
         Enum.map(@intervals, fn count ->
           for index <- 0..count, do: boundary(count, index)
@@ -48,6 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
              table_toward: points["table-right"],
              table_center: points["table-center"],
              fixed_seat: CardRelationings.point(helix.seat, chart),
+             pretend_returns: pretend_returns(lettering, chart),
              oag:
                Map.new(Computatorium.axes(), fn {k, v} ->
                  {k, ClaspedSections.vector(v, chart)}
@@ -81,7 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
   def boundary_return(_, _), do: nil
 
   @doc "Outread a chord between adjacent filed helical stations, including either terminal."
-  def interpolate(%{stations: stations}, address, chart)
+  def interpolate(%{stations: stations} = helix, address, chart)
       when is_number(address) and address >= 0 and address <= 16 and chart in ~w(A B) do
     first = min(floor(address), 15)
 
@@ -103,6 +104,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
     reciprocal = scale(direction, -1)
     reverse_weight = dot(sub(restored, b), reciprocal) / dot(reciprocal, reciprocal)
     return_address = last - reverse_weight
+    filed = placed_sample(helix, address)
+    filed_point = CardRelationings.point(filed.point, chart)
+    filed_inverse = CardRelationings.native_point(filed_point, chart)
 
     %{
       address: address,
@@ -116,11 +120,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
       degrees: a_deg + weight * (b_deg - a_deg),
       direction: ClaspedSections.vector(direction, chart),
       reverse: ClaspedSections.vector(reciprocal, chart),
-      width: norm(direction)
+      width: norm(direction),
+      filed:
+        Map.merge(filed, %{
+          point: filed_point,
+          chord_gap: norm(sub(filed.point, point)),
+          inverse_residual: norm(sub(filed_inverse, filed.point))
+        })
     }
   end
 
   def interpolate(_, _, _), do: nil
+
+  defp placed_sample(%{stations: stations, roundabout: roundabout, next_pitch: pitch}, address) do
+    [%{sample: origin}, %{sample: next} | _] = stations
+    stride = origin - next
+    %{index: index, ordinal: ordinal, sample: registered} = Enum.at(stations, floor(address))
+    winding = div(index, div(origin, stride))
+    sample = registered - stride * (address - index)
+    left = floor(sample)
+    right = ceil(sample)
+    a = Enum.at(roundabout.spatial, left).a
+    b = Enum.at(roundabout.spatial, right).a
+    point = add(add(a, scale(sub(b, a), sample - left)), scale(pitch, winding))
+
+    %{
+      winding: winding,
+      sample: sample,
+      sample_bounds: [left, right],
+      point: point,
+      return_address: index - ordinal + (origin - sample) / stride
+    }
+  end
 
   defp lettering(%{source: source, letters: letters}, native) do
     candidates =
@@ -137,8 +168,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
         })
       end
 
+    [n, m] = Enum.slice(native, 17, 2)
+    n_terminal = List.last(n["samples"])["point"]
+    m_origin = hd(m["samples"])["point"]
+
     %{
       source: source,
+      boundary: %{
+        from: n["id"],
+        toward: m["id"],
+        point: if(n_terminal == m_origin, do: n_terminal)
+      },
       appointed_reference: [18, 25],
       bodily_reference: [3, 4],
       pretend: %{from: [18, 25], toward: "U", mark: nil},
@@ -147,4 +187,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOutreading do
   end
 
   defp lettering(%{refusal: refusal}, _), do: %{refusal: refusal}
+
+  defp pretend_returns(%{boundary: %{point: [_ | _] = origin}, actual: actual}, chart) do
+    from = CardRelationings.point(origin, chart)
+
+    for %{id: id, cage_point: [_ | _] = point} <- actual.candidates do
+      toward = CardRelationings.point(point, chart)
+
+      %{
+        id: id,
+        from: from,
+        toward: toward,
+        forward: sub(toward, from),
+        reverse: sub(from, toward)
+      }
+    end
+  end
+
+  defp pretend_returns(_, _), do: []
 end

@@ -130,6 +130,9 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       assert b.point == CardRelationings.point(a.point, "B")
       assert a.return_residual < 1.0e-12
       assert b.return_residual < 1.0e-12
+      assert a.filed.return_address == a.address
+      assert b.filed.return_address == b.address
+      assert b.filed.inverse_residual < 1.0e-12
       assert a.reverse == Enum.map(a.direction, &(-&1))
       assert_in_delta a.return_weight + a.weight, 1, 1.0e-12
     end
@@ -137,6 +140,16 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert hd(reading.charts["A"].coil).point == hd(helix.stations).point
     assert List.last(reading.charts["A"].coil).point == List.last(helix.stations).point
     assert Enum.at(reading.charts["A"].coil, 8).degrees == 180
+    assert Enum.at(reading.charts["A"].coil, 15).filed.sample == 6
+    assert Enum.at(reading.charts["A"].coil, 17).filed.sample == 90
+    assert_in_delta Enum.at(reading.charts["A"].coil, 17).filed.chord_gap, 0.114180701, 1.0e-8
+
+    for %{from: from, toward: toward, forward: forward, reverse: reverse} <-
+          reading.charts["B"].pretend_returns do
+      refute from == toward
+      assert reverse == Enum.map(forward, &(-&1))
+    end
+
     assert AtRestOutreading.interpolate(helix, -0.5, "A") == nil
     assert AtRestOutreading.interpolate(helix, 16.5, "A") == nil
     assert AtRestOutreading.interpolate(helix, 8, "foreign") == nil
