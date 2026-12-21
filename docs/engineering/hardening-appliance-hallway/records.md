@@ -1377,3 +1377,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-157 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr157-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr157-receiving/return.json). Continuing Traversaling Seat Archway, common Gobbs executable 08831383 and seal 51f9349e. Crystal Ball, Spiraling Elevator, Motor Cards and A–B–A source inquiry received.
+
+## Bill Green XXV · CR-157 Closure TOWARD HERE
+
+- [CR-157 Receiving Return](bill-xxii-janusite-atlas/tupleship-cr157-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr157-reciprocal-readiness/entry.json). Independent reciprocal Card, Cage, helix, Flat and exact owner-local Return witness.
