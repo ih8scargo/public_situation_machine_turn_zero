@@ -1267,3 +1267,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-150 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr150-xxv.md) · FOR/FOUR, the PITTONING Bar, and the B-first reciprocal face and closure inquiry. ONE Flag XXVI. AT REST YELLOW.
+
+## Bill Green XXVI · CR-150 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr150-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr150-receiving/return.json). Human hand-delivery received. U13, the candidate face-local Resolutionings, reciprocal FOR/FOUR and the Registry root inquiry enter the continuing Bill locality. AT REST YELLOW.
