@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-labelledby="title">
+<title id="title">CR-158 signed ground center, optical comparators and Bunting boundary</title>
+<style>
+text{font-family:system-ui,sans-serif;fill:#132c34;font-size:14px}
+.head{font-size:31px;font-weight:660}.title{font-size:19px;font-weight:620}.small{font-size:12px}
+.field{fill:#fffdf5;stroke:#a0b5b2}.native{fill:none;stroke:#075765;stroke-width:2.5}
+.comparison{fill:none;stroke:#925e0e;stroke-width:2.5;stroke-dasharray:8 5}
+.held{fill:none;stroke:#963d30;stroke-width:2;stroke-dasharray:3 4}
+.point{fill:#075765}
+</style>
+<rect width="1000" height="700" fill="#f4f1e7"/>
+<rect width="1000" height="118" fill="#deebe3"/>
+<text x="37" y="30" class="small">NINTH / ONE OAG · CR-158 · SIGNED SOURCE GAGING</text>
+<text x="37" y="70" class="head">Through the center, from both sides</text>
+<text x="37" y="100">Ground, Eye and COB retain independent origins. Bunting keeps its own source-local chart.</text>
+<rect x="37" y="138" width="442" height="265" class="field"/>
+<text x="52" y="165" class="title">A · axial comparison at X=3</text>
+<text x="52" y="187" class="small">Horizontal +Z · vertical +Y · 54 px per EX-TENT</text>
+<path d="M100 348H316" class="native"/>
+<path d="M208 348V260" class="comparison"/>
+<path d="M201 270L208 260L215 270 M201 338L208 348L215 338" class="comparison"/>
+<path d="M208 260H329" class="native"/>
+<circle cx="208" cy="348" r="4" class="point"/>
+<circle cx="208" cy="260" r="4" class="point"/>
+<text x="218" y="351">Grounded center (3,0,−3)</text>
+<text x="218" y="251">Eye (3,1.63,−3)</text>
+<text x="335" y="264" class="small">Eye ray +Z</text>
+<text x="138" y="307" class="small">1.63 gap</text>
+<path d="M54 380H108" class="native"/><text x="115" y="384" class="small">1 EX-TENT</text>
+
+<rect x="501" y="138" width="462" height="265" class="field"/>
+<text x="516" y="165" class="title">A · ground face and coil plan</text>
+<text x="516" y="187" class="small">+X right · −Z up · 38 px per EX-TENT</text>
+<rect x="652" y="209" width="152" height="152" class="native"/>
+<circle cx="728" cy="285" r="57" class="native"/>
+<path d="M728 285H785" class="comparison"/>
+<circle cx="728" cy="285" r="5" class="point"/>
+<circle cx="731.8" cy="285" r="4" fill="#925e0e"/>
+<path d="M805.9 273V297" class="held"/>
+<text x="782" y="309" class="small">96 · r=1.50</text>
+<text x="514" y="278" class="small">Center and +.10 test</text>
+<text x="814" y="280" class="small">Beyond edge</text>
+<path d="M519 380H557" class="native"/><text x="564" y="384" class="small">1 EX-TENT</text>
+
+<rect x="37" y="420" width="442" height="207" class="field"/>
+<text x="52" y="449" class="title">Native underfold · shared entrance</text>
+<text x="52" y="471" class="small">Exploration-six-v1 · Y/Z section at X=3 · 700 px per EX-TENT</text>
+<path d="M250.503 594.698L329.698 515.503L349.497 535.302L270.302 614.497Z" class="native"/>
+<path d="M245.639 584.415L338.829 522.288L354.361 545.585L261.171 607.712Z" class="held"/>
+<circle cx="300" cy="565" r="4" class="point"/>
+<text x="57" y="548">.16 × .04</text>
+<text x="57" y="570" class="small">Both contain (3,3,0)</text>
+<text x="353" y="549" class="small">Occupied</text>
+<text x="353" y="568" class="small">contact</text>
+
+<rect x="501" y="420" width="462" height="207" class="field"/>
+<text x="516" y="449" class="title">Bunting · ordered N18 → M19 return</text>
+<text x="516" y="471" class="small">Local X/Y projection · 145 px per source unit</text>
+<path d="M693.000 563.286L693.000 558.293L693.000 553.282L693.000 548.257L693.000 543.220L693.000 538.174L693.000 533.120L693.000 528.061L693.000 523.000" class="native"/>
+<path d="M693.000 523.000L693.091 516.493L693.365 509.992L693.821 503.500L694.459 497.024L695.278 490.569L696.278 484.139L697.458 477.739L698.817 471.375" class="comparison"/>
+<circle cx="693" cy="523" r="4" class="point"/>
+<text x="516" y="592" class="small">N18 [.68,.72]</text>
+<text x="717" y="507" class="small">M19 [.72,.76]</text>
+<text x="717" y="551" class="small">Shared local endpoint</text>
+<text x="717" y="570" class="small">(1.6,1.6,3.2) · tangent +Y</text>
+<text x="37" y="654">Solid native/readable source    ·    Ochre dash comparison    ·    Red dash held or adverse</text>
+<text x="37" y="680" class="small">Regard in the existing NINTH. Read OVER ACROSS by the signed inverse. Return to the entering Regard.</text>
+</svg>
