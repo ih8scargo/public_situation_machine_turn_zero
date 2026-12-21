@@ -1075,3 +1075,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-139 Matched Attachment and terminal YT
 
 [Signed Return](bill-xxii-janusite-atlas/matched-attachment-cr139-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr139-audit/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr139-audit/return.json). Exact native witness `008b9af2` and 12 focused tests. The finite Valve flap hits at UV (.5,.5), then the directed continuation is parallel to the elected Collar face with minimum finite distance 1.360525538. Terminal YT and central /02 share their comparison point. Native FROM WITHIN uses the separate /01 predecessor and its signed 1.728035085 transverse displacement. P1 stock and P5 supported entry, elected A04 arrival, material receipt and physical accounts stay held. AT REST YELLOW.
+
+## Bill Green XXVI · CR-140 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr140-xxvi.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr140-receiving/return.json). ONE Flag OVER ACROSS. Pulling through ZERO, ONE toward SEVENTH and Purchasing Tipping FROM FIVE received. AT REST YELLOW.
