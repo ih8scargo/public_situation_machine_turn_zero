@@ -2,6 +2,10 @@
 
 **Bill Green the Twenty-Sixth · 20 December 2026 · AT REST YELLOW**
 
+## CR-128 Forward Corrective · [Shared Seat, COB and both XT contacts](seat-cob-xxvi.md)
+
+WEDGING IS RE-STEPPING. Signed openings and finite stock clearance.
+
 ## CR-128 · [One fixed line through two TAMPING positions](tamp-xxvi.md)
 
 Historic Bar endpoints, moving cuts and signed optical inheritance.

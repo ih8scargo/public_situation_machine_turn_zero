@@ -908,3 +908,4 @@ Signed Push and Pull, ordered inverses, H and A04 limits. Local source and JS re
 [Where does the returning WEDGE meet the seated machine?](bill-xxii-janusite-atlas/seated-return-xxv.md) · [Plate](bill-xxii-janusite-atlas/seated-return-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/seated-return-xxv.json) · [Replay](bill-xxii-janusite-atlas/seated-return-xxv.py)
 
 Seated B inverse, finite XT and YT sections, floor and axle contact, continuous interference proof. AT REST YELLOW.
+- [CR-128 Forward Corrective · XXVI · Seat, COB and both XT contacts](bill-xxii-janusite-atlas/seat-cob-xxvi.md)
