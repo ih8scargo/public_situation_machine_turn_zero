@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs · CR-130 · THROUGH ALONG",
+  "entry": {
+    "commit": "ef9fcc10a31d530c49e14072902d9c0bd96801a1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-through.json"
+  },
+  "candidate": "6de3993cab0e5c7d133d9c4d5207296c7c4906b7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Exact receiver and chart Return after elected Needle comparison."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Two owner charts retain a bounded shaft miss. No motor issued."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Original Seat confirmation and first XT checked."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft and filed occurrence remain distinct."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "NINTH Return restored the snapshot."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Bar preview and Needle election issue no material debit."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "One synthetic sweep per fresh owner and no TURN from the Needle comparison."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "No new cross-owner permission. Independent exchange verification remains open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "323 JavaScript tests, 48 focused native tests, assets build and local Constructioning gate passed. IA-03 passed 5/7 with inherited failures at lines 76 and 107. Full precommit and postflight remain open.",
+      "evidence": {
+        "commit": "3b905645b32a42fe2fc2040542ff1a1557fda55b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/through.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "Atlas Card 5 profile and reciprocal Return, PRETEND paired Bar release on desktop and portrait. Separate LOCK and single detent per owner on pointer and keyboard. NINTH elected second N on TURN 2, finite endpoint separation, Cancel, Return and reload. No real acquisition or full exchange claim.",
+      "evidence": {
+        "commit": "3b905645b32a42fe2fc2040542ff1a1557fda55b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/through.md"
+      },
+      "served": "6de3993cab0e5c7d133d9c4d5207296c7c4906b7",
+      "check": "test/browser/gobbs_reclasp.mjs",
+      "covers": [
+        "AC-02",
+        "AC-21",
+        "AC-46"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
