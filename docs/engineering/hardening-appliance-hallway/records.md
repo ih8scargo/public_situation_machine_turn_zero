@@ -632,3 +632,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-134 Independent Sounding and ONE Rod Return](earline-head-cr134-sounding.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-135 Receiving Return and ONE Rod receipt](earline-tail-cr135-sounding.md#receiving-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-135 independent WEDGING, Pocketings and Rod Return](earline-tail-cr135-sounding.md#ordered-pocketings-and-independent-qualification)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-135 Receiving and Source Return](earline-head-cr135-source-recovery.md)
