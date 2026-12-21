@@ -664,3 +664,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-142 Independent Sounding Return](earline-head-cr142-sounding.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-143 Receiving Return](earline-tail-cr143-projectioning.md#receiving-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-143 B-first Source Return](earline-tail-cr143-projectioning.md#b-first-source-return) · paired-Bar identity, finite Doorway refusal, exact Return, guard and separate accounts.
+- [EARLINE FROM HERE · Head A · XXXVI · CR-143 Receiving Return](earline-head-cr143-receiving.md)
