@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-147 · Deterministic Outreading",
+  "authority": {
+    "commit": "b34d3cf113af264b162250beb49ef6630dcb12df",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-oag-72-zero-deterministic-outreadingmentings-2026-12-21.md",
+    "section": "Gobbs — Native Constructioning",
+    "sha256": "f12dc22d75b981a4dfd5d452b54d565f2f3569e7f78539736c41c3fd105009b3"
+  },
+  "antecedent": "edaf8e03857b6842e38920f5ef99d4454310e4d7",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-02 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-05 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-14 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-18 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-21 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-25 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-46 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-recursive.js"
+      ],
+      "affordmenting": "Preserve AC-54 through read-only .72 OAG and center ZERO, with .75 bodily datum, exact File, Slate and TERM, and present operation guards.",
+      "plan": "carry"
+    }
+  ]
+}
