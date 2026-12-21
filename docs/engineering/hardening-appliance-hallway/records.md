@@ -685,3 +685,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · XXXVI · CR-147 Independent Sounding Return](earline-head-cr147-sounding.md)
 - [EARLINE FROM HERE · Head A · XXXVI · CR-147 Receiving Return](earline-head-cr148-receiving.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-148 Receiving Return](earline-tail-cr148-embodied-regarding.md#receiving-return)
+- [EARLINE FROM HERE, FROM HERE · Tail B · CR-148 B-first Source Return](earline-tail-cr148-embodied-regarding.md#b-first-source-return) · bilateral body geometry and provisional controls, signed remainders, PINNING and Lily Pad limits.
