@@ -30,9 +30,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodying do
     seat = medium["seat"]
     sacral = medium["sacral"]
     optical = [medium["eye"], medium["projectioning"]]
-    # Two ordered unit legs already stand in the Monitor frame. This
-    # comparison does not supply a measured mounted body-to-Monitor joint.
-    diagonal = add(axes.across, [0, 1, 0])
+
+    [[zero]] =
+      get_in(CardRelationings.source(), ~w(frozen groundward-foundations paths groundward-zero))
+
     hands = Enum.map([{"L", "XT"}, {"R", "YT"}], &hand(&1, axes.across))
     arc = SnailBody.reference_arc()
     lily = Enum.map([{12, 24}, {36, 48}], &landing(arc.samples, &1))
@@ -57,10 +58,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestEmbodying do
              monitor: point.(monitor),
              seat_to_sacral: directed(seat, sacral, chart),
              sacral_to_monitor: directed(sacral, monitor, chart),
-             unit_diagonal: directed(monitor, add(monitor, diagonal), chart),
+             unit_diagonal: directed(zero, seat, chart),
              hands: Enum.map(hands, &sign_hand(&1, point)),
              eye_light: signed_segment(optical, point),
              planes: planes(pocket, chart),
+             lily_endpoints: Enum.map(lily, &[point.(&1.from), point.(&1.toward)]),
              pointer: directed(from, toward, chart),
              oag: directed(bodily.table, add(bodily.table, scale(axes.out, 0.01)), chart)
            }}

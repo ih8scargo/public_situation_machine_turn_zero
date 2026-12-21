@@ -377,7 +377,7 @@ export class RecursiveRegarding {
     const {atlas:a,chronology,seat_back:seat,infrastructure:rig} = this.source
     if (this.focus==="embodying-lily") {
       const lily=a.embodying.lily
-      const point=(p)=>this.side==="A"?p:[p[0]+3,p[2]+5.02,.40-p[1]]
+      const endpoints=a.embodying.charts[this.side].lily_endpoints
       const reverse=this.stage===1
       const order=lily.intervals.map(row=>(reverse?row.reverse_addresses:row.addresses).join(" → "))
       const note=(reverse?lily.returning:lily.outgoing)+
@@ -385,7 +385,7 @@ export class RecursiveRegarding {
         ". Opposite readings reverse each source segment. The installed directional assignment and Snail-to-Harbor receiver remain open."
       return {title:"Lily Pad LANDINGINGS · Workshop source", note, count:2,index:this.stage,
         focus:this.focus,aspect:this.aspect,chart:this.side,
-        bindings:lily.intervals.map((row,i)=>({id:order[i],source:lily.source,point:point(reverse?row.toward:row.from)}))}
+        bindings:endpoints.map((row,i)=>({id:order[i],source:lily.source,point:row[reverse?1:0]}))}
     }
     if (this.focus==="embodying") {
       const model=a.embodying, body=model.charts[this.side], input=this.embodying.read()
@@ -398,7 +398,8 @@ export class RecursiveRegarding {
         ". XT L "+input.left.toFixed(2)+" · YT R "+input.right.toFixed(2)+" · Common "+input.common.toFixed(2)+" · Differential "+input.differential.toFixed(2)+
         ". "+(input.curve?"Curvature":"Line")+" on finite UV [0,1] × [0,1]. "+
         (input.anchor?"Pointed "+fmt(input.anchor)+". ":"Point on the section to place the start. ")+"Roller Feet "+
-        (input.feet.join(", ")||"released")+". PRETEND only." :
+        (input.feet.join(", ")||"released")+". Registered .01 OUT BY "+fmt(body.oag.delta)+
+        " · signed Return "+fmt(body.oag.return)+". PRETEND only." :
         "Recover the exact registered Pocketing to regard a finite section."
       return {title:"Embodying · two hands and digits",note,bindings:[
         {id:"Seat",source:model.body_source,point:body.seat},

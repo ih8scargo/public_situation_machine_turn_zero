@@ -99,6 +99,7 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     b = witness.charts["B"]
     assert a.seat == [3, 1, -3]
     assert_in_delta Enum.at(a.sacral, 2), -3.175, 1.0e-12
+    assert a.unit_diagonal.endpoints == [[3, 0, -2], a.seat]
     assert_in_delta a.unit_diagonal.length, :math.sqrt(2), 1.0e-12
     assert b.sacral == CardRelationings.point(a.sacral, "B")
     assert b.sacral_to_monitor.inverse_residual < 1.0e-12
