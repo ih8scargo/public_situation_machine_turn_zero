@@ -961,3 +961,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-151 Receiving Return](gobbs-groundward-standing/one-center-cr151-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr151-one-center-xxxvi.json)
 - [CR-151 interim source recovery and sixteen-slot matrix](gobbs-groundward-standing/one-center-cr151-xxxvi.md#interim-source-recovery)
 - [CR-151 Verified Engineering Return](gobbs-groundward-standing/one-center-cr151-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr151-one-center-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr151-one-center-xxxvi/return.json)
+
+### Gobbs · CR-152 whole Motor THROUGHBY sacral PITTONING
+
+- [CR-152 Receiving Return](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr152-one-motor-xxxvi.json)
+- [CR-152 whole-course interface ledger and plate](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#whole-course-interface-ledger)
+- [CR-152 Verified Engineering Return](gobbs-groundward-standing/one-motor-cr152-xxxvi.md#verified-engineering-return) · [Held Hallway Return](returns/gobbs-cr152-one-motor-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr152-one-motor-xxxvi/return.json)
