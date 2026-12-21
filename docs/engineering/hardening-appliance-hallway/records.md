@@ -1373,3 +1373,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-156 signed Square Axle and Old Copper Tunnel Return
 
 [Signed Return and eight NINTH/OAG Gagings](bill-xxii-janusite-atlas/square-axle-cr156-xxvi.md) · [Replay evidence](bill-xxii-janusite-atlas/square-axle-cr156/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr156-source-audit/return.json). The Old Copper Tunnel is recovered and registerable under its inherited lineage. The exact Human-identified PIN plate is open. Signed FOUR/SIX, rear PANE, .040 Ribbon/.015 opening and 1.46 YT-to-axle gap retain their finite dispositions. The common supported receiver, joint, seatedCeiling and consequential TURN remain held.
+
+## Bill Green XXVI · CR-157 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr157-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr157-receiving/return.json). Continuing Traversaling Seat Archway, common Gobbs executable 08831383 and seal 51f9349e. Crystal Ball, Spiraling Elevator, Motor Cards and A–B–A source inquiry received.
