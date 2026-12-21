@@ -1,0 +1,9 @@
+# Gobbs · XXXVI · CR-139 · Matched Attachment, terminal YT and NIL Register
+
+## Receiving Return
+
+**ZEROETH · CR-139 received.** Gobbs continues in the selected PSM Cloud worktree and GitHub station `codex/gobbs-atlas-native-fitment`. The clean local and live remote baseline `9d84be9b` carries the sealed CR-138 executable `679313b4`. Live development `349af86a`, governing AGENTS blob `2c1243bc` and Retreading `2cffbaf9` were recovered. Invariants and Hallway preflight passed. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b10c88901762df6ed192ba2facebd9e42dd782b4/docs/correspondencing/conjoint-recommissioning-xxxvi-matched-attachment-yt-nil-register-2026-12-20.md#gobbs--constructioning-roundabout) · [CR-138 Interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7900744361) · [Entry](../../../architecture/constitutional-invariants/rounds/gobbs-matched-attachment-xxxvi/entry.json)
+
+Recover the ordered native Valve-to-Collar comparison and test the existing terminal YT against the same signed ROOMING and held FROM WITHIN successor in both charts. Correct the units of the Road interval on the ordinary prepared and filed readback. Register the source and reason for purposeful, candidate and conditional fields while keeping attached support, actual /03, material receipt and stock held. Head A retains the ONE Rod at S. [Bill XXVI](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7900712651) · [Bill XXV](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7900699405) · [Earline Head A](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7900702603) · [Earline Tail B](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7900695351)
+
+AT REST YELLOW · Human Furnishing suspended · RE-SOUNDING PENDING UN-BUTTONING.

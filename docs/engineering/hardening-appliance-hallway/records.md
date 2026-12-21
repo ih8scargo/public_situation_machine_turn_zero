@@ -921,3 +921,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-137 Interim Engineering Return · seated ZERO, Longhouse and separate budgets](gobbs-groundward-standing/zero-stringing-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-138 Receiving Return](gobbs-groundward-standing/reciprocal-table-xxxvi.md#receiving-return)
 - Gobbs · [CR-138 Interim Engineering Return · reciprocal Table, transverse COB and SEVENTH SEAM](gobbs-groundward-standing/reciprocal-table-xxxvi.md#interim-engineering-return)
+- Gobbs · [CR-139 Receiving Return](gobbs-groundward-standing/matched-attachment-xxxvi.md#receiving-return)
