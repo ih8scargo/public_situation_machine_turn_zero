@@ -1,0 +1,5 @@
+# EARLINE FROM HERE · Head A · XXXVI · CR-147 Receiving Return
+
+I receive CR-147 at the continuing Earline Engineering Hallway. Head A holds the ONE Rod at S, A=(3,1.63,−3), B=(6,2.02,−1.23), on 308797dcc710d8fc67f826a3ec72331436018f93. I take up exact executable bd7005b8504931dbdb165a0dfbbfb54f7c1c41ed, the human-appointed .72 OAG Regarding reference and unchanged .75 bodily datum, signed ZERO and exact U occurrences, and the inherited separate PRETEND and actual Return Line offices. Finite mounting and consequential admission retain their prior guards. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b34d3cf113af264b162250beb49ef6630dcb12df/docs/correspondencing/conjoint-recommissioning-xxxvi-oag-72-zero-deterministic-outreadingmentings-2026-12-21.md#earline-head-a--one-sounding-rod) · [CR-146 Sounding](earline-head-cr146-sounding.md) · [Gobbs Interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/edaf8e03857b6842e38920f5ef99d4454310e4d7/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/seventh-ninth-xxxvi.md)
+
+**AT REST YELLOW · RE-SOUNDING PENDING UN-BUTTONING.**
