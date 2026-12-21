@@ -932,3 +932,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-143 Receiving Return](gobbs-groundward-standing/pretend-line-xxxvi.md#receiving-return)
 - Gobbs · [CR-143 Interim Engineering Return · Projectioning PRETEND and Consequential RE-STEPPING](gobbs-groundward-standing/pretend-line-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-144 Receiving Return](gobbs-groundward-standing/standing-through-fold-xxxvi.md#receiving-return)
+- Gobbs · [CR-144 Interim Engineering Return · Exact Cross Election and Standing Through the Fold](gobbs-groundward-standing/standing-through-fold-xxxvi.md#interim-engineering-return)
