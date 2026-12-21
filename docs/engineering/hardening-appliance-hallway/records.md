@@ -916,3 +916,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - Gobbs · [CR-135 Receiving Return](gobbs-groundward-standing/inaugural-wedging-xxxvi.md#receiving-return)
 - Gobbs · [CR-135 Interim Engineering Return · inaugural WEDGING and PRETEND MISS](gobbs-groundward-standing/inaugural-wedging-xxxvi.md#interim-engineering-return)
 - Gobbs · [CR-136 Receiving Return](gobbs-groundward-standing/paired-projectioning-xxxvi.md#receiving-return)
+- Gobbs · [CR-136 Interim Engineering Return · paired .01 purchases and conditional .04](gobbs-groundward-standing/paired-projectioning-xxxvi.md#interim-engineering-return)
