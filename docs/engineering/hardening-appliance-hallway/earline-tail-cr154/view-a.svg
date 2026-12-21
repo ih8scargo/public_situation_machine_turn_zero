@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="892.8pt" height="439.2pt" viewBox="0 0 892.8 439.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 439.2
+L 892.8 439.2
+L 892.8 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 91.0656 205.308
+L 353.334528 205.308
+L 353.334528 184.428
+L 91.0656 184.428
+z
+" style="fill: #dceaf2; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18374b" x="222.200064" y="197.351437" transform="rotate(-0 222.200064 197.351437)">Authored text</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 353.334528 205.308
+L 484.468992 205.308
+L 484.468992 184.428
+L 353.334528 184.428
+z
+" style="fill: #dceaf2; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18374b" x="418.90176" y="197.351437" transform="rotate(-0 418.90176 197.351437)">Left</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 484.468992 205.308
+L 607.889664 205.308
+L 607.889664 184.428
+L 484.468992 184.428
+z
+" style="fill: #dceaf2; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18374b" x="546.179328" y="197.351437" transform="rotate(-0 546.179328 197.351437)">Center</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 607.889664 205.308
+L 739.024128 205.308
+L 739.024128 184.428
+L 607.889664 184.428
+z
+" style="fill: #dceaf2; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18374b" x="673.456896" y="197.316281" transform="rotate(-0 673.456896 197.316281)">Right</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 739.024128 205.308
+L 862.4448 205.308
+L 862.4448 184.428
+L 739.024128 184.428
+z
+" style="fill: #dceaf2; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #18374b" x="800.734464" y="197.316281" transform="rotate(-0 800.734464 197.316281)">World binding</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 91.0656 226.188
+L 353.334528 226.188
+L 353.334528 205.308
+L 91.0656 205.308
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="117.292493" y="218.231437" transform="rotate(-0 117.292493 218.231437)">THE PUBLIC SITUATION MACHINE</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 353.334528 226.188
+L 484.468992 226.188
+L 484.468992 205.308
+L 353.334528 205.308
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="366.447974" y="218.231437" transform="rotate(-0 366.447974 218.231437)">THEPUBLICSIT</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 484.468992 226.188
+L 607.889664 226.188
+L 607.889664 205.308
+L 484.468992 205.308
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="496.811059" y="218.231437" transform="rotate(-0 496.811059 218.231437)">U</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 607.889664 226.188
+L 739.024128 226.188
+L 739.024128 205.308
+L 607.889664 205.308
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="621.00311" y="218.231437" transform="rotate(-0 621.00311 218.231437)">ATIONMACHINE</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 739.024128 226.188
+L 862.4448 226.188
+L 862.4448 205.308
+L 739.024128 205.308
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="751.366195" y="218.231437" transform="rotate(-0 751.366195 218.231437)">NIL</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 91.0656 247.068
+L 353.334528 247.068
+L 353.334528 226.188
+L 91.0656 226.188
+z
+" style="fill: #ffffff; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="117.292493" y="239.111437" transform="rotate(-0 117.292493 239.111437)">THIS ONE MACHINE FOR EVERY ONE</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 353.334528 247.068
+L 484.468992 247.068
+L 484.468992 226.188
+L 353.334528 226.188
+z
+" style="fill: #ffffff; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="366.447974" y="239.111437" transform="rotate(-0 366.447974 239.111437)">THISONEMACHI</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 484.468992 247.068
+L 607.889664 247.068
+L 607.889664 226.188
+L 484.468992 226.188
+z
+" style="fill: #ffffff; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="496.811059" y="239.111437" transform="rotate(-0 496.811059 239.111437)">N</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 607.889664 247.068
+L 739.024128 247.068
+L 739.024128 226.188
+L 607.889664 226.188
+z
+" style="fill: #ffffff; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="621.00311" y="239.111437" transform="rotate(-0 621.00311 239.111437)">EFOREVERYONE</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 739.024128 247.068
+L 862.4448 247.068
+L 862.4448 226.188
+L 739.024128 226.188
+z
+" style="fill: #ffffff; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="751.366195" y="239.111437" transform="rotate(-0 751.366195 239.111437)">NIL</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 91.0656 267.948
+L 353.334528 267.948
+L 353.334528 247.068
+L 91.0656 247.068
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="117.292493" y="259.991437" transform="rotate(-0 117.292493 259.991437)">THIS ONE MACHINE FOUR EVERY ONE</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 353.334528 267.948
+L 484.468992 267.948
+L 484.468992 247.068
+L 353.334528 247.068
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="366.447974" y="259.991437" transform="rotate(-0 366.447974 259.991437)">THISONEMACHIN</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 484.468992 267.948
+L 607.889664 267.948
+L 607.889664 247.068
+L 484.468992 247.068
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="496.811059" y="260.603859" transform="rotate(-0 496.811059 260.603859)">N│E boundary</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 607.889664 267.948
+L 739.024128 267.948
+L 739.024128 247.068
+L 607.889664 247.068
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="621.00311" y="259.991437" transform="rotate(-0 621.00311 259.991437)">EFOUREVERYONE</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 739.024128 267.948
+L 862.4448 267.948
+L 862.4448 247.068
+L 739.024128 247.068
+z
+" style="fill: #f7f9fb; stroke: #d7e2e8; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="751.366195" y="259.991437" transform="rotate(-0 751.366195 259.991437)">NIL</text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="106.493184" y="326.3256" transform="rotate(-0 106.493184 326.3256)">FOUR: E is letter 14. The added U is letter 17, full-text grapheme 20. The historical U13 and its fixed Bearing remain distinct.</text>
+   </g>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="41.9616" y="38.2104" transform="rotate(-0 41.9616 38.2104)">VIEW A   Three Centerings</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #547080" x="41.9616" y="62.8056" transform="rotate(-0 41.9616 62.8056)">Ordered letters, with the two final words EVERY ONE preserved in the authored source.</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18374b" x="41.9616" y="401.868" transform="rotate(-0 41.9616 401.868)">Source · SeventhReference.inscription_ancestry/0 and inscription_references/0</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #547080" x="41.9616" y="415.4832" transform="rotate(-0 41.9616 415.4832)">d2e4bf4334f8ccfe37e24fb7ff2422c680fa65b4  ·  Gobbs seal d2648068f315  ·  authored lexical study</text>
+  </g>
+ </g>
+</svg>
