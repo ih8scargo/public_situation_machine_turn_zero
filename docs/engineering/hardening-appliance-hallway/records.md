@@ -916,3 +916,5 @@ Seated B inverse, finite XT and YT sections, floor and axle contact, continuous 
 [The receiver returns. Where does the Needle touch?](bill-xxii-janusite-atlas/crossing-xxv.md) · [Plate](bill-xxii-janusite-atlas/crossing-xxv.svg) · [Signed sweep](bill-xxii-janusite-atlas/crossing-xxv.json) · [Replay](bill-xxii-janusite-atlas/crossing-xxv.py)
 
 Paired .01 return, signed OAG, eight prospective selections and finite shaft refusals. AT REST YELLOW.
+
+[XXV · CR-129 data supplement](bill-xxii-janusite-atlas/crossing-xxv.json) adds the TURN 2 SIX readback and individual Y gaps omitted in the first export at 4cfa823a. Replay verified against the amended export.
