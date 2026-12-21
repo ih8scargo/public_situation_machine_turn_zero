@@ -636,3 +636,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-136 Receiving Return](earline-tail-cr136-paired-projectioning.md#receiving-return)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-136 independent paired Projectioning Return](earline-tail-cr136-paired-projectioning.md#independent-cr-136-return)
 - [EARLINE FROM HERE · Head A · XXXVI · CR-136 Receiving and Source Return](earline-head-cr136-source-recovery.md)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-136 ONE Rod acknowledgment](earline-head-cr136-rod-receipt.md)
