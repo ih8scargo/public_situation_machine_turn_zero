@@ -1,0 +1,789 @@
+{
+  "executable": "9b7170b6cc41c8ed5ad9fc806d3352399142d725",
+  "seal": "793100bcba26f962598dd8b1a8278322201918d9",
+  "ordinaryRoute": "NINTH \u2192 Regard the conjoint Diorama from NINTH \u2192 ONE Motor",
+  "owners": [
+    {
+      "witness": 1,
+      "input": "pointer",
+      "order": [
+        "A",
+        "B"
+      ],
+      "readbacks": {
+        "A": {
+          "interfaces": [
+            {
+              "from": "Appointed tip and EX-TENT",
+              "toward": "U13 CENTER and four faces",
+              "relation": "Signed geometry",
+              "source": "ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2",
+              "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+              "fittedJoint": null,
+              "rendered": "Appointed tip and EX-TENT \u2192 U13 CENTER and four faces \u00b7 Signed geometry \u00b7 ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2. Joint held. One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."
+            },
+            {
+              "from": "Upper ZERO Ray",
+              "toward": "Lower ZERO Voicing Boxing",
+              "relation": "Differentiated reference",
+              "source": "ConjointZero.regard/6 \u00b7 Human two-ZERO addendum",
+              "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+              "fittedJoint": null,
+              "rendered": "Upper ZERO Ray \u2192 Lower ZERO Voicing Boxing \u00b7 Differentiated reference \u00b7 ConjointZero.regard/6 \u00b7 Human two-ZERO addendum. Joint held. A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots."
+            },
+            {
+              "from": "Sacral PITTONING and two hips",
+              "toward": "Seat, Pan and Cushion",
+              "relation": "Physical support",
+              "source": "ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+              "fittedJoint": null,
+              "rendered": "Sacral PITTONING and two hips \u2192 Seat, Pan and Cushion \u00b7 Physical support \u00b7 ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3. Joint held. Surveyed contact surfaces, signed support reactions and occupied travel and pressure."
+            },
+            {
+              "from": "Voice, Needle and Valve",
+              "toward": "Collar, Cloth and ordered XT/YT",
+              "relation": "Signed transmission",
+              "source": "CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel.",
+              "fittedJoint": null,
+              "rendered": "Voice, Needle and Valve \u2192 Collar, Cloth and ordered XT/YT \u00b7 Signed transmission \u00b7 CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3. Joint held. Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel."
+            },
+            {
+              "from": "Sacral support",
+              "toward": "Groundward Standing",
+              "relation": "Physical support",
+              "source": "AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6",
+              "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+              "fittedJoint": null,
+              "rendered": "Sacral support \u2192 Groundward Standing \u00b7 Physical support \u00b7 AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6. Joint held. A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse."
+            },
+            {
+              "from": "Groundward Standing",
+              "toward": "Groundward Folder and File",
+              "relation": "Provenance",
+              "source": "AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6",
+              "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+              "fittedJoint": null,
+              "rendered": "Groundward Standing \u2192 Groundward Folder and File \u00b7 Provenance \u00b7 AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6. Joint held. Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence."
+            },
+            {
+              "from": "Entering Card Motor Standing",
+              "toward": "Next FROM upon qualified RE-STEP",
+              "relation": "Lawful succession",
+              "source": "CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4",
+              "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+              "fittedJoint": null,
+              "rendered": "Entering Card Motor Standing \u2192 Next FROM upon qualified RE-STEP \u00b7 Lawful succession \u00b7 CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4. Joint held. A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN."
+            }
+          ],
+          "references": {
+            "center": [
+              15,
+              3,
+              0
+            ],
+            "upper": [
+              3,
+              1.63,
+              -3
+            ],
+            "lower": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "worldZero": [
+              3,
+              0,
+              -2
+            ],
+            "foot": [
+              3,
+              0,
+              -3
+            ]
+          },
+          "tipCandidateCount": 16,
+          "tipAllMountedReceiversNil": true,
+          "tipActualFiniteLine": null,
+          "lowerSupport": {
+            "point": [
+              3,
+              1.28,
+              -3.2036363636363636
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "actual_contact": null,
+            "pressure_law": null,
+            "inside_cushion_face": true,
+            "inside_projected_support": false
+          },
+          "preparedTransmission": {
+            "trial_forward": [
+              [
+                3,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3,
+                1.92,
+                -3.49
+              ]
+            ],
+            "trial_reverse": [
+              [
+                3,
+                1.92,
+                -3.49
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3,
+                1.28,
+                -3.2036363636363636
+              ]
+            ],
+            "inverse_residual": 0
+          },
+          "mountedXT": null,
+          "acquiredFile": null,
+          "fileHasWorldPoint": false,
+          "enteringTurn": 0,
+          "filedSuccession": {}
+        },
+        "B": {
+          "interfaces": [
+            {
+              "from": "Appointed tip and EX-TENT",
+              "toward": "U13 CENTER and four faces",
+              "relation": "Signed geometry",
+              "source": "ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2",
+              "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+              "fittedJoint": null,
+              "rendered": "Appointed tip and EX-TENT \u2192 U13 CENTER and four faces \u00b7 Signed geometry \u00b7 ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2. Joint held. One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."
+            },
+            {
+              "from": "Upper ZERO Ray",
+              "toward": "Lower ZERO Voicing Boxing",
+              "relation": "Differentiated reference",
+              "source": "ConjointZero.regard/6 \u00b7 Human two-ZERO addendum",
+              "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+              "fittedJoint": null,
+              "rendered": "Upper ZERO Ray \u2192 Lower ZERO Voicing Boxing \u00b7 Differentiated reference \u00b7 ConjointZero.regard/6 \u00b7 Human two-ZERO addendum. Joint held. A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots."
+            },
+            {
+              "from": "Sacral PITTONING and two hips",
+              "toward": "Seat, Pan and Cushion",
+              "relation": "Physical support",
+              "source": "ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+              "fittedJoint": null,
+              "rendered": "Sacral PITTONING and two hips \u2192 Seat, Pan and Cushion \u00b7 Physical support \u00b7 ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3. Joint held. Surveyed contact surfaces, signed support reactions and occupied travel and pressure."
+            },
+            {
+              "from": "Voice, Needle and Valve",
+              "toward": "Collar, Cloth and ordered XT/YT",
+              "relation": "Signed transmission",
+              "source": "CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel.",
+              "fittedJoint": null,
+              "rendered": "Voice, Needle and Valve \u2192 Collar, Cloth and ordered XT/YT \u00b7 Signed transmission \u00b7 CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3. Joint held. Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel."
+            },
+            {
+              "from": "Sacral support",
+              "toward": "Groundward Standing",
+              "relation": "Physical support",
+              "source": "AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6",
+              "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+              "fittedJoint": null,
+              "rendered": "Sacral support \u2192 Groundward Standing \u00b7 Physical support \u00b7 AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6. Joint held. A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse."
+            },
+            {
+              "from": "Groundward Standing",
+              "toward": "Groundward Folder and File",
+              "relation": "Provenance",
+              "source": "AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6",
+              "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+              "fittedJoint": null,
+              "rendered": "Groundward Standing \u2192 Groundward Folder and File \u00b7 Provenance \u00b7 AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6. Joint held. Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence."
+            },
+            {
+              "from": "Entering Card Motor Standing",
+              "toward": "Next FROM upon qualified RE-STEP",
+              "relation": "Lawful succession",
+              "source": "CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4",
+              "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+              "fittedJoint": null,
+              "rendered": "Entering Card Motor Standing \u2192 Next FROM upon qualified RE-STEP \u00b7 Lawful succession \u00b7 CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4. Joint held. A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN."
+            }
+          ],
+          "references": {
+            "center": [
+              18,
+              5.02,
+              -2.6
+            ],
+            "upper": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "lower": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "worldZero": [
+              6,
+              3.0199999999999996,
+              0.3999999999999999
+            ],
+            "foot": [
+              6,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "tipCandidateCount": 16,
+          "tipAllMountedReceiversNil": true,
+          "tipActualFiniteLine": null,
+          "lowerSupport": {
+            "point": [
+              6,
+              1.816363636363636,
+              -0.8800000000000001
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "actual_contact": null,
+            "pressure_law": null,
+            "inside_cushion_face": true,
+            "inside_projected_support": false
+          },
+          "preparedTransmission": {
+            "trial_forward": [
+              [
+                6,
+                1.816363636363636,
+                -0.8800000000000001
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6,
+                1.5299999999999994,
+                -1.52
+              ]
+            ],
+            "trial_reverse": [
+              [
+                6,
+                1.5299999999999994,
+                -1.52
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6,
+                1.816363636363636,
+                -0.8800000000000001
+              ]
+            ],
+            "inverse_residual": 4.440892098500626e-16
+          },
+          "mountedXT": null,
+          "acquiredFile": null,
+          "fileHasWorldPoint": false,
+          "enteringTurn": 0,
+          "filedSuccession": {}
+        }
+      },
+      "peakSelectedNativeChartInverseExTents": 1.1102230246251565e-16,
+      "conjointReciprocalView": {
+        "pivotExact": true,
+        "before": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "after": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.9870892009885308,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -9.443233196570638,
+            12.699398604151499,
+            6.709223409865032
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "ordinaryReturnExact": true,
+      "reloadExactState": true,
+      "unchangedPersistedStanding": true,
+      "folderPreview": {
+        "rootRead": true,
+        "previewTitle": "Garden Notes",
+        "returned": true
+      },
+      "turn": 0,
+      "material": null
+    },
+    {
+      "witness": 2,
+      "input": "touch",
+      "order": [
+        "B",
+        "A"
+      ],
+      "readbacks": {
+        "B": {
+          "interfaces": [
+            {
+              "from": "Appointed tip and EX-TENT",
+              "toward": "U13 CENTER and four faces",
+              "relation": "Signed geometry",
+              "source": "ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2",
+              "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+              "fittedJoint": null,
+              "rendered": "Appointed tip and EX-TENT \u2192 U13 CENTER and four faces \u00b7 Signed geometry \u00b7 ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2. Joint held. One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."
+            },
+            {
+              "from": "Upper ZERO Ray",
+              "toward": "Lower ZERO Voicing Boxing",
+              "relation": "Differentiated reference",
+              "source": "ConjointZero.regard/6 \u00b7 Human two-ZERO addendum",
+              "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+              "fittedJoint": null,
+              "rendered": "Upper ZERO Ray \u2192 Lower ZERO Voicing Boxing \u00b7 Differentiated reference \u00b7 ConjointZero.regard/6 \u00b7 Human two-ZERO addendum. Joint held. A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots."
+            },
+            {
+              "from": "Sacral PITTONING and two hips",
+              "toward": "Seat, Pan and Cushion",
+              "relation": "Physical support",
+              "source": "ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+              "fittedJoint": null,
+              "rendered": "Sacral PITTONING and two hips \u2192 Seat, Pan and Cushion \u00b7 Physical support \u00b7 ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3. Joint held. Surveyed contact surfaces, signed support reactions and occupied travel and pressure."
+            },
+            {
+              "from": "Voice, Needle and Valve",
+              "toward": "Collar, Cloth and ordered XT/YT",
+              "relation": "Signed transmission",
+              "source": "CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel.",
+              "fittedJoint": null,
+              "rendered": "Voice, Needle and Valve \u2192 Collar, Cloth and ordered XT/YT \u00b7 Signed transmission \u00b7 CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3. Joint held. Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel."
+            },
+            {
+              "from": "Sacral support",
+              "toward": "Groundward Standing",
+              "relation": "Physical support",
+              "source": "AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6",
+              "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+              "fittedJoint": null,
+              "rendered": "Sacral support \u2192 Groundward Standing \u00b7 Physical support \u00b7 AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6. Joint held. A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse."
+            },
+            {
+              "from": "Groundward Standing",
+              "toward": "Groundward Folder and File",
+              "relation": "Provenance",
+              "source": "AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6",
+              "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+              "fittedJoint": null,
+              "rendered": "Groundward Standing \u2192 Groundward Folder and File \u00b7 Provenance \u00b7 AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6. Joint held. Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence."
+            },
+            {
+              "from": "Entering Card Motor Standing",
+              "toward": "Next FROM upon qualified RE-STEP",
+              "relation": "Lawful succession",
+              "source": "CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4",
+              "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+              "fittedJoint": null,
+              "rendered": "Entering Card Motor Standing \u2192 Next FROM upon qualified RE-STEP \u00b7 Lawful succession \u00b7 CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4. Joint held. A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN."
+            }
+          ],
+          "references": {
+            "center": [
+              18,
+              5.02,
+              -2.6
+            ],
+            "upper": [
+              6,
+              2.0199999999999996,
+              -1.23
+            ],
+            "lower": [
+              6,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            "worldZero": [
+              6,
+              3.0199999999999996,
+              0.3999999999999999
+            ],
+            "foot": [
+              6,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          },
+          "tipCandidateCount": 16,
+          "tipAllMountedReceiversNil": true,
+          "tipActualFiniteLine": null,
+          "lowerSupport": {
+            "point": [
+              6,
+              1.816363636363636,
+              -0.8800000000000001
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "actual_contact": null,
+            "pressure_law": null,
+            "inside_cushion_face": true,
+            "inside_projected_support": false
+          },
+          "preparedTransmission": {
+            "trial_forward": [
+              [
+                6,
+                1.816363636363636,
+                -0.8800000000000001
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6,
+                1.5299999999999994,
+                -1.52
+              ]
+            ],
+            "trial_reverse": [
+              [
+                6,
+                1.5299999999999994,
+                -1.52
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -1.07
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.79
+              ],
+              [
+                6,
+                1.816363636363636,
+                -0.8800000000000001
+              ]
+            ],
+            "inverse_residual": 4.440892098500626e-16
+          },
+          "mountedXT": null,
+          "acquiredFile": null,
+          "fileHasWorldPoint": false,
+          "enteringTurn": 0,
+          "filedSuccession": {}
+        },
+        "A": {
+          "interfaces": [
+            {
+              "from": "Appointed tip and EX-TENT",
+              "toward": "U13 CENTER and four faces",
+              "relation": "Signed geometry",
+              "source": "ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2",
+              "required": "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver.",
+              "fittedJoint": null,
+              "rendered": "Appointed tip and EX-TENT \u2192 U13 CENTER and four faces \u00b7 Signed geometry \u00b7 ProjectioningLawU13.read/2 \u00b7 AtRestOutreading.face_references/2. Joint held. One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."
+            },
+            {
+              "from": "Upper ZERO Ray",
+              "toward": "Lower ZERO Voicing Boxing",
+              "relation": "Differentiated reference",
+              "source": "ConjointZero.regard/6 \u00b7 Human two-ZERO addendum",
+              "required": "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots.",
+              "fittedJoint": null,
+              "rendered": "Upper ZERO Ray \u2192 Lower ZERO Voicing Boxing \u00b7 Differentiated reference \u00b7 ConjointZero.regard/6 \u00b7 Human two-ZERO addendum. Joint held. A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots."
+            },
+            {
+              "from": "Sacral PITTONING and two hips",
+              "toward": "Seat, Pan and Cushion",
+              "relation": "Physical support",
+              "source": "ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Surveyed contact surfaces, signed support reactions and occupied travel and pressure.",
+              "fittedJoint": null,
+              "rendered": "Sacral PITTONING and two hips \u2192 Seat, Pan and Cushion \u00b7 Physical support \u00b7 ConjointZero.cushion_probe/2 \u00b7 WorkshopNeedleCollar.read/3. Joint held. Surveyed contact surfaces, signed support reactions and occupied travel and pressure."
+            },
+            {
+              "from": "Voice, Needle and Valve",
+              "toward": "Collar, Cloth and ordered XT/YT",
+              "relation": "Signed transmission",
+              "source": "CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3",
+              "required": "Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel.",
+              "fittedJoint": null,
+              "rendered": "Voice, Needle and Valve \u2192 Collar, Cloth and ordered XT/YT \u00b7 Signed transmission \u00b7 CollarRegistration \u00b7 ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT \u00b7 WorkshopNeedleCollar.read/3. Joint held. Loaded Needle support, two physical XT attachments, Valve\u2013Collar coupling and measured Cloth travel."
+            },
+            {
+              "from": "Sacral support",
+              "toward": "Groundward Standing",
+              "relation": "Physical support",
+              "source": "AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6",
+              "required": "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse.",
+              "fittedJoint": null,
+              "rendered": "Sacral support \u2192 Groundward Standing \u00b7 Physical support \u00b7 AtRestBodilySection.read/0 \u00b7 source-world.json#/fixed/zero_one/0 \u00b7 ConjointZero.regard/6. Joint held. A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse."
+            },
+            {
+              "from": "Groundward Standing",
+              "toward": "Groundward Folder and File",
+              "relation": "Provenance",
+              "source": "AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6",
+              "required": "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence.",
+              "fittedJoint": null,
+              "rendered": "Groundward Standing \u2192 Groundward Folder and File \u00b7 Provenance \u00b7 AtRestLive.conjoint_groundward/1 \u00b7 Grounding.ordinary_resources/6. Joint held. Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence."
+            },
+            {
+              "from": "Entering Card Motor Standing",
+              "toward": "Next FROM upon qualified RE-STEP",
+              "relation": "Lawful succession",
+              "source": "CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4",
+              "required": "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN.",
+              "fittedJoint": null,
+              "rendered": "Entering Card Motor Standing \u2192 Next FROM upon qualified RE-STEP \u00b7 Lawful succession \u00b7 CardMotor.command/4 \u00b7 ConjointTurnRegard.read/4. Joint held. A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN."
+            }
+          ],
+          "references": {
+            "center": [
+              15,
+              3,
+              0
+            ],
+            "upper": [
+              3,
+              1.63,
+              -3
+            ],
+            "lower": [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            "worldZero": [
+              3,
+              0,
+              -2
+            ],
+            "foot": [
+              3,
+              0,
+              -3
+            ]
+          },
+          "tipCandidateCount": 16,
+          "tipAllMountedReceiversNil": true,
+          "tipActualFiniteLine": null,
+          "lowerSupport": {
+            "point": [
+              3,
+              1.28,
+              -3.2036363636363636
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "actual_contact": null,
+            "pressure_law": null,
+            "inside_cushion_face": true,
+            "inside_projected_support": false
+          },
+          "preparedTransmission": {
+            "trial_forward": [
+              [
+                3,
+                1.28,
+                -3.2036363636363636
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3,
+                1.92,
+                -3.49
+              ]
+            ],
+            "trial_reverse": [
+              [
+                3,
+                1.92,
+                -3.49
+              ],
+              [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              [
+                3,
+                1.28,
+                -3.2036363636363636
+              ]
+            ],
+            "inverse_residual": 0
+          },
+          "mountedXT": null,
+          "acquiredFile": null,
+          "fileHasWorldPoint": false,
+          "enteringTurn": 0,
+          "filedSuccession": {}
+        }
+      },
+      "peakSelectedNativeChartInverseExTents": 1.1102230246251565e-16,
+      "conjointReciprocalView": {
+        "pivotExact": false,
+        "before": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": -0.09026159689382252,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            2.572432781299808,
+            6.5,
+            1.7241069286684212
+          ]
+        },
+        "after": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "yaw": 0.3217505543966422,
+          "elevation": 0.7985647826693716,
+          "range": 6.79830125840272,
+          "zoom": 1,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ]
+        },
+        "entryReturnExact": true
+      },
+      "ordinaryReturnExact": true,
+      "reloadExactState": true,
+      "unchangedPersistedStanding": true,
+      "folderPreview": {
+        "rootRead": true,
+        "previewTitle": "Garden Notes",
+        "returned": true
+      },
+      "turn": 0,
+      "material": null
+    }
+  ],
+  "pageErrors": [],
+  "verification": {
+    "focusedNative": 26,
+    "seed": 152,
+    "javascript": 325,
+    "fullNativeAggregate": "unexecuted",
+    "loadedFit": "held"
+  }
+}

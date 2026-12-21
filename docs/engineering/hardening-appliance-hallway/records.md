@@ -712,3 +712,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · CR-152 Receiving Return](earline-head-cr152-receiving.md) · continuing custody and exact build for the independent whole Motor Sounding.
 - [EARLINE FROM HERE · Head A · CR-152 whole Motor Outward Sounding](earline-head-cr152-sounding.md) · source-addressed whole course, support refusal, two-owner exact ordinary Return and separate B re-entry pivot result.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-152 Groundward-first Reciprocal Return](earline-tail-cr152/README.md#groundward-first-reciprocal-return) · signed source and File custody, two ordinary owner/chart orders and refused projected loaded-support candidate.
+- [EARLINE FROM HERE · Head A · CR-152 verified whole Motor Return](earline-head-cr152-exact.md) · exact 9b7170b6 native seven-interface disclosure, both ordinary owner/chart orders, zero TURN and support refusal.
