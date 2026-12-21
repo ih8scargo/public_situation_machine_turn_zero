@@ -1,0 +1,5 @@
+# Bill Green XXV · CR-162 · ONE invariant Gallery structure FOR RE-STEPPING
+
+## Receiving Return
+
+**CR-162 RECEIVED** at the continuing Bill review locality, issue #36. The live governing AGENTS blob `9db7f6f6ebaba3a54005d937e17d3a42abc5bf1a` at development `c95077cff36dd7f2788ef89ba1037f25008d011e` and both Lanternings at `70e5d62203a3537c0f6e42ea6771ed6a5a09a7f6` were recovered. The committed 137-dependency Entry passed. The exact Gobbs entering executable `55581d3d99ee0bb2af50c1f8e9b81a6832925054` at seal `058a9e0e40f64cad34568e4fbb2606e21708ebbe` passed receipt readback. The signed Gallery and Cage/Longhouse/TWO Returns and the retained /02 source carry. ONE Flag with XXVI. ONE Rod last evidenced Head A at S. [CR-162 PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/eda487d73622e5f40c1675b0078068526b8adb29/docs/correspondencing/conjoint-cr162-reciprocal-gallery-plan-door-2026-12-21.md) · [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7930400579) · [Invariants Entry](../../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-invariant-gallery/entry.json)

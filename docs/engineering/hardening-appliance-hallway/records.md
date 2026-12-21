@@ -1484,3 +1484,6 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-162 invariant reciprocal Gallery
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr162-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr162-receiving/entry.json). ONE Flag continues on the exact 55581d3d / 058a9e0e warrant.
+## Bill Green XXV · CR-162 invariant Gallery Plan Door
+
+- [Receiving Return](bill-xxii-janusite-atlas/invariant-gallery-cr162-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-invariant-gallery/entry.json). B-first role exchange and fixed Gallery, Letter handedness and finite receiving controls.
