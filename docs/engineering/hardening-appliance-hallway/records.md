@@ -1139,3 +1139,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-143 PRETEND Line and Guarded RE-STEP
 
 [Signed Return](bill-xxii-janusite-atlas/pretending-guarded-line-cr143-xxv.md) · B-first signed edge, native source and guarded consequential history.
+
+## Bill Green XXVI · CR-144 Receiving Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr144-xxvi.md) · ONE Flag OVER ACROSS. Exact elected finite receiver first, then source-bound FOUR/FIVE, SIX and reciprocal Quadranglingmenting. AT REST YELLOW.
