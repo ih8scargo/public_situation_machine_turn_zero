@@ -1035,3 +1035,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-137 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr137-xxv.md) · Seated ZERO, reciprocal crossings and separate Stringing and Chaining accounts.
+
+## Bill Green XXVI · CR-137 Seated ZERO, Longhouse circuit and two budgets
+
+[Signed Return](bill-xxii-janusite-atlas/zero-circuit-cr137-xxvi.md) · [Scaled plan and elevation](bill-xxii-janusite-atlas/zero-circuit-cr137-xxvi.svg) · [Finite crossing register](bill-xxii-janusite-atlas/zero-seam-crossings-cr137-xxvi.csv)
