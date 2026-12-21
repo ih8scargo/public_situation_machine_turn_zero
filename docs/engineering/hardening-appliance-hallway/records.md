@@ -1339,3 +1339,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-154 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr154-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr154-receiving/return.json). ZEROETH bearing change received at continuing Bill locality. Warranted Gobbs executable d2e4bf43, seal d2648068. Actual Bar, SEAM and consequential TURN remain held.
+
+## Bill Green XXVI · CR-154 N│E and OAG signed source Return
+
+[Signed Return and eight Gagings](bill-xxii-janusite-atlas/ne-crossing-cr154-xxvi.md) · [Numerical operands](bill-xxii-janusite-atlas/ne-crossing-cr154/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr154-source-audit/return.json). Exact d2e4bf43. XT TO XT is 270° native plan and 0° preview. Separate vertical Collar directions have azimuth NIL. Finite 2.4 Bar bounds give positional stations −3…+3. Authored junction and actual SEAM remain held.
