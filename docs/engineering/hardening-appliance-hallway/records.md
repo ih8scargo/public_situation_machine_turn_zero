@@ -767,3 +767,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-159 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr159-receiving.md) · [Entering COB PINNING and ordinary keyboard Outward Sounding](earline-head-cr159.md) · [Signed evidence](earline-head-cr159.json) · [Coordinated plan, elevation and Near Aperture](earline-head-cr159.svg)
 
 - CR-159 · EARLINE FROM HERE, FROM HERE, Tail B · [B-first COB PINNING and NINTH Receiving Return](earline-tail-cr159/README.md) · [Signed source, ordinary and isolated receipt packet](earline-tail-cr159/evidence.json) · exact integrated 9e304f0a / 14f4c77a, 50 focused tests and three ordinary input courses. Appointed PRETEND P and one isolated retained receipt verified. Physical support remains held.
+
+- CR-159 · EARLINE FROM HERE, Head A · [Exact integrated NINTH Outward Sounding](earline-head-cr159-exact.md) · [A/B signed replay and connected evidence](earline-head-cr159-exact.json) · exact 9e304f0a / 14f4c77a, named PRETEND and Return, one retained synthetic A-first receipt.
