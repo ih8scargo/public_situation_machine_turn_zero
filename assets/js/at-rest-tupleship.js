@@ -653,14 +653,17 @@ export class AtRestTupleship {
     this.controls.disabled = true
     this.bunting.hidden = true
     this.planeDetail.hidden = true
+    this.crossingDetails.hidden = true
     this.appliance.invalidate()
   }
 
   clear(restore) {
     this.suspend(restore)
     this.mode = this.side = this.centerSide = this.cubeSide = this.railReverse = null
+    this.crossingElection = null
     for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis, this.plane, this.corner]) select.replaceChildren()
     delete this.panel.dataset.mode
     this.state.textContent = this.output.textContent = this.planeDetail.textContent = ""
+    this.crossingDetails.textContent = ""
   }
 }

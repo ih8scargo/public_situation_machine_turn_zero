@@ -1049,8 +1049,12 @@ async function regardMotor(actor, firstChart) {
     await page.keyboard.press("Enter")
     await text.getByText(/transverse.*UP BY/s).waitFor()
     await control("pivot").press("Enter")
+    await page.waitForFunction(previous =>
+      document.querySelector("#at-rest-aperture").dataset.view !== previous, pose)
     await control("return").press("Enter")
     await output.getByText(/Returned to the actual HERE and OVER ACROSS references/).waitFor()
+    await page.waitForFunction(previous =>
+      document.querySelector("#at-rest-aperture").dataset.view === previous, pose)
     assert.equal(await view(), pose)
     assert.deepEqual((await snapshot()).tuple.ninth_crossing, report)
     assert.deepEqual((await snapshot()).state, entering)

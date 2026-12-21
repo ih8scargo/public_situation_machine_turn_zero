@@ -42,9 +42,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
     monitor = tuple.transverse.across.center
     raised = add(ground, up)
     crossing = reading.placed_inscriptions.crossing
-    toward = unit(sub(crossing.center, hd(crossing.circuit)))
-    here = add(crossing.center, scale(toward, -1.5))
-    across = add(crossing.center, scale(toward, 1.5))
+
+    footing =
+      ProjectioningManifold.projected_footing(ProjectioningManifold.reliable()["here"])
+
+    %{"from" => here, "purchase" => purchase, "toward" => across, "basis" => footing_basis} =
+      footing["reliable"]
+
     medium = TraversalingPurchase.medium()
     body = tuple.akimbo.body
 
@@ -72,10 +76,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNinthCrossing do
         projection_only: true
       },
       allocations: %{
-        source: "CR-159 paired 1.50 allocations along the filed lower-left approach",
-        basis: [toward, xt, up],
-        here: directed(here, crossing.center),
-        over_across: directed(crossing.center, across),
+        source: "ProjectioningManifold.projected_footing/1 · reliable HERE · footing tolerances",
+        footing: Map.take(footing, ~w(index section)),
+        basis:
+          Enum.map(
+            footing_basis,
+            &PublicSituationMachineTurnZero.Architecture.ClaspedSections.vector(&1, chart)
+          ),
+        here: directed(sign.(here), sign.(purchase)),
+        over_across: directed(sign.(purchase), sign.(across)),
         crossing_chord_reference: crossing.diagonals.a
       },
       aperture: %{
