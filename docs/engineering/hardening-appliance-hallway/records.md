@@ -999,3 +999,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [CR-157 Receiving Return](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr157-tupleship-xxxvi.json)
 - [Storybooking and exact December 7 recovery](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#storybooking-and-source-recovery) · [Ordinary integrated Regard](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#ordinary-integrated-regard) · [A/B source replay](gobbs-groundward-standing/tupleship-cr157-a-b.json)
 - [CR-157 integrated checkpoint](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#integrated-checkpoint)
+- [CR-157 Verified Engineering Return](gobbs-groundward-standing/tupleship-cr157-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr157-tupleship-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr157-tupleship-xxxvi/return.json)
