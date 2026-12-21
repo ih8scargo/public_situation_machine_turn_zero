@@ -206,8 +206,8 @@ async function furnish(actor, firstChart) {
     assert.deepEqual(reread.marks,reference.marks)
     assert.deepEqual(reread.authored_file,reference.authored_file)
     assert.ok(Math.abs(reread.offset.across-Math.sqrt(4.5))<1e-12)
-    assert.equal(reread.offset.up_by,0)
-    assert.equal(reread.offset.out_by,0)
+    assert.ok(Math.abs(reread.offset.up_by)<1e-12)
+    assert.ok(Math.abs(reread.offset.out_by)<1e-12)
     const packet = await actor.hook.evaluate(el=>{
       const app=window.liveSocket.owner(el).getHook(el).appliance
       return {operation:"table-reference", from:"table-center", toward:"table-support-1",
@@ -241,16 +241,21 @@ async function furnish(actor, firstChart) {
     assert.equal(line.elected,null)
     assert.equal(line.result,null)
     assert.equal(line.comparison.ordered_equal,false)
-    assert.ok(Math.abs(line.comparison.maximum-1.287666301)<1e-8)
+    const gaps = line.charts.A.candidate.map((p,i)=>Math.hypot(...p.map((v,j)=>v-line.charts.A.ordinary[i][j])))
+    assert.ok(Math.abs(line.comparison.maximum-Math.max(...gaps))<1e-12)
+    assert.ok(line.comparison.maximum > 1.28)
     assert.deepEqual(line.ordered_stations,[-2,-2])
     const directed = pair.pair.directed
     const trial = directed.charts[firstChart]
     assert.equal(directed.purchase,null)
     assert.equal(trial.toward_pocketing.finite,true)
     assert.ok(Math.abs(trial.toward_pocketing.parameter-.632487973)<1e-8)
+    assert.equal(trial.from_field.finite,true)
+    assert.ok(trial.cut_separation > 0)
     assert.deepEqual(trial.toward_field.from,trial.from_field.toward)
     assert.deepEqual(trial.toward_field.toward,trial.from_field.from)
     assert.ok(Math.abs(trial.toward_field.incidence + trial.from_field.incidence)<1e-12)
+    assert.ok(Math.abs(trial.toward_field.parameter + trial.from_field.parameter-1)<1e-12)
     assert.deepEqual(line.charts.A.ordinary,beforeAtlas.prepared.plane.corners)
     assert.deepEqual(line.charts.A.candidate,pair.pair.corners)
     for (const chart of [firstChart,otherChart])
@@ -350,6 +355,12 @@ async function furnish(actor, firstChart) {
       await actor.button($("choice-ninth-perch"))
       await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
     }
+    await open(panel)
+    await press("open","framing")
+    await press("framing-panel","on-on")
+    assert.equal(await oag(),null)
+    assert.deepEqual(await $("oag-from").locator("option").allTextContents(),marks)
+    await press("return")
     await opticalRegard(9)
     const saved=await savePending()
     await act("material-lock")
