@@ -1,0 +1,221 @@
+record,name,index_or_field,frame,x,y,z,parameter,u,v,signed_incidence,inside_face,source_or_note
+corner,near-aperture,0,B,5.2,3.9859999999999998,-1.35,,,,,,twentieth-c-relationings.json#/paths/c-pane-near
+corner,near-aperture,1,B,6.8,3.9859999999999998,-1.35,,,,,,twentieth-c-relationings.json#/paths/c-pane-near
+corner,near-aperture,2,B,6.8,3.9859999999999998,-2.65,,,,,,twentieth-c-relationings.json#/paths/c-pane-near
+corner,near-aperture,3,B,5.2,3.9859999999999998,-2.65,,,,,,twentieth-c-relationings.json#/paths/c-pane-near
+basis,near-aperture,u,B,1.0,0.0,0.0,,,,,,
+basis,near-aperture,v,B,0.0,0.0,-1.0,,,,,,
+basis,near-aperture,normal,B,-0.0,1.0,0.0,,,,,,
+plane,near-aperture,u_extent v_extent normal_offset,B,1.5999999999999996,1.2999999999999998,3.9859999999999998,,,,,,n dot point = normal_offset
+residual,near-aperture,plane and A/B inverse,B,0.0,2.220446049250313e-16,,,,,,,
+half_ray,near-aperture,eye,B,6.0,3.9859999999999998,-1.23,1.9660000000000002,0.5,-0.0923076923076924,1.0,False,
+half_ray,near-aperture,light,B,6.012020815280171,3.9859999999999998,-3.2400763226939615,-0.03744372149016207,0.5075130095501069,1.45390486361074,0.9080294011088865,False,
+corner,longhouse-wall,0,B,5.55,4.02,-2.9,,,,,,composition.json/longhouse-wall
+corner,longhouse-wall,1,B,6.45,4.02,-2.9,,,,,,composition.json/longhouse-wall
+corner,longhouse-wall,2,B,6.45,4.656396103067893,-3.536396103067893,,,,,,composition.json/longhouse-wall
+corner,longhouse-wall,3,B,5.55,4.656396103067893,-3.536396103067893,,,,,,composition.json/longhouse-wall
+basis,longhouse-wall,u,B,1.0,0.0,0.0,,,,,,
+basis,longhouse-wall,v,B,0.0,0.7071067811865476,-0.7071067811865476,,,,,,
+basis,longhouse-wall,normal,B,-0.0,0.7071067811865476,0.7071067811865476,,,,,,
+plane,longhouse-wall,u_extent v_extent normal_offset,B,0.9000000000000004,0.9000000000000007,0.7919595949289331,,,,,,n dot point = normal_offset
+residual,longhouse-wall,plane and A/B inverse,B,0.0,4.996003610813204e-16,,,,,,,
+half_ray,longhouse-wall,eye,B,6.0,2.3499999999999996,-1.23,0.3300000000000001,0.5,-2.624151832403408,0.7071067811865476,False,
+half_ray,longhouse-wall,light,B,5.91,4.274558441227157,-3.1545584412271577,0.2803416287141039,0.4000000000000002,0.4000000000000004,0.8323602843498112,True,
+corner,seventh-source,0,B,5.5,2.9299999999999993,1.2999999999999998,,,,,,CardThreshold.source/0 · material fraction 0
+corner,seventh-source,1,B,9.5,2.9299999999999993,1.2999999999999998,,,,,,CardThreshold.source/0 · material fraction 0
+corner,seventh-source,2,B,9.5,2.9299999999999993,-2.6999999999999997,,,,,,CardThreshold.source/0 · material fraction 0
+corner,seventh-source,3,B,5.5,2.9299999999999993,-2.6999999999999997,,,,,,CardThreshold.source/0 · material fraction 0
+basis,seventh-source,u,B,1.0,0.0,0.0,,,,,,
+basis,seventh-source,v,B,0.0,0.0,-1.0,,,,,,
+basis,seventh-source,normal,B,-0.0,1.0,0.0,,,,,,
+plane,seventh-source,u_extent v_extent normal_offset,B,4.0,3.9999999999999996,2.9299999999999993,,,,,,n dot point = normal_offset
+residual,seventh-source,plane and A/B inverse,B,0.0,2.220446049250313e-16,,,,,,,
+half_ray,seventh-source,eye,B,6.0,2.9299999999999993,-1.23,0.9099999999999997,0.125,0.6325,1.0,True,
+half_ray,seventh-source,light,B,6.385373195746668,2.9299999999999993,-3.553035051071115,-1.2004016595375557,0.22134329893666704,1.2132587627677787,0.9080294011088865,False,
+corner,seventh-prepared,0,B,10.577130871916758,5.684564398902538,-0.20391179531369774,,,,,,TraversalingPurchase.seventh_transfer/3 · fraction 0 / ordinary fixture
+corner,seventh-prepared,1,B,9.785051663995965,1.7637723196946165,-0.20391179531369774,,,,,,TraversalingPurchase.seventh_transfer/3 · fraction 0 / ordinary fixture
+corner,seventh-prepared,2,B,6.419591760354259,2.4436632093192032,-2.2560882046863022,,,,,,TraversalingPurchase.seventh_transfer/3 · fraction 0 / ordinary fixture
+corner,seventh-prepared,3,B,7.21167096827505,6.3644552885271235,-2.2560882046863022,,,,,,TraversalingPurchase.seventh_transfer/3 · fraction 0 / ordinary fixture
+basis,seventh-prepared,u,B,-0.1980198019801982,-0.9801980198019803,0.0,,,,,,
+basis,seventh-prepared,v,B,-0.8413649759104269,0.169972722406147,-0.5130441023431513,,,,,,
+basis,seventh-prepared,normal,B,0.5028848131878413,-0.10159289155309932,-0.8583622481510416,,,,,,
+plane,seventh-prepared,u_extent v_extent normal_offset,B,4.0,4.0,4.916597335132874,,,,,,n dot point = normal_offset
+residual,seventh-prepared,plane and A/B inverse,B,6.661338147750939e-16,9.930136612989092e-16,,,,,,,
+half_ray,seventh-prepared,eye,B,6.0,-8.302774710759886,-1.23,-10.322774710759886,3.654181161621077,0.5000000000000017,-0.10159289155309932,False,
+half_ray,seventh-prepared,light,B,5.692121617456711,4.890811568308423,-2.971924165649698,0.9590125245338832,0.4363408795000454,1.3488179464952736,-0.48468416166358086,False,
+corner,eighth-optical-section,0,B,5.872641509433962,6.52,-5.5275,,,,,,NinthPerch.read/0 · EIGHTH optical section
+corner,eighth-optical-section,1,B,9.481132075471697,6.52,-5.5275,,,,,,NinthPerch.read/0 · EIGHTH optical section
+corner,eighth-optical-section,2,B,9.481132075471697,6.52,-6.855,,,,,,NinthPerch.read/0 · EIGHTH optical section
+corner,eighth-optical-section,3,B,5.872641509433962,6.52,-6.855,,,,,,NinthPerch.read/0 · EIGHTH optical section
+basis,eighth-optical-section,u,B,0.9999999999999999,0.0,0.0,,,,,,
+basis,eighth-optical-section,v,B,0.0,0.0,-0.9999999999999999,,,,,,
+basis,eighth-optical-section,normal,B,-0.0,1.0,0.0,,,,,,
+plane,eighth-optical-section,u_extent v_extent normal_offset,B,3.6084905660377347,1.3275000000000006,6.52,,,,,,n dot point = normal_offset
+residual,eighth-optical-section,plane and A/B inverse,B,0.0,0.0,,,,,,,
+half_ray,eighth-optical-section,eye,B,6.0,6.52,-1.23,4.5,0.03529411764705881,-3.2372881355932184,1.0,False,
+half_ray,eighth-optical-section,light,B,5.116116523516817,6.52,-2.4890939195616633,2.753214815453109,-0.20965136864632,-2.2888181396898952,0.9080294011088865,False,
+corner,ninth-readable,0,B,5.82,4.02,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-readable,1,B,4.12,4.02,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-readable,2,B,4.12,4.02,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-readable,3,B,5.82,4.02,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+basis,ninth-readable,u,B,-1.0,0.0,0.0,,,,,,
+basis,ninth-readable,v,B,0.0,0.0,-1.0,,,,,,
+basis,ninth-readable,normal,B,-0.0,-1.0,-0.0,,,,,,
+plane,ninth-readable,u_extent v_extent normal_offset,B,1.7000000000000002,0.7400000000000002,-4.02,,,,,,n dot point = normal_offset
+residual,ninth-readable,plane and A/B inverse,B,0.0,4.440892098500626e-16,,,,,,,
+half_ray,ninth-readable,eye,B,6.0,4.02,-1.23,2.0,-0.10588235294117629,-2.5810810810810803,-1.0,False,
+half_ray,ninth-readable,light,B,6.0,4.02,-3.23,-0.0,-0.10588235294117629,0.12162162162162139,-0.9080294011088865,False,
+corner,ninth-clearance-front,0,B,5.9399999999999995,4.02,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-front,1,B,7.64,4.02,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-front,2,B,7.64,4.02,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-front,3,B,5.9399999999999995,4.02,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+basis,ninth-clearance-front,u,B,1.0,0.0,0.0,,,,,,
+basis,ninth-clearance-front,v,B,0.0,0.0,-1.0,,,,,,
+basis,ninth-clearance-front,normal,B,-0.0,1.0,0.0,,,,,,
+plane,ninth-clearance-front,u_extent v_extent normal_offset,B,1.7000000000000002,0.7400000000000002,4.02,,,,,,n dot point = normal_offset
+residual,ninth-clearance-front,plane and A/B inverse,B,0.0,4.440892098500626e-16,,,,,,,
+half_ray,ninth-clearance-front,eye,B,6.0,4.02,-1.23,2.0,0.035294117647059114,-2.5810810810810803,1.0,False,
+half_ray,ninth-clearance-front,light,B,6.0,4.02,-3.23,0.0,0.035294117647059114,0.12162162162162139,0.9080294011088865,True,
+corner,ninth-clearance-rear,0,B,5.9399999999999995,4.14,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-rear,1,B,7.64,4.14,-3.14,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-rear,2,B,7.64,4.14,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+corner,ninth-clearance-rear,3,B,5.9399999999999995,4.14,-3.8800000000000003,,,,,,NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1
+basis,ninth-clearance-rear,u,B,1.0,0.0,0.0,,,,,,
+basis,ninth-clearance-rear,v,B,0.0,0.0,-1.0,,,,,,
+basis,ninth-clearance-rear,normal,B,-0.0,1.0,0.0,,,,,,
+plane,ninth-clearance-rear,u_extent v_extent normal_offset,B,1.7000000000000002,0.7400000000000002,4.14,,,,,,n dot point = normal_offset
+residual,ninth-clearance-rear,plane and A/B inverse,B,0.0,4.577566798522237e-16,,,,,,,
+half_ray,ninth-clearance-rear,eye,B,6.0,4.14,-1.23,2.12,0.035294117647059114,-2.5810810810810803,1.0,False,
+half_ray,ninth-clearance-rear,light,B,5.957573593128807,4.14,-3.19443650813896,0.13215431114174933,0.010337407722828179,0.07356284883643203,0.9080294011088865,True,
+corner,ordinary-four,0,B,8.894400920095904,6.024509843714831,0.77,,,,,,FurnishingSurface.ordinary_proposal/1 · ordinary fixture
+corner,ordinary-four,1,B,8.102321712175112,2.10371776450691,0.77,,,,,,FurnishingSurface.ordinary_proposal/1 · ordinary fixture
+corner,ordinary-four,2,B,8.102321712175112,2.10371776450691,-3.23,,,,,,FurnishingSurface.ordinary_proposal/1 · ordinary fixture
+corner,ordinary-four,3,B,8.894400920095904,6.024509843714831,-3.23,,,,,,FurnishingSurface.ordinary_proposal/1 · ordinary fixture
+basis,ordinary-four,u,B,-0.1980198019801982,-0.9801980198019802,0.0,,,,,,
+basis,ordinary-four,v,B,0.0,-0.0,-1.0,,,,,,
+basis,ordinary-four,normal,B,0.9801980198019802,-0.1980198019801982,0.0,,,,,,
+plane,ordinary-four,u_extent v_extent normal_offset,B,4.0,4.0,7.5253019229227505,,,,,,n dot point = normal_offset
+residual,ordinary-four,plane and A/B inverse,B,0.0,8.881784197001252e-16,,,,,,,
+half_ray,ordinary-four,eye,B,6.0,-8.302774710759884,-1.23,-10.322774710759884,3.6541811616210764,0.5,-0.1980198019801982,False,
+half_ray,ordinary-four,light,B,7.5842244856362235,-0.4608635068605835,-4.557959607138902,-4.934711917244692,1.6540977485053456,1.3319899017847256,-0.4944875099079201,False,
+corner,paired-four,0,B,8.094400920095904,6.380657130573942,0.07862547185412305,,,,,,AtRestRestep.paired_line/2 · equal negative pair
+corner,paired-four,1,B,7.302321712175113,2.6517622746048253,1.2902168557400557,,,,,,AtRestRestep.paired_line/2 · equal negative pair
+corner,paired-four,2,B,7.302321712175113,1.4156942971050355,-2.5140092094405593,,,,,,AtRestRestep.paired_line/2 · equal negative pair
+corner,paired-four,3,B,8.094400920095904,5.144589153074152,-3.7256005933264915,,,,,,AtRestRestep.paired_line/2 · equal negative pair
+basis,paired-four,u,B,-0.1980198019801978,-0.9322237139922794,0.3028978459714832,,,,,,
+basis,paired-four,v,B,-1.3877787807814457e-17,-0.3090169943749475,-0.9510565162951538,,,,,,
+basis,paired-four,normal,B,0.9801980198019803,-0.18832802302874305,0.06119148403464297,,,,,,
+plane,paired-four,u_extent v_extent normal_offset,B,3.9999999999999996,4.0,6.737270419641766,,,,,,n dot point = normal_offset
+residual,paired-four,plane and A/B inverse,B,5.551115123125783e-17,2.220446049250313e-16,,,,,,,
+half_ray,paired-four,eye,B,6.0,-4.945349137182584,-1.23,-6.965349137182583,2.644181161621082,1.1861262993826551,-0.18832802302874305,False,
+half_ray,paired-four,light,B,7.238942226799082,0.5157421997280225,-4.268530364657991,-3.8591897971503712,1.0800166002872378,1.4866873174650284,-0.4692201062965164,False,
+corner,sail-cloth,0,B,5.52,1.5299999999999994,-1.4100000000000001,,,,,,/piece/fittings/sail/0/0–3
+corner,sail-cloth,1,B,6.48,1.5299999999999994,-1.4100000000000001,,,,,,/piece/fittings/sail/0/0–3
+corner,sail-cloth,2,B,6.48,1.5299999999999994,-1.63,,,,,,/piece/fittings/sail/0/0–3
+corner,sail-cloth,3,B,5.52,1.5299999999999994,-1.63,,,,,,/piece/fittings/sail/0/0–3
+basis,sail-cloth,u,B,1.0,0.0,0.0,,,,,,
+basis,sail-cloth,v,B,0.0,0.0,-1.0,,,,,,
+basis,sail-cloth,normal,B,-0.0,1.0,0.0,,,,,,
+plane,sail-cloth,u_extent v_extent normal_offset,B,0.9600000000000009,0.21999999999999975,1.5299999999999994,,,,,,n dot point = normal_offset
+residual,sail-cloth,plane and A/B inverse,B,0.0,4.440892098500626e-16,,,,,,,
+half_ray,sail-cloth,eye,B,6.0,1.5299999999999994,-1.23,-0.4900000000000002,0.5,-0.8181818181818199,1.0,False,
+half_ray,sail-cloth,light,B,6.8803479425772505,1.5299999999999994,-3.9679424561165835,-2.7422019561912965,1.4170291068513017,11.627011164166301,0.9080294011088865,False,
+transform,near-aperture to longhouse-wall,R row 0,B,1.0,0.0,0.0,,,,,,
+transform,near-aperture to longhouse-wall,R row 1,B,0.0,0.7071067811865476,0.7071067811865476,,,,,,
+transform,near-aperture to longhouse-wall,R row 2,B,0.0,-0.7071067811865476,0.7071067811865476,,,,,,
+transform,near-aperture to longhouse-wall,t,B,-0.34999999999999964,-1.1200571413994913,1.0719738802788061,,,,,,q_toward = R q_from + t
+residual,near-aperture to longhouse-wall,inverse,B,2.220446049250313e-16,,,,,,,,
+transform,longhouse-wall to seventh-prepared,R row 0,B,-0.1980198019801982,-0.6931046667076061,-0.6931046667076061,,,,,,
+transform,longhouse-wall to seventh-prepared,R row 1,B,-0.8413649759104269,0.4829658284447326,-0.24258809918448226,,,,,,
+transform,longhouse-wall to seventh-prepared,R row 2,B,0.5028848131878413,0.5351167438445855,-0.6787907889196777,,,,,,
+transform,longhouse-wall to seventh-prepared,t,B,2.627074187422639,5.3299334552582325,-0.044739526345793035,,,,,,q_toward = R q_from + t
+residual,longhouse-wall to seventh-prepared,inverse,B,3.3306690738754696e-16,,,,,,,,
+transform,seventh-prepared to eighth-optical-section,R row 0,B,-0.19801980198019817,-0.8413649759104268,0.5028848131878412,,,,,,
+transform,seventh-prepared to eighth-optical-section,R row 1,B,0.0,0.5130441023431512,0.8583622481510415,,,,,,
+transform,seventh-prepared to eighth-optical-section,R row 2,B,-0.9801980198019803,0.169972722406147,-0.10159289155309932,,,,,,
+transform,seventh-prepared to eighth-optical-section,t,B,4.704489362482795,-5.323588204686302,-0.835435601097462,,,,,,q_toward = R q_from + t
+residual,seventh-prepared to eighth-optical-section,inverse,B,9.883479487474066e-16,,,,,,,,
+transform,eighth-optical-section to ninth-readable,R row 0,B,-0.9999999999999999,0.0,0.0,,,,,,
+transform,eighth-optical-section to ninth-readable,R row 1,B,0.0,0.9999999999999999,0.0,,,,,,
+transform,eighth-optical-section to ninth-readable,R row 2,B,0.0,0.0,-1.0,,,,,,
+transform,eighth-optical-section to ninth-readable,t,B,-0.052641509433962064,2.3874999999999997,-2.5,,,,,,q_toward = R q_from + t
+residual,eighth-optical-section to ninth-readable,inverse,B,9.930136612989092e-16,,,,,,,,
+transform,ninth-clearance-front to ninth-clearance-rear,R row 0,B,1.0,0.0,0.0,,,,,,
+transform,ninth-clearance-front to ninth-clearance-rear,R row 1,B,0.0,1.0,0.0,,,,,,
+transform,ninth-clearance-front to ninth-clearance-rear,R row 2,B,0.0,0.0,1.0,,,,,,
+transform,ninth-clearance-front to ninth-clearance-rear,t,B,0.0,0.0,-0.1200000000000001,,,,,,q_toward = R q_from + t
+residual,ninth-clearance-front to ninth-clearance-rear,inverse,B,0.0,,,,,,,,
+transform,ninth-readable to paired-four,R row 0,B,0.1980198019801978,-0.3028978459714832,0.9322237139922794,,,,,,
+transform,ninth-readable to paired-four,R row 1,B,1.3877787807814457e-17,0.9510565162951538,0.3090169943749475,,,,,,
+transform,ninth-readable to paired-four,R row 2,B,-0.9801980198019803,-0.06119148403464297,0.18832802302874305,,,,,,
+transform,ninth-readable to paired-four,t,B,1.6761222551334054,3.7905778997601756,-1.9817378568385673,,,,,,q_toward = R q_from + t
+residual,ninth-readable to paired-four,inverse,B,8.473409486550036e-16,,,,,,,,
+transform,ordinary-four to paired-four,R row 0,B,0.9529756804439566,-0.3028978459714832,-0.009499862536574033,,,,,,
+transform,ordinary-four to paired-four,R row 1,B,0.30289784597148317,0.9510565162951538,0.06119148403464311,,,,,,
+transform,ordinary-four to paired-four,R row 2,B,-0.009499862536574893,-0.06119148403464297,0.9980808358511971,,,,,,
+transform,ordinary-four to paired-four,t,B,0.38300896023485304,-0.5474806860536287,0.8935371636838093,,,,,,q_toward = R q_from + t
+residual,ordinary-four to paired-four,inverse,B,1.9868029630580076e-15,,,,,,,,
+transform,paired-four to sail-cloth,R row 0,B,-0.1980198019801978,-1.3877787807814457e-17,0.9801980198019803,,,,,,
+transform,paired-four to sail-cloth,R row 1,B,-0.3028978459714832,0.9510565162951538,-0.06119148403464297,,,,,,
+transform,paired-four to sail-cloth,R row 2,B,-0.9322237139922794,-0.3090169943749475,-0.18832802302874305,,,,,,
+transform,paired-four to sail-cloth,t,B,2.574400920095904,-1.4886254718541232,4.850657130573943,,,,,,q_toward = R q_from + t
+residual,paired-four to sail-cloth,inverse,B,2.2211398302543545e-15,,,,,,,,
+ray,eye,origin,B,6.0,2.0199999999999996,-1.23,,,,,,
+ray,eye,unit vector,B,0.0,1.0,0.0,,,,,,
+ray,light,origin,B,6.0,4.02,-3.23,,,,,,
+ray,light,unit vector,B,-0.3210368735204261,0.9080294011088865,0.2691058017993422,,,,,,
+point,Regarding Bar,0,B,4.8,4.02,-0.7,,,,,,
+point,Regarding Bar,1,B,7.2,4.02,-0.7,,,,,,
+point,EIGHTH continuing reference,reference,B,7.5,6.52,-6.1,,,,,,
+seam,EIGHTH section 0,0,B,6,4.02,-2.0,,,,,,
+seam,EIGHTH section 0,1,B,6,3.996439997638241,-1.9152719037663481,,,,,,
+seam,EIGHTH section 0,2,B,6,3.968750963698759,-1.8318019007583026,,,,,,
+seam,EIGHTH section 0,3,B,6,3.9369996034895856,-1.7497910775242174,,,,,,
+seam,EIGHTH section 0,4,B,6,3.9012624088185563,-1.6694370053205638,,,,,,
+seam,EIGHTH section 0,5,B,6,3.861625473717842,-1.590933264145466,,,,,,
+seam,EIGHTH section 0,6,B,6,3.8318457495296463,-1.5385156030822627,,,,,,
+seam,EIGHTH section 1,0,B,6,3.8318457495296463,-1.5385156030822627,,,,,,
+seam,EIGHTH section 1,1,B,6,3.8181842870358853,-1.5144689763875303,,,,,,
+seam,EIGHTH section 1,2,B,6,3.771043502396402,-1.4402283512134462,,,,,,
+seam,EIGHTH section 1,3,B,6,3.7203166860786334,-1.3683902407919688,,,,,,
+seam,EIGHTH section 1,4,B,6,3.666126043426234,-1.2991277094233786,,,,,,
+seam,EIGHTH section 1,5,B,6,3.6086021244438924,-1.232607616612424,,,,,,
+seam,EIGHTH section 1,6,B,6,3.547883509290938,-1.1689902150891585,,,,,,
+seam,EIGHTH section 1,7,B,6,3.5242236179786195,-1.1465197123293955,,,,,,
+seam,EIGHTH section 2,0,B,6,3.5242236179786195,-1.1465197123293955,,,,,,
+seam,EIGHTH section 2,1,B,6,3.4841164744295963,-1.1084287647460775,,,,,,
+seam,EIGHTH section 2,2,B,6,3.4174546402321804,-1.051069163421615,,,,,,
+seam,EIGHTH section 2,3,B,6,3.3480586008961604,-0.9970495954194686,,,,,,
+seam,EIGHTH section 2,4,B,6,3.2760955375586707,-0.9465001986105109,,,,,,
+seam,EIGHTH section 2,5,B,6,3.2017388155425115,-0.8995427509192592,,,,,,
+seam,EIGHTH section 2,6,B,6,3.1251675667039,-0.8562903769501883,,,,,,
+seam,EIGHTH section 2,7,B,6,3.12072230064604,-0.8540596878826673,,,,,,
+seam,EIGHTH section 3,0,B,6,3.12072230064604,-0.8540596878826673,,,,,,
+seam,EIGHTH section 3,1,B,6,3.0465662578881365,-0.8168472754606496,,,,,,
+seam,EIGHTH section 3,2,B,6,2.9661242465328206,-0.7813084683369401,,,,,,
+seam,EIGHTH section 3,3,B,6,2.8840353244891954,-0.7497595716782518,,,,,,
+seam,EIGHTH section 3,4,B,6,2.8004972511606034,-0.7222765895399931,,,,,,
+seam,EIGHTH section 3,5,B,6,2.715711277082766,-0.6989257308333593,,,,,,
+seam,EIGHTH section 3,6,B,6,2.6520194514422295,-0.6847057747390347,,,,,,
+seam,EIGHTH section 4,0,B,6,2.6520194514422295,-0.6847057747390347,,,,,,
+seam,EIGHTH section 4,1,B,6,2.6298816590936087,-0.6797632498222689,,,,,,
+seam,EIGHTH section 4,2,B,6,2.543215168260655,-0.6648353106019126,,,,,,
+seam,EIGHTH section 4,3,B,6,2.4559205917514104,-0.6541778758854052,,,,,,
+seam,EIGHTH section 4,4,B,6,2.368208229846787,-0.6478166203664598,,,,,,
+seam,EIGHTH section 4,5,B,6,2.280289389309308,-0.645766868866802,,,,,,
+seam,EIGHTH section 4,6,B,6,2.1923758743266095,-0.6480335594173311,,,,,,
+seam,EIGHTH section 4,7,B,6,2.154877682890033,-0.6508461128085233,,,,,,
+point,NINTH Table S1 to S3,0,B,10.060660171779821,4.0806601717798205,-2.58,,,,,,
+point,NINTH Table S1 to S3,1,B,7.939339828220179,1.9593398282201786,-2.58,,,,,,
+offset,NINTH Table S1 to S3,forward,B,-2.121320343559642,2.1213203435596384,-2.999999999999997,,,,,,Oblique ACROSS UP BY OUT BY
+offset,NINTH Table S1 to S3,return,B,2.121320343559642,-2.1213203435596384,2.999999999999997,,,,,,Oblique ACROSS UP BY OUT BY
+segment,paired-four,Seated Eye to /02,B,7.587885537681482,3.3191790762848488,-1.23,0.6355708149282588,0.6394756702982085,0.5476563822694903,2.0639249032519302,True,
+segment,paired-four,/02 to Seated Eye,B,7.5878855376814816,3.3191790762848483,-1.23,0.3644291850717414,0.6394756702982086,0.5476563822694903,-2.0639249032519302,True,
+segment,paired-four,Placed corner to Groundward,B,7.459625742894542,2.7109064002283274,-1.0475365983946716,0.7080748514210915,0.8014036612167204,0.5512647790278066,-4.151846182606202,True,
+segment,paired-four,Placed center to ZERO,B,7.51889420403723,2.842795676195656,-1.5910171524588026,0.49370193198758994,0.7265772290240764,0.6702959527209768,-2.7658733564997675,True,
+corner,R62 archival Wall,0,R62 recovery,-0.8,-1,0.55,,,,,,AtRestHarbor.wall_source/0 · no registered mounting
+corner,R62 archival Wall,1,R62 recovery,0.8,-1,0.55,,,,,,AtRestHarbor.wall_source/0 · no registered mounting
+corner,R62 archival Wall,2,R62 recovery,0.8,1,0.55,,,,,,AtRestHarbor.wall_source/0 · no registered mounting
+corner,R62 archival Wall,3,R62 recovery,-0.8,1,0.55,,,,,,AtRestHarbor.wall_source/0 · no registered mounting
+point,Toy Box FIVE Regarding,0,B,4,4.649224496302082,-2.3760882046863023,,,,,,TheatreStanding.five_reference/0 · optical comparator
+point,Toy Box FIVE Regarding,1,B,6,2.9324999999999997,-1.35,,,,,,TheatreStanding.five_reference/0 · optical comparator
