@@ -1,0 +1,121 @@
+{
+  "office": "Gobbs · XXXVI · CR-133 · Conditional Landing and TWO FROMs",
+  "authority": {
+    "commit": "86e7b879b5ddf14bea8bc82ef418b5642e399cab",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-six-four-six-two-froms-conditional-seat-pan-2026-12-20.md",
+    "section": "SEVEN — Gobbs — native Constructioning",
+    "sha256": "9514bdeec87fc582349401080512a53048555d5230e1eee327826ef2efdaed40"
+  },
+  "antecedent": "45b4a7f72ec07e9646d0d421b65468fd0dd83ef0",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-02 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-05 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-14 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-18 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-21 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-25 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-46 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Preserve AC-54 through owner-local manual NEAR, separate signed addresses, voluntary reciprocal approach and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
