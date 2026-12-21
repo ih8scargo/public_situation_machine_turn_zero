@@ -1003,3 +1003,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-135 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr135-xxv.md) · Reciprocal sacral PITTONING, ordered Pocketings and OAG PRETEND MISS.
+
+## Bill Green XXV · CR-135 Reciprocal PITTONING and OAG Return
+
+[Reciprocal PITTONING and OAG Return](bill-xxii-janusite-atlas/oag-return-cr135-xxv.md) · Two held Gauge comparisons, native posterior and sacral references and the first missing ordered Pocketing.
