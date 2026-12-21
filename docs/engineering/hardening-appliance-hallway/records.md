@@ -677,4 +677,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-145 B-first Source Return addendum](earline-tail-cr145-forward-read.md#b-first-source-return-addendum) · CR-145 remains current, with signed native B-chart and NINTH reference readback on c9081c36.
 - [EARLINE FROM HERE · Head A · XXXVI · CR-146 Receiving Return](earline-head-cr146-receiving.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-146 Receiving Return](earline-tail-cr146-adjoining-planes.md#receiving-return)
+- [EARLINE FROM HERE · Head A · XXXVI · CR-146 Independent Sounding Return](earline-head-cr146-sounding.md)
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-146 B-first Source Return](earline-tail-cr146-adjoining-planes.md#b-first-source-return) · ordered adjoining planes, fixed Eye/Light and finite comparison, NINTH File/Slate/TERM and explicit mounted FIVE gap, with coordinate plates.
