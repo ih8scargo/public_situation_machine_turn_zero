@@ -987,3 +987,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-134 Receiving Return
 
 [Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr134-xxv.md) · Continuing reciprocal OUT BY and reliable UP BY reference.
+
+## Bill Green XXV · CR-134 Reciprocal OUT BY Return
+
+[Reciprocal OUT BY settings and Return](bill-xxii-janusite-atlas/out-by-cr134-xxv.md) · Frame-specific measurements, signed Pocketing and Table offsets, and the held same-occurrence receiving assignment.
