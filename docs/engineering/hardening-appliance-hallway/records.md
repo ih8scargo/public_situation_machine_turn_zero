@@ -1215,3 +1215,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-148 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr148-xxvi.md) · ONE Flag OVER ACROSS. Fundamental placement, two-hand geometry and bounded reciprocal inquiry received.
+
+## Bill Green XXV · CR-148 Receiving Return
+
+[Receiving Return · Closure TOWARD HERE](bill-xxii-janusite-atlas/receiving-cr148-xxv.md) · B-first body geometry and finite paired references.
