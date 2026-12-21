@@ -5,7 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
     Bearingings,
     CardRelationings,
     ClaspedSections,
-    InscriptionResolution
+    InscriptionResolution,
+    ProjectioningManifold
   }
 
   alias PublicSituationMachineTurnZero.Workshop
@@ -33,7 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
     bearing = item("u-bearing")
     entry = item("human-entry")
     [center, axial_tip] = bearing["points"]
-    [here, entry_center, _] = entry["points"]
+    [here, entry_center, beyond] = entry["points"]
     [a, b, c, d] = item("u-aperture")["points"]
     [n, u] = Enum.map([18, 13], &Inspection.station(@workshop, &1)["point"])
 
@@ -45,6 +46,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
       normalized_center: @purchase / length(letters),
       cage_center: cage_center,
       cage_geometry: cage_geometry,
+      civic_cage: civic_cage(),
       contrary: %{
         id: "inscription-letter-5",
         cage_center: cage_center(native, "inscription-letter-5")
@@ -63,7 +65,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
       historical_return: %{
         source: entry["id"],
         line: [entry_center, here],
-        reverse: [here, entry_center]
+        reverse: [here, entry_center],
+        forward_cut: ProjectioningManifold.incidence([a, b, c, d], here, sub(beyond, here)),
+        reverse_cut: ProjectioningManifold.incidence([a, b, c, d], beyond, sub(here, beyond))
       },
       workshop_highest: historical_highest(),
       maximum_projectioning_height: nil,
@@ -107,7 +111,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
         ordinal: 13,
         normalized_center: 0.5,
         cage_center: [_ | _] = cage,
-        cage_geometry: [_ | _] = cage_geometry,
+        cage_geometry: %{} = cage_geometry,
+        civic_cage: civic_cage,
         center: center,
         zeroeth: %{line: [center, tip], direction: direction},
         tines: [
@@ -130,7 +135,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
 
     tines_match = Enum.zip_with([a, b, c, d], [p, q, r, s], &near?/2) |> Enum.all?()
 
-    cage_geometry == cage_geometry(filed) && near?(cage, expected_center) && near?(center, u) &&
+    cage_geometry == cage_geometry(filed) && civic_cage == civic_cage() &&
+      near?(cage, expected_center) && near?(center, u) &&
       near?(tip, e) &&
       near?(direction, unit(sub(e, u))) &&
       tines_match && near?(here, entry) &&
@@ -148,9 +154,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawU13 do
 
   defp item(id), do: Enum.find(@calibration["items"], &(&1["id"] == id))
 
+  defp civic_cage do
+    cage = InscriptionResolution.curved_cage(@u)
+
+    %{
+      source: cage["source"],
+      allocation: cage["allocation"],
+      interval: cage["interval"],
+      glyph: cage["native"]["glyph"],
+      leading_toe: cage["native"]["leadingToe"],
+      trailing_toe: cage["native"]["trailingToe"],
+      material_receipt: nil
+    }
+  end
+
   defp cage_geometry(native) do
-    with %{"samples" => samples} when is_list(samples) <- Enum.find(native, &(&1["id"] == @u)) do
-      samples
+    with %{"samples" => samples} = letter when is_list(samples) <-
+           Enum.find(native, &(&1["id"] == @u)) do
+      Map.take(letter, ~w(id index letter word relations samples))
     end
   end
 

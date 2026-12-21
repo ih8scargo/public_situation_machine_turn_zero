@@ -73,6 +73,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert u.locking.remainder == 45
     assert u.locking.incidence == :coplanar_arrival_at_U13_not_transverse_passage
     assert u.actual_return.finite_line == nil
+    assert u.civic_cage.allocation == List.duplicate([-0.5, 0.5], 3)
+    refute u.civic_cage.leading_toe == u.civic_cage.trailing_toe
+    assert u.civic_cage.material_receipt == nil
+    assert u.historical_return.forward_cut.inside
+    assert_in_delta u.historical_return.forward_cut.parameter, 0.6, 1.0e-12
+    assert_in_delta u.historical_return.reverse_cut.parameter, 0.4, 1.0e-12
     assert u.maximum_projectioning_height == nil
     assert u.workshop_highest["index"] == 9
     assert u.stitching.performed == nil
@@ -117,6 +123,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLawTest do
     assert %{letters: [_ | _]} = ProjectioningLaw.catalogue(changed_edge)
     assert %{refusal: edge_refusal} = ProjectioningLaw.u13(changed_edge)
     assert edge_refusal =~ "U13 CENTER"
+
+    relabelled = put_in(letters, [Access.at(12), "word"], "PUBLIC")
+    assert %{letters: [_ | _]} = ProjectioningLaw.catalogue(relabelled)
+    assert %{refusal: word_refusal} = ProjectioningLaw.u13(relabelled)
+    assert word_refusal =~ "U13 CENTER"
   end
 
   test "Harbor and Gauge Regarding keep the positive signed read and the actual block" do
