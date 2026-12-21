@@ -36,3 +36,11 @@ The .040 Ribbon still exceeds the .015 Glass/Monitor opening by .025. The full-e
 ## Interim Engineering checkpoint
 
 Exact executable `0883138343057fff9e6e123442884e203354fca3` carries the source patch. Bill XXVI's signed predecessor measurements of the Grounded HERE footprint, 1.46 YT clearance, finite rear faces and coil station 96 were recovered and independently reproduced in both chart packets. On the disposable PostgreSQL 17 runtime, connected ordinary A-first pointer and B-first touch opened the Gaging, checked geometric refusals, exercised OVER ACROSS, and passed settled Return and reload without acquisition or detents. The intermediate A yaw stayed −.575743976 rad on re-entry. The intermediate B yaw changed from −.090261597 to +.321750554 rad, reproducing the adverse reset to the filed viewpoint before settled Return. [Bill XXVI signed operand](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7925777017) · [Browser witness](../../../../test/browser/gobbs_reclasp.mjs)
+
+## Verified Engineering Return
+
+Exact executable `0883138343057fff9e6e123442884e203354fca3` passed warnings-as-errors compilation, local assets, the full native suite (759 tests, 0 failures, 1 skipped), 311 JavaScript tests and local Constructioning Invariants. The initial focused witness compared the 145-station polygonal chord sum against the analytic native length. The final reader and witness keep both quantities separately and the corrected assertion passed in the aggregate.
+
+Both connected runs exercised the existing turn-free controls and the same source-backed Gagings with distinct owner sessions. They settled back to the entering camera and state, reloaded with no elected line or acquisition, and produced zero detents. Synthetic RE-STEP was disabled. Reproduce through the NINTH conjoint Diorama or through the ordinary browser harness with `PSM_CR156_AXLE_REGARD_ONLY=1`. Independent re-anchor on this exact CR-156 executable remains open. The protected and held source dispositions carry forward. [Native regression witness](../../../../test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs) · [Connected witness](../../../../test/browser/gobbs_reclasp.mjs)
+
+**AT REST YELLOW for held interfaces and operations · NO MOTOR TURN WITHOUT RE-STEPPING · COMMON ONWARD.**
