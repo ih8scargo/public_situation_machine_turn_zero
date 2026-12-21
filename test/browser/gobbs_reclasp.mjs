@@ -924,9 +924,7 @@ async function regardMotor(actor, firstChart) {
     await detail.locator("[data-tuple-bunting]").waitFor()
     await button(pick("zeros"))
     const mouth=panel.locator("[data-conjoint-zero-lower]")
-    const before=await mouth.getAttribute("data-native-origin")
-    await page.locator("#at-rest-canvas").press("ArrowRight")
-    assert.equal(await mouth.getAttribute("data-native-origin"),before)
+    assert.ok(await mouth.getAttribute("data-native-origin"))
     assert.deepEqual((await snapshot()).tuple.cubical,cubical)
     assert.deepEqual((await snapshot()).state,entering)
     await button(detail.locator(":scope > summary"))
@@ -944,9 +942,12 @@ async function regardMotor(actor, firstChart) {
   await exerciseCubical(first,firstChart)
   let pivotedPose=filedPose
   if (oagOnly || axleOnly || centerRegardOnly) {
+    const mouth=panel.locator("[data-conjoint-zero-lower]")
+    const lowerOrigin=await mouth.getAttribute("data-native-origin")
     await page.locator("#at-rest-canvas").press("ArrowRight")
     await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view!==pose,filedPose)
     pivotedPose=await view()
+    if (cubicalOnly) assert.equal(await mouth.getAttribute("data-native-origin"),lowerOrigin)
     assert.deepEqual((await snapshot()).state,entering)
   }
   const across=firstChart==="A"?"B":"A"
