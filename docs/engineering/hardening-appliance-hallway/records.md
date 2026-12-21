@@ -600,3 +600,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · CR-128 · Tail Return and relinquishment at placed 96](earline-tail-tamping-xxxvi.md#tail-return-at-placed-96)
 - [EARLINE FROM HERE, FROM HERE · CR-128 · Forward Corrective receipt](earline-tail-tamping-xxxvi.md#forward-corrective-receipt)
 - [EARLINE FROM HERE · CR-128 Forward Corrective · Rod receipt at 96](earline-tamp-xxxvi.md#forward-corrective-receipt)
+- [EARLINE FROM HERE · CR-128 Forward Corrective · Seated trials and Rod Return at S](earline-tamp-xxxvi.md#corrective-rod-return-at-s)
