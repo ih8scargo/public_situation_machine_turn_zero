@@ -710,3 +710,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE · Head A · CR-151 Outward Sounding](earline-head-cr151-sounding.md) · exact-build connected A→B and B→A, signed sixteen-corner matrix, finite Bearing exclusions and zero-TURN exact Return.
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-151 Reciprocal Return](earline-tail-cr151/README.md#reciprocal-return--one-center-throughby-four-faces) · signed B-first matrix, both exact connected executables, and sixteen held slots.
 - [EARLINE FROM HERE · Head A · CR-152 Receiving Return](earline-head-cr152-receiving.md) · continuing custody and exact build for the independent whole Motor Sounding.
+- [EARLINE FROM HERE · Head A · CR-152 whole Motor Outward Sounding](earline-head-cr152-sounding.md) · source-addressed whole course, support refusal, two-owner exact ordinary Return and separate B re-entry pivot result.
