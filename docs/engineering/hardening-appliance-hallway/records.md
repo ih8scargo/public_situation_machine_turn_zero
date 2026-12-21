@@ -947,3 +947,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-131 Reciprocal Fitment
 
 [Reciprocal Fitment Return](bill-xxii-janusite-atlas/reciprocal-cr131-xxv.md) · Gallery ribbon occurrence binding, bilateral XT refusal, signed Table return and retained holds.
+
+## Bill Green XXVI · CR-132 Receiving Return
+
+[Continuing Commissioning receipt](bill-xxii-janusite-atlas/receiving-cr132-xxvi.md) · ONE Flag OVER ACROSS.
