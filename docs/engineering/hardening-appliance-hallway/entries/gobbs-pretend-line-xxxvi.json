@@ -1,0 +1,113 @@
+{
+  "office": "Gobbs · XXXVI · CR-143 · Projectioning PRETEND and Consequential RE-STEPPING",
+  "authority": {
+    "commit": "84cb2267e16e221f58aa43619123d34ceb6878e4",
+    "path": "docs/correspondencing/conjoint-recommissioning-xxxvi-projectioning-pretending-consequential-re-stepping-2026-12-20.md",
+    "section": "TEN — Gobbs · executable forward Constructioning",
+    "sha256": "3072229db1de0cf0f077cabdd1f3ef64a1f93a7c32cadee6368b0049bc86ce9b"
+  },
+  "antecedent": "89de30258e4ba31553cc69906b02eadc7c4127eb",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-02 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-05 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-14",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-14 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-18",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-18 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-21 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-25",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-25 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-46 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Preserve AC-54 through the paired-Bar regard, exact prepared-line comparison, and guarded ordinary Return.",
+      "plan": "carry"
+    }
+  ]
+}
