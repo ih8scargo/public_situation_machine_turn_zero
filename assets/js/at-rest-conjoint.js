@@ -77,6 +77,7 @@ export class AtRestConjoint {
     for (const button of panel.querySelectorAll("[data-index-regard]"))
       appliance.listen(button, "click", () => this.indexRegard(button))
     this.filing = panel.querySelector("[data-conjoint-filing]")
+    this.motorInterfaces = panel.querySelector("[data-conjoint-motor-interfaces]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
@@ -1435,6 +1436,13 @@ export class AtRestConjoint {
       context.append(title, office, sources, controls)
       gaugeRow.append(context)
     }
+    this.motorInterfaces?.replaceChildren(...(reading.motor_course?.interfaces ?? []).map(joint => {
+      const row = document.createElement("li")
+      const title = document.createElement("strong")
+      title.textContent = joint.from + " → " + joint.toward
+      row.append(title, " · ", joint.relation, " · ", joint.source, ". Joint held. ", joint.required)
+      return row
+    }))
     const heldRows = reading.held.map(({office, required}) => {
       const row = document.createElement("li")
       const title = document.createElement("strong")
@@ -2027,6 +2035,7 @@ export class AtRestConjoint {
     }
     this.inscription.hidden = true
     this.filing?.replaceChildren()
+    this.motorInterfaces?.replaceChildren()
     this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()

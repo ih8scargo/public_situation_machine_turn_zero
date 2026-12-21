@@ -5,6 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const centerOnly = process.env.PSM_CR151_REGARD_ONLY === "1"
+const motorOnly = process.env.PSM_CR152_MOTOR_REGARD_ONLY === "1"
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -657,7 +658,76 @@ async function furnish(actor, firstChart) {
     console.log("Elected Cross exact after reload",firstChart,"·",build)
     assert.deepEqual(errors,[])
 }
+async function regardMotor(actor, firstChart) {
+  const {page, open, button, hook}=actor
+  const panel=page.locator("#at-rest-conjoint")
+  const action=name=>panel.locator('[data-conjoint-action="'+name+'"]')
+  const chart=name=>panel.and(page.locator('[data-chart="'+name+'"]')).waitFor()
+  const view=()=>page.locator("#at-rest-aperture").getAttribute("data-view")
+  const snapshot=()=>hook.evaluate(el=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    return {reading:app.conjointRegard.measurement?.motor_course, state:app.context.restep}
+  })
+  const entering=(await snapshot()).state
+  const enteringView=await view()
+  await open(panel)
+  await chart("A")
+  if (firstChart==="B") {
+    await button(action("B"))
+    await chart("B")
+  }
+  await open(panel.locator("[data-conjoint-motor]"))
+  const rows=panel.locator("[data-conjoint-motor-interfaces] > li")
+  assert.equal(await rows.count(),7)
+  assert.match(await rows.nth(5).textContent(),/Groundward Folder and File.*Provenance/)
+  const check=({reading})=>{
+    assert.equal(reading.mounting,null)
+    assert.ok(reading.interfaces.every(item=>item.fitted_joint===null && item.source && item.required))
+    const [tip,zero,body,transmission,ground,filing,turn]=reading.interfaces.map(item=>item.reference)
+    assert.equal(tip.actual_return.finite_line,null)
+    assert.equal(tip.faces.flatMap(face=>face.candidates).length,16)
+    assert.notDeepEqual(zero.upper,zero.lower)
+    assert.equal(body.probe.support_edge_margins.filter(margin=>margin<0).length,2)
+    assert.deepEqual(transmission.trial_reverse,transmission.trial_forward.toReversed())
+    assert.notDeepEqual(ground.world_zero,ground.foot)
+    assert.equal(filing.acquired_file,null)
+    assert.equal(Object.hasOwn(filing,"point"),false)
+    assert.equal(turn.entering_turn,0)
+    return {center:tip.center, margins:body.probe.support_edge_margins}
+  }
+  const first=await snapshot()
+  assert.equal(first.reading.chart,firstChart)
+  const witness=check(first)
+  const across=firstChart==="A"?"B":"A"
+  await button(action(across))
+  await chart(across)
+  const other=check(await snapshot())
+  assert.notDeepEqual(witness.center,other.center)
+  assert.deepEqual(witness.margins,other.margins)
+  await button(action(firstChart))
+  await chart(firstChart)
+  assert.deepEqual((await snapshot()).reading,first.reading)
+  await button(action("return"))
+  await page.waitForFunction(expected=>document.querySelector("#at-rest-aperture").dataset.view===expected,enteringView)
+  assert.deepEqual((await snapshot()).state,entering)
+  assert.equal(await page.locator("#at-rest-detent").textContent(),"")
+  await page.reload({waitUntil:"domcontentloaded"})
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  await page.locator('#at-rest-aperture[data-renderer="three"]').waitFor()
+  const reloaded=(await snapshot()).state
+  assert.equal(reloaded.acquired,null)
+  assert.equal(reloaded.elected_line,null)
+  assert.equal(await page.locator("#at-rest-detent").textContent(),"")
+  assert.deepEqual(errors,[])
+  console.log("CR-152 whole Motor read-only exact Return and reload",firstChart,"·",build)
+}
+
 try {
-  await furnish(await approach(fixture.teacher,layouts[0]),"A")
-  await furnish(await approach(fixture.pupil,layouts[centerOnly ? 1 : 2]),"B")
+  if (motorOnly) {
+    await regardMotor(await approach(fixture.teacher,layouts[0]),"A")
+    await regardMotor(await approach(fixture.pupil,layouts[1]),"B")
+  } else {
+    await furnish(await approach(fixture.teacher,layouts[0]),"A")
+    await furnish(await approach(fixture.pupil,layouts[centerOnly ? 1 : 2]),"B")
+  }
 } finally {await browser.close()}

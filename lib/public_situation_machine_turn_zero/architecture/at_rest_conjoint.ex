@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AtRestAxleSection,
     AtRestBodilySection,
     AtRestNativeIII,
+    AtRestOutreading,
     BoundedStageOne,
     CagingPassage,
     CardRelationings,
@@ -51,6 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
   }
 
   @authority "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f"
+  @motor_authority "6d950a9f3b516980d0666461f2cc9ff65b57d9a4"
   @copper "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
   @medium "TraversalingPurchase.medium/0"
   @workshop_readback (
@@ -310,6 +312,128 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           evidence: %{four_three_four_installed: nil, opened: false}
         }
       ]
+    }
+    |> with_motor_course(law.u13, body, current)
+  end
+
+  defp with_motor_course(reading, u13, body, current) do
+    %{chart: chart, conjoint_zero: zero, workshop_fitment: workshop, groundward: groundward} =
+      reading
+
+    u13_chart = get_in(u13, [:charts, chart]) || %{}
+    trial = workshop.active_fitment.conjoint_investigation
+    directed = zero.directed_invariance
+    [world_zero, _, _] = Computatorium.native_world()["fixed"]["zero_one"]
+
+    interfaces = [
+      motor_interface(
+        "Appointed tip and EX-TENT",
+        "U13 CENTER and four faces",
+        "Signed geometry",
+        "ProjectioningLawU13.read/2 · AtRestOutreading.face_references/2",
+        %{
+          center: u13_chart[:center],
+          fixed_bearing: get_in(u13_chart, [:zeroeth, :direction]),
+          tines: u13_chart[:tines],
+          faces: AtRestOutreading.face_references(chart, u13),
+          actual_return: get_in(u13_chart, [:mounting, :actual_return])
+        },
+        "One measured CENTER, independently oriented Bearing, transverse axis, two supported tines and one finite receiver."
+      ),
+      motor_interface(
+        "Upper ZERO Ray",
+        "Lower ZERO Voicing Boxing",
+        "Differentiated reference",
+        "ConjointZero.regard/6 · Human two-ZERO addendum",
+        %{
+          upper: zero.upper.native_eye,
+          lower: zero.lower.native_mouth,
+          comparison: zero.signed_resolution
+        },
+        "A signed same-occurrence connection that preserves the lower ZERO while the upper Regard pivots."
+      ),
+      motor_interface(
+        "Sacral PITTONING and two hips",
+        "Seat, Pan and Cushion",
+        "Physical support",
+        "ConjointZero.cushion_probe/2 · WorkshopNeedleCollar.read/3",
+        %{
+          landmarks: Map.take(zero.lower.bodily, [:left_hip, :right_hip, :sacral]),
+          probe: trial.support,
+          pan: reading.phase.seat_pan.closed_stock.refusal,
+          occupied_travel: workshop.cushion.occupied_travel
+        },
+        "Surveyed contact surfaces, signed support reactions and occupied travel and pressure."
+      ),
+      motor_interface(
+        "Voice, Needle and Valve",
+        "Collar, Cloth and ordered XT/YT",
+        "Signed transmission",
+        directed.source <> " · WorkshopNeedleCollar.read/3",
+        %{
+          trial_forward: trial.trial.course.forward,
+          trial_reverse: trial.trial.course.reverse,
+          inverse_residual: trial.trial.signed_inverse_residual,
+          radius_limit: trial.trial.stock.maximum_radius_from_faces,
+          signed_relations: directed.signed_relations,
+          xt: workshop.xt,
+          cloth: workshop.cloth
+        },
+        "Loaded Needle support, two physical XT attachments, Valve–Collar coupling and measured Cloth travel."
+      ),
+      motor_interface(
+        "Sacral support",
+        "Groundward Standing",
+        "Physical support",
+        "AtRestBodilySection.read/0 · source-world.json#/fixed/zero_one/0 · ConjointZero.regard/6",
+        %{
+          world_zero: CardRelationings.point(world_zero, chart),
+          foot: CardRelationings.point(body.foot, chart),
+          through_sacral_comparison: zero.lower.through_sacral,
+          gap: reading.ray_line.projectioning.hit
+        },
+        "A surveyed common datum and finite supported Groundward receiving surface, checked through load and reverse."
+      ),
+      motor_interface(
+        "Groundward Standing",
+        "Groundward Folder and File",
+        "Provenance",
+        "AtRestLive.conjoint_groundward/1 · Grounding.ordinary_resources/6",
+        Map.take(groundward, [:folder, :acquired_file]),
+        "Bind an authorized acquired File and its ordered Folder path to the same supported physical occurrence."
+      ),
+      motor_interface(
+        "Entering Card Motor Standing",
+        "Next FROM upon qualified RE-STEP",
+        "Lawful succession",
+        "CardMotor.command/4 · ConjointTurnRegard.read/4",
+        %{
+          entering_turn: current["index"] || 0,
+          filed_preceding: current["preceding"],
+          filed_succession:
+            Map.take(reading.turn_regard.succession || %{}, [:turn, :anchored_address])
+        },
+        "A separately elected RE-STEP and qualified receiver before the existing writer advances the TERM or TURN."
+      )
+    ]
+
+    Map.put(reading, :motor_course, %{
+      authority: @motor_authority,
+      chart: chart,
+      mounting: nil,
+      interfaces: interfaces
+    })
+  end
+
+  defp motor_interface(from, toward, relation, source, reference, required) do
+    %{
+      from: from,
+      toward: toward,
+      relation: relation,
+      source: source,
+      reference: reference,
+      fitted_joint: nil,
+      required: required
     }
   end
 

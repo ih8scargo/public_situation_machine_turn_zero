@@ -85,6 +85,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
            |> Enum.all?(&is_nil(&1.contact))
   end
 
+  test "the whole Motor reads separate support, provenance and succession without electing a joint" do
+    cards = CardMotor.initial()
+    a = read(cards, "A").motor_course
+    b = read(cards, "B").motor_course
+
+    assert a.chart == "A" and b.chart == "B"
+    assert a.mounting == nil and b.mounting == nil
+
+    assert Enum.map(a.interfaces, & &1.relation) == [
+             "Signed geometry",
+             "Differentiated reference",
+             "Physical support",
+             "Signed transmission",
+             "Physical support",
+             "Provenance",
+             "Lawful succession"
+           ]
+
+    [tip_a, zero_a, body_a, transmission_a, ground_a, filing_a, turn_a] = a.interfaces
+    [tip_b, zero_b, body_b, transmission_b, ground_b, filing_b, turn_b] = b.interfaces
+    assert Enum.all?(a.interfaces ++ b.interfaces, &is_nil(&1.fitted_joint))
+    assert tip_a.reference.center == [15, 3, 0]
+    assert tip_b.reference.center == CardRelationings.point(tip_a.reference.center, "B")
+
+    assert Enum.all?(tip_a.reference.faces ++ tip_b.reference.faces, fn face ->
+             is_nil(face.mounted_receiver) and
+               Enum.all?(face.candidates, &is_nil(&1.resolutioning))
+           end)
+
+    assert zero_a.reference.upper != zero_a.reference.lower
+    assert zero_b.reference.lower == CardRelationings.point(zero_a.reference.lower, "B")
+    assert zero_a.reference.comparison == zero_b.reference.comparison
+    assert Enum.count(body_a.reference.probe.support_edge_margins, &(&1 < 0)) == 2
+
+    assert body_a.reference.probe.support_edge_margins ==
+             body_b.reference.probe.support_edge_margins
+
+    assert body_a.reference.probe.actual_contact == nil
+    assert body_b.reference.probe.actual_contact == nil
+
+    assert transmission_a.reference.trial_reverse ==
+             Enum.reverse(transmission_a.reference.trial_forward)
+
+    assert transmission_b.reference.inverse_residual < 1.0e-12
+    assert transmission_a.reference.xt.mounted_joint == nil
+    assert ground_a.reference.world_zero == [3, 0, -2]
+    assert ground_a.reference.foot == [3, 0, -3]
+
+    assert ground_b.reference.world_zero ==
+             CardRelationings.point(ground_a.reference.world_zero, "B")
+
+    assert ground_b.reference.foot == CardRelationings.point(ground_a.reference.foot, "B")
+    assert filing_a.reference == filing_b.reference
+    refute Map.has_key?(filing_a.reference, :point)
+    assert turn_a.reference == turn_b.reference
+    assert turn_a.reference.entering_turn == 0
+    assert turn_a.reference.filed_succession == %{}
+    assert a == read(cards, "A").motor_course
+  end
+
   test "signed Collar, material receipt and purchase belong to the entered acquired TURN through A-B-A" do
     {:ok, seated} =
       CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})
