@@ -1,0 +1,86 @@
+{
+  "office": "Gobbs · CR-128 · Forward Corrective · seated WEDGING",
+  "entry": {
+    "commit": "bff9daddb3d071814236c4069373349648b542fc",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-seated-wedge.json"
+  },
+  "candidate": "ee09d44728ff0ecbb6ffca6828bade6e0b5a2f90",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Exact receiver and chart Return after elected Needle comparison."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Two owner charts retain a bounded shaft miss. No motor issued."
+    },
+    {
+      "id": "AC-14",
+      "disposition": "continuing",
+      "account": "Original Seat confirmation and first XT checked."
+    },
+    {
+      "id": "AC-18",
+      "disposition": "continuing",
+      "account": "Draft and filed occurrence remain distinct."
+    },
+    {
+      "id": "AC-21",
+      "disposition": "continuing",
+      "account": "NINTH Return restored the snapshot."
+    },
+    {
+      "id": "AC-25",
+      "disposition": "continuing",
+      "account": "Bar preview and Needle election issue no material debit."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "One synthetic sweep per fresh owner and no TURN from the Needle comparison."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "No new cross-owner permission. Independent exchange verification remains open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "local",
+      "result": "failed",
+      "account": "323 JavaScript tests, 47 focused native tests, assets build and local Constructioning gate passed. IA-03 passed 5/7 with inherited failures at lines 76 and 107. Full precommit and postflight remain open.",
+      "evidence": {
+        "commit": "6f1a92926b7c0c35ba3881a9df2400de7bf5ea9a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/seated-wedge.md"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "result": "passed",
+      "account": "PRETEND paired Bar release on desktop and portrait. Separate LOCK and single detent per owner on pointer and keyboard. NINTH elected second N on TURN 2, signed bounded shaft refusal, Cancel, Return and reload. No real acquisition or full exchange claim.",
+      "evidence": {
+        "commit": "6f1a92926b7c0c35ba3881a9df2400de7bf5ea9a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/seated-wedge.md"
+      },
+      "served": "ee09d44728ff0ecbb6ffca6828bade6e0b5a2f90",
+      "check": "test/browser/gobbs_reclasp.mjs",
+      "covers": [
+        "AC-02",
+        "AC-21",
+        "AC-46"
+      ],
+      "encompassing": false
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. Outside-Floor FOR PRETENDING.",
+    "Preserve source and owner custody. A-local same-occurrence under-Seat support, common finite optical passage, mounted TWELVE, Gauge/WIDTH/E3, actual Tail PINNING and material receipt remain held.",
+    "No invented physical Rail, offset, receipt, authenticated TURN, fitted support, expanded authority or release."
+  ]
+}
