@@ -1391,3 +1391,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-158 Receiving Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr158-xxvi.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr158-receiving/return.json). Continuing Traversaling Seat Archway, verified common executable 08831383 and Gobbs seal 51f9349e. Central differentiated frames, reciprocal OAG curvature and Bunting source inquiry received.
+
+## Bill Green XXV · CR-158 Closure TOWARD HERE
+
+- [CR-158 Receiving Return](bill-xxii-janusite-atlas/center-bunting-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-center-bunting/entry.json). Independent B-first Human/COB centers, OAG source curvature, and ordered Bunting.
