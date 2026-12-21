@@ -1019,3 +1019,9 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 - [Addendum Receiving Return](gobbs-groundward-standing/every-plane-cr158-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr158-every-plane-xxxvi.json)
 - [Ordinary NINTH plane and corner controls](gobbs-groundward-standing/every-plane-cr158-xxxvi.md#ordinary-ninth-regard) · [Signed A/B replay](gobbs-groundward-standing/every-plane-cr158-a-b.json)
 - [Verified Engineering Return](gobbs-groundward-standing/every-plane-cr158-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr158-every-plane-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr158-every-plane-xxxvi/return.json)
+
+### Gobbs · continuing CR-158 AKIMBO Hip–Sacral THREE and ONE Holding
+
+- [Addendum Receiving Return](gobbs-groundward-standing/akimbo-cr158-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr158-akimbo-xxxvi.json)
+- [Ordinary AKIMBO Regard](gobbs-groundward-standing/akimbo-cr158-xxxvi.md#ordinary-akimbo-regard) · [Signed A/B replay and single synthetic RE-STEP](gobbs-groundward-standing/akimbo-cr158-a-b.json)
+- [Verified Engineering Return](gobbs-groundward-standing/akimbo-cr158-xxxvi.md#verified-engineering-return) · [Hallway Return](returns/gobbs-cr158-akimbo-xxxvi.json) · [Invariants receipt](../../architecture/constitutional-invariants/rounds/gobbs-cr158-akimbo-xxxvi/return.json)
