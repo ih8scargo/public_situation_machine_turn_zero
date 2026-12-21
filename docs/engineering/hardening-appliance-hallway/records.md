@@ -723,3 +723,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [EARLINE FROM HERE, FROM HERE · Tail B · CR-154 exact native OAG follow-through](earline-tail-cr154/exact-oag.md#exact-candidate-follow-through) · eight native gaging packets, B intermediate camera adverse, exact closing Return and TURN 0.
 
 - CR-155 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr155-receiving.md)
+
+- CR-155 · EARLINE FROM HERE, Head A · [Outward Sounding Return](earline-head-cr155-sounding.md) · [Eight-view evidence](earline-head-cr155-evidence.json)
