@@ -1,0 +1,9916 @@
+{
+ "assembly_Ribbon": {
+  "B_first_reverse_A_centers": [
+   [
+    3.5,
+    3.0999999999999996,
+    -1.0900000000000003
+   ],
+   [
+    3.486846153777692,
+    3.0628012053022635,
+    -1.1319232189786228
+   ],
+   [
+    3.477194101489408,
+    3.022694726883456,
+    -1.1693142528434644
+   ],
+   [
+    3.4713190267078478,
+    2.9799969473126926,
+    -1.2022022336842673
+   ],
+   [
+    3.4694799394081732,
+    2.935035345508443,
+    -1.2306355763551449
+   ],
+   [
+    3.4719185668475347,
+    2.888147094423526,
+    -1.2546817711547424
+   ],
+   [
+    3.4788583184518425,
+    2.839677617218772,
+    -1.2744270948224168
+   ],
+   [
+    3.4905033291423067,
+    2.789979108108006,
+    -1.2899762410879938
+   ],
+   [
+    3.5070375851983675,
+    2.739409024208358,
+    -1.3014518723571449
+   ],
+   [
+    3.5286241364001976,
+    2.6883285548540146,
+    -1.3089940944521308
+   ],
+   [
+    3.555404397824513,
+    2.6371010749280326,
+    -1.3127598566571677
+   ],
+   [
+    3.587497544283506,
+    2.586090588835305,
+    -1.3129222796374904
+   ],
+   [
+    3.625,
+    2.5356601717798206,
+    -1.3096699141100894
+   ],
+   [
+    3.6679850257041258,
+    2.4861704150208945,
+    -1.3032059334405939
+   ],
+   [
+    3.716502404919625,
+    2.4379778817660394,
+    -1.293747263623727
+   ],
+   [
+    3.7705782307831672,
+    2.39143358031257,
+    -1.2815236543728936
+   ],
+   [
+    3.830214794309523,
+    2.3468814609761885,
+    -1.2667766952966368
+   ],
+   [
+    3.8953905745810884,
+    2.304656943242923,
+    -1.2497587813748439
+   ],
+   [
+    3.9660603309037663,
+    2.2650854794514004,
+    -1.2307320321646924
+   ],
+   [
+    4.0421552965345535,
+    2.2284811611559623,
+    -1.2099671693644698
+   ],
+   [
+    4.123583473151298,
+    2.195145374138412,
+    -1.1877423575416923
+   ],
+   [
+    4.210230024803637,
+    2.1653655078278287,
+    -1.1643420129897297
+   ],
+   [
+    4.301957769658165,
+    2.139413724654908,
+    -1.1400555858135677
+   ],
+   [
+    4.398607767432103,
+    2.117545794610651,
+    -1.115176320460022
+   ],
+   [
+    4.5,
+    2.0999999999999996,
+    -1.0900000000000003
+   ],
+   [
+    4.4580767810213775,
+    2.0628012053022635,
+    -1.0768461537776917
+   ],
+   [
+    4.420685747156536,
+    2.0226947268834565,
+    -1.0671941014894086
+   ],
+   [
+    4.3877977663157335,
+    1.979996947312693,
+    -1.0613190267078476
+   ],
+   [
+    4.359364423644855,
+    1.9350353455084424,
+    -1.0594799394081735
+   ],
+   [
+    4.335318228845258,
+    1.888147094423526,
+    -1.0619185668475355
+   ],
+   [
+    4.315572905177584,
+    1.8396776172187725,
+    -1.0688583184518432
+   ],
+   [
+    4.3000237589120065,
+    1.7899791081080063,
+    -1.080503329142307
+   ],
+   [
+    4.288548127642856,
+    1.7394090242083586,
+    -1.0970375851983678
+   ],
+   [
+    4.281005905547869,
+    1.688328554854015,
+    -1.1186241364001979
+   ],
+   [
+    4.277240143342833,
+    1.6371010749280326,
+    -1.1454043978245134
+   ],
+   [
+    4.27707772036251,
+    1.5860905888353058,
+    -1.177497544283507
+   ],
+   [
+    4.2803300858899105,
+    1.535660171779821,
+    -1.2150000000000007
+   ],
+   [
+    4.2867940665594055,
+    1.486170415020895,
+    -1.2579850257041256
+   ],
+   [
+    4.296252736376273,
+    1.4379778817660394,
+    -1.306502404919625
+   ],
+   [
+    4.308476345627106,
+    1.3914335803125701,
+    -1.3605782307831675
+   ],
+   [
+    4.3232233047033635,
+    1.346881460976189,
+    -1.4202147943095227
+   ],
+   [
+    4.340241218625157,
+    1.3046569432429238,
+    -1.4853905745810891
+   ],
+   [
+    4.359267967835308,
+    1.2650854794514008,
+    -1.556060330903767
+   ],
+   [
+    4.380032830635531,
+    1.2284811611559627,
+    -1.6321552965345538
+   ],
+   [
+    4.4022576424583075,
+    1.1951453741384128,
+    -1.7135834731512984
+   ],
+   [
+    4.42565798701027,
+    1.165365507827829,
+    -1.8002300248036374
+   ],
+   [
+    4.449944414186433,
+    1.1394137246549079,
+    -1.8919577696581644
+   ],
+   [
+    4.474823679539978,
+    1.1175457946106513,
+    -1.988607767432104
+   ],
+   [
+    4.5,
+    1.1,
+    -2.0900000000000003
+   ]
+  ],
+  "bar_motion_diagnostic": {
+   "prepared_lower_Bar_K": {
+    "negative": {
+     "angles": [
+      -9.0,
+      0.0
+     ],
+     "convex_cell_separation": {
+      "Glass": [
+       {
+        "certified_projection_margin": 0.21618874182811698,
+        "span": [
+         "snail:coil/0",
+         "snail:coil/1"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.191286781028134,
+        "span": [
+         "snail:coil/1",
+         "snail:coil/2"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1669473214864019,
+        "span": [
+         "snail:coil/2",
+         "snail:coil/3"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.14346058027488562,
+        "span": [
+         "snail:coil/3",
+         "snail:coil/4"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.12111305799637284,
+        "span": [
+         "snail:coil/4",
+         "snail:coil/5"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.10018661945608676,
+        "span": [
+         "snail:coil/5",
+         "snail:coil/6"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.08095794306887028,
+        "span": [
+         "snail:coil/6",
+         "snail:coil/7"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0636986963863122,
+        "span": [
+         "snail:coil/7",
+         "snail:coil/8"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.048677196660069644,
+        "span": [
+         "snail:coil/8",
+         "snail:coil/9"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.036163237084404276,
+        "span": [
+         "snail:coil/9",
+         "snail:coil/10"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.026439948445516226,
+        "span": [
+         "snail:coil/10",
+         "snail:coil/11"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.019831877012024268,
+        "span": [
+         "snail:coil/11",
+         "snail:coil/12"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.016771138911162442,
+        "span": [
+         "snail:coil/12",
+         "snail:coil/13"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.016771138911162442,
+        "span": [
+         "snail:coil/13",
+         "snail:coil/14"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.016796647945551246,
+        "span": [
+         "snail:coil/14",
+         "snail:coil/15"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.020533462144114,
+        "span": [
+         "snail:coil/15",
+         "snail:coil/16"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.03074135819784507,
+        "span": [
+         "snail:coil/16",
+         "snail:coil/17"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.050269611981612616,
+        "span": [
+         "snail:coil/17",
+         "snail:coil/18"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.07942043185188519,
+        "span": [
+         "snail:coil/18",
+         "snail:coil/19"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.11390277802438886,
+        "span": [
+         "snail:coil/19",
+         "snail:coil/20"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.14999703894546057,
+        "span": [
+         "snail:coil/20",
+         "snail:coil/21"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.17219989689152682,
+        "span": [
+         "snail:coil/21",
+         "snail:coil/22"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.20037208882056756,
+        "span": [
+         "snail:coil/22",
+         "snail:coil/23"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.23492613130654671,
+        "span": [
+         "snail:coil/23",
+         "snail:coil/24"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.18206822104913067,
+        "span": [
+         "snail:coil/24",
+         "snail:coil/25"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.08449761695675972,
+        "span": [
+         "snail:coil/25",
+         "snail:coil/26"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.047397952655268805,
+        "span": [
+         "snail:coil/26",
+         "snail:coil/27"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0716313474658612,
+        "span": [
+         "snail:coil/27",
+         "snail:coil/28"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0949452953582699,
+        "span": [
+         "snail:coil/28",
+         "snail:coil/29"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.11704739672531117,
+        "span": [
+         "snail:coil/29",
+         "snail:coil/30"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.13765068378547074,
+        "span": [
+         "snail:coil/30",
+         "snail:coil/31"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.15647550581855718,
+        "span": [
+         "snail:coil/31",
+         "snail:coil/32"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.17325208697958527,
+        "span": [
+         "snail:coil/32",
+         "snail:coil/33"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.18772450540585695,
+        "span": [
+         "snail:coil/33",
+         "snail:coil/34"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1996577643318589,
+        "span": [
+         "snail:coil/34",
+         "snail:coil/35"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2088518153267045,
+        "span": [
+         "snail:coil/35",
+         "snail:coil/36"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2151717052322033,
+        "span": [
+         "snail:coil/36",
+         "snail:coil/37"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.21831636125988618,
+        "span": [
+         "snail:coil/37",
+         "snail:coil/38"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.21452165104837517,
+        "span": [
+         "snail:coil/38",
+         "snail:coil/39"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2096451029121329,
+        "span": [
+         "snail:coil/39",
+         "snail:coil/40"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2062220941575994,
+        "span": [
+         "snail:coil/40",
+         "snail:coil/41"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.20427462149671705,
+        "span": [
+         "snail:coil/41",
+         "snail:coil/42"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.19926632033387293,
+        "span": [
+         "snail:coil/42",
+         "snail:coil/43"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.18726819165574926,
+        "span": [
+         "snail:coil/43",
+         "snail:coil/44"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1526043642600612,
+        "span": [
+         "snail:coil/44",
+         "snail:coil/45"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.11500059450749434,
+        "span": [
+         "snail:coil/45",
+         "snail:coil/46"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.07477256926379172,
+        "span": [
+         "snail:coil/46",
+         "snail:coil/47"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0318726534031788,
+        "span": [
+         "snail:coil/47",
+         "snail:coil/48"
+        ]
+       }
+      ],
+      "Monitor": [
+       {
+        "certified_projection_margin": 0.3726353106220073,
+        "span": [
+         "snail:coil/0",
+         "snail:coil/1"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.35087492954234367,
+        "span": [
+         "snail:coil/1",
+         "snail:coil/2"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.3250610958701108,
+        "span": [
+         "snail:coil/2",
+         "snail:coil/3"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2954529820664238,
+        "span": [
+         "snail:coil/3",
+         "snail:coil/4"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2623265991741446,
+        "span": [
+         "snail:coil/4",
+         "snail:coil/5"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.22597364068605708,
+        "span": [
+         "snail:coil/5",
+         "snail:coil/6"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.18670020591300407,
+        "span": [
+         "snail:coil/6",
+         "snail:coil/7"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.14482535806700425,
+        "span": [
+         "snail:coil/7",
+         "snail:coil/8"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.10067943605937635,
+        "span": [
+         "snail:coil/8",
+         "snail:coil/9"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0546019770508368,
+        "span": [
+         "snail:coil/9",
+         "snail:coil/10"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.006938999551272307,
+        "span": [
+         "snail:coil/10",
+         "snail:coil/11"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.19009960762208067,
+        "span": [
+         "snail:coil/11",
+         "snail:coil/12"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.15660104811082665,
+        "span": [
+         "snail:coil/12",
+         "snail:coil/13"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.12276804968387811,
+        "span": [
+         "snail:coil/13",
+         "snail:coil/14"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.08620510573418239,
+        "span": [
+         "snail:coil/14",
+         "snail:coil/15"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.05199992279462329,
+        "span": [
+         "snail:coil/15",
+         "snail:coil/16"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.022247792772305264,
+        "span": [
+         "snail:coil/16",
+         "snail:coil/17"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.001452182535927271,
+        "span": [
+         "snail:coil/17",
+         "snail:coil/18"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.005262015473476822,
+        "span": [
+         "snail:coil/18",
+         "snail:coil/19"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.023039158706000595,
+        "span": [
+         "snail:coil/19",
+         "snail:coil/20"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.021973701720499283,
+        "span": [
+         "snail:coil/20",
+         "snail:coil/21"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.003085681234900939,
+        "span": [
+         "snail:coil/21",
+         "snail:coil/22"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.0003720888205664963,
+        "span": [
+         "snail:coil/22",
+         "snail:coil/23"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.007293412136902155,
+        "span": [
+         "snail:coil/23",
+         "snail:coil/24"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.02625260046875222,
+        "span": [
+         "snail:coil/24",
+         "snail:coil/25"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.04654138274816089,
+        "span": [
+         "snail:coil/25",
+         "snail:coil/26"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.07139795265526883,
+        "span": [
+         "snail:coil/26",
+         "snail:coil/27"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.09563134746586122,
+        "span": [
+         "snail:coil/27",
+         "snail:coil/28"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.11894529535826992,
+        "span": [
+         "snail:coil/28",
+         "snail:coil/29"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1410473967253112,
+        "span": [
+         "snail:coil/29",
+         "snail:coil/30"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.16165068378547076,
+        "span": [
+         "snail:coil/30",
+         "snail:coil/31"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1804755058185572,
+        "span": [
+         "snail:coil/31",
+         "snail:coil/32"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1972520869795853,
+        "span": [
+         "snail:coil/32",
+         "snail:coil/33"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.21172450540585697,
+        "span": [
+         "snail:coil/33",
+         "snail:coil/34"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2236577643318589,
+        "span": [
+         "snail:coil/34",
+         "snail:coil/35"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.23285181532670451,
+        "span": [
+         "snail:coil/35",
+         "snail:coil/36"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.23917170523220332,
+        "span": [
+         "snail:coil/36",
+         "snail:coil/37"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2423163612598862,
+        "span": [
+         "snail:coil/37",
+         "snail:coil/38"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.2385216510483752,
+        "span": [
+         "snail:coil/38",
+         "snail:coil/39"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.23364510291213292,
+        "span": [
+         "snail:coil/39",
+         "snail:coil/40"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.23022209415759942,
+        "span": [
+         "snail:coil/40",
+         "snail:coil/41"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.22827462149671707,
+        "span": [
+         "snail:coil/41",
+         "snail:coil/42"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.22326632033387295,
+        "span": [
+         "snail:coil/42",
+         "snail:coil/43"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.21126819165574928,
+        "span": [
+         "snail:coil/43",
+         "snail:coil/44"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.1766043642600612,
+        "span": [
+         "snail:coil/44",
+         "snail:coil/45"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.13900059450749436,
+        "span": [
+         "snail:coil/45",
+         "snail:coil/46"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.09877256926379174,
+        "span": [
+         "snail:coil/46",
+         "snail:coil/47"
+        ]
+       },
+       {
+        "certified_projection_margin": 0.05587265340317882,
+        "span": [
+         "snail:coil/47",
+         "snail:coil/48"
+        ]
+       }
+      ]
+     },
+     "disposition": "see chord-cell projection certificates and unresolved spans",
+     "occupied_envelope_A": [
+      [
+       3.0093846692740764,
+       4.558630829750847
+      ],
+      [
+       0.9177355013096635,
+       3.107632134304141
+      ],
+      [
+       -2.1061107279655142,
+       -0.9993846692740769
+      ]
+     ],
+     "occupied_envelope_B": [
+      [
+       6.009384669274077,
+       7.558630829750847
+      ],
+      [
+       2.9138892720344853,
+       4.0206153307259225
+      ],
+      [
+       -2.707632134304141,
+       -0.5177355013096635
+      ]
+     ],
+     "pivot_A": [
+      3,
+      1.1,
+      -1
+     ],
+     "pivot_B": [
+      6,
+      4.02,
+      -0.7000000000000001
+     ],
+     "strict_vertex_stock_intersections": {
+      "Glass": [],
+      "Monitor": []
+     }
+    },
+    "positive": {
+     "angles": [
+      0.0,
+      9.0
+     ],
+     "convex_cell_separation": {},
+     "disposition": "strict comparison intrusion",
+     "occupied_envelope_A": [
+      [
+       3.4093846692740764,
+       4.958630829750847
+      ],
+      [
+       1.0901381185696721,
+       3.1108734017664643
+      ],
+      [
+       -2.1060667637240775,
+       -0.7533866504969062
+      ]
+     ],
+     "occupied_envelope_B": [
+      [
+       6.409384669274076,
+       7.958630829750847
+      ],
+      [
+       2.913933236275922,
+       4.266613349503094
+      ],
+      [
+       -2.7108734017664644,
+       -0.6901381185696721
+      ]
+     ],
+     "pivot_A": [
+      3,
+      1.1,
+      -1
+     ],
+     "pivot_B": [
+      6,
+      4.02,
+      -0.7000000000000001
+     ],
+     "strict_vertex_stock_intersections": {
+      "Glass": [
+       {
+        "A": [
+         3.799881928024787,
+         2.860337726052005,
+         -1.0339183788862447
+        ],
+        "B": [
+         6.799881928024787,
+         3.9860816211137546,
+         -2.460337726052005
+        ],
+        "open_angle_interval_degrees": [
+         8.51201265405706,
+         8.517325892941644
+        ],
+        "section": "snail:coil/42",
+        "vertex_index": 0,
+        "witness_angle_degrees": 8.51466927349935
+       },
+       {
+        "A": [
+         3.7359830834928287,
+         2.902271721757222,
+         -1.029500091955676
+        ],
+        "B": [
+         6.735983083492829,
+         3.9904999080443235,
+         -2.502271721757222
+        ],
+        "open_angle_interval_degrees": [
+         7.161108183799718,
+         7.447226278640119
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 0,
+        "witness_angle_degrees": 7.304167231219918
+       },
+       {
+        "A": [
+         3.762915290419927,
+         2.913298192673481,
+         -1.0295000908407261
+        ],
+        "B": [
+         6.762915290419927,
+         3.9904999091592734,
+         -2.513298192673481
+        ],
+        "open_angle_interval_degrees": [
+         7.682656208148766,
+         7.967034446102656
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 3,
+        "witness_angle_degrees": 7.824845327125711
+       },
+       {
+        "A": [
+         3.6769139853267467,
+         2.9433310218715896,
+         -1.0295000879047462
+        ],
+        "B": [
+         6.676913985326747,
+         3.9904999120952533,
+         -2.5433310218715897
+        ],
+        "open_angle_interval_degrees": [
+         5.879537140724804,
+         6.159282081645357
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 0,
+        "witness_angle_degrees": 6.019409611185081
+       },
+       {
+        "A": [
+         3.794402799125111,
+         2.9431587191039155,
+         -1.029948783909167
+        ],
+        "B": [
+         6.794402799125111,
+         3.9900512160908326,
+         -2.5431587191039156
+        ],
+        "open_angle_interval_degrees": [
+         5.837147078387884,
+         6.0890211177579046
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 1,
+        "witness_angle_degrees": 5.963084098072895
+       },
+       {
+        "A": [
+         3.699386814732489,
+         2.9553486062985996,
+         -1.0295000867696646
+        ],
+        "B": [
+         6.699386814732489,
+         3.9904999132303347,
+         -2.5553486062985997
+        ],
+        "open_angle_interval_degrees": [
+         6.381618462722434,
+         6.659551417988177
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 3,
+        "witness_angle_degrees": 6.520584940355305
+       },
+       {
+        "A": [
+         3.6256250271703907,
+         2.9832701322502286,
+         -1.0295000842158177
+        ],
+        "B": [
+         6.625625027170391,
+         3.9904999157841816,
+         -2.5832701322502287
+        ],
+        "open_angle_interval_degrees": [
+         4.651469650667925,
+         4.925281939986286
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 0,
+        "witness_angle_degrees": 4.788375795327106
+       },
+       {
+        "A": [
+         3.7648532791314437,
+         2.9848131430204283,
+         -1.0295000840779864
+        ],
+        "B": [
+         6.764853279131444,
+         3.990499915922013,
+         -2.5848131430204284
+        ],
+        "open_angle_interval_degrees": [
+         5.105331403044379,
+         5.378919534272536
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 1,
+        "witness_angle_degrees": 5.2421254686584575
+       },
+       {
+        "A": [
+         3.7830691280188127,
+         2.998066022335782,
+         -1.0295000829079637
+        ],
+        "B": [
+         6.783069128018813,
+         3.990499917092036,
+         -2.598066022335782
+        ],
+        "open_angle_interval_degrees": [
+         5.562047568894658,
+         5.833725420259021
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 2,
+        "witness_angle_degrees": 5.6978864945768395
+       },
+       {
+        "A": [
+         3.6439957962514313,
+         2.996405709203643,
+         -1.0295000830532006
+        ],
+        "B": [
+         6.643995796251431,
+         3.990499916946799,
+         -2.596405709203643
+        ],
+        "open_angle_interval_degrees": [
+         5.111664672006818,
+         5.383580379199384
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 3,
+        "witness_angle_degrees": 5.247622525603101
+       },
+       {
+        "A": [
+         3.57876617602859,
+         3.021692563407764,
+         -1.0295000808818386
+        ],
+        "B": [
+         6.57876617602859,
+         3.990499919118161,
+         -2.621692563407764
+        ],
+        "open_angle_interval_degrees": [
+         3.432778550113033,
+         3.701116210730243
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 0,
+        "witness_angle_degrees": 3.5669473804216376
+       },
+       {
+        "A": [
+         3.7301444830571326,
+         3.0238729522191425,
+         -1.0295000806986097
+        ],
+        "B": [
+         6.730144483057133,
+         3.99049991930139,
+         -2.6238729522191426
+        ],
+        "open_angle_interval_degrees": [
+         4.202521040889872,
+         4.470554585011334
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 1,
+        "witness_angle_degrees": 4.336537812950604
+       },
+       {
+        "A": [
+         3.7448941937605986,
+         3.038327424125014,
+         -1.0295000794995228
+        ],
+        "B": [
+         6.744894193760599,
+         3.9904999205004765,
+         -2.638327424125014
+        ],
+        "open_angle_interval_degrees": [
+         4.608658990810674,
+         4.874693754812834
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 2,
+        "witness_angle_degrees": 4.741676372811754
+       },
+       {
+        "A": [
+         3.5937870857462206,
+         3.035966226785647,
+         -1.029500079693565
+        ],
+        "B": [
+         6.593787085746221,
+         3.9904999203064344,
+         -2.635966226785647
+        ],
+        "open_angle_interval_degrees": [
+         3.845008301424293,
+         4.11136753477869
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 3,
+        "witness_angle_degrees": 3.9781879181014914
+       }
+      ],
+      "Monitor": [
+       {
+        "A": [
+         3.950376747040403,
+         2.652709333224368,
+         -1.0097681448252462
+        ],
+        "B": [
+         6.950376747040403,
+         4.010231855174753,
+         -2.252709333224368
+        ],
+        "open_angle_interval_degrees": [
+         8.982888839557543,
+         9.0
+        ],
+        "section": "snail:coil/38",
+        "vertex_index": 1,
+        "witness_angle_degrees": 8.991444419778771
+       },
+       {
+        "A": [
+         3.967316784584085,
+         2.6627625447662577,
+         -1.0095557086110631
+        ],
+        "B": [
+         6.967316784584085,
+         4.010444291388937,
+         -2.262762544766258
+        ],
+        "open_angle_interval_degrees": [
+         8.967421737852092,
+         9.0
+        ],
+        "section": "snail:coil/38",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.983710868926046
+       },
+       {
+        "A": [
+         3.9237370830020666,
+         2.703334286153095,
+         -1.003837948538884
+        ],
+        "B": [
+         6.923737083002067,
+         4.016162051461116,
+         -2.303334286153095
+        ],
+        "open_angle_interval_degrees": [
+         8.55959023873939,
+         9.0
+        ],
+        "section": "snail:coil/39",
+        "vertex_index": 1,
+        "witness_angle_degrees": 8.779795119369695
+       },
+       {
+        "A": [
+         3.943427767455583,
+         2.7125971687220645,
+         -1.0051774610520283
+        ],
+        "B": [
+         6.943427767455583,
+         4.014822538947971,
+         -2.3125971687220646
+        ],
+        "open_angle_interval_degrees": [
+         8.657307017521646,
+         9.0
+        ],
+        "section": "snail:coil/39",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.828653508760823
+       },
+       {
+        "A": [
+         3.9021464163810555,
+         2.753591973938189,
+         -1.0
+        ],
+        "B": [
+         6.902146416381056,
+         4.02,
+         -2.353591973938189
+        ],
+        "open_angle_interval_degrees": [
+         8.12648232811976,
+         8.819472251321766
+        ],
+        "section": "snail:coil/40",
+        "vertex_index": 1,
+        "witness_angle_degrees": 8.472977289720763
+       },
+       {
+        "A": [
+         3.928070169824476,
+         2.7624658899329786,
+         -1.000856860434343
+        ],
+        "B": [
+         6.928070169824476,
+         4.0191431395656565,
+         -2.3624658899329787
+        ],
+        "open_angle_interval_degrees": [
+         8.369771500006426,
+         9.0
+        ],
+        "section": "snail:coil/40",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.684885750003213
+       },
+       {
+        "A": [
+         3.8856318383371136,
+         2.8033745736377624,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.885631838337114,
+         4.02,
+         -2.4033745736377625
+        ],
+        "open_angle_interval_degrees": [
+         7.770920221698579,
+         8.443656676997298
+        ],
+        "section": "snail:coil/41",
+        "vertex_index": 1,
+        "witness_angle_degrees": 8.107288449347939
+       },
+       {
+        "A": [
+         3.916552258156557,
+         2.812418627033715,
+         -1.0
+        ],
+        "B": [
+         6.916552258156557,
+         4.02,
+         -2.412418627033715
+        ],
+        "open_angle_interval_degrees": [
+         8.165759639077987,
+         8.834943029913195
+        ],
+        "section": "snail:coil/41",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.50035133449559
+       },
+       {
+        "A": [
+         3.8749952391786886,
+         2.8521899142237723,
+         -1.0
+        ],
+        "B": [
+         6.874995239178689,
+         4.02,
+         -2.4521899142237724
+        ],
+        "open_angle_interval_degrees": [
+         7.48868600565537,
+         8.14268007430468
+        ],
+        "section": "snail:coil/42",
+        "vertex_index": 1,
+        "witness_angle_degrees": 7.815683039980025
+       },
+       {
+        "A": [
+         3.9056235088798865,
+         2.8619439802046784,
+         -1.0
+        ],
+        "B": [
+         6.905623508879886,
+         4.02,
+         -2.4619439802046785
+        ],
+        "open_angle_interval_degrees": [
+         7.985391956898724,
+         8.635765496147046
+        ],
+        "section": "snail:coil/42",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.310578726522886
+       },
+       {
+        "A": [
+         3.7776608497356436,
+         2.902513138501668,
+         -1.0
+        ],
+        "B": [
+         6.777660849735644,
+         4.02,
+         -2.502513138501668
+        ],
+        "open_angle_interval_degrees": [
+         7.924049255751515,
+         8.559784687615007
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 0,
+        "witness_angle_degrees": 8.241916971683262
+       },
+       {
+        "A": [
+         3.859797524045156,
+         2.899082673419595,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.859797524045156,
+         4.02,
+         -2.4990826734195952
+        ],
+        "open_angle_interval_degrees": [
+         7.131383662422189,
+         7.768331317977014
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 1,
+        "witness_angle_degrees": 7.4498574901996015
+       },
+       {
+        "A": [
+         3.8867333875862293,
+         2.9098828098350085,
+         -1.0
+        ],
+        "B": [
+         6.886733387586229,
+         4.02,
+         -2.5098828098350086
+        ],
+        "open_angle_interval_degrees": [
+         7.654044484410875,
+         8.28719123542876
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 2,
+        "witness_angle_degrees": 7.970617859919818
+       },
+       {
+        "A": [
+         3.8027212402427955,
+         2.9135377752966845,
+         -1.0011525990086305
+        ],
+        "B": [
+         6.8027212402427955,
+         4.018847400991369,
+         -2.5135377752966845
+        ],
+        "open_angle_interval_degrees": [
+         8.440958396280504,
+         9.0
+        ],
+        "section": "snail:coil/43",
+        "vertex_index": 3,
+        "witness_angle_degrees": 8.720479198140252
+       },
+       {
+        "A": [
+         3.7176635543258323,
+         2.9435670618072307,
+         -1.0
+        ],
+        "B": [
+         6.717663554325832,
+         4.02,
+         -2.543567061807231
+        ],
+        "open_angle_interval_degrees": [
+         6.625485782801736,
+         7.24706404452727
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 0,
+        "witness_angle_degrees": 6.936274913664503
+       },
+       {
+        "A": [
+         3.835775926993389,
+         2.9434020162369423,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.835775926993389,
+         4.02,
+         -2.5434020162369424
+        ],
+        "open_angle_interval_degrees": [
+         6.583162518046769,
+         7.204796432171561
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 1,
+        "witness_angle_degrees": 6.893979475109165
+       },
+       {
+        "A": [
+         3.8579990494380034,
+         2.9554063119237237,
+         -1.0
+        ],
+        "B": [
+         6.857999049438003,
+         4.02,
+         -2.555406311923724
+        ],
+        "open_angle_interval_degrees": [
+         7.080730415157832,
+         7.698342380150163
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 2,
+        "witness_angle_degrees": 7.389536397653997
+       },
+       {
+        "A": [
+         3.7398724810413553,
+         2.9555831175168557,
+         -1.0
+        ],
+        "B": [
+         6.739872481041355,
+         4.02,
+         -2.5555831175168557
+        ],
+        "open_angle_interval_degrees": [
+         7.122735874065066,
+         7.740288990544516
+        ],
+        "section": "snail:coil/44",
+        "vertex_index": 3,
+        "witness_angle_degrees": 7.431512432304791
+       },
+       {
+        "A": [
+         3.665510544940214,
+         2.983501166974561,
+         -1.0
+        ],
+        "B": [
+         6.665510544940214,
+         4.02,
+         -2.583501166974561
+        ],
+        "open_angle_interval_degrees": [
+         5.381600246739926,
+         5.98999964355634
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 0,
+        "witness_angle_degrees": 5.6857999451481325
+       },
+       {
+        "A": [
+         3.8047061495898946,
+         2.985043988628158,
+         -1.0
+        ],
+        "B": [
+         6.804706149589895,
+         4.02,
+         -2.585043988628158
+        ],
+        "open_angle_interval_degrees": [
+         5.834864331339465,
+         6.4427657766077395
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 1,
+        "witness_angle_degrees": 6.138815053973602
+       },
+       {
+        "A": [
+         3.8226437768988464,
+         2.9982952562857954,
+         -0.9999999999999999
+        ],
+        "B": [
+         6.822643776898847,
+         4.02,
+         -2.5982952562857955
+        ],
+        "open_angle_interval_degrees": [
+         6.286487154303929,
+         6.8901450344512645
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 2,
+        "witness_angle_degrees": 6.588316094377596
+       },
+       {
+        "A": [
+         3.683605087553007,
+         2.9966351438271723,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.683605087553007,
+         4.02,
+         -2.5966351438271724
+        ],
+        "open_angle_interval_degrees": [
+         5.836738448451246,
+         6.44092471132586
+        ],
+        "section": "snail:coil/45",
+        "vertex_index": 3,
+        "witness_angle_degrees": 6.138831579888553
+       },
+       {
+        "A": [
+         3.6178543425933856,
+         3.021918979309153,
+         -0.9999999999999998
+        ],
+        "B": [
+         6.617854342593386,
+         4.02,
+         -2.6219189793091533
+        ],
+        "open_angle_interval_degrees": [
+         4.148312223756972,
+         4.7445500325021
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 0,
+        "witness_angle_degrees": 4.446431128129536
+       },
+       {
+        "A": [
+         3.769188356414663,
+         3.0240991115432756,
+         -1.0
+        ],
+        "B": [
+         6.769188356414663,
+         4.02,
+         -2.6240991115432757
+        ],
+        "open_angle_interval_degrees": [
+         4.917243850707338,
+         5.512806076282718
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 1,
+        "witness_angle_degrees": 5.215024963495028
+       },
+       {
+        "A": [
+         3.783646953161422,
+         3.038551897114336,
+         -0.9999999999999998
+        ],
+        "B": [
+         6.783646953161422,
+         4.02,
+         -2.6385518971143362
+        ],
+        "open_angle_interval_degrees": [
+         5.318052459862846,
+         5.909174458797715
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 2,
+        "witness_angle_degrees": 5.61361345933028
+       },
+       {
+        "A": [
+         3.6325871028173107,
+         3.0361909735241976,
+         -1.0
+        ],
+        "B": [
+         6.632587102817311,
+         4.02,
+         -2.6361909735241977
+        ],
+        "open_angle_interval_degrees": [
+         4.555266902780057,
+         5.147109701621983
+        ],
+        "section": "snail:coil/46",
+        "vertex_index": 3,
+        "witness_angle_degrees": 4.85118830220102
+       },
+       {
+        "A": [
+         3.572570869028574,
+         3.058525817804671,
+         -0.9999999999999998
+        ],
+        "B": [
+         6.572570869028574,
+         4.02,
+         -2.658525817804671
+        ],
+        "open_angle_interval_degrees": [
+         2.8911833101780045,
+         3.476276730397495
+        ],
+        "section": "snail:coil/47",
+        "vertex_index": 0,
+        "witness_angle_degrees": 3.18373002028775
+       },
+       {
+        "A": [
+         3.730902910655409,
+         3.060647097760829,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.730902910655409,
+         4.02,
+         -2.660647097760829
+        ],
+        "open_angle_interval_degrees": [
+         3.8591101500878886,
+         4.443570535573842
+        ],
+        "section": "snail:coil/47",
+        "vertex_index": 1,
+        "witness_angle_degrees": 4.151340342830865
+       },
+       {
+        "A": [
+         3.7426509712093603,
+         3.076193226586822,
+         -0.9999999999999998
+        ],
+        "B": [
+         6.74265097120936,
+         4.02,
+         -2.6761932265868222
+        ],
+        "open_angle_interval_degrees": [
+         4.210753180699047,
+         4.7906157494402155
+        ],
+        "section": "snail:coil/47",
+        "vertex_index": 2,
+        "witness_angle_degrees": 4.500684465069631
+       },
+       {
+        "A": [
+         3.5846728995273844,
+         3.073867907042305,
+         -0.9999999999999998
+        ],
+        "B": [
+         6.584672899527384,
+         4.02,
+         -2.6738679070423053
+        ],
+        "open_angle_interval_degrees": [
+         3.250765624790628,
+         3.83131130778109
+        ],
+        "section": "snail:coil/47",
+        "vertex_index": 3,
+        "witness_angle_degrees": 3.541038466285859
+       },
+       {
+        "A": [
+         3.528848448369424,
+         3.0934565254160535,
+         -1.0
+        ],
+        "B": [
+         6.528848448369423,
+         4.02,
+         -2.6934565254160536
+        ],
+        "open_angle_interval_degrees": [
+         1.6062311829250828,
+         2.181072109602417
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 0,
+        "witness_angle_degrees": 1.8936516462637498
+       },
+       {
+        "A": [
+         3.6891781471587373,
+         3.094966757169133,
+         -0.9999999999999999
+        ],
+        "B": [
+         6.689178147158737,
+         4.02,
+         -2.694966757169133
+        ],
+        "open_angle_interval_degrees": [
+         2.6376971666417064,
+         3.21210292301293
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 1,
+        "witness_angle_degrees": 2.924900044827318
+       },
+       {
+        "A": [
+         3.6999172571408074,
+         3.1108734017664643,
+         -1.0000000000000002
+        ],
+        "B": [
+         6.699917257140807,
+         4.02,
+         -2.7108734017664644
+        ],
+        "open_angle_interval_degrees": [
+         2.968645733935465,
+         3.5385077214974516
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 2,
+        "witness_angle_degrees": 3.253576727716458
+       },
+       {
+        "A": [
+         3.5399597842269523,
+         3.1091546680044266,
+         -0.9999999999999999
+        ],
+        "B": [
+         6.539959784226952,
+         4.02,
+         -2.7091546680044267
+        ],
+        "open_angle_interval_degrees": [
+         1.9455286709986135,
+         2.5158781517027715
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 3,
+        "witness_angle_degrees": 2.2307034113506923
+       }
+      ]
+     }
+    }
+   },
+   "transplanted_Monitor_center_W": {
+    "negative": {
+     "angles": [
+      -9.0,
+      0.0
+     ],
+     "convex_cell_separation": {},
+     "disposition": "strict comparison intrusion",
+     "occupied_envelope_A": [
+      [
+       3.0093846692740764,
+       4.558630829750847
+      ],
+      [
+       0.9337406585359844,
+       3.107632134304141
+      ],
+      [
+       -2.1060667637240775,
+       -0.9206003280531766
+      ]
+     ],
+     "occupied_envelope_B": [
+      [
+       6.009384669274077,
+       7.558630829750847
+      ],
+      [
+       2.913933236275922,
+       4.099399671946823
+      ],
+      [
+       -2.707632134304141,
+       -0.5337406585359844
+      ]
+     ],
+     "pivot_A": [
+      3,
+      2.4,
+      -1
+     ],
+     "pivot_B": [
+      6,
+      4.02,
+      -2.0
+     ],
+     "strict_vertex_stock_intersections": {
+      "Glass": [],
+      "Monitor": [
+       {
+        "A": [
+         3.8845279114103732,
+         1.6775270070233037,
+         -1.0
+        ],
+        "B": [
+         6.884527911410373,
+         4.02,
+         -1.2775270070233038
+        ],
+        "open_angle_interval_degrees": [
+         -8.445359345876941,
+         -6.859207068633253
+        ],
+        "section": "snail:coil/15",
+        "vertex_index": 0,
+        "witness_angle_degrees": -7.652283207255097
+       },
+       {
+        "A": [
+         3.9414958581977846,
+         1.6734533233024846,
+         -1.0099950043634522
+        ],
+        "B": [
+         6.941495858197785,
+         4.010004995636548,
+         -1.2734533233024847
+        ],
+        "open_angle_interval_degrees": [
+         -9.0,
+         -8.99921208392279
+        ],
+        "section": "snail:coil/15",
+        "vertex_index": 1,
+        "witness_angle_degrees": -8.999606041961396
+       },
+       {
+        "A": [
+         3.835325718486831,
+         1.6836355921255057,
+         -1.005838828777247
+        ],
+        "B": [
+         6.835325718486831,
+         4.014161171222753,
+         -1.2836355921255058
+        ],
+        "open_angle_interval_degrees": [
+         -9.0,
+         -8.334348464577714
+        ],
+        "section": "snail:coil/15",
+        "vertex_index": 3,
+        "witness_angle_degrees": -8.667174232288858
+       },
+       {
+        "A": [
+         4.002051648271549,
+         1.7326574724678485,
+         -0.9999999999999999
+        ],
+        "B": [
+         7.002051648271549,
+         4.02,
+         -1.3326574724678486
+        ],
+        "open_angle_interval_degrees": [
+         -6.189390361280773,
+         -4.472193521344141
+        ],
+        "section": "snail:coil/16",
+        "vertex_index": 0,
+        "witness_angle_degrees": -5.330791941312457
+       },
+       {
+        "A": [
+         3.9277708930689403,
+         1.73859859908214,
+         -1.0
+        ],
+        "B": [
+         6.92777089306894,
+         4.02,
+         -1.33859859908214
+        ],
+        "open_angle_interval_degrees": [
+         -7.683146945765328,
+         -5.95052398503536
+        ],
+        "section": "snail:coil/16",
+        "vertex_index": 3,
+        "witness_angle_degrees": -6.816835465400344
+       },
+       {
+        "A": [
+         4.129472856405361,
+         1.7855038413368043,
+         -1.0
+        ],
+        "B": [
+         7.129472856405361,
+         4.02,
+         -1.3855038413368042
+        ],
+        "open_angle_interval_degrees": [
+         -3.940618021555889,
+         -2.075730571414774
+        ],
+        "section": "snail:coil/17",
+        "vertex_index": 0,
+        "witness_angle_degrees": -3.0081742964853313
+       },
+       {
+        "A": [
+         4.058724725814819,
+         1.7918881053019993,
+         -1.0
+        ],
+        "B": [
+         7.058724725814819,
+         4.02,
+         -1.3918881053019994
+        ],
+        "open_angle_interval_degrees": [
+         -5.2519938041516845,
+         -3.367526073354031
+        ],
+        "section": "snail:coil/17",
+        "vertex_index": 3,
+        "witness_angle_degrees": -4.309759938752858
+       },
+       {
+        "A": [
+         4.199493430699569,
+         1.8358836272936987,
+         -0.990112219078247
+        ],
+        "B": [
+         7.199493430699569,
+         4.029887780921753,
+         -1.4358836272936988
+        ],
+        "open_angle_interval_degrees": [
+         -2.1786387895027914,
+         -2.1558431709834025
+        ],
+        "section": "snail:coil/18",
+        "vertex_index": 0,
+        "witness_angle_degrees": -2.167240980243097
+       },
+       {
+        "A": [
+         4.170918044611367,
+         1.843091615672864,
+         -0.9963597727098022
+        ],
+        "B": [
+         7.170918044611367,
+         4.023640227290198,
+         -1.4430916156728641
+        ],
+        "open_angle_interval_degrees": [
+         -3.095647709155898,
+         -1.7869597166674065
+        ],
+        "section": "snail:coil/18",
+        "vertex_index": 3,
+        "witness_angle_degrees": -2.4413037129116524
+       },
+       {
+        "A": [
+         4.1271197279290375,
+         2.089126267295492,
+         -1.002094548858881
+        ],
+        "B": [
+         7.1271197279290375,
+         4.017905451141118,
+         -1.6891262672954919
+        ],
+        "open_angle_interval_degrees": [
+         -9.0,
+         -6.085397708329764
+        ],
+        "section": "snail:coil/24",
+        "vertex_index": 1,
+        "witness_angle_degrees": -7.542698854164882
+       },
+       {
+        "A": [
+         4.136319115846327,
+         2.1056786266844387,
+         -0.9974718176082543
+        ],
+        "B": [
+         7.136319115846327,
+         4.022528182391746,
+         -1.7056786266844388
+        ],
+        "open_angle_interval_degrees": [
+         -9.0,
+         -6.1343602130846975
+        ],
+        "section": "snail:coil/24",
+        "vertex_index": 2,
+        "witness_angle_degrees": -7.567180106542349
+       }
+      ]
+     }
+    },
+    "positive": {
+     "angles": [
+      0.0,
+      9.0
+     ],
+     "convex_cell_separation": {},
+     "disposition": "strict comparison intrusion",
+     "occupied_envelope_A": [
+      [
+       3.4093846692740764,
+       4.958630829750847
+      ],
+      [
+       1.0901381185696721,
+       3.1167734588939875
+      ],
+      [
+       -2.294271312856525,
+       -0.9567514550492063
+      ]
+     ],
+     "occupied_envelope_B": [
+      [
+       6.409384669274076,
+       7.958630829750847
+      ],
+      [
+       2.7257286871434747,
+       4.063248544950794
+      ],
+      [
+       -2.7167734588939876,
+       -0.6901381185696721
+      ]
+     ],
+     "pivot_A": [
+      3,
+      2.4,
+      -1
+     ],
+     "pivot_B": [
+      6,
+      4.02,
+      -2.0
+     ],
+     "strict_vertex_stock_intersections": {
+      "Glass": [],
+      "Monitor": [
+       {
+        "A": [
+         3.821279689834725,
+         3.0644247132116025,
+         -1.0074451252110423
+        ],
+        "B": [
+         6.821279689834725,
+         4.0125548747889574,
+         -2.6644247132116026
+        ],
+        "open_angle_interval_degrees": [
+         8.559356976852296,
+         9.0
+        ],
+        "section": "snail:coil/47",
+        "vertex_index": 0,
+        "witness_angle_degrees": 8.779678488426148
+       },
+       {
+        "A": [
+         3.686233956886543,
+         3.0954944053798084,
+         -1.0
+        ],
+        "B": [
+         6.686233956886543,
+         4.02,
+         -2.6954944053798084
+        ],
+        "open_angle_interval_degrees": [
+         4.610983535087054,
+         6.258667640710821
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 0,
+        "witness_angle_degrees": 5.4348255878989375
+       },
+       {
+        "A": [
+         3.92685744663836,
+         3.099810448580087,
+         -1.0011168969657895
+        ],
+        "B": [
+         6.92685744663836,
+         4.01888310303421,
+         -2.699810448580087
+        ],
+        "open_angle_interval_degrees": [
+         7.545368566237655,
+         9.0
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 1,
+        "witness_angle_degrees": 8.272684283118828
+       },
+       {
+        "A": [
+         3.9411455221490646,
+         3.1167511020602165,
+         -1.0060121906598047
+        ],
+        "B": [
+         6.941145522149064,
+         4.013987809340195,
+         -2.7167511020602166
+        ],
+        "open_angle_interval_degrees": [
+         8.362425380804476,
+         9.0
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 2,
+        "witness_angle_degrees": 8.681212690402239
+       },
+       {
+        "A": [
+         3.7211003456847007,
+         3.1119402578680395,
+         -1.0
+        ],
+        "B": [
+         6.7211003456847,
+         4.02,
+         -2.7119402578680396
+        ],
+        "open_angle_interval_degrees": [
+         5.5015560469374005,
+         7.111176041362665
+        ],
+        "section": "snail:coil/48",
+        "vertex_index": 3,
+        "witness_angle_degrees": 6.306366044150033
+       }
+      ]
+     }
+    }
+   }
+  },
+  "developed_mapped_length": 3.3914819748755005,
+  "legacy_corridor_sweep": {
+   "clear": true,
+   "minimumSeparatingMargin": 0.030741358197844626,
+   "refusals": [],
+   "uncertain": []
+  },
+  "legacy_trial_transitions": [
+   {
+    "angle": -90,
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "displacement": [
+     0,
+     1,
+     1
+    ],
+    "footingStations": [
+     12,
+     24
+    ],
+    "id": "RE-STEP trial 1",
+    "interval": [
+     0,
+     24
+    ],
+    "inverse": {
+     "angle": 90,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "translation": [
+      0,
+      -1,
+      -1
+     ]
+    },
+    "landingings": [
+     {
+      "face": [
+       [
+        2.5,
+        1.0999999999999999,
+        -2.0900000000000003
+       ],
+       [
+        6.5,
+        1.0999999999999999,
+        -2.0900000000000003
+       ],
+       [
+        6.5,
+        5.1,
+        -2.0900000000000003
+       ],
+       [
+        2.5,
+        5.1,
+        -2.0900000000000003
+       ]
+      ],
+      "frame": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "office": "THIS HERE APPROACHING LANDINGING"
+     },
+     {
+      "face": [
+       [
+        4.5,
+        2.0999999999999996,
+        -3.0900000000000003
+       ],
+       [
+        4.5,
+        2.0999999999999996,
+        0.9099999999999997
+       ],
+       [
+        4.5,
+        6.1,
+        0.9099999999999997
+       ],
+       [
+        4.5,
+        6.1,
+        -3.0900000000000003
+       ]
+      ],
+      "frame": "RE-STEPPING Framing 2",
+      "office": "THIS NEXT APPROACHING LANDINGING FROM HERE"
+     }
+    ],
+    "predecessor": "THIS ONE STANDINGING LANDINGING FROM HERE",
+    "predecessorBasis": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "receiver": [
+     4.5,
+     2.0999999999999996,
+     -1.0900000000000003
+    ],
+    "successor": "RE-STEPPING Framing 2",
+    "successorBasis": [
+     [
+      6.123233995736766e-17,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      -1,
+      0,
+      6.123233995736766e-17
+     ]
+    ]
+   },
+   {
+    "angle": -90,
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "displacement": [
+     -1,
+     1,
+     6.123233995736766e-17
+    ],
+    "footingStations": [
+     36,
+     48
+    ],
+    "id": "RE-STEP trial 2",
+    "interval": [
+     24,
+     48
+    ],
+    "inverse": {
+     "angle": 90,
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "translation": [
+      1,
+      -1,
+      -6.123233995736766e-17
+     ]
+    },
+    "landingings": [
+     {
+      "face": [
+       [
+        4.5,
+        2.0999999999999996,
+        -3.0900000000000003
+       ],
+       [
+        4.5,
+        2.0999999999999996,
+        0.9099999999999997
+       ],
+       [
+        4.5,
+        6.1,
+        0.9099999999999997
+       ],
+       [
+        4.5,
+        6.1,
+        -3.0900000000000003
+       ]
+      ],
+      "frame": "RE-STEPPING Framing 2",
+      "office": "THIS HERE APPROACHING LANDINGING"
+     },
+     {
+      "face": [
+       [
+        5.5,
+        3.0999999999999996,
+        -1.0900000000000005
+       ],
+       [
+        1.5,
+        3.0999999999999996,
+        -1.09
+       ],
+       [
+        1.5,
+        7.1,
+        -1.09
+       ],
+       [
+        5.5,
+        7.1,
+        -1.0900000000000005
+       ]
+      ],
+      "frame": "RE-STEPPING Framing 3",
+      "office": "THIS NEXT APPROACHING LANDINGING FROM HERE"
+     }
+    ],
+    "predecessor": "RE-STEPPING Framing 2",
+    "predecessorBasis": [
+     [
+      6.123233995736766e-17,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      -1,
+      0,
+      6.123233995736766e-17
+     ]
+    ],
+    "receiver": [
+     3.5,
+     3.0999999999999996,
+     -1.0900000000000003
+    ],
+    "successor": "RE-STEPPING Framing 3",
+    "successorBasis": [
+     [
+      -1,
+      0,
+      1.2246467991473532e-16
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      -1.2246467991473532e-16,
+      0,
+      -1
+     ]
+    ]
+   }
+  ],
+  "maximum_Z_projected_assembly_span": 0.12113027615118277,
+  "native_A_envelope": [
+   [
+    3.4093846692740764,
+    4.558630829750847
+   ],
+   [
+    1.0901381185696721,
+    3.107632134304141
+   ],
+   [
+    -2.1060667637240775,
+    -0.9993846692740769
+   ]
+  ],
+  "native_reference_prefix_length": 4.738004206642163,
+  "ordered_sections": 49,
+  "qualification": "The filed whole assembly was compared under an assumed common rigid Bar motion. Interior vertex witnesses suffice for refusal; no mounting or receiving assignment is asserted.",
+  "sections": [
+   {
+    "A": [
+     [
+      4.441369170249153,
+      1.0901381185696721,
+      -2.102851812999784
+     ],
+     [
+      4.55783253753804,
+      1.0901381185696721,
+      -2.073933236275923
+     ],
+     [
+      4.558630829750847,
+      1.1098618814303276,
+      -2.0771481870002164
+     ],
+     [
+      4.44216746246196,
+      1.1098618814303276,
+      -2.1060667637240775
+     ]
+    ],
+    "B": [
+     [
+      7.441369170249153,
+      2.9171481870002154,
+      -0.6901381185696722
+     ],
+     [
+      7.55783253753804,
+      2.9460667637240765,
+      -0.6901381185696722
+     ],
+     [
+      7.558630829750847,
+      2.942851812999783,
+      -0.7098618814303277
+     ],
+     [
+      7.44216746246196,
+      2.913933236275922,
+      -0.7098618814303277
+     ]
+    ],
+    "axial_Z_projection": 0.03213352744815445,
+    "center": [
+     4.5,
+     1.0999999999999999,
+     -2.0900000000000003
+    ],
+    "id": "snail:coil/0",
+    "section_normal_A": [
+     -0.23765964565378447,
+     0.16562894234298398,
+     0.9571232659830509
+    ],
+    "section_normal_B": [
+     -0.23765964565378447,
+     0.9571232659830509,
+     -0.16562894234298398
+    ],
+    "strip_addresses": [
+     "snail:coil/0",
+     "snail:coil/1"
+    ],
+    "strip_inside_A": [
+     [
+      4.416188741828116,
+      1.1077268998433099,
+      -2.0014737452446933
+     ],
+     [
+      4.532530115151558,
+      1.1077268998433099,
+      -1.972068221049132
+     ],
+     [
+      4.55783253753804,
+      1.0901381185696721,
+      -2.073933236275923
+     ],
+     [
+      4.441369170249153,
+      1.0901381185696721,
+      -2.102851812999784
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.04001445959597182,
+     0.9861184671434149,
+     -0.16114965647485616
+    ],
+    "strip_normal_A": [
+     -0.04001445959597182,
+     -0.9861184671434149,
+     0.16114965647485616
+    ],
+    "strip_outside_A": [
+     [
+      4.441369170249153,
+      1.0901381185696721,
+      -2.102851812999784
+     ],
+     [
+      4.55783253753804,
+      1.0901381185696721,
+      -2.073933236275923
+     ],
+     [
+      4.532530115151558,
+      1.1077268998433099,
+      -1.972068221049132
+     ],
+     [
+      4.416188741828116,
+      1.1077268998433099,
+      -2.0014737452446933
+     ]
+    ],
+    "thickness": 0.020000000000000843,
+    "width": 0.12
+   },
+   {
+    "A": [
+     [
+      4.416188741828116,
+      1.1077268998433099,
+      -2.0014737452446933
+     ],
+     [
+      4.532530115151558,
+      1.1077268998433099,
+      -1.972068221049132
+     ],
+     [
+      4.533458617251839,
+      1.1273646893779927,
+      -1.975741789619515
+     ],
+     [
+      4.417117243928398,
+      1.1273646893779927,
+      -2.005147313815076
+     ]
+    ],
+    "B": [
+     [
+      7.416188741828116,
+      3.0185262547553062,
+      -0.7077268998433099
+     ],
+     [
+      7.532530115151558,
+      3.0479317789508675,
+      -0.7077268998433099
+     ],
+     [
+      7.533458617251839,
+      3.0442582103804847,
+      -0.7273646893779928
+     ],
+     [
+      7.417117243928398,
+      3.0148526861849234,
+      -0.7273646893779928
+     ]
+    ],
+    "axial_Z_projection": 0.03307909276594412,
+    "center": [
+     4.474823679539978,
+     1.1175457946106513,
+     -1.988607767432104
+    ],
+    "id": "snail:coil/1",
+    "section_normal_A": [
+     -0.2406081230455956,
+     0.18945462643817373,
+     0.9519530847923376
+    ],
+    "section_normal_B": [
+     -0.2406081230455956,
+     0.9519530847923376,
+     -0.18945462643817373
+    ],
+    "strip_addresses": [
+     "snail:coil/1",
+     "snail:coil/2"
+    ],
+    "strip_inside_A": [
+     [
+      4.391286781028134,
+      1.129702378852159,
+      -1.9048019058675734
+     ],
+     [
+      4.507397289052213,
+      1.129702378852159,
+      -1.8744976169567593
+     ],
+     [
+      4.532530115151558,
+      1.1077268998433099,
+      -1.972068221049132
+     ],
+     [
+      4.416188741828116,
+      1.1077268998433099,
+      -2.0014737452446933
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.052682196944913905,
+     0.9766164747575068,
+     -0.20843427586958257
+    ],
+    "strip_normal_A": [
+     -0.052682196944913905,
+     -0.9766164747575068,
+     0.20843427586958257
+    ],
+    "strip_outside_A": [
+     [
+      4.416188741828116,
+      1.1077268998433099,
+      -2.0014737452446933
+     ],
+     [
+      4.532530115151558,
+      1.1077268998433099,
+      -1.972068221049132
+     ],
+     [
+      4.507397289052213,
+      1.129702378852159,
+      -1.8744976169567593
+     ],
+     [
+      4.391286781028134,
+      1.129702378852159,
+      -1.9048019058675734
+     ]
+    ],
+    "thickness": 0.020000000000000785,
+    "width": 0.12000000000000076
+   },
+   {
+    "A": [
+     [
+      4.391286781028134,
+      1.129702378852159,
+      -1.9048019058675734
+     ],
+     [
+      4.507397289052213,
+      1.129702378852159,
+      -1.8744976169567593
+     ],
+     [
+      4.508602047344732,
+      1.1491250704576563,
+      -1.8791136334487555
+     ],
+     [
+      4.392491539320653,
+      1.1491250704576563,
+      -1.9094179223595695
+     ]
+    ],
+    "B": [
+     [
+      7.391286781028134,
+      3.115198094132426,
+      -0.729702378852159
+     ],
+     [
+      7.507397289052213,
+      3.1455023830432403,
+      -0.729702378852159
+     ],
+     [
+      7.508602047344732,
+      3.140886366551244,
+      -0.7491250704576564
+     ],
+     [
+      7.392491539320653,
+      3.11058207764043,
+      -0.7491250704576564
+     ]
+    ],
+    "axial_Z_projection": 0.034920305402810214,
+    "center": [
+     4.449944414186433,
+     1.1394137246549076,
+     -1.8919577696581644
+    ],
+    "id": "snail:coil/2",
+    "section_normal_A": [
+     -0.24524619076609028,
+     0.23853223470722953,
+     0.9396577456288527
+    ],
+    "section_normal_B": [
+     -0.24524619076609028,
+     0.9396577456288527,
+     -0.23853223470722953
+    ],
+    "strip_addresses": [
+     "snail:coil/2",
+     "snail:coil/3"
+    ],
+    "strip_inside_A": [
+     [
+      4.366947321486402,
+      1.155792111525769,
+      -1.8129346632080987
+     ],
+     [
+      4.482876027266859,
+      1.155792111525769,
+      -1.7819421612750812
+     ],
+     [
+      4.507397289052213,
+      1.129702378852159,
+      -1.8744976169567593
+     ],
+     [
+      4.391286781028134,
+      1.129702378852159,
+      -1.9048019058675734
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.06685375914499034,
+     0.9643226041423762,
+     -0.2561493510205506
+    ],
+    "strip_normal_A": [
+     -0.06685375914499034,
+     -0.9643226041423762,
+     0.2561493510205506
+    ],
+    "strip_outside_A": [
+     [
+      4.391286781028134,
+      1.129702378852159,
+      -1.9048019058675734
+     ],
+     [
+      4.507397289052213,
+      1.129702378852159,
+      -1.8744976169567593
+     ],
+     [
+      4.482876027266859,
+      1.155792111525769,
+      -1.7819421612750812
+     ],
+     [
+      4.366947321486402,
+      1.155792111525769,
+      -1.8129346632080987
+     ]
+    ],
+    "thickness": 0.02000000000000079,
+    "width": 0.11999999999999977
+   },
+   {
+    "A": [
+     [
+      4.366947321486402,
+      1.155792111525769,
+      -1.8129346632080987
+     ],
+     [
+      4.482876027266859,
+      1.155792111525769,
+      -1.7819421612750812
+     ],
+     [
+      4.484368652534139,
+      1.1749389041298892,
+      -1.7875253863991756
+     ],
+     [
+      4.368439946753681,
+      1.1749389041298892,
+      -1.818517888332193
+     ]
+    ],
+    "B": [
+     [
+      7.366947321486402,
+      3.207065336791901,
+      -0.7557921115257691
+     ],
+     [
+      7.482876027266859,
+      3.2380578387249184,
+      -0.7557921115257691
+     ],
+     [
+      7.484368652534139,
+      3.232474613600824,
+      -0.7749389041298893
+     ],
+     [
+      7.368439946753681,
+      3.2014821116678065,
+      -0.7749389041298893
+     ]
+    ],
+    "axial_Z_projection": 0.03657572705711187,
+    "center": [
+     4.42565798701027,
+     1.165365507827829,
+     -1.8002300248036371
+    ],
+    "id": "snail:coil/3",
+    "section_normal_A": [
+     -0.24725291949760803,
+     0.288965105916085,
+     0.9248595360176676
+    ],
+    "section_normal_B": [
+     -0.24725291949760803,
+     0.9248595360176676,
+     -0.288965105916085
+    ],
+    "strip_addresses": [
+     "snail:coil/3",
+     "snail:coil/4"
+    ],
+    "strip_inside_A": [
+     [
+      4.343460580274885,
+      1.185743730343249,
+      -1.7260138622259662
+     ],
+     [
+      4.459269484358524,
+      1.185743730343249,
+      -1.6945766591864708
+     ],
+     [
+      4.482876027266859,
+      1.155792111525769,
+      -1.7819421612750812
+     ],
+     [
+      4.366947321486402,
+      1.155792111525769,
+      -1.8129346632080987
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.08152306523013632,
+     0.9488758566550067,
+     -0.3049403195589429
+    ],
+    "strip_normal_A": [
+     -0.08152306523013632,
+     -0.9488758566550067,
+     0.3049403195589429
+    ],
+    "strip_outside_A": [
+     [
+      4.366947321486402,
+      1.155792111525769,
+      -1.8129346632080987
+     ],
+     [
+      4.482876027266859,
+      1.155792111525769,
+      -1.7819421612750812
+     ],
+     [
+      4.459269484358524,
+      1.185743730343249,
+      -1.6945766591864708
+     ],
+     [
+      4.343460580274885,
+      1.185743730343249,
+      -1.7260138622259662
+     ]
+    ],
+    "thickness": 0.02000000000000082,
+    "width": 0.11999999999999983
+   },
+   {
+    "A": [
+     [
+      4.343460580274885,
+      1.185743730343249,
+      -1.7260138622259662
+     ],
+     [
+      4.459269484358524,
+      1.185743730343249,
+      -1.6945766591864708
+     ],
+     [
+      4.46105470464173,
+      1.2045470179335762,
+      -1.7011530840766307
+     ],
+     [
+      4.345245800558091,
+      1.2045470179335762,
+      -1.732590287116126
+     ]
+    ],
+    "B": [
+     [
+      7.343460580274885,
+      3.2939861377740334,
+      -0.7857437303432491
+     ],
+     [
+      7.459269484358524,
+      3.3254233408135287,
+      -0.7857437303432491
+     ],
+     [
+      7.46105470464173,
+      3.318846915923369,
+      -0.8045470179335763
+     ],
+     [
+      7.345245800558091,
+      3.2874097128838735,
+      -0.8045470179335763
+     ]
+    ],
+    "axial_Z_projection": 0.038013627929655236,
+    "center": [
+     4.4022576424583075,
+     1.1951453741384126,
+     -1.7135834731512984
+    ],
+    "id": "snail:coil/4",
+    "section_normal_A": [
+     -0.24630115407796457,
+     0.3407212049296313,
+     0.9073283870854933
+    ],
+    "section_normal_B": [
+     -0.24630115407796457,
+     0.9073283870854933,
+     -0.3407212049296313
+    ],
+    "strip_addresses": [
+     "snail:coil/4",
+     "snail:coil/5"
+    ],
+    "strip_inside_A": [
+     [
+      4.321113057996373,
+      1.2192889214860696,
+      -1.644153759852877
+     ],
+     [
+      4.436879338773236,
+      1.2192889214860696,
+      -1.6125599592728217
+     ],
+     [
+      4.459269484358524,
+      1.185743730343249,
+      -1.6945766591864708
+     ],
+     [
+      4.343460580274885,
+      1.185743730343249,
+      -1.7260138622259662
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.09631216796897947,
+     0.9299696109462476,
+     -0.3547964050235007
+    ],
+    "strip_normal_A": [
+     -0.09631216796897947,
+     -0.9299696109462476,
+     0.3547964050235007
+    ],
+    "strip_outside_A": [
+     [
+      4.343460580274885,
+      1.185743730343249,
+      -1.7260138622259662
+     ],
+     [
+      4.459269484358524,
+      1.185743730343249,
+      -1.6945766591864708
+     ],
+     [
+      4.436879338773236,
+      1.2192889214860696,
+      -1.6125599592728217
+     ],
+     [
+      4.321113057996373,
+      1.2192889214860696,
+      -1.644153759852877
+     ]
+    ],
+    "thickness": 0.020000000000000944,
+    "width": 0.11999999999999936
+   },
+   {
+    "A": [
+     [
+      4.321113057996373,
+      1.2192889214860696,
+      -1.644153759852877
+     ],
+     [
+      4.436879338773236,
+      1.2192889214860696,
+      -1.6125599592728217
+     ],
+     [
+      4.438952603274689,
+      1.2376734008258554,
+      -1.6201568332162306
+     ],
+     [
+      4.3231863224978255,
+      1.2376734008258554,
+      -1.651750633796286
+     ]
+    ],
+    "B": [
+     [
+      7.321113057996373,
+      3.3758462401471228,
+      -0.8192889214860697
+     ],
+     [
+      7.436879338773236,
+      3.407440040727178,
+      -0.8192889214860697
+     ],
+     [
+      7.438952603274689,
+      3.3998431667837687,
+      -0.8376734008258555
+     ],
+     [
+      7.3231863224978255,
+      3.3682493662037136,
+      -0.8376734008258555
+     ]
+    ],
+    "axial_Z_projection": 0.03919067452346425,
+    "center": [
+     4.380032830635531,
+     1.2284811611559625,
+     -1.6321552965345538
+    ],
+    "id": "snail:coil/5",
+    "section_normal_A": [
+     -0.2420148225122114,
+     0.3937350613198747,
+     0.8867928321608252
+    ],
+    "section_normal_B": [
+     -0.2420148225122114,
+     0.8867928321608252,
+     -0.3937350613198747
+    ],
+    "strip_addresses": [
+     "snail:coil/5",
+     "snail:coil/6"
+    ],
+    "strip_inside_A": [
+     [
+      4.3001866194560865,
+      1.2561445995888587,
+      -1.5674381576284377
+     ],
+     [
+      4.416005250823012,
+      1.2561445995888587,
+      -1.5360368100730861
+     ],
+     [
+      4.436879338773236,
+      1.2192889214860696,
+      -1.6125599592728217
+     ],
+     [
+      4.321113057996373,
+      1.2192889214860696,
+      -1.644153759852877
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.1107135748503254,
+     0.9072861445932375,
+     -0.4056776505712389
+    ],
+    "strip_normal_A": [
+     -0.1107135748503254,
+     -0.9072861445932375,
+     0.4056776505712389
+    ],
+    "strip_outside_A": [
+     [
+      4.321113057996373,
+      1.2192889214860696,
+      -1.644153759852877
+     ],
+     [
+      4.436879338773236,
+      1.2192889214860696,
+      -1.6125599592728217
+     ],
+     [
+      4.416005250823012,
+      1.2561445995888587,
+      -1.5360368100730861
+     ],
+     [
+      4.3001866194560865,
+      1.2561445995888587,
+      -1.5674381576284377
+     ]
+    ],
+    "thickness": 0.020000000000001048,
+    "width": 0.11999999999999987
+   },
+   {
+    "A": [
+     [
+      4.3001866194560865,
+      1.2561445995888587,
+      -1.5674381576284377
+     ],
+     [
+      4.416005250823012,
+      1.2561445995888587,
+      -1.5360368100730861
+     ],
+     [
+      4.418349316214529,
+      1.274026359313943,
+      -1.544682504179096
+     ],
+     [
+      4.3025306848476035,
+      1.274026359313943,
+      -1.5760838517344475
+     ]
+    ],
+    "B": [
+     [
+      7.3001866194560865,
+      3.452561842371562,
+      -0.8561445995888588
+     ],
+     [
+      7.416005250823012,
+      3.4839631899269135,
+      -0.8561445995888588
+     ],
+     [
+      7.418349316214529,
+      3.475317495820904,
+      -0.874026359313943
+     ],
+     [
+      7.3025306848476035,
+      3.443916148265552,
+      -0.874026359313943
+     ]
+    ],
+    "axial_Z_projection": 0.040047041661361416,
+    "center": [
+     4.359267967835308,
+     1.2650854794514008,
+     -1.5560603309037668
+    ],
+    "id": "snail:coil/6",
+    "section_normal_A": [
+     -0.23396306334526104,
+     0.4478913627610782,
+     0.8629337240797382
+    ],
+    "section_normal_B": [
+     -0.23396306334526104,
+     0.8629337240797382,
+     -0.4478913627610782
+    ],
+    "strip_addresses": [
+     "snail:coil/6",
+     "snail:coil/7"
+    ],
+    "strip_inside_A": [
+     [
+      4.28095794306887,
+      1.2960140923988517,
+      -1.4959164649759447
+     ],
+     [
+      4.396944481229079,
+      1.2960140923988517,
+      -1.4651411020112235
+     ],
+     [
+      4.416005250823012,
+      1.2561445995888587,
+      -1.5360368100730861
+     ],
+     [
+      4.3001866194560865,
+      1.2561445995888587,
+      -1.5674381576284377
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.12403817958591594,
+     0.8805189666031363,
+     -0.4574941305166188
+    ],
+    "strip_normal_A": [
+     -0.12403817958591594,
+     -0.8805189666031363,
+     0.4574941305166188
+    ],
+    "strip_outside_A": [
+     [
+      4.3001866194560865,
+      1.2561445995888587,
+      -1.5674381576284377
+     ],
+     [
+      4.416005250823012,
+      1.2561445995888587,
+      -1.5360368100730861
+     ],
+     [
+      4.396944481229079,
+      1.2960140923988517,
+      -1.4651411020112235
+     ],
+     [
+      4.28095794306887,
+      1.2960140923988517,
+      -1.4959164649759447
+     ]
+    ],
+    "thickness": 0.0200000000000011,
+    "width": 0.11999999999999934
+   },
+   {
+    "A": [
+     [
+      4.28095794306887,
+      1.2960140923988517,
+      -1.4959164649759447
+     ],
+     [
+      4.396944481229079,
+      1.2960140923988517,
+      -1.4651411020112235
+     ],
+     [
+      4.399524494181444,
+      1.313299794086996,
+      -1.4748646841862332
+     ],
+     [
+      4.2835379560212345,
+      1.313299794086996,
+      -1.5056400471509543
+     ]
+    ],
+    "B": [
+     [
+      7.28095794306887,
+      3.524083535024055,
+      -0.8960140923988518
+     ],
+     [
+      7.396944481229079,
+      3.554858897988776,
+      -0.8960140923988518
+     ],
+     [
+      7.399524494181444,
+      3.5451353158137664,
+      -0.913299794086996
+     ],
+     [
+      7.2835379560212345,
+      3.5143599528490452,
+      -0.913299794086996
+     ]
+    ],
+    "axial_Z_projection": 0.040498945139730846,
+    "center": [
+     4.340241218625157,
+     1.3046569432429238,
+     -1.485390574581089
+    ],
+    "id": "snail:coil/7",
+    "section_normal_A": [
+     -0.22165572648020823,
+     0.5030022791909641,
+     0.835378624365758
+    ],
+    "section_normal_B": [
+     -0.22165572648020823,
+     0.835378624365758,
+     -0.5030022791909641
+    ],
+    "strip_addresses": [
+     "snail:coil/7",
+     "snail:coil/8"
+    ],
+    "strip_inside_A": [
+     [
+      4.263698696386312,
+      1.3385882800193818,
+      -1.4295979789671576
+     ],
+     [
+      4.379991591526259,
+      1.3385882800193818,
+      -1.4000013146285977
+     ],
+     [
+      4.396944481229079,
+      1.2960140923988517,
+      -1.4651411020112235
+     ],
+     [
+      4.28095794306887,
+      1.2960140923988517,
+      -1.4959164649759447
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.1353407496167806,
+     0.849416060358359,
+     -0.5100737573120698
+    ],
+    "strip_normal_A": [
+     -0.1353407496167806,
+     -0.849416060358359,
+     0.5100737573120698
+    ],
+    "strip_outside_A": [
+     [
+      4.28095794306887,
+      1.2960140923988517,
+      -1.4959164649759447
+     ],
+     [
+      4.396944481229079,
+      1.2960140923988517,
+      -1.4651411020112235
+     ],
+     [
+      4.379991591526259,
+      1.3385882800193818,
+      -1.4000013146285977
+     ],
+     [
+      4.263698696386312,
+      1.3385882800193818,
+      -1.4295979789671576
+     ]
+    ],
+    "thickness": 0.020000000000001194,
+    "width": 0.12
+   },
+   {
+    "A": [
+     [
+      4.263698696386312,
+      1.3385882800193818,
+      -1.4295979789671576
+     ],
+     [
+      4.379991591526259,
+      1.3385882800193818,
+      -1.4000013146285977
+     ],
+     [
+      4.382747913020415,
+      1.3551746419329957,
+      -1.4108316096518878
+     ],
+     [
+      4.266455017880468,
+      1.3551746419329957,
+      -1.4404282739904477
+     ]
+    ],
+    "B": [
+     [
+      7.263698696386312,
+      3.5904020210328422,
+      -0.9385882800193819
+     ],
+     [
+      7.379991591526259,
+      3.619998685371402,
+      -0.9385882800193819
+     ],
+     [
+      7.382747913020415,
+      3.6091683903481115,
+      -0.9551746419329958
+     ],
+     [
+      7.266455017880468,
+      3.5795717260095516,
+      -0.9551746419329958
+     ]
+    ],
+    "axial_Z_projection": 0.040426959361850034,
+    "center": [
+     4.3232233047033635,
+     1.3468814609761888,
+     -1.4202147943095227
+    ],
+    "id": "snail:coil/8",
+    "section_normal_A": [
+     -0.20454207756461884,
+     0.5587767856457552,
+     0.8036983528220939
+    ],
+    "section_normal_B": [
+     -0.20454207756461884,
+     0.8036983528220939,
+     -0.5587767856457552
+    ],
+    "strip_addresses": [
+     "snail:coil/8",
+     "snail:coil/9"
+    ],
+    "strip_inside_A": [
+     [
+      4.248677196660069,
+      1.3835465966845166,
+      -1.3684431702024509
+     ],
+     [
+      4.365437916568984,
+      1.3835465966845166,
+      -1.3407495917707637
+     ],
+     [
+      4.379991591526259,
+      1.3385882800193818,
+      -1.4000013146285977
+     ],
+     [
+      4.263698696386312,
+      1.3385882800193818,
+      -1.4295979789671576
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.14331247055977905,
+     0.813859307283821,
+     -0.5631115020398282
+    ],
+    "strip_normal_A": [
+     -0.14331247055977905,
+     -0.813859307283821,
+     0.5631115020398282
+    ],
+    "strip_outside_A": [
+     [
+      4.263698696386312,
+      1.3385882800193818,
+      -1.4295979789671576
+     ],
+     [
+      4.379991591526259,
+      1.3385882800193818,
+      -1.4000013146285977
+     ],
+     [
+      4.365437916568984,
+      1.3835465966845166,
+      -1.3407495917707637
+     ],
+     [
+      4.248677196660069,
+      1.3835465966845166,
+      -1.3684431702024509
+     ]
+    ],
+    "thickness": 0.02000000000000088,
+    "width": 0.12000000000000006
+   },
+   {
+    "A": [
+     [
+      4.248677196660069,
+      1.3835465966845166,
+      -1.3684431702024509
+     ],
+     [
+      4.365437916568984,
+      1.3835465966845166,
+      -1.3407495917707637
+     ],
+     [
+      4.368275494594143,
+      1.3993205639406237,
+      -1.3527132913638842
+     ],
+     [
+      4.251514774685228,
+      1.3993205639406237,
+      -1.3804068697955714
+     ]
+    ],
+    "B": [
+     [
+      7.248677196660069,
+      3.6515568297975487,
+      -0.9835465966845167
+     ],
+     [
+      7.365437916568984,
+      3.679250408229236,
+      -0.9835465966845167
+     ],
+     [
+      7.368275494594143,
+      3.6672867086361154,
+      -0.9993205639406237
+     ],
+     [
+      7.251514774685228,
+      3.639593130204428,
+      -0.9993205639406237
+     ]
+    ],
+    "axial_Z_projection": 0.039657278024807674,
+    "center": [
+     4.308476345627106,
+     1.3914335803125701,
+     -1.3605782307831675
+    ],
+    "id": "snail:coil/9",
+    "section_normal_A": [
+     -0.18201566641077085,
+     0.6147803611926786,
+     0.7674082386010999
+    ],
+    "section_normal_B": [
+     -0.18201566641077085,
+     0.7674082386010999,
+     -0.6147803611926786
+    ],
+    "strip_addresses": [
+     "snail:coil/9",
+     "snail:coil/10"
+    ],
+    "strip_inside_A": [
+     [
+      4.236163237084404,
+      1.430557740582915,
+      -1.3123499325745458
+     ],
+     [
+      4.353569863713806,
+      1.430557740582915,
+      -1.2875369516269797
+     ],
+     [
+      4.365437916568984,
+      1.3835465966845166,
+      -1.3407495917707637
+     ],
+     [
+      4.248677196660069,
+      1.3835465966845166,
+      -1.3684431702024509
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.1461248515556539,
+     0.77400569527298,
+     -0.6160866103421082
+    ],
+    "strip_normal_A": [
+     -0.1461248515556539,
+     -0.77400569527298,
+     0.6160866103421082
+    ],
+    "strip_outside_A": [
+     [
+      4.248677196660069,
+      1.3835465966845166,
+      -1.3684431702024509
+     ],
+     [
+      4.365437916568984,
+      1.3835465966845166,
+      -1.3407495917707637
+     ],
+     [
+      4.353569863713806,
+      1.430557740582915,
+      -1.2875369516269797
+     ],
+     [
+      4.236163237084404,
+      1.430557740582915,
+      -1.3123499325745458
+     ]
+    ],
+    "thickness": 0.020000000000000805,
+    "width": 0.12000000000000036
+   },
+   {
+    "A": [
+     [
+      4.236163237084404,
+      1.430557740582915,
+      -1.3123499325745458
+     ],
+     [
+      4.353569863713806,
+      1.430557740582915,
+      -1.2875369516269797
+     ],
+     [
+      4.356342235668142,
+      1.4453980229491632,
+      -1.3006548772647046
+     ],
+     [
+      4.23893560903874,
+      1.4453980229491632,
+      -1.3254678582122708
+     ]
+    ],
+    "B": [
+     [
+      7.236163237084404,
+      3.7076500674254538,
+      -1.0305577405829152
+     ],
+     [
+      7.353569863713806,
+      3.73246304837302,
+      -1.0305577405829152
+     ],
+     [
+      7.356342235668142,
+      3.719345122735295,
+      -1.0453980229491633
+     ],
+     [
+      7.23893560903874,
+      3.694532141787729,
+      -1.0453980229491633
+     ]
+    ],
+    "axial_Z_projection": 0.03793090658529108,
+    "center": [
+     4.296252736376273,
+     1.4379778817660391,
+     -1.3065024049196252
+    ],
+    "id": "snail:coil/10",
+    "section_normal_A": [
+     -0.15342985150424907,
+     0.6703842541596011,
+     0.7259781211870366
+    ],
+    "section_normal_B": [
+     -0.15342985150424907,
+     0.7259781211870366,
+     -0.6703842541596011
+    ],
+    "strip_addresses": [
+     "snail:coil/10",
+     "snail:coil/11"
+    ],
+    "strip_inside_A": [
+     [
+      4.226439948445516,
+      1.4792798295930623,
+      -1.2611314934310307
+     ],
+     [
+      4.344663354362911,
+      1.4792798295930623,
+      -1.2405590289872432
+     ],
+     [
+      4.353569863713806,
+      1.430557740582915,
+      -1.2875369516269797
+     ],
+     [
+      4.236163237084404,
+      1.430557740582915,
+      -1.3123499325745458
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.14120210433968178,
+     0.7305319172294168,
+     -0.668120560706792
+    ],
+    "strip_normal_A": [
+     -0.14120210433968178,
+     -0.7305319172294168,
+     0.668120560706792
+    ],
+    "strip_outside_A": [
+     [
+      4.236163237084404,
+      1.430557740582915,
+      -1.3123499325745458
+     ],
+     [
+      4.353569863713806,
+      1.430557740582915,
+      -1.2875369516269797
+     ],
+     [
+      4.344663354362911,
+      1.4792798295930623,
+      -1.2405590289872432
+     ],
+     [
+      4.226439948445516,
+      1.4792798295930623,
+      -1.2611314934310307
+     ]
+    ],
+    "thickness": 0.020000000000001142,
+    "width": 0.11999999999999997
+   },
+   {
+    "A": [
+     [
+      4.226439948445516,
+      1.4792798295930623,
+      -1.2611314934310307
+     ],
+     [
+      4.344663354362911,
+      1.4792798295930623,
+      -1.2405590289872432
+     ],
+     [
+      4.347148184673295,
+      1.4930610004487277,
+      -1.2548385579772205
+     ],
+     [
+      4.2289247787559,
+      1.4930610004487277,
+      -1.275411022421008
+     ]
+    ],
+    "B": [
+     [
+      7.226439948445516,
+      3.7588685065689686,
+      -1.0792798295930623
+     ],
+     [
+      7.344663354362911,
+      3.7794409710127566,
+      -1.0792798295930623
+     ],
+     [
+      7.347148184673295,
+      3.7651614420227792,
+      -1.0930610004487278
+     ],
+     [
+      7.2289247787559,
+      3.7445889775789913,
+      -1.0930610004487278
+     ]
+    ],
+    "axial_Z_projection": 0.03485199343376477,
+    "center": [
+     4.2867940665594055,
+     1.486170415020895,
+     -1.2579850257041256
+    ],
+    "id": "snail:coil/11",
+    "section_normal_A": [
+     -0.11813026975913309,
+     0.7247056813751727,
+     0.6788570650359185
+    ],
+    "section_normal_B": [
+     -0.11813026975913309,
+     0.6788570650359185,
+     -0.7247056813751727
+    ],
+    "strip_addresses": [
+     "snail:coil/11",
+     "snail:coil/12"
+    ],
+    "strip_inside_A": [
+     [
+      4.219831877012024,
+      1.5293595512902538,
+      -1.2144814404430375
+     ],
+     [
+      4.338966938537631,
+      1.5293595512902538,
+      -1.2000996076220807
+     ],
+     [
+      4.344663354362911,
+      1.4792798295930623,
+      -1.2405590289872432
+     ],
+     [
+      4.226439948445516,
+      1.4792798295930623,
+      -1.2611314934310307
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.12489231723067118,
+     0.6850438515399986,
+     -0.717716399815413
+    ],
+    "strip_normal_A": [
+     -0.12489231723067118,
+     -0.6850438515399986,
+     0.717716399815413
+    ],
+    "strip_outside_A": [
+     [
+      4.226439948445516,
+      1.4792798295930623,
+      -1.2611314934310307
+     ],
+     [
+      4.344663354362911,
+      1.4792798295930623,
+      -1.2405590289872432
+     ],
+     [
+      4.338966938537631,
+      1.5293595512902538,
+      -1.2000996076220807
+     ],
+     [
+      4.219831877012024,
+      1.5293595512902538,
+      -1.2144814404430375
+     ]
+    ],
+    "thickness": 0.020000000000001187,
+    "width": 0.12000000000000041
+   },
+   {
+    "A": [
+     [
+      4.219831877012024,
+      1.5293595512902538,
+      -1.2144814404430375
+     ],
+     [
+      4.338966938537631,
+      1.5293595512902538,
+      -1.2000996076220807
+     ],
+     [
+      4.340828294767797,
+      1.5419607922693883,
+      -1.215518559556964
+     ],
+     [
+      4.22169323324219,
+      1.5419607922693883,
+      -1.2299003923779208
+     ]
+    ],
+    "B": [
+     [
+      7.219831877012024,
+      3.805518559556962,
+      -1.129359551290254
+     ],
+     [
+      7.338966938537631,
+      3.819900392377919,
+      -1.129359551290254
+     ],
+     [
+      7.340828294767797,
+      3.804481440443036,
+      -1.1419607922693884
+     ],
+     [
+      7.22169323324219,
+      3.7900996076220785,
+      -1.1419607922693884
+     ]
+    ],
+    "axial_Z_projection": 0.029800784755840137,
+    "center": [
+     4.2803300858899105,
+     1.535660171779821,
+     -1.2150000000000007
+    ],
+    "id": "snail:coil/12",
+    "section_normal_A": [
+     -0.07551205879103837,
+     0.7765447923104631,
+     0.6255206747283727
+    ],
+    "section_normal_B": [
+     -0.07551205879103837,
+     0.6255206747283727,
+     -0.7765447923104631
+    ],
+    "strip_addresses": [
+     "snail:coil/12",
+     "snail:coil/13"
+    ],
+    "strip_inside_A": [
+     [
+      4.216771138911162,
+      1.5804295203617145,
+      -1.1719236284795822
+     ],
+     [
+      4.336653039706145,
+      1.5804295203617145,
+      -1.1666010481108267
+     ],
+     [
+      4.338966938537631,
+      1.5293595512902538,
+      -1.2000996076220807
+     ],
+     [
+      4.219831877012024,
+      1.5293595512902538,
+      -1.2144814404430375
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.09201743239857302,
+     0.6407128741105751,
+     -0.7622465513754328
+    ],
+    "strip_normal_A": [
+     -0.09201743239857302,
+     -0.6407128741105751,
+     0.7622465513754328
+    ],
+    "strip_outside_A": [
+     [
+      4.219831877012024,
+      1.5293595512902538,
+      -1.2144814404430375
+     ],
+     [
+      4.338966938537631,
+      1.5293595512902538,
+      -1.2000996076220807
+     ],
+     [
+      4.336653039706145,
+      1.5804295203617145,
+      -1.1666010481108267
+     ],
+     [
+      4.216771138911162,
+      1.5804295203617145,
+      -1.1719236284795822
+     ]
+    ],
+    "thickness": 0.02000000000000096,
+    "width": 0.12000000000000031
+   },
+   {
+    "A": [
+     [
+      4.216771138911162,
+      1.5804295203617145,
+      -1.1719236284795822
+     ],
+     [
+      4.336653039706145,
+      1.5804295203617145,
+      -1.1666010481108267
+     ],
+     [
+      4.3373843018138585,
+      1.5917516573088968,
+      -1.1830714600874321
+     ],
+     [
+      4.2175024010188755,
+      1.5917516573088968,
+      -1.1883940404561877
+     ]
+    ],
+    "B": [
+     [
+      7.216771138911162,
+      3.8480763715204174,
+      -1.1804295203617146
+     ],
+     [
+      7.336653039706145,
+      3.853398951889173,
+      -1.1804295203617146
+     ],
+     [
+      7.3373843018138585,
+      3.8369285399125674,
+      -1.1917516573088969
+     ],
+     [
+      7.2175024010188755,
+      3.831605959543812,
+      -1.1917516573088969
+     ]
+    ],
+    "axial_Z_projection": 0.02179299234536103,
+    "center": [
+     4.27707772036251,
+     1.5860905888353056,
+     -1.1774975442835072
+    ],
+    "id": "snail:coil/13",
+    "section_normal_A": [
+     -0.025109576603097344,
+     0.8243318733211482,
+     0.5655497076205233
+    ],
+    "section_normal_B": [
+     -0.025109576603097344,
+     0.5655497076205233,
+     -0.8243318733211482
+    ],
+    "strip_addresses": [
+     "snail:coil/13",
+     "snail:coil/14"
+    ],
+    "strip_inside_A": [
+     [
+      4.217949864257166,
+      1.6321025239767597,
+      -1.1327680496838781
+     ],
+     [
+      4.337683638740114,
+      1.6321025239767597,
+      -1.140756995050235
+     ],
+     [
+      4.336653039706145,
+      1.5804295203617145,
+      -1.1666010481108267
+     ],
+     [
+      4.216771138911162,
+      1.5804295203617145,
+      -1.1719236284795822
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.035381719393883036,
+     0.6030584679107627,
+     -0.7969119262590166
+    ],
+    "strip_normal_A": [
+     -0.035381719393883036,
+     -0.6030584679107627,
+     0.7969119262590166
+    ],
+    "strip_outside_A": [
+     [
+      4.216771138911162,
+      1.5804295203617145,
+      -1.1719236284795822
+     ],
+     [
+      4.336653039706145,
+      1.5804295203617145,
+      -1.1666010481108267
+     ],
+     [
+      4.337683638740114,
+      1.6321025239767597,
+      -1.140756995050235
+     ],
+     [
+      4.217949864257166,
+      1.6321025239767597,
+      -1.1327680496838781
+     ]
+    ],
+    "thickness": 0.020000000000000937,
+    "width": 0.11999999999999998
+   },
+   {
+    "A": [
+     [
+      4.217949864257166,
+      1.6321025239767597,
+      -1.1327680496838781
+     ],
+     [
+      4.337683638740114,
+      1.6321025239767597,
+      -1.140756995050235
+     ],
+     [
+      4.336530422428499,
+      1.6420996258793055,
+      -1.1580407459651487
+     ],
+     [
+      4.216796647945551,
+      1.6420996258793055,
+      -1.1500518005987919
+     ]
+    ],
+    "B": [
+     [
+      7.217949864257166,
+      3.8872319503161217,
+      -1.2321025239767598
+     ],
+     [
+      7.337683638740114,
+      3.879243004949765,
+      -1.2321025239767598
+     ],
+     [
+      7.336530422428499,
+      3.8619592540348506,
+      -1.2420996258793056
+     ],
+     [
+      7.216796647945551,
+      3.8699481994012075,
+      -1.2420996258793056
+     ]
+    ],
+    "axial_Z_projection": 0.0252726962812706,
+    "center": [
+     4.277240143342833,
+     1.6371010749280326,
+     -1.1454043978245134
+    ],
+    "id": "snail:coil/14",
+    "section_normal_A": [
+     0.033277625383889835,
+     0.866109048489461,
+     0.49874614361766273
+    ],
+    "section_normal_B": [
+     0.033277625383889835,
+     0.49874614361766273,
+     -0.866109048489461
+    ],
+    "strip_addresses": [
+     "snail:coil/14",
+     "snail:coil/15"
+    ],
+    "strip_inside_A": [
+     [
+      4.224629387288378,
+      1.6839610323373595,
+      -1.0962051057341824
+     ],
+     [
+      4.341478348951624,
+      1.6839610323373595,
+      -1.1235239665856362
+     ],
+     [
+      4.337683638740114,
+      1.6321025239767597,
+      -1.140756995050235
+     ],
+     [
+      4.217949864257166,
+      1.6321025239767597,
+      -1.1327680496838781
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.054230894284340025,
+     0.5800385336291237,
+     -0.8127818339569953
+    ],
+    "strip_normal_A": [
+     0.054230894284340025,
+     -0.5800385336291237,
+     0.8127818339569953
+    ],
+    "strip_outside_A": [
+     [
+      4.217949864257166,
+      1.6321025239767597,
+      -1.1327680496838781
+     ],
+     [
+      4.337683638740114,
+      1.6321025239767597,
+      -1.140756995050235
+     ],
+     [
+      4.341478348951624,
+      1.6839610323373595,
+      -1.1235239665856362
+     ],
+     [
+      4.224629387288378,
+      1.6839610323373595,
+      -1.0962051057341824
+     ]
+    ],
+    "thickness": 0.020000000000001034,
+    "width": 0.12000000000000044
+   },
+   {
+    "A": [
+     [
+      4.224629387288378,
+      1.6839610323373595,
+      -1.0962051057341824
+     ],
+     [
+      4.341478348951624,
+      1.6839610323373595,
+      -1.1235239665856362
+     ],
+     [
+      4.337382423807361,
+      1.6926960773706705,
+      -1.1410431670662133
+     ],
+     [
+      4.220533462144114,
+      1.6926960773706705,
+      -1.1137243062147595
+     ]
+    ],
+    "B": [
+     [
+      7.224629387288378,
+      3.923794894265817,
+      -1.2839610323373596
+     ],
+     [
+      7.341478348951624,
+      3.8964760334143635,
+      -1.2839610323373596
+     ],
+     [
+      7.337382423807361,
+      3.8789568329337865,
+      -1.2926960773706706
+     ],
+     [
+      7.220533462144114,
+      3.90627569378524,
+      -1.2926960773706706
+     ]
+    ],
+    "axial_Z_projection": 0.04483806133203094,
+    "center": [
+     4.281005905547869,
+     1.688328554854015,
+     -1.1186241364001979
+    ],
+    "id": "snail:coil/15",
+    "section_normal_A": [
+     0.09942978324841575,
+     0.8995818309998732,
+     0.42528372592669067
+    ],
+    "section_normal_B": [
+     0.09942978324841575,
+     0.42528372592669067,
+     -0.8995818309998732
+    ],
+    "strip_addresses": [
+     "snail:coil/15",
+     "snail:coil/16"
+    ],
+    "strip_inside_A": [
+     [
+      4.238975734552103,
+      1.735543787276798,
+      -1.0619999227946233
+     ],
+     [
+      4.346354897087867,
+      1.735543787276798,
+      -1.1155696479490227
+     ],
+     [
+      4.341478348951624,
+      1.6839610323373595,
+      -1.1235239665856362
+     ],
+     [
+      4.224629387288378,
+      1.6839610323373595,
+      -1.0962051057341824
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.18571392142892798,
+     0.5783886530789523,
+     -0.7943405474838895
+    ],
+    "strip_normal_A": [
+     0.18571392142892798,
+     -0.5783886530789523,
+     0.7943405474838895
+    ],
+    "strip_outside_A": [
+     [
+      4.224629387288378,
+      1.6839610323373595,
+      -1.0962051057341824
+     ],
+     [
+      4.341478348951624,
+      1.6839610323373595,
+      -1.1235239665856362
+     ],
+     [
+      4.346354897087867,
+      1.735543787276798,
+      -1.1155696479490227
+     ],
+     [
+      4.238975734552103,
+      1.735543787276798,
+      -1.0619999227946233
+     ]
+    ],
+    "thickness": 0.020000000000000916,
+    "width": 0.12000000000000015
+   },
+   {
+    "A": [
+     [
+      4.238975734552103,
+      1.735543787276798,
+      -1.0619999227946233
+     ],
+     [
+      4.346354897087867,
+      1.735543787276798,
+      -1.1155696479490227
+     ],
+     [
+      4.338120520733609,
+      1.7432742611399188,
+      -1.1320752476021123
+     ],
+     [
+      4.230741358197845,
+      1.7432742611399188,
+      -1.078505522447713
+     ]
+    ],
+    "B": [
+     [
+      7.238975734552103,
+      3.9580000772053765,
+      -1.3355437872767981
+     ],
+     [
+      7.346354897087867,
+      3.904430352050977,
+      -1.3355437872767981
+     ],
+     [
+      7.338120520733609,
+      3.887924752397887,
+      -1.3432742611399189
+     ],
+     [
+      7.230741358197845,
+      3.9414944775522867,
+      -1.3432742611399189
+     ]
+    ],
+    "axial_Z_projection": 0.07007532480748901,
+    "center": [
+     4.288548127642856,
+     1.7394090242083584,
+     -1.0970375851983678
+    ],
+    "id": "snail:coil/16",
+    "section_normal_A": [
+     0.17254973340026256,
+     0.9222794775061562,
+     0.3458715872610375
+    ],
+    "section_normal_B": [
+     0.17254973340026256,
+     0.3458715872610375,
+     -0.9222794775061562
+    ],
+    "strip_addresses": [
+     "snail:coil/16",
+     "snail:coil/17"
+    ],
+    "strip_inside_A": [
+     [
+      4.2631694918047085,
+      1.7863505814610936,
+      -1.0322477927723053
+     ],
+     [
+      4.349777905842401,
+      1.7863505814610936,
+      -1.1153079072549834
+     ],
+     [
+      4.346354897087867,
+      1.735543787276798,
+      -1.1155696479490227
+     ],
+     [
+      4.238975734552103,
+      1.735543787276798,
+      -1.0619999227946233
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.3594329353932823,
+     0.593063924924451,
+     -0.7204742506903169
+    ],
+    "strip_normal_A": [
+     0.3594329353932823,
+     -0.593063924924451,
+     0.7204742506903169
+    ],
+    "strip_outside_A": [
+     [
+      4.238975734552103,
+      1.735543787276798,
+      -1.0619999227946233
+     ],
+     [
+      4.346354897087867,
+      1.735543787276798,
+      -1.1155696479490227
+     ],
+     [
+      4.349777905842401,
+      1.7863505814610936,
+      -1.1153079072549834
+     ],
+     [
+      4.2631694918047085,
+      1.7863505814610936,
+      -1.0322477927723053
+     ]
+    ],
+    "thickness": 0.020000000000000646,
+    "width": 0.11999999999999991
+   },
+   {
+    "A": [
+     [
+      4.2631694918047085,
+      1.7863505814610936,
+      -1.0322477927723053
+     ],
+     [
+      4.349777905842401,
+      1.7863505814610936,
+      -1.1153079072549834
+     ],
+     [
+      4.3368780260193045,
+      1.7936076347549186,
+      -1.1287588655123086
+     ],
+     [
+      4.250269611981612,
+      1.7936076347549186,
+      -1.0456987510296305
+     ]
+    ],
+    "B": [
+     [
+      7.2631694918047085,
+      3.987752207227694,
+      -1.3863505814610937
+     ],
+     [
+      7.349777905842401,
+      3.904692092745016,
+      -1.3863505814610937
+     ],
+     [
+      7.3368780260193045,
+      3.891241134487691,
+      -1.3936076347549187
+     ],
+     [
+      7.250269611981612,
+      3.9743012489703693,
+      -1.3936076347549187
+     ]
+    ],
+    "axial_Z_projection": 0.09651107274000337,
+    "center": [
+     4.3000237589120065,
+     1.789979108108006,
+     -1.080503329142307
+    ],
+    "id": "snail:coil/17",
+    "section_normal_A": [
+     0.2511548655799908,
+     0.9318465236971536,
+     0.2618841151521545
+    ],
+    "section_normal_B": [
+     0.2511548655799908,
+     0.2618841151521545,
+     -0.9318465236971536
+    ],
+    "strip_addresses": [
+     "snail:coil/17",
+     "snail:coil/18"
+    ],
+    "strip_inside_A": [
+     [
+      4.295815252043707,
+      1.83591321795132,
+      -1.0114521825359273
+     ],
+     [
+      4.351725378503283,
+      1.83591321795132,
+      -1.117631548512911
+     ],
+     [
+      4.349777905842401,
+      1.7863505814610936,
+      -1.1153079072549834
+     ],
+     [
+      4.2631694918047085,
+      1.7863505814610936,
+      -1.0322477927723053
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.5514114704820898,
+     0.604448238684973,
+     -0.574967579061127
+    ],
+    "strip_normal_A": [
+     0.5514114704820898,
+     -0.604448238684973,
+     0.574967579061127
+    ],
+    "strip_outside_A": [
+     [
+      4.2631694918047085,
+      1.7863505814610936,
+      -1.0322477927723053
+     ],
+     [
+      4.349777905842401,
+      1.7863505814610936,
+      -1.1153079072549834
+     ],
+     [
+      4.351725378503283,
+      1.83591321795132,
+      -1.117631548512911
+     ],
+     [
+      4.295815252043707,
+      1.83591321795132,
+      -1.0114521825359273
+     ]
+    ],
+    "thickness": 0.02000000000000112,
+    "width": 0.11999999999999962
+   },
+   {
+    "A": [
+     [
+      4.295815252043707,
+      1.83591321795132,
+      -1.0114521825359273
+     ],
+     [
+      4.351725378503283,
+      1.83591321795132,
+      -1.117631548512911
+     ],
+     [
+      4.335330558311461,
+      1.8434420164862246,
+      -1.1262644543677591
+     ],
+     [
+      4.279420431851885,
+      1.8434420164862246,
+      -1.0200850883907755
+     ]
+    ],
+    "B": [
+     [
+      7.295815252043707,
+      4.0085478174640725,
+      -1.43591321795132
+     ],
+     [
+      7.351725378503283,
+      3.9023684514870887,
+      -1.43591321795132
+     ],
+     [
+      7.335330558311461,
+      3.8937355456322402,
+      -1.4434420164862247
+     ],
+     [
+      7.279420431851885,
+      3.999914911609224,
+      -1.4434420164862247
+     ]
+    ],
+    "axial_Z_projection": 0.11481227183183185,
+    "center": [
+     4.315572905177584,
+     1.8396776172187723,
+     -1.0688583184518432
+    ],
+    "id": "snail:coil/18",
+    "section_normal_A": [
+     0.33308460625191333,
+     0.9264410297218347,
+     0.1753900325729895
+    ],
+    "section_normal_B": [
+     0.33308460625191333,
+     0.1753900325729895,
+     -0.9264410297218347
+    ],
+    "strip_addresses": [
+     "snail:coil/18",
+     "snail:coil/19"
+    ],
+    "strip_inside_A": [
+     [
+      4.331604324969166,
+      1.883896098318647,
+      -1.0013534287719439
+     ],
+     [
+      4.356733679666128,
+      1.883896098318647,
+      -1.1186927467029522
+     ],
+     [
+      4.351725378503283,
+      1.83591321795132,
+      -1.117631548512911
+     ],
+     [
+      4.295815252043707,
+      1.83591321795132,
+      -1.0114521825359273
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.7051359898643382,
+     0.6040866149738168,
+     -0.3712985286902111
+    ],
+    "strip_normal_A": [
+     0.7051359898643382,
+     -0.6040866149738168,
+     0.3712985286902111
+    ],
+    "strip_outside_A": [
+     [
+      4.295815252043707,
+      1.83591321795132,
+      -1.0114521825359273
+     ],
+     [
+      4.351725378503283,
+      1.83591321795132,
+      -1.117631548512911
+     ],
+     [
+      4.356733679666128,
+      1.883896098318647,
+      -1.1186927467029522
+     ],
+     [
+      4.331604324969166,
+      1.883896098318647,
+      -1.0013534287719439
+     ]
+    ],
+    "thickness": 0.020000000000000753,
+    "width": 0.12000000000000006
+   },
+   {
+    "A": [
+     [
+      4.331604324969166,
+      1.883896098318647,
+      -1.0013534287719439
+     ],
+     [
+      4.356733679666128,
+      1.883896098318647,
+      -1.1186927467029522
+     ],
+     [
+      4.339032132721351,
+      1.8923980905284048,
+      -1.1224837049231267
+     ],
+     [
+      4.313902778024389,
+      1.8923980905284048,
+      -1.0051443869921184
+     ]
+    ],
+    "B": [
+     [
+      7.331604324969166,
+      4.0186465712280555,
+      -1.483896098318647
+     ],
+     [
+      7.356733679666128,
+      3.9013072532970474,
+      -1.483896098318647
+     ],
+     [
+      7.339032132721351,
+      3.8975162950768727,
+      -1.4923980905284049
+     ],
+     [
+      7.313902778024389,
+      4.014855613007882,
+      -1.4923980905284049
+     ]
+    ],
+    "axial_Z_projection": 0.12113027615118277,
+    "center": [
+     4.335318228845258,
+     1.888147094423526,
+     -1.0619185668475353
+    ],
+    "id": "snail:coil/19",
+    "section_normal_A": [
+     0.41567415289487236,
+     0.9051465744082867,
+     0.08902065744575467
+    ],
+    "section_normal_B": [
+     0.41567415289487236,
+     0.08902065744575467,
+     -0.9051465744082867
+    ],
+    "strip_addresses": [
+     "snail:coil/19",
+     "snail:coil/20"
+    ],
+    "strip_inside_A": [
+     [
+      4.367360986004864,
+      1.930074146265068,
+      -0.9993846692740769
+     ],
+     [
+      4.368731808344251,
+      1.930074146265068,
+      -1.11937683921076
+     ],
+     [
+      4.356733679666128,
+      1.883896098318647,
+      -1.1186927467029522
+     ],
+     [
+      4.331604324969166,
+      1.883896098318647,
+      -1.0013534287719439
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.7762296438471649,
+     0.608138767549071,
+     -0.1662371180476866
+    ],
+    "strip_normal_A": [
+     0.7762296438471649,
+     -0.608138767549071,
+     0.1662371180476866
+    ],
+    "strip_outside_A": [
+     [
+      4.331604324969166,
+      1.883896098318647,
+      -1.0013534287719439
+     ],
+     [
+      4.356733679666128,
+      1.883896098318647,
+      -1.1186927467029522
+     ],
+     [
+      4.368731808344251,
+      1.930074146265068,
+      -1.11937683921076
+     ],
+     [
+      4.367360986004864,
+      1.930074146265068,
+      -0.9993846692740769
+     ]
+    ],
+    "thickness": 0.02000000000000105,
+    "width": 0.1199999999999999
+   },
+   {
+    "A": [
+     [
+      4.367360986004864,
+      1.930074146265068,
+      -0.9993846692740769
+     ],
+     [
+      4.368731808344251,
+      1.930074146265068,
+      -1.11937683921076
+     ],
+     [
+      4.351367861284847,
+      1.9399965447518168,
+      -1.1195752095422702
+     ],
+     [
+      4.34999703894546,
+      1.9399965447518168,
+      -0.999583039605587
+     ]
+    ],
+    "B": [
+     [
+      7.367360986004864,
+      4.0206153307259225,
+      -1.530074146265068
+     ],
+     [
+      7.368731808344251,
+      3.9006231607892397,
+      -1.530074146265068
+     ],
+     [
+      7.351367861284847,
+      3.9004247904577296,
+      -1.539996544751817
+     ],
+     [
+      7.34999703894546,
+      4.020416960394413,
+      -1.539996544751817
+     ]
+    ],
+    "axial_Z_projection": 0.12019054026819331,
+    "center": [
+     4.359364423644855,
+     1.9350353455084424,
+     -1.0594799394081735
+    ],
+    "id": "snail:coil/20",
+    "section_normal_A": [
+     0.4960875522505908,
+     0.8682540070022285,
+     0.00566743562747382
+    ],
+    "section_normal_B": [
+     0.4960875522505908,
+     0.00566743562747382,
+     -0.8682540070022285
+    ],
+    "strip_addresses": [
+     "snail:coil/20",
+     "snail:coil/21"
+    ],
+    "strip_inside_A": [
+     [
+      4.40339563573994,
+      1.9742346323856126,
+      -1.0028083251558535
+     ],
+     [
+      4.388417803788324,
+      1.9742346323856126,
+      -1.121869924968846
+     ],
+     [
+      4.368731808344251,
+      1.930074146265068,
+      -1.11937683921076
+     ],
+     [
+      4.367360986004864,
+      1.930074146265068,
+      -0.9993846692740769
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.7750935444078464,
+     0.6317844479122003,
+     -0.00885487400010491
+    ],
+    "strip_normal_A": [
+     0.7750935444078464,
+     -0.6317844479122003,
+     0.00885487400010491
+    ],
+    "strip_outside_A": [
+     [
+      4.367360986004864,
+      1.930074146265068,
+      -0.9993846692740769
+     ],
+     [
+      4.368731808344251,
+      1.930074146265068,
+      -1.11937683921076
+     ],
+     [
+      4.388417803788324,
+      1.9742346323856126,
+      -1.121869924968846
+     ],
+     [
+      4.40339563573994,
+      1.9742346323856126,
+      -1.0028083251558535
+     ]
+    ],
+    "thickness": 0.02000000000000097,
+    "width": 0.11999999999999993
+   },
+   {
+    "A": [
+     [
+      4.40339563573994,
+      1.9742346323856126,
+      -1.0028083251558535
+     ],
+     [
+      4.388417803788324,
+      1.9742346323856126,
+      -1.121869924968846
+     ],
+     [
+      4.3721998968915265,
+      1.985759262239773,
+      -1.1198297282598422
+     ],
+     [
+      4.387177728843143,
+      1.985759262239773,
+      -1.0007681284468497
+     ]
+    ],
+    "B": [
+     [
+      7.40339563573994,
+      4.017191674844146,
+      -1.5742346323856127
+     ],
+     [
+      7.388417803788324,
+      3.898130075031154,
+      -1.5742346323856127
+     ],
+     [
+      7.3721998968915265,
+      3.9001702717401576,
+      -1.5857592622397731
+     ],
+     [
+      7.387177728843143,
+      4.01923187155315,
+      -1.5857592622397731
+     ]
+    ],
+    "axial_Z_projection": 0.12110179652199626,
+    "center": [
+     4.3877977663157335,
+     1.9799969473126928,
+     -1.0613190267078478
+    ],
+    "id": "snail:coil/21",
+    "section_normal_A": [
+     0.5717253615370192,
+     0.8172865267527165,
+     -0.07192248719174016
+    ],
+    "section_normal_B": [
+     0.5717253615370192,
+     -0.07192248719174016,
+     -0.8172865267527165
+    ],
+    "strip_addresses": [
+     "snail:coil/21",
+     "snail:coil/22"
+    ],
+    "strip_inside_A": [
+     [
+      4.440999405492506,
+      2.01613449054735,
+      -1.010235181343185
+     ],
+     [
+      4.415111449269905,
+      2.01613449054735,
+      -1.127409469148218
+     ],
+     [
+      4.388417803788324,
+      1.9742346323856126,
+      -1.121869924968846
+     ],
+     [
+      4.40339563573994,
+      1.9742346323856126,
+      -1.0028083251558535
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.7328820819229968,
+     0.6740799510260768,
+     0.09219584383742933
+    ],
+    "strip_normal_A": [
+     0.7328820819229968,
+     -0.6740799510260768,
+     -0.09219584383742933
+    ],
+    "strip_outside_A": [
+     [
+      4.40339563573994,
+      1.9742346323856126,
+      -1.0028083251558535
+     ],
+     [
+      4.388417803788324,
+      1.9742346323856126,
+      -1.121869924968846
+     ],
+     [
+      4.415111449269905,
+      2.01613449054735,
+      -1.127409469148218
+     ],
+     [
+      4.440999405492506,
+      2.01613449054735,
+      -1.010235181343185
+     ]
+    ],
+    "thickness": 0.020000000000000965,
+    "width": 0.12000000000000008
+   },
+   {
+    "A": [
+     [
+      4.440999405492506,
+      2.01613449054735,
+      -1.010235181343185
+     ],
+     [
+      4.415111449269905,
+      2.01613449054735,
+      -1.127409469148218
+     ],
+     [
+      4.400372088820567,
+      2.029254963219563,
+      -1.1241530216356328
+     ],
+     [
+      4.4262600450431675,
+      2.029254963219563,
+      -1.0069787338305998
+     ]
+    ],
+    "B": [
+     [
+      7.440999405492506,
+      4.009764818656815,
+      -1.61613449054735
+     ],
+     [
+      7.415111449269905,
+      3.8925905308517814,
+      -1.61613449054735
+     ],
+     [
+      7.400372088820567,
+      3.895846978364367,
+      -1.6292549632195632
+     ],
+     [
+      7.4262600450431675,
+      4.0130212661694,
+      -1.6292549632195632
+     ]
+    ],
+    "axial_Z_projection": 0.12043073531761816,
+    "center": [
+     4.420685747156536,
+     2.0226947268834565,
+     -1.0671941014894089
+    ],
+    "id": "snail:coil/22",
+    "section_normal_A": [
+     0.6405758504299539,
+     0.7547403474999315,
+     -0.14152592589919358
+    ],
+    "section_normal_B": [
+     0.6405758504299539,
+     -0.14152592589919358,
+     -0.7547403474999315
+    ],
+    "strip_addresses": [
+     "snail:coil/22",
+     "snail:coil/23"
+    ],
+    "strip_inside_A": [
+     [
+      4.481227430736208,
+      2.0555029806122027,
+      -1.021071757015785
+     ],
+     [
+      4.4480664423938014,
+      2.0555029806122027,
+      -1.1363988954184816
+     ],
+     [
+      4.415111449269905,
+      2.01613449054735,
+      -1.127409469148218
+     ],
+     [
+      4.440999405492506,
+      2.01613449054735,
+      -1.010235181343185
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.671014198913295,
+     0.7264720464519248,
+     0.14825083669477762
+    ],
+    "strip_normal_A": [
+     0.671014198913295,
+     -0.7264720464519248,
+     -0.14825083669477762
+    ],
+    "strip_outside_A": [
+     [
+      4.440999405492506,
+      2.01613449054735,
+      -1.010235181343185
+     ],
+     [
+      4.415111449269905,
+      2.01613449054735,
+      -1.127409469148218
+     ],
+     [
+      4.4480664423938014,
+      2.0555029806122027,
+      -1.1363988954184816
+     ],
+     [
+      4.481227430736208,
+      2.0555029806122027,
+      -1.021071757015785
+     ]
+    ],
+    "thickness": 0.020000000000000913,
+    "width": 0.12
+   },
+   {
+    "A": [
+     [
+      4.481227430736208,
+      2.0555029806122027,
+      -1.021071757015785
+     ],
+     [
+      4.4480664423938014,
+      2.0555029806122027,
+      -1.1363988954184816
+     ],
+     [
+      4.434926131306547,
+      2.0700994299923243,
+      -1.1326205505395988
+     ],
+     [
+      4.4680871196489536,
+      2.0700994299923243,
+      -1.0172934121369022
+     ]
+    ],
+    "B": [
+     [
+      7.481227430736208,
+      3.9989282429842143,
+      -1.6555029806122028
+     ],
+     [
+      7.4480664423938014,
+      3.883601104581518,
+      -1.6555029806122028
+     ],
+     [
+      7.434926131306547,
+      3.8873794494604006,
+      -1.6700994299923244
+     ],
+     [
+      7.4680871196489536,
+      4.002706587863098,
+      -1.6700994299923244
+     ]
+    ],
+    "axial_Z_projection": 0.11910548328157944,
+    "center": [
+     4.4580767810213775,
+     2.0628012053022635,
+     -1.0768461537776919
+    ],
+    "id": "snail:coil/23",
+    "section_normal_A": [
+     0.7014028074371307,
+     0.6836367191235038,
+     -0.2016802865561304
+    ],
+    "section_normal_B": [
+     0.7014028074371307,
+     -0.2016802865561304,
+     -0.6836367191235038
+    ],
+    "strip_addresses": [
+     "snail:coil/23",
+     "snail:coil/24"
+    ],
+    "strip_inside_A": [
+     [
+      4.527361768307347,
+      2.092091101295155,
+      -1.1437473995312484
+     ],
+     [
+      4.4623507881141435,
+      2.092091101295155,
+      -1.042883270851529
+     ],
+     [
+      4.4480664423938014,
+      2.0555029806122027,
+      -1.1363988954184816
+     ],
+     [
+      4.481227430736208,
+      2.0555029806122027,
+      -1.021071757015785
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.40712106923544084,
+     0.9058414302034762,
+     0.11706296729329858
+    ],
+    "strip_normal_A": [
+     0.40712106923544084,
+     -0.9058414302034762,
+     -0.11706296729329858
+    ],
+    "strip_outside_A": [
+     [
+      4.481227430736208,
+      2.0555029806122027,
+      -1.021071757015785
+     ],
+     [
+      4.4480664423938014,
+      2.0555029806122027,
+      -1.1363988954184816
+     ],
+     [
+      4.4623507881141435,
+      2.092091101295155,
+      -1.042883270851529
+     ],
+     [
+      4.527361768307347,
+      2.092091101295155,
+      -1.1437473995312484
+     ]
+    ],
+    "thickness": 0.020000000000001444,
+    "width": 0.11999999999999986
+   },
+   {
+    "A": [
+     [
+      4.527361768307347,
+      2.092091101295155,
+      -1.1437473995312484
+     ],
+     [
+      4.4623507881141435,
+      2.092091101295155,
+      -1.042883270851529
+     ],
+     [
+      4.472638231692653,
+      2.1079088987048444,
+      -1.0362526004687522
+     ],
+     [
+      4.5376492118858565,
+      2.1079088987048444,
+      -1.1371167291484716
+     ]
+    ],
+    "B": [
+     [
+      7.527361768307347,
+      3.876252600468751,
+      -1.692091101295155
+     ],
+     [
+      7.4623507881141435,
+      3.9771167291484706,
+      -1.692091101295155
+     ],
+     [
+      7.472638231692653,
+      3.9837473995312473,
+      -1.7079088987048445
+     ],
+     [
+      7.5376492118858565,
+      3.882883270851528,
+      -1.7079088987048445
+     ]
+    ],
+    "axial_Z_projection": 0.10749479906249615,
+    "center": [
+     4.5,
+     2.0999999999999996,
+     -1.0900000000000003
+    ],
+    "id": "snail:coil/24",
+    "section_normal_A": [
+     -0.6647701472335737,
+     0.6119585057543594,
+     -0.4284710475422398
+    ],
+    "section_normal_B": [
+     -0.6647701472335737,
+     -0.4284710475422398,
+     -0.6119585057543594
+    ],
+    "strip_addresses": [
+     "snail:coil/24",
+     "snail:coil/25"
+    ],
+    "strip_inside_A": [
+     [
+      4.411473745244693,
+      2.107726899843309,
+      -1.1738112581718836
+     ],
+     [
+      4.38206822104913,
+      2.107726899843309,
+      -1.0574698848484425
+     ],
+     [
+      4.4623507881141435,
+      2.092091101295155,
+      -1.042883270851529
+     ],
+     [
+      4.527361768307347,
+      2.092091101295155,
+      -1.1437473995312484
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.11451565953835477,
+     0.9906756565572665,
+     0.07380993988159516
+    ],
+    "strip_normal_A": [
+     -0.11451565953835477,
+     -0.9906756565572665,
+     -0.07380993988159516
+    ],
+    "strip_outside_A": [
+     [
+      4.527361768307347,
+      2.092091101295155,
+      -1.1437473995312484
+     ],
+     [
+      4.4623507881141435,
+      2.092091101295155,
+      -1.042883270851529
+     ],
+     [
+      4.38206822104913,
+      2.107726899843309,
+      -1.0574698848484425
+     ],
+     [
+      4.411473745244693,
+      2.107726899843309,
+      -1.1738112581718836
+     ]
+    ],
+    "thickness": 0.02000000000000098,
+    "width": 0.12000000000000013
+   },
+   {
+    "A": [
+     [
+      4.411473745244693,
+      2.107726899843309,
+      -1.1738112581718836
+     ],
+     [
+      4.38206822104913,
+      2.107726899843309,
+      -1.0574698848484425
+     ],
+     [
+      4.385741789619513,
+      2.1273646893779925,
+      -1.056541382748161
+     ],
+     [
+      4.415147313815075,
+      2.1273646893779925,
+      -1.172882756071602
+     ]
+    ],
+    "B": [
+     [
+      7.411473745244693,
+      3.846188741828116,
+      -1.7077268998433093
+     ],
+     [
+      7.38206822104913,
+      3.962530115151557,
+      -1.7077268998433093
+     ],
+     [
+      7.385741789619513,
+      3.9634586172518387,
+      -1.7273646893779926
+     ],
+     [
+      7.415147313815075,
+      3.8471172439283974,
+      -1.7273646893779926
+     ]
+    ],
+    "axial_Z_projection": 0.11726987542372269,
+    "center": [
+     4.398607767432103,
+     2.117545794610651,
+     -1.1151763204600222
+    ],
+    "id": "snail:coil/25",
+    "section_normal_A": [
+     -0.9519530847923363,
+     0.18945462643817604,
+     -0.240608123045599
+    ],
+    "section_normal_B": [
+     -0.9519530847923363,
+     -0.240608123045599,
+     -0.18945462643817604
+    ],
+    "strip_addresses": [
+     "snail:coil/25",
+     "snail:coil/26"
+    ],
+    "strip_inside_A": [
+     [
+      4.314801905867574,
+      2.129702378852159,
+      -1.198713218971867
+     ],
+     [
+      4.2844976169567595,
+      2.129702378852159,
+      -1.0826027109477872
+     ],
+     [
+      4.38206822104913,
+      2.107726899843309,
+      -1.0574698848484425
+     ],
+     [
+      4.411473745244693,
+      2.107726899843309,
+      -1.1738112581718836
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.2084342758695903,
+     0.976616474757505,
+     0.052682196944917735
+    ],
+    "strip_normal_A": [
+     -0.2084342758695903,
+     -0.976616474757505,
+     -0.052682196944917735
+    ],
+    "strip_outside_A": [
+     [
+      4.411473745244693,
+      2.107726899843309,
+      -1.1738112581718836
+     ],
+     [
+      4.38206822104913,
+      2.107726899843309,
+      -1.0574698848484425
+     ],
+     [
+      4.2844976169567595,
+      2.129702378852159,
+      -1.0826027109477872
+     ],
+     [
+      4.314801905867574,
+      2.129702378852159,
+      -1.198713218971867
+     ]
+    ],
+    "thickness": 0.020000000000001232,
+    "width": 0.12000000000000034
+   },
+   {
+    "A": [
+     [
+      4.314801905867574,
+      2.129702378852159,
+      -1.198713218971867
+     ],
+     [
+      4.2844976169567595,
+      2.129702378852159,
+      -1.0826027109477872
+     ],
+     [
+      4.289113633448755,
+      2.1491250704576568,
+      -1.0813979526552688
+     ],
+     [
+      4.31941792235957,
+      2.1491250704576568,
+      -1.1975084606793487
+     ]
+    ],
+    "B": [
+     [
+      7.314801905867574,
+      3.8212867810281326,
+      -1.729702378852159
+     ],
+     [
+      7.2844976169567595,
+      3.937397289052212,
+      -1.729702378852159
+     ],
+     [
+      7.289113633448755,
+      3.9386020473447307,
+      -1.7491250704576569
+     ],
+     [
+      7.31941792235957,
+      3.8224915393206507,
+      -1.7491250704576569
+     ]
+    ],
+    "axial_Z_projection": 0.11731526631659817,
+    "center": [
+     4.301957769658165,
+     2.139413724654908,
+     -1.140055585813568
+    ],
+    "id": "snail:coil/26",
+    "section_normal_A": [
+     -0.9396577456288522,
+     0.23853223470723026,
+     -0.24524619076609103
+    ],
+    "section_normal_B": [
+     -0.9396577456288522,
+     -0.24524619076609103,
+     -0.23853223470723026
+    ],
+    "strip_addresses": [
+     "snail:coil/26",
+     "snail:coil/27"
+    ],
+    "strip_inside_A": [
+     [
+      4.222934663208098,
+      2.1557921115257686,
+      -1.2230526785135987
+     ],
+     [
+      4.191942161275081,
+      2.1557921115257686,
+      -1.107123972733141
+     ],
+     [
+      4.2844976169567595,
+      2.129702378852159,
+      -1.0826027109477872
+     ],
+     [
+      4.314801905867574,
+      2.129702378852159,
+      -1.198713218971867
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.25614935102054287,
+     0.9643226041423786,
+     0.06685375914498917
+    ],
+    "strip_normal_A": [
+     -0.25614935102054287,
+     -0.9643226041423786,
+     -0.06685375914498917
+    ],
+    "strip_outside_A": [
+     [
+      4.314801905867574,
+      2.129702378852159,
+      -1.198713218971867
+     ],
+     [
+      4.2844976169567595,
+      2.129702378852159,
+      -1.0826027109477872
+     ],
+     [
+      4.191942161275081,
+      2.1557921115257686,
+      -1.107123972733141
+     ],
+     [
+      4.222934663208098,
+      2.1557921115257686,
+      -1.2230526785135987
+     ]
+    ],
+    "thickness": 0.020000000000001083,
+    "width": 0.1200000000000001
+   },
+   {
+    "A": [
+     [
+      4.222934663208098,
+      2.1557921115257686,
+      -1.2230526785135987
+     ],
+     [
+      4.191942161275081,
+      2.1557921115257686,
+      -1.107123972733141
+     ],
+     [
+      4.1975253863991755,
+      2.1749389041298888,
+      -1.1056313474658612
+     ],
+     [
+      4.228517888332192,
+      2.1749389041298888,
+      -1.2215600532463189
+     ]
+    ],
+    "B": [
+     [
+      7.222934663208098,
+      3.796947321486401,
+      -1.7557921115257686
+     ],
+     [
+      7.191942161275081,
+      3.912876027266859,
+      -1.7557921115257686
+     ],
+     [
+      7.1975253863991755,
+      3.9143686525341383,
+      -1.7749389041298889
+     ],
+     [
+      7.228517888332192,
+      3.798439946753681,
+      -1.7749389041298889
+     ]
+    ],
+    "axial_Z_projection": 0.11742133104773744,
+    "center": [
+     4.210230024803637,
+     2.1653655078278287,
+     -1.16434201298973
+    ],
+    "id": "snail:coil/27",
+    "section_normal_A": [
+     -0.9248595360176708,
+     0.28896510591607993,
+     -0.2472529194976019
+    ],
+    "section_normal_B": [
+     -0.9248595360176708,
+     -0.2472529194976019,
+     -0.28896510591607993
+    ],
+    "strip_addresses": [
+     "snail:coil/27",
+     "snail:coil/28"
+    ],
+    "strip_inside_A": [
+     [
+      4.1360138622259655,
+      2.1857437303432485,
+      -1.2465394197251147
+     ],
+     [
+      4.10457665918647,
+      2.1857437303432485,
+      -1.1307305156414758
+     ],
+     [
+      4.191942161275081,
+      2.1557921115257686,
+      -1.107123972733141
+     ],
+     [
+      4.222934663208098,
+      2.1557921115257686,
+      -1.2230526785135987
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.3049403195589446,
+     0.9488758566550064,
+     0.08152306523013368
+    ],
+    "strip_normal_A": [
+     -0.3049403195589446,
+     -0.9488758566550064,
+     -0.08152306523013368
+    ],
+    "strip_outside_A": [
+     [
+      4.222934663208098,
+      2.1557921115257686,
+      -1.2230526785135987
+     ],
+     [
+      4.191942161275081,
+      2.1557921115257686,
+      -1.107123972733141
+     ],
+     [
+      4.10457665918647,
+      2.1857437303432485,
+      -1.1307305156414758
+     ],
+     [
+      4.1360138622259655,
+      2.1857437303432485,
+      -1.2465394197251147
+     ]
+    ],
+    "thickness": 0.020000000000000774,
+    "width": 0.11999999999999976
+   },
+   {
+    "A": [
+     [
+      4.1360138622259655,
+      2.1857437303432485,
+      -1.2465394197251147
+     ],
+     [
+      4.10457665918647,
+      2.1857437303432485,
+      -1.1307305156414758
+     ],
+     [
+      4.11115308407663,
+      2.2045470179335753,
+      -1.12894529535827
+     ],
+     [
+      4.142590287116126,
+      2.2045470179335753,
+      -1.244754199441909
+     ]
+    ],
+    "B": [
+     [
+      7.1360138622259655,
+      3.773460580274885,
+      -1.7857437303432486
+     ],
+     [
+      7.10457665918647,
+      3.8892694843585236,
+      -1.7857437303432486
+     ],
+     [
+      7.11115308407663,
+      3.8910547046417294,
+      -1.8045470179335754
+     ],
+     [
+      7.142590287116126,
+      3.775245800558091,
+      -1.8045470179335754
+     ]
+    ],
+    "axial_Z_projection": 0.1175941243668448,
+    "center": [
+     4.123583473151298,
+     2.195145374138412,
+     -1.1877423575416923
+    ],
+    "id": "snail:coil/28",
+    "section_normal_A": [
+     -0.9073283870854922,
+     0.34072120492963254,
+     -0.24630115407796702
+    ],
+    "section_normal_B": [
+     -0.9073283870854922,
+     -0.24630115407796702,
+     -0.34072120492963254
+    ],
+    "strip_addresses": [
+     "snail:coil/28",
+     "snail:coil/29"
+    ],
+    "strip_inside_A": [
+     [
+      4.054153759852877,
+      2.2192889214860694,
+      -1.268886942003628
+     ],
+     [
+      4.022559959272821,
+      2.2192889214860694,
+      -1.153120661226764
+     ],
+     [
+      4.10457665918647,
+      2.1857437303432485,
+      -1.1307305156414758
+     ],
+     [
+      4.1360138622259655,
+      2.1857437303432485,
+      -1.2465394197251147
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.35479640502350435,
+     0.9299696109462461,
+     0.09631216796898145
+    ],
+    "strip_normal_A": [
+     -0.35479640502350435,
+     -0.9299696109462461,
+     -0.09631216796898145
+    ],
+    "strip_outside_A": [
+     [
+      4.1360138622259655,
+      2.1857437303432485,
+      -1.2465394197251147
+     ],
+     [
+      4.10457665918647,
+      2.1857437303432485,
+      -1.1307305156414758
+     ],
+     [
+      4.022559959272821,
+      2.2192889214860694,
+      -1.153120661226764
+     ],
+     [
+      4.054153759852877,
+      2.2192889214860694,
+      -1.268886942003628
+     ]
+    ],
+    "thickness": 0.020000000000000673,
+    "width": 0.1199999999999999
+   },
+   {
+    "A": [
+     [
+      4.054153759852877,
+      2.2192889214860694,
+      -1.268886942003628
+     ],
+     [
+      4.022559959272821,
+      2.2192889214860694,
+      -1.153120661226764
+     ],
+     [
+      4.03015683321623,
+      2.237673400825855,
+      -1.1510473967253112
+     ],
+     [
+      4.061750633796286,
+      2.237673400825855,
+      -1.2668136775021752
+     ]
+    ],
+    "B": [
+     [
+      7.054153759852877,
+      3.7511130579963714,
+      -1.8192889214860695
+     ],
+     [
+      7.022559959272821,
+      3.8668793387732356,
+      -1.8192889214860695
+     ],
+     [
+      7.03015683321623,
+      3.868952603274688,
+      -1.8376734008258553
+     ],
+     [
+      7.061750633796286,
+      3.7531863224978244,
+      -1.8376734008258553
+     ]
+    ],
+    "axial_Z_projection": 0.11783954527831675,
+    "center": [
+     4.0421552965345535,
+     2.2284811611559623,
+     -1.2099671693644696
+    ],
+    "id": "snail:coil/29",
+    "section_normal_A": [
+     -0.8867928321608238,
+     0.3937350613198759,
+     -0.2420148225122139
+    ],
+    "section_normal_B": [
+     -0.8867928321608238,
+     -0.2420148225122139,
+     -0.3937350613198759
+    ],
+    "strip_addresses": [
+     "snail:coil/29",
+     "snail:coil/30"
+    ],
+    "strip_inside_A": [
+     [
+      3.977438157628437,
+      2.2561445995888585,
+      -1.289813380543914
+     ],
+     [
+      3.946036810073086,
+      2.2561445995888585,
+      -1.1739947491769875
+     ],
+     [
+      4.022559959272821,
+      2.2192889214860694,
+      -1.153120661226764
+     ],
+     [
+      4.054153759852877,
+      2.2192889214860694,
+      -1.268886942003628
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.40567765057123706,
+     0.9072861445932383,
+     0.11071357485032546
+    ],
+    "strip_normal_A": [
+     -0.40567765057123706,
+     -0.9072861445932383,
+     -0.11071357485032546
+    ],
+    "strip_outside_A": [
+     [
+      4.054153759852877,
+      2.2192889214860694,
+      -1.268886942003628
+     ],
+     [
+      4.022559959272821,
+      2.2192889214860694,
+      -1.153120661226764
+     ],
+     [
+      3.946036810073086,
+      2.2561445995888585,
+      -1.1739947491769875
+     ],
+     [
+      3.977438157628437,
+      2.2561445995888585,
+      -1.289813380543914
+     ]
+    ],
+    "thickness": 0.02000000000000094,
+    "width": 0.12000000000000015
+   },
+   {
+    "A": [
+     [
+      3.977438157628437,
+      2.2561445995888585,
+      -1.289813380543914
+     ],
+     [
+      3.946036810073086,
+      2.2561445995888585,
+      -1.1739947491769875
+     ],
+     [
+      3.9546825041790954,
+      2.2740263593139423,
+      -1.1716506837854708
+     ],
+     [
+      3.986083851734447,
+      2.2740263593139423,
+      -1.2874693151523973
+     ]
+    ],
+    "B": [
+     [
+      6.977438157628438,
+      3.7301866194560853,
+      -1.8561445995888586
+     ],
+     [
+      6.946036810073085,
+      3.846005250823012,
+      -1.8561445995888586
+     ],
+     [
+      6.954682504179095,
+      3.848349316214529,
+      -1.8740263593139423
+     ],
+     [
+      6.986083851734447,
+      3.7325306848476023,
+      -1.8740263593139423
+     ]
+    ],
+    "axial_Z_projection": 0.11816269675844326,
+    "center": [
+     3.9660603309037663,
+     2.2650854794514004,
+     -1.2307320321646924
+    ],
+    "id": "snail:coil/30",
+    "section_normal_A": [
+     -0.8629337240797397,
+     0.4478913627610744,
+     -0.2339630633452624
+    ],
+    "section_normal_B": [
+     -0.8629337240797397,
+     -0.2339630633452624,
+     -0.4478913627610744
+    ],
+    "strip_addresses": [
+     "snail:coil/30",
+     "snail:coil/31"
+    ],
+    "strip_inside_A": [
+     [
+      3.9059164649759444,
+      2.296014092398851,
+      -1.3090420569311305
+     ],
+     [
+      3.8751411020112227,
+      2.296014092398851,
+      -1.1930555187709213
+     ],
+     [
+      3.946036810073086,
+      2.2561445995888585,
+      -1.1739947491769875
+     ],
+     [
+      3.977438157628437,
+      2.2561445995888585,
+      -1.289813380543914
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.45749413051661425,
+     0.8805189666031391,
+     0.12403817958591312
+    ],
+    "strip_normal_A": [
+     -0.45749413051661425,
+     -0.8805189666031391,
+     -0.12403817958591312
+    ],
+    "strip_outside_A": [
+     [
+      3.977438157628437,
+      2.2561445995888585,
+      -1.289813380543914
+     ],
+     [
+      3.946036810073086,
+      2.2561445995888585,
+      -1.1739947491769875
+     ],
+     [
+      3.8751411020112227,
+      2.296014092398851,
+      -1.1930555187709213
+     ],
+     [
+      3.9059164649759444,
+      2.296014092398851,
+      -1.3090420569311305
+     ]
+    ],
+    "thickness": 0.02000000000000058,
+    "width": 0.11999999999999993
+   },
+   {
+    "A": [
+     [
+      3.9059164649759444,
+      2.296014092398851,
+      -1.3090420569311305
+     ],
+     [
+      3.8751411020112227,
+      2.296014092398851,
+      -1.1930555187709213
+     ],
+     [
+      3.8848646841862324,
+      2.313299794086995,
+      -1.1904755058185572
+     ],
+     [
+      3.915640047150954,
+      2.313299794086995,
+      -1.3064620439787664
+     ]
+    ],
+    "B": [
+     [
+      6.905916464975944,
+      3.710957943068869,
+      -1.8960140923988509
+     ],
+     [
+      6.875141102011223,
+      3.826944481229078,
+      -1.8960140923988509
+     ],
+     [
+      6.884864684186232,
+      3.8295244941814426,
+      -1.9132997940869951
+     ],
+     [
+      6.915640047150954,
+      3.7135379560212334,
+      -1.9132997940869951
+     ]
+    ],
+    "axial_Z_projection": 0.1185665511125733,
+    "center": [
+     3.8953905745810884,
+     2.304656943242923,
+     -1.2497587813748439
+    ],
+    "id": "snail:coil/31",
+    "section_normal_A": [
+     -0.8353786243657564,
+     0.503002279190967,
+     -0.22165572648020887
+    ],
+    "section_normal_B": [
+     -0.8353786243657564,
+     -0.22165572648020887,
+     -0.503002279190967
+    ],
+    "strip_addresses": [
+     "snail:coil/31",
+     "snail:coil/32"
+    ],
+    "strip_inside_A": [
+     [
+      3.8395979789671575,
+      2.3385882800193816,
+      -1.3263013036136884
+     ],
+     [
+      3.810001314628598,
+      2.3385882800193816,
+      -1.2100084084737415
+     ],
+     [
+      3.8751411020112227,
+      2.296014092398851,
+      -1.1930555187709213
+     ],
+     [
+      3.9059164649759444,
+      2.296014092398851,
+      -1.3090420569311305
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.5100737573120766,
+     0.8494160603583544,
+     0.13534074961678436
+    ],
+    "strip_normal_A": [
+     -0.5100737573120766,
+     -0.8494160603583544,
+     -0.13534074961678436
+    ],
+    "strip_outside_A": [
+     [
+      3.9059164649759444,
+      2.296014092398851,
+      -1.3090420569311305
+     ],
+     [
+      3.8751411020112227,
+      2.296014092398851,
+      -1.1930555187709213
+     ],
+     [
+      3.810001314628598,
+      2.3385882800193816,
+      -1.2100084084737415
+     ],
+     [
+      3.8395979789671575,
+      2.3385882800193816,
+      -1.3263013036136884
+     ]
+    ],
+    "thickness": 0.02000000000000114,
+    "width": 0.1200000000000001
+   },
+   {
+    "A": [
+     [
+      3.8395979789671575,
+      2.3385882800193816,
+      -1.3263013036136884
+     ],
+     [
+      3.810001314628598,
+      2.3385882800193816,
+      -1.2100084084737415
+     ],
+     [
+      3.820831609651888,
+      2.3551746419329955,
+      -1.2072520869795853
+     ],
+     [
+      3.8504282739904476,
+      2.3551746419329955,
+      -1.3235449821195322
+     ]
+    ],
+    "B": [
+     [
+      6.8395979789671575,
+      3.693698696386311,
+      -1.9385882800193817
+     ],
+     [
+      6.8100013146285985,
+      3.8099915915262583,
+      -1.9385882800193817
+     ],
+     [
+      6.820831609651888,
+      3.8127479130204143,
+      -1.9551746419329956
+     ],
+     [
+      6.850428273990447,
+      3.696455017880467,
+      -1.9551746419329956
+     ]
+    ],
+    "axial_Z_projection": 0.11904921663410306,
+    "center": [
+     3.830214794309523,
+     2.3468814609761885,
+     -1.2667766952966368
+    ],
+    "id": "snail:coil/32",
+    "section_normal_A": [
+     -0.8036983528220909,
+     0.5587767856457617,
+     -0.20454207756461343
+    ],
+    "section_normal_B": [
+     -0.8036983528220909,
+     -0.20454207756461343,
+     -0.5587767856457617
+    ],
+    "strip_addresses": [
+     "snail:coil/32",
+     "snail:coil/33"
+    ],
+    "strip_inside_A": [
+     [
+      3.778443170202451,
+      2.3835465966845164,
+      -1.3413228033399303
+     ],
+     [
+      3.750749591770764,
+      2.3835465966845164,
+      -1.2245620834310156
+     ],
+     [
+      3.810001314628598,
+      2.3385882800193816,
+      -1.2100084084737415
+     ],
+     [
+      3.8395979789671575,
+      2.3385882800193816,
+      -1.3263013036136884
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.563111502039831,
+     0.8138593072838194,
+     0.14331247055977736
+    ],
+    "strip_normal_A": [
+     -0.563111502039831,
+     -0.8138593072838194,
+     -0.14331247055977736
+    ],
+    "strip_outside_A": [
+     [
+      3.8395979789671575,
+      2.3385882800193816,
+      -1.3263013036136884
+     ],
+     [
+      3.810001314628598,
+      2.3385882800193816,
+      -1.2100084084737415
+     ],
+     [
+      3.750749591770764,
+      2.3835465966845164,
+      -1.2245620834310156
+     ],
+     [
+      3.778443170202451,
+      2.3835465966845164,
+      -1.3413228033399303
+     ]
+    ],
+    "thickness": 0.02000000000000085,
+    "width": 0.12000000000000018
+   },
+   {
+    "A": [
+     [
+      3.778443170202451,
+      2.3835465966845164,
+      -1.3413228033399303
+     ],
+     [
+      3.750749591770764,
+      2.3835465966845164,
+      -1.2245620834310156
+     ],
+     [
+      3.7627132913638843,
+      2.399320563940624,
+      -1.221724505405857
+     ],
+     [
+      3.7904068697955715,
+      2.399320563940624,
+      -1.3384852253147717
+     ]
+    ],
+    "B": [
+     [
+      6.778443170202451,
+      3.678677196660069,
+      -1.9835465966845165
+     ],
+     [
+      6.750749591770764,
+      3.795437916568984,
+      -1.9835465966845165
+     ],
+     [
+      6.762713291363884,
+      3.798275494594143,
+      -1.999320563940624
+     ],
+     [
+      6.7904068697955715,
+      3.681514774685228,
+      -1.999320563940624
+     ]
+    ],
+    "axial_Z_projection": 0.11959829793407328,
+    "center": [
+     3.7705782307831677,
+     2.39143358031257,
+     -1.2815236543728936
+    ],
+    "id": "snail:coil/33",
+    "section_normal_A": [
+     -0.7674082386010993,
+     0.6147803611926799,
+     -0.18201566641076886
+    ],
+    "section_normal_B": [
+     -0.7674082386010993,
+     -0.18201566641076886,
+     -0.6147803611926799
+    ],
+    "strip_addresses": [
+     "snail:coil/33",
+     "snail:coil/34"
+    ],
+    "strip_inside_A": [
+     [
+      3.7223499325745455,
+      2.4305577405829153,
+      -1.3538367629155956
+     ],
+     [
+      3.69753695162698,
+      2.4305577405829153,
+      -1.236430136286194
+     ],
+     [
+      3.750749591770764,
+      2.3835465966845164,
+      -1.2245620834310156
+     ],
+     [
+      3.778443170202451,
+      2.3835465966845164,
+      -1.3413228033399303
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.6160866103421091,
+     0.7740056952729796,
+     0.14612485155565438
+    ],
+    "strip_normal_A": [
+     -0.6160866103421091,
+     -0.7740056952729796,
+     -0.14612485155565438
+    ],
+    "strip_outside_A": [
+     [
+      3.778443170202451,
+      2.3835465966845164,
+      -1.3413228033399303
+     ],
+     [
+      3.750749591770764,
+      2.3835465966845164,
+      -1.2245620834310156
+     ],
+     [
+      3.69753695162698,
+      2.4305577405829153,
+      -1.236430136286194
+     ],
+     [
+      3.7223499325745455,
+      2.4305577405829153,
+      -1.3538367629155956
+     ]
+    ],
+    "thickness": 0.020000000000001125,
+    "width": 0.12000000000000015
+   },
+   {
+    "A": [
+     [
+      3.7223499325745455,
+      2.4305577405829153,
+      -1.3538367629155956
+     ],
+     [
+      3.69753695162698,
+      2.4305577405829153,
+      -1.236430136286194
+     ],
+     [
+      3.7106548772647048,
+      2.4453980229491634,
+      -1.233657764331859
+     ],
+     [
+      3.7354678582122705,
+      2.4453980229491634,
+      -1.3510643909612605
+     ]
+    ],
+    "B": [
+     [
+      6.722349932574545,
+      3.6661632370844037,
+      -2.0305577405829154
+     ],
+     [
+      6.697536951626979,
+      3.7835698637138053,
+      -2.0305577405829154
+     ],
+     [
+      6.710654877264705,
+      3.7863422356681404,
+      -2.0453980229491635
+     ],
+     [
+      6.735467858212271,
+      3.668935609038739,
+      -2.0453980229491635
+     ]
+    ],
+    "axial_Z_projection": 0.12017899858373671,
+    "center": [
+     3.716502404919625,
+     2.4379778817660394,
+     -1.2937472636237273
+    ],
+    "id": "snail:coil/34",
+    "section_normal_A": [
+     -0.7259781211870384,
+     0.6703842541595996,
+     -0.1534298515042463
+    ],
+    "section_normal_B": [
+     -0.7259781211870384,
+     -0.1534298515042463,
+     -0.6703842541595996
+    ],
+    "strip_addresses": [
+     "snail:coil/34",
+     "snail:coil/35"
+    ],
+    "strip_inside_A": [
+     [
+      3.671131493431031,
+      2.479279829593062,
+      -1.3635600515544832
+     ],
+     [
+      3.6505590289872436,
+      2.479279829593062,
+      -1.2453366456370882
+     ],
+     [
+      3.69753695162698,
+      2.4305577405829153,
+      -1.236430136286194
+     ],
+     [
+      3.7223499325745455,
+      2.4305577405829153,
+      -1.3538367629155956
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.6681205607067927,
+     0.7305319172294166,
+     0.1412021043396794
+    ],
+    "strip_normal_A": [
+     -0.6681205607067927,
+     -0.7305319172294166,
+     -0.1412021043396794
+    ],
+    "strip_outside_A": [
+     [
+      3.7223499325745455,
+      2.4305577405829153,
+      -1.3538367629155956
+     ],
+     [
+      3.69753695162698,
+      2.4305577405829153,
+      -1.236430136286194
+     ],
+     [
+      3.6505590289872436,
+      2.479279829593062,
+      -1.2453366456370882
+     ],
+     [
+      3.671131493431031,
+      2.479279829593062,
+      -1.3635600515544832
+     ]
+    ],
+    "thickness": 0.020000000000001017,
+    "width": 0.11999999999999987
+   },
+   {
+    "A": [
+     [
+      3.671131493431031,
+      2.479279829593062,
+      -1.3635600515544832
+     ],
+     [
+      3.6505590289872436,
+      2.479279829593062,
+      -1.2453366456370882
+     ],
+     [
+      3.6648385579772205,
+      2.4930610004487272,
+      -1.2428518153267045
+     ],
+     [
+      3.685411022421008,
+      2.4930610004487272,
+      -1.3610752212440995
+     ]
+    ],
+    "B": [
+     [
+      6.671131493431031,
+      3.6564399484455166,
+      -2.079279829593062
+     ],
+     [
+      6.650559028987244,
+      3.7746633543629113,
+      -2.079279829593062
+     ],
+     [
+      6.6648385579772205,
+      3.777148184673295,
+      -2.0930610004487273
+     ],
+     [
+      6.6854110224210075,
+      3.6589247787559,
+      -2.0930610004487273
+     ]
+    ],
+    "axial_Z_projection": 0.12070823622777871,
+    "center": [
+     3.6679850257041258,
+     2.4861704150208945,
+     -1.3032059334405939
+    ],
+    "id": "snail:coil/35",
+    "section_normal_A": [
+     -0.6788570650359236,
+     0.7247056813751679,
+     -0.11813026975913311
+    ],
+    "section_normal_B": [
+     -0.6788570650359236,
+     -0.11813026975913311,
+     -0.7247056813751679
+    ],
+    "strip_addresses": [
+     "snail:coil/35",
+     "snail:coil/36"
+    ],
+    "strip_inside_A": [
+     [
+      3.6244814404430374,
+      2.5293595512902534,
+      -1.3701681229879759
+     ],
+     [
+      3.6100996076220793,
+      2.5293595512902534,
+      -1.2510330614623693
+     ],
+     [
+      3.6505590289872436,
+      2.479279829593062,
+      -1.2453366456370882
+     ],
+     [
+      3.671131493431031,
+      2.479279829593062,
+      -1.3635600515544832
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.7177163998154091,
+     0.6850438515400029,
+     0.12489231723067072
+    ],
+    "strip_normal_A": [
+     -0.7177163998154091,
+     -0.6850438515400029,
+     -0.12489231723067072
+    ],
+    "strip_outside_A": [
+     [
+      3.671131493431031,
+      2.479279829593062,
+      -1.3635600515544832
+     ],
+     [
+      3.6505590289872436,
+      2.479279829593062,
+      -1.2453366456370882
+     ],
+     [
+      3.6100996076220793,
+      2.5293595512902534,
+      -1.2510330614623693
+     ],
+     [
+      3.6244814404430374,
+      2.5293595512902534,
+      -1.3701681229879759
+     ]
+    ],
+    "thickness": 0.020000000000000843,
+    "width": 0.12000000000000019
+   },
+   {
+    "A": [
+     [
+      3.6244814404430374,
+      2.5293595512902534,
+      -1.3701681229879759
+     ],
+     [
+      3.6100996076220793,
+      2.5293595512902534,
+      -1.2510330614623693
+     ],
+     [
+      3.6255185595569626,
+      2.541960792269388,
+      -1.2491717052322033
+     ],
+     [
+      3.6399003923779207,
+      2.541960792269388,
+      -1.36830676675781
+     ]
+    ],
+    "B": [
+     [
+      6.624481440443038,
+      3.6498318770120237,
+      -2.1293595512902534
+     ],
+     [
+      6.610099607622079,
+      3.7689669385376305,
+      -2.1293595512902534
+     ],
+     [
+      6.625518559556962,
+      3.7708282947677962,
+      -2.141960792269388
+     ],
+     [
+      6.639900392377921,
+      3.65169323324219,
+      -2.141960792269388
+     ]
+    ],
+    "axial_Z_projection": 0.12099641775577252,
+    "center": [
+     3.625,
+     2.5356601717798206,
+     -1.3096699141100896
+    ],
+    "id": "snail:coil/36",
+    "section_normal_A": [
+     -0.6255206747283761,
+     0.7765447923104594,
+     -0.07551205879104679
+    ],
+    "section_normal_B": [
+     -0.6255206747283761,
+     -0.07551205879104679,
+     -0.7765447923104594
+    ],
+    "strip_addresses": [
+     "snail:coil/36",
+     "snail:coil/37"
+    ],
+    "strip_inside_A": [
+     [
+      3.581923628479582,
+      2.580429520361714,
+      -1.3732288610888383
+     ],
+     [
+      3.5766010481108257,
+      2.580429520361714,
+      -1.2533469602938554
+     ],
+     [
+      3.6100996076220793,
+      2.5293595512902534,
+      -1.2510330614623693
+     ],
+     [
+      3.6244814404430374,
+      2.5293595512902534,
+      -1.3701681229879759
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.7622465513754284,
+     0.6407128741105792,
+     0.09201743239858119
+    ],
+    "strip_normal_A": [
+     -0.7622465513754284,
+     -0.6407128741105792,
+     -0.09201743239858119
+    ],
+    "strip_outside_A": [
+     [
+      3.6244814404430374,
+      2.5293595512902534,
+      -1.3701681229879759
+     ],
+     [
+      3.6100996076220793,
+      2.5293595512902534,
+      -1.2510330614623693
+     ],
+     [
+      3.5766010481108257,
+      2.580429520361714,
+      -1.2533469602938554
+     ],
+     [
+      3.581923628479582,
+      2.580429520361714,
+      -1.3732288610888383
+     ]
+    ],
+    "thickness": 0.02000000000000094,
+    "width": 0.12000000000000025
+   },
+   {
+    "A": [
+     [
+      3.581923628479582,
+      2.580429520361714,
+      -1.3732288610888383
+     ],
+     [
+      3.5766010481108257,
+      2.580429520361714,
+      -1.2533469602938554
+     ],
+     [
+      3.5930714600874314,
+      2.591751657308896,
+      -1.252615698186142
+     ],
+     [
+      3.5983940404561876,
+      2.591751657308896,
+      -1.372497598981125
+     ]
+    ],
+    "B": [
+     [
+      6.581923628479582,
+      3.646771138911161,
+      -2.180429520361714
+     ],
+     [
+      6.576601048110826,
+      3.766653039706144,
+      -2.180429520361714
+     ],
+     [
+      6.593071460087431,
+      3.7673843018138573,
+      -2.191751657308896
+     ],
+     [
+      6.598394040456188,
+      3.6475024010188744,
+      -2.191751657308896
+     ]
+    ],
+    "axial_Z_projection": 0.1206131629026963,
+    "center": [
+     3.5874975442835066,
+     2.586090588835305,
+     -1.3129222796374902
+    ],
+    "id": "snail:coil/37",
+    "section_normal_A": [
+     -0.5655497076205191,
+     0.8243318733211511,
+     -0.025109576603099128
+    ],
+    "section_normal_B": [
+     -0.5655497076205191,
+     -0.025109576603099128,
+     -0.8243318733211511
+    ],
+    "strip_addresses": [
+     "snail:coil/37",
+     "snail:coil/38"
+    ],
+    "strip_inside_A": [
+     [
+      3.5427680496838767,
+      2.63210252397676,
+      -1.3720501357428339
+     ],
+     [
+      3.550756995050236,
+      2.63210252397676,
+      -1.2523163612598862
+     ],
+     [
+      3.5766010481108257,
+      2.580429520361714,
+      -1.2533469602938554
+     ],
+     [
+      3.581923628479582,
+      2.580429520361714,
+      -1.3732288610888383
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.7969119262590135,
+     0.6030584679107666,
+     0.035381719393887325
+    ],
+    "strip_normal_A": [
+     -0.7969119262590135,
+     -0.6030584679107666,
+     -0.035381719393887325
+    ],
+    "strip_outside_A": [
+     [
+      3.581923628479582,
+      2.580429520361714,
+      -1.3732288610888383
+     ],
+     [
+      3.5766010481108257,
+      2.580429520361714,
+      -1.2533469602938554
+     ],
+     [
+      3.550756995050236,
+      2.63210252397676,
+      -1.2523163612598862
+     ],
+     [
+      3.5427680496838767,
+      2.63210252397676,
+      -1.3720501357428339
+     ]
+    ],
+    "thickness": 0.02000000000000112,
+    "width": 0.12000000000000001
+   },
+   {
+    "A": [
+     [
+      3.5427680496838767,
+      2.63210252397676,
+      -1.3720501357428339
+     ],
+     [
+      3.550756995050236,
+      2.63210252397676,
+      -1.2523163612598862
+     ],
+     [
+      3.5680407459651495,
+      2.6420996258793052,
+      -1.2534695775715015
+     ],
+     [
+      3.5600518005987905,
+      2.6420996258793052,
+      -1.373203352054449
+     ]
+    ],
+    "B": [
+     [
+      6.542768049683877,
+      3.647949864257166,
+      -2.23210252397676
+     ],
+     [
+      6.550756995050236,
+      3.767683638740113,
+      -2.23210252397676
+     ],
+     [
+      6.568040745965149,
+      3.766530422428498,
+      -2.2420996258793053
+     ],
+     [
+      6.5600518005987905,
+      3.6467966479455507,
+      -2.2420996258793053
+     ]
+    ],
+    "axial_Z_projection": 0.12088699079456289,
+    "center": [
+     3.555404397824513,
+     2.6371010749280326,
+     -1.3127598566571677
+    ],
+    "id": "snail:coil/38",
+    "section_normal_A": [
+     -0.49874614361766034,
+     0.8661090484894619,
+     0.03327762538389732
+    ],
+    "section_normal_B": [
+     -0.49874614361766034,
+     0.03327762538389732,
+     -0.8661090484894619
+    ],
+    "strip_addresses": [
+     "snail:coil/38",
+     "snail:coil/39"
+    ],
+    "strip_inside_A": [
+     [
+      3.5062051057341823,
+      2.683961032337359,
+      -1.365370612711622
+     ],
+     [
+      3.5335239665856357,
+      2.683961032337359,
+      -1.2485216510483752
+     ],
+     [
+      3.550756995050236,
+      2.63210252397676,
+      -1.2523163612598862
+     ],
+     [
+      3.5427680496838767,
+      2.63210252397676,
+      -1.3720501357428339
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.8127818339569998,
+     0.5800385336291158,
+     -0.0542308942843556
+    ],
+    "strip_normal_A": [
+     -0.8127818339569998,
+     -0.5800385336291158,
+     0.0542308942843556
+    ],
+    "strip_outside_A": [
+     [
+      3.5427680496838767,
+      2.63210252397676,
+      -1.3720501357428339
+     ],
+     [
+      3.550756995050236,
+      2.63210252397676,
+      -1.2523163612598862
+     ],
+     [
+      3.5335239665856357,
+      2.683961032337359,
+      -1.2485216510483752
+     ],
+     [
+      3.5062051057341823,
+      2.683961032337359,
+      -1.365370612711622
+     ]
+    ],
+    "thickness": 0.020000000000000812,
+    "width": 0.12000000000000015
+   },
+   {
+    "A": [
+     [
+      3.5062051057341823,
+      2.683961032337359,
+      -1.365370612711622
+     ],
+     [
+      3.5335239665856357,
+      2.683961032337359,
+      -1.2485216510483752
+     ],
+     [
+      3.551043167066213,
+      2.69269607737067,
+      -1.252617576192639
+     ],
+     [
+      3.5237243062147594,
+      2.69269607737067,
+      -1.369466537855886
+     ]
+    ],
+    "B": [
+     [
+      6.506205105734182,
+      3.6546293872883773,
+      -2.283961032337359
+     ],
+     [
+      6.533523966585635,
+      3.771478348951624,
+      -2.283961032337359
+     ],
+     [
+      6.551043167066213,
+      3.7673824238073603,
+      -2.29269607737067
+     ],
+     [
+      6.52372430621476,
+      3.6505334621441135,
+      -2.29269607737067
+     ]
+    ],
+    "axial_Z_projection": 0.1209448868075107,
+    "center": [
+     3.5286241364001976,
+     2.6883285548540146,
+     -1.3089940944521306
+    ],
+    "id": "snail:coil/39",
+    "section_normal_A": [
+     -0.42528372592669156,
+     0.8995818309998731,
+     0.099429783248414
+    ],
+    "section_normal_B": [
+     -0.42528372592669156,
+     0.099429783248414,
+     -0.8995818309998731
+    ],
+    "strip_addresses": [
+     "snail:coil/39",
+     "snail:coil/40"
+    ],
+    "strip_inside_A": [
+     [
+      3.4719999227946237,
+      2.735543787276798,
+      -1.351024265447898
+     ],
+     [
+      3.5255696479490215,
+      2.735543787276798,
+      -1.243645102912133
+     ],
+     [
+      3.5335239665856357,
+      2.683961032337359,
+      -1.2485216510483752
+     ],
+     [
+      3.5062051057341823,
+      2.683961032337359,
+      -1.365370612711622
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.7943405474838966,
+     0.5783886530789432,
+     -0.18571392142892662
+    ],
+    "strip_normal_A": [
+     -0.7943405474838966,
+     -0.5783886530789432,
+     0.18571392142892662
+    ],
+    "strip_outside_A": [
+     [
+      3.5062051057341823,
+      2.683961032337359,
+      -1.365370612711622
+     ],
+     [
+      3.5335239665856357,
+      2.683961032337359,
+      -1.2485216510483752
+     ],
+     [
+      3.5255696479490215,
+      2.735543787276798,
+      -1.243645102912133
+     ],
+     [
+      3.4719999227946237,
+      2.735543787276798,
+      -1.351024265447898
+     ]
+    ],
+    "thickness": 0.020000000000000916,
+    "width": 0.12000000000000005
+   },
+   {
+    "A": [
+     [
+      3.4719999227946237,
+      2.735543787276798,
+      -1.351024265447898
+     ],
+     [
+      3.5255696479490215,
+      2.735543787276798,
+      -1.243645102912133
+     ],
+     [
+      3.5420752476021113,
+      2.7432742611399186,
+      -1.2518794792663912
+     ],
+     [
+      3.4885055224477135,
+      2.7432742611399186,
+      -1.3592586418021564
+     ]
+    ],
+    "B": [
+     [
+      6.471999922794623,
+      3.6689757345521015,
+      -2.335543787276798
+     ],
+     [
+      6.5255696479490215,
+      3.7763548970878666,
+      -2.335543787276798
+     ],
+     [
+      6.542075247602112,
+      3.7681205207336084,
+      -2.3432742611399187
+     ],
+     [
+      6.4885055224477135,
+      3.660741358197843,
+      -2.3432742611399187
+     ]
+    ],
+    "axial_Z_projection": 0.11561353889002346,
+    "center": [
+     3.5070375851983675,
+     2.739409024208358,
+     -1.3014518723571447
+    ],
+    "id": "snail:coil/40",
+    "section_normal_A": [
+     -0.3458715872610373,
+     0.9222794775061577,
+     0.1725497334002564
+    ],
+    "section_normal_B": [
+     -0.3458715872610373,
+     0.1725497334002564,
+     -0.9222794775061577
+    ],
+    "strip_addresses": [
+     "snail:coil/40",
+     "snail:coil/41"
+    ],
+    "strip_inside_A": [
+     [
+      3.442247792772305,
+      2.786350581461093,
+      -1.3268305081952925
+     ],
+     [
+      3.525307907254983,
+      2.786350581461093,
+      -1.2402220941575994
+     ],
+     [
+      3.5255696479490215,
+      2.735543787276798,
+      -1.243645102912133
+     ],
+     [
+      3.4719999227946237,
+      2.735543787276798,
+      -1.351024265447898
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.7204742506903201,
+     0.5930639249244545,
+     -0.3594329353932705
+    ],
+    "strip_normal_A": [
+     -0.7204742506903201,
+     -0.5930639249244545,
+     0.3594329353932705
+    ],
+    "strip_outside_A": [
+     [
+      3.4719999227946237,
+      2.735543787276798,
+      -1.351024265447898
+     ],
+     [
+      3.5255696479490215,
+      2.735543787276798,
+      -1.243645102912133
+     ],
+     [
+      3.525307907254983,
+      2.786350581461093,
+      -1.2402220941575994
+     ],
+     [
+      3.442247792772305,
+      2.786350581461093,
+      -1.3268305081952925
+     ]
+    ],
+    "thickness": 0.020000000000001013,
+    "width": 0.12000000000000001
+   },
+   {
+    "A": [
+     [
+      3.442247792772305,
+      2.786350581461093,
+      -1.3268305081952925
+     ],
+     [
+      3.525307907254983,
+      2.786350581461093,
+      -1.2402220941575994
+     ],
+     [
+      3.538758865512308,
+      2.7936076347549186,
+      -1.2531219739806951
+     ],
+     [
+      3.4556987510296304,
+      2.7936076347549186,
+      -1.3397303880183882
+     ]
+    ],
+    "B": [
+     [
+      6.442247792772305,
+      3.6931694918047073,
+      -2.3863505814610932
+     ],
+     [
+      6.525307907254983,
+      3.7797779058424004,
+      -2.3863505814610932
+     ],
+     [
+      6.538758865512309,
+      3.766878026019304,
+      -2.3936076347549187
+     ],
+     [
+      6.45569875102963,
+      3.680269611981611,
+      -2.3936076347549187
+     ]
+    ],
+    "axial_Z_projection": 0.09950829386078874,
+    "center": [
+     3.4905033291423067,
+     2.789979108108006,
+     -1.2899762410879938
+    ],
+    "id": "snail:coil/41",
+    "section_normal_A": [
+     -0.2618841151521583,
+     0.9318465236971526,
+     0.2511548655799905
+    ],
+    "section_normal_B": [
+     -0.2618841151521583,
+     0.2511548655799905,
+     -0.9318465236971526
+    ],
+    "strip_addresses": [
+     "snail:coil/41",
+     "snail:coil/42"
+    ],
+    "strip_inside_A": [
+     [
+      3.4214521825359268,
+      2.83591321795132,
+      -1.2941847479562938
+     ],
+     [
+      3.5276315485129097,
+      2.83591321795132,
+      -1.238274621496717
+     ],
+     [
+      3.525307907254983,
+      2.786350581461093,
+      -1.2402220941575994
+     ],
+     [
+      3.442247792772305,
+      2.786350581461093,
+      -1.3268305081952925
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.57496757906113,
+     0.6044482386849753,
+     -0.5514114704820842
+    ],
+    "strip_normal_A": [
+     -0.57496757906113,
+     -0.6044482386849753,
+     0.5514114704820842
+    ],
+    "strip_outside_A": [
+     [
+      3.442247792772305,
+      2.786350581461093,
+      -1.3268305081952925
+     ],
+     [
+      3.525307907254983,
+      2.786350581461093,
+      -1.2402220941575994
+     ],
+     [
+      3.5276315485129097,
+      2.83591321795132,
+      -1.238274621496717
+     ],
+     [
+      3.4214521825359268,
+      2.83591321795132,
+      -1.2941847479562938
+     ]
+    ],
+    "thickness": 0.020000000000000996,
+    "width": 0.11999999999999995
+   },
+   {
+    "A": [
+     [
+      3.4214521825359268,
+      2.83591321795132,
+      -1.2941847479562938
+     ],
+     [
+      3.5276315485129097,
+      2.83591321795132,
+      -1.238274621496717
+     ],
+     [
+      3.536264454367758,
+      2.8434420164862244,
+      -1.2546694416885393
+     ],
+     [
+      3.430085088390775,
+      2.8434420164862244,
+      -1.310579568148116
+     ]
+    ],
+    "B": [
+     [
+      6.421452182535926,
+      3.725815252043706,
+      -2.43591321795132
+     ],
+     [
+      6.527631548512909,
+      3.7817253785032827,
+      -2.43591321795132
+     ],
+     [
+      6.536264454367759,
+      3.7653305583114602,
+      -2.4434420164862245
+     ],
+     [
+      6.430085088390776,
+      3.7094204318518837,
+      -2.4434420164862245
+     ]
+    ],
+    "axial_Z_projection": 0.07230494665139897,
+    "center": [
+     3.4788583184518425,
+     2.839677617218772,
+     -1.2744270948224166
+    ],
+    "id": "snail:coil/42",
+    "section_normal_A": [
+     -0.1753900325729913,
+     0.9264410297218353,
+     0.3330846062519107
+    ],
+    "section_normal_B": [
+     -0.1753900325729913,
+     0.3330846062519107,
+     -0.9264410297218353
+    ],
+    "strip_addresses": [
+     "snail:coil/42",
+     "snail:coil/43"
+    ],
+    "strip_inside_A": [
+     [
+      3.4113534287719434,
+      2.883896098318647,
+      -1.2583956750308345
+     ],
+     [
+      3.528692746702952,
+      2.883896098318647,
+      -1.233266320333873
+     ],
+     [
+      3.5276315485129097,
+      2.83591321795132,
+      -1.238274621496717
+     ],
+     [
+      3.4214521825359268,
+      2.83591321795132,
+      -1.2941847479562938
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.3712985286902158,
+     0.6040866149738184,
+     -0.7051359898643343
+    ],
+    "strip_normal_A": [
+     -0.3712985286902158,
+     -0.6040866149738184,
+     0.7051359898643343
+    ],
+    "strip_outside_A": [
+     [
+      3.4214521825359268,
+      2.83591321795132,
+      -1.2941847479562938
+     ],
+     [
+      3.5276315485129097,
+      2.83591321795132,
+      -1.238274621496717
+     ],
+     [
+      3.528692746702952,
+      2.883896098318647,
+      -1.233266320333873
+     ],
+     [
+      3.4113534287719434,
+      2.883896098318647,
+      -1.2583956750308345
+     ]
+    ],
+    "thickness": 0.02000000000000103,
+    "width": 0.11999999999999979
+   },
+   {
+    "A": [
+     [
+      3.4113534287719434,
+      2.883896098318647,
+      -1.2583956750308345
+     ],
+     [
+      3.528692746702952,
+      2.883896098318647,
+      -1.233266320333873
+     ],
+     [
+      3.532483704923126,
+      2.892398090528405,
+      -1.25096786727865
+     ],
+     [
+      3.4151443869921176,
+      2.892398090528405,
+      -1.2760972219756115
+     ]
+    ],
+    "B": [
+     [
+      6.411353428771943,
+      3.761604324969165,
+      -2.483896098318647
+     ],
+     [
+      6.528692746702951,
+      3.786733679666127,
+      -2.483896098318647
+     ],
+     [
+      6.532483704923126,
+      3.7690321327213496,
+      -2.492398090528405
+     ],
+     [
+      6.415144386992118,
+      3.7439027780243883,
+      -2.492398090528405
+     ]
+    ],
+    "axial_Z_projection": 0.04283090164173853,
+    "center": [
+     3.4719185668475347,
+     2.888147094423526,
+     -1.2546817711547422
+    ],
+    "id": "snail:coil/43",
+    "section_normal_A": [
+     -0.0890206574457499,
+     0.9051465744082873,
+     0.4156741528948718
+    ],
+    "section_normal_B": [
+     -0.0890206574457499,
+     0.4156741528948718,
+     -0.9051465744082873
+    ],
+    "strip_addresses": [
+     "snail:coil/43",
+     "snail:coil/44"
+    ],
+    "strip_inside_A": [
+     [
+      3.4093846692740764,
+      2.9300741462650683,
+      -1.2226390139951366
+     ],
+     [
+      3.5293768392107596,
+      2.9300741462650683,
+      -1.2212681916557493
+     ],
+     [
+      3.528692746702952,
+      2.883896098318647,
+      -1.233266320333873
+     ],
+     [
+      3.4113534287719434,
+      2.883896098318647,
+      -1.2583956750308345
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.16623711804768335,
+     0.608138767549063,
+     -0.7762296438471719
+    ],
+    "strip_normal_A": [
+     -0.16623711804768335,
+     -0.608138767549063,
+     0.7762296438471719
+    ],
+    "strip_outside_A": [
+     [
+      3.4113534287719434,
+      2.883896098318647,
+      -1.2583956750308345
+     ],
+     [
+      3.528692746702952,
+      2.883896098318647,
+      -1.233266320333873
+     ],
+     [
+      3.5293768392107596,
+      2.9300741462650683,
+      -1.2212681916557493
+     ],
+     [
+      3.4093846692740764,
+      2.9300741462650683,
+      -1.2226390139951366
+     ]
+    ],
+    "thickness": 0.020000000000000812,
+    "width": 0.11999999999999997
+   },
+   {
+    "A": [
+     [
+      3.4093846692740764,
+      2.9300741462650683,
+      -1.2226390139951366
+     ],
+     [
+      3.5293768392107596,
+      2.9300741462650683,
+      -1.2212681916557493
+     ],
+     [
+      3.52957520954227,
+      2.9399965447518173,
+      -1.238632138715153
+     ],
+     [
+      3.409583039605587,
+      2.9399965447518173,
+      -1.2400029610545404
+     ]
+    ],
+    "B": [
+     [
+      6.409384669274076,
+      3.797360986004863,
+      -2.5300741462650684
+     ],
+     [
+      6.52937683921076,
+      3.7987318083442503,
+      -2.5300741462650684
+     ],
+     [
+      6.52957520954227,
+      3.7813678612848465,
+      -2.5399965447518174
+     ],
+     [
+      6.409583039605587,
+      3.779997038945459,
+      -2.5399965447518174
+     ]
+    ],
+    "axial_Z_projection": 0.01873476939879115,
+    "center": [
+     3.4694799394081732,
+     2.935035345508443,
+     -1.2306355763551449
+    ],
+    "id": "snail:coil/44",
+    "section_normal_A": [
+     -0.005667435627473834,
+     0.8682540070022288,
+     0.49608755225059004
+    ],
+    "section_normal_B": [
+     -0.005667435627473834,
+     0.49608755225059004,
+     -0.8682540070022288
+    ],
+    "strip_addresses": [
+     "snail:coil/44",
+     "snail:coil/45"
+    ],
+    "strip_inside_A": [
+     [
+      3.4128083251558525,
+      2.9742346323856124,
+      -1.1866043642600612
+     ],
+     [
+      3.5318699249688454,
+      2.9742346323856124,
+      -1.2015821962116755
+     ],
+     [
+      3.5293768392107596,
+      2.9300741462650683,
+      -1.2212681916557493
+     ],
+     [
+      3.4093846692740764,
+      2.9300741462650683,
+      -1.2226390139951366
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     0.008854874000110669,
+     0.6317844479121966,
+     -0.7750935444078497
+    ],
+    "strip_normal_A": [
+     -0.008854874000110669,
+     -0.6317844479121966,
+     0.7750935444078497
+    ],
+    "strip_outside_A": [
+     [
+      3.4093846692740764,
+      2.9300741462650683,
+      -1.2226390139951366
+     ],
+     [
+      3.5293768392107596,
+      2.9300741462650683,
+      -1.2212681916557493
+     ],
+     [
+      3.5318699249688454,
+      2.9742346323856124,
+      -1.2015821962116755
+     ],
+     [
+      3.4128083251558525,
+      2.9742346323856124,
+      -1.1866043642600612
+     ]
+    ],
+    "thickness": 0.020000000000000972,
+    "width": 0.12000000000000016
+   },
+   {
+    "A": [
+     [
+      3.4128083251558525,
+      2.9742346323856124,
+      -1.1866043642600612
+     ],
+     [
+      3.5318699249688454,
+      2.9742346323856124,
+      -1.2015821962116755
+     ],
+     [
+      3.529829728259842,
+      2.985759262239773,
+      -1.2178001031084733
+     ],
+     [
+      3.410768128446849,
+      2.985759262239773,
+      -1.202822271156859
+     ]
+    ],
+    "B": [
+     [
+      6.4128083251558525,
+      3.8333956357399384,
+      -2.5742346323856125
+     ],
+     [
+      6.531869924968845,
+      3.818417803788324,
+      -2.5742346323856125
+     ],
+     [
+      6.529829728259842,
+      3.8021998968915263,
+      -2.585759262239773
+     ],
+     [
+      6.410768128446849,
+      3.8171777288431405,
+      -2.585759262239773
+     ]
+    ],
+    "axial_Z_projection": 0.03119573884841209,
+    "center": [
+     3.4713190267078473,
+     2.9799969473126926,
+     -1.2022022336842673
+    ],
+    "id": "snail:coil/45",
+    "section_normal_A": [
+     0.07192248719173464,
+     0.8172865267527161,
+     0.5717253615370206
+    ],
+    "section_normal_B": [
+     0.07192248719173464,
+     0.5717253615370206,
+     -0.8172865267527161
+    ],
+    "strip_addresses": [
+     "snail:coil/45",
+     "snail:coil/46"
+    ],
+    "strip_inside_A": [
+     [
+      3.420235181343184,
+      3.0161344905473495,
+      -1.1490005945074944
+     ],
+     [
+      3.537409469148217,
+      3.0161344905473495,
+      -1.1748885507300957
+     ],
+     [
+      3.5318699249688454,
+      2.9742346323856124,
+      -1.2015821962116755
+     ],
+     [
+      3.4128083251558525,
+      2.9742346323856124,
+      -1.1866043642600612
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.09219584383741662,
+     0.6740799510260911,
+     -0.7328820819229853
+    ],
+    "strip_normal_A": [
+     0.09219584383741662,
+     -0.6740799510260911,
+     0.7328820819229853
+    ],
+    "strip_outside_A": [
+     [
+      3.4128083251558525,
+      2.9742346323856124,
+      -1.1866043642600612
+     ],
+     [
+      3.5318699249688454,
+      2.9742346323856124,
+      -1.2015821962116755
+     ],
+     [
+      3.537409469148217,
+      3.0161344905473495,
+      -1.1748885507300957
+     ],
+     [
+      3.420235181343184,
+      3.0161344905473495,
+      -1.1490005945074944
+     ]
+    ],
+    "thickness": 0.02000000000000092,
+    "width": 0.1200000000000003
+   },
+   {
+    "A": [
+     [
+      3.420235181343184,
+      3.0161344905473495,
+      -1.1490005945074944
+     ],
+     [
+      3.537409469148217,
+      3.0161344905473495,
+      -1.1748885507300957
+     ],
+     [
+      3.534153021635632,
+      3.0292549632195627,
+      -1.1896279111794343
+     ],
+     [
+      3.416978733830599,
+      3.0292549632195627,
+      -1.163739954956833
+     ]
+    ],
+    "B": [
+     [
+      6.420235181343184,
+      3.870999405492505,
+      -2.6161344905473496
+     ],
+     [
+      6.537409469148217,
+      3.845111449269904,
+      -2.6161344905473496
+     ],
+     [
+      6.534153021635632,
+      3.8303720888205652,
+      -2.6292549632195628
+     ],
+     [
+      6.416978733830598,
+      3.8562600450431663,
+      -2.6292549632195628
+     ]
+    ],
+    "axial_Z_projection": 0.04062731667193997,
+    "center": [
+     3.477194101489408,
+     3.022694726883456,
+     -1.1693142528434644
+    ],
+    "id": "snail:coil/46",
+    "section_normal_A": [
+     0.14152592589919696,
+     0.7547403474999299,
+     0.640575850429955
+    ],
+    "section_normal_B": [
+     0.14152592589919696,
+     0.640575850429955,
+     -0.7547403474999299
+    ],
+    "strip_addresses": [
+     "snail:coil/46",
+     "snail:coil/47"
+    ],
+    "strip_inside_A": [
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.537409469148217,
+      3.0161344905473495,
+      -1.1748885507300957
+     ],
+     [
+      3.420235181343184,
+      3.0161344905473495,
+      -1.1490005945074944
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.14825083669478092,
+     0.7264720464519259,
+     -0.6710141989132927
+    ],
+    "strip_normal_A": [
+     0.14825083669478092,
+     -0.7264720464519259,
+     0.6710141989132927
+    ],
+    "strip_outside_A": [
+     [
+      3.420235181343184,
+      3.0161344905473495,
+      -1.1490005945074944
+     ],
+     [
+      3.537409469148217,
+      3.0161344905473495,
+      -1.1748885507300957
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ]
+    ],
+    "thickness": 0.02000000000000108,
+    "width": 0.12000000000000015
+   },
+   {
+    "A": [
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.5426205505395987,
+      3.0700994299923243,
+      -1.1550738686934539
+     ],
+     [
+      3.427293412136902,
+      3.0700994299923243,
+      -1.1219128803510459
+     ]
+    ],
+    "B": [
+     [
+      6.4310717570157845,
+      3.911227430736208,
+      -2.655502980612203
+     ],
+     [
+      6.5463988954184815,
+      3.8780664423938,
+      -2.655502980612203
+     ],
+     [
+      6.542620550539599,
+      3.8649261313065457,
+      -2.6700994299923244
+     ],
+     [
+      6.427293412136902,
+      3.8980871196489537,
+      -2.6700994299923244
+     ]
+    ],
+    "axial_Z_projection": 0.0463012994296621,
+    "center": [
+     3.486846153777692,
+     3.0628012053022635,
+     -1.1319232189786228
+    ],
+    "id": "snail:coil/47",
+    "section_normal_A": [
+     0.20168028655613496,
+     0.6836367191235032,
+     0.70140280743713
+    ],
+    "section_normal_B": [
+     0.20168028655613496,
+     0.70140280743713,
+     -0.6836367191235032
+    ],
+    "strip_addresses": [
+     "snail:coil/47",
+     "snail:coil/48"
+    ],
+    "strip_inside_A": [
+     [
+      3.4446861529799238,
+      3.0923678656958584,
+      -1.0658726534031788
+     ],
+     [
+      3.5591825896108564,
+      3.0923678656958584,
+      -1.1017971018863337
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.17514236213820863,
+     0.773505640161126,
+     -0.6091093314205382
+    ],
+    "strip_normal_A": [
+     0.17514236213820863,
+     -0.773505640161126,
+     0.6091093314205382
+    ],
+    "strip_outside_A": [
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.5591825896108564,
+      3.0923678656958584,
+      -1.1017971018863337
+     ],
+     [
+      3.4446861529799238,
+      3.0923678656958584,
+      -1.0658726534031788
+     ]
+    ],
+    "thickness": 0.020000000000001152,
+    "width": 0.12000000000000023
+   },
+   {
+    "A": [
+     [
+      3.4446861529799238,
+      3.0923678656958584,
+      -1.0658726534031788
+     ],
+     [
+      3.5591825896108564,
+      3.0923678656958584,
+      -1.1017971018863337
+     ],
+     [
+      3.5553138470200762,
+      3.107632134304141,
+      -1.1141273465968218
+     ],
+     [
+      3.4408174103891436,
+      3.107632134304141,
+      -1.0782028981136669
+     ]
+    ],
+    "B": [
+     [
+      6.444686152979924,
+      3.9541273465968207,
+      -2.6923678656958585
+     ],
+     [
+      6.559182589610856,
+      3.918202898113666,
+      -2.6923678656958585
+     ],
+     [
+      6.555313847020076,
+      3.905872653403178,
+      -2.707632134304141
+     ],
+     [
+      6.440817410389144,
+      3.9417971018863325,
+      -2.707632134304141
+     ]
+    ],
+    "axial_Z_projection": 0.04825469319364295,
+    "center": [
+     3.5,
+     3.0999999999999996,
+     -1.0900000000000003
+    ],
+    "id": "snail:coil/48",
+    "section_normal_A": [
+     0.2284835130213595,
+     0.6461464691813644,
+     0.7282101514273707
+    ],
+    "section_normal_B": [
+     0.2284835130213595,
+     0.7282101514273707,
+     -0.6461464691813644
+    ],
+    "strip_addresses": [
+     "snail:coil/47",
+     "snail:coil/48"
+    ],
+    "strip_inside_A": [
+     [
+      3.4446861529799238,
+      3.0923678656958584,
+      -1.0658726534031788
+     ],
+     [
+      3.5591825896108564,
+      3.0923678656958584,
+      -1.1017971018863337
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ]
+    ],
+    "strip_inverse_normal_A": [
+     -0.17514236213820863,
+     0.773505640161126,
+     -0.6091093314205382
+    ],
+    "strip_normal_A": [
+     0.17514236213820863,
+     -0.773505640161126,
+     0.6091093314205382
+    ],
+    "strip_outside_A": [
+     [
+      3.431071757015785,
+      3.0555029806122027,
+      -1.1087725692637918
+     ],
+     [
+      3.5463988954184815,
+      3.0555029806122027,
+      -1.1419335576061997
+     ],
+     [
+      3.5591825896108564,
+      3.0923678656958584,
+      -1.1017971018863337
+     ],
+     [
+      3.4446861529799238,
+      3.0923678656958584,
+      -1.0658726534031788
+     ]
+    ],
+    "thickness": 0.020000000000000802,
+    "width": 0.12000000000000013
+   }
+  ],
+  "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/ribbon",
+  "spans": 48
+ },
+ "bar_pivot_to_Monitor_center_A": [
+  0,
+  1.2999999999999998,
+  0
+ ],
+ "build": "668968cffeb1c8d7168ded60b20253298baea407",
+ "groundward_comparison": {
+  "cardinal_gap_in_old_plan_check": 0.0,
+  "diagonal_gap_in_old_plan_check": 0.8284271247461903,
+  "native_height_change_on_plan_repeat": -1.0,
+  "old_placed_radius": 1.5,
+  "transverse_radius": 2.0
+ },
+ "historical_SEVENTH_cut": {
+  "A_corners": [
+   [
+    7.541286237625805,
+    0.6039117953136977,
+    0.7095268944153457
+   ],
+   [
+    6.8349271515594054,
+    0.6039117953136977,
+    -3.2276112593114745
+   ],
+   [
+    3.4554363946452114,
+    2.656088204686302,
+    -2.6212992861936044
+   ],
+   [
+    4.161795480711611,
+    2.656088204686302,
+    1.3158388675332158
+   ]
+  ],
+  "A_origin": [
+   5.498361316135508,
+   1.63,
+   -0.9558861958891294
+  ],
+  "B_corners": [
+   [
+    10.541286237625805,
+    5.729526894415345,
+    -0.20391179531369763
+   ],
+   [
+    9.834927151559405,
+    1.792388740688525,
+    -0.20391179531369763
+   ],
+   [
+    6.455436394645211,
+    2.398700713806395,
+    -2.2560882046863022
+   ],
+   [
+    7.161795480711611,
+    6.335838867533216,
+    -2.2560882046863022
+   ]
+  ],
+  "TURN": 2,
+  "bearing": 49.460593137499636,
+  "cuts": {
+   "XT_to_YT": {
+    "A": [
+     4.1816086630633045,
+     2.4,
+     -1.0
+    ],
+    "B": [
+     7.1816086630633045,
+     4.02,
+     -2.0
+    ],
+    "inside_Monitor_stock": true,
+    "margin": 0.4991543680488839,
+    "signed_incidence": 2.019925509879749,
+    "t": 0.795402165765826
+   },
+   "YT_to_XT": {
+    "A": [
+     4.1816086630633045,
+     2.4,
+     -1.0
+    ],
+    "B": [
+     7.1816086630633045,
+     4.02,
+     -2.0
+    ],
+    "inside_Monitor_stock": true,
+    "margin": 0.4991543680488839,
+    "signed_incidence": -2.019925509879749,
+    "t": 0.20459783423417394
+   },
+   "center_to_XT": {
+    "A": [
+     4.1816086630633045,
+     2.4,
+     -1.0
+    ],
+    "B": [
+     7.1816086630633045,
+     4.02,
+     -2.0
+    ],
+    "inside_Monitor_stock": true,
+    "margin": 0.4991543680488839,
+    "signed_incidence": -1.0099627549398744,
+    "t": -0.5908043315316522
+   },
+   "center_to_YT": {
+    "A": [
+     4.1816086630633045,
+     2.4,
+     -1.0
+    ],
+    "B": [
+     7.1816086630633045,
+     4.02,
+     -2.0
+    ],
+    "inside_Monitor_stock": true,
+    "margin": 0.4991543680488839,
+    "signed_incidence": 1.0099627549398744,
+    "t": 0.5908043315316522
+   }
+  },
+  "pocketing": "rooming:pretend/01/pocketing/02",
+  "same_current_occurrence": null,
+  "source": "docs/engineering/hardening-appliance-hallway/gobbs-camera-monitor-incidence/hip-sacral-verification.json",
+  "source_address": [
+   0,
+   0
+  ]
+ },
+ "paired_bar_differential_controls": [
+  {
+   "corners": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "degrees": [
+    0.0,
+    0.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "registration": {
+    "center_shift": 0.0,
+    "chord": 4.0,
+    "common": 0.0,
+    "corner_error": 0.0,
+    "cuts": {
+     "forward": {
+      "inside": true,
+      "parameter": 1.0,
+      "point": [
+       3.0,
+       3.0999999999999996,
+       -1.0
+      ],
+      "signed": 2.0,
+      "uv": [
+       0.5,
+       0.5
+      ]
+     },
+     "reverse": {
+      "inside": true,
+      "parameter": 0.0,
+      "point": [
+       3.0,
+       3.0999999999999996,
+       -1.0
+      ],
+      "signed": 2.0,
+      "uv": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "differential": 0.0,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       3.0,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       3.0,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       6.0,
+       4.02,
+       -0.7
+      ],
+      [
+       6.0,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     1.2,
+     1.2
+    ],
+    "original": 4.0,
+    "projected": 4.0,
+    "residual": 0.0,
+    "slide": [
+     0.0,
+     0.0
+    ],
+    "span_change": [
+     0.0,
+     0.0
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    0,
+    0
+   ]
+  },
+  {
+   "corners": [
+    [
+     1.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ]
+   ],
+   "degrees": [
+    9.0,
+    0.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "registration": {
+    "center_shift": null,
+    "chord": 3.6,
+    "common": 0.5,
+    "corner_error": 0.6276727658227595,
+    "cuts": null,
+    "differential": -0.5,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       3.0,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       6.4,
+       4.02,
+       -0.7
+      ],
+      [
+       6.0,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     0.8000000000000003,
+     1.2
+    ],
+    "original": 4.0,
+    "projected": 3.6,
+    "residual": 0.0,
+    "slide": [
+     0.3999999999999999,
+     0.0
+    ],
+    "span_change": [
+     -0.3999999999999999,
+     -0.34569115960957797
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    1,
+    0
+   ]
+  },
+  {
+   "corners": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "degrees": [
+    0.0,
+    9.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "registration": {
+    "center_shift": null,
+    "chord": 4.4,
+    "common": 0.5,
+    "corner_error": 0.6276727658227595,
+    "cuts": null,
+    "differential": 0.5,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       3.0,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       6.0,
+       4.02,
+       -0.7
+      ],
+      [
+       6.4,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     1.2,
+     0.8000000000000003
+    ],
+    "original": 4.0,
+    "projected": 4.4,
+    "residual": 0.0,
+    "slide": [
+     0.0,
+     0.3999999999999999
+    ],
+    "span_change": [
+     0.40000000000000036,
+     0.4445441949603328
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    0,
+    1
+   ]
+  },
+  {
+   "corners": [
+    [
+     1.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ],
+    [
+     1.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ]
+   ],
+   "degrees": [
+    9.0,
+    9.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "registration": {
+    "center_shift": 0.5084223394373013,
+    "chord": 4.0,
+    "common": 1.0,
+    "corner_error": 0.0,
+    "cuts": {
+     "forward": {
+      "inside": true,
+      "parameter": 1.1792515757996167,
+      "point": [
+       3.0,
+       3.363499816425436,
+       -0.6414968484007666
+      ],
+      "signed": 1.7454180175811362,
+      "uv": [
+       0.4,
+       0.5729286565895753
+      ]
+     },
+     "reverse": {
+      "inside": true,
+      "parameter": -0.1792515757996167,
+      "point": [
+       3.0,
+       3.363499816425436,
+       -0.6414968484007666
+      ],
+      "signed": 1.7454180175811362,
+      "uv": [
+       0.6000000000000001,
+       0.5729286565895753
+      ]
+     }
+    },
+    "differential": 0.0,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       6.4,
+       4.02,
+       -0.7
+      ],
+      [
+       6.4,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     0.8000000000000003,
+     0.8000000000000003
+    ],
+    "original": 4.0,
+    "projected": 4.0,
+    "residual": 0.0,
+    "slide": [
+     0.3999999999999999,
+     0.3999999999999999
+    ],
+    "span_change": [
+     0.0,
+     0.0
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    1,
+    1
+   ]
+  },
+  {
+   "corners": [
+    [
+     0.6000000000000001,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ],
+    [
+     0.6000000000000001,
+     5.050753362380551,
+     -1.6257378601609234
+    ]
+   ],
+   "degrees": [
+    -9.0,
+    9.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -1.0
+    ],
+    [
+     1.0,
+     5.1,
+     -0.9999999999999999
+    ]
+   ],
+   "registration": {
+    "center_shift": null,
+    "chord": 4.800000000000001,
+    "common": 0.0,
+    "corner_error": 1.2514757203218467,
+    "cuts": null,
+    "differential": 1.0,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       2.6,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       5.6,
+       4.02,
+       -0.7
+      ],
+      [
+       6.4,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     0.8,
+     0.8000000000000003
+    ],
+    "original": 4.0,
+    "projected": 4.800000000000001,
+    "residual": 1.1102230246251565e-16,
+    "slide": [
+     -0.3999999999999999,
+     0.3999999999999999
+    ],
+    "span_change": [
+     0.8000000000000007,
+     0.9604628290669703
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    -1,
+    1
+   ]
+  },
+  {
+   "corners": [
+    [
+     1.4,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     4.6,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     4.6,
+     5.050753362380551,
+     -1.6257378601609234
+    ],
+    [
+     1.4,
+     5.050753362380551,
+     -0.3742621398390765
+    ]
+   ],
+   "degrees": [
+    9.0,
+    -9.0
+   ],
+   "inverse": [
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999996,
+     -1.0
+    ],
+    [
+     5.0,
+     5.1,
+     -0.9999999999999999
+    ],
+    [
+     1.0,
+     5.1,
+     -1.0
+    ]
+   ],
+   "registration": {
+    "center_shift": null,
+    "chord": 3.1999999999999997,
+    "common": 0.0,
+    "corner_error": 1.2514757203218467,
+    "cuts": null,
+    "differential": -1.0,
+    "fixed": [
+     [
+      3,
+      1.63,
+      -3
+     ],
+     [
+      3.0,
+      3.0999999999999996,
+      -1.0
+     ]
+    ],
+    "grips": {
+     "a": [
+      [
+       3.4,
+       1.0999999999999999,
+       -1.0
+      ],
+      [
+       2.6,
+       1.0999999999999999,
+       -1.0
+      ]
+     ],
+     "b": [
+      [
+       6.4,
+       4.02,
+       -0.7
+      ],
+      [
+       5.6,
+       4.02,
+       -0.7
+      ]
+     ]
+    },
+    "margins": [
+     0.8000000000000003,
+     0.8
+    ],
+    "original": 4.0,
+    "projected": 3.1999999999999997,
+    "residual": 1.1102230246251565e-16,
+    "slide": [
+     0.3999999999999999,
+     -0.3999999999999999
+    ],
+    "span_change": [
+     -0.8000000000000003,
+     -0.5639861061754883
+    ],
+    "station_arrival": null,
+    "width": null
+   },
+   "stations": [
+    1,
+    -1
+   ]
+  }
+ ],
+ "prepared_bar_pivot_A": [
+  3,
+  1.1,
+  -1
+ ],
+ "prepared_bar_pivot_B": [
+  6,
+  4.02,
+  -0.7000000000000001
+ ],
+ "prepared_bar_station_trials": [
+  {
+   "A": [
+    [
+     0.6000000000000001,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     2.6,
+     1.1,
+     -1.0
+    ],
+    [
+     4.6,
+     1.0999999999999999,
+     -1.0
+    ]
+   ],
+   "B": [
+    [
+     3.6,
+     4.02,
+     -0.6999999999999998
+    ],
+    [
+     5.6,
+     4.02,
+     -0.7000000000000001
+    ],
+    [
+     7.6,
+     4.02,
+     -0.6999999999999998
+    ]
+   ],
+   "B_inverse_A": [
+    [
+     1.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ]
+   ],
+   "degrees": -9.0,
+   "held_reference": [
+    [
+     1.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     3,
+     1.1,
+     -1
+    ],
+    [
+     5.0,
+     1.0999999999999999,
+     -1.0
+    ]
+   ],
+   "station": -1
+  },
+  {
+   "A": [
+    [
+     1.4,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     3.4,
+     1.1,
+     -1.0
+    ],
+    [
+     5.4,
+     1.0999999999999999,
+     -1.0
+    ]
+   ],
+   "B": [
+    [
+     4.4,
+     4.02,
+     -0.6999999999999998
+    ],
+    [
+     6.4,
+     4.02,
+     -0.7000000000000001
+    ],
+    [
+     8.4,
+     4.02,
+     -0.6999999999999998
+    ]
+   ],
+   "B_inverse_A": [
+    [
+     1.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     5.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     1.0,
+     1.0999999999999996,
+     -1.0
+    ]
+   ],
+   "degrees": 9.0,
+   "held_reference": [
+    [
+     1.0,
+     1.0999999999999999,
+     -1.0
+    ],
+    [
+     3,
+     1.1,
+     -1
+    ],
+    [
+     5.0,
+     1.0999999999999999,
+     -1.0
+    ]
+   ],
+   "station": 1
+  }
+ ],
+ "route_stock": {
+  "Monitor_thickness": 0.02,
+  "Table_thickness": 0.04,
+  "assembly_thickness_margin_if_normal_aligned_to_gap": -0.005000000000000001,
+  "filed_controls": {
+   "actual_passage": null,
+   "full_edge_excess": 0.025,
+   "half_edge_sensitivity": {
+    "depth": {
+     "axial_overlap": 0.009000000000000119,
+     "cube": [
+      -0.04,
+      0.04
+     ],
+     "glass": [
+      -0.03400000000000003,
+      -0.02499999999999991
+     ],
+     "mounted_clearance": null,
+     "signed_gap": -0.015000000000000124
+    },
+    "edge": 0.08,
+    "signed_offsets": [
+     -0.04,
+     0.04
+    ]
+   },
+   "monitor_reference": {
+    "axial_overlap": 0,
+    "cube": [
+     -0.02,
+     0.02
+    ],
+    "glass": [
+     -0.03400000000000003,
+     -0.02499999999999991
+    ],
+    "mounted_clearance": null,
+    "signed_gap": 0.004999999999999893
+   },
+   "open_axial": 0.015,
+   "ribbon_thickness": 0.04,
+   "source": "965ea23c8471204e9d227e8a707cfc08084e40bd",
+   "table_thickness": 0.040000000000000036
+  },
+  "gap": 0.015,
+  "glass_thickness": 0.009,
+  "route_Ribbon_normal_thickness": 0.04,
+  "route_Ribbon_shortfall": 0.025,
+  "separate_center_cube_edge": 0.04
+ },
+ "seam": {
+  "B_first_recovery_of_right_to_left": [
+   [
+    5,
+    2.4,
+    -1.0
+   ],
+   [
+    3,
+    2.4,
+    -1.0
+   ],
+   [
+    1,
+    2.4,
+    -1.0
+   ]
+  ],
+  "Monitor_width": 2.4000000000000004,
+  "diameter": 4,
+  "diameter_as_radius_A_wrong_target": [
+   7,
+   2.4,
+   -1
+  ],
+  "diameter_as_radius_B_wrong_target": [
+   10,
+   4.02,
+   -2
+  ],
+  "offset_from_constitutional_HERE_A": [
+   0,
+   0.6499999999999999,
+   1.0875
+  ],
+  "offset_from_seated_eye_A": [
+   0,
+   0.77,
+   2
+  ],
+  "overshoot": 2,
+  "plus_and_minus_radius_A": [
+   [
+    2,
+    0,
+    0
+   ],
+   [
+    -2,
+    0,
+    0
+   ]
+  ],
+  "projected_HERE_offset_from_Ground_A": [
+   0,
+   2.4,
+   2
+  ],
+  "radius": 2.0,
+  "reference_overhang_each_side": 0.7999999999999998,
+  "registered_A": [
+   [
+    1,
+    2.4,
+    -1
+   ],
+   [
+    3,
+    2.4,
+    -1
+   ],
+   [
+    5,
+    2.4,
+    -1
+   ]
+  ],
+  "registered_B": [
+   [
+    4,
+    4.02,
+    -2.0
+   ],
+   [
+    6,
+    4.02,
+    -2.0
+   ],
+   [
+    8,
+    4.02,
+    -2.0
+   ]
+  ]
+ },
+ "source_akimbo_packets_match": [
+  "A",
+  "B"
+ ],
+ "source_offices": {
+  "double_material_furnishing": null,
+  "installed_rotary_axis_and_contact": null,
+  "prepared_cloth": {
+   "appointed_seventh_elevation": 35.264389683,
+   "loaded_deformation": null,
+   "ordered_purchases": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "prepared_elevation": 45,
+   "signed_elevation_difference": -9.735610317000003,
+   "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+   "width_and_height": [
+    0.96,
+    0.22
+   ]
+  },
+  "same_occurrence_SEVENTH_material_binding": null,
+  "two_radii_to_material_faces_binding": null
+ },
+ "table_reference": {
+  "axis": [
+   1,
+   0.0,
+   0
+  ],
+  "exact_return": true,
+  "point": [
+   3.7507660503249376,
+   1.025,
+   -0.017704853047303033
+  ]
+ },
+ "turn": 0
+}

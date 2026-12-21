@@ -1429,3 +1429,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · continuing CR-158 transverse radius and SEVENTH THROUGH
 
 - [Receiving Return](bill-xxii-janusite-atlas/transverse-seam-cr158-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-transverse-seam/entry.json). B-first signed transverse radius, rotary side comparisons and finite Ribbon sections.
+
+- [Transverse independent Closure and exceptions](bill-xxii-janusite-atlas/transverse-seam-cr158-xxv.md) · [Signed geometry](bill-xxii-janusite-atlas/transverse-seam-cr158-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr158-transverse-seam/return.json). B-first 2.0 radius, historical SEVENTH cut inside Monitor, exact assembly Ribbon faces, signed comparison sweep and prepared K/W distinction.
