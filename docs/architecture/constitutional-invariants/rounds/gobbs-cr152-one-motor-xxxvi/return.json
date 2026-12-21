@@ -494,9 +494,9 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "30 focused native and 325 JavaScript tests passed. Local Constructioning Invariants passed. The first aggregate was interrupted by a Cloud runtime restart and yielded no final count.",
+      "account": "30 focused native and 325 JavaScript tests passed. Local Constructioning Invariants passed. The first aggregate was interrupted by a Cloud runtime restart and yielded no final count. The retry completed 755 tests with zero failures and one skip.",
       "evidence": {
-        "commit": "b4637022a77af9f2a3ea5b4b2ca07326f36797a9",
+        "commit": "def157e16c9d34a78f72f60084eedda3534b1cb8",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/one-motor-cr152-xxxvi.md"
       }
     },
