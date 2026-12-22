@@ -1611,3 +1611,8 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [Receiving Return](bill-xxii-janusite-atlas/stage-lily-cr167-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr167-stage-lily/entry.json). Reverse the signed Stage, selected Pocketing, finite Near Aperture, guarded LOCK and reciprocal Lily Pad occurrence.
 
 - [Independent Engineering Return](bill-xxii-janusite-atlas/stage-lily-cr167-xxv.md#independent-engineering-return) · [Signed inverse](bill-xxii-janusite-atlas/stage-lily-cr167-xxv.json) · [Linked plate](bill-xxii-janusite-atlas/stage-lily-cr167-xxv.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr167-stage-lily/return.json). Eight unequal ROOMINGs, distinct finite Near cuts, exact keyboard and touch guarded 31, separate retained 17/31, owner-local Lesson and connected candidate.
+## Bill Green XXVI · CR-167 Situationing Stage and Reciprocal Lily Pads
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr167-xxvi.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr167-receiving/return.json). Forward signed Stage and Gallery, Near Aperture, whole Bearinging, and ordered Lily Pads received.
+
+[Forward Engineering Return](bill-xxii-janusite-atlas/situationing-stage-cr167-xxvi.md) · [Signed plate](bill-xxii-janusite-atlas/cr167-stage/plate.svg) · [Numerical evidence](bill-xxii-janusite-atlas/cr167-stage/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr167-forward/return.json). Eight unequal Roomings, a finite Near Aperture refusal, the native material Cross LOCK and the distinct Lily Pad, Bar and Wharf courses.
