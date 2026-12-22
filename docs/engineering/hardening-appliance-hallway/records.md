@@ -1676,3 +1676,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Independent CR-171 PRETENDING Return](bill-xxii-janusite-atlas/cr171-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr171-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr171-pretending/return.json). XXV-38–40 carry the B-first Purchasing Angle, exact /06 Return, bounded SEVENTH stations and the open same-occurrence OAG and Detent witnesses.
 
 [XXVI · CR-171 PRETENDING FROM HERE](../../architecture/inspectioning/one-working-machine/round-one/cr171.md) · [Signed operands](../../architecture/inspectioning/one-working-machine/round-one/cr171.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr171-pretending/return.json). Eight fixed offers and reversible Regarding, 44.460823° detached Purchasing Angle, native VII three intervals, reversible prospective OAG and separate detent antecedents. [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7964251860)
+
+## Bill Green XXV · CR-172 · FIRST TOUCH and TWO HALVES
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr172-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr172-two-halves/entry.json). VIEW B first for the Groundward HALF, J06 and SEVENTH, the optional 27 TO 24 course and signed first Purchase.
