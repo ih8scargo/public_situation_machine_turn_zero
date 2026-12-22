@@ -1534,3 +1534,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-164 two curved leaves TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-two-leaves/entry.json). Independent reverse check from wide BEHIND the fixed Seat toward narrow THROUGH.
+
+- [Independent Closure](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.md#independent-closure-toward-here) · [Section plate](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.svg) · [Signed evidence](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-two-leaves/return.json). Wide behind to narrow THROUGH. The XXVI trial misses the Keyboard at two swept rails, and the Gobbs working candidate gives no four-track Keyboard clearance. Exact 31 and 17 reciprocal receipts remain separate.
