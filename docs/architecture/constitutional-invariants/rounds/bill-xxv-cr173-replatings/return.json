@@ -1,0 +1,244 @@
+{
+  "entry": {
+    "commit": "15f0e29660561ed5e9d076432cdfae224354d189",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/entry.json"
+  },
+  "candidate": "d82cb1bcfe14e6b1147042adfb21a044d856b441",
+  "register": {
+    "commit": "d82cb1bcfe14e6b1147042adfb21a044d856b441",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "23a82950f9a701bfd45e42263dedb5a55a058925",
+    "profile": "Static signed Atlas SVGs and reversible detached source comparisons. No native operation or loaded mount."
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/entry.json",
+    "docs/architecture/inspectioning/one-working-machine/round-one/README.md",
+    "docs/architecture/inspectioning/one-working-machine/round-one/crosswalk.csv",
+    "docs/architecture/inspectioning/one-working-machine/round-one/joints.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/generate.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-51-loop-states.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-52-plan.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-53-sections.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-54-cloth-pull.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-55-flaps.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr173-replatings-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. NO MOTOR TURN WITHOUT RE-STEPPING.",
+    "Actual Voicing Boxing origin, measured finite Slit, loaded Cage/Slate/Screen and downstream support require source-bound registration. Machine-side S-E-A-M, FT/TF, registry, stock, acceptance and release remain held where unqualified.",
+    "ONE Flag with XXVI. ONE Rod last evidenced Head A at S.",
+    "Mounted Toe and Doll transform, independent COB pointing, attachment/load and seated optical flatness require their qualified same-occurrence evidence.",
+    "Authorized Hailing metadata, owner-local saved TWO and Facing, receiving grant and a separate optional Hailing receipt retain their offices. No Marble mount, automatic acquisition or material TURN.",
+    "Actual Computer is the Human's ordinary device. Stage placement, whole guide mounting, Pad/Bar/FOR–FOUR same-occurrence qualification and selected Near Aperture to authorized LOCK require evidence.",
+    "Round ONE only; four differentiated Standings, no new constructioning, consequential TURN or advancement; Human Regarding and corrections continue."
+  ],
+  "dispositions": {
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The authored 26 and 27 adjacency, civic I11 and I16 and appointed common U13 retain separate source identities."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Separate HERE and Monitor elections and withholding all remain available. The open outline and depth-separated probe keep their refusals."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Signed inverses restore each detached loop probe, Cloth edge, Bar and flap control. Actual RE-SOUNDING remains held."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Owner-local Tail and Hailing history and ordered Toe and EYE references carry from their respective sources."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Fixed W, Seat and invariant U13 retain their authored offices. The raw perpendicular radius carries no mounting scale."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "PUSH and PULL keep separately held endpoints and inverse receipts. The actual OAG common-reference pairing remains held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The six projected crossings differ in depth, the civic Ground crossing refuses as COB route and each flap meets its own finite stock."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Round ONE carries A–I and adds five source-addressed B-first Platings. Earlier Workshop motion evidence retains its archived scope."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Signed section positives and refusals, projected depth, independent source comparisons, exact inverse and deterministic SVG regeneration with phone-width checks.",
+      "evidence": {
+        "commit": "d82cb1bcfe14e6b1147042adfb21a044d856b441",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Standing status was unreachable. Prior operation remains attributed to its original witness."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "XXV supplies the B-first geometry. Earline and Human Using evidence retain their own offices."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted native operation was unavailable. GitHub publication supplies the static artifact and register."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact source commit reads, source hashes, signed restoration, preserved Atlas families and continued constitutional holds.",
+      "evidence": {
+        "commit": "d82cb1bcfe14e6b1147042adfb21a044d856b441",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md"
+      }
+    }
+  }
+}
