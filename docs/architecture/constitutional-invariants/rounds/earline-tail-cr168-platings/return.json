@@ -3,9 +3,10 @@
     "commit": "c62bda8af5f487ace0d8e73124be9908d7f7362d",
     "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr168-platings/entry.json"
   },
-  "candidate": "b79b6dd10f380cac82bbcc02cdb4c5617c895766",
+  "candidate": "ed4710b10ad1c985d40ce7f9bb3b3aff3466ba1c",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-tail-cr168-platings/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr168-platings/return.json",
     "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/README.md",
     "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/generate.py",
     "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/near-far-ninth.svg",
@@ -21,7 +22,7 @@
     "profile": "Documentation and static source-generated SVG only. Exact CR-167 executable 277d9cbadd44247c5246e97564394be628b4db94 and seal 03e356429609ce12a2f623da522b338eae709c64 are independently recovered. Existing authorized synthetic ordinary evidence and any scoped read-only capture remain separately identified."
   },
   "register": {
-    "commit": "b79b6dd10f380cac82bbcc02cdb4c5617c895766",
+    "commit": "ed4710b10ad1c985d40ce7f9bb3b3aff3466ba1c",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -361,7 +362,7 @@
       "result": "passed",
       "account": "Four deterministic SVGs generated from pinned JSON. Proper reciprocal transform and inverse on 150 signed points, finite Eye miss and reverse-ray refusal, eight distinct bearings and zero sampled path cuts.",
       "evidence": {
-        "commit": "b79b6dd10f380cac82bbcc02cdb4c5617c895766",
+        "commit": "ed4710b10ad1c985d40ce7f9bb3b3aff3466ba1c",
         "path": "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/README.md"
       }
     },
@@ -369,7 +370,7 @@
       "result": "passed",
       "account": "Four SVGs read in Chromium at four sizes. Native retained 17 ordinary owner-local NINTH inspected B first at mobile portrait and landscape and desktop. The Aperture stayed square, with portrait Stage overflow recorded. Exact Return in all three.",
       "evidence": {
-        "commit": "b79b6dd10f380cac82bbcc02cdb4c5617c895766",
+        "commit": "ed4710b10ad1c985d40ce7f9bb3b3aff3466ba1c",
         "path": "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/README.md"
       }
     },
@@ -377,7 +378,7 @@
       "result": "passed",
       "account": "Same authorized source with independently authored TERMs and exact owner-local restoration in both prospective Lesson directions, distinct retained 17/31 and earlier isolated touch/pointer fixtures held in their own scopes.",
       "evidence": {
-        "commit": "b79b6dd10f380cac82bbcc02cdb4c5617c895766",
+        "commit": "ed4710b10ad1c985d40ce7f9bb3b3aff3466ba1c",
         "path": "docs/architecture/inspectioning/one-working-machine/cr168-tail-b/README.md"
       }
     },
