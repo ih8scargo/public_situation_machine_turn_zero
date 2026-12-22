@@ -1554,3 +1554,6 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-164 A ROUND ABOUT
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr164-beholding-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-beholding-receiving/entry.json). Enriched Inscriptioning, signed COB reach and two reciprocal approaches received at Traversaling Seat Bearinging Archway.
+## Bill Green XXV · Continuing CR-164 A ROUND ABOUT
+
+- [Receiving Return](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-a-round-about/entry.json). Independent COB reach, matched Keyboard incidences, and reversible reciprocal approaches.
