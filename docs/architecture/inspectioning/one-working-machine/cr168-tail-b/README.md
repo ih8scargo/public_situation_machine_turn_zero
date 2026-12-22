@@ -2,7 +2,11 @@
 
 **EARLINE FROM HERE, FROM HERE · B first FROM DOWN UNDER at seated NINTH.** This first batch supplies independent comparisons for the maintained Atlas register. [Machine Atlas entrance](../README.md) · [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b1632150812b2836c1787f3c04f3233cae6fc03/docs/correspondencing/conjoint-cr168-machine-atlas-round-one-platings-2026-12-21.md) · [Receiving Return](receiving.md)
 
-## Current Re-Platings · ONE Handle, ONE TABLE and TWO ZEROES
+## Current Re-Platings · TWO Leaves at SIX ALONG THROUGH FIVE
+
+[Open Tail B's signed Return](../cr173-tail-b/six-through-five/README.md) · [Layering ZERO plan](../cr173-tail-b/six-through-five/plan.svg) · [Six section cuts](../cr173-tail-b/six-through-five/sections.svg) · [Independent elections](../cr173-tail-b/six-through-five/elections.svg) · [TWO ZEROES through U13](../cr173-tail-b/six-through-five/stitch.svg) · [A–I crosswalk](../cr173-tail-b/six-through-five/crosswalk.md).
+
+## Continuing Re-Platings · ONE Handle, ONE TABLE and TWO ZEROES
 
 [Open Tail B's reciprocal Sounding](../cr173-tail-b/handle/README.md) · [Handle and Table](../cr173-tail-b/handle/handle.svg) · [Two leaves](../cr173-tail-b/handle/leaves.svg) · [CUBICAL Letter Caging](../cr173-tail-b/handle/caging.svg) · [PULL and Return](../cr173-tail-b/handle/return.svg) · [A–I crosswalk](../cr173-tail-b/handle/crosswalk.md).
 

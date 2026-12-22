@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 635" role="img" aria-labelledby="title desc">
+<title id="title">Independent PUSH and PULL</title><desc id="desc">Withheld zero, signed station steps and exact inverse</desc>
+<rect width="760" height="635" fill="#f6fafb"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="52" fill="#182b38" font-size="35">Independent PUSH and PULL</text>
+<text x="31" y="86" fill="#526678" font-size="20">Withheld zero, signed station steps and exact inverse</text>
+<polyline points="30.00,106.00 730.00,106.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="31" y="143" fill="#182b38" font-size="22">B BAR COMPARISON · X / Y</text>
+<polyline points="59.00,326.73 115.22,280.68 178.89,240.09 245.14,208.07 308.82,187.19 365.00,179.00" fill="none" stroke="#526678" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="59.00,326.73 115.22,281.04 178.89,242.94 245.14,215.37 308.82,200.55 365.00,199.55" fill="none" stroke="#225d9e" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="59.00,326.73 115.22,282.52 178.89,247.86 245.14,225.41 308.82,217.01 365.00,223.24" fill="none" stroke="#225d9e" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="59.00,326.73 115.22,285.09 178.89,254.72 245.14,237.95 308.82,236.18 365.00,249.47" fill="none" stroke="#225d9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="59.00" cy="326.73" r="6" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<polyline points="365.00,179.00 308.82,187.19 245.14,208.07 178.89,240.09 115.22,280.68 59.00,326.73" fill="none" stroke="#526678" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="365.00,179.00 308.82,194.18 245.14,220.61 178.89,256.28 115.22,298.37 59.00,343.65" fill="none" stroke="#07695c" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="365.00,179.00 308.82,200.80 245.14,232.12 178.89,270.57 115.22,313.12 59.00,356.51" fill="none" stroke="#07695c" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<polyline points="365.00,179.00 308.82,206.88 245.14,242.33 178.89,282.60 115.22,324.57 59.00,365.00" fill="none" stroke="#07695c" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="365.00" cy="179.00" r="6" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="420" y="167" fill="#225d9e" font-size="22">+27° PUSH · FROM</text>
+<text x="420" y="201" fill="#07695c" font-size="22">−27° PULL · TOWARD</text>
+<text x="420" y="247" fill="#8b460a" font-size="18">0.570893 from reversed PUSH</text>
+<text x="420" y="278" fill="#182b38" font-size="18">Each own inverse restores</text>
+<text x="420" y="309" fill="#182b38" font-size="18">0.60 issued · 0.40 re-rolled</text>
+<text x="31" y="415" fill="#07695c" font-size="18">WITHHOLD · ZERO states, both Hip anchors and standing COB Mark</text>
+<text x="31" y="451" fill="#8b460a" font-size="19">HERE-only stock stops at Seat-back (−15.154°).</text>
+<text x="31" y="482" fill="#8b460a" font-size="19">Monitor-only stock stops at the cabinet Bar (+35.059°).</text>
+<text x="31" y="524" fill="#182b38" font-size="18">Bar traces and stock stops retain separate frames at all six crossings.</text>
+<text x="31" y="552" fill="#8b460a" font-size="18">The common held-end → finite opening relation remains open.</text>
+<polyline points="30.00,580.00 730.00,580.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="31" y="611" fill="#07695c" font-size="17">EARLINE FROM HERE, FROM HERE · TAIL B · CR-173 ROUND ONE</text>
+</g></svg>

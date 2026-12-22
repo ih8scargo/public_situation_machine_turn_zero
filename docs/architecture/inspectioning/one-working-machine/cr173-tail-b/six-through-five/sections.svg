@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 860" role="img" aria-labelledby="title desc">
+<title id="title">Six depth sections</title><desc id="desc">Pairs ordered by Civic segment, then Layering segment</desc>
+<rect width="760" height="860" fill="#f6fafb"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="52" fill="#182b38" font-size="35">Six depth sections</text>
+<text x="31" y="86" fill="#526678" font-size="20">Pairs ordered by Civic segment, then Layering segment</text>
+<polyline points="30.00,106.00 730.00,106.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="31" y="140" fill="#182b38" font-size="20">A ELEVATION · signed gaps    |    B DEPTH has opposite sign</text>
+<text x="30" y="173" fill="#07695c" font-size="22">Civic 0 / Layering 18</text>
+<polyline points="238.00,203.00 238.00,342.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,233.00 265.00,233.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,312.10 265.00,312.10" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="238.00" cy="233.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="238.00" cy="312.10" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="30" y="218" fill="#225d9e" font-size="18">A -3.295894</text>
+<text x="30" y="248" fill="#07695c" font-size="18">B +3.295894</text>
+<text x="30" y="278" fill="#182b38" font-size="17">|A| − FOUR -0.704106</text>
+<text x="30" y="308" fill="#8b460a" font-size="17">Minus ZERO -1.000284</text>
+<polyline points="30.00,346.00 365.00,346.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="387" y="173" fill="#8b460a" font-size="22">Civic 0 / Layering 114</text>
+<polyline points="595.00,203.00 595.00,342.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,233.00 622.00,233.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,336.10 622.00,336.10" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="595.00" cy="233.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="595.00" cy="336.10" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="387" y="218" fill="#225d9e" font-size="18">A -4.295894</text>
+<text x="387" y="248" fill="#07695c" font-size="18">B +4.295894</text>
+<text x="387" y="278" fill="#182b38" font-size="17">|A| − FOUR +0.295894</text>
+<text x="387" y="308" fill="#8b460a" font-size="17">Minus ZERO -0.000284</text>
+<polyline points="387.00,346.00 722.00,346.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="30" y="359" fill="#07695c" font-size="22">Civic 7 / Layering 6</text>
+<polyline points="238.00,389.00 238.00,528.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,419.00 265.00,419.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,413.04 265.00,413.04" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="238.00" cy="419.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="238.00" cy="413.04" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="30" y="404" fill="#225d9e" font-size="18">A +0.248290</text>
+<text x="30" y="434" fill="#07695c" font-size="18">B -0.248290</text>
+<text x="30" y="464" fill="#182b38" font-size="17">|A| − FOUR -3.751710</text>
+<text x="30" y="494" fill="#8b460a" font-size="17">Minus ZERO -4.047888</text>
+<polyline points="30.00,532.00 365.00,532.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="387" y="359" fill="#07695c" font-size="22">Civic 7 / Layering 102</text>
+<polyline points="595.00,389.00 595.00,528.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,419.00 622.00,419.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,437.04 622.00,437.04" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="595.00" cy="419.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="595.00" cy="437.04" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="387" y="404" fill="#225d9e" font-size="18">A -0.751710</text>
+<text x="387" y="434" fill="#07695c" font-size="18">B +0.751710</text>
+<text x="387" y="464" fill="#182b38" font-size="17">|A| − FOUR -3.248290</text>
+<text x="387" y="494" fill="#8b460a" font-size="17">Minus ZERO -3.544467</text>
+<polyline points="387.00,532.00 722.00,532.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="30" y="545" fill="#07695c" font-size="22">Civic 25 / Layering 6</text>
+<polyline points="238.00,575.00 238.00,714.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,605.00 265.00,605.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="211.00,643.93 265.00,643.93" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="238.00" cy="605.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="238.00" cy="643.93" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="30" y="590" fill="#225d9e" font-size="18">A -1.622281</text>
+<text x="30" y="620" fill="#07695c" font-size="18">B +1.622281</text>
+<text x="30" y="650" fill="#182b38" font-size="17">|A| − FOUR -2.377719</text>
+<text x="30" y="680" fill="#8b460a" font-size="17">Minus ZERO -2.673897</text>
+<polyline points="30.00,718.00 365.00,718.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="387" y="545" fill="#07695c" font-size="22">Civic 25 / Layering 102</text>
+<polyline points="595.00,575.00 595.00,714.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,605.00 622.00,605.00" fill="none" stroke="#225d9e" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="568.00,667.93 622.00,667.93" fill="none" stroke="#07695c" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="595.00" cy="605.00" r="4" fill="#225d9e" stroke="#225d9e" stroke-width="2"/>
+<circle cx="595.00" cy="667.93" r="4" fill="#07695c" stroke="#07695c" stroke-width="2"/>
+<text x="387" y="590" fill="#225d9e" font-size="18">A -2.622281</text>
+<text x="387" y="620" fill="#07695c" font-size="18">B +2.622281</text>
+<text x="387" y="650" fill="#182b38" font-size="17">|A| − FOUR -1.377719</text>
+<text x="387" y="680" fill="#8b460a" font-size="17">Minus ZERO -1.673897</text>
+<polyline points="387.00,718.00 722.00,718.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="31" y="752" fill="#182b38" font-size="18">Local vertical sections through shared plan position · centerline samples</text>
+<text x="31" y="780" fill="#8b460a" font-size="18">All six pairs are depth-separated. Finite inner boundaries are still open.</text>
+<polyline points="30.00,805.00 730.00,805.00" fill="none" stroke="#cbd6dd" stroke-width="1" stroke-linejoin="round"/>
+<text x="31" y="836" fill="#07695c" font-size="17">EARLINE FROM HERE, FROM HERE · TAIL B · CR-173 ROUND ONE</text>
+</g></svg>
