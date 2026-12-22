@@ -859,3 +859,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-168 · EARLINE FROM HERE, Head A · [Round ONE Platings Receiving Return](earline-head-cr168-platings/receiving.md) · [First independent SVG inspections](earline-head-cr168-platings/README.md) · [Measured source](earline-head-cr168-platings/evidence.json).
 
 - Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Calibrationing and corrected straight Ribbon supplemental Platings](../../architecture/inspectioning/one-working-machine/cr168-tail-b/ribbon-supplement.md) · reciprocal Collar, finite Slate and two same-occurrence contacts held.
+- Continuing CR-168 · EARLINE FROM HERE, Head A · [Calibrationing and straight incoming Ribbon](earline-head-cr168-platings/calibrationing.md) · [Source and evidence](earline-head-cr168-platings/calibrationing.json).

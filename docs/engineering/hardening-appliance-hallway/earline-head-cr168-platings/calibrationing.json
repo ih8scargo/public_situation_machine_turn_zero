@@ -1,0 +1,273 @@
+{
+  "native": {
+    "A": {
+      "terminal": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "lines": {
+        "xtToXt": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            6.799426741543576,
+            2.4,
+            -7.643743795219926
+          ]
+        ],
+        "xtTowardYt": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.0,
+            8.4,
+            -3.0
+          ]
+        ],
+        "ytToXt": [
+          [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        ],
+        "ytTowardYt": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ]
+      }
+    },
+    "B": {
+      "terminal": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "lines": {
+        "xtToXt": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            9.799426741543577,
+            -2.6237437952199265,
+            -2.0
+          ]
+        ],
+        "xtTowardYt": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ]
+        ],
+        "ytToXt": [
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        ],
+        "ytTowardYt": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "xtToXt": {
+      "length_A": 6.0,
+      "length_B": 6.000000000000001,
+      "inverse_residual": 8.881784197001252e-16
+    },
+    "xtTowardYt": {
+      "length_A": 6.0,
+      "length_B": 6.0,
+      "inverse_residual": 0.0
+    },
+    "ytToXt": {
+      "length_A": 6.0,
+      "length_B": 6.0,
+      "inverse_residual": 0.0
+    },
+    "ytTowardYt": {
+      "length_A": 6.0,
+      "length_B": 6.0,
+      "inverse_residual": 8.881784197001252e-16
+    }
+  },
+  "nominal": {
+    "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession",
+    "stations": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "boundaries": [
+      0.5,
+      2,
+      2.5
+    ],
+    "offices": [
+      "LARGE CURVE · XT TOWARD XT",
+      "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
+      "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
+    ]
+  },
+  "ordinary": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "witnesses": [
+      {
+        "mode": "keyboard",
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "results": {
+          "A": {
+            "status": "View A · THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE · 0 → 1 → 4 → 5",
+            "measures": [
+              {
+                "key": "xt-to-xt",
+                "text": "XT TO XT · View A · [3.000000, 0.000000, -2.000000] → [3.000000, 0.000000, -3.000000] · 1.000000000 spatial extents · source-world.json#/fixed/zero_one/0–1. These are registered comparisons. Their fitted extent partition remains open."
+              },
+              {
+                "key": "xt-toward-yt",
+                "text": "XT TOWARD YT · View A · [3.000000, 2.400000, -3.000000] → [3.000000, 8.400000, -3.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · xtTowardYt. YT TO XT · View A · [3.000000, 8.400000, -3.000000] → [3.000000, 2.400000, -3.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · ytToXt. These are registered comparisons. Their fitted extent partition remains open."
+              }
+            ]
+          },
+          "B": {
+            "status": "View B · THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE · 0 → 1 → 4 → 5",
+            "measures": [
+              {
+                "key": "xt-to-xt",
+                "text": "XT TO XT · View B · [6.000000, 3.020000, 0.400000] → [6.000000, 2.020000, 0.400000] · 1.000000000 spatial extents · source-world.json#/fixed/zero_one/0–1. These are registered comparisons. Their fitted extent partition remains open."
+              },
+              {
+                "key": "xt-toward-yt",
+                "text": "XT TOWARD YT · View B · [6.000000, 2.020000, -2.000000] → [6.000000, 2.020000, -8.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · xtTowardYt. YT TO XT · View B · [6.000000, 2.020000, -8.000000] → [6.000000, 2.020000, -2.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · ytToXt. These are registered comparisons. Their fitted extent partition remains open."
+              }
+            ]
+          }
+        },
+        "pointing": {
+          "summary": "TAMPING the reliable center",
+          "reference": "RE-Reference the reliable center",
+          "pullDisabled": true,
+          "pushDisabled": true
+        },
+        "returnFocus": true,
+        "exactStanding": true
+      },
+      {
+        "mode": "touch",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "results": {
+          "A": {
+            "status": "View A · THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE · 0 → 1 → 4 → 5",
+            "measures": [
+              {
+                "key": "xt-to-xt",
+                "text": "XT TO XT · View A · [3.000000, 0.000000, -2.000000] → [3.000000, 0.000000, -3.000000] · 1.000000000 spatial extents · source-world.json#/fixed/zero_one/0–1. These are registered comparisons. Their fitted extent partition remains open."
+              },
+              {
+                "key": "xt-toward-yt",
+                "text": "XT TOWARD YT · View A · [3.000000, 2.400000, -3.000000] → [3.000000, 8.400000, -3.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · xtTowardYt. YT TO XT · View A · [3.000000, 8.400000, -3.000000] → [3.000000, 2.400000, -3.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · ytToXt. These are registered comparisons. Their fitted extent partition remains open."
+              }
+            ]
+          },
+          "B": {
+            "status": "View B · THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE · 0 → 1 → 4 → 5",
+            "measures": [
+              {
+                "key": "xt-to-xt",
+                "text": "XT TO XT · View B · [6.000000, 3.020000, 0.400000] → [6.000000, 2.020000, 0.400000] · 1.000000000 spatial extents · source-world.json#/fixed/zero_one/0–1. These are registered comparisons. Their fitted extent partition remains open."
+              },
+              {
+                "key": "xt-toward-yt",
+                "text": "XT TOWARD YT · View B · [6.000000, 2.020000, -2.000000] → [6.000000, 2.020000, -8.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · xtTowardYt. YT TO XT · View B · [6.000000, 2.020000, -8.000000] → [6.000000, 2.020000, -2.000000] · 6.000000000 spatial extents · CollarRegistration.prospective/3 · ytToXt. These are registered comparisons. Their fitted extent partition remains open."
+              }
+            ]
+          }
+        },
+        "pointing": {
+          "summary": "TAMPING the reliable center",
+          "reference": "RE-Reference the reliable center",
+          "pullDisabled": true,
+          "pushDisabled": true
+        },
+        "returnFocus": true,
+        "exactStanding": true
+      }
+    ]
+  },
+  "corrective": {
+    "original": "256874dc705567315652f25860fbc62568f42790",
+    "operative": "ecc6c8c3a5f17d244c808ec070cd138c5c544b7a",
+    "incoming": "Proposed straight ahead through S-E-A-M toward and into the Bar. No incoming twist is appointed.",
+    "subsequent_twist": null,
+    "mount_transform_clearance": null
+  },
+  "same_occurrence": {
+    "native_bound_intervals": null,
+    "required_contacts": 2,
+    "registered_order": [
+      "medium_bump",
+      "little_bump",
+      "tail"
+    ],
+    "loaded_partition": null
+  },
+  "source": {
+    "exe": "277d9cbadd44247c5246e97564394be628b4db94",
+    "seal": "03e356429609ce12a2f623da522b338eae709c64",
+    "report": "77d7069756705ed9ff88ba15dfa23cf7802de9f7",
+    "Atlas": "2bc8260c507dc5e6b29bcbaa5a84f446fd64894d"
+  }
+}
