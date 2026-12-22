@@ -1074,3 +1074,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### CR-164 · Two curved leaves through the seated locality
 
 - [Receiving Return](gobbs-groundward-standing/curved-leaves-cr164-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr164-curved-leaves-xxxvi.json)
+- [Engineering Return and replay](gobbs-groundward-standing/curved-leaves-cr164-xxxvi.md#engineering-return) · [Signed section and reservation evidence](gobbs-groundward-standing/curved-leaves-cr164-a-b.json) · [Hallway Return](returns/gobbs-cr164-curved-leaves-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr164-curved-leaves-xxxvi/return.json)
