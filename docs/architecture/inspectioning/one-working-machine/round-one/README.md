@@ -350,3 +350,15 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 | [XXV-62 · Either leaf, then Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-62-leaves.svg) | Independent W sweeps, Bar held endpoints, retained loop and neutral preserve separate supports and refusals. |
 
 [Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/README.md) · [Signed six-crossing data](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/evidence.json) · [Joint register](joints.md#cr-173--cr-168--two-leaves-at-six-along-through-five--xxv) · [Source crosswalk](crosswalk.csv)
+
+## Continuing CR-173 · Two Leaves at SIX and Layering ZERO
+
+| Plating | Forward witness |
+| --- | --- |
+| [A24 · Plan](A24-layering-six-plan.svg) | Three repeating plan places and six Civic/Layering segment pairs. |
+| [B13 · Elevation](B13-layering-six-elevation.svg) | Signed A/B separation and FOUR remainder at each crossing. |
+| [D09 · Finite source sections](D09-layering-six-sections.svg) | Six depth-separated pairs and the unresolved loaded leaf sweep. |
+| [F18 · Heart Key and three holds](F18-key-three-holds.svg) | Independent PRETEND for Center Bar, XT, and YT with detached HIP and Bar trials. |
+| [H09 · U13 enclosure course](H09-u13-enclosure-course.svg) | Sixteen prepared square addresses and the perpendicular HERE and THERE references. |
+
+[Human furnishing and forward Return](cr173-layering-zero.md) · [Signed packet](cr173-layering-zero.json) · [Joint register](joints.md#continuing-cr-173--two-leaves-at-six-and-layering-zero)

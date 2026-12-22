@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1921" width="500" role="img" aria-labelledby="title">
+<title id="title">D09-layering-six-sections Finite source sections</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">D09-layering-six-sections   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Finite source sections</text>
+<text class="status" x="24.00" y="122.00">SEPARATED STOCK · LOADED LEAF HELD</text>
+<text class="label" x="24.00" y="157.00">Civic 0 / Layering 18</text>
+<rect class="frame" x="24.00" y="170.00" width="452.00" height="156.00"/>
+<polyline points="258.03,187.00 242.83,187.00 242.71,187.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="241.97,287.68 242.83,287.94 243.03,288.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="242.83,187.00 242.83,287.94" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,349.00 40.00,349.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="354.00">Civic segment</text>
+<polyline points="252.00,349.00 268.00,349.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="354.00">Layering segment</text>
+<polyline points="24.00,372.00 40.00,372.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="377.00">Signed separation</text>
+<text class="label" x="24.00" y="420.00">Civic 0 / Layering 114</text>
+<rect class="frame" x="24.00" y="433.00" width="452.00" height="156.00"/>
+<polyline points="256.16,450.00 244.50,450.00 244.41,450.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="243.84,550.76 244.50,550.95 244.65,551.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="244.50,450.00 244.50,550.95" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,612.00 40.00,612.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="617.00">Civic segment</text>
+<polyline points="252.00,612.00 268.00,612.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="617.00">Layering segment</text>
+<polyline points="24.00,635.00 40.00,635.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="640.00">Signed separation</text>
+<text class="label" x="24.00" y="683.00">Civic 7 / Layering 6</text>
+<rect class="frame" x="24.00" y="696.00" width="452.00" height="156.00"/>
+<polyline points="454.00,794.04 106.03,794.04 46.00,794.04" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="87.28,732.96 106.03,735.14 108.49,735.43" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="106.03,794.04 106.03,735.14" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,875.00 40.00,875.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="880.00">Civic segment</text>
+<polyline points="252.00,875.00 268.00,875.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="880.00">Layering segment</text>
+<polyline points="24.00,898.00 40.00,898.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="903.00">Signed separation</text>
+<text class="label" x="24.00" y="946.00">Civic 7 / Layering 102</text>
+<rect class="frame" x="24.00" y="959.00" width="452.00" height="156.00"/>
+<polyline points="365.36,976.00 168.58,976.00 134.64,976.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="157.98,1075.60 168.58,1076.84 169.97,1077.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="168.58,976.00 168.58,1076.84" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,1138.00 40.00,1138.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1143.00">Civic segment</text>
+<polyline points="252.00,1138.00 268.00,1138.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1143.00">Layering segment</text>
+<polyline points="24.00,1161.00 40.00,1161.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1166.00">Signed separation</text>
+<text class="label" x="24.00" y="1209.00">Civic 25 / Layering 6</text>
+<rect class="frame" x="24.00" y="1222.00" width="452.00" height="156.00"/>
+<polyline points="213.07,1239.00 235.34,1241.12 286.93,1246.03" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="230.53,1339.37 235.34,1339.93 235.97,1340.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="235.34,1241.12 235.34,1339.93" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,1401.00 40.00,1401.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1406.00">Civic segment</text>
+<polyline points="252.00,1401.00 268.00,1401.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1406.00">Layering segment</text>
+<polyline points="24.00,1424.00 40.00,1424.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1429.00">Signed separation</text>
+<text class="label" x="24.00" y="1472.00">Civic 25 / Layering 102</text>
+<rect class="frame" x="24.00" y="1485.00" width="452.00" height="156.00"/>
+<polyline points="226.97,1502.00 240.86,1503.32 273.03,1506.38" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="237.85,1602.60 240.86,1602.95 241.25,1603.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="240.86,1503.32 240.86,1602.95" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,1664.00 40.00,1664.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1669.00">Civic segment</text>
+<polyline points="252.00,1664.00 268.00,1664.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1669.00">Layering segment</text>
+<polyline points="24.00,1687.00 40.00,1687.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1692.00">Signed separation</text>
+<text class="label" x="24.00" y="1735.00">Preceding and succeeding</text>
+<text class="copy" x="24.00" y="1761.00">Borrowed local opening has +.03 clearance in its</text>
+<text class="copy" x="24.00" y="1784.00">own chart. Same-crossing loop, elected sweep and</text>
+<text class="copy" x="24.00" y="1807.00">finite COB TIP clearance remain held for both</text>
+<text class="copy" x="24.00" y="1830.00">PUSH and PULL.</text>
+<path d="M24 1859.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1882.00">XXV ordered segments · D07/D08 preceding Stitch and</text>
+<text class="small" x="24.00" y="1900.00">finite controls</text>
+</svg>

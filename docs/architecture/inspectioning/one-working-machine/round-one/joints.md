@@ -211,3 +211,12 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | J168-32, J169-02 | [XXV-60 · Six crossings, three addresses](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-60-windings.svg). Six source cuts retain signed depth over three plan addresses. Each winding companion repeats after 96 samples. | One supported same-occurrence fixed SIX and finite Purchasing FIVE registration. |
 | J168-32, J168-35 | [XXV-61 · Six finite source sections](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-61-sections.svg). Reversed full courses restore six pairs of source section cuts. Analytic interpolation changes the marked gap with a remainder still present. | A registered section giving actual ordered material, independent 24–27 correspondence and finite receiver clearance. |
 | J168-03, J168-24, J168-35 | [XXV-62 · Either leaf, then Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-62-leaves.svg). Independent W sweeps, Bar held endpoints, retained loop and neutral preserve separate supports and refusals. | The mounted leaf, held end, EYES and signed section of actual supported through-Purchase with COB TIP clearance. |
+
+## Continuing CR-173 · Two Leaves at SIX and Layering ZERO
+
+| Current witness | Smallest remaining joint |
+| --- | --- |
+| [A24 / B13](cr173-layering-zero.md#forward-crossing-comparison) · Three plan places, six signed gaps | Sign, scale, and phase for a registered 24–27 interval at one exact Crossing. Retain the five adverse controls. |
+| [D09](D09-layering-six-sections.svg) · each restored independent election | Supported same-occurrence curved leaf and EYES, preceding and succeeding finite apertures, and first interference measured along the COB TIP sweep. |
+| [F18](F18-key-three-holds.svg) · three PRETEND holds and detached hip angles | Head or Tail Purchasing Angle increment on the same discrete TURN as the measured XT/YT UP-OVER variation and signed Key-to-Cylinder support. |
+| [H09](H09-u13-enclosure-course.svg) · authored U13 office and sixteen prepared addresses | Map the actual sixteen square corners through the continuous enclosure, staged Observationing Harbor, reliable first-PUFFING OFFSET and reciprocal Sail Cloth receipt. |
