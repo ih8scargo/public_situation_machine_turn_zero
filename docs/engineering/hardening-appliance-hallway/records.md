@@ -1757,3 +1757,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · TWO PURCHASES
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-two-purchases-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-two-purchases/entry.json). B-first reciprocal obstruction, own practice and recipient comparison.
+
+## Bill Green XXVI · Continuing CR-173 · Two Purchases
+
+[ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7970549559) · [Forward staging and reciprocal handoff](../../architecture/inspectioning/one-working-machine/round-one/cr173-two-purchases.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-two-purchases/return.json). The earlier Monitor and TABLE operands reconstruct the two-center distance. The explicit guide, reserve and contact tests add a reproducible reversible alternative and a finite lower-rim refusal. Current owner-local geometry remains unregistered across the mounted receiver.

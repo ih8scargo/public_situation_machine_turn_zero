@@ -408,3 +408,7 @@ The earlier XXV-60 phrase “three plan addresses” records three Civic course 
 | [XXV-70 · Return is field by field](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-70-returns.svg) | Camera Return, proposal reset, withdrawal and BACK retain separate readbacks. Native missing signed LOCK refuses. |
 
 [Reciprocal Build Plan Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md) · [Before/after evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--human-re-sounding-build-plan--xxv) · [Source crosswalk](crosswalk.csv)
+
+## Continuing CR-173 · Two Purchases
+
+[F21 · Two purchases at the bore](F21-two-purchases.svg) carries the continued A-first source, two detachable TABLE routes and the shifted control. [Historical reconstruction and recipient handoff](cr173-two-purchases.md) · [Signed packet and removal comparison](cr173-two-purchases.json) · [Remaining common registration](joints.md#continuing-cr-173--two-purchases)
