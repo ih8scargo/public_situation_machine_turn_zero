@@ -1,8 +1,8 @@
 {
   "id": "earline-head-cr168-calibrationing",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "5bcf7d4b82d982095c211ef7aae374489f0c37c8",
-  "scope": "Continuing Round ONE independent Head A calibration, THREE Bumps, OAG/Pointingable and Ribbon/Slate source and phone plate inspection.",
+  "baseline": "7d45019693a56ff6fd7d4e0322d0409dcd7f2286",
+  "scope": "Continuing Round ONE Head A Platings. Establish the evidence required for two ordered contacts along the straight Ribbon through S-E-A-M into the Bar, on one elected receiving Line and one material occurrence.",
   "authority": {
     "commit": "ecc6c8c3a5f17d244c808ec070cd138c5c544b7a",
     "path": "docs/correspondencing/conjoint-cr168-round-one-calibrationing-three-bumps-ribbon-passageway-2026-12-21.md",
@@ -10,11 +10,11 @@
     "sha256": "a245c2ade8efe6c8843704b573dddfdb4065eb6df0a82307f6b34ed9060d9b44"
   },
   "executable": {
-    "commit": "5bcf7d4b82d982095c211ef7aae374489f0c37c8",
-    "profile": "Documentary only. Source-level read of existing 277d9cbadd44247c5246e97564394be628b4db94 sealed at 03e356429609ce12a2f623da522b338eae709c64."
+    "commit": "7d45019693a56ff6fd7d4e0322d0409dcd7f2286",
+    "profile": "Documentary continuation. Exact native source and prior J06 witness, with no native execution or physical trial in this batch."
   },
   "register": {
-    "commit": "5bcf7d4b82d982095c211ef7aae374489f0c37c8",
+    "commit": "7d45019693a56ff6fd7d4e0322d0409dcd7f2286",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -182,7 +182,9 @@
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.svg",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/ribbon-contact.svg",
-    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-calibrationing.py"
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/generate-calibrationing.py",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.md",
+    "docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-ordered-contacts.svg"
   ],
   "witnesses": {
     "local": "Source-generated SVG inscriptions, exact frame and plate-to-source comparisons, explicit YELLOWs.",
