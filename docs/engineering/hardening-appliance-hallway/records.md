@@ -1723,3 +1723,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-173 · ONE Handle, ONE TABLE and U13 Passageing
 
 [Public Human instructioning and XXVI Re-Standing receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7968200109) · [Five Round ONE SVGs and forward Return](../../architecture/inspectioning/one-working-machine/round-one/cr173-one-handle.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-one-handle/return.json). U13 Passageing from Monitor through Groundward, Valve–Collar, U UPSTANDING and sacral PITTONING to the 180° Cloth. A→B→A Correspondencing, reciprocal B conditioning, and the reliable first-PUFFING OFFSET persist as appointed. Retained finite Handle/Table, curved leaf and Caging qualifications.
+
+## Bill Green XXV · Round ONE · TWO Leaves at SIX along through FIVE
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-six-five-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-six-five/entry.json). Independent six-crossing and winding comparison at the Bill Archway.
