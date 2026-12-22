@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1132" width="500" role="img" aria-labelledby="title">
+<title id="title">F11-seventh-oag SEVENTH stations and OAG</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F11-seventh-oag   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">SEVENTH stations and OAG</text>
+<text class="status" x="24.00" y="122.00">Three Native VII intervals · separate Pan</text>
+<text class="status" x="24.00" y="143.00">Station 24</text>
+<text class="label" x="24.00" y="178.00">Fixed SIX and the VII→VIII boundary</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="240.00"/>
+<polyline points="219.29,316.69 216.24,314.54 213.97,312.09 212.57,309.43 212.10,306.67" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="219.29,316.69 216.24,314.54 213.97,312.09 212.57,309.43" fill="none" stroke="#674480" stroke-width="2.3"/>
+<circle cx="219.29" cy="316.69" r="4" fill="#674480"/>
+<circle cx="216.24" cy="314.54" r="4" fill="#674480"/>
+<circle cx="213.97" cy="312.09" r="4" fill="#674480"/>
+<circle cx="212.57" cy="309.43" r="4" fill="#674480"/>
+<polyline points="212.10,306.67 212.57,303.90 213.97,301.24 216.24,298.79 219.29,296.65" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="250.00,393.00 330.11,346.75" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="169.89,346.75 250.00,300.50" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,300.50 330.11,254.25" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="169.89,254.25 250.00,208.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,393.00 250.00,300.50" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="169.89,346.75 169.89,254.25" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="330.11,346.75 330.11,254.25" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,300.50 250.00,208.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,393.00 169.89,346.75" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,300.50 169.89,254.25" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="330.11,346.75 250.00,300.50" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="330.11,254.25 250.00,208.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,413.00 80.76,413.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="92.76" y="418.00">2 EX-TENTS</text>
+<polyline points="24.00,454.00 40.00,454.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="459.00">Native VII 24→28</text>
+<polyline points="252.00,454.00 268.00,454.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="459.00">24→27 and node marks</text>
+<polyline points="24.00,477.00 40.00,477.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="482.00">VIII from station 28</text>
+<polyline points="252.00,477.00 268.00,477.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="482.00">Fixed SIX</text>
+<text class="label" x="24.00" y="525.00">Table reference and Gauge plane</text>
+<rect class="frame" x="24.00" y="538.00" width="452.00" height="245.00"/>
+<polyline points="265.96,597.83 344.79,600.81" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="155.21,693.71 191.63,701.15" fill="none" stroke="#235880" stroke-width="2.3"/>
+<circle cx="190.14" cy="745.00" r="4" fill="#ac4629"/>
+<polyline points="298.31,555.00 287.52,569.77 265.96,599.32" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="340.28,643.92 340.28,643.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,765.00 117.33,765.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="129.33" y="770.00">1 EX-TENT</text>
+<polyline points="24.00,806.00 40.00,806.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="811.00">Offered marked slope</text>
+<polyline points="252.00,806.00 268.00,806.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="811.00">Gauge return ray</text>
+<polyline points="24.00,829.00 40.00,829.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="834.00">Blocked Pan Station 24</text>
+<polyline points="252.00,829.00 268.00,829.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="834.00">Native R59 FOUR</text>
+<polyline points="24.00,852.00 40.00,852.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="857.00">W SEAM</text>
+<text class="label" x="24.00" y="900.00">What is available</text>
+<text class="copy" x="24.00" y="926.00">Three sampled chords each measure .254845</text>
+<text class="copy" x="24.00" y="949.00">EX-TENT. The radius-1.30 arc develops .765763209</text>
+<text class="copy" x="24.00" y="972.00">overall. Table center to support 1 reverses all</text>
+<text class="copy" x="24.00" y="995.00">signed components. The Gauge crosses .066900188</text>
+<text class="copy" x="24.00" y="1018.00">EX-TENT of Seat-back. The acquired</text>
+<text class="copy" x="24.00" y="1041.00">same-occurrence mark remains open.</text>
+<path d="M24 1070.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1093.00">Floatationing Native VII source · separate</text>
+<text class="small" x="24.00" y="1111.00">ClaspedSections Pan refusal · native OAG Table references</text>
+</svg>

@@ -120,3 +120,15 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | Existing prior receipts, retained Regard and separate bodily ZERO references | Same-Pocketing second Confirmationing | Actual first appointment and distinct second signed PINNING with retained source, authority, Footing and TURN. |
 
 [Forward Return](cr170.md)
+
+## CR-171 · Purchasing · SEVENTH · Detents
+
+| Available read | Open joint | Decisive operand |
+| --- | --- | --- |
+| G and projected W, eight surveyed Door courses, repeat selection and restored Regard | O2/O3 identity, actual Rim or Post fit into FIVE | Explicit source/receiver addresses, same owner-local pivot and finite supported contact. |
+| /01 Tail cut and 44.460823° C→Foot control | Fitted FOUR-by-FOUR to surveyed Door, authorized File File and occupied turn | Existing signed mounted transform, held Toe/section and loaded receiving Foot. |
+| Native VII 24→27 with inverse, scope of seam 28 | Actual PRETENDING reception through SEVENTH | Registered same-occurrence support, distinct from Pan Station 24 and archived letters. |
+| Marked NINTH Table displacement and fixed Gauge ray | Actual qualified COB mark and OAG sensor | Same marked receipt, signed depth and mechanical receiver. |
+| Inaugural THUNK, held drawer, one native text CLICK and separate elective Sounding | Two coupled, signed SEVENTH detents and actual Tone | Both finite contacts and times in one allowed phase with an audible witness. |
+
+[Forward Return](cr171.md)
