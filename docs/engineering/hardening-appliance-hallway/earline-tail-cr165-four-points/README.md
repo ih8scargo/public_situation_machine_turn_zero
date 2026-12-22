@@ -1,0 +1,52 @@
+# CR-165 · EARLINE FROM HERE, FROM HERE · Tail B
+
+B first FROM DOWN UNDER, seated in the ordinary NINTH Receiving locality. ONE Sounding Rod last evidenced at Head A, S. This is the independent Tail read from the CR-165 [PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a889f7d28e1d9c3a2ee07cd9e907f696f1ce319d/docs/correspondencing/conjoint-cr165-four-points-hit-miss-alongside-with-2026-12-21.md), the prior [BE-HOLDING Return](../earline-tail-cr164-be-holding/README.md) and the [Receiving Return](receiving.md). The [signed evidence](evidence.json), [YELLOW register](register.md) and [Motor Cards](motor.md) travel together.
+
+## Same occurrence, changed office
+
+Both owner-local lanes entered ordinary NINTH in **B → A**, beginning below Ground at the /02 foot. In each, select *Read ordered authored addresses*, address 1, then *Trace this Letter through the Appliance*. Watch Cage → Road, return Road → Cage, and restore Cage → Road. Use the terminal index for the separate count check. The first occurrences remain distinct even where the filed geometry is shared.
+
+| Retained owner-local lane | File / TERM prefix | Address 1 → terminal identity prefix | Result |
+| --- | --- | --- | --- |
+| 17 | /02 · `9bb11aa2` | `0601c4cd` → `ea64997b` (address 17) | Exact Return, focus on Conjoint summary, same TURN 1 after reload, zero new detents and reciprocal debit |
+| separate 31 | /02 · `451f3a29` | `c5f10b13` → `5e7b14ab` (address 31) | Exact Return, focus on Conjoint summary, same TURN 1 after reload, zero new detents and reciprocal debit |
+
+At TURN 1 the forward trace starts with authored identity and asks first for the ordered Cage face and transverse frame. Road then binds the computational Head from `twentieth-c-relationings.json#/paths/c-cage/0`. The terminal Tail is ALONGSIDE WITH this reading, holding the receiver pivot for the angle from ordered terminal Road direction toward signed receiver U. Reverse the same occurrence and the receiving Longhouse fit becomes the principal question and first obstruction. Its finite Wall and Near reference now support the receiver-to-Cage inquiry, with the same Tail supplying the signed Road pivot and the Head retained at the other end. The angle changes from +129.431440432° to −129.431440432° about A +Y / B −Z. The ordered Cage MISS persists, UV (3.324615, 4.334152), signed t=+1.137712 forward and −1.137712 reverse. A parallel line gives no unique intercept on the recorded Slate and Screen planes. Returning to forward restores the entire course and leaves the address, TERM, receipt, TURN, detent and budgets invariant. This is an actual change of office in the native reading. The renderer still reports an unregistered transverse Letter orientation and no cross-owner material receiver.
+
+The four A–A, A–B, B–B and B–A surveyed roles remained readable for each retained owner. The B-side initiating controls were exercised with touch and keyboard. Frame FROM DOWN UNDER and Return preserve the entry pose. Both charts passed all six offset modes, each through five 90° controls to 450° and reset to 0°. The exact signed histories from the entering executable include the displaced origin and both lateral orders. They report geometric readbacks and reversals. The civic N readout remains proper-handed (+1) with applied material roll NIL.
+
+A separate isolated 31 lane observed eleven phases from before election through reload. Before the guarded forward action, TURN stayed 0 through optical approach, pending draft, elected line and locked Cross. The explicit valid action advanced that fixture once, TURN 0 → 1. Changed optical preview, wrong native B face, foreign owner, reverse material attempt and repeated advance were challenged in that lane. The other owner retained TURN 0 after reload. The separate authenticated ordinary Hailing controls preserve optional, absent, foreign, withdrawn and replayed cases. Each direction requires its own sender and receiver election. Those informational receipts leave both owners at TURN 0.
+
+## FOUR point alternatives
+
+The exact entering executable is `484ae68623f7d7994bdce5d42d2f8c789053c653`, sealed at `49f52f94eb436fd78af469b7065ecb4fcd606fae`. Gobbs’s CR-165 Receiving tip `aa39e4f6b301f006291df9b8a96a8535da074b69` adds documents relative to this executable. The full focused suite passed 77 native tests. For the source, see [TraversalingPurchase.medium](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/484ae68623f7d7994bdce5d42d2f8c789053c653/lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex#L42-L65) and [EmbodiedRegarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/484ae68623f7d7994bdce5d42d2f8c789053c653/lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex#L199-L321).
+
+- **Existing upper geometry.** A Eye goes from (3, 1.63, −3) toward Eye tip (3, 1.63, −1.7), with a two-sided arrowhead drawn back at z=−1.86. B Eye is (6, 2.02, −1.23) toward (6, 3.32, −1.23). Those transverse drawing points have no separately filed anatomical origins. The native resolver compares this one Eye and the Sacral ray. At 0° it resolves A (3, 1.63, −2.288269231), B (6, 2.731730769, −1.23), with signed t=+0.711730769, s=+1.033049591 and residual 4.44×10⁻¹⁶ EX-TENT. At +12° about the Sacral reference it resolves A (2.815638306, 1.63, −2.307646426) and B (5.815638306, 2.712353574, −1.23) with the same parameters. The independently registered Projectioning Light holds its A origin (3, 3.63, −1), direction (−.321036874, −.269105802, +.908029401), and the signed B counterpart from (6, 4.02, −3.23). The native re-referenced plane through the resolved point is a separate object from the finite registered Screen and the flat Slate reading.
+- **Reading 1, two trial Eye origins and two Hip references.** Take pair origins at ±.03 EX-TENT along A +X around the native Eye. This is a PRETEND demonstration of two independently signed rays of one model. It supplies neither a measured pair nor a human accessibility criterion. With fixed origins above, the lower trial raises YT .050 from equal y=1.18 and then centers both hips by −.025 A Y / +.025 B Z. YT stays higher by .050 in the local body direction, the native midpoint is restored, Seat and Sacral reference stay fixed, and same/local transverse axes retain their direction. Upper convergence is a ray intersection. Lower centering carries ordered readiness about the pivot. Each assignment survives on its own evidence. [Groundward Gallery hip source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/484ae68623f7d7994bdce5d42d2f8c789053c653/lib/public_situation_machine_turn_zero/architecture/at_rest_groundward_gallery.ex#L345-L367)
+- **Reading 2, FOR Head as a distinct defining office.** The authored route provides a candidate defining endpoint, A (4.275128257, .495552166, −2.947043475), B (7.275128257, 2.072956525, −.095552166). Head is principal at the Road leg when asking what identifies the forward authored course. The native Eye is a bodily ray origin. The Seat and Sacral PITTONING register the seated frame, and the terminal Tail/receiver holds the material pivot needed by the signed angle. A point can become principal in its own inspection while retaining its distinct reference in another. The fitted Head viewpoint and two measured Eye origins remain open. The two role owners retain independent HEREs. The EIGHTH Eye region is a separate mutually elected informational locality.
+
+### Upper finite comparison
+
+Model units are EX-TENTS. A finite Screen center (3, .4, −1), basis (+X, −Y, −Z), half extent 2, and signed B center (6, 4.02, 0), basis (+X, +Z, −Y). The same proper signed chart carries points with `(x+3,z+5.02,.4−y)` and directions with `(dx,dz,−dy)`. Evidence gives complete origins, unit directions, closest points, residuals, intercepts and margins in each chart. Independent tests require t,s ≥ 0 and a residual ≤ 10⁻⁹ EX-TENT in the paired demonstration. For Screen interception use t ≥ 0 and margin `2−max(|u|,|v|)` ≥ 0. The finite Screen and the resolved target remain independent operands.
+
+| Trial in A and B | Eye-pair t, s and residual | Finite Screen |
+| --- | --- | --- |
+| Screen center | +2.348148, +2.348148 · residual <10⁻¹² | Both HIT, UV (0,0), margin +2 |
+| Civic COB beyond Screen, A (3,6.13,1.5) / B (6,6.52,−5.73) | +6.364032, +6.364032 · target HIT, residual <10⁻¹² | Both MISS at t=+2.828459, UV (±.016667, −3.23), margin −1.23 |
+| Parallel distinct | No unique parameters, separation .060 | Both individually HIT, margin +.770 |
+| Displace one Eye .050 in local height and hold aim | +2.335051, +2.361246 · skew residual .042590226 | Both individually HIT, at different points |
+| Reverse the second ray | +2.348148, −2.348148 · line residual <10⁻¹² | First HIT, second behind origin |
+| Near edge, then shift Screen −.250 X with aim held | +3.039375, +3.001633 · same target HIT | Both change from +.100 HIT to −.150 MISS. Restore Screen to recover +.100. |
+
+```text
+Plan, local A X–Z                     Elevation, local A Y–Z
+Eye origins around X=3 at Z=−3        Civic COB Y=6.13, Z=+1.50
+  2.97 ↘    ↙ 3.03                          ↗
+  finite Screen at Z=−1               Rays pass its plane at Y=3.63
+  center aim meets X=3                Screen upper edge is Y=2.40
+  COB aim crosses at X=3±.016667      Eye origins both Y=1.63, Z=−3
+```
+
+**Consultationing.** The smallest discriminating addition is a same-occurrence declaration of each candidate’s office and a signed measurement of two origin-plus-direction pairs in the seated body frame, with independently registered FOR Head and a finite Screen frame. Signed non-degenerate rays recover a point and expose the near/through distinction. Separately report the actual XT/YT offsets to the fixed Sacral datum before and after centering. A missing independent Eye origin defeats identification of a measured pair. A stable authored Head under change of aim supports a distinct office. Reversal and displacement above make the differences inspectable without inferring membership by counting points, requiring equal half-extents or assuming a shared plumb line. HALF FOR HERE and HALF FOR PRETENDING remain functional offices. The two owner-local elections and Human-directed Light withdrawal carry. Physical fitment, ordinary standalone actual speech and public acceptance remain YELLOW.
+
+**COMMON ONWARD.**
