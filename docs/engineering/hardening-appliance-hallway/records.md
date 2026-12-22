@@ -952,3 +952,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [SCOOP, Hand, Recursioning and Sail Cloth Receiving Return](../../architecture/inspectioning/one-working-machine/cr173-tail-b/loaded-rest/receiving.md).
 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [SCOOP, Hand, Recursioning and Sail Cloth signed Return and four SVG Re-Platings](../../architecture/inspectioning/one-working-machine/cr173-tail-b/loaded-rest/README.md) · [A–I Build Plan crosswalk](../../architecture/inspectioning/one-working-machine/cr173-tail-b/loaded-rest/crosswalk.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Loading the Machine · SCOOP, Hand and Sail Cloth Receiving Return](earline-head-cr173-scoop/receiving.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Loading the Machine signed Return](earline-head-cr173-scoop/README.md) · twelve seated PRETEND stages, source-addressed Touch and separate Door Regard, Pointer/Wrist, Cloth receipt held and ordinary Return.

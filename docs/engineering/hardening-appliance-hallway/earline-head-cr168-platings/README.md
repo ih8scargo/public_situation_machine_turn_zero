@@ -49,3 +49,7 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 ## CR-173 / CR-168 · TWO LEAVES AT SIX ALONG THROUGH FIVE
 
 [Head A signed Return](../earline-head-cr173-six/README.md) · [Civic and Layering plan](../earline-head-cr173-six/crossings.svg) · [Signed depth sections](../earline-head-cr173-six/sections.svg) · [Independent leaf elections](../earline-head-cr173-six/two-leaves.svg).
+
+## CR-173 / CR-168 · Loading the Machine
+
+[Head A seated PRETEND Return](../earline-head-cr173-scoop/README.md) · [SCOOP](../earline-head-cr173-scoop/seat-and-scoop.svg) · [Pointer, Wrist and Hand](../earline-head-cr173-scoop/hand-and-rafting.svg) · [Sail Cloth and Return](../earline-head-cr173-scoop/sail-cloth-and-return.svg) · [Ordinary NINTH](../earline-head-cr173-scoop/ordinary.svg).
