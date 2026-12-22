@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
+    EmbodiedRegarding,
     FurnishingSurface,
     SameMaterialSource
   }
@@ -38,6 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
     %{
       authority: @authority,
       chart: chart,
+      sacral_comparison: sacral_comparison(chart),
       diameter: %{
         source: "AtRestTableGauge.table_reference/3 · table-left → table-right",
         center: CardRelationings.point(center, chart),
@@ -183,6 +185,24 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
   defp from_polar(origin, %{range: r, radians: theta, up: h}, axes),
     do: CardThreshold.resolve([r * :math.sin(theta), r * :math.cos(theta), h], origin, axes)
 
+  defp sacral_comparison(chart) do
+    read = fn degrees ->
+      degrees
+      |> EmbodiedRegarding.read("nearPlane", nil, chart)
+      |> Map.take(~w(degrees axis seat sacral eye light))
+    end
+
+    neutral = read.(0)
+    turned = read.(12)
+
+    %{
+      neutral: neutral,
+      turned: turned,
+      eye_travel: norm(sub(turned["eye"]["origin"], neutral["eye"]["origin"])),
+      source: "EmbodiedRegarding.read/4 · nearPlane · detached Sacral PRETENDING"
+    }
+  end
+
   defp authored(tuple, cards) do
     draft = FurnishingSurface.read(cards)
     preview = tuple.reseating_purchase.prepared
@@ -199,6 +219,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
   defp draft_addresses(%{"marks" => marks, "source" => %{} = source} = ledger, preview) do
     %{
       phase: "authored owner-local draft",
+      pocket: get_in(ledger, ["region", "pocket"]),
+      adjacency_count: max(0, length(marks) - 1),
       file: file(source["descriptor"]),
       term: ledger["revision"],
       addresses: addresses(marks, nil, nil),
@@ -220,6 +242,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
 
       %{
         phase: "retained owner-local occurrence",
+        adjacency_count: max(0, length(marks) - 1),
         turn: binding.turn,
         predecessor: binding.predecessor,
         pocket: binding.pocket,
@@ -227,7 +250,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         file: file(binding.file),
         term: binding.term,
         addresses: addresses(marks, head, filed.section.head),
-        road: Map.take(borders, [:shape, :geometry, :material_debit]),
+        road: Map.take(borders, [:shape, :geometry, :material_debit, :oag_arrival]),
         head: filed.section.head,
         tail: filed.section.tail,
         receiving: filed.section.receiver,
@@ -255,6 +278,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         predecessor: if(address > 1, do: address - 1),
         successor: if(address < count, do: address + 1),
         glyph: mark["mark"],
+        identity: identity,
         authored_head: bound == true,
         position: if(bound, do: geometry.point),
         position_source: if(bound, do: geometry.source),

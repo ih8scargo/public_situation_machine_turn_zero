@@ -1376,7 +1376,7 @@
           <details data-seated-yaw>
             <summary>Seated yaw and view comparison</summary>
             <button type="button" data-seated-yaw-reset disabled>Reset this view to entry</button>
-            <button type="button" data-seated-yaw-pivots disabled>Compare fixed Eye and camera orbit</button>
+            <button type="button" data-seated-yaw-pivots disabled>Read fixed Eye, camera orbit, OAG and Sacral pivots</button>
             <p data-seated-yaw-status role="status"></p>
             <pre data-seated-yaw-reading aria-label="Signed pivot comparison" tabindex="0" hidden style="white-space:pre-wrap"></pre>
           </details>
@@ -1685,7 +1685,19 @@
               </select>
             </label>
             <label>Authored address <select data-tuple-authored-address></select></label>
+            <button type="button" data-tuple-action="address-previous" disabled>Previous authored address</button>
+            <button type="button" data-tuple-action="address-next" disabled>Next authored address</button>
             <p data-tuple-address-status role="status"></p>
+            <details data-tuple-material-details>
+              <summary>Trace this Letter through the Appliance</summary>
+              <label>Course direction
+                <select data-tuple-material-direction>
+                  <option value="forward">Cage toward Road</option>
+                  <option value="reverse">Road toward Cage</option>
+                </select>
+              </label>
+              <ol data-tuple-material-course aria-label="Same Letter course"></ol>
+            </details>
             <details>
               <summary>All ordered addresses</summary>
               <table>

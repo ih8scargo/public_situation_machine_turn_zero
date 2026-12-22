@@ -60,11 +60,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCageRay do
         prepared_table: tuple.gallery_handle.handle.placement.toward_table,
         screen_reference: screen,
         body_relative_screen: tuple.gallery_handle.bodies.a.screen_local,
-        center_upright_trial: %{
-          slate: ProjectioningManifold.incidence(slate.corners, center, upright),
-          cage: ProjectioningManifold.incidence(cage.corners, center, upright),
-          screen: ProjectioningManifold.incidence(screen.corners, center, upright)
-        },
+        center_upright_trial:
+          passage_trial([slate: slate, cage: cage, screen: screen], center, upright),
+        center_reverse_trial:
+          passage_trial([screen: screen, cage: cage, slate: slate], center, scale(upright, -1)),
         letter_order:
           Enum.map(tuple.caging.glyphs, fn glyph -> Map.take(glyph, ~w(id index interval)) end),
         retained_letter_count: length(tuple.caging.glyphs),
@@ -120,6 +119,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCageRay do
           "Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase."
       }
     }
+  end
+
+  defp passage_trial(faces, center, direction) do
+    Map.new(faces, fn {id, face} ->
+      {id, ProjectioningManifold.incidence(face.corners, center, direction)}
+    end)
   end
 
   defp road(occurrence, authored, tuple) do

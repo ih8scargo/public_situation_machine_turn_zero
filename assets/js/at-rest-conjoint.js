@@ -659,6 +659,8 @@ export class AtRestConjoint {
     this.restoreIndex(false)
     this.tupleship.suspend(false)
     this.resume = this.chart || "A"
+    this.restoreInspectionView({chart: "A"})
+    delete this.panel.dataset.chart
     this.chart = null
     this.request = this.token = null
     this.references.clear()
@@ -697,7 +699,7 @@ export class AtRestConjoint {
       this.request = null
       if (!panel.open) return
       if (context !== appliance.context || refusal) {
-        this.release(false, false)
+        this.release(false, context === appliance.context)
         this.status.textContent = refusal || "The signed source changed. Recover its current View A."
         return
       }
@@ -769,15 +771,19 @@ export class AtRestConjoint {
       {...view, center: view.center.toArray()},
       {yaw: view.yaw + Math.PI / 12, elevation: Math.min(view.elevation + Math.PI / 36, Math.PI / 2 - .03)}
     )
-    const {origin, axes} = this.measurement.tupleship.frame
+    const {frame: {origin, axes}, five_seven: {oag, sacral_comparison: sacral}} =
+      this.measurement.tupleship
     const signed = (v, base) => axes.reduce((point, axis, i) =>
       point.map((coordinate, j) => coordinate + v[i] * axis[j]), base)
     const format = vector => vector.map(value => value.toFixed(6)).join(", ")
-    const travel = eye => Math.hypot(...eye.map((v, i) => v - starting.eye[i])).toFixed(6)
+    const travelFrom = (from, to) => Math.hypot(...to.map((v, i) => v - from[i])).toFixed(6)
+    const travel = eye => travelFrom(starting.eye, eye)
     this.yawReading.textContent = [
       `View ${this.chart}. Signed yaw axis ${format(signed(yawAxis, [0, 0, 0]))}. Signed elevation axis ${format(signed(elevationAxis, [0, 0, 0]))}.`,
       ...[["Current camera", starting], ["Orbit about fixed target", orbit], ["Look from fixed Eye", fixedEye]].map(([label, pose]) =>
-        `${label} · Eye ${format(signed(pose.eye, origin))} · Eye travel ${travel(pose.eye)} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`)
+        `${label} · Eye ${format(signed(pose.eye, origin))} · Eye travel ${travel(pose.eye)} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`),
+      `Orbital OAG PRETENDING · signed reference ${format(oag.origin)} · East / North / UP ${oag.axes.map(format).join(" / ")} · target ${format(oag.here.toward)}. Invariant ${oag.here.invariant.toFixed(2)} · apparent ${oag.here.trials.map(row => row.apparent.toFixed(2)).join(" / ")} EX-TENTS. Displaced reference ${format(oag.displaced_control.displaced)} · reference travel ${travelFrom(oag.origin, oag.displaced_control.displaced)} · fixed-origin inverse residual ${oag.displaced_control.wrong_fixed_origin_residual.toFixed(6)}.`,
+      `Embodied Sacral PRETENDING · pivot ${format(sacral.turned.sacral)} · signed axis ${format(sacral.turned.axis)} · Eye ${format(sacral.neutral.eye.origin)} toward ${format(sacral.turned.eye.origin)} · direction after rotation ${format(sacral.turned.eye.direction)} · Eye travel ${sacral.eye_travel.toFixed(9)}. Seat ${format(sacral.turned.seat)} and Light ${format(sacral.turned.light.origin)} stay fixed at ${sacral.turned.degrees}°. ${sacral.source}.`
     ].join("\n")
     this.yawReading.hidden = false
     this.yawStatus.textContent = "Signed comparison ready. The seated locality and live view stand."
@@ -965,6 +971,7 @@ export class AtRestConjoint {
       }
     }
     this.loadingControls()
+    if (this.tupleship.mode === "authored-addresses") this.tupleship.present()
   }
 
   loadingControls() {

@@ -33,6 +33,11 @@ export class AtRestTupleship {
     this.authoredAddress = panel.querySelector("[data-tuple-authored-address]")
     this.addressStatus = panel.querySelector("[data-tuple-address-status]")
     this.addressRows = panel.querySelector("[data-tuple-address-rows]")
+    this.addressPrevious = panel.querySelector('[data-tuple-action="address-previous"]')
+    this.addressNext = panel.querySelector('[data-tuple-action="address-next"]')
+    this.materialDetails = panel.querySelector("[data-tuple-material-details]")
+    this.materialDirection = panel.querySelector("[data-tuple-material-direction]")
+    this.materialCourse = panel.querySelector("[data-tuple-material-course]")
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
     this.output = panel.querySelector("[data-tuple-reading]")
@@ -67,7 +72,7 @@ export class AtRestTupleship {
         this.mode = "rail-corners"
       } else if (field === this.crossingView || field === this.crossingTarget) {
         this.mode = "ninth-crossing"
-      } else if (field === this.addressPhase || field === this.authoredAddress) {
+      } else if (field === this.addressPhase || field === this.authoredAddress || field === this.materialDirection) {
         this.mode = "authored-addresses"
       } else if (field === this.galleryDoor || field === this.galleryView) {
         if (this.mode !== "reciprocal-gallery") {
@@ -146,6 +151,13 @@ export class AtRestTupleship {
   }
 
   choose(action) {
+    if (action === "address-previous" || action === "address-next") {
+      const offset = action === "address-previous" ? -1 : 1
+      this.authoredAddress.selectedIndex += offset
+      this.present()
+      return
+    }
+
     if (action === "preview-return") {
       this.restore()
       if (this.mode !== "cubical") this.mode = "elevator"
@@ -757,23 +769,26 @@ export class AtRestTupleship {
     const occurrence = authored[this.addressPhase.value]
     const addresses = occurrence?.addresses ?? []
     const option = this.authoredAddress.value
-    this.options(this.authoredAddress, addresses.map(row => [row.address, row.address]), option)
+    this.options(this.authoredAddress, addresses.map(row => [row.address, `${row.address} · ${JSON.stringify(row.glyph)}`]), option)
     const selected = addresses.find(row => row.address === Number(this.authoredAddress.value))
     const status = this.appliance.context.restep
     const exactLock = status?.token && status.prepared?.draft_revision === occurrence?.term
     const format = point => point?.map(value => Number(value.toFixed(6))).join(", ") ?? "unregistered"
 
+    this.addressPrevious.disabled = !selected?.predecessor
+    this.addressNext.disabled = !selected?.successor
     this.output.textContent = `Authored addresses · Chart ${chart} · current TURN ${authored.turn}`
     this.addressStatus.textContent = selected
-      ? `${occurrence.phase}, ${addresses.length} addresses. Previous ${selected.predecessor ?? "start"}. Address ${selected.address}. Next ${selected.successor ?? "end"}. ${selected.authored_head ? "Filed authored Head" : "Individual spatial point unregistered"}${selected.position ? " at " + format(selected.position) : ""}.`
+      ? `${occurrence.phase}, ${addresses.length} addresses. Previous ${selected.predecessor ?? "start"}. Address ${selected.address}. Next ${selected.successor ?? "end"}. ${selected.authored_head ? "Filed authored Head" : "Individual spatial point unregistered"}${selected.position ? " at " + format(selected.position) : ""}. Letter ${JSON.stringify(selected.glyph)}.`
       : "No addressed authored occurrence in this selected phase."
     this.galleryDetails.textContent = [
       authored.phase_reference,
-      `File ${occurrence?.file?.label ?? "owner-local"}. Current Cross ${exactLock ? "LOCKED" : "unlocked"}.`,
+      `File ${occurrence?.file?.label ?? "owner-local"} · ${occurrence?.file?.id ?? "unregistered"}. TERM ${occurrence?.term ?? "NIL"}. ${addresses.length} addresses / ${occurrence?.adjacency_count ?? 0} adjacencies. Current Cross ${exactLock ? "LOCKED" : "unlocked"}.`,
       occurrence?.head_view ? `Prepared Head Eye ${format(occurrence.head_view.origin)} toward ${format(occurrence.head_view.eye_target)}. Filed Tail and Purchase await the forward guard.` : "",
       occurrence?.tail ? `Retained TURN ${occurrence.turn}. Head ${format(occurrence.head.point)}. Separate terminal Tail ${format(occurrence.tail.point)}. Purchasing Angle ${occurrence.signed_angle.toFixed(9)}°.` : "",
       occurrence?.road?.shape ? `Developed Road ${occurrence.road.shape.developed.toFixed(9)}. Endpoint chord ${occurrence.road.shape.end_chord.toFixed(9)}. Reciprocal debit ${occurrence.reciprocal_debit}.` : ""
     ].filter(Boolean).join("\n")
+    this.presentMaterialCourse(occurrence, selected, format)
     this.addressRows.replaceChildren(...addresses.map(row => {
       const tr = document.createElement("tr")
       for (const value of [row.predecessor ?? "start", row.address, row.successor ?? "end",
@@ -784,6 +799,59 @@ export class AtRestTupleship {
       }
       return tr
     }))
+  }
+
+  presentMaterialCourse(occurrence, mark, format) {
+    this.materialCourse.replaceChildren()
+    if (!mark) return
+    const {chart, cage_ray: {cage, longhouse, ray}, reciprocal_gallery: gallery, five_seven: territory} = this.reading
+    const reverse = this.materialDirection.value === "reverse"
+    const trial = reverse ? cage.center_reverse_trial : cage.center_upright_trial
+    const loading = this.regard.loading
+    // A matching glyph is insufficient. Never join a retained receipt to a
+    // different draft revision or reuse a Cage reading signed in the other view.
+    const elected = loading?.chart === chart && loading.mark?.identity === mark.identity &&
+      loading.authored_revision === occurrence.term && loading.source_file.id === occurrence.file?.id &&
+      loading.source_file.revision === occurrence.file?.revision ? loading : null
+    const cageFace = elected && this.regard.cageReading.find(face => face.id === elected.cage_face)
+    const section = elected?.shaft_comparison
+    const interval = section?.interval
+    const faceRows = [
+      ["Slate", cage.slate, trial.slate],
+      ["Upright Cage opening", cage.aperture, trial.cage],
+      ["Screen", cage.screen_reference, trial.screen]
+    ].map(([label, face, cut]) => `${label} · ${face.source} · ordered corners ${face.corners.map(format).join(" through ")} · signed normal ${format(face.normal)} · ` +
+      (cut ? `finite ${cut.inside ? "interior" : "miss"} at UV ${format(cut.uv)} · signed parameter ${cut.parameter.toFixed(6)}.` :
+        "no unique incidence on this signed line."))
+    const stock = cage.clearance
+    const ret = occurrence.tail
+    const door = gallery.views[chart].doors.find(candidate => candidate.id === this.galleryDoor.value)
+    const tail = ret ? `Head ${format(occurrence.head.point)}; terminal Tail ${format(ret.point)} ALONGSIDE WITH at TURN ${occurrence.turn}; Purchasing Angle ${occurrence.signed_angle.toFixed(9)}°.` :
+      "Prepared Head is a separate comparison. Tail and Purchase are NIL until guarded RE-STEP."
+    const rows = [
+      ["Authored identity", `Chart ${chart} · address ${mark.address} · Letter ${JSON.stringify(mark.glyph)} · occurrence ${mark.identity}. ${occurrence.pocket ?? "Pocket unregistered"}.`],
+      ["CUBICAL Letter Cage", cageFace
+        ? `Selected occurrence matches ordered face ${elected.cage_face}, index ${elected.cage_index} · signed anchor ${format(section?.cage_anchor)} · ${interval?.separated_by != null ? interval.separated_by.toFixed(9) + " EX-TENTS normal separation" : "finite contact unqualified"}. ${elected.refusal_detail}`
+        : "First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."],
+      ["Slate → upright passage → Screen", `${reverse ? [...faceRows].reverse().join(" ") : faceRows.join(" ")} CENTER ${format(cage.machine_center)} along ${format(reverse ? cage.upright.map(value => -value) : cage.upright)}. A ${stock.ribbon_thickness.toFixed(3)} Ribbon in the ${stock.open_axial.toFixed(3)} comparison opening is short by ${stock.full_edge_excess.toFixed(3)} EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.`],
+      ["Road and RE-SEATING", mark.position
+        ? `This occurrence binds the filed computational Head at ${format(mark.position)} · ${mark.position_source}. Transverse Letter orientation is unregistered. ${tail}`
+        : `This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. ${tail}`],
+      ["FIVE, SEVEN and ONE Projectioning Crossing", `Table diameter ${territory.diameter.length.toFixed(2)}, FOR HERE ${territory.oag.here.invariant.toFixed(2)} and FOR OVER ACROSS ${territory.oag.over_across.invariant.toFixed(2)}. Prepared TWO → THREE and reciprocal THREE ↔ FOUR have separate signed references. Loaded support remains unregistered.`],
+      ["ONE Handle and Gallery Plan Door", door
+        ? `Chart ${chart} · ${door.id} · signed ordered survey ${(reverse ? door.toward_here : door.from_here).map(format).join(" through ")}. ${door.reception.reason} The surveyed approach does not register this Letter’s transverse hand or load.`
+        : "No signed Gallery Door selected."],
+      ["Longhouse, SEVENTH S-E-A-M and reception", `Finite Longhouse Wall ${format(longhouse.wall.center)} and literal Near ${format(longhouse.literal_near.center)}. ${longhouse.required} ${ray.required} ${reverse ? "First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit." : "A common loaded section, supported Leading Toe Loops and mechanical RE-CLASPING remain unqualified."}`]
+    ]
+    if (reverse) rows.reverse()
+    this.materialCourse.replaceChildren(...rows.map(([title, detail]) => {
+      const item = document.createElement("li")
+      const name = document.createElement("strong")
+      name.textContent = title
+      item.append(name, document.createTextNode(" · " + detail))
+      return item
+    }))
+    if (mark.position) this.layer.add(marker(this.native(mark.position), 0xf7c776, 0.053))
   }
 
   present() {
@@ -1073,6 +1141,7 @@ export class AtRestTupleship {
     this.planeDetail.hidden = true
     this.crossingDetails.hidden = true
     this.reseatingDetails.hidden = true
+    this.addressReading.hidden = true
     this.galleryPlan.style.display = "none"
     this.galleryDetails.hidden = true
     this.galleryPlan.style.display = "none"
@@ -1084,6 +1153,12 @@ export class AtRestTupleship {
     this.suspend(restore)
     this.mode = this.side = this.centerSide = this.cubeSide = this.railReverse = null
     this.crossingElection = null
+    this.authoredAddress.replaceChildren()
+    this.addressRows.replaceChildren()
+    this.materialCourse.replaceChildren()
+    this.materialDirection.value = "forward"
+    this.materialDetails.open = false
+    this.addressStatus.textContent = ""
     for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis, this.plane, this.corner]) select.replaceChildren()
     delete this.panel.dataset.mode
     this.state.textContent = this.output.textContent = this.planeDetail.textContent = ""

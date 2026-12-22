@@ -64,6 +64,7 @@ async function approach(profile, touch) {
   const edit = async keys => {
     const before = await pose()
     for (const key of keys) await canvas.press(key)
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
     await page.waitForFunction(value =>
       document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(value), before)
     return pose()
@@ -170,6 +171,9 @@ async function witness(profile, touch, first) {
   const signed = panel.locator("[data-seated-yaw-reading]")
   await signed.getByText(/Orbit about fixed target.*Look from fixed Eye/s).waitFor()
   const pivotReadback = await signed.textContent()
+  assert.match(pivotReadback, /Look from fixed Eye.*Eye travel 0\.000000/)
+  assert.match(pivotReadback, /Orbital OAG PRETENDING/)
+  assert.match(pivotReadback, /Embodied Sacral PRETENDING.*Eye travel 0\.036584962/)
   const cdp = await actor.context.newCDPSession(page)
   try {
     const {nodes} = await cdp.send("Accessibility.getFullAXTree")
@@ -249,10 +253,37 @@ async function archived(profile, marks, first) {
   const held = await visible()
   assert.equal(held.lightPolicy, "withdrawn")
   assert.equal(held.retained.addresses.length, marks)
+  const tuple = actor.panel.locator("[data-conjoint-tupleship]")
+  await actor.open(tuple)
+  await tuple.locator('[data-tuple-action="authored-addresses"]').press("Enter")
+  const address = tuple.getByLabel("Authored address", {exact: true})
+  const course = tuple.getByRole("list", {name: "Same Letter course"})
+  const status = tuple.locator("[data-tuple-address-status]")
+  const previous = tuple.getByRole("button", {name: "Previous authored address"})
+  const next = tuple.getByRole("button", {name: "Next authored address"})
+  await actor.open(tuple.locator("[data-tuple-material-details]"))
+  assert.ok(await previous.isDisabled())
+  await status.getByText(/Filed authored Head/).waitFor()
+  await course.getByText(/This occurrence binds the filed computational Head/).waitFor()
+  await address.selectOption(String(marks))
+  assert.ok(await next.isDisabled())
+  await course.getByText(/First unsupported physical joint/).waitFor()
+  await course.getByText(/transverse frame for this address are unregistered/).waitFor()
+  const forward = await course.locator("li").allTextContents()
+  await previous.press("Enter")
+  assert.equal(await address.inputValue(), String(marks - 1))
+  await next.press("Enter")
+  assert.equal(await address.inputValue(), String(marks))
+  await tuple.getByLabel("Course direction").selectOption("reverse")
+  const reverse = await course.locator("li").allTextContents()
+  assert.match(reverse[0], /First reverse obstruction/)
+  assert.match(reverse.at(-1), new RegExp(`address ${marks}`))
   await actor.open(actor.panel.locator("[data-seated-yaw]"))
   const changed = await actor.edit(["ArrowLeft", "ArrowUp"])
   await actor.change(first === "B" ? "A" : "B")
   const across = await visible()
+  assert.equal(await address.inputValue(), String(marks))
+  assert.deepEqual(across.retained.addresses.map(row => row.identity), held.retained.addresses.map(row => row.identity))
   assert.equal(across.retained.term, held.retained.term)
   assert.deepEqual(across.retained.file, held.retained.file)
   assert.deepEqual(across.nativeLetter, held.nativeLetter)
@@ -274,7 +305,7 @@ async function archived(profile, marks, first) {
     interval: held.retained.road.geometry.interval,
     purchasingAngle: held.retained.signed_angle,
     sameFileTermLetterAndBudget: true, incrementalDebit: across.retained.reciprocal_debit,
-    exactReturnAndReload: true
+    exactReturnAndReload: true, forward, reverse
   }
 }
 
