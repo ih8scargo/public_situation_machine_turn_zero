@@ -5145,5 +5145,19 @@
       "actualHeight": 1000,
       "screenFont": 36
     }
-  ]
+  ],
+  "verification": {
+    "focusedExUnit": {
+      "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+      "passed": 13,
+      "failures": 0,
+      "files": [
+        "at_rest_hailing_marble_test.exs",
+        "at_rest_stage_plate_test.exs",
+        "seventh_reference_test.exs"
+      ]
+    },
+    "staticPlateViews": 20,
+    "reproducibleGenerator": true
+  }
 }
