@@ -1120,3 +1120,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - [Receiving Return](gobbs-groundward-standing/cr173-native-referencing.md#receiving-return) · [Hallway Entry](entries/gobbs-cr173-native-referencing.json)
 - [Engineering Return and Immediate Recovery](gobbs-groundward-standing/cr173-native-referencing.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr173-native-referencing-a-b.json) · [Hallway Return](returns/gobbs-cr173-native-referencing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-native-referencing/return.json)
+
+### Continuing CR-173 · W S-E-A-M and CATCHING THE COB
+
+- [Receiving Return](gobbs-groundward-standing/cr173-w-seam-cob.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/cr173-w-seam-cob.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr173-w-seam-cob-a-b.json) · [Hallway Return](returns/gobbs-cr173-w-seam-cob.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-w-seam-cob/return.json)
