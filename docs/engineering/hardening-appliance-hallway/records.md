@@ -1648,3 +1648,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Continuing CR-168 TWO HALFs and COB Tip](bill-xxii-janusite-atlas/cr168-xxv/cob-tip/README.md) · [Signed operands](bill-xxii-janusite-atlas/cr168-xxv/cob-tip/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr168-cob-tip/return.json). XXV-22–26 preserve the Groundward halves, opposite rim control, two different .01 source directions and open loaded transfer.
 
 [CR-168 HALF and COB Tip Forward Return](../../architecture/inspectioning/one-working-machine/round-one/half-tip.md) · [Conjoint SVG](../../architecture/inspectioning/one-working-machine/round-one/H04-conjoint-half-tip.svg) · [Maintained Atlas](../../architecture/inspectioning/one-working-machine/round-one/README.md#half-for-here-half-over-across-and-cob-tip) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr168-half-tip/return.json). Six XXVI plates carry native seated and Groundward HALFs, R58 and two historic directed .01 source frames, the opposite-rim control, both hips and the independent 3.50 comparison. The fitted tip, actual HALF transfer and acquired Groundward Standing remain YELLOW.
+
+## Bill Green XXV · CR-169 · Eight RODDINGS and common FIFTH
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr169-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr169-fifth/entry.json). Reciprocal FIVE, surveyed ROOMINGs, FORE-oblique stock and Harbor.
