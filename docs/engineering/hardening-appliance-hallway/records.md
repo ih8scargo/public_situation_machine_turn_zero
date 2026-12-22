@@ -1513,3 +1513,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-162 seated yaw and Light corrective
 
 [Receiving and Engineering Return](bill-xxii-janusite-atlas/seated-yaw-cr162-xxvi.md) · [Signed pivot diagram](bill-xxii-janusite-atlas/cr162-seated-yaw/pivots.svg) · [Exact evidence](bill-xxii-janusite-atlas/cr162-seated-yaw/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr162-seated-yaw/return.json). Human-directed Light closure withdrawn from acceptance. Historical optical incidences carry as evidence. Pinned 10429fed / a2961cf5 reproduces B yaw .321750554→.078137554→.321750554 and 1.152702575 EX-TENTS of virtual camera travel. Fixed-Eye Look and native Sacral PRETEND retain their different pivots. Independent retained poses are a detached candidate for Human election. 29 native and 14 JavaScript tests passed.
+
+## Bill Green XXVI · CR-163 same authored material
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr163-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr163-receiving/entry.json). ONE Flag continues from the exact Gobbs 7d1d0c15 / c6a7ee9f warrant.
