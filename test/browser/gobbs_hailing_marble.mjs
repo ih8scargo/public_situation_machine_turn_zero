@@ -35,6 +35,7 @@ async function enter(profile, method) {
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
   const open = async () => {
+    await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
     await details(page.locator("#at-rest-things"))
     await press(page.locator("#at-rest-choice-ninth-perch"))
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
