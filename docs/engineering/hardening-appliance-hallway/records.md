@@ -1061,3 +1061,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-162 · FIVE and SEVEN territories and 31 authored addresses
 
 - [Receiving Return](gobbs-groundward-standing/five-seven-cr162-xxxvi.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/five-seven-cr162-xxxvi.md#engineering-return) · [Signed diameter, ordered addresses and phase trace](gobbs-groundward-standing/five-seven-cr162-a-b.json) · [Hallway Return](returns/gobbs-cr162-five-seven-addresses-xxxvi.json)
+
+### Continuing CR-162 · Seated yaw and Light corrective
+
+- [Receiving Return](gobbs-groundward-standing/seated-yaw-cr162-xxxvi.md#receiving-return) · [Engineering Return](gobbs-groundward-standing/seated-yaw-cr162-xxxvi.md#engineering-return) · [Signed A/B pivot and retained custody evidence](gobbs-groundward-standing/seated-yaw-cr162-a-b.json) · [Hallway Return](returns/gobbs-cr162-seated-yaw-xxxvi.json)
