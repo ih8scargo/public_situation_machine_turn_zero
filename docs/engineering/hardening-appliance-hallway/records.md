@@ -1668,3 +1668,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Independent CR-170 TWO ZEROES Return](bill-xxii-janusite-atlas/cr170-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr170-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr170-two-zeroes/return.json). XXV-34–37 recover the exact authored Toe order, quantify the civic U13 gap, reverse each detached flap separately, and retain the independent Tail, Post and fixed straight SIX.
 
 [XXVI CR-170 · Two ZEROES AT REST, U13 and Tail Rodding](../../architecture/inspectioning/one-working-machine/round-one/cr170.md) · [Signed measures](../../architecture/inspectioning/one-working-machine/round-one/cr170.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr170-two-zeroes/return.json). All 25 civic addresses, four Toe frames, separate authored 26→27, reliable W and detached Apron sweep refusals, and signed Tail-to-Post evidence. [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7963226763)
+
+## Bill Green XXV · CR-171 · PRETENDING FROM HERE
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr171-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr171-pretending/entry.json). VIEW B first for Purchasing, Stations 24–27, NINTH Regarding, OAG and SEVENTH Detents.
