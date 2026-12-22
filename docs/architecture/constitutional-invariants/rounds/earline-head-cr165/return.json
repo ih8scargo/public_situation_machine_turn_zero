@@ -1,9 +1,9 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr165/entry.json",
-    "commit": "a1361b5a378e0b6d6344a94f6ba4d76eabf7dfda"
+    "commit": "2666f857e5a4a0df7313d13c1e425b80c21fb64e"
   },
-  "candidate": "d686962879969b804b61c4b59c118382ff06687d",
+  "candidate": "69fc03a72a750ca844928968dff68cd8b83d3fab",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr165/entry.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr165.json",
@@ -11,11 +11,11 @@
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "executable": {
-    "commit": "65171cbf08beeb2634d337fd01a827f61e53eb03",
-    "profile": "Documentary baseline. Exact entering executable 484ae68623f7d7994bdce5d42d2f8c789053c653 at seal 49f52f94eb436fd78af469b7065ecb4fcd606fae and separately identified independently tested successors."
+    "commit": "1e811619a8de1fa33be1102fe7d76f6556adbafe",
+    "profile": "Documentary baseline. Exact entering executable 484ae68623f7d7994bdce5d42d2f8c789053c653 at seal 49f52f94eb436fd78af469b7065ecb4fcd606fae and separately identified independently tested successors. Exact connected successor checkpoint e5da2749547240d92fa21aab4b99bd1598b50faf."
   },
   "register": {
-    "commit": "d686962879969b804b61c4b59c118382ff06687d",
+    "commit": "69fc03a72a750ca844928968dff68cd8b83d3fab",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -213,15 +213,15 @@
     },
     "CI-141": {
       "standing": "held",
-      "account": "Distinct independent elections and bounded prior reciprocal read stand. Successor CR-165 workbench and consequential transfer unqualified."
+      "account": "Distinct independent elections and bounded prior reciprocal read stand. Successor integrated informational workbench passed. Consequential transfer remains unqualified."
     }
   },
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Seven focused exact native tests plus one selected exact isolated pending/withdrawn pathway case. Numerical forward and adverse controls retained.",
+      "account": "Seven entering native tests, one entering isolated pending/withdrawn pathway case, and four focused successor tests passed. Numerical forward and adverse controls retained.",
       "evidence": {
-        "commit": "d686962879969b804b61c4b59c118382ff06687d",
+        "commit": "69fc03a72a750ca844928968dff68cd8b83d3fab",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165.json"
       }
     },
@@ -229,15 +229,15 @@
       "result": "passed",
       "account": "Both signed charts, two distinct FOUR-point candidates, source-scoped YELLOW re-tread and TEN Card faces.",
       "evidence": {
-        "commit": "d686962879969b804b61c4b59c118382ff06687d",
+        "commit": "69fc03a72a750ca844928968dff68cd8b83d3fab",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165.json"
       }
     },
     "ordinary": {
-      "result": "failed",
-      "account": "Connected entering A/B principal change, finite adverse, Card previews, focus, exact Return and reload passed. Combined CR-165 successor workbench absent on source tested. Standalone speech unexecuted.",
+      "result": "passed",
+      "account": "Both exact entering and successor A/B ordinary replays preserved independent retained addresses, focus and zero-advance. Successor exposed FOUR alternatives, phase switch and adverse Bellows, both courses and reversible offsets. Standalone speech remains outside browser evidence.",
       "evidence": {
-        "commit": "d686962879969b804b61c4b59c118382ff06687d",
+        "commit": "69fc03a72a750ca844928968dff68cd8b83d3fab",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165.json"
       }
     },
