@@ -890,3 +890,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-169 · Head A · [9.47, Little ROUNDING Footing and TERM Harbor](earline-head-cr169/footing.md) · [Signed stock and retained history comparisons](earline-head-cr169/footing-evidence.json).
 
 - CR-170 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Two ZEROES and reciprocal Tail PINNING Receiving Return](../../architecture/inspectioning/one-working-machine/cr170-tail-b/receiving.md).
+
+- CR-170 · EARLINE FROM HERE, Head A · [TWO ZEROES, U13, fixed WEDGING and Tail RODDING](earline-head-cr170/README.md) · [Signed Toe, fold and eight-Post controls](earline-head-cr170/evidence.json).
