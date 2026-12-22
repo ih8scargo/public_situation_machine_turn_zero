@@ -1,0 +1,263 @@
+{
+  "entry": {
+    "commit": "121d3614c390fb7cf3d2e434d6a22052b6b52298",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr173-resounding/entry.json"
+  },
+  "candidate": "c21c2394525f7e87a2f244ef9406a0976d9d363e",
+  "register": {
+    "commit": "c21c2394525f7e87a2f244ef9406a0976d9d363e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "executable": {
+    "commit": "400e259d0ff88f539891bbcb59a346ccbd64493a",
+    "profile": "Static signed geometry with detached state ledger. No native state writer, material acquisition or actual TURN."
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr173-resounding/entry.json",
+    "docs/architecture/inspectioning/one-working-machine/round-one/README.md",
+    "docs/architecture/inspectioning/one-working-machine/round-one/crosswalk.csv",
+    "docs/architecture/inspectioning/one-working-machine/round-one/joints.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/generate.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-68-pointer-bore.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-69-correct-twice.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-70-returns.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/receiving-cr173-resounding-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. NO MOTOR TURN WITHOUT RE-STEPPING.",
+    "Actual Voicing Boxing origin, measured finite Slit, loaded Cage/Slate/Screen and downstream support require source-bound registration. Machine-side S-E-A-M, FT/TF, registry, stock, acceptance and release remain held where unqualified.",
+    "ONE Flag with XXVI. ONE Rod last evidenced Head A at S.",
+    "Mounted Toe and Doll transform, independent COB pointing, attachment/load and seated optical flatness require their qualified same-occurrence evidence.",
+    "Authorized Hailing metadata, owner-local saved TWO and Facing, receiving grant and a separate optional Hailing receipt retain their offices. No Marble mount, automatic acquisition or material TURN.",
+    "Actual Computer is the Human's ordinary device. Stage placement, whole guide mounting, Pad/Bar/FOR–FOUR same-occurrence qualification and selected Near Aperture to authorized LOCK require evidence.",
+    "Round ONE only; four differentiated Standings, no new constructioning, consequential TURN or advancement; Human Regarding and corrections continue."
+  ],
+  "dispositions": {
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The civic and authored Toe distinctions and U13 history carry through the separately retained source packet."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Withholding, proposal correction, consequence and the original availability retain their separate offices."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Each signed origin, proposal and section inverse restores the earlier geometry on its own basis. RE-SOUNDING remains separately authorized."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Detached Regard revision remains distinct from TERM and material TURN. Earlier ordinary TURN 0 comparisons are attributed."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Original and prior material and owner-local Tail references retain their identities. No writable owner transfer is claimed."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Monitor Pointer and Table bore carry measured separation, independent signed frames and adverse cuts."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "FROM and TOWARD remain independent Bar references with distinct outcomes and exact companion inverses."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The original furnished Particular persists through the two detached display adjustments with no String replacement."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Finite Table, Monitor and Cloth adverse cuts retain first refusal. The mounted physical connection is open."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Exact native missing signed Cross LOCK refusal stands. The qualified enabling boundary is prospective."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Candidate next FROM retains predecessor and authority requirements. No succeeded owner-local material is entered."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "B-to-A reciprocal geometry restores both reference origins. Earlier A and B receipts retain their own Standing."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Camera Return, ordered proposal inverse, reset, withdrawal and BACK remain separate field readbacks."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact two-origin frame arithmetic, finite ray refusals, two detached corrections, independent field comparisons and exact no-start 93b55e5f missing-LOCK refusal.",
+      "evidence": {
+        "commit": "c21c2394525f7e87a2f244ef9406a0976d9d363e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Ordinary listener unavailable locally. Previously executed Head A, Tail B and Gobbs witnesses retain their attributed scopes."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "The independent ordinary repeat of same-Particular correction remains open."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Public static Atlas verification is separate from ordinary hosted operation."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact source hashes, preserved original and predecessor references, distinct return/reset/withdrawal and inherited holds.",
+      "evidence": {
+        "commit": "c21c2394525f7e87a2f244ef9406a0976d9d363e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md"
+      }
+    }
+  }
+}
