@@ -911,4 +911,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-173 Round ONE · EARLINE FROM HERE, Head A · [GREEN Standing, Purchasing FIVE and two Tails Receiving Return](earline-head-cr173/receiving.md).
 
+- CR-173 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [GREEN Standing, RE-REFERENCING, inverse Detents and TWO Tails Receiving Return](../../architecture/inspectioning/one-working-machine/cr173-tail-b/receiving.md).
+
 - CR-173 Round ONE · EARLINE FROM HERE, Head A · [GREEN Standing, Purchasing FIVE, Two OAG Marks and distinct Tails](earline-head-cr173/README.md) · [Monitor and Marks](earline-head-cr173/monitor.svg), [Purchasing](earline-head-cr173/purchasing-five.svg), [two Tails](earline-head-cr173/two-tails.svg) and [signed evidence](earline-head-cr173/evidence.json).
