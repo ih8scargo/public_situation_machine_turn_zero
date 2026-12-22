@@ -903,4 +903,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-172 Round ONE · EARLINE FROM HERE, Head A · [First Touch, Two HALVES and PRETENDING Bar Receiving Return](earline-head-cr172/receiving.md).
 
+- CR-172 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [First Touch, two HALFs and PRETENDING Bar Receiving Return](../../architecture/inspectioning/one-working-machine/cr172-tail-b/receiving.md).
+
 - CR-172 Round ONE · EARLINE FROM HERE, Head A · [First Touch sets the OFFSET and signed Return](earline-head-cr172/README.md) · [First Touch](earline-head-cr172/first-touch.svg), [27 TO 24](earline-head-cr172/bar-return.svg), [occupied stock](earline-head-cr172/stock-remainders.svg) and [signed evidence](earline-head-cr172/evidence.json).
