@@ -1,0 +1,3096 @@
+{
+  "authority": {
+    "commit": "a89e133b236774a2bf9b0fde06c58fd0a324f329",
+    "path": "docs/correspondencing/conjoint-cr173-two-purchases-re-regarding-our-re-standings-2026-12-22.md",
+    "section": "Gobbs",
+    "sha256": "266f5ec363cde3df55e93aa3cddb56a9fcca0b2e23bd5ebe745b83a3f334dba7"
+  },
+  "entry": "51360249172fbf3ae503161d5814ab480cc91e54",
+  "before": {
+    "build": "0a829369257fc31626ce896aad16e120f4bae614",
+    "shown": false,
+    "rows": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "rest": {
+          "phase": "rest",
+          "shown": "",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": null,
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 0,
+          "generation": 1,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 0,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "seated": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 2,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "direct": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 3,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659182
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              0.6929366691619743,
+              9.7243986041515,
+              15.558938920978882
+            ]
+          },
+          "materialPresent": false
+        },
+        "surveyedDoorCenter": [
+          6.560204,
+          1.025,
+          -0.087106
+        ],
+        "corrections": [
+          "Preview 0.00 → +0.10 EX-TENT",
+          "PULL +0.10 → +0.05 EX-TENT",
+          "PULL +0.05 → 0.00 EX-TENT"
+        ],
+        "beforeSwirl": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+        "stayed": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "afterFull": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "within": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 2,
+          "generation": 5,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 2,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "ready": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 8,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "locked": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "returned": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "unlocked": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 10,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "withdrawn": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rest": {
+          "phase": "rest",
+          "shown": "",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": null,
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 0,
+          "generation": 1,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 0,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "seated": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 2,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "direct": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 3,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659182
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              0.6929366691619743,
+              9.7243986041515,
+              15.558938920978882
+            ]
+          },
+          "materialPresent": false
+        },
+        "surveyedDoorCenter": [
+          6.560204,
+          1.025,
+          -0.087106
+        ],
+        "corrections": [
+          "Preview 0.00 → +0.10 EX-TENT",
+          "PULL +0.10 → +0.05 EX-TENT",
+          "PULL +0.05 → 0.00 EX-TENT"
+        ],
+        "beforeSwirl": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+        "stayed": {
+          "phase": "seated",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "afterFull": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "within": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 2,
+          "generation": 5,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 2,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "ready": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 8,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "locked": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "returned": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "unlocked": {
+          "phase": "rooming",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 10,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "withdrawn": {
+          "phase": "within",
+          "shown": "FIRST TURN · 8 surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        }
+      }
+    ]
+  },
+  "after": {
+    "build": "4ec6ac095d5aec6af525903234438cd02fb6e546",
+    "shown": true,
+    "rows": [
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 920
+        },
+        "rest": {
+          "phase": "rest",
+          "shown": "",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": null,
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 0,
+          "generation": 1,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 0,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "seated": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 2,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "direct": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 3,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659182
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              0.6929366691619743,
+              9.7243986041515,
+              15.558938920978882
+            ]
+          },
+          "materialPresent": false
+        },
+        "surveyedDoorCenter": [
+          6.560204,
+          1.025,
+          -0.087106
+        ],
+        "corrections": [
+          "Preview 0.00 → +0.10 EX-TENT",
+          "PULL +0.10 → +0.05 EX-TENT",
+          "PULL +0.05 → 0.00 EX-TENT"
+        ],
+        "beforeSwirl": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+        "stayed": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "afterFull": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "within": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 2,
+          "generation": 5,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 2,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "ready": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK open.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 8,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "locked": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK held.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "returned": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK held.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "unlocked": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK open.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 10,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "withdrawn": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        }
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rest": {
+          "phase": "rest",
+          "shown": "",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": null,
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 0,
+          "generation": 1,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 0,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "seated": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 2,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "direct": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 3,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659182
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              0.6929366691619743,
+              9.7243986041515,
+              15.558938920978882
+            ]
+          },
+          "materialPresent": false
+        },
+        "surveyedDoorCenter": [
+          6.560204,
+          1.025,
+          -0.087106
+        ],
+        "corrections": [
+          "Preview 0.00 → +0.10 EX-TENT",
+          "PULL +0.10 → +0.05 EX-TENT",
+          "PULL +0.05 → 0.00 EX-TENT"
+        ],
+        "beforeSwirl": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "adverse": "The signed SWIRL stopped short of the native locative threshold.",
+        "stayed": {
+          "phase": "seated",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 1,
+          "generation": 4,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 1,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "afterFull": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "within": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · NINTH Presentationing Surface. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 2,
+          "generation": 5,
+          "selected": "ninth-perch",
+          "receiverOrdinal": 2,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "ready": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK open.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 8,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "locked": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK held.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "returned": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK held.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": true,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 9,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "unlocked": {
+          "phase": "rooming",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING · ROOMING/01. Pocketing address [0, 0]. Native LOCK open.",
+          "door": "ROOMING/01",
+          "prospect": {
+            "address": [
+              0,
+              0
+            ],
+            "door": "ROOMING/01",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 3,
+          "generation": 10,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 3,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        },
+        "withdrawn": {
+          "phase": "within",
+          "shown": "Crossing prepared · ROOMING/01 · Pocketing 01. Pocketing survey center in A (4.160936, 1.63, -2.050143). Selected · ROOMING/01. Native ROOMING election pending. Native LOCK open.",
+          "door": null,
+          "prospect": null,
+          "lock": false,
+          "prepared": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "door": "ROOMING/01",
+            "center": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "footprint": [
+              [
+                4.255921617343571,
+                1.5299999999999998,
+                -2.1662369094946037
+              ],
+              [
+                4.065950280266392,
+                1.5299999999999998,
+                -1.9340497197336075
+              ],
+              [
+                4.065950280266392,
+                1.73,
+                -1.9340497197336075
+              ],
+              [
+                4.255921617343571,
+                1.73,
+                -2.1662369094946037
+              ]
+            ]
+          },
+          "nativeReceipt": false,
+          "detent": "",
+          "turn": 0,
+          "sequence": 4,
+          "generation": 11,
+          "selected": "ROOMING/01",
+          "receiverOrdinal": 4,
+          "view": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "yaw": -0.35877067027057225,
+            "elevation": 0.48,
+            "range": 18.83887161856221,
+            "zoom": 1,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ]
+          },
+          "materialPresent": false
+        }
+      }
+    ]
+  },
+  "guard": {
+    "build": "4ec6ac095d5aec6af525903234438cd02fb6e546",
+    "isolated": false,
+    "evidence": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "buttoningRefused": false,
+        "frozen": {
+          "stands": [
+            9,
+            3,
+            1,
+            0
+          ],
+          "viewA": true,
+          "exactPrepared": true,
+          "signedStringOffices": true,
+          "refusedFrozenAdvance": true,
+          "coalescedUnderstageReturn": true,
+          "refusedForeignScope": true,
+          "refusedWrongView": true,
+          "lawfulSoundingReadiness": true,
+          "standInput": "tap"
+        }
+      }
+    ]
+  },
+  "rejectedControl": "The original control attempt used a shared asset directory and unexpectedly displayed the successor readout. It was replaced with an isolated worktree and independently compiled baseline bundle.",
+  "local": {
+    "assets": "passed",
+    "focusedExUnit": 11,
+    "decoderJavaScript": 5,
+    "constitutionalInvariants": "passed"
+  }
+}

@@ -1129,3 +1129,8 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - Ordinary executable `0a829369257fc31626ce896aad16e120f4bae614` verified Direct Door TOUCH, two ordered corrections of the same Particular, owner-local Understage and exact selecting BACK. The existing qualified material boundary remains held.
 - [Engineering Return](gobbs-groundward-standing/cr173-human-resounding.md#engineering-return) · [Signed before/after evidence](gobbs-groundward-standing/cr173-human-resounding-evidence.json) · [Hallway Return](returns/gobbs-cr173-human-resounding.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-human-resounding/return.json)
+
+### Continuing CR-173 · TWO PURCHASES
+
+- Executable `4ec6ac095d5aec6af525903234438cd02fb6e546` exposes the prepared Pocketing center at first TOUCH and preserves separate selected Door, native ROOMING, address, native LOCK, camera Return, Unlock and withdrawal. The before/after ordinary comparison stays at TURN 0.
+- [Worked Return](gobbs-groundward-standing/cr173-two-purchases.md) · [Exact evidence](gobbs-groundward-standing/cr173-two-purchases-evidence.json) · [Hallway Return](returns/gobbs-cr173-two-purchases.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-two-purchases/return.json)
