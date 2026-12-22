@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 2243" width="500" role="img" aria-labelledby="title">
+<title id="title">E03-bellows FOUR Bellows sections</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">E03-bellows   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">FOUR Bellows sections</text>
+<text class="status" x="24.00" y="122.00">0° / 12° HIT · 24° / 36° MISS</text>
+<text class="label" x="24.00" y="157.00">A  /  .62 supports in signed plan</text>
+<rect class="frame" x="24.00" y="170.00" width="452.00" height="274.00"/>
+<polyline points="220.02,245.20 270.76,245.20 270.76,245.20 220.02,245.20 220.02,245.20" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="222.19,224.61 271.81,235.16 271.81,235.16 222.19,224.61 222.19,224.61" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="228.58,204.93 274.93,225.56 274.93,225.56 228.58,204.93 228.58,204.93" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="238.93,187.00 279.98,216.82 279.98,216.82 238.93,187.00 238.93,187.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="245.39,406.00 245.39,242.34" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="245.39,242.34 245.39,191.69" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<circle cx="245.39" cy="245.20" r="4" fill="#674480"/>
+<circle cx="245.39" cy="229.55" r="4" fill="#674480"/>
+<circle cx="245.39" cy="212.41" r="4" fill="#674480"/>
+<circle cx="245.39" cy="191.69" r="4" fill="#674480"/>
+<polyline points="43.00,426.00 124.83,426.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="136.83" y="431.00">1 EX-TENT</text>
+<polyline points="24.00,467.00 40.00,467.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="472.00">Four source sections</text>
+<polyline points="252.00,467.00 268.00,467.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="472.00">Common S→W</text>
+<polyline points="24.00,490.00 40.00,490.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="495.00">Aimed-line extension</text>
+<polyline points="252.00,490.00 268.00,490.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="495.00">All four section cuts</text>
+<text class="label" x="24.00" y="538.00">0°  /  window at z = −1.01</text>
+<rect class="frame" x="24.00" y="551.00" width="452.00" height="185.00"/>
+<polyline points="166.43,698.00 333.57,698.00 333.57,568.00 166.43,568.00 166.43,698.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="250.00" cy="645.67" r="4" fill="#674480"/>
+<polyline points="24.00,759.00 40.00,759.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="764.00">Finite window</text>
+<polyline points="252.00,759.00 268.00,759.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="764.00">S→W cut</text>
+<text class="label" x="24.00" y="807.00">Finite margins  /  direction</text>
+<text class="copy" x="24.00" y="833.00">Window +0.056354. Section t = 0.982500;</text>
+<text class="copy" x="24.00" y="856.00">reciprocal t = +0.017500. Section inside S→W.</text>
+<text class="label" x="24.00" y="889.00">12°  /  window at z = −1.01</text>
+<rect class="frame" x="24.00" y="902.00" width="452.00" height="185.00"/>
+<polyline points="166.43,1049.00 333.57,1049.00 333.57,919.00 166.43,919.00 166.43,1049.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="233.11" cy="933.71" r="4" fill="#674480"/>
+<circle cx="250.00" cy="984.00" r="4" fill="#67645c"/>
+<polyline points="24.00,1110.00 40.00,1110.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1115.00">Finite window</text>
+<polyline points="252.00,1110.00 268.00,1110.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="1115.00">S→W cut</text>
+<polyline points="24.00,1133.00 40.00,1133.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="1138.00">Individual native aim</text>
+<text class="label" x="24.00" y="1181.00">Finite margins  /  direction</text>
+<text class="copy" x="24.00" y="1207.00">Window +0.015845. Section t = 1.078150;</text>
+<text class="copy" x="24.00" y="1230.00">reciprocal t = -0.078150. Section on the</text>
+<text class="copy" x="24.00" y="1253.00">extended line.</text>
+<text class="label" x="24.00" y="1286.00">24°  /  window at z = −1.01</text>
+<rect class="frame" x="24.00" y="1299.00" width="452.00" height="185.00"/>
+<polyline points="184.57,1446.00 315.43,1446.00 315.43,1344.22 184.57,1344.22 184.57,1446.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="201.71" cy="1316.00" r="4" fill="#ac4629"/>
+<circle cx="250.00" cy="1395.11" r="4" fill="#67645c"/>
+<polyline points="24.00,1507.00 40.00,1507.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1512.00">Finite window</text>
+<polyline points="252.00,1507.00 268.00,1507.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="1512.00">S→W cut</text>
+<polyline points="24.00,1530.00 40.00,1530.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="1535.00">Individual native aim</text>
+<text class="label" x="24.00" y="1578.00">Finite margins  /  direction</text>
+<text class="copy" x="24.00" y="1604.00">Window -0.038810. Section t = 1.182853;</text>
+<text class="copy" x="24.00" y="1627.00">reciprocal t = -0.182853. Section on the</text>
+<text class="copy" x="24.00" y="1650.00">extended line.</text>
+<text class="label" x="24.00" y="1683.00">36°  /  window at z = −1.01</text>
+<rect class="frame" x="24.00" y="1696.00" width="452.00" height="185.00"/>
+<polyline points="211.06,1843.00 316.58,1843.00 316.58,1760.93 211.06,1760.93 211.06,1843.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="183.42" cy="1713.00" r="4" fill="#ac4629"/>
+<circle cx="263.82" cy="1801.96" r="4" fill="#67645c"/>
+<polyline points="24.00,1904.00 40.00,1904.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1909.00">Finite window</text>
+<polyline points="252.00,1904.00 268.00,1904.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="1909.00">S→W cut</text>
+<polyline points="24.00,1927.00 40.00,1927.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="1932.00">Individual native aim</text>
+<text class="label" x="24.00" y="1975.00">Finite margins  /  direction</text>
+<text class="copy" x="24.00" y="2001.00">Window -0.081757. Section t = 1.309444;</text>
+<text class="copy" x="24.00" y="2024.00">reciprocal t = -0.309444. Section on the</text>
+<text class="copy" x="24.00" y="2047.00">extended line.</text>
+<text class="status" x="24.00" y="2080.00">BIG and LITTLE  /  both alternatives</text>
+<text class="copy" x="24.00" y="2106.00">Read BIG24 / LITTLE36 and BIG36 / LITTLE24. Both</text>
+<text class="copy" x="24.00" y="2129.00">keep the same two finite misses. Appointment</text>
+<text class="copy" x="24.00" y="2152.00">awaits a signed Bump-to-opening joint.</text>
+<path d="M24 2181.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="2204.00">twentieth-c-relationings.json / bellows · common S→W and</text>
+<text class="small" x="24.00" y="2222.00">reciprocal window replay</text>
+</svg>

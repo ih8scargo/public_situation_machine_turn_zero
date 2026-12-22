@@ -1,0 +1,94 @@
+# CR-168 · TWO Squares, Bellows, Table and OAG
+
+**Bill Green the Twenty-Sixth · Traversaling Seat Bearinging Archway · ONE Flag FOR Projectioning OVER ACROSS.** Continuing Round ONE Platings FOR Human Regarding, from the [exact Human hand-delivery][charge] and [ZEROETH receiving entry][receipt]. The [live Engineering standing][governing] and the [prior corrected straight Ribbon Return](calibrationing.md) govern this continuation. The original apparatus seal is `03e356429609ce12a2f623da522b338eae709c64`, with application `277d9cbadd44247c5246e97564394be628b4db94`.
+
+[Maintained Round ONE entrance](README.md#two-squares-bellows-table-and-oag) · [Conjoint Plating](A08-conjoint-squares-oag.svg) · [Signed operands and controls](squares-evidence.json) · [Next decisive operands](joints.md#two-squares--bellows--table-and-oag)
+
+## HERE HERE, THERE and NINTH
+
+In common A, the Groundward center is (3,0,−3), the Seat (3,1,−3), and the fixed Eye (3,1.63,−3). The 4×4 flat HERE HERE center is (3,2.4,−3), with ordered basis (+X,−Z,+Y). Its common edge is (1,2.4,−1) to (5,2.4,−1). The native −90° rotation about +X along that edge gives the vertical monitor **comparison** centered at (3,.4,−1). The +90° inverse restores the flat corners. Actual monitor plane, inner aperture, cabinet face and finite Glass keep independent source boundaries. [Native flats][flats] · [Paired apertures][apertures]
+
+The prepared THERE is also 4×4 and vertical, with ordered vectors (−.633238,0,.773957), (0,1,0), (−.773957,0,−.633238). The source center (4.160936,1.63,−2.050143) translates by (0,−2.621136,+2.621136) to (4.160936,−.991136,.570992). Its minimum signed Stage depth is 1.00 EX-TENT. Historic Groundward-cylinder corner margins are −.807887, +1.418861, +.450490 and −1.301163. Stage mounting and the physical Hamburger fit remain open. [Prepared THERE][there] · [Historic exact corners][house]
+
+NINTH affords the developing **THIS HERE HERE SQUARE FROM HERE**, standing UP FROM DOWN UNDER through the supported REAL PRETEND Terrestrial Computer. Grounding EN-Standing-Menting Folder, Groundward EN-STANDING-MENTING Folder File and the particular File File carry distinct offices. The ordinary Human device is REAL REAL. The paired **THERE Square** stands OVER ACROSS for Regarding toward prospective THIS NEXT APPROACHING LANDINGING. Sacral PITTONING toward ZERO, the Groundward FOUR, four widening Pillars, and the upper EIGHT-by-FOUR retain their inherited source. [Groundward attachment][groundward] · [CR-122 Pillars and THERE][pillars] · [TWO Squares Plating](A07-two-squares.svg)
+
+Common B is `(x+3,z+5.02,.4−y)`, a proper reciprocal chart with determinant +1 and inverse `(x′−3,.4−z′,y′−5.02)`. Both A references and the separately filed owners retain their own standing. Historical alpha and beta carry independent origins (1,0,2) and (−2,0,1), boundary orders and signed bases. Tail B also recovers the historical `c-landing-frames/0,1` pair and the 17- and 31-address owner-local returns. A per-owner fitted transform to the current Hamburger and actual HERE/THERE pairing remains the missing operand. [Independent XXV][xxv] · [Tail B][tail]
+
+## SEVENTH and the LONGHOUSE Gallery Wall
+
+The canonical SEVENTH furnishing S-E-A-M crosses Positions THREE and FOUR and affords the Projectioning Crossing and flat Presentationing from NINTH. Bodily TWO and the FOUR–FIVE Wall keep their own boundaries. The archived LONGHOUSE finite .90 face includes the edge (2.55,3.30,−1) to (3.45,3.30,−1). Its section turns UP OVER 45° about +X and receives on (0,√½,√½). Civic TWO shares a finite .90 edge. The NINTH front and rear supporting-line comparisons still miss by .24 and .12. The native Gallery also has a separate 45° XY tangent. The appointed SEVENTH elevation `atan(1/√2) = 35.264389683°` is shown in a comparison profile whose world azimuth is open. [Canonical Tuple][tuple] · [LONGHOUSE comparison][longhouse] · [Finite Wall operands][wall] · [Section Plating](C02-seventh-seam.svg)
+
+The CR-077 SECOND XT and SIXTEEN lawful quadrangling-menting place the Gallery Wall at the authored receiving section for Fashioning. The same source becomes curved Sail Cloth through lawful RE-STEP. The earlier reciprocal Table account is 1.50 FOR HERE and 1.50 FOR OVER ACROSS in Fashioning, with THREE OVER ACROSS after lawful RE-STEP. Human's developing YT TO YT bearing is through the Bearinging Archway OVER ACROSS the Tunnel. Collar SIX and issuing YT TOWARD YT retain separate offices. The finite native SEVENTH corners, signed mounting and inverse on the same authored occurrence remain open. [CR-077][cr077] · [CR-035][cr035] · [Collar source](calibrationing.md)
+
+## Bellows, fixed Eye, independent Light and reciprocal Regarding
+
+The common aimed line is S=(3,1.63,−3) to W=(3,2.4,−1). At the common outer opening plane z=−1.01 it cuts y=2.39615 at t=.995. Reversal uses 1−t and keeps the same finite windows and margins in A and B. All four .62 inner supports intersect the extended line. Only the 0° inner support intersects the original S→W segment. Each individually filed Bellows sight and associated Monitor obstacle retains separate custody. [Original four sections][bellows] · [Bellows window Plating](E03-bellows.svg)
+
+| Section | Inner t | Inner reverse t | Outer window margin | Implication |
+| --- | ---: | ---: | ---: | --- |
+| 0° | .982500 | .017500 | +.056353562 | HIT. Seated ROOMING comparison. |
+| 12° | 1.078150 | −.078150 | +.015845441 | HIT. UV (.398969,.886818), near the upper window edge. |
+| 24° | 1.182853 | −.182853 | −.038810403 | MISS. Cut is .038810403 above the window. |
+| 36° | 1.309444 | −.309444 | −.081757110 | MISS. Cut is .081757110 above the window. |
+
+**BIG24/LITTLE36 and BIG36/LITTLE24 remain unelected.** Both preserve both finite misses. The former Medium/Little reading keeps historical scope. BIG UP from Table, LITTLE OUT FROM HERE, the independent Calibrationing intervals and earlier ±90° trials still have their own witnesses. No measured boundary here ranks size by angle or miss margin. [CR-046][cr046] · [THREE Bumps](F02-three-bumps.svg)
+
+At z=−1.025, fixed Eye keeps +Z and cuts y=1.63, .12 below the finite Glass. Independent Light FOR Projectioning starts (3,3.63,−1) and has its own signed direction. Its Glass plane cut has t=−.027532 and lies .587409 above the finite pane. The common aimed S→W cuts finite Glass at (3,2.390375,−1.025). Lines from that cut toward the four filed Cage corners have forward projections from −2.686464 to −2.262523 EX-TENTS along the incoming aim. The Cage is on the incoming side in this test. Positive further-side optical transmission and a same-occurrence reciprocal return through bodily TWO await a registered optical law and receiver section. [Embodied Eye and Light][eye] · [Exact Glass][glass] · [Cage and two-way Ray][cage] · [Optical Plating](E04-glass-cage.svg)
+
+The two UP receivers remain 3.506434717 EX-TENTS apart, with separate Doll margins −1.683333333 and −3.168151115. Projectioning Cross and Cage offices retain their independent origins. The incoming Ribbon issues STRAIGHT AHEAD through Slate and S-E-A-M toward the Bar. Any later twist needs its own evidence. [Prior signed UP comparisons][uprays] · [Straight Ribbon Plating](D03-ribbon-sections.svg)
+
+## ONE Table, ordered pivots and finite incidence
+
+The finished Table plane is at y=3.02, above the stock center y=3.00 and underside y=2.98. Upper pivot A is (6,3.02,−2) about +X. Outer radius is 1.50, bore radius .32, thickness .04. The native pure source yields 0°, 45°, 90° and exact 0° Return for the upper and lower rims and bores. The earlier six poses use 0°→45°→90° at the finished center and 90°→45°→0° in the Seat ONE comparison. [Sealed Table producer][table] · [Historic poses][house] · [Table Plating](F05-table-pivots.svg)
+
+The common 12° line at x=3 has at least 1.50 EX-TENTS of X separation from the Table throughout the +X rotation. Its 0° Table plane cut has t=1.805195 and rim margin −2.476699. A separate S→center ray cuts the center of the bore with margin −.32 to stock. A separate S→near rim ray meets the nominal rim boundary. Both sightline extensions reach the 12° window plane after their Table aim and outside the window. They illustrate two possible Regardings of the Table. They supply no common 12° Table contact.
+
+The historical UP OVER +45° about +X carries the second axis (0,−1,0) into (0,−√½,−√½) for UP AROUND ABOUT +90°. The filed comparison locus (3,1.10,−3.175) lies 2.175 from the parallel native Bar axis and 2.251005 from the native Table axis. In the conditional trial on the filed Table rim, bore and pivot landmarks, the ordered inverse recovers to 1.61×10⁻¹⁵ EX-TENT. Reordered or stale-axis trials differ by up to 2.560577 EX-TENTS on these landmarks. Tail B’s independent trial on the historic Needle uses a different operand and reports 1.837730. A single supported common Bar/Table/PITON mounting is the missing operand. [Historical pivot order][fit] · [Tail B independent witness][tail]
+
+## Fixed SIX at THREE and OAG at FOUR
+
+The original source appoints a fixed SIX-EX-TENT reference at THREE and comparison of variation at FOUR. Retain its fixed office for COB Return TOWARD HERE. In the separately filed XXIII A04 comparison, `gauge-6-x` sits at (6,3.02,−2) with phase 0°→90° in (+X,−Z). It has 25 samples and 24 equal-angle intervals. Endpoints are (7.5,3.02,−2) and (6,3.02,−3.5). Radius is 1.50, analytical quarter length 2.356194490, sampled chain 2.355773963 and chord 2.121320344. Matched FOUR and EIGHT radii are 1 and 2. The original steeling-xy-v1 sample and the filed A placement retain their provenance. The original fixed THREE arc metric, signed endpoints and native transform from the A04 comparison remain open. Collar SIX has a separate source. [Fixed appointment][cubical] · [Native A04 qualification][gauge] · [Filed A placement][arc] · [Fixed reference Plating](F06-six-reference.svg)
+
+Native UP BY is (0,1,0) from Groundward through Seat. Native OUT BY is (0,√½,√½) through the filed LONGHOUSE receiver. At station zero the native Bar reading holds UP and OUT, with ACROSS free and grip (3,1.10,−1). The signed Bar comparison moves this grip by −2 or +2 ACROSS at stations −5 and +5, with fold −45° or +45° and inverse residual below 10⁻¹⁵ EX-TENT. The earlier Hold FROM +5 / Hold TOWARD −5 and ±45° at modeled length 1.825054 are separately filed. [Native Bar and lockings][bar] · [Filed directions][bellows] · [Earlier gestures][gesture]
+
+In the fixed-pivot trial, a unit UP arm at +45° has displacement components (−1,+1) in the oblique (UP BY, OUT BY) basis. Its opposite arm has (+1,−1). At −45° the input components are (+.414214,−1), and the opposite arm has (−.414214,+1). These are coefficients from the dual basis in a comparison with a common held pivot. They leave the actual PULL TOWARD HERE and PUSH OUT FROM HERE signs unelected. Canonical Tuple supplies the separate office of pulling the Continuity Line to push off from the RE-STEP Wall. [Pulling and pushing source][pull] · [Signed PULL/PUSH Plating](F07-oag-pull-push.svg)
+
+Head A independently exercised the ordinary NINTH controls. Table center→support 1 showed ACROSS +1.060660, UP BY −1.100660 and OUT BY +1.500000. Swapping marks reversed all three signs, with a File/TERM refusal. Separate native TAMPING held HERE, moved the prepared Square one EX-TENT, refused both limits and restored the exact entering Square. PRETEND, LOCK, prospective contact, authored Standing, actual RE-STEP and loaded Return retain independent qualifications. [Head A ordinary witness][head]
+
+## Reproduction and disposition
+
+The [sealed pure source reader](squares-native.exs) runs with `MIX_ENV=test mix run --no-start --no-compile /path/to/squares-native.exs` in the prepared exact checkout. Redirect its output and pass the JSON file to `python3 squares.py` in this Atlas directory. [Generator](squares.py) · [Signed evidence](squares-evidence.json) · [Static Chromium checks](verify.mjs)
+
+Chromium rendered all 31 linked forward SVGs at 390 × 844 and 844 × 390 with no clipped labels. This supplement adds eight XXVI SVGs and indexes XXV's three reciprocal, Head A's two ordinary-use and Tail B’s three reciprocal platings. The existing Steering Wheel and HU/VWR/APL evidence retains its prior scope. Native application work, operative acquisition, Rod release, a mounted fan, a fitted material crossing, the two ordered material contacts, loaded COB Return and Human Furnishing remain held. ONE Rod last evidenced with Head A at S. **AT REST YELLOW · COMMON ONWARD.**
+
+[charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1452b9f010cd175faf336234cada3ddd0be6d7f9/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr168-two-squares-bellows-table-six-reference-oag-2026-12-21.md
+[receipt]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7939844803
+[governing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/AGENTS.md
+[flats]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L575-L602
+[there]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex#L319
+[house]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1658f3de3d36a23268c67e0e1ddfe239ae9c590c/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/house-xxvi.json
+[apertures]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/docs/machine-instructionings/paired-aperture-geometry-source.txt
+[groundward]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/docs/correspondencing/bill-seventeenth-pittoning-groundward-attachment-addendum-2026-12-12.md
+[pillars]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4bee776c8cc2c0646aafacc23bcd6ab02dc1a48/docs/correspondencing/conjoint-recommissioning-xxxvi-sealing-groundward-four-pillars-eight-by-four-bumps-gallery-seam-2026-12-20.md#two--groundward-four--corrective-there-standing-from-down-under
+[tuple]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/lib/public_situation_machine_turn_zero_web/live/canonical_tuple_live.ex#L1084-L1096
+[longhouse]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/docs/architecture/floatationing/corrective-round-one.md
+[wall]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0587f5782a447219d4fb4ab63599a92ad1d9c69/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr161-cage-wall/evidence.json
+[cr077]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/06e36b2fd34ddca9ca8b64d4deed14d84e9be827/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2349-L2357
+[cr035]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e06becf9b1f8c22886c254db5bf5ac3f8ef3d39f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L1027-L1040
+[cr046]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/01a6615bf3e6566d80812805a0c309cee043c11e/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L1357-L1371
+[bellows]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/161fc1ba5b164e5d2e5464a97fbd65eea2c830d5/priv/grounding/twentieth/twentieth-c-relationings.json
+[eye]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex#L191-L258
+[glass]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex#L154
+[cage]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a0f762028b5507e8477418934673185d308d05/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr161-cubical-letter-cage-longhouse-two-way-ray-seam-2026-12-21.md
+[uprays]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8d00640c2fb1b4bd66fb36d3258c424fedacc46/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.md
+[table]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L334-L367
+[fit]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex#L309-L366
+[cubical]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/docs/architecture/geometry/cubical-commission-2026-11-15.txt#L286-L331
+[gauge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/workshop/cubical_construction.ex#L330-L350
+[arc]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fc2cb5102f920c93000372a57e8c88ddad3a0466/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/reciprocal-workshop/sixth-inscriptionings-witness.json
+[bar]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex
+[gesture]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1d0b4f98289e839b04d683faec00c4c4cf3cff9a/docs/architecture/inspectioning/earlene-threshold-gestures/README.md
+[pull]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c95077cff36dd7f2788ef89ba1037f25008d011e/lib/public_situation_machine_turn_zero_web/live/canonical_tuple_live.ex#L1146-L1150
+[xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/357f0048bdac84f2ada389fbb534d4f646b363fe/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/two-squares/README.md
+[head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares.md
+[tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8a13ad33c8955f63044c9e3d96df9b72f7e96ad/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/squares-supplement.md

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1256" width="500" role="img" aria-labelledby="title">
+<title id="title">F07-oag-pull-push OAG  /  PULL and PUSH</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F07-oag-pull-push   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">OAG  /  PULL and PUSH</text>
+<text class="status" x="24.00" y="122.00">PRETEND signed motion · held origin</text>
+<text class="label" x="24.00" y="157.00">A  /  registered station plan</text>
+<rect class="frame" x="24.00" y="170.00" width="452.00" height="274.00"/>
+<polyline points="127.60,296.50 372.40,296.50" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="46.00,296.50 46.00,368.62" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="250.00,296.50 250.00,296.50" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="454.00,296.50 454.00,224.38" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="46.00,296.50 454.00,296.50" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,426.00 145.00,426.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="157.00" y="431.00">1 EX-TENT</text>
+<polyline points="24.00,467.00 40.00,467.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="472.00">Filed transverse Bar</text>
+<polyline points="252.00,467.00 268.00,467.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="472.00">−5 / −45°</text>
+<polyline points="24.00,490.00 40.00,490.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="495.00">0 / held</text>
+<polyline points="252.00,490.00 268.00,490.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="495.00">+5 / +45°</text>
+<polyline points="24.00,513.00 40.00,513.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="518.00">Native seam</text>
+<text class="label" x="24.00" y="561.00">A  /  same pivot, opposite ends</text>
+<rect class="frame" x="24.00" y="574.00" width="452.00" height="274.00"/>
+<polyline points="250.00,700.50 250.00,591.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="250.00,700.50 327.43,623.07" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="250.00,591.00 172.57,623.07" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="250.00,810.00 327.43,777.93" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="250.00,591.00 327.43,623.07" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="250.00,810.00 172.57,777.93" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="43.00,830.00 152.50,830.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="164.50" y="835.00">1 EX-TENT</text>
+<polyline points="24.00,871.00 40.00,871.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="876.00">UP BY / OUT BY</text>
+<polyline points="252.00,871.00 268.00,871.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="876.00">−45° trial</text>
+<polyline points="24.00,894.00 40.00,894.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="899.00">+45° trial</text>
+<text class="label" x="24.00" y="942.00">Held Relationing</text>
+<text class="copy" x="24.00" y="968.00">Native readback holds UP and OUT; ACROSS is</text>
+<text class="copy" x="24.00" y="991.00">free. Bar scan moves the grip ±2 ACROSS.</text>
+<text class="copy" x="24.00" y="1014.00">Same-pivot trials hold the center for an</text>
+<text class="copy" x="24.00" y="1037.00">opposite-end response.</text>
+<text class="status" x="24.00" y="1070.00">PULL TOWARD HERE / PUSH OUT</text>
+<text class="copy" x="24.00" y="1096.00">The Continuity Line affords pushing off from the</text>
+<text class="copy" x="24.00" y="1119.00">RE-STEP Wall. Gesture-to-OAG sign, contact and</text>
+<text class="copy" x="24.00" y="1142.00">loaded Return await their own source</text>
+<text class="copy" x="24.00" y="1165.00">registration.</text>
+<path d="M24 1194.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1217.00">Computatorium.axes · TransverseRegarding · Canonical</text>
+<text class="small" x="24.00" y="1235.00">Tuple 1149 · Threshold gesture witness</text>
+</svg>

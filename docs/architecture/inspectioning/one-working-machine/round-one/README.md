@@ -61,9 +61,33 @@ The corrective print appoints a straight incoming Ribbon through the Slate and S
 
 The supplement also indexes [XXV’s three reciprocal sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d6519b412e927f539a2bece6ca706e4a8cd8815/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/calibrationing/README.md) and [Head A’s two Calibrationing sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/604532a4b293cd513c042d42a0227bf26c939749/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.md). Their independent source and ordinary-use findings retain the associated plate IDs.
 
+## TWO Squares, Bellows, Table and OAG
+
+The continuing Human PRINT carries the forward and independent reciprocal Platings into the same Round ONE entrance. The correction pairs BIG and LITTLE with the 24° and 36° misses. Both assignments remain available. [Human PRINT][squares-print]
+
+| Plate | Regard |
+| --- | --- |
+| [A07 · TWO Squares](A07-two-squares.svg) | Flat HERE HERE, prepared vertical THERE, Groundward origin, front and plan, and the same sources in reciprocal chart B. |
+| [A08 · Conjoint plate from NINTH](A08-conjoint-squares-oag.svg) | Supported REAL PRETEND source, both Squares, SEVENTH and TWO, Bellows, Table and fixed-reference/OAG offices. |
+| [C02 · SEVENTH and the LONGHOUSE Wall](C02-seventh-seam.svg) | 35.264° SEVENTH profile, 45° wall section and separate Gallery tangent, with finite and projected distinctions. |
+| [E03 · FOUR Bellows sections](E03-bellows.svg) | Fixed common ray, .62 sections, separate finite windows, signed reversal and both BIG/LITTLE alternatives. |
+| [E04 · Monitor Glass and the Letter Cage](E04-glass-cage.svg) | Fixed Eye and independent Light, separate aimed Glass cut, candidate Cage lines and retained UP/Doll misses. |
+| [F05 · ONE Table](F05-table-pivots.svg) | Rim, bore, native 0°/45°/90°, center and edge sightlines, and the ordered inherited-locus comparison. |
+| [F06 · Fixed SIX reference](F06-six-reference.svg) | The filed A04 quarter-sector, reciprocal view and FOUR/EIGHT radius changes. Historical THREE arc binding remains open. |
+| [F07 · OAG PULL / PUSH](F07-oag-pull-push.svg) | Native Bar scan, signed UP BY and OUT BY, fixed-pivot opposite-end trials and exact source Return. |
+
+[XXVI signed Return](squares-bellows-oag.md) · [Exact source operands](squares-evidence.json)
+
+**Independent Platings.** [XXV-08–10 · Closure TOWARD HERE][squares-xxv] carries both A references, reciprocal B, finite refusals and a separate two-turn trial. [Head A · TWO Squares and OAG][squares-head] verifies signed OAG mark reversal and the ordinary bounded TAMPING controls. [Tail B · THREE reciprocal Platings][squares-tail] carries the historical square pair, fixed Bellows reversals, Table and opposite gesture trials FROM DOWN UNDER.
+
+[squares-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1452b9f010cd175faf336234cada3ddd0be6d7f9/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr168-two-squares-bellows-table-six-reference-oag-2026-12-21.md
+[squares-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/357f0048bdac84f2ada389fbb534d4f646b363fe/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/two-squares/README.md
+[squares-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares.md
+[squares-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8a13ad33c8955f63044c9e3d96df9b72f7e96ad/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/squares-supplement.md
+
 ## Register and reproduction
 
-- [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
+- [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
 - [Actionable joint register](joints.md) names the next decisive observation for each current YELLOW. Each Office’s separately commissioned corrections can be added under the existing plate and joint IDs.
 - [Numerical operands and source addresses](measurements.json) record the transforms, stock, part identifiers and actual DOM rectangles. The atlas rotates a source frame for comparison without changing its owner or File identity.
 - [Native source reader](native.exs) · [Plate generator](plate.py) · [Chromium verification](verify.mjs). Run the reader from the exact native seal with `MIX_ENV=test mix run --no-start --no-compile /path/to/native.exs`. The compiled runtime must be prepared at that commit. Redirect the JSON output. Give the generator that output and the `ordinary` array from the numerical operands as its two arguments. Historical inputs use immutable Git objects listed in the generator. `--out` selects a replay directory. Read-only browser tests open each linked plate in both orientations.
