@@ -1,4 +1,4 @@
-import {marker} from "./at-rest-architecture"
+import {marker} from "./at-rest-architecture.js"
 
 // Keep the ordinary Harbor as the owner of all drawings, focus and Return.
 // The only continuations are short-lived, server-bound preview references.
