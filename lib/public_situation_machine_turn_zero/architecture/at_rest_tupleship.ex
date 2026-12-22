@@ -27,8 +27,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     FurnishingSurface,
     HelicalNext,
     InscriptionResolution,
+    OrdinaryFraming,
     ResponsiveApproach,
-    RoundaboutRegarding
+    RoundaboutRegarding,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -175,6 +177,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :airiness_doll, AtRestAirinessDoll.read(reading, &1.four_points)))
     |> then(&Map.put(&1, :toe_curvature, AtRestToeCurvature.read(&1, reading)))
     |> then(&Map.put(&1, :stage_plate, AtRestStagePlate.read(&1, reading, cards)))
+    |> put_in([:stage_plate, :turn_references], turn_references(cards, chart))
+  end
+
+  @doc "Read owner-local references from the existing filed TURN and its signed opening."
+  def turn_references(cards, chart) do
+    course = TraversalingPurchase.course(cards)
+
+    for %{"index" => index, "preceding" => prior, "reciprocalSuccession" => receipt} = turn <-
+          (course && course["turns"]) || [],
+        %{"occasion" => occasion} <- [OrdinaryFraming.restep_event(cards, turn)],
+        %{"revision" => term, "material" => material, "tailLink" => %{"current" => link}} <-
+          [receipt],
+        %{"file" => %{"authoredRevision" => ^term, "file" => file, "folder" => folder}} <-
+          [get_in(receipt, ["groundwardCoursing", "weaving"])],
+        %{"id" => _, "revision" => _} <- [file],
+        %{"point" => [_, _, _]} = tail <- [get_in(receipt, ["headTail", "tail"])] do
+      %{
+        turn: index,
+        predecessor: prior,
+        file: Map.take(file, ~w(id revision)),
+        folder: folder,
+        term: term,
+        material: material,
+        prior_material: get_in(receipt, ["predecessor", "material"]),
+        occurrence: occasion,
+        receipt_link: link,
+        tail: CardRelationings.point(tail["point"], chart)
+      }
+    end
   end
 
   defp draft_state(%{"text" => text}, phase) do

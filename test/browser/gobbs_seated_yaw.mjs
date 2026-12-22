@@ -693,6 +693,25 @@ async function workingAppliance(profile, touch) {
   assert.match(initial, /same-occurrence closure NIL.*Tone unavailable/)
   assert.match(initial, /Gauge mark withheld/)
   assert.match(initial, /PRETENDING Bar withheld/)
+  assert.match(initial, /Eight Regardings CENTER at Monitor W/)
+  assert.match(initial, /Monitor radial comparison withheld/)
+  assert.match(initial, /furnishing LARGE → MEDIUM → LITTLE · traversaling LITTLE → MEDIUM → LARGE/)
+  const regarding = plate.getByRole("combobox", {name: "Monitor Regarding"})
+  const extent = plate.getByRole("combobox", {name: "Radial reference"})
+  assert.equal(await regarding.locator("option").count(), 9)
+  assert.equal(await extent.isDisabled(), true)
+  for (const address of ["1", "8"]) {
+    if (touch) await regarding.selectOption(address)
+    else await regarding.press(address === "1" ? "ArrowDown" : "End")
+    await reading.getByText(new RegExp(`Monitor ${address} · 1 EX-TENT radial reference`)).waitFor()
+  }
+  await extent.selectOption("3")
+  const radial = await reading.getByText(/Monitor 8 · 3 EX-TENT radial reference/).textContent()
+  assert.equal(await plate.locator("svg [data-monitor-radial]").getAttribute("data-monitor-radial"), "3")
+  await regarding.selectOption("")
+  await reading.getByText(/Monitor radial comparison withheld/).waitFor()
+  assert.equal(await plate.locator("svg [data-monitor-radial]").count(), 0)
+  assert.deepEqual(await state(), entering)
   const bar = plate.getByRole("button", {name: "Compare the PRETENDING Bar · 27 TO 24"})
   if (touch) await press(bar)
   else await bar.press("Enter")
@@ -713,6 +732,8 @@ async function workingAppliance(profile, touch) {
   await room.selectOption("ROOMING/07")
   await reading.getByText(/ROOMING\/07 · finite forward Tail extrapolation refused/).waitFor()
   const seventh = await reading.textContent()
+  assert.match(sixth, /Groundward pin R2 through Door toward Center HERE/)
+  assert.match(seventh, /Groundward pin R2 through Door toward Center HERE/)
   assert.match(sixth, /nearest regular Ring 02/)
   assert.match(seventh, /nearest regular Ring 02/)
   assert.notEqual(sixth, seventh)
@@ -742,7 +763,7 @@ async function workingAppliance(profile, touch) {
   await actor.chooseNinth()
   assert.deepEqual(await state(), entering)
   await actor.context.close()
-  return {input: touch ? "touch" : "keyboard", initial, offered, sixth, seventh, dryReadback, barReadback, restored: true}
+  return {input: touch ? "touch" : "keyboard", initial, offered, sixth, seventh, dryReadback, barReadback, radial, restored: true}
 }
 
 try {

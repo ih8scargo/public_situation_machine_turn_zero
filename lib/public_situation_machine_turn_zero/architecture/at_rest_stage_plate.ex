@@ -20,6 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3"
+  @monitor_comparison "e2aa3086d3e46d34f8999681a03bd5011acad336 · CR-172 XXV finite face"
 
   def first_touch_monitor do
     monitor = CivicInstrument.source()["registration"]["monitor"]
@@ -96,7 +97,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       computers: Map.take(reading.computing, [:real_real, :real_pretend, :pretend_pretend]),
       documents: Map.take(tuple.cubical.groundward, [:source, :folder, :file, :pointer]),
       opening: near,
-      pretending: pretending(tuple, rail.pinning, native_doors, sign),
+      pretending: pretending(tuple, rail.pinning, native_doors),
       stage: %{
         hub: sign.(rail.pinning),
         roof: sign.(rail.roof),
@@ -143,9 +144,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     }
   end
 
-  defp pretending(tuple, [gx, level, gz] = ground, doors, sign) do
-    [low, high] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
-    [wx, _, wz] = monitor = scale(add(low, high), 0.5)
+  defp pretending(tuple, [gx, level, gz] = ground, doors) do
+    sign = &CardRelationings.point(&1, tuple.chart)
+
+    %{
+      center: [wx, height, wz] = monitor,
+      eye: eye,
+      source: monitor_source,
+      faces: faces,
+      dimensions: dimensions
+    } = first_touch_monitor()
+
+    face = faces[tuple.chart]
+
     monitor_ground = [wx, level, wz]
     radius = 1.5
 
@@ -169,13 +180,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
 
     valve = ClaspedSections.valve()
     gauge = tuple.airiness_doll.gauge
+    five = NinthPerch.read().optics.five_control.from
+    here = tuple.center.frames.machine.origin
+    horizontal = norm(sub(monitor_ground, ground))
+    elevation = height - Enum.at(eye, 1)
+    calibration = GroundwardUpstanding.calibration()
 
     %{
       centers: %{
         seat_ground: sign.(ground),
         monitor: sign.(monitor),
         monitor_ground: sign.(monitor_ground),
-        separation: norm(sub(monitor_ground, ground)),
+        separation: horizontal,
         ring_radius: radius,
         ring: ring,
         bar_center: sign.([3, 1.1, -1]),
@@ -183,8 +199,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
         bar_axes:
           Enum.map([[1, 0, 0], [0, 1, 0]], fn axis -> sub(sign.(axis), sign.([0, 0, 0])) end)
       },
+      monitor_reference: %{
+        source: monitor_source,
+        face_comparison_source: @monitor_comparison,
+        face_origin: face.origin,
+        eye: sign.(eye),
+        center: sign.(monitor),
+        elevation: elevation,
+        degrees: :math.atan2(elevation, horizontal) * 180 / :math.pi(),
+        regardings:
+          for %{address: address, point: foot} <- ring do
+            direction = unit(sub(foot, sign.(ground)))
+
+            %{
+              address: address,
+              outward: direction,
+              centerward: scale(direction, -1),
+              screen: monitor_sample(face, dimensions, address),
+              extents:
+                for extent <- 1..3 do
+                  %{
+                    length: extent,
+                    toward: add(sign.(monitor), scale(direction, -extent)),
+                    out: add(sign.(monitor), scale(direction, extent))
+                  }
+                end
+            }
+          end
+      },
       purchases: Enum.map(doors, &purchase(&1, tail, ground, ring, tuple.chart)),
       purchase_source: "785469d62bd4efc2952dccab9e9bf3c5c0fa055e · CR-170 detached Tail",
+      five: %{
+        source: "NinthPerch.read/0 · optics.five_control.from · structural comparison",
+        center: sign.(five),
+        here: here,
+        courses: Enum.map(doors, &five_course(&1, sign.(five), here, ring, tuple.chart))
+      },
       fixed_seam: tuple.airiness_doll.seam,
       doll: Map.take(tuple.airiness_doll.up, [:from, :support_source, :mounted_transform]),
       gauge: Map.take(gauge, [:source, :fixed, :section, :road_binding]),
@@ -194,7 +244,68 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       bar: pretending_bar(tuple.chart),
       two_halves: GroundwardUpstanding.plate(tuple.chart).prepared_step,
       remainders: gauge_remainders(sign),
-      detents: %{first: nil, second: nil, paired: nil, tone: nil}
+      detents: %{first: nil, second: nil, paired: nil, tone: nil},
+      detent_reference: %{
+        source: calibration.source,
+        stations: calibration.stations,
+        boundaries: calibration.boundaries,
+        calibration: calibration.offices,
+        furnishing: ~w(LARGE MEDIUM LITTLE),
+        traversaling: ~w(LITTLE MEDIUM LARGE)
+      }
+    }
+  end
+
+  defp monitor_sample(%{origin: origin, basis: [u, v, _]}, dimensions, address) do
+    angle = (address - 1) * :math.pi() / 4
+    offset = [0.45 * :math.cos(angle), 0.45 * :math.sin(angle)]
+    uv = Enum.zip_with(offset, dimensions, &(0.5 + &1 / &2))
+    [x, y] = offset
+    point = add(origin, add(scale(u, x), scale(v, y)))
+
+    %{point: point, uv: uv, inside: Enum.all?(uv, &(&1 > 0 and &1 < 1))}
+  end
+
+  defp five_course(door, five, here, ring, chart) do
+    native = &CardRelationings.native_point(&1, chart)
+    points = Enum.map(door.opening, native)
+    [left, right | _] = points
+    post = scale(add(left, right), 0.5)
+    door_center = scale(Enum.reduce(points, &add/2), 0.25)
+    pin = Enum.min_by(ring, &norm(sub(native.(&1.point), post)))
+    ground = native.(pin.point)
+    center = native.(here)
+    forward = [pin.point, CardRelationings.point(door_center, chart), here]
+    hit = ProjectioningManifold.incidence(points, ground, sub(center, ground))
+
+    %{
+      door: door.id,
+      source: door.source,
+      post: CardRelationings.point(post, chart),
+      pin: pin.address,
+      plan: directed_course(post, native.(five)),
+      upper: directed_course(ground, door_center),
+      groundward: directed_course(door_center, ground),
+      from_door_toward_here: directed_course(door_center, center),
+      forward: forward,
+      inverse: Enum.reverse(forward),
+      straight: Map.take(hit || %{}, [:inside, :parameter, :uv]),
+      mounted: nil
+    }
+  end
+
+  defp directed_course(from, toward) do
+    [x, y, z] = sub(toward, from)
+    run = norm([x, 0, z])
+    to_degrees = 180 / :math.pi()
+
+    %{
+      run: run,
+      rise: y,
+      bearing: :math.atan2(x, z) * to_degrees,
+      inverse_bearing: :math.atan2(-x, -z) * to_degrees,
+      elevation: :math.atan2(y, run) * to_degrees,
+      inverse_elevation: :math.atan2(-y, run) * to_degrees
     }
   end
 

@@ -121,4 +121,59 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert_in_delta Enum.at(monitor.centerward, 1), 0.77, 1.0e-12
     assert CardRelationings.point(monitor.faces["A"].origin, "B") == monitor.faces["B"].origin
   end
+
+  test "places eight signed radial Regardings at the fixed W without moving Groundward Posts", %{
+    "A" => %{pretending: a, turn_references: []},
+    "B" => %{pretending: b, turn_references: []}
+  } do
+    am = a.monitor_reference
+    bm = b.monitor_reference
+    assert am.center == a.centers.monitor
+    assert am.eye == [3, 1.63, -3]
+    assert_in_delta am.degrees, 21.056705591, 1.0e-7
+    assert length(Enum.uniq_by(am.regardings, & &1.outward)) == 8
+    assert length(Enum.uniq_by(am.regardings, & &1.screen.point)) == 8
+
+    for {ar, br} <- Enum.zip(am.regardings, bm.regardings) do
+      assert ar.screen.inside
+      assert ar.screen.uv == br.screen.uv
+      assert Enum.at(ar.screen.point, 2) == -1.01
+
+      for {left, right} <-
+            Enum.zip(CardRelationings.point(ar.screen.point, "B"), br.screen.point),
+          do: assert_in_delta(left, right, 1.0e-10)
+    end
+
+    for {ar, br} <- Enum.zip(am.regardings, bm.regardings),
+        {ac, bc} <- Enum.zip(ar.extents, br.extents) do
+      assert ac.length == bc.length
+
+      for {left, right} <- Enum.zip(CardRelationings.point(ac.out, "B"), bc.out),
+          do: assert_in_delta(left, right, 1.0e-10)
+
+      for {left, right} <- Enum.zip(CardRelationings.point(ac.toward, "B"), bc.toward),
+          do: assert_in_delta(left, right, 1.0e-10)
+
+      for {near, {center, far}} <- Enum.zip(ac.toward, Enum.zip(am.center, ac.out)),
+          do: assert_in_delta((far + near) / 2, center, 1.0e-10)
+    end
+
+    assert a.detent_reference.furnishing == Enum.reverse(a.detent_reference.traversaling)
+    assert a.detent_reference.stations == [0, 1, 4, 5]
+    assert length(a.five.courses) == 8
+    assert length(Enum.uniq_by(a.five.courses, & &1.plan.bearing)) == 8
+    assert Enum.map(a.five.courses, & &1.pin) == Enum.map(a.purchases, & &1.nearest_ring)
+
+    for {ac, bc} <- Enum.zip(a.five.courses, b.five.courses) do
+      assert ac.mounted == nil
+      assert ac.inverse == Enum.reverse(ac.forward)
+      assert ac.groundward.elevation < 0
+      assert_in_delta ac.groundward.elevation, -ac.upper.elevation, 1.0e-10
+      assert_in_delta ac.plan.bearing, bc.plan.bearing, 1.0e-10
+
+      for {ap, bp} <- Enum.zip(ac.forward, bc.forward),
+          {left, right} <- Enum.zip(CardRelationings.point(ap, "B"), bp),
+          do: assert_in_delta(left, right, 1.0e-10)
+    end
+  end
 end

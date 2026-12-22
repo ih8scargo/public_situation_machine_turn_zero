@@ -1,6 +1,9 @@
 import {marker, stroke} from "./at-rest-architecture"
 
-const initial = () => ({plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher", gaugeMark: false, pretendingBar: false})
+const initial = () => ({
+  plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher",
+  regarding: "", extent: "1", turn: "", gaugeMark: false, pretendingBar: false
+})
 const number = n => n == null ? "NIL" : Number(n.toFixed(9))
 const point = p => p?.map(number).join(", ") ?? "NIL"
 const path = p => p.map(point).join(" → ")
@@ -11,7 +14,7 @@ export class AtRestStagePlate {
     this.tuple = tuple
     this.panel = panel
     this.views = {A: initial(), B: initial()}
-    this.fields = Object.fromEntries(["plate", "door", "pocket", "course", "role", "status", "reading", "diagram"]
+    this.fields = Object.fromEntries(["plate", "door", "pocket", "course", "role", "regarding", "extent", "turn", "status", "reading", "diagram"]
       .map(key => [key, panel.querySelector(`[data-stage-${key}]`)]))
     tuple.appliance.listen(panel, "toggle", () => tuple.present())
     tuple.appliance.listen(panel, "change", ({target}) => {
@@ -156,6 +159,26 @@ export class AtRestStagePlate {
     const centers = study.centers
     const purchasing = study.purchases.find(item => item.door === door?.id)
     const cut = purchasing?.finite_extrapolation
+    const five = study.five.courses.find(item => item.door === door?.id)
+    const monitor = study.monitor_reference
+    const regarding = monitor.regardings.find(row => String(row.address) === state.regarding)
+    const radial = regarding?.extents.find(row => String(row.length) === state.extent)
+    const turns = data.turn_references
+    const retained = turns.find(row => String(row.turn) === state.turn)
+    const withhold = ["", "Withhold comparison"]
+    if (!f.regarding.options.length)
+      tuple.options(f.regarding, [withhold, ...monitor.regardings.map(row => [row.address, `Monitor ${row.address}`])], state.regarding)
+    const turnChoices = [withhold, ...turns.map(row => [row.turn, `TURN ${row.turn} · ${row.file.id}`])]
+    if (turnChoices.map(([, label]) => label).join("\n") !== Array.from(f.turn.options, option => option.text).join("\n"))
+      tuple.options(f.turn, turnChoices, state.turn)
+    for (const key of ["regarding", "extent", "turn"]) {
+      f[key].closest("label").hidden = state.plate !== (key === "turn" ? "lesson" : "pretending")
+      f[key].value = key === "turn" ? String(retained?.turn ?? "") : state[key]
+    }
+    f.extent.disabled = !regarding
+    lesson.push(retained
+      ? `Own verified TURN ${retained.turn} FROM ${retained.predecessor} · File ${retained.file.id} · revision ${retained.file.revision} · TERM ${retained.term} · signed RE-STEP ${retained.occurrence} · owner-local Tail (${point(retained.tail)}).`
+      : `Own filed RE-STEP comparison withheld. ${turns.length} signed owner-local reference(s) available.`)
     for (const key of ["gaugeMark", "pretendingBar"]) {
       f[key].hidden = state.plate !== "pretending"
       f[key].setAttribute("aria-pressed", String(state[key]))
@@ -169,6 +192,12 @@ export class AtRestStagePlate {
     ]
     const pretending = [
       ...references,
+      `Eight Regardings CENTER at Monitor W. Bodily Eye (${point(monitor.eye)}) · rise ${number(monitor.elevation)} EX-TENT · seated elevation ${number(monitor.degrees)}°. The live first-touch OFFSET retains its own finite face and UV.`,
+      radial ? `Monitor ${regarding.address} · ${radial.length} EX-TENT radial reference · centerward (${point(radial.toward)}) → W (${point(monitor.center)}) → outward (${point(radial.out)}). Exact inverse reverses those three addresses.` :
+        "Monitor radial comparison withheld.",
+      regarding && `Separate finite civic face comparison · point (${point(regarding.screen.point)}) · UV (${point(regarding.screen.uv)}) · ${compare(regarding.screen.inside)}.`,
+      five && `${doorAddress} · Post through structural FIVE (${point(study.five.center)}) · plan bearing ${number(five.plan.bearing)}° and run ${number(five.plan.run)} · Groundward pin R${five.pin} through Door toward Center HERE: ${path(five.forward)}. Door toward pin ${number(five.groundward.elevation)}° · pin toward Door ${number(five.upper.elevation)}°. Straight pin–HERE finite Door ${compare(five.straight.inside && five.straight.parameter > 0 && five.straight.parameter < 1)}. Mounted support held.`,
+      `Proposed Detent order · furnishing ${study.detent_reference.furnishing.join(" → ")} · traversaling ${study.detent_reference.traversaling.join(" → ")}. Calibration stations ${study.detent_reference.stations.join(" → ")}. Native Hailing still requires its own elected source and RE-STEP.`,
       `Same seated NINTH S-E-A-M ${path(study.fixed_seam)}. Doll housing (${point(study.doll.from)}) retains its own source ${study.doll.support_source}. Mounted Doll transfer NIL.`,
       `OAG · ${study.gauge.source} · signed filed section ${path(study.gauge.section)}. ${study.gauge.fixed}. Prepared FIVE Screen controls ${study.gauge_control.map(row => row.result.toUpperCase() + " " + number(row.margin)).join(" / ")} EX-TENTS.`,
       `PRETENDING FOR PRETENDING · ${gaugeMark ? "offered reference mark (" + point(gaugeMark) + ")" : "Gauge mark withheld"}. ${selected} Actual same-occurrence OAG mark and residual unavailable.`,
@@ -186,10 +215,10 @@ export class AtRestStagePlate {
     ]
     const assets = {plan: [...plan, ...references], computing, near, guide: guidance, courses, lily, lesson, pretending}
     f.reading.textContent = assets[state.plate].filter(Boolean).join("\n")
-    this.draw(state, data, door, prospect, course)
+    this.draw(state, data, door, prospect, course, regarding, radial, five)
   }
 
-  draw(state, data, door, prospect, course) {
+  draw(state, data, door, prospect, course, regarding, radial, five) {
     const {layer, appliance} = this.tuple
     const native = p => this.tuple.native(p)
     const line = (points, color, options) => layer.add(stroke(points.map(native), color, options))
@@ -201,7 +230,7 @@ export class AtRestStagePlate {
       }
       if (door) line(door.jamb, 0xebc28c, {closed: true})
       if (prospect) line(prospect.corners, 0x83d8ba, {closed: true})
-      this.plan(data, door, prospect, native)
+      this.plan(data, door, prospect, native, state.plate === "pretending" ? {radial, five} : {})
     } else this.fields.diagram.replaceChildren()
     this.fields.diagram.style.display = ["plan", "pretending"].includes(state.plate) ? "" : "none"
     if (state.plate === "computing") {
@@ -229,6 +258,9 @@ export class AtRestStagePlate {
       line(data.reciprocal.bar, 0x83d8ba)
     }
     if (state.plate === "pretending") {
+      if (radial) line([radial.toward, data.pretending.monitor_reference.center, radial.out], 0x83d8ba)
+      if (regarding) dot(regarding.screen.point, 0x83d8ba)
+      if (five) line(five.forward, 0xefbd79, {dashed: true})
       line(data.pretending.fixed_seam, 0x83d8ba)
       line(data.pretending.two_halves.points, 0xc3a9e4, {dashed: true})
       if (state.pretendingBar) {
@@ -246,7 +278,7 @@ export class AtRestStagePlate {
     appliance.invalidate()
   }
 
-  plan(data, door, prospect, native) {
+  plan(data, door, prospect, native, {radial, five}) {
     const svg = this.fields.diagram
     const rows = data.stage.doors.flatMap(row => row.floor.map(native))
     const dimensions = [0, 2].map(axis => {
@@ -288,6 +320,17 @@ export class AtRestStagePlate {
       const [x, y] = view(at)
       shape("circle", {cx: x, cy: y, r: 5, fill: "#c3a9e4"})
       shape("text", {x: x + 7, y: y + 10, fill: "#d5c3ec", "font-size": 12}).textContent = label
+    }
+    if (radial) {
+      shape("polyline", {points: [radial.toward, centers.monitor, radial.out].map(p => view(p).join(",")).join(" "),
+        fill: "none", stroke: "#86e5c4", "stroke-width": 2, "data-monitor-radial": radial.length})
+    }
+    if (five) {
+      shape("line", {x1: view(five.post)[0], y1: view(five.post)[1],
+        x2: view(data.pretending.five.center)[0], y2: view(data.pretending.five.center)[1],
+        stroke: "#f3c68b", "stroke-dasharray": "4 3"})
+      const [x, y] = view(five.forward[0])
+      shape("circle", {cx: x, cy: y, r: 4, fill: "#f3c68b", "data-groundward-pin": five.pin})
     }
     if (prospect) {
       shape("polygon", {points: prospect.corners.map(p => view(p).join(",")).join(" "),
