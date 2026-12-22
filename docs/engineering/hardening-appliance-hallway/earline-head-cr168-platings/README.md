@@ -30,4 +30,6 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 
 [Fixed SIX and the ONE Table](fixed-six-table.md) adds the ordered UP OVER and UP AROUND ABOUT comparison and the distinct edge and CENTER readings.
 
+[View B, reciprocal Bearing and RE-CLASPING Detent](view-b-detent.md) adds the finite Ground and Monitor comparisons, contact qualifications and exact guard source.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**
