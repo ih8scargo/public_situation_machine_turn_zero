@@ -1,0 +1,1100 @@
+{
+  "build": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+  "supplement": "b8ed21f791d584d15099ea02b07b6362765d2996",
+  "firstTouch": [
+    {
+      "input": "keyboard",
+      "first": "Keyboard or assistive activation · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. Physical finger angle remains unmeasured. No material TURN.",
+      "controls": {
+        "center": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "local": [
+            0,
+            0,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "b": [
+            6,
+            4.01,
+            -2
+          ],
+          "inverseResidual": 0,
+          "eyeOffsetA": [
+            0,
+            0.77,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0,
+            1.9900000000000002,
+            -0.77
+          ]
+        },
+        "offCenter": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "repeated": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "outside": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "Ray misses the finite Monitor face.",
+          "uv": [
+            1.2500000000000002,
+            0.5
+          ]
+        },
+        "opposite": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "No forward Monitor face intersection from this viewport contact."
+        }
+      },
+      "cancelled": false,
+      "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+      "swirlAndSeparateDoor": true,
+      "materialRetained": true,
+      "exactView": true
+    },
+    {
+      "input": "pointer",
+      "first": "Screen pointer · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722105, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959082° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716591) · ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389864, 0.000000). A point (2.188125, 2.789864, -1.010000), B point (5.188125, 4.010000, -2.389864), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159864, 1.990000), B (-0.811875, 1.990000, -1.159864). Physical finger angle remains unmeasured. No material TURN.",
+      "controls": {
+        "center": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "local": [
+            0,
+            0,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "b": [
+            6,
+            4.01,
+            -2
+          ],
+          "inverseResidual": 0,
+          "eyeOffsetA": [
+            0,
+            0.77,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0,
+            1.9900000000000002,
+            -0.77
+          ]
+        },
+        "offCenter": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "repeated": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "outside": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "Ray misses the finite Monitor face.",
+          "uv": [
+            1.2500000000000002,
+            0.5
+          ]
+        },
+        "opposite": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "No forward Monitor face intersection from this viewport contact."
+        }
+      },
+      "cancelled": true,
+      "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+      "swirlAndSeparateDoor": true,
+      "materialRetained": true,
+      "exactView": true
+    },
+    {
+      "input": "touch",
+      "first": "Screen touch · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959079° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013404. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). Physical finger angle remains unmeasured. No material TURN.",
+      "controls": {
+        "center": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "local": [
+            0,
+            0,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "b": [
+            6,
+            4.01,
+            -2
+          ],
+          "inverseResidual": 0,
+          "eyeOffsetA": [
+            0,
+            0.77,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0,
+            1.9900000000000002,
+            -0.77
+          ]
+        },
+        "offCenter": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "repeated": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "uv": [
+            0.75,
+            0.25
+          ],
+          "local": [
+            0.6000000000000001,
+            -0.44999999999999996,
+            0
+          ],
+          "depth": 1.9999999999999998,
+          "a": [
+            3.6,
+            1.95,
+            -1.01
+          ],
+          "b": [
+            6.6,
+            4.01,
+            -1.55
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "eyeOffsetA": [
+            0.6000000000000001,
+            0.32000000000000006,
+            1.99
+          ],
+          "eyeOffsetB": [
+            0.5999999999999996,
+            1.9900000000000002,
+            -0.32000000000000006
+          ]
+        },
+        "outside": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "Ray misses the finite Monitor face.",
+          "uv": [
+            1.2500000000000002,
+            0.5
+          ]
+        },
+        "opposite": {
+          "display": [
+            0.5,
+            0.5
+          ],
+          "source": "civic-registration.json#/registration/monitor · monitor-native-here-face",
+          "centerward": [
+            0,
+            0.77,
+            2
+          ],
+          "refusal": "No forward Monitor face intersection from this viewport contact."
+        }
+      },
+      "cancelled": true,
+      "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+      "swirlAndSeparateDoor": false,
+      "materialRetained": true,
+      "exactView": true
+    }
+  ],
+  "ordinaryBar": {
+    "a": {
+      "input": "keyboard",
+      "initial": "Seated Groundward G (3, 0, -3) · Monitor W (3, 2.4, -1) · W projected Groundward (3, 0, -1). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (3, 1.1, -1) · radius 2 · plane axes 1, 0, 0 / 0, 1, 0. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (6.560203576, 0, -0.087106165) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Doll housing (5.425, 2.775, -1.025) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 3.22, 1.73, -3.49 → 3, 1.63, -3. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · Gauge mark withheld. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 1 of 31 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (6.737832577, 0.285838889, -0.304208277). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 3, 1, -3 → 3, 1, -3.5 → 3.5, 1, -3.5 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "offered": "Seated Groundward G (3, 0, -3) · Monitor W (3, 2.4, -1) · W projected Groundward (3, 0, -1). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (3, 1.1, -1) · radius 2 · plane axes 1, 0, 0 / 0, 1, 0. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (6.560203576, 0, -0.087106165) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Doll housing (5.425, 2.775, -1.025) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 3.22, 1.73, -3.49 → 3, 1.63, -3. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (3.22, 1.73, -3.49). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 1 of 31 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (6.737832577, 0.285838889, -0.304208277). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 3, 1, -3 → 3, 1, -3.5 → 3.5, 1, -3.5 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "sixth": "Seated Groundward G (3, 0, -3) · Monitor W (3, 2.4, -1) · W projected Groundward (3, 0, -1). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (3, 1.1, -1) · radius 2 · plane axes 1, 0, 0 / 0, 1, 0. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/06 · signed Post foot (4.812028773, 0, -7.228067138) · nearest regular Ring 02 at 3.255306693 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Doll housing (5.425, 2.775, -1.025) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 3.22, 1.73, -3.49 → 3, 1.63, -3. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (3.22, 1.73, -3.49). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 1 of 31 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nROOMING/06 · finite forward Tail extrapolation refused in the same detached specimen.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 3, 1, -3 → 3, 1, -3.5 → 3.5, 1, -3.5 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "seventh": "Seated Groundward G (3, 0, -3) · Monitor W (3, 2.4, -1) · W projected Groundward (3, 0, -1). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (3, 1.1, -1) · radius 2 · plane axes 1, 0, 0 / 0, 1, 0. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/07 · signed Post foot (6.880842844, 0, -5.469627264) · nearest regular Ring 02 at 3.152557465 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Doll housing (5.425, 2.775, -1.025) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 3.22, 1.73, -3.49 → 3, 1.63, -3. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (3.22, 1.73, -3.49). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 1 of 31 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nROOMING/07 · finite forward Tail extrapolation refused in the same detached specimen.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 3, 1, -3 → 3, 1, -3.5 → 3.5, 1, -3.5 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "dryReadback": "PRETEND · RE-CLASPING · AT REST. Material standing retained. No TURN.",
+      "barReadback": "Seated Groundward G (3, 0, -3) · Monitor W (3, 2.4, -1) · W projected Groundward (3, 0, -1). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (3, 1.1, -1) · radius 2 · plane axes 1, 0, 0 / 0, 1, 0. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (6.560203576, 0, -0.087106165) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Doll housing (5.425, 2.775, -1.025) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 3.22, 1.73, -3.49 → 3, 1.63, -3. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · Gauge mark withheld. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 1 of 31 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (6.737832577, 0.285838889, -0.304208277). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 3, 1, -3 → 3, 1, -3.5 → 3.5, 1, -3.5 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETEND Bar 27 → 26 → 25 → 24 · 1.919089504, 3.6, -2.277758697 → 1.798956608, 3.6, -2.502511538 → 1.724979135, 3.6, -2.746382581 → 1.7, 3.6, -3. Three sampled chords 0.764533695 EX-TENTS · circular measure 0.765763209 EX-TENTS. The ONE interpolationing appointment and same-occurrence Bar carrying remain unbound.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "restored": true
+    },
+    "b": {
+      "input": "touch",
+      "initial": "Seated Groundward G (6, 2.02, 0.4) · Monitor W (6, 4.02, -2) · W projected Groundward (6, 4.02, 0.4). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (6, 4.02, -0.7) · radius 2 · plane axes 1, 0, 0 / 0, 0, -1. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (9.560203576, 4.932893835, 0.4) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Doll housing (8.425, 3.995, -2.375) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 6.22, 1.53, -1.33 → 6, 2.02, -1.23. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · Gauge mark withheld. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 1 of 17 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (9.737832577, 4.715791723, 0.114161111). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 6, 2.02, -0.6 → 6, 1.52, -0.6 → 6.5, 1.52, -0.6 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "offered": "Seated Groundward G (6, 2.02, 0.4) · Monitor W (6, 4.02, -2) · W projected Groundward (6, 4.02, 0.4). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (6, 4.02, -0.7) · radius 2 · plane axes 1, 0, 0 / 0, 0, -1. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (9.560203576, 4.932893835, 0.4) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Doll housing (8.425, 3.995, -2.375) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 6.22, 1.53, -1.33 → 6, 2.02, -1.23. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (6.22, 1.53, -1.33). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 1 of 17 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (9.737832577, 4.715791723, 0.114161111). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 6, 2.02, -0.6 → 6, 1.52, -0.6 → 6.5, 1.52, -0.6 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "sixth": "Seated Groundward G (6, 2.02, 0.4) · Monitor W (6, 4.02, -2) · W projected Groundward (6, 4.02, 0.4). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (6, 4.02, -0.7) · radius 2 · plane axes 1, 0, 0 / 0, 0, -1. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/06 · signed Post foot (7.812028773, -2.208067138, 0.4) · nearest regular Ring 02 at 3.255306693 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Doll housing (8.425, 3.995, -2.375) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 6.22, 1.53, -1.33 → 6, 2.02, -1.23. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (6.22, 1.53, -1.33). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 1 of 17 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nROOMING/06 · finite forward Tail extrapolation refused in the same detached specimen.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 6, 2.02, -0.6 → 6, 1.52, -0.6 → 6.5, 1.52, -0.6 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "seventh": "Seated Groundward G (6, 2.02, 0.4) · Monitor W (6, 4.02, -2) · W projected Groundward (6, 4.02, 0.4). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (6, 4.02, -0.7) · radius 2 · plane axes 1, 0, 0 / 0, 0, -1. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/07 · signed Post foot (9.880842844, -0.449627264, 0.4) · nearest regular Ring 02 at 3.152557465 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Doll housing (8.425, 3.995, -2.375) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 6.22, 1.53, -1.33 → 6, 2.02, -1.23. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · offered reference mark (6.22, 1.53, -1.33). Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 1 of 17 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nROOMING/07 · finite forward Tail extrapolation refused in the same detached specimen.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 6, 2.02, -0.6 → 6, 1.52, -0.6 → 6.5, 1.52, -0.6 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETENDING Bar withheld.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "dryReadback": "PRETEND · RE-CLASPING · AT REST. Material standing retained. No TURN.",
+      "barReadback": "Seated Groundward G (6, 2.02, 0.4) · Monitor W (6, 4.02, -2) · W projected Groundward (6, 4.02, 0.4). Separation 2 EX-TENTS.\nEight regular PRETEND Ring points at radius 1.5, distinct from eight surveyed ROOMINGS. Ring distances to projected W 2.5 / 3.239234584 / 3.5 / 3.239234584 / 2.5 / 1.416813083 / 0.5 / 1.416813083 EX-TENTS.\nIndependent Bar center (6, 4.02, -0.7) · radius 2 · plane axes 1, 0, 0 / 0, 0, -1. Native Seating and NINTH S-E-A-M stay fixed.\nROOMING/01 · signed Post foot (9.560203576, 4.932893835, 0.4) · nearest regular Ring 08 at 3.111026643 EX-TENTS. Post radius 4.6. O2→O3 mounting held.\nSame seated NINTH S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Doll housing (8.425, 3.995, -2.375) retains its own source Workshop.CoBuilding.model/1 · doll-source. Mounted Doll transfer NIL.\nOAG · docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · signed filed section 6.22, 1.53, -1.33 → 6, 2.02, -1.23. THREE · invariant Table; SIX · Reliable Reference Arc. Prepared FIVE Screen controls MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nPRETENDING FOR PRETENDING · Gauge mark withheld. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 1 of 17 · reciprocal debit NIL. Actual same-occurrence OAG mark and residual unavailable.\nDetached CR-170 Tail extension · finite forward Door cut at t 1.941067286, (9.737832577, 4.715791723, 0.114161111). Pointer to Post 0.400486279 EX-TENTS · down 0.285838889, horizontal 0.280509161 · 44.460822822° from down · departure -0.539177178° · turn to up 135.539177178°. Mounted RODDING held.\nStation 24 native Pan refuses occupied passage at signed margin -0.15. Separate fixed-SIX Floatationing.Diorama.build/0 · cb:EIGHT-region-7 and authored addresses retain distinct sources.\nTWO prepared Groundward HALVES 6, 2.02, -0.6 → 6, 1.52, -0.6 → 6.5, 1.52, -0.6 · developed 1 EX-TENT · endpoint chord 0.707106781. An actual first-touch join to the SEVENTH remains held.\n27 TO 24 · PRETEND Bar 27 → 26 → 25 → 24 · 4.919089504, 2.742241303, -3.2 → 4.798956608, 2.517488462, -3.2 → 4.724979135, 2.273617419, -3.2 → 4.7, 2.02, -3.2. Three sampled chords 0.764533695 EX-TENTS · circular measure 0.765763209 EX-TENTS. The ONE interpolationing appointment and same-occurrence Bar carrying remain unbound.\nNative interpolation · current prepared NIL · retained receipt election NIL · actual carried NIL. These phase fields carry no exact Bar binding.\nGauge Seat-back 0.066900188 EX-TENT · signed entry/exit 0.183673469, 0.306122449, inverse 0.693877551, 0.816326531 · extended Table plane t -12.9. SEVENTH departure -9.735610317° from 45°.\nSEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.",
+      "restored": true
+    }
+  },
+  "syntheticSweep": {
+    "touch": [
+      {
+        "deliberateInput": "touch Monitor sweep",
+        "turn": 1,
+        "samePlane": true,
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "finiteDoorPointer": false,
+        "pocket": "rooming:pretend/01/pocketing/01"
+      }
+    ],
+    "pointer": [
+      {
+        "deliberateInput": "pointer Monitor sweep",
+        "turn": 1,
+        "samePlane": true,
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "finiteDoorPointer": true,
+        "pocket": "rooming:pretend/01/pocketing/02"
+      }
+    ]
+  },
+  "signed": {
+    "A": {
+      "bar": {
+        "return": [
+          27,
+          26,
+          25,
+          24
+        ],
+        "source": "Floatationing.Diorama.build/0 · cb:EIGHT-region-7",
+        "forward": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "points": [
+          [
+            1.7,
+            3.6,
+            -3.0000000000000004
+          ],
+          [
+            1.7249791354758004,
+            3.6,
+            -2.746382581379033
+          ],
+          [
+            1.7989566077353274,
+            3.6,
+            -2.502511537925383
+          ],
+          [
+            1.9190895040066909,
+            3.6,
+            -2.2777586970745176
+          ]
+        ],
+        "radius": 1.3,
+        "mounted": null,
+        "intervals": [
+          {
+            "length": 0.25484456485685825,
+            "from": 24,
+            "degrees": 11.250000000000073,
+            "toward": 25,
+            "displacement": [
+              0.02497913547580044,
+              0.0,
+              0.2536174186209674
+            ],
+            "arc_length": 0.25525440310417236
+          },
+          {
+            "length": 0.25484456485685764,
+            "from": 25,
+            "degrees": 11.249999999999941,
+            "toward": 26,
+            "displacement": [
+              0.073977472259527,
+              0.0,
+              0.24387104345364996
+            ],
+            "arc_length": 0.25525440310416936
+          },
+          {
+            "length": 0.2548445648568567,
+            "from": 26,
+            "degrees": 11.249999999999941,
+            "toward": 27,
+            "displacement": [
+              0.12013289627136348,
+              0.0,
+              0.22475284085086544
+            ],
+            "arc_length": 0.25525440310416936
+          }
+        ],
+        "within_six": true,
+        "circular_length": 0.7657632093125111,
+        "occurrence_binding": null,
+        "sampled_length": 0.7645336945705725
+      },
+      "two_halves": {
+        "chart": "A",
+        "chord": 0.7071067811865476,
+        "points": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ],
+        "developed": 1.0,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ]
+      },
+      "remainders": {
+        "seat_back": {
+          "length": 0.06690018798194812,
+          "forward": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "inverse": [
+            0.6938775510204076,
+            0.8163265306122444
+          ],
+          "signed_displacement": [
+            -0.02693877551020396,
+            -0.01224489795918382,
+            0.06000000000000005
+          ]
+        },
+        "one_interpolationing_fit": null,
+        "reverse_table_plane_parameter": 13.89999999999999,
+        "seventh_degrees": 35.26438968275467,
+        "seventh_departure": -9.735610317245332,
+        "table_plane_parameter": -12.89999999999999
+      },
+      "station_24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "centers": {
+        "monitor": [
+          3.0,
+          2.4,
+          -1.0
+        ],
+        "ring": [
+          {
+            "address": 1,
+            "point": [
+              4.5,
+              0,
+              -3.0
+            ],
+            "monitor_distance": 2.5
+          },
+          {
+            "address": 2,
+            "point": [
+              4.060660171779821,
+              0,
+              -4.060660171779821
+            ],
+            "monitor_distance": 3.2392345835273004
+          },
+          {
+            "address": 3,
+            "point": [
+              3.0,
+              0,
+              -4.5
+            ],
+            "monitor_distance": 3.5
+          },
+          {
+            "address": 4,
+            "point": [
+              1.9393398282201788,
+              0,
+              -4.060660171779821
+            ],
+            "monitor_distance": 3.2392345835273004
+          },
+          {
+            "address": 5,
+            "point": [
+              1.5,
+              0,
+              -3.0
+            ],
+            "monitor_distance": 2.5
+          },
+          {
+            "address": 6,
+            "point": [
+              1.9393398282201786,
+              0,
+              -1.9393398282201788
+            ],
+            "monitor_distance": 1.4168130832543562
+          },
+          {
+            "address": 7,
+            "point": [
+              2.9999999999999996,
+              0,
+              -1.5
+            ],
+            "monitor_distance": 0.5
+          },
+          {
+            "address": 8,
+            "point": [
+              4.060660171779821,
+              0,
+              -1.9393398282201786
+            ],
+            "monitor_distance": 1.4168130832543557
+          }
+        ],
+        "separation": 2.0,
+        "bar_axes": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "bar_center": [
+          3,
+          1.1,
+          -1
+        ],
+        "bar_radius": 2,
+        "monitor_ground": [
+          3.0,
+          0,
+          -1.0
+        ],
+        "ring_radius": 1.5,
+        "seat_ground": [
+          3,
+          0,
+          -3
+        ]
+      },
+      "detents": {
+        "first": null,
+        "second": null,
+        "tone": null,
+        "paired": null
+      }
+    },
+    "B": {
+      "bar": {
+        "return": [
+          27,
+          26,
+          25,
+          24
+        ],
+        "source": "Floatationing.Diorama.build/0 · cb:EIGHT-region-7",
+        "forward": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "points": [
+          [
+            4.7,
+            2.019999999999999,
+            -3.2
+          ],
+          [
+            4.724979135475801,
+            2.2736174186209666,
+            -3.2
+          ],
+          [
+            4.798956607735327,
+            2.5174884620746165,
+            -3.2
+          ],
+          [
+            4.919089504006691,
+            2.742241302925482,
+            -3.2
+          ]
+        ],
+        "radius": 1.3,
+        "mounted": null,
+        "intervals": [
+          {
+            "length": 0.25484456485685825,
+            "from": 24,
+            "degrees": 11.250000000000073,
+            "toward": 25,
+            "displacement": [
+              0.02497913547580044,
+              0.2536174186209674,
+              0.0
+            ],
+            "arc_length": 0.25525440310417236
+          },
+          {
+            "length": 0.2548445648568576,
+            "from": 25,
+            "degrees": 11.249999999999941,
+            "toward": 26,
+            "displacement": [
+              0.07397747225952678,
+              0.24387104345364996,
+              0.0
+            ],
+            "arc_length": 0.25525440310416936
+          },
+          {
+            "length": 0.2548445648568568,
+            "from": 26,
+            "degrees": 11.249999999999941,
+            "toward": 27,
+            "displacement": [
+              0.1201328962713637,
+              0.22475284085086544,
+              0.0
+            ],
+            "arc_length": 0.25525440310416936
+          }
+        ],
+        "within_six": true,
+        "circular_length": 0.7657632093125111,
+        "occurrence_binding": null,
+        "sampled_length": 0.7645336945705726
+      },
+      "two_halves": {
+        "chart": "B",
+        "chord": 0.7071067811865476,
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.0,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "developed": 1.0,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ]
+      },
+      "remainders": {
+        "seat_back": {
+          "length": 0.06690018798194812,
+          "forward": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "inverse": [
+            0.6938775510204076,
+            0.8163265306122444
+          ],
+          "signed_displacement": [
+            -0.02693877551020485,
+            0.06000000000000005,
+            0.01224489795918382
+          ]
+        },
+        "one_interpolationing_fit": null,
+        "reverse_table_plane_parameter": 13.89999999999999,
+        "seventh_degrees": 35.26438968275467,
+        "seventh_departure": -9.735610317245332,
+        "table_plane_parameter": -12.89999999999999
+      },
+      "station_24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          6.18,
+          1.9999999999999996,
+          -0.6400000000000001
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "centers": {
+        "monitor": [
+          6.0,
+          4.02,
+          -2.0
+        ],
+        "ring": [
+          {
+            "address": 1,
+            "point": [
+              7.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "monitor_distance": 2.5
+          },
+          {
+            "address": 2,
+            "point": [
+              7.060660171779821,
+              0.9593398282201786,
+              0.3999999999999999
+            ],
+            "monitor_distance": 3.2392345835273004
+          },
+          {
+            "address": 3,
+            "point": [
+              6.0,
+              0.5199999999999996,
+              0.3999999999999999
+            ],
+            "monitor_distance": 3.5
+          },
+          {
+            "address": 4,
+            "point": [
+              4.939339828220179,
+              0.9593398282201786,
+              0.3999999999999999
+            ],
+            "monitor_distance": 3.2392345835273004
+          },
+          {
+            "address": 5,
+            "point": [
+              4.5,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "monitor_distance": 2.5
+          },
+          {
+            "address": 6,
+            "point": [
+              4.939339828220179,
+              3.0806601717798205,
+              0.3999999999999999
+            ],
+            "monitor_distance": 1.4168130832543562
+          },
+          {
+            "address": 7,
+            "point": [
+              6.0,
+              3.5199999999999996,
+              0.3999999999999999
+            ],
+            "monitor_distance": 0.5
+          },
+          {
+            "address": 8,
+            "point": [
+              7.060660171779821,
+              3.080660171779821,
+              0.3999999999999999
+            ],
+            "monitor_distance": 1.4168130832543557
+          }
+        ],
+        "separation": 2.0,
+        "bar_axes": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "bar_center": [
+          6.0,
+          4.02,
+          -0.7000000000000002
+        ],
+        "bar_radius": 2,
+        "monitor_ground": [
+          6.0,
+          4.02,
+          0.3999999999999999
+        ],
+        "ring_radius": 1.5,
+        "seat_ground": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ]
+      },
+      "detents": {
+        "first": null,
+        "second": null,
+        "tone": null,
+        "paired": null
+      }
+    }
+  }
+}

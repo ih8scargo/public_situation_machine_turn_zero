@@ -1114,3 +1114,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### CR-172 · First Touch and PRETENDING Bar
 
 - [Receiving Return](gobbs-groundward-standing/cr172-first-touch-bar.md#receiving-return) · [Hallway Entry](entries/gobbs-cr172-first-touch-bar.json)
+- [Engineering Return and Emergency OFFSET Recovery](gobbs-groundward-standing/cr172-first-touch-bar.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr172-first-touch-bar-a-b.json) · [Hallway Return](returns/gobbs-cr172-first-touch-bar.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr172-first-touch-bar/return.json)
