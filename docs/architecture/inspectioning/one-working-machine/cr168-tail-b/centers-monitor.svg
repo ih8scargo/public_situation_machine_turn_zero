@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 819" width="390" height="819" role="img" aria-labelledby="title description">
+<title id="title">Two Monitor landmarks</title>
+<desc id="description">B chart · signed landmarks and stock depths</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="819" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  MONITOR / NEAR · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Two Monitor landmarks</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">B chart · signed landmarks and stock depths</text>
+<rect x="20" y="115" width="350" height="250" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<path d="M 117.000 195.000 L 255.000 195.000 L 255.000 333.000" stroke="#146763" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="117.000" cy="195.000" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="108.000" y="179.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">Reliable HERE</text>
+<circle cx="255.000" cy="195.000" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="263.000" y="196.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">W · seam</text>
+<circle cx="255.000" cy="333.000" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="263.000" y="337.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">C · Monitor FOUR</text>
+<text x="32.000" y="348.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">B side · +Y′ right, +Z′ down</text>
+<text x="20.000" y="402.000" font-size="16" font-weight="700" text-anchor="start" fill="#182e30">Depth addresses in B</text>
+<text x="20.000" y="432.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Slate</text>
+<text x="368.000" y="432.000" font-size="14" font-weight="650" text-anchor="end" fill="#415b5c">y′ = 3.985</text>
+<text x="20.000" y="457.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Near Glass entry</text>
+<text x="368.000" y="457.000" font-size="14" font-weight="650" text-anchor="end" fill="#415b5c">y′ = 3.986</text>
+<text x="20.000" y="482.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Far Glass</text>
+<text x="368.000" y="482.000" font-size="14" font-weight="650" text-anchor="end" fill="#415b5c">y′ = 3.995</text>
+<text x="20.000" y="507.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Monitor plane</text>
+<text x="368.000" y="507.000" font-size="14" font-weight="650" text-anchor="end" fill="#415b5c">y′ = 4.020</text>
+<rect x="20" y="536" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="536" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="559.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Owner apertures keep their own mounts</text>
+<text x="32.000" y="583.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Common ROOMING/02 patch · retained.</text>
+<text x="32.000" y="603.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Owner-glass misses: .023943 m, .070586 m.</text>
+<text x="32.000" y="623.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Chart B is an expression of the same frame.</text>
+<text x="20.000" y="675.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The filed ±90° hinge is through W.</text>
+<text x="20.000" y="695.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">W is separate from the Groundward pivot.</text>
+<text x="20.000" y="715.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">No recentering to erase the finite misses.</text>
+<path d="M 20.000 776.000 L 370.000 776.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="793.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="793.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>
