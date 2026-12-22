@@ -1660,3 +1660,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Continuing CR-169 · Two origins, Footing and TERM](bill-xxii-janusite-atlas/cr169-xxv/footing-term/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr169-xxv/footing-term/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr169-footing-term/return.json). XXV-30–33 close the two source courses, test all Groundward receivers, carry the Valve and R59 outputs, and preserve the Footing refusal.
 
 [XXVI continuing CR-169 · Little ROUNDING Footing and Harbor](../../architecture/inspectioning/one-working-machine/round-one/cr169-footing.md) · [Eight signed routes](../../architecture/inspectioning/one-working-machine/round-one/cr169-footing-routes.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr169-footing-harbor/return.json). 9.47 from Pocketing and 7.97 from Road, fixed Ring 02 and 03, same-mark native software and square comparison, signed TERM continuity, first coil contact and retained physical/optical holds. [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7962287869)
+
+## Bill Green XXV · CR-170 · TWO ZEROES and U13
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr170-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr170-two-zeroes/entry.json). Reciprocal authored adjacency, independent U frames, withheld and single-side fold trials, and Tail RODDING.
