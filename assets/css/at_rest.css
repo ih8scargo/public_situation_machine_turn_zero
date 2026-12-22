@@ -533,7 +533,8 @@
 
 .at-rest-ninth-draft {
   margin: .65rem auto;
-  max-inline-size: 44rem;
+  min-inline-size: 0;
+  max-inline-size: min(100%, 44rem);
   padding: .8rem 1rem;
   border: 1px solid #a59575;
   background: #f0e4c7;
@@ -637,6 +638,8 @@
   min-inline-size: 0;
   max-inline-size: 100%;
 }
+
+.at-rest-conjoint :is(button, summary) { overflow-wrap: anywhere; }
 
 .at-rest-conjoint pre {
   max-block-size: 19rem;

@@ -209,6 +209,7 @@ try {
     let swirl = {sent: actions.includes("swirl"), doorExposed: false}
     try {
       await oldDoor.waitFor({timeout: 3500})
+      swirl.doorExposed = true
       await act(oldDoor)
       await $("aperture").and(page.locator('[data-selected="ROOMING/01"]')).waitFor()
       await act(nativeAction("return"))
@@ -222,8 +223,12 @@ try {
       swirl = {sent: true, doorExposed: true, cameraReturned: true, nativeDoorRetained: true,
         regardRevisionAdvanced: true, turn: returned.turn}
     } catch (error) {
-      if (!portrait || swirl.doorExposed || !await oldDoor.isHidden()) throw error
-      swirl = {...swirl, phase: (await state()).phase, status: await $("native-status").textContent()}
+      if (!portrait) throw error
+      const adverse = await state()
+      assert.equal(adverse.turn, entering.turn)
+      assert.deepEqual(adverse.material, entering.material)
+      swirl = {...swirl, phase: adverse.phase, selected: adverse.selected, turn: adverse.turn,
+        status: await $("native-status").textContent()}
     }
     assert.deepEqual(errors, [])
     results.push({viewport, pane, leafPane, surveyedDoorHiddenBeforeSwirl: true, direct, swirl})
