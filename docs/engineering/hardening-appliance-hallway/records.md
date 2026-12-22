@@ -1565,3 +1565,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-165 FOUR points from ROOT
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr165-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr165-receiving/entry.json). Upper and lower WEDGING, signed finite controls and phase-specific support received at Traversaling Seat Bearinging Archway.
+
+## Bill Green XXV · CR-165 four points TOWARD HERE
+
+- [Receiving Return](bill-xxii-janusite-atlas/four-points-cr165-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-four-points/entry.json). Reverse finite Regarding, keep the candidate points open, and reconcile the remaining joints by locality and phase.
