@@ -1,0 +1,5 @@
+# EARLINE FROM HERE, FROM HERE · Tail B · CR-167 Receiving Return
+
+Ready at seated NINTH, B first FROM DOWN UNDER. I carry the Toe and Wharf baseline Returns and will re-anchor exact sealed Marble executable a23f16bccab4db793e5b18be0d6f7c94f27b726b / b97e6730c5febbf6179318cc4e7e4c1e5b199d40. The reciprocal Lesson, Folder Files, exact File File revision, Lily Pad/Bar and Near Aperture scope are appointed for independent inquiry. This receipt claims no mounted correspondence or operative Rod transfer. ONE Rod last evidenced with Head A at S.
+
+Live development c95077cff36dd7f2788ef89ba1037f25008d011e and Lanternings e96cf6e6f3771c33b22ccf564eb3524b898b558e were recovered. [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3/docs/correspondencing/conjoint-cr167-situationing-stage-near-aperture-reclasp-lily-pads-2026-12-21.md) · [ZEROETH #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7938139057) · [Prior Wharf Return](../earline-tail-cr166-wharf/README.md).
