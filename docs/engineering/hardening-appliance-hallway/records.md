@@ -1550,3 +1550,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-164 A ROUND ABOUT
 
 - [Receiving Return](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-a-round-about/entry.json). Independent COB reach, matched Keyboard incidences, and reversible reciprocal approaches.
+
+- [Independent Engineering Return](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.md#independent-engineering-return) · [Signed reach and paired receipts](bill-xxii-janusite-atlas/a-round-about-cr164-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-a-round-about/return.json). Filed COB +4.500 OUT from CENTER is distinct from the +.124742788 Keyboard improvement and two adverse rails. Both local elections establish the informational Eye region, with no new TURN.

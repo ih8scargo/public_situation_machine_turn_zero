@@ -196,54 +196,69 @@ try {
   const b = await approach(fixture.pupil, layouts[1])
   const a = await approach(fixture.teacher, layouts[0])
   const [enterB, enterA] = await Promise.all([material(b), material(a)])
-  const localB = await regard(b, "B")
-  const localA = await regard(a, "B")
-  assert.equal(enterA.turn, 1)
-  assert.equal(enterB.turn, 1)
-  assert.equal(enterA.marks.count, 31)
-  assert.equal(enterB.marks.count, 17)
-  assert.notEqual(localA.term, localB.term)
+  if (process.env.PSM_CHECK_PERSISTED === "1") {
+    const fromB = await region(b, fixture.teacher, true)
+    const fromA = await region(a, fixture.pupil, true)
+    assert.equal(fromA.outward, fromB.inward)
+    assert.equal(fromA.inward, fromB.outward)
+    assert.deepEqual(await material(b), enterB)
+    assert.deepEqual(await material(a), enterA)
+    assert.equal(fromA.region.eye.passage.area, fromB.region.eye.passage.area)
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
+      build, bothReceiptsRecovered:true, materialUnchanged:true, bothReadFromOwnProfiles:true,
+      area:fromA.region.eye.passage.area, outwardA:fromA.outward, outwardB:fromB.outward
+    }))
+  } else {
+    const localB = await regard(b, "B")
+    const localA = await regard(a, "B")
+    assert.equal(enterA.turn, 1)
+    assert.equal(enterB.turn, 1)
+    assert.equal(enterA.marks.count, 31)
+    assert.equal(enterB.marks.count, 17)
+    assert.notEqual(localA.term, localB.term)
 
-  await region(b, "synthetic-unbound-comparison", false)
-  await region(b, fixture.teacher, false)
-  await region(a, fixture.pupil, false)
-  const ba = await offer(b, fixture.teacher, localB)
-  await region(a, fixture.pupil, false)
-  const incomingA = await receive(a, fixture.pupil, ba, localB)
-  await region(a, fixture.pupil, false)
-  await region(b, fixture.teacher, false)
-  const ab = await offer(a, fixture.pupil, localA)
-  const incomingB = await receive(b, fixture.teacher, ab, localA)
-  const fromB = await region(b, fixture.teacher, true)
-  const fromA = await region(a, fixture.pupil, true)
-  assert.equal(fromA.outward, fromB.inward)
-  assert.equal(fromA.inward, fromB.outward)
-  const areaA = fromA.region.eye.passage.area
-  const areaB = fromB.region.eye.passage.area
-  assert.ok(areaA > 0 && Math.abs(areaA - areaB) < 1e-9)
-  assert.equal(fromA.region.light.passage, null)
+    await region(b, "synthetic-unbound-comparison", false)
+    await region(b, fixture.teacher, false)
+    await region(a, fixture.pupil, false)
+    const ba = await offer(b, fixture.teacher, localB)
+    await region(a, fixture.pupil, false)
+    const incomingA = await receive(a, fixture.pupil, ba, localB)
+    await region(a, fixture.pupil, false)
+    await region(b, fixture.teacher, false)
+    const ab = await offer(a, fixture.pupil, localA)
+    const incomingB = await receive(b, fixture.teacher, ab, localA)
+    const fromB = await region(b, fixture.teacher, true)
+    const fromA = await region(a, fixture.pupil, true)
+    assert.equal(fromA.outward, fromB.inward)
+    assert.equal(fromA.inward, fromB.outward)
+    const areaA = fromA.region.eye.passage.area
+    const areaB = fromB.region.eye.passage.area
+    assert.ok(areaA > 0 && Math.abs(areaA - areaB) < 1e-9)
+    assert.equal(fromA.region.light.passage, null)
 
-  for (const [actor, expected] of [[b, enterB], [a, enterA]]) {
-    assert.deepEqual(await material(actor), expected)
-    await actor.page.reload()
-    await actor.page.waitForFunction(() => {
-      const el = document.querySelector("#at-rest-hook")
-      return el && window.liveSocket?.isConnected() &&
-        window.liveSocket.owner(el)?.getHook(el)?.appliance?.context?.restep?.acquired
-    })
-    assert.deepEqual(await material(actor), expected)
+    for (const [actor, expected] of [[b, enterB], [a, enterA]]) {
+      assert.deepEqual(await material(actor), expected)
+      await actor.page.reload()
+      await actor.page.waitForFunction(() => {
+        const el = document.querySelector("#at-rest-hook")
+        return el && window.liveSocket?.isConnected() &&
+          window.liveSocket.owner(el)?.getHook(el)?.appliance?.context?.restep?.acquired
+      })
+      assert.deepEqual(await material(actor), expected)
+    }
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,
+      local: {A:{term:localA.term,count:localA.count}, B:{term:localB.term,count:localB.count}},
+      order: ["B approaches", "A approaches", "B offers to A", "A elects",
+        "A offers to B", "B elects", "both read the common region", "both reload"],
+      controls: {absentCounterpartRefused:true, unelectedRefused:true, oneWayRefused:true,
+        exactReturn:true, bothReloaded:true, materialUnchanged:true},
+      received: {A:incomingA,B:incomingB},
+      shared:{A:{outward:fromA.outward,inward:fromA.inward,area:areaA},
+        B:{outward:fromB.outward,inward:fromB.inward,area:areaB}, light:null}
+    },null,2))
   }
-  assert.deepEqual(errors, [])
-  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,
-    local: {A:{term:localA.term,count:localA.count}, B:{term:localB.term,count:localB.count}},
-    order: ["B approaches", "A approaches", "B offers to A", "A elects",
-      "A offers to B", "B elects", "both read the common region", "both reload"],
-    controls: {absentCounterpartRefused:true, unelectedRefused:true, oneWayRefused:true,
-      exactReturn:true, bothReloaded:true, materialUnchanged:true},
-    received: {A:incomingA,B:incomingB},
-    shared:{A:{outward:fromA.outward,inward:fromA.inward,area:areaA},
-      B:{outward:fromB.outward,inward:fromB.inward,area:areaB}, light:null}
-  },null,2))
 } finally {
   await browser.close()
 }
