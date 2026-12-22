@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr165-airiness",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "a1739c58c4bc08fb59e82c992b89515db687ed72",
+  "baseline": "e0ffac080c5ee4b170559d9fd0383cb555ebd94d",
   "scope": "Independent Head A Sounding of the continuing CR-165 Airiness Gauge, signed WHERE WITHIN, NINTH DOWN/UP, and Gallery Storybooking antecedents.",
   "authority": {
     "commit": "8a2a40d681fa7465a3b8ec575e527b8a015d8b70",
@@ -10,11 +10,11 @@
     "sha256": "744561638c84303d196729a074e5048dd3af5e0588cfa9bd590ee7d0b40fd0f2"
   },
   "executable": {
-    "commit": "a1739c58c4bc08fb59e82c992b89515db687ed72",
+    "commit": "e0ffac080c5ee4b170559d9fd0383cb555ebd94d",
     "profile": "Documentary baseline. Enter exact e5da2749 checkpoint, e0205e0e executable at 7cdacc96 seal, and separately identify actual Airiness successor."
   },
   "register": {
-    "commit": "a1739c58c4bc08fb59e82c992b89515db687ed72",
+    "commit": "e0ffac080c5ee4b170559d9fd0383cb555ebd94d",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
