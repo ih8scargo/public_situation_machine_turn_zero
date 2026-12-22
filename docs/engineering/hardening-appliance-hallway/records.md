@@ -1507,3 +1507,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-162 seated yaw and Light corrective
 
 - [Receiving Return](bill-xxii-janusite-atlas/seated-yaw-cr162-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-seated-yaw/entry.json). Human-directed optical closing leg withdrawn. Independent inquiry on seated pivot, intermediate view state and operational Return.
+
+- [Independent Closure TOWARD HERE](bill-xxii-janusite-atlas/seated-yaw-cr162-xxv.md#independent-closure-toward-here) · [Signed view and pending-read evidence](bill-xxii-janusite-atlas/seated-yaw-cr162-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr162-seated-yaw/return.json). Human-directed optical closing leg withdrawn. Exact settled Return in both chart orders, A retention versus B reconstruction, Home and stale-read controls. Scoped retention remains an isolated candidate.
