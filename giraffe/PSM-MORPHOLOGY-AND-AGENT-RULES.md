@@ -397,3 +397,13 @@ The Constitutioning Human expressly corrects the contemporary Inscriptioning to 
 The Constitutioning Human expressly clarifies the intended current Stringing-family form **RE-STRINGING** (R-E dash S-T-R-I-N-G-I-N-G), retaining the formative RE- boundary. The received form **RE-STINGING** is reported in the build; the Human asks whether it might instead designate an actual differentiated Sting operation. Its exact operative occurrence remains FOR recovery, not an elected constitutional term. Where the referent is established as again Stringing, use RE-STRINGING. Preserve the received form as evidence and do not globally replace, rename stable identifiers or invent a new operation. Distinguish the historical **RESTINGING** support apparatus (without RE- hyphen) and foot-hospitality Inscriptionings in their exact scope.
 
 Targeted source Inspectioning of inherited executable 161fc1ba found the [operative Stringing/Chaining custody](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/161fc1ba5b164e5d2e5464a97fbd65eea2c830d5/lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex#L70-L87), with physical issue, gathering and securing nil; it did not recover an independent Sting operation or exact reported current occurrence. Historical [Bobbining Restinging Thing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4d312b228fe9d5132b1a248e9a1bf01a7c4e0196/giraffe/video-one/GIRAFFE-VIDEO-ONE.md) supports the installed Bobbining body, and is not automatically RE-STRINGING. [Human appointmenting receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39d9ce069cdc9924d3b4119f329c87b8380f018a/docs/correspondencing/receiving-2026-12-20-medium-mobs-xxxvi-projectioning-eye.md). No executable change, fitted operation, material passage or new commissioning appointed.
+
+## December 21, 2026 · Enriched COB title
+
+**THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING**  
+**STANDING UP FROM HERE**  
+**FOR BE-HOLDING**  
+**A ROUND ABOUT**  
+**AROUND ABOUT FROM HERE.**
+
+[Human Inscriptioning and reciprocal approach](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/28b7ee3cbc36a21b0a03bb81f0d9549bcc3436cb/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr164-be-holding-a-round-about-2026-12-21.md). Preserve BE-HOLDING, A ROUND ABOUT (three words) and AROUND ABOUT FROM HERE (four words). Retain both A’s and the line order. Preserve existing short, ceremonial and historical titles in their own offices.
