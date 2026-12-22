@@ -902,3 +902,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-171 Round ONE · EARLINE FROM HERE, Head A · [PRETENDING FROM HERE signed Return](earline-head-cr171/README.md) · [Purchasing](earline-head-cr171/purchasing.svg), [SEVENTH and Detents](earline-head-cr171/seventh-detents.svg), [matched NINTH Regards](earline-head-cr171/ninth-regards.svg) and [numerical companion](earline-head-cr171/evidence.json).
 
 - CR-172 Round ONE · EARLINE FROM HERE, Head A · [First Touch, Two HALVES and PRETENDING Bar Receiving Return](earline-head-cr172/receiving.md).
+
+- CR-172 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [First Touch, two HALFs and PRETENDING Bar Receiving Return](../../architecture/inspectioning/one-working-machine/cr172-tail-b/receiving.md).
