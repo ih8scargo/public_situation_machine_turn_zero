@@ -868,3 +868,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 · Head A · [Two Squares, Bellows and OAG](earline-head-cr168-platings/two-squares.md) · [Native and numerical evidence](earline-head-cr168-platings/two-squares-evidence.json).
 
 - Continuing CR-168 · Head A · [Fixed SIX and the ONE Table](earline-head-cr168-platings/fixed-six-table.md) · [Plating](earline-head-cr168-platings/fixed-six-table-pivots.svg).
+
+- Continuing CR-168 · Head A · [View B, reciprocal Bearing and Detent](earline-head-cr168-platings/view-b-detent.md) · [Source evidence](earline-head-cr168-platings/view-b-detent-evidence.json).
