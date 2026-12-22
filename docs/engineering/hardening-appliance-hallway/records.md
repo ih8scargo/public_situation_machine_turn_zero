@@ -933,6 +933,10 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Round ONE RE-PLATINGS signed Return](earline-head-cr173-replatings/README.md) · preceding loop THROUGH invariant Stitch, projected Crossing and finite section, current ordinary NINTH.
 
+- Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [ONE Handle, TABLE and TWO ZEROES Receiving Return](../../architecture/inspectioning/one-working-machine/cr173-tail-b/handle/receiving.md).
+
+- Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [ONE Handle, TABLE and TWO ZEROES signed Return and four SVG Re-Platings](../../architecture/inspectioning/one-working-machine/cr173-tail-b/handle/README.md) · [A–I Build Plan crosswalk](../../architecture/inspectioning/one-working-machine/cr173-tail-b/handle/crosswalk.md).
+
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [ONE Handle, ONE Table and TWO ZEROES Receiving Return](earline-head-cr173-handle/receiving.md).
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [ONE Handle, ONE Table and TWO ZEROES signed Return](earline-head-cr173-handle/README.md) · seated PRETEND, independently elected AKIMBO phases, same Letter/Cage, signed finite Table and ordinary Exact Return.
