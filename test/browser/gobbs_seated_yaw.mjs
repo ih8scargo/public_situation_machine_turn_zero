@@ -228,10 +228,18 @@ async function witness(profile, touch, first) {
   await change("B")
   await settle(filedB)
   assert.deepEqual(await state(), initial)
+  await edit(["ArrowLeft", "ArrowUp"])
+  await page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    app.conjointRegard.disconnect()
+    app.conjointRegard.reconnect(app.context)
+  })
+  await actor.chart("B")
+  await settle(filedB)
   await action("return").press("Enter")
   await actor.context.close()
   return {first, filedA, filedB, modified, retainedFirst, changedFirst, changedSecond, during, reset,
-    pivotReadback, beforeHome, globalHome, exactReturn: true, lateReplyIgnored: true, freshReloadUsesEntry: true, ordinaryStateUnchanged: true}
+    pivotReadback, beforeHome, globalHome, exactReturn: true, lateReplyIgnored: true, freshReloadUsesEntry: true, disconnectUsesEntry: true, ordinaryStateUnchanged: true}
 }
 
 async function archived(profile, marks, first) {
@@ -256,7 +264,7 @@ async function archived(profile, marks, first) {
   const tuple = actor.panel.locator("[data-conjoint-tupleship]")
   await actor.open(tuple)
   await tuple.locator('[data-tuple-action="authored-addresses"]').press("Enter")
-  const address = tuple.getByLabel("Authored address", {exact: true})
+  const address = tuple.getByRole("combobox", {name: "Authored address", exact: true})
   const course = tuple.getByRole("list", {name: "Same Letter course"})
   const status = tuple.locator("[data-tuple-address-status]")
   const previous = tuple.getByRole("button", {name: "Previous authored address"})
@@ -274,7 +282,7 @@ async function archived(profile, marks, first) {
   assert.equal(await address.inputValue(), String(marks - 1))
   await next.press("Enter")
   assert.equal(await address.inputValue(), String(marks))
-  await tuple.getByLabel("Course direction").selectOption("reverse")
+  await tuple.getByRole("combobox", {name: "Course direction"}).selectOption("reverse")
   const reverse = await course.locator("li").allTextContents()
   assert.match(reverse[0], /First reverse obstruction/)
   assert.match(reverse.at(-1), new RegExp(`address ${marks}`))
@@ -309,15 +317,58 @@ async function archived(profile, marks, first) {
   }
 }
 
+async function preparedCage(profile) {
+  const actor = await approach(profile, false)
+  const {panel, open, page} = actor
+  const before = await actor.state()
+  await actor.enter()
+  const localities = panel.locator("[data-conjoint-localities]")
+  const cages = localities.locator("[data-native-cages]")
+  await open(localities)
+  await open(cages)
+  const occurrence = cages.locator("[data-loading-occurrence]")
+  await occurrence.locator("option").nth(2).waitFor({state: "attached"})
+  await cages.locator('[data-cage-id="inscription-letter-18"]').press("Enter")
+  await occurrence.selectOption({index: 2})
+  await cages.locator("[data-loading-elect]").press("Enter")
+  await cages.locator("[data-loading-status]").getByText(/Prepared occurrence 2/).waitFor()
+  const tuple = panel.locator("[data-conjoint-tupleship]")
+  await open(tuple)
+  await tuple.locator('[data-tuple-action="authored-addresses"]').press("Enter")
+  await tuple.locator("[data-tuple-address-phase]").selectOption("current_draft")
+  await open(tuple.locator("[data-tuple-material-details]"))
+  const address = tuple.locator("[data-tuple-authored-address]")
+  const reading = tuple.locator("[data-tuple-material-course] li").nth(1)
+  await address.selectOption("1")
+  await reading.getByText(/First unsupported physical joint/).waitFor()
+  await address.selectOption("2")
+  await reading.getByText(/Selected occurrence matches ordered face inscription-letter-18/).waitFor()
+  const a = await reading.textContent()
+  await actor.change("B")
+  await reading.getByText(/Selected occurrence matches ordered face inscription-letter-18/).waitFor()
+  const b = await reading.textContent()
+  assert.notEqual(a, b)
+  for (const chart of [a, b]) {
+    assert.match(chart, /2\.071845553 EX-TENTS normal separation/)
+    assert.match(chart, /Registered Needle Loading extent is unavailable/)
+  }
+  await actor.action("return").press("Enter")
+  assert.deepEqual(await actor.state(), before)
+  await actor.context.close()
+  return {a, b, firstEqualGlyphUnbound: true}
+}
+
 try {
   const b = await witness(fixture.pupil, true, "B")
   const a = await witness(fixture.teacher, false, "A")
   assert.deepEqual(a.filedB, b.filedB)
   const seventeen = await archived(retained.pupil, 17, "B")
   const thirtyOne = await archived(retained.teacher, 31, "A")
+  const cageFixture = process.env.PSM_CR163_CAGE_FIXTURE
+  const cage = cageFixture ? await preparedCage(JSON.parse(await readFile(cageFixture, "utf8")).successor) : null
   assert.deepEqual(errors, [])
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne]
+    build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne], cage
   }))
   console.log("CR-163 ordinary independent A/B Regarding ·", build)
 } finally {

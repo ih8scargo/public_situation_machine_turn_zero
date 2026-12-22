@@ -804,7 +804,8 @@ export class AtRestTupleship {
   presentMaterialCourse(occurrence, mark, format) {
     this.materialCourse.replaceChildren()
     if (!mark) return
-    const {chart, cage_ray: {cage, longhouse, ray}, reciprocal_gallery: gallery, five_seven: territory} = this.reading
+    const {chart, cage_ray: {cage, longhouse, ray}, reciprocal_gallery: gallery,
+      gallery_handle: {handle}, five_seven: territory, reseating_purchase: {correspondence}} = this.reading
     const reverse = this.materialDirection.value === "reverse"
     const trial = reverse ? cage.center_reverse_trial : cage.center_upright_trial
     const loading = this.regard.loading
@@ -824,24 +825,28 @@ export class AtRestTupleship {
       (cut ? `finite ${cut.inside ? "interior" : "miss"} at UV ${format(cut.uv)} · signed parameter ${cut.parameter.toFixed(6)}.` :
         "no unique incidence on this signed line."))
     const stock = cage.clearance
+    const [leaving, arriving] = reverse ? ["toward", "from"] : ["from", "toward"]
+    const {five, seven} = territory.territories
+    const push = reverse ? seven.four_toward_three : seven.three_toward_four
+    const sight = reverse ? territory.diameter.both_views[chart].vanishing_from : territory.diameter.both_views[chart].vanishing_toward
     const ret = occurrence.tail
     const door = gallery.views[chart].doors.find(candidate => candidate.id === this.galleryDoor.value)
-    const tail = ret ? `Head ${format(occurrence.head.point)}; terminal Tail ${format(ret.point)} ALONGSIDE WITH at TURN ${occurrence.turn}; Purchasing Angle ${occurrence.signed_angle.toFixed(9)}°.` :
+    const tail = ret ? `Head ${format(occurrence.head.point)} toward ${format(occurrence.head.toward)}; terminal Tail ${format(ret.point)} ALONGSIDE WITH at TURN ${occurrence.turn}; ${reverse ? "reversed " : ""}Purchasing Angle ${(reverse ? occurrence.return_angle : occurrence.signed_angle).toFixed(9)}° · ${occurrence.angle_source}. Filed receiver pivot ${format(occurrence.receiving.pivot)} and axis ${format(occurrence.receiving.axis)}.` :
       "Prepared Head is a separate comparison. Tail and Purchase are NIL until guarded RE-STEP."
     const rows = [
       ["Authored identity", `Chart ${chart} · address ${mark.address} · Letter ${JSON.stringify(mark.glyph)} · occurrence ${mark.identity}. ${occurrence.pocket ?? "Pocket unregistered"}.`],
       ["CUBICAL Letter Cage", cageFace
-        ? `Selected occurrence matches ordered face ${elected.cage_face}, index ${elected.cage_index} · signed anchor ${format(section?.cage_anchor)} · ${interval?.separated_by != null ? interval.separated_by.toFixed(9) + " EX-TENTS normal separation" : "finite contact unqualified"}. ${elected.refusal_detail}`
+        ? `Selected occurrence matches ordered face ${elected.cage_face}, index ${elected.cage_index} · signed anchor ${format(cageFace.signed.anchor)} · tangent / transverse / normal ${cageFace.signed.basis.map(format).join(" / ")} · ${cageFace.source} · ${interval?.separated_by != null ? interval.separated_by.toFixed(9) + " EX-TENTS normal separation" : "finite contact unqualified"}. ${elected.refusal_detail}`
         : "First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."],
       ["Slate → upright passage → Screen", `${reverse ? [...faceRows].reverse().join(" ") : faceRows.join(" ")} CENTER ${format(cage.machine_center)} along ${format(reverse ? cage.upright.map(value => -value) : cage.upright)}. A ${stock.ribbon_thickness.toFixed(3)} Ribbon in the ${stock.open_axial.toFixed(3)} comparison opening is short by ${stock.full_edge_excess.toFixed(3)} EX-TENT. This comparison supplies no mounted entry, exit or Screen contact for the Letter.`],
       ["Road and RE-SEATING", mark.position
         ? `This occurrence binds the filed computational Head at ${format(mark.position)} · ${mark.position_source}. Transverse Letter orientation is unregistered. ${tail}`
         : `This occurrence retains its authored order. A signed spatial binding and transverse frame for this address are unregistered. ${tail}`],
-      ["FIVE, SEVEN and ONE Projectioning Crossing", `Table diameter ${territory.diameter.length.toFixed(2)}, FOR HERE ${territory.oag.here.invariant.toFixed(2)} and FOR OVER ACROSS ${territory.oag.over_across.invariant.toFixed(2)}. Prepared TWO → THREE and reciprocal THREE ↔ FOUR have separate signed references. Loaded support remains unregistered.`],
+      ["FIVE, SEVEN and ONE Projectioning Crossing", `Table diameter ${territory.diameter.length.toFixed(2)} · ${format(territory.diameter[leaving])} → ${format(territory.diameter[arriving])} · ideal Vanishing direction ${format(sight.direction)}. FOR HERE ${territory.oag.here.invariant.toFixed(2)} and FOR OVER ACROSS ${territory.oag.over_across.invariant.toFixed(2)}. Prepared Table ${format(five.from_table)} · TWO ${format(five.through_two)} · THREE ${format(five.through_three)}. Signed THREE ↔ FOUR ${format(push.from)} → ${format(push.toward)}, UP ${push.up.toFixed(2)}. Loaded support remains unregistered.`],
       ["ONE Handle and Gallery Plan Door", door
-        ? `Chart ${chart} · ${door.id} · signed ordered survey ${(reverse ? door.toward_here : door.from_here).map(format).join(" through ")}. ${door.reception.reason} The surveyed approach does not register this Letter’s transverse hand or load.`
+        ? `Chart ${chart} · ${door.id} · signed ordered survey ${(reverse ? door.toward_here : door.from_here).map(format).join(" through ")}. Handle ${format(handle.ordered_line[leaving])} → ${format(handle.ordered_line[arriving])}; issuing YT ${format(handle.issuing_yt[leaving])} → ${format(handle.issuing_yt[arriving])}; retained terminal ${handle.retained_yt_offset.toFixed(9)} EX-TENTS from P. Prepared FIFTH ${format(five.prospective_five)}. Crossing→Table trial ${format(handle.placement.at_1_50)} and Footing ${format(handle.placement.distinct_footing_purchase)} have separate starts. ${door.reception.reason} The surveyed approach does not register this Letter’s transverse hand or load.`
         : "No signed Gallery Door selected."],
-      ["Longhouse, SEVENTH S-E-A-M and reception", `Finite Longhouse Wall ${format(longhouse.wall.center)} and literal Near ${format(longhouse.literal_near.center)}. ${longhouse.required} ${ray.required} ${reverse ? "First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit." : "A common loaded section, supported Leading Toe Loops and mechanical RE-CLASPING remain unqualified."}`]
+      ["Longhouse, SEVENTH S-E-A-M and reception", `Finite Longhouse Wall ${format(longhouse.wall.center)} and literal Near ${format(longhouse.literal_near.center)}. ${longhouse.required} ${ray.required} ${reverse ? correspondence.receiving_role : correspondence.approaching_role}. ${correspondence.required} ${reverse ? "First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit." : "A common loaded section, supported Leading Toe Loops and mechanical RE-CLASPING remain unqualified."}`]
     ]
     if (reverse) rows.reverse()
     this.materialCourse.replaceChildren(...rows.map(([title, detail]) => {

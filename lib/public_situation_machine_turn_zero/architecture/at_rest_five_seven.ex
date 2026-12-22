@@ -256,6 +256,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiveSeven do
         receiving: filed.section.receiver,
         writing: filed.writing,
         signed_angle: filed.section.signed_degrees,
+        angle_source: filed.section.source,
         return_angle: filed.section.reversed_degrees,
         locked_bearing: filed.locked_bearing,
         stringing: filed.budget.stringing,
