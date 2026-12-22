@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 900" width="390" height="900" role="img" aria-labelledby="title description">
+<title id="title">THREE Bumps and Collar</title>
+<desc id="description">Nominal station order · signed B references</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="900" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  B/F · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">THREE Bumps and Collar</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">Nominal station order · signed B references</text>
+<rect x="20" y="117" width="350" height="147" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="142.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">SEAT CUSHION · SOURCE STATIONS</text>
+<path d="M 36.000 175.000 L 98.000 175.000" stroke="#146763" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 98.000 175.000 L 284.000 175.000" stroke="#79530d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 284.000 175.000 L 346.000 175.000" stroke="#923b2d" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="36.000" cy="175.000" r="4" fill="#182e30" stroke="#182e30"/>
+<text x="36.000" y="163.000" font-size="14" font-weight="700" text-anchor="middle" fill="#182e30">0</text>
+<circle cx="98.000" cy="175.000" r="4" fill="#182e30" stroke="#182e30"/>
+<text x="98.000" y="163.000" font-size="14" font-weight="700" text-anchor="middle" fill="#182e30">1</text>
+<circle cx="284.000" cy="175.000" r="4" fill="#182e30" stroke="#182e30"/>
+<text x="284.000" y="163.000" font-size="14" font-weight="700" text-anchor="middle" fill="#182e30">4</text>
+<circle cx="346.000" cy="175.000" r="4" fill="#182e30" stroke="#182e30"/>
+<text x="346.000" y="163.000" font-size="14" font-weight="700" text-anchor="middle" fill="#182e30">5</text>
+<text x="36.000" y="200.000" font-size="13" font-weight="550" text-anchor="middle" fill="#415b5c">0</text>
+<text x="98.000" y="200.000" font-size="13" font-weight="550" text-anchor="middle" fill="#415b5c">.50</text>
+<text x="284.000" y="200.000" font-size="13" font-weight="550" text-anchor="middle" fill="#415b5c">2.00</text>
+<text x="346.000" y="200.000" font-size="13" font-weight="550" text-anchor="middle" fill="#415b5c">2.50</text>
+<text x="32.000" y="225.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">BIG 0→1 · MEDIUM 1→4 · LITTLE 4→5</text>
+<text x="32.000" y="245.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">ONE / THREE / ONE half-section groups.</text>
+<text x="20.000" y="296.000" font-size="16" font-weight="700" text-anchor="start" fill="#182e30">B section · common X/Z scale</text>
+<rect x="20" y="312" width="350" height="209" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="336.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">+X right · +Z down · EX-TENTS</text>
+<path d="M 112.000 488.000 L 195.587 488.000" stroke="#146763" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 187.587 484.500 L 195.587 488.000 L 187.587 491.500" stroke="#146763" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 112.000 488.000 L 112.000 356.000" stroke="#146763" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 108.500 364.000 L 112.000 356.000 L 115.500 364.000" stroke="#146763" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 137.541 504.940 L 137.541 372.940" stroke="#79530d" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 134.041 380.940 L 137.541 372.940 L 141.041 380.940" stroke="#79530d" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="112.000" cy="488.000" r="3.8" fill="#146763" stroke="#146763"/>
+<circle cx="137.541" cy="504.940" r="3.8" fill="#79530d" stroke="#79530d"/>
+<text x="93.000" y="493.000" font-size="14" font-weight="700" text-anchor="start" fill="#146763">P</text>
+<text x="150.000" y="511.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">T</text>
+<text x="202.000" y="493.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">XT TO XT</text>
+<text x="82.000" y="398.000" font-size="13" font-weight="450" text-anchor="start" fill="#146763">−Z</text>
+<text x="165.000" y="407.000" font-size="13" font-weight="700" text-anchor="start" fill="#79530d">LITTLE</text>
+<text x="212.000" y="446.000" font-size="12" font-weight="450" text-anchor="start" fill="#415b5c">XT projects shorter in X/Z.</text>
+<path d="M 308.000 498.000 L 330.000 498.000" stroke="#182e30" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="335.000" y="502.000" font-size="13" font-weight="450" text-anchor="start" fill="#182e30">1</text>
+<text x="20.000" y="552.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">XT TO XT and XT TOWARD YT: 6.000 each.</text>
+<text x="20.000" y="572.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">YT TOWARD XT reverses the second line.</text>
+<text x="20.000" y="592.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">YT TOWARD YT leaves a separate terminal.</text>
+<text x="20.000" y="612.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">P (6, 2.02, −2) · T (7.161, 2.970, −1.23).</text>
+<rect x="20" y="647" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="647" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="670.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Contrary receiving witness</text>
+<text x="32.000" y="694.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Historical J06 Little is 1.728035 EX-TENTS</text>
+<text x="32.000" y="714.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">from the current prospective terminal.</text>
+<text x="32.000" y="734.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">J06 0 / 1 / 2 / 2 edge counts bound no interval.</text>
+<rect x="20" y="773" width="350" height="83" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="773" width="4" height="83" rx="0" fill="#79530d" stroke="none"/>
+<text x="32.000" y="796.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">Calibrationing stays prospective</text>
+<text x="32.000" y="820.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Loaded Cushion lengths and the two Bar</text>
+<text x="32.000" y="840.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">associations require their own witnesses.</text>
+<path d="M 20.000 857.000 L 370.000 857.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="874.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="874.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>

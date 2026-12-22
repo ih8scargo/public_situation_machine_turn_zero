@@ -11,6 +11,10 @@
 | [Two hands of the Lesson](owner-local-lesson.svg) | Both directions voluntarily regard the same authorized File revision at distinct originating TERMs. Each independent Student returns to their own HERE at TURN 0. |
 | [One explicit RE-STEP](restep-return.svg) | Current state, prospective Regarding, exact LOCK, deliberate confirmation and acquisition or Return. The two sampled courses have zero finite plane cuts. Their occupied paths await a clearance witness. |
 
+## Continuing Round ONE · Calibrationing and Ribbon
+
+[Supplement and corrective readback](ribbon-supplement.md) · [THREE Bumps and Collar](three-bumps-collar.svg) · [Ribbon and two contacts](ribbon-contacts.svg). The corrected incoming course issues straight into the transverse Bar. The measured Collar lines, separate Little terminal, finite Slate MISS and two open same-occurrence contacts retain their own scope.
+
 ## Noticingmentings for the common plate register
 
 - **Human, Eye and the three Computers.** The B datum retains NINTH (4.97, 4.02, −3.51), Seat (6, 2.02, −.6), Sacral (6, 1.845, −.7) and the independent Eye (6, 2.02, −1.23). The REAL REAL device holds ordinary resource custody and has a NIL World point. The historical REAL PRETEND and PRETEND PRETEND marks have different coordinates and offices. Use those three offices in the whole-Machine plate and retain the fitted support gaps. The two Folder File offices preserve antecedent authority and the prospective ROOMING selection separately. [Signed operands](witness.json)
