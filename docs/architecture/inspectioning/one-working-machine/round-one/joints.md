@@ -174,3 +174,14 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | J168-18, J168-21 | [XXV-53 · Two Lily Pad sections](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-53-sections.svg). The 24° and 36° windows miss and the prepared THERE refusal stands. | Both actual receiver frames at one occurrence with the Post, Table, contact and fitted stock edges. |
 | J168-35 | [XXV-54 · Cloth, Bar and PULL](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-54-cloth-pull.svg). Each Cloth inverse restores its start. Bar endpoints and OAG phases retain separate source references. | An actual signed Cloth and Bar support, independent Tail receipt, and common-reference 27 TO 24 Gauge carry. |
 | J168-03, J168-35 | [XXV-55 · Either flap or neither](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-55-flaps.svg). HERE and Monitor leaf sweeps restore their own starts. Withholding keeps both ordered sheets. | Both loaded Toe attachments and EYES at the common Stitch, signed hand and full swept clearance. |
+
+## Continuing CR-173 · Round ONE RE-PLATINGS
+
+| Plating and established/adverse witness | Decisive remaining joint |
+| --- | --- |
+| [A21 · Common locality](A21-common-locality.svg) · signed World EIGHT and separately authored owner frames | Bind both supported Lily Pad Square receivers to actual Monitor and Groundward sources in one occurrence. |
+| [A22 · Curves in plan](A22-curves-in-plan.svg) · Elevator repeats nine plan addresses separated in elevation by ONE | Recover actual phase registration of accumulated Projectionings. Preserve FOUR and the separate .04 offices. |
+| [D06 · Three Stitching states](D06-three-stitches.svg) · U13 invariant, open filed R loop, detached finite margin and equal-projection short control | Same retained Stringing through the supported U13 Stitch, preceding loop faces, entry/exit of successive material, both EYES and mounted Toes. |
+| [D07 · Crossing section](D07-crossing-section.svg) · exact paired elbow and negative previous-neighbor, finite Monitor stock | Signed fit of the actual continuous curved Netting over the selected section and mounted COB TIP envelope. |
+| [E12 · Two Pad frames](E12-two-pad-frames.svg) · same-directed pointing, 5.010339 Post difference and prepared Cloth inverse | Actual common Ground-first/Bellows-first Pad frame and owner-local loaded Cup/Collar/Cloth and successive Tail receipt. |
+| [F16 · Owner-local RE-STEP](F16-owner-election.svg) · one-to-one pin comparison and eight direct finite Door misses, fixed Framing, authored phase zero carried | Supported FIVE/Door/Tabling and actual File File, own B Tail and authorized receipt, actual paired Marks and SEVENTH contacts through elected 27 TO 24. |

@@ -299,3 +299,18 @@ Bill Green XXV returns five B-first Platings to the A–I Atlas. The preceding l
 | [XXV-55 · Either flap or neither](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-55-flaps.svg) | Fixed W, invariant U13 and each first stock contact. |
 
 [Independent Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md) · [Signed evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json) · [Joint register](joints.md#cr-173--cr-168--preceding-loop-replatings--xxv) · [Source crosswalk](crosswalk.csv)
+
+## Continuing CR-173 · Round ONE RE-PLATINGS
+
+| Individual Plating | What to regard |
+| --- | --- |
+| [A21 · Common locality](A21-common-locality.svg) | World EIGHT, Groundward Posts, Monitor, two Squares, fixed Eye, and the independent owner-local views. |
+| [A22 · Curves in plan](A22-curves-in-plan.svg) | Ordered A04, Elevator, Bellows, fixed SIX and W projections, with an elevation of repeated plan addresses. |
+| [D06 · Three Stitching states](D06-three-stitches.svg) | Filed R carriage loop, detached finite opening at U13, succeeding comparison and two Toe paths. |
+| [D07 · Crossing section](D07-crossing-section.svg) | Ordinary and UP-OVER elbows, a finite Net section, adverse stock, and the Hip/Eye/Tip references. |
+| [E12 · Two Pad frames](E12-two-pad-frames.svg) | Ground-first and Bellows-first sources, same-directed pointing, and signed Cup-to-Collar Cloth transport. |
+| [F16 · Owner-local RE-STEP](F16-owner-election.svg) | Eight unequal surveyed courses, FIVE, fixed Framing, the two Tails, Bar, and both separately sourced Marks. |
+
+[RE-PLATINGS Return and Build Plan](cr173-re-platings.md) · [Signed numerical packet](cr173-re-platings.json) · [Current joint register](joints.md#continuing-cr-173--round-one-re-platings)
+
+[Tail B independent RE-PLATINGS and ordinary viewport](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e85156d5aff17bc372a2e6755dfd2b5ea889a25/docs/architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/README.md)

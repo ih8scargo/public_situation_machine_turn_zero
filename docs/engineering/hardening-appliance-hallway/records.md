@@ -1710,3 +1710,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-replatings-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/entry.json). Independent B-first source comparisons for the living Atlas and its Build Plan.
 
 [Five B-first Platings and Reciprocal Return](bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/return.json). XXV-51–55 retain the ordered Stitching states, projected-depth refusals, Lily Pad sections, Cloth and Bar comparisons, and separate flap elections. The mounted U13 section and the actual COB passage remain open.
+
+## Bill Green XXVI · Continuing CR-173 / CR-168 · Round ONE RE-PLATINGS
+
+[Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7967642270) · [Six source-addressed individual SVGs and Build Plan](../../architecture/inspectioning/one-working-machine/round-one/cr173-re-platings.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-re-platings/return.json). Three discrete Stitching states, layered source plan and depth control, independent Pad geometries, exact paired elbows and adverse owner-local acquisition boundaries.

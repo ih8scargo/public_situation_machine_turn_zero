@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1541" width="500" role="img" aria-labelledby="title">
+<title id="title">D06-three-stitches Three Stitching states</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">D06-three-stitches   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Three Stitching states</text>
+<text class="status" x="24.00" y="122.00">Held U13 · preceding loop · succeeding</text>
+<text class="status" x="24.00" y="143.00">Purchase</text>
+<text class="label" x="24.00" y="178.00">1 · the filed R carriage loop</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="165.00"/>
+<polyline points="303.59,281.26 255.15,239.15 196.41,208.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="215.62" cy="256.95" r="4" fill="#674480"/>
+<circle cx="241.60" cy="318.00" r="4" fill="#674480"/>
+<polyline points="24.00,379.00 40.00,379.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="384.00">Three retained loop samples</text>
+<polyline points="252.00,379.00 268.00,379.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="384.00">Letter R and Doll anchor</text>
+<text class="label" x="24.00" y="427.00">2 · held opening and common Stitch</text>
+<rect class="frame" x="24.00" y="440.00" width="452.00" height="184.00"/>
+<polyline points="264.91,586.00 199.42,495.23 235.09,457.00 300.58,547.77 264.91,586.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="273.83,576.44 208.33,485.67" fill="none" stroke="#674480" stroke-width="2.3"/>
+<circle cx="250.00" cy="521.50" r="4" fill="#235880"/>
+<polyline points="24.00,647.00 40.00,647.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="652.00">Borrowed finite outline</text>
+<polyline points="252.00,647.00 268.00,647.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="652.00">Common Stitch comparator</text>
+<polyline points="24.00,670.00 40.00,670.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="675.00">Invariant U13</text>
+<text class="label" x="24.00" y="718.00">3 · succeeding and held predecessor</text>
+<rect class="frame" x="24.00" y="731.00" width="452.00" height="203.00"/>
+<polyline points="286.08,863.78 227.30,782.31 259.31,748.00 318.10,829.47 286.08,863.78" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="328.51,773.66 216.89,838.11" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="230.27,896.00 171.49,814.53 203.50,780.22 262.28,861.69 230.27,896.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="328.51,773.66 300.61,789.78" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="24.00,957.00 40.00,957.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="962.00">Preceding opening held</text>
+<polyline points="252.00,957.00 268.00,957.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="962.00">Succeeding through course</text>
+<polyline points="24.00,980.00 40.00,980.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="985.00">Proposed successor opening</text>
+<polyline points="252.00,980.00 268.00,980.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="985.00">Same projection, short depth</text>
+<text class="label" x="24.00" y="1028.00">Outer Toes, held Stitch and exact Return</text>
+<rect class="frame" x="24.00" y="1041.00" width="452.00" height="220.00"/>
+<circle cx="307.67" cy="1223.00" r="4" fill="#67645c"/>
+<circle cx="284.22" cy="1202.20" r="4" fill="#67645c"/>
+<circle cx="211.22" cy="1089.34" r="4" fill="#67645c"/>
+<circle cx="200.96" cy="1058.00" r="4" fill="#67645c"/>
+<circle cx="295.49" cy="1139.06" r="4" fill="#176357"/>
+<polyline points="307.67,1223.00 303.54,1222.24 299.42,1221.31 295.29,1220.20 291.19,1218.92 287.10,1217.48 283.05,1215.87 279.03,1214.10 275.06,1212.18 271.14,1210.09 267.28,1207.86 263.49,1205.48 259.78,1202.96 256.15,1200.31 252.60,1197.52 249.16,1194.60 245.81,1191.57 242.58,1188.41 239.46,1185.15" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="200.96,1058.00 199.14,1062.23 197.52,1066.58 196.12,1071.03 194.94,1075.59 193.97,1080.23 193.23,1084.96 192.70,1089.77 192.40,1094.63 192.33,1099.56 192.48,1104.52 192.85,1109.53 193.44,1114.56 194.26,1119.61 195.30,1124.66 196.55,1129.72 198.02,1134.76 199.71,1139.78 201.60,1144.77" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="43.00,1243.00 166.12,1243.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="178.12" y="1248.00">1 EX-TENT</text>
+<polyline points="24.00,1284.00 40.00,1284.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="1289.00">Civic Toe comparators</text>
+<polyline points="252.00,1284.00 268.00,1284.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="1289.00">U13 invariant</text>
+<polyline points="24.00,1307.00 40.00,1307.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="1312.00">Head outer Toe trace</text>
+<polyline points="252.00,1307.00 268.00,1307.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1312.00">Tail outer Toe trace</text>
+<text class="label" x="24.00" y="1355.00">Finite control only</text>
+<text class="copy" x="24.00" y="1381.00">The filed R path has open endpoints. An</text>
+<text class="copy" x="24.00" y="1404.00">independently borrowed rectangle tests the</text>
+<text class="copy" x="24.00" y="1427.00">relation without assigning a material loop,</text>
+<text class="copy" x="24.00" y="1450.00">receiver or TURN.</text>
+<path d="M24 1479.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1502.00">R carriage loop · civic U13 · Bellows finite opening</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1060" width="500" role="img" aria-labelledby="title">
+<title id="title">E12-two-pad-frames Two Lily Pad frames</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">E12-two-pad-frames   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Two Lily Pad frames</text>
+<text class="status" x="24.00" y="122.00">Ground-first and Bellows-first · prepared</text>
+<text class="status" x="24.00" y="143.00">Cup and Cloth</text>
+<text class="label" x="24.00" y="178.00">Independent Post and Pad placements</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="260.00"/>
+<polyline points="285.57,363.97 285.57,208.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="344.18,413.00 344.18,279.32" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="179.44,304.92 256.63,260.36 333.81,304.92 256.63,349.48 179.44,304.92" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="264.43,375.46 155.82,369.19 155.82,280.07 264.43,286.34 264.43,375.46" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="256.63,304.92 242.98,281.29" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="210.12,327.76 196.48,304.13" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="43.00,433.00 97.58,433.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="109.58" y="438.00">2 EX-TENTS</text>
+<polyline points="24.00,474.00 40.00,474.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="479.00">Ground-first post</text>
+<polyline points="252.00,474.00 268.00,474.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="479.00">Bellows-first post</text>
+<polyline points="24.00,497.00 40.00,497.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="502.00">Prepared Squares</text>
+<polyline points="252.00,497.00 268.00,497.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="502.00">Same-directed pointing</text>
+<text class="label" x="24.00" y="545.00">Valve, Cup and four Cloth purchases</text>
+<rect class="frame" x="24.00" y="558.00" width="452.00" height="222.00"/>
+<polyline points="96.20,731.59 96.20,722.73 199.56,722.73 199.56,731.59 96.20,731.59" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="96.20,731.59 96.20,722.73 199.56,722.73 199.56,731.59 96.20,731.59" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="96.20,731.59 96.20,731.59" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="96.20,722.73 96.20,722.73" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="199.56,722.73 199.56,722.73" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="199.56,731.59 199.56,731.59" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="46.00,617.89 380.44,696.89" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="75.53,617.89 75.53,617.89 75.53,585.41 75.53,585.41 75.53,617.89" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="454.00,696.89 344.29,696.89 344.29,664.41 454.00,664.41 454.00,696.89" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="43.00,762.00 190.66,762.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="202.66" y="767.00">1 EX-TENT</text>
+<polyline points="24.00,803.00 40.00,803.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="808.00">Filed Pan Valve</text>
+<polyline points="252.00,803.00 268.00,803.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="808.00">Rear Cup to Collar</text>
+<polyline points="24.00,826.00 40.00,826.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="831.00">Cloth corner order</text>
+<polyline points="252.00,826.00 268.00,826.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="831.00">Transported Cloth</text>
+<text class="label" x="24.00" y="874.00">Distinct frames</text>
+<text class="copy" x="24.00" y="900.00">Same-direction arrow dot is +1. Post bases</text>
+<text class="copy" x="24.00" y="923.00">remain 5.010339 apart. The 180° Regarding, 135°</text>
+<text class="copy" x="24.00" y="946.00">Projectioning and SEVENTH keep their own</text>
+<text class="copy" x="24.00" y="969.00">references.</text>
+<path d="M24 998.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1021.00">CR-164 offsetting · CR-168 Squares · CR-141 Sail Cloth</text>
+</svg>

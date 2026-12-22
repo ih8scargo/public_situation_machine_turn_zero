@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1113" width="500" role="img" aria-labelledby="title">
+<title id="title">A22-curves-in-plan Curves in plan</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">A22-curves-in-plan   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Curves in plan</text>
+<text class="status" x="24.00" y="122.00">Ordered source samples · XZ projection ·</text>
+<text class="status" x="24.00" y="143.00">signed depth control</text>
+<text class="label" x="24.00" y="178.00">Common A · ordered plan traces</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="300.00"/>
+<polyline points="372.66,289.45 372.55,293.01 372.20,296.56 371.62,300.08 370.81,303.56 369.77,306.97 368.51,310.31 367.04,313.56 365.36,316.71 363.48,319.74 361.40,322.64 359.13,325.39 356.70,328.00 354.09,330.44 351.33,332.70 348.43,334.78 345.40,336.66 342.26,338.34 339.01,339.82 335.67,341.07 332.26,342.11 328.78,342.92 325.26,343.50 321.71,343.85 318.15,343.97" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="399.92,289.45 399.75,294.80 399.22,300.12 398.35,305.40 397.14,310.61 395.58,315.73 393.70,320.74 391.49,325.62 388.97,330.34 386.14,334.88 383.02,339.23 379.63,343.37 375.97,347.27 372.06,350.93 367.93,354.33 363.58,357.44 359.03,360.27 354.31,362.79 349.44,365.00 344.43,366.88 339.31,368.44 334.10,369.65 328.82,370.52 323.49,371.05 318.15,371.22" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="427.18,289.45 426.95,296.58 426.25,303.68 425.09,310.72 423.47,317.67 421.39,324.50 418.88,331.17 415.94,337.67 412.57,343.97 408.80,350.02 404.65,355.82 400.12,361.34 395.25,366.55 390.04,371.43 384.52,375.95 378.72,380.11 372.66,383.88 366.37,387.24 359.87,390.18 353.19,392.70 346.37,394.77 339.42,396.39 332.38,397.55 325.28,398.25 318.15,398.48" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="236.37,343.97 212.42,401.79 154.60,425.74 96.77,401.79 72.82,343.97 96.77,286.14 154.60,262.19 212.42,286.14 236.37,343.97 212.42,401.79 154.60,425.74 96.77,401.79 72.82,343.97 96.77,286.14 154.60,262.19 212.42,286.14 236.37,343.97" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="154.60,236.84 154.60,235.98 154.63,235.13 154.66,234.27 154.71,233.42 154.78,232.56 154.86,231.71 154.96,230.86 155.07,230.01 155.20,229.16 155.34,228.32 155.50,227.48 155.67,226.64 155.85,225.80 156.05,224.97 156.27,224.14 156.50,223.32 156.74,222.49 157.00,221.68 157.27,220.87 157.55,220.06 157.85,219.26 158.17,218.46 158.50,217.67 158.84,216.88 159.19,216.10 159.56,215.33 159.94,214.56 160.34,213.81 160.75,213.05 161.17,212.31 161.60,211.57 162.05,210.84 162.51,210.12 162.98,209.40 163.47,208.70 163.97,208.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="95.67,304.59 89.12,316.84 85.08,330.14 83.72,343.97" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="263.63,453.00 263.63,452.17 263.63,449.69 263.63,445.57 263.63,439.85 263.63,432.57 263.63,423.78 263.63,413.56 263.63,401.98 263.63,389.13 263.63,375.10 263.63,360.01 263.63,343.97 263.63,327.09 263.63,309.52 263.63,291.37 263.63,272.80 263.63,253.94 263.63,234.93" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<circle cx="236.37" cy="343.97" r="4" fill="#67645c"/>
+<circle cx="212.42" cy="401.79" r="4" fill="#67645c"/>
+<circle cx="154.60" cy="425.74" r="4" fill="#67645c"/>
+<circle cx="96.77" cy="401.79" r="4" fill="#67645c"/>
+<circle cx="72.82" cy="343.97" r="4" fill="#67645c"/>
+<circle cx="96.77" cy="286.14" r="4" fill="#67645c"/>
+<circle cx="154.60" cy="262.19" r="4" fill="#67645c"/>
+<circle cx="212.42" cy="286.14" r="4" fill="#67645c"/>
+<circle cx="236.37" cy="343.97" r="4" fill="#ac4629"/>
+<circle cx="212.42" cy="401.79" r="4" fill="#ac4629"/>
+<circle cx="154.60" cy="425.74" r="4" fill="#ac4629"/>
+<circle cx="96.77" cy="401.79" r="4" fill="#ac4629"/>
+<circle cx="72.82" cy="343.97" r="4" fill="#ac4629"/>
+<circle cx="96.77" cy="286.14" r="4" fill="#ac4629"/>
+<circle cx="154.60" cy="262.19" r="4" fill="#ac4629"/>
+<circle cx="212.42" cy="286.14" r="4" fill="#ac4629"/>
+<circle cx="236.37" cy="343.97" r="4" fill="#ac4629"/>
+<polyline points="43.00,473.00 97.52,473.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="109.52" y="478.00">1 EX-TENT</text>
+<polyline points="24.00,514.00 40.00,514.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="519.00">A04 FOUR, SIX and EIGHT</text>
+<polyline points="252.00,514.00 268.00,514.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="519.00">Elevator and Bellows</text>
+<polyline points="24.00,537.00 40.00,537.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="542.00">Fixed SIX 27 to 24</text>
+<polyline points="252.00,537.00 268.00,537.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="542.00">W corner and Ground pins</text>
+<polyline points="24.00,560.00 40.00,560.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="565.00">Projected crossings</text>
+<text class="label" x="24.00" y="608.00">Companion section of one crossing</text>
+<rect class="frame" x="24.00" y="621.00" width="452.00" height="235.00"/>
+<polyline points="250.00,818.00 154.54,806.75 115.00,795.50 154.54,784.25 250.00,773.00 345.46,761.75 385.00,750.50 345.46,739.25 250.00,728.00 154.54,716.75 115.00,705.50 154.54,694.25 250.00,683.00 345.46,671.75 385.00,660.50 345.46,649.25 250.00,638.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="250.00,773.00 250.00,683.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,838.00 133.00,838.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="145.00" y="843.00">1 EX-TENT</text>
+<polyline points="24.00,879.00 40.00,879.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="884.00">Source path 1</text>
+<polyline points="252.00,879.00 268.00,879.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="884.00">Signed depth difference</text>
+<text class="label" x="24.00" y="927.00">FOUR and .04</text>
+<text class="copy" x="24.00" y="953.00">FOUR stands. The raw remainder is .102338989,</text>
+<text class="copy" x="24.00" y="976.00">with a separate .04 office. Ordered sources give</text>
+<text class="copy" x="24.00" y="999.00">a layered plan with depth-separated repeated</text>
+<text class="copy" x="24.00" y="1022.00">addresses.</text>
+<path d="M24 1051.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1074.00">A04 · CR-166 Elevator · Fixed SIX · Macaroni · W</text>
+</svg>
