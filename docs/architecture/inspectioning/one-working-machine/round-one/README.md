@@ -314,3 +314,15 @@ Bill Green XXV returns five B-first Platings to the A–I Atlas. The preceding l
 [RE-PLATINGS Return and Build Plan](cr173-re-platings.md) · [Signed numerical packet](cr173-re-platings.json) · [Current joint register](joints.md#continuing-cr-173--round-one-re-platings)
 
 [Tail B independent RE-PLATINGS and ordinary viewport](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e85156d5aff17bc372a2e6755dfd2b5ea889a25/docs/architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/README.md)
+
+## Continuing CR-173 · ONE Handle and U13 Passageing
+
+| Individual Plating | What to regard |
+| --- | --- |
+| [A23 · ONE Handle and ONE TABLE](A23-one-handle.svg) | Directed SIX, issued continuation, independent Bar and fixed rim and bore. |
+| [B12 · U13 Passageing Way](B12-u13-passage.svg) | Perpendicular Monitor Regarding, paired FOURs, Valve–Collar, single sacral point and 180° Cloth. |
+| [D08 · Two leaves and two ZEROES](D08-two-leaves.svg) | Existing paired curves, invariant Stitch, separately elected Toe paths and finite loop controls. |
+| [F17 · Cage frames and locked curves](F17-cage-push-pull.svg) | Cage sections, prepared prefixes, grip and separate held ends with exact neutral Return. |
+| [H08 · A to B to A](H08-mutual-regarding.svg) | Furnished curvature, own FIVE, independent owner frames and reciprocal AT REST conditioning. |
+
+[Human instructioning and forward Return](cr173-one-handle.md) · [Signed numerical packet](cr173-one-handle.json) · [Smallest remaining joints](joints.md#continuing-cr-173--one-handle-and-u13-passageing)
