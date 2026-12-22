@@ -216,7 +216,15 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 
 | Current witness | Smallest remaining joint |
 | --- | --- |
-| [A24 / B13](cr173-layering-zero.md#forward-crossing-comparison) · Three plan places, six signed gaps | Sign, scale, and phase for a registered 24–27 interval at one exact Crossing. Retain the five adverse controls. |
+| [A24 / B13](cr173-layering-zero.md#forward-crossing-comparison) · Two plan positions, three Civic addresses, six signed gaps | Sign, scale, and phase for a registered 24–27 interval at one exact Crossing. Retain the five adverse controls. |
 | [D09](D09-layering-six-sections.svg) · each restored independent election | Supported same-occurrence curved leaf and EYES, preceding and succeeding finite apertures, and first interference measured along the COB TIP sweep. |
 | [F18](F18-key-three-holds.svg) · three PRETEND holds and detached hip angles | Head or Tail Purchasing Angle increment on the same discrete TURN as the measured XT/YT UP-OVER variation and signed Key-to-Cylinder support. |
 | [H09](H09-u13-enclosure-course.svg) · authored U13 office and sixteen prepared addresses | Map the actual sixteen square corners through the continuous enclosure, staged Observationing Harbor, reliable first-PUFFING OFFSET and reciprocal Sail Cloth receipt. |
+
+## Continuing CR-173 · Loading the Machine AT REST
+
+| Forward witness | Smallest remaining actual joint |
+| --- | --- |
+| [A25](A25-loaded-seated-scoop.svg) · seated grip, first TOUCH and detached sweep | Same selected Door, signed held Handle end, finite OAG pathway and actual owner-local readiness through pause and exact Return. |
+| [F19](F19-pointer-wrist-cup.svg) · Pointer, succeeding Wrist, Cup and three holds | Supported signed reach to the prior Pointer locality, exact FIRST Cup through Slate and same-Characteristic Cage reservation. |
+| [H10](H10-sail-cloth-succession.svg) · preceding loop, U13 and separate Cloth cut | Same-occurrence finite receiver at fixed SIX through Purchasing FIVE, elected Tail, prior Record, actual carried extent and retained COB TIP guard. |

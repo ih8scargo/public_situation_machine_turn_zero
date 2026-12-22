@@ -183,12 +183,17 @@ def enclosure(handle, replates, squares):
 def draw(d, folder):
     s, m, w = (d[k] for k in ("sections", "motion", "enclosure"))
     roads = s["roads"]
-    points = [[r["pair"]["A"][0]] for r in s["rows"][::2]]
-    p = Plate(PLATES[0], "Civic and Layering ZERO", "THREE PLAN PLACES · SIX CROSSINGS")
+    places = {}
+    for row in s["rows"]:
+        point = row["pair"]["A"][0]
+        places[(round(point[0], 10), round(point[2], 10))] = [point]
+    assert len(places) == 2
+    points = list(places.values())
+    p = Plate(PLATES[0], "Civic and Layering ZERO", "TWO PLAN POSITIONS · SIX CROSSINGS")
     p.drawing("A · source Plan and windings", [("Civic Tunnel","source",[roads["civic"]["A"]]),
              ("Layering ZERO","comparison",[roads["layering"]["A"]]),
              ("Repeated Plan place","hold",points)], (X,Z))
-    p.note("Paired addresses", "Civic 0: Layering 18 / 114. Civic 7: 6 / 102. Civic 25: 6 / 102. Each winding pair is separated by 96 source segments.")
+    p.note("Paired addresses", "Civic 0: Layering 18 / 114. Civic 7: 6 / 102. Civic 25: 6 / 102. Civic 7 and 25 share one Plan position. The two Layering windings differ by 96 segments.")
     p.note("Fixed and purchasing references", "FOUR supplies the comparator. SIX remains fixed. FIVE is the separate Purchasing Surfacing.")
     p.finish(folder,"XXV-52 · CR-173 Human print · six ordered parameters in packet")
 

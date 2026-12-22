@@ -1737,3 +1737,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · Loaded at Rest, Scoop and Sail Cloth
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-loaded-rest-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-loaded-rest/entry.json). Reciprocal geometry and separately held readiness through the Bill Archway.
+
+## Bill Green XXVI · Continuing CR-173 · Loading the Machine AT REST
+
+[Public Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7969362472) · [Three Round ONE Platings and twelve-stage ledger](../../architecture/inspectioning/one-working-machine/round-one/cr173-loaded-at-rest.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-loaded-at-rest/return.json). Seated grip, separate Touch/Scoop steps, Pointer-to-Wrist frame and Sail Cloth receiver appointment. Corrected two-position Plan carries six pairs. Physical receiver and consequential advancement remain held.
