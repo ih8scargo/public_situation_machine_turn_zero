@@ -841,3 +841,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-166 · EARLINE FROM HERE, Head A · [Toe Stitchings and COB Return Receiving](earline-head-cr166-receiving.md).
 
 - Continuing CR-166 · EARLINE FROM HERE, Head A · [Hailing Marble and Wharf Receiving](earline-head-cr166-wharf-receiving.md).
+
+- Continuing CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Hailing Marble and Wharf Receiving Return](earline-tail-cr166-wharf/receiving.md) · B first, authorized Hailing and exact Return.
