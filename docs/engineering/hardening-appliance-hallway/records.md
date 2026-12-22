@@ -1599,3 +1599,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-166 Hailing Marble TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/hailing-marble-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-hailing-marble/entry.json). Reverse the Hailing Marble approach, its owner-local registration and the distinct phases at the Encounteringmenting Wharf.
+
+- [Independent Engineering Return](bill-xxii-janusite-atlas/hailing-marble-cr166-xxv.md#independent-engineering-return) · [Signed finite Hailing inverse](bill-xxii-janusite-atlas/hailing-marble-cr166-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-hailing-marble/return.json). Independent authorized reads, bounded four-EX-TENT common Screen line and exact Return. Sealed connected Toe and COB replay preserves independent 17 and 31.

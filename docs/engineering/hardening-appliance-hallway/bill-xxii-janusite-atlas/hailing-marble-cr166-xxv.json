@@ -1,0 +1,166 @@
+{
+  "build": "5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7",
+  "wharf": {
+    "office": "RE-STEPPING",
+    "authority": "c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE",
+    "locality": "ENCOUNTERINGMENTING Wharf",
+    "invitation": "RE-SOUNDING",
+    "material_receiving": "qualified RE-STEPPING",
+    "offered_return": "HAILING"
+  },
+  "phases": {
+    "issuing_turn": 1,
+    "issuing": {
+      "prepared": null,
+      "office": "new-aperture",
+      "carried": 0
+    },
+    "receiving_turn": 0,
+    "receiving": {
+      "prepared": 0,
+      "office": "prepared",
+      "carried": null
+    }
+  },
+  "five": {
+    "A": [
+      8.0,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "B": [
+      11.0,
+      4.4342135623730945,
+      -4.014213562373095
+    ]
+  },
+  "prepared_two": {
+    "A": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "B": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "B_basis": [
+      [
+        0.6332377902572627,
+        -0.7739572992033212,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.773957299203321,
+        0.6332377902572626,
+        0.0
+      ]
+    ],
+    "owner_here_B": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ]
+  },
+  "screens": {
+    "origin_distance": 0.0,
+    "normal_angle_degrees": 50.98675990920441,
+    "boundary_A": [
+      [
+        5.498361316135508,
+        3.63,
+        -0.9558861958891294
+      ],
+      [
+        5.498361316135508,
+        -0.3700000000000001,
+        -0.9558861958891294
+      ]
+    ],
+    "boundary_B": [
+      [
+        8.498361316135508,
+        4.06411380411087,
+        -3.23
+      ],
+      [
+        8.498361316135508,
+        4.06411380411087,
+        0.7700000000000001
+      ]
+    ],
+    "span": 4.0,
+    "area": 0.0,
+    "maximum_inverse_residual": 9.155133597044475e-16,
+    "substituted_basis_error": 1.7216272311883754,
+    "shifted_receiver": "same elected Screen centre required"
+  },
+  "five_two_comparison": {
+    "forward": {
+      "t": 1.0,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "margin": 1.9999999999999998
+    },
+    "reverse": {
+      "t": -0.0,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "margin": 1.9999999999999998
+    },
+    "chord": 3.761251799145506,
+    "mounted_transform": null
+  },
+  "independent_elevator_reference": {
+    "roundabout_sample_count": 145,
+    "nearest_sample": 10,
+    "nearest_point": [
+      4.190030010436853,
+      -0.10416666666666663,
+      -2.086857856486919
+    ],
+    "separation": 2.4491144788115244,
+    "rail_destination": [
+      11.6,
+      0.45999999999999996,
+      -2.62
+    ],
+    "rail_count": 169
+  },
+  "guards": {
+    "before_saved_two_geometry_refused": true,
+    "stale_guard_refused": true,
+    "foreign_refused": true,
+    "former_grant_refused": true,
+    "receiving_cards_held": true,
+    "retained_author_observation": 1,
+    "before_entry_gap": {
+      "depth": 1.946050512,
+      "side": "before",
+      "distance": 0.053949488
+    }
+  },
+  "ordinary": {
+    "build": "5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7",
+    "independentTerms": true,
+    "foreignScopeRefused": true,
+    "repeatedReadSameOffer": true,
+    "ordinaryReturnClearsSelectionAndFocus": true,
+    "noStandingChange": true,
+    "keyboard": true,
+    "pointer": true,
+    "touch": true
+  }
+}
