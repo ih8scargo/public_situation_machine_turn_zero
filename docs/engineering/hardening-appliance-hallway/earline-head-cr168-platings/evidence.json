@@ -743,5 +743,41 @@
     ],
     "exactReturn": true,
     "turn": 1
+  },
+  "reciprocalPlatings": {
+    "author": "Bill Green XXV",
+    "commit": "51c7a88980505b9fa23f544ea172f5e4c112ae94",
+    "viewportWidth": 390,
+    "measurements": [
+      {
+        "file": "xxv-01-whole",
+        "title": "Whole Machine",
+        "width": 360,
+        "clipped": [],
+        "minFont": 12
+      },
+      {
+        "file": "xxv-02-gallery",
+        "title": "Groundward Gallery",
+        "width": 360,
+        "clipped": [],
+        "minFont": 12
+      },
+      {
+        "file": "xxv-03-seated",
+        "title": "Seated Arrangementing",
+        "width": 360,
+        "clipped": [],
+        "minFont": 12
+      },
+      {
+        "file": "xxv-04-re-step",
+        "title": "Explicit RE-STEP",
+        "width": 360,
+        "clipped": [],
+        "minFont": 12
+      }
+    ],
+    "jointAnnotation": "Keep substituted ROOMING/02 Door and separate synthetic /02 LOCK face fully identified in adjacent plates."
   }
 }
