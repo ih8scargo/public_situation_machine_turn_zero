@@ -187,7 +187,11 @@
         <summary>Come Aboard</summary>
         <div class="at-rest-rehearsal-instrument">
           <button type="button" data-native-iii="touch">TOUCH · Inaugural PUFFING</button>
-          <p id="at-rest-first-touch-purchase" role="status"></p>
+          <p
+            id="at-rest-first-touch-purchase"
+            role="status"
+            data-monitor={Jason.encode!(PublicSituationMachineTurnZero.Architecture.AtRestStagePlate.first_touch_monitor())}
+          ></p>
           <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>

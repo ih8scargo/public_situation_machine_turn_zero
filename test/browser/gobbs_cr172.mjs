@@ -1,10 +1,10 @@
 import assert from "node:assert/strict"
-import {randomBytes} from "node:crypto"
-import {writeFile} from "node:fs/promises"
+import {readFile, writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
+const profiles = JSON.parse(await readFile(process.env.PSM_CR172_FIRST_FIXTURE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -23,11 +23,12 @@ async function witness(input) {
   const errors = []
   page.on("pageerror", error => errors.push(error.message))
   await page.goto(entrance)
-  await page.locator(".phx-connected #steward-profile > summary").press("Enter")
+  const credentials = page.locator(".phx-connected #steward-profile")
+  if (await credentials.getAttribute("open") === null) await credentials.locator(":scope > summary").press("Enter")
   const form = page.locator("#steward-credentials")
-  await form.locator("#profile_name").fill(`synthetic-cr172-${randomBytes(6).toString("hex")}`)
-  await form.locator("#profile_password").fill(randomBytes(24).toString("base64url"))
-  await Promise.all([page.waitForNavigation(), form.locator('[value="appoint"]').click()])
+  await form.locator("#profile_name").fill(profiles[input])
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}), form.locator('[value="return"]').click()])
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
 
@@ -86,6 +87,26 @@ async function witness(input) {
     /registered landmark trace.*signed elevation/)
   assert.deepEqual(await material(), entering)
   await action("touch").waitFor({state: "hidden"})
+  const controls = await hook.evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    const rect = app.canvas.getBoundingClientRect()
+    const source = JSON.parse(app.element("first-touch-purchase").dataset.monitor)
+    const cameraRay = app.ray.ray.clone()
+    const at = (u, v, z = source.faces.A.origin[2]) => {
+      const [x, y] = source.faces.A.origin
+      const origin = cameraRay.origin.clone().set(x + u * source.dimensions[0], y + v * source.dimensions[1], z - 2)
+      const ray = cameraRay.clone().set(origin, cameraRay.direction.clone().set(0, 0, 1))
+      const event = {clientX: rect.left + rect.width / 2, clientY: rect.top + rect.height / 2}
+      return app.firstTouchOffset(event, ray)
+    }
+    return {center: at(0, 0), offCenter: at(.25, -.25), repeated: at(.25, -.25), outside: at(.75, 0)}
+  })
+  assert.deepEqual(controls.center.uv, [.5, .5])
+  assert.deepEqual(controls.offCenter.uv, [.75, .25])
+  assert.deepEqual(controls.offCenter, controls.repeated)
+  assert.ok(controls.offCenter.inverseResidual < 1e-10)
+  assert.match(controls.outside.refusal, /misses the finite Monitor/)
+  assert.match(first, input === "keyboard" ? /particular OFFSET unavailable/ : /Monitor UV|Monitor face intersection|misses the finite Monitor/)
 
   if (!touch) {
     await canvas.evaluate(node => node.scrollIntoView({block: "center"}))
@@ -112,7 +133,7 @@ async function witness(input) {
   assert.deepEqual(await material(), entering)
   assert.deepEqual(errors, [])
   await context.close()
-  return {input, first, cancelled, swirlAndSeparateDoor: !touch, materialRetained: true}
+  return {input, first, controls, cancelled, swirlAndSeparateDoor: !touch, materialRetained: true}
 }
 
 try {

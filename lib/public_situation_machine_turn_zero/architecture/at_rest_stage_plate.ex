@@ -6,9 +6,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     AtRestRestep,
     AtRestTableGauge,
     CardRelationings,
+    CivicInstrument,
     ClaspedSections,
     Computatorium,
     GroundwardUpstanding,
+    NinthPerch,
     ProjectioningManifold
   }
 
@@ -18,6 +20,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3"
+
+  def first_touch_monitor do
+    monitor = CivicInstrument.source()["registration"]["monitor"]
+    origin = monitor["origin"]
+    eye = NinthPerch.read().groundward.eye
+    basis = [[1, 0, 0], [0, 1, 0], monitor["normal"]]
+    [low, high] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+    center = scale(add(low, high), 0.5)
+
+    %{
+      source: "civic-registration.json#/registration/monitor · monitor-native-here-face",
+      center: center,
+      eye: eye,
+      centerward: sub(center, eye),
+      dimensions: monitor["stock"],
+      faces:
+        Map.new(~w(A B), fn chart ->
+          shift = CardRelationings.point([0, 0, 0], chart)
+
+          {chart,
+           %{
+             origin: CardRelationings.point(origin, chart),
+             eye: CardRelationings.point(eye, chart),
+             basis: Enum.map(basis, &sub(CardRelationings.point(&1, chart), shift))
+           }}
+        end)
+    }
+  end
 
   def read(tuple, reading, cards) do
     chart = tuple.chart

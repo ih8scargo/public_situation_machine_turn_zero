@@ -1937,7 +1937,6 @@ class Aperture {
 
     const group = this.meshes.get("seated-human")
     const hit = this.ray.intersectObject(group, true).find(row => row.point)
-    if (!hit) return null
     const {origin, direction} = this.ray.ray
     const {x, y, z} = direction
     return {
@@ -1945,10 +1944,39 @@ class Aperture {
       source: this.things.get("seated-human").source,
       context: this.context,
       origin: origin.toArray(),
-      point: hit.point.toArray(),
+      point: hit?.point.toArray(),
       direction: direction.toArray(),
-      elevation: Math.atan2(y, Math.hypot(x, z)) * 180 / Math.PI
+      elevation: Math.atan2(y, Math.hypot(x, z)) * 180 / Math.PI,
+      monitor: this.firstTouchOffset(event, this.ray.ray)
     }
+  }
+
+  firstTouchOffset(event, ray) {
+    const aperture = this.canvas.getBoundingClientRect()
+    const display = [(event.clientX - aperture.left) / aperture.width,
+      (event.clientY - aperture.top) / aperture.height]
+    const source = JSON.parse(this.element("first-touch-purchase").dataset.monitor)
+    const faces = source.faces
+    const a = faces.A
+    const plane = new THREE.Plane().setFromNormalAndCoplanarPoint(vector(a.basis[2]), vector(a.origin))
+    const incidence = ray.intersectPlane(plane, new THREE.Vector3())
+    const base = {display, source: source.source, centerward: source.centerward}
+    if (!incidence || display.some(value => !Number.isFinite(value) || value < 0 || value > 1))
+      return {...base, refusal: "No forward Monitor face intersection from this viewport contact."}
+
+    const local = a.basis.map(axis => incidence.clone().sub(vector(a.origin)).dot(vector(axis)))
+    const uv = source.dimensions.map((size, axis) => 0.5 + local[axis] / size)
+    if (uv.some(value => value < -1e-9 || value > 1 + 1e-9))
+      return {...base, refusal: "Ray misses the finite Monitor face.", uv}
+
+    const world = (face, components) => face.basis.reduce((point, axis, index) =>
+      point.addScaledVector(vector(axis), components[index]), vector(face.origin))
+    const b = world(faces.B, local)
+    const inverse = faces.B.basis.map(axis => b.clone().sub(vector(faces.B.origin)).dot(vector(axis)))
+    return {...base, uv, local, depth: ray.origin.distanceTo(incidence),
+      a: incidence.toArray(), b: b.toArray(), inverseResidual: world(a, inverse).distanceTo(incidence),
+      eyeOffsetA: incidence.clone().sub(vector(a.eye)).toArray(),
+      eyeOffsetB: b.clone().sub(vector(faces.B.eye)).toArray()}
   }
 
   renderFirstTouch(purchase) {
@@ -1958,9 +1986,20 @@ class Aperture {
       return
     }
     const coordinates = values => values.map(value => value.toFixed(6)).join(", ")
-    status.textContent = purchase.point
-      ? `${purchase.input} · seated Human source ${purchase.source}. Hit (${coordinates(purchase.point)}) on the registered landmark trace. Presentation ray FROM (${coordinates(purchase.origin)}) along (${coordinates(purchase.direction)}) · signed elevation ${purchase.elevation.toFixed(6)}° from horizontal. Bodily Eye and physical finger angle require separate evidence. No material TURN.`
-      : `${purchase.input} · native first TOUCH accepted. Screen ray and physical contact angle unavailable. No material TURN.`
+    const monitor = purchase.monitor
+    const center = monitor ?? JSON.parse(status.dataset.monitor)
+    const centerward = `Fixed bodily Eye → Monitor center (${coordinates(center.centerward)}).`
+    const offset = monitor && (monitor.refusal
+      ? `Viewport (${coordinates(monitor.display)}) · ${monitor.refusal}${monitor.uv ? " UV (" + coordinates(monitor.uv) + ")." : ""}`
+      : `Viewport (${coordinates(monitor.display)}) · Monitor UV (${coordinates(monitor.uv)}) · ray depth ${monitor.depth.toFixed(6)}. Signed Monitor-local OFFSET (${coordinates(monitor.local)}). A point (${coordinates(monitor.a)}), B point (${coordinates(monitor.b)}), inverse residual ${monitor.inverseResidual.toExponential(2)}. Bodily Eye → touched point A (${coordinates(monitor.eyeOffsetA)}), B (${coordinates(monitor.eyeOffsetB)}).`)
+    status.textContent = [
+      purchase.point
+        ? `${purchase.input} · seated Human source ${purchase.source}. Hit (${coordinates(purchase.point)}) on the registered landmark trace. Presentation ray FROM (${coordinates(purchase.origin)}) along (${coordinates(purchase.direction)}) · signed elevation ${purchase.elevation.toFixed(6)}° from horizontal.`
+        : `${purchase.input} · native first TOUCH accepted.`,
+      centerward,
+      offset ?? "Screen ray and particular OFFSET unavailable for this control.",
+      "Physical finger angle remains unmeasured. No material TURN."
+    ].join(" ")
   }
 
   pointer(event) {

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestConjoint,
     AtRestScene,
+    AtRestStagePlate,
     BoundedStageOne,
     CardMotor,
     CardRelationings,
@@ -110,5 +111,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert_in_delta a.remainders.seventh_departure, -9.735610317, 1.0e-9
     assert a.gauge.road_binding == nil
     assert a.detents == %{first: nil, second: nil, paired: nil, tone: nil}
+  end
+
+  test "keeps the native Monitor face, fixed center and bodily Eye distinct" do
+    monitor = AtRestStagePlate.first_touch_monitor()
+    assert monitor.eye == [3, 1.63, -3]
+    assert monitor.center == [3, 2.4, -1.0]
+    assert monitor.faces["A"].origin == [3, 2.4, -1.01]
+    assert_in_delta Enum.at(monitor.centerward, 1), 0.77, 1.0e-12
+    assert CardRelationings.point(monitor.faces["A"].origin, "B") == monitor.faces["B"].origin
   end
 end
