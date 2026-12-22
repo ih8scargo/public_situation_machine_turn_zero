@@ -1550,3 +1550,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-164 Groundward Gallery
 
 [Receiving and Engineering Return](bill-xxii-janusite-atlas/ground-offset-cr164-xxvi.md) · [Offset readout](bill-xxii-janusite-atlas/cr164-ground/readout.html) · [Groundward section plate](bill-xxii-janusite-atlas/cr164-ground/gallery.svg) · [Signed evidence](bill-xxii-janusite-atlas/cr164-ground/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-ground-offset/return.json). Signed W1 to W5, paired Lily pointing, elevated YT readiness and finite Bellows/FIVE residuals at TURN 0.
+
+## Bill Green XXVI · Continuing CR-164 A ROUND ABOUT
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr164-beholding-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-beholding-receiving/entry.json). Enriched Inscriptioning, signed COB reach and two reciprocal approaches received at Traversaling Seat Bearinging Archway.
