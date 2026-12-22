@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 880" width="390" height="880" role="img" aria-labelledby="title description">
+<title id="title">The square seated Harbor</title>
+<desc id="description">R59 FOUR · B face-local /06 comparison</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="880" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-169  /  ROUND ONE  /  HARBOR · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">The square seated Harbor</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">R59 FOUR · B face-local /06 comparison</text>
+<rect x="33" y="116" width="324" height="324" rx="4" fill="#edf3ed" stroke="#b3c4bd"/>
+<rect x="102" y="170" width="174" height="174" rx="2" fill="#dcece4" stroke="#146763"/>
+<text x="45.000" y="141.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">Face-local inset · exact finite UV</text>
+<circle cx="189.000" cy="257.000" r="5" fill="#146763" stroke="#146763"/>
+<circle cx="286.875" cy="257.000" r="4" fill="#923b2d" stroke="#923b2d"/>
+<text x="116.000" y="310.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">FOUR (.5,.5)</text>
+<text x="213.000" y="370.000" font-size="13" font-weight="700" text-anchor="start" fill="#923b2d">U = 1.0625 · MISS</text>
+<text x="45.000" y="405.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">/06 mark projects off the fixed square.</text>
+<text x="45.000" y="425.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Door-to-pupil image transform remains open.</text>
+<rect x="20" y="462" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="462" width="4" height="103" rx="0" fill="#146763" stroke="none"/>
+<text x="32.000" y="485.000" font-size="14" font-weight="700" text-anchor="start" fill="#146763">R59 FOUR available · Gauge passage refused</text>
+<text x="32.000" y="509.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Seat-back chord 0.066900188.</text>
+<text x="32.000" y="529.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Native return recovers bearing and Standing.</text>
+<text x="32.000" y="549.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Fixed Eye, Perch, Light and U3 stay distinct.</text>
+<rect x="20" y="592" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="592" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="615.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Actual 390 px portrait witness</text>
+<text x="32.000" y="639.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Square canvas 366 × 366 px.</text>
+<text x="32.000" y="659.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">At Harbor selection its top is −780.5 px.</text>
+<text x="32.000" y="679.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The canvas sits above the visible viewport.</text>
+<text x="20.000" y="755.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">/02 control projects beyond the right edge.</text>
+<text x="20.000" y="777.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Do not interpret UV as the survey mark’s pixel.</text>
+<text x="20.000" y="799.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">This inset uses the finite receiver’s own frame.</text>
+<path d="M 20.000 837.000 L 370.000 837.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="854.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="854.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>

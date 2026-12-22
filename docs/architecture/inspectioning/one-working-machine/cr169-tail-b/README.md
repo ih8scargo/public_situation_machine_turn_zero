@@ -4,6 +4,8 @@
 
 [Groundward plan](ground-plan.svg) · [Traversaling Seat section](seat-section.svg) · [Square Harbor Regard](harbor-view.svg) · [Numerical witness](evidence.json)
 
+**Continuing CR-169.** The Footing and TERM supplement follows the marked predecessor while the current TURN stays acquired. It carries /06 → /07 → /06, the 9.47 and 7.97 inverses, the exact Harbor Return and collision at the candidate coil CENTER. [Footing and TERM Return](footing.md)
+
 All three plates mark the **ROOMING/01 own-jamb Regarding**, with the other seven Posts held standing. In the sealed ordinary replay, the retained **17-mark touch** and **31-mark keyboard** lanes both entered B FROM DOWN UNDER. I selected **/01 → /02 → /08 → /01**. The named Post changed, each repeated /01 read was exact, and the fixed native FIVE did not move. I framed the Groundward view, returned, compared A and B and recovered each owner's same entering material, TURN 1 and camera. Then I opened ordinary Harbor/FIVE. The native text read **Gauge Regard available · passage REFUSED** on the same independently retained Holdings. Both Harbor Returns and reloads restored the entering Standing. The square canvas was **366×366 px** on the 390 px touch viewport, but the Harbor control left it above the viewport at the measured scroll position. The desktop canvas measured **240×240 px** and was in view. The SVG separates the available face-local Regard from the scope of that native layout and optical witness. [CR-167 sealed executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/277d9cbadd44247c5246e97564394be628b4db94)
 
 ## Eight source-addressed courses toward common FIVE

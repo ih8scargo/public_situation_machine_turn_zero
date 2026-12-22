@@ -884,3 +884,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - CR-169 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Harbor Platings and Engineering Return](../../architecture/inspectioning/one-working-machine/cr169-tail-b/README.md) · Eight own-door finite joins, independent FIVE, exact 17/31 native Return and separate Harbor refusal.
 - CR-169 · EARLINE FROM HERE, Head A · [EIGHT Roddings, Fore Oblique and Observationing Harbor](earline-head-cr169/README.md) · [Signed per-Door joins and refusals](earline-head-cr169/evidence.json).
+
+- Continuing CR-169 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [9.47 EX-TENTS, marked TERM and square Harbor](../../architecture/inspectioning/one-working-machine/cr169-tail-b/footing.md) · [Four signed Platings and evidence](../../architecture/inspectioning/one-working-machine/cr169-tail-b/README.md) · /06 → /07 → /06, retained versus current TURN, exact native Return and finite Footing refusal.
