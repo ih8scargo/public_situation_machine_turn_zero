@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 550" role="img" aria-labelledby="title desc">
+<title id="title">Inverse Detents</title><desc id="desc">Ordered signed calibration · presented offices · independent owners</desc>
+<rect width="860" height="550" fill="#122025"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="52" fill="#e4edef" font-size="32">Inverse Detents</text>
+<text x="33" y="86" fill="#96d8fb" font-size="18">Ordered signed calibration · presented offices · independent owners</text>
+<line x1="33" y1="106" x2="827" y2="106" stroke="#50676f" stroke-width="2" />
+<text x="52" y="173" fill="#96d8fb" font-size="23">A · Furnishing</text>
+<text x="52" y="214" fill="#e4edef" font-size="19">LARGE  0 → 0.5</text>
+<text x="317" y="214" fill="#e4edef" font-size="19">MEDIUM  0.5 → 2</text>
+<text x="582" y="214" fill="#e4edef" font-size="19">LITTLE  2 → 2.5</text>
+<text x="52" y="282" fill="#96d8fb" font-size="23">B · Approaching</text>
+<text x="52" y="323" fill="#e4edef" font-size="19">LITTLE  2.5 → 2</text>
+<text x="317" y="323" fill="#e4edef" font-size="19">MEDIUM  2 → 0.5</text>
+<text x="582" y="323" fill="#e4edef" font-size="19">LARGE  0.5 → 0</text>
+<text x="52" y="360" fill="#e4edef" font-size="19">A furnishes AWAY and re-zippers TOWARD HERE. B may elect LITTLE.</text>
+<line x1="52" y1="385" x2="807" y2="385" stroke="#50676f" stroke-width="2" />
+<text x="52" y="413" fill="#96d8fb" font-size="20">OAG · Synthetic control</text>
+<text x="52" y="444" fill="#e4edef" font-size="19">Bar +3  r .952879443   ·   COB Gauge  r .960422047</text>
+<text x="52" y="470" fill="#ffcd7d" font-size="17">Two compared readings. Same-occurrence carry and Tone held.</text>
+<line x1="33" y1="495" x2="827" y2="495" stroke="#50676f" stroke-width="2" />
+<text x="33" y="525" fill="#a4edb1" font-size="16">EARLINE FROM HERE, FROM HERE · TAIL B · CR-173 · ROUND ONE</text>
+</g></svg>

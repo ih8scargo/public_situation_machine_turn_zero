@@ -1,0 +1,2538 @@
+{
+  "geometry": {
+    "native": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "prior": "ea936d2e4a1cf64d4d0d261506b7db72f412687c",
+    "regarding": {
+      "G": [
+        3,
+        0,
+        -3
+      ],
+      "Eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "W": [
+        3,
+        2.4,
+        -1
+      ],
+      "ProjectedW": [
+        3,
+        0,
+        -1
+      ],
+      "referenceA": [
+        0,
+        0.77,
+        2
+      ],
+      "referenceB": [
+        0,
+        2.0,
+        -0.77
+      ],
+      "samples": [
+        {
+          "index": 0,
+          "angle": 0,
+          "sample": [
+            3.5,
+            2.4,
+            -1
+          ],
+          "a": [
+            0.5,
+            0.0,
+            0
+          ],
+          "b": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "returnA": [
+            3.5,
+            2.4,
+            -1.0
+          ],
+          "inPriorReliableFace": true
+        },
+        {
+          "index": 1,
+          "angle": 45,
+          "sample": [
+            3.353553390593274,
+            2.7535533905932734,
+            -1
+          ],
+          "a": [
+            0.35355339059327395,
+            0.3535533905932735,
+            0
+          ],
+          "b": [
+            0.35355339059327395,
+            0.0,
+            -0.3535533905932735
+          ],
+          "returnA": [
+            3.353553390593274,
+            2.7535533905932734,
+            -1.0
+          ],
+          "inPriorReliableFace": false
+        },
+        {
+          "index": 2,
+          "angle": 90,
+          "sample": [
+            3.0,
+            2.9,
+            -1
+          ],
+          "a": [
+            0.0,
+            0.5,
+            0
+          ],
+          "b": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "returnA": [
+            3.0,
+            2.9,
+            -1.0
+          ],
+          "inPriorReliableFace": false
+        },
+        {
+          "index": 3,
+          "angle": 135,
+          "sample": [
+            2.646446609406726,
+            2.753553390593274,
+            -1
+          ],
+          "a": [
+            -0.35355339059327395,
+            0.35355339059327395,
+            0
+          ],
+          "b": [
+            -0.35355339059327395,
+            0.0,
+            -0.35355339059327395
+          ],
+          "returnA": [
+            2.646446609406726,
+            2.753553390593274,
+            -1.0
+          ],
+          "inPriorReliableFace": false
+        },
+        {
+          "index": 4,
+          "angle": 180,
+          "sample": [
+            2.5,
+            2.4,
+            -1
+          ],
+          "a": [
+            -0.5,
+            0.0,
+            0
+          ],
+          "b": [
+            -0.5,
+            0.0,
+            0.0
+          ],
+          "returnA": [
+            2.5,
+            2.4,
+            -1.0
+          ],
+          "inPriorReliableFace": true
+        },
+        {
+          "index": 5,
+          "angle": 225,
+          "sample": [
+            2.646446609406726,
+            2.0464466094067264,
+            -1
+          ],
+          "a": [
+            -0.35355339059327395,
+            -0.3535533905932735,
+            0
+          ],
+          "b": [
+            -0.35355339059327395,
+            0.0,
+            0.3535533905932735
+          ],
+          "returnA": [
+            2.646446609406726,
+            2.0464466094067264,
+            -1.0
+          ],
+          "inPriorReliableFace": true
+        },
+        {
+          "index": 6,
+          "angle": 270,
+          "sample": [
+            3.0,
+            1.9,
+            -1
+          ],
+          "a": [
+            0.0,
+            -0.5,
+            0
+          ],
+          "b": [
+            0.0,
+            0.0,
+            0.5
+          ],
+          "returnA": [
+            3.0,
+            1.9,
+            -1.0
+          ],
+          "inPriorReliableFace": true
+        },
+        {
+          "index": 7,
+          "angle": 315,
+          "sample": [
+            3.3535533905932735,
+            2.046446609406726,
+            -1
+          ],
+          "a": [
+            0.3535533905932735,
+            -0.35355339059327395,
+            0
+          ],
+          "b": [
+            0.35355339059327306,
+            0.0,
+            0.35355339059327395
+          ],
+          "returnA": [
+            3.353553390593273,
+            2.046446609406726,
+            -1.0
+          ],
+          "inPriorReliableFace": true
+        }
+      ]
+    },
+    "purchasing": {
+      "commonFive": [
+        8.0,
+        4.414213562373096,
+        -0.5857864376269049
+      ],
+      "tableHeight": 3.02,
+      "courses": [
+        {
+          "door": "ROOMING/01",
+          "bearing": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "planBearingDegrees": 50.71059313749964,
+          "signedGroundward": [
+            -2.3992676275302944,
+            -1.025,
+            -1.9630371497975139
+          ],
+          "signedGroundwardB": [
+            -2.3992676275302944,
+            -1.9630371497975139,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.29621839303441,
+          "run": 3.0999999999999988,
+          "finiteDoorCenter": [
+            6.560203576335276,
+            1.025,
+            -0.08710616481659184
+          ],
+          "pin": [
+            4.1609359488049815,
+            0.0,
+            -2.0501433146141057
+          ],
+          "ordered": [
+            [
+              6.560203576335276,
+              1.025,
+              -0.08710616481659184
+            ],
+            [
+              4.1609359488049815,
+              0.0,
+              -2.0501433146141057
+            ]
+          ],
+          "returnB": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              0.4
+            ],
+            [
+              9.560203576335276,
+              4.932893835183408,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 0.0,
+          "tableComparison": [
+            6.560203576335276,
+            3.02,
+            -0.08710616481659184
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            6.560203576335276,
+            2.05,
+            -0.08710616481659184
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": -1.2976907428520046,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 7,
+          "nearestRegularPoint": [
+            4.060660171779821,
+            0,
+            -1.939339828220179
+          ],
+          "nearestRegularResidual": 0.14944110564047902,
+          "sourceWidthHeight": [
+            0.8399999999999997,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/02",
+          "bearing": [
+            0.31622776601683794,
+            0,
+            0.9486832980505138
+          ],
+          "planBearingDegrees": 18.43494882292201,
+          "signedGroundward": [
+            -0.9803060746521974,
+            -1.025,
+            -2.9409182239565927
+          ],
+          "signedGroundwardB": [
+            -0.980306074652197,
+            -2.9409182239565927,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.296218393034405,
+          "run": 3.1,
+          "finiteDoorCenter": [
+            4.454647723677454,
+            1.025,
+            1.3639431710323633
+          ],
+          "pin": [
+            3.474341649025257,
+            0.0,
+            -1.5769750529242295
+          ],
+          "ordered": [
+            [
+              4.454647723677454,
+              1.025,
+              1.3639431710323633
+            ],
+            [
+              3.474341649025257,
+              0.0,
+              -1.5769750529242295
+            ]
+          ],
+          "returnB": [
+            [
+              6.474341649025257,
+              3.44302494707577,
+              0.4
+            ],
+            [
+              7.454647723677454,
+              6.383943171032363,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "tableComparison": [
+            4.454647723677454,
+            3.02,
+            1.3639431710323633
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            4.454647723677454,
+            2.05,
+            1.3639431710323633
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": -3.9799751287357727,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 6,
+          "nearestRegularPoint": [
+            3.0,
+            0,
+            -1.5
+          ],
+          "nearestRegularResidual": 0.4805467290209018,
+          "sourceWidthHeight": [
+            0.8399999999999996,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/03",
+          "bearing": [
+            -0.48564293117863205,
+            0,
+            0.8741572761215377
+          ],
+          "planBearingDegrees": -29.054604099077146,
+          "signedGroundward": [
+            1.5054930866537592,
+            -1.025,
+            -2.709887555976766
+          ],
+          "signedGroundwardB": [
+            1.5054930866537592,
+            -2.709887555976766,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.29621839303441,
+          "run": 3.0999999999999988,
+          "finiteDoorCenter": [
+            0.7660425165782927,
+            1.025,
+            1.0211234701590728
+          ],
+          "pin": [
+            2.271535603232052,
+            0.0,
+            -1.6887640858176933
+          ],
+          "ordered": [
+            [
+              0.7660425165782927,
+              1.025,
+              1.0211234701590728
+            ],
+            [
+              2.271535603232052,
+              0.0,
+              -1.6887640858176933
+            ]
+          ],
+          "returnB": [
+            [
+              5.271535603232052,
+              3.3312359141823062,
+              0.4
+            ],
+            [
+              3.7660425165782927,
+              6.041123470159072,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 0.0,
+          "tableComparison": [
+            0.7660425165782927,
+            3.02,
+            1.0211234701590728
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            0.7660425165782927,
+            2.05,
+            1.0211234701590728
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": -5.543232131529766,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 5,
+          "nearestRegularPoint": [
+            1.939339828220179,
+            0,
+            -1.9393398282201786
+          ],
+          "nearestRegularResidual": 0.4161036356682017,
+          "sourceWidthHeight": [
+            0.8399999999999999,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/04",
+          "bearing": [
+            -0.9805806756909202,
+            0,
+            0.19611613513818404
+          ],
+          "planBearingDegrees": -78.69006752597979,
+          "signedGroundward": [
+            3.0398000946418526,
+            -1.025,
+            -0.6079600189283703
+          ],
+          "signedGroundwardB": [
+            3.039800094641853,
+            -0.6079600189283703,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.296218393034405,
+          "run": 3.1000000000000005,
+          "finiteDoorCenter": [
+            -1.510671108178233,
+            1.025,
+            -2.0978657783643535
+          ],
+          "pin": [
+            1.5291289864636197,
+            0.0,
+            -2.7058257972927238
+          ],
+          "ordered": [
+            [
+              -1.510671108178233,
+              1.025,
+              -2.0978657783643535
+            ],
+            [
+              1.5291289864636197,
+              0.0,
+              -2.7058257972927238
+            ]
+          ],
+          "returnB": [
+            [
+              4.52912898646362,
+              2.314174202707276,
+              0.4
+            ],
+            [
+              1.489328891821767,
+              2.922134221635646,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "tableComparison": [
+            -1.510671108178233,
+            3.02,
+            -2.0978657783643535
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            -1.510671108178233,
+            2.05,
+            -2.0978657783643535
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": -3.3479118419449136,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 4,
+          "nearestRegularPoint": [
+            1.5,
+            0,
+            -3.0
+          ],
+          "nearestRegularResidual": 0.29561285389992664,
+          "sourceWidthHeight": [
+            0.84,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/05",
+          "bearing": [
+            -0.5812381937190965,
+            0,
+            -0.813733471206735
+          ],
+          "planBearingDegrees": -144.46232220802563,
+          "signedGroundward": [
+            1.8018384005291987,
+            -1.025,
+            2.522573760740878
+          ],
+          "signedGroundwardB": [
+            1.8018384005291992,
+            2.522573760740878,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.296218393034408,
+          "run": 3.0999999999999996,
+          "finiteDoorCenter": [
+            0.32630430889215667,
+            1.025,
+            -6.74317396755098
+          ],
+          "pin": [
+            2.1281427094213554,
+            0.0,
+            -4.2206002068101025
+          ],
+          "ordered": [
+            [
+              0.32630430889215667,
+              1.025,
+              -6.74317396755098
+            ],
+            [
+              2.1281427094213554,
+              0.0,
+              -4.2206002068101025
+            ]
+          ],
+          "returnB": [
+            [
+              5.128142709421356,
+              0.7993997931898971,
+              0.4
+            ],
+            [
+              3.3263043088921567,
+              -1.7231739675509807,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 4.440892098500626e-16,
+          "tableComparison": [
+            0.32630430889215667,
+            3.02,
+            -6.74317396755098
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            0.32630430889215667,
+            2.05,
+            -6.74317396755098
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": 2.665434225787792,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 3,
+          "nearestRegularPoint": [
+            1.9393398282201781,
+            0,
+            -4.060660171779821
+          ],
+          "nearestRegularResidual": 0.2474415946346805,
+          "sourceWidthHeight": [
+            0.8399999999999996,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/06",
+          "bearing": [
+            0.39391929857916763,
+            0,
+            -0.9191450300180578
+          ],
+          "planBearingDegrees": 156.80140948635182,
+          "signedGroundward": [
+            -1.2211498255954192,
+            -1.025,
+            2.8493495930559787
+          ],
+          "signedGroundwardB": [
+            -1.2211498255954192,
+            2.8493495930559787,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.29621839303441,
+          "run": 3.0999999999999988,
+          "finiteDoorCenter": [
+            4.812028773464171,
+            1.025,
+            -7.228067138083065
+          ],
+          "pin": [
+            3.5908789478687515,
+            0.0,
+            -4.3787175450270865
+          ],
+          "ordered": [
+            [
+              4.812028773464171,
+              1.025,
+              -7.228067138083065
+            ],
+            [
+              3.5908789478687515,
+              0.0,
+              -4.3787175450270865
+            ]
+          ],
+          "returnB": [
+            [
+              6.5908789478687515,
+              0.641282454972913,
+              0.4
+            ],
+            [
+              7.812028773464171,
+              -2.2080671380830657,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 0.0,
+          "tableComparison": [
+            4.812028773464171,
+            3.02,
+            -7.228067138083065
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            4.812028773464171,
+            2.05,
+            -7.228067138083065
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": 5.546730463200612,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 1,
+          "nearestRegularPoint": [
+            4.060660171779821,
+            0,
+            -4.060660171779822
+          ],
+          "nearestRegularResidual": 0.5673225634648531,
+          "sourceWidthHeight": [
+            0.8400000000000006,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/07",
+          "bearing": [
+            0.8436614877321074,
+            0,
+            -0.5368754921931592
+          ],
+          "planBearingDegrees": 122.47119229084849,
+          "signedGroundward": [
+            -2.6153506119695322,
+            -1.025,
+            1.6643140257987934
+          ],
+          "signedGroundwardB": [
+            -2.6153506119695322,
+            1.6643140257987934,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.296218393034415,
+          "run": 3.0999999999999983,
+          "finiteDoorCenter": [
+            6.880842843567693,
+            1.025,
+            -5.469627264088532
+          ],
+          "pin": [
+            4.265492231598161,
+            0.0,
+            -3.805313238289739
+          ],
+          "ordered": [
+            [
+              6.880842843567693,
+              1.025,
+              -5.469627264088532
+            ],
+            [
+              4.265492231598161,
+              0.0,
+              -3.805313238289739
+            ]
+          ],
+          "returnB": [
+            [
+              7.265492231598161,
+              1.2146867617102606,
+              0.4
+            ],
+            [
+              9.880842843567693,
+              -0.4496272640885328,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 0.0,
+          "tableComparison": [
+            6.880842843567693,
+            3.02,
+            -5.469627264088532
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            6.880842843567693,
+            2.05,
+            -5.469627264088532
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": 4.721156466700513,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 1,
+          "nearestRegularPoint": [
+            4.060660171779821,
+            0,
+            -4.060660171779822
+          ],
+          "nearestRegularResidual": 0.32735031567452766,
+          "sourceWidthHeight": [
+            0.840000000000001,
+            2.05
+          ],
+          "mountedReceiver": null
+        },
+        {
+          "door": "ROOMING/08",
+          "bearing": [
+            0.9958932064677039,
+            0,
+            0.09053574604251853
+          ],
+          "planBearingDegrees": 84.8055710922652,
+          "signedGroundward": [
+            -3.0872689400498814,
+            -1.025,
+            -0.28066081273180776
+          ],
+          "signedGroundwardB": [
+            -3.0872689400498805,
+            -0.28066081273180776,
+            1.025
+          ],
+          "signedDownDegreesFromHorizontal": -18.296218393034408,
+          "run": 3.0999999999999996,
+          "finiteDoorCenter": [
+            7.581108749751437,
+            1.025,
+            -2.5835355682044145
+          ],
+          "pin": [
+            4.493839809701556,
+            0.0,
+            -2.8641963809362223
+          ],
+          "ordered": [
+            [
+              7.581108749751437,
+              1.025,
+              -2.5835355682044145
+            ],
+            [
+              4.493839809701556,
+              0.0,
+              -2.8641963809362223
+            ]
+          ],
+          "returnB": [
+            [
+              7.493839809701556,
+              2.1558036190637773,
+              0.4
+            ],
+            [
+              10.581108749751436,
+              2.436464431795585,
+              -0.6249999999999999
+            ]
+          ],
+          "inverseResidual": 8.881784197001252e-16,
+          "tableComparison": [
+            7.581108749751437,
+            3.02,
+            -2.5835355682044145
+          ],
+          "signedUprightFromDoor": [
+            0.0,
+            1.995,
+            0.0
+          ],
+          "tableToDoorHeadGap": 0.9700000000000002,
+          "tableToDoorHeadGapApex": [
+            7.581108749751437,
+            2.05,
+            -2.5835355682044145
+          ],
+          "compatibleWithCommonFiveAndSamePlanBearing": false,
+          "signedTransverseFiveResidual": 1.9516201555169668,
+          "surveyProjectionResidual": 0.0,
+          "nearestRegularIndex": 0,
+          "nearestRegularPoint": [
+            4.5,
+            0,
+            -3.0000000000000004
+          ],
+          "nearestRegularResidual": 0.13594326351582417,
+          "sourceWidthHeight": [
+            0.8400000000000005,
+            2.05
+          ],
+          "mountedReceiver": null
+        }
+      ]
+    },
+    "inverse": {
+      "calibrationSource": "GroundwardUpstanding.calibration/0",
+      "a": [
+        {
+          "office": "LARGE",
+          "from": 0,
+          "toward": 0.5,
+          "interval": 0.5
+        },
+        {
+          "office": "MEDIUM",
+          "from": 0.5,
+          "toward": 2,
+          "interval": 1.5
+        },
+        {
+          "office": "LITTLE",
+          "from": 2,
+          "toward": 2.5,
+          "interval": 0.5
+        }
+      ],
+      "b": [
+        {
+          "office": "LITTLE",
+          "from": 2.5,
+          "toward": 2,
+          "interval": -0.5
+        },
+        {
+          "office": "MEDIUM",
+          "from": 2,
+          "toward": 0.5,
+          "interval": -1.5
+        },
+        {
+          "office": "LARGE",
+          "from": 0.5,
+          "toward": 0,
+          "interval": -0.5
+        }
+      ],
+      "physicalDetents": null,
+      "pairedTone": null,
+      "tailReferenceReceipt": null
+    }
+  },
+  "firstTouch": {
+    "build": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "observations": [
+      {
+        "input": "keyboard",
+        "first": "Keyboard or assistive activation \u00b7 native first TOUCH accepted. Fixed bodily Eye \u2192 Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. Physical finger angle remains unmeasured. No material TURN.",
+        "controls": {
+          "center": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "local": [
+              0,
+              0,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3,
+              2.4,
+              -1.01
+            ],
+            "b": [
+              6,
+              4.01,
+              -2
+            ],
+            "inverseResidual": 0,
+            "eyeOffsetA": [
+              0,
+              0.77,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0,
+              1.9900000000000002,
+              -0.77
+            ]
+          },
+          "offCenter": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "repeated": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "outside": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "Ray misses the finite Monitor face.",
+            "uv": [
+              1.2500000000000002,
+              0.5
+            ]
+          },
+          "opposite": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "No forward Monitor face intersection from this viewport contact."
+          }
+        },
+        "cancelled": false,
+        "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+        "swirlAndSeparateDoor": true,
+        "materialRetained": true,
+        "exactView": true
+      },
+      {
+        "input": "pointer",
+        "first": "Screen pointer \u00b7 seated Human source EmbodiedRegarding.read/4 \u00b7 seated landmarks. Hit (2.958211, 1.722105, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) \u00b7 signed elevation -25.959082\u00b0 from horizontal. Fixed bodily Eye \u2192 Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) \u00b7 Monitor UV (0.161719, 0.716591) \u00b7 ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389864, 0.000000). A point (2.188125, 2.789864, -1.010000), B point (5.188125, 4.010000, -2.389864), inverse residual 2.22e-16. Bodily Eye \u2192 touched point A (-0.811875, 1.159864, 1.990000), B (-0.811875, 1.990000, -1.159864). Physical finger angle remains unmeasured. No material TURN.",
+        "controls": {
+          "center": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "local": [
+              0,
+              0,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3,
+              2.4,
+              -1.01
+            ],
+            "b": [
+              6,
+              4.01,
+              -2
+            ],
+            "inverseResidual": 0,
+            "eyeOffsetA": [
+              0,
+              0.77,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0,
+              1.9900000000000002,
+              -0.77
+            ]
+          },
+          "offCenter": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "repeated": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "outside": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "Ray misses the finite Monitor face.",
+            "uv": [
+              1.2500000000000002,
+              0.5
+            ]
+          },
+          "opposite": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "No forward Monitor face intersection from this viewport contact."
+          }
+        },
+        "cancelled": true,
+        "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+        "swirlAndSeparateDoor": true,
+        "materialRetained": true,
+        "exactView": true
+      },
+      {
+        "input": "touch",
+        "first": "Screen touch \u00b7 seated Human source EmbodiedRegarding.read/4 \u00b7 seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) \u00b7 signed elevation -25.959079\u00b0 from horizontal. Fixed bodily Eye \u2192 Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) \u00b7 Monitor UV (0.161719, 0.716592) \u00b7 ray depth 16.013404. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye \u2192 touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). Physical finger angle remains unmeasured. No material TURN.",
+        "controls": {
+          "center": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "local": [
+              0,
+              0,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3,
+              2.4,
+              -1.01
+            ],
+            "b": [
+              6,
+              4.01,
+              -2
+            ],
+            "inverseResidual": 0,
+            "eyeOffsetA": [
+              0,
+              0.77,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0,
+              1.9900000000000002,
+              -0.77
+            ]
+          },
+          "offCenter": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "repeated": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "uv": [
+              0.75,
+              0.25
+            ],
+            "local": [
+              0.6000000000000001,
+              -0.44999999999999996,
+              0
+            ],
+            "depth": 1.9999999999999998,
+            "a": [
+              3.6,
+              1.95,
+              -1.01
+            ],
+            "b": [
+              6.6,
+              4.01,
+              -1.55
+            ],
+            "inverseResidual": 4.440892098500626e-16,
+            "eyeOffsetA": [
+              0.6000000000000001,
+              0.32000000000000006,
+              1.99
+            ],
+            "eyeOffsetB": [
+              0.5999999999999996,
+              1.9900000000000002,
+              -0.32000000000000006
+            ]
+          },
+          "outside": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "Ray misses the finite Monitor face.",
+            "uv": [
+              1.2500000000000002,
+              0.5
+            ]
+          },
+          "opposite": {
+            "display": [
+              0.5,
+              0.5
+            ],
+            "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+            "centerward": [
+              0,
+              0.77,
+              2
+            ],
+            "refusal": "No forward Monitor face intersection from this viewport contact."
+          }
+        },
+        "cancelled": true,
+        "staleRefusal": "The signed native context has changed. Recover the current occasion.",
+        "swirlAndSeparateDoor": false,
+        "materialRetained": true,
+        "exactView": true
+      }
+    ]
+  },
+  "hailing": {
+    "build": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "evidence": [
+      {
+        "method": "keyboard",
+        "aRead": "FIVE \u00b7 signed chart A \u00b7 Purchasing Surfacing 8, 4.414213562, -0.585786438 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 4.5, 8, 0 \u2192 4.5, 6.5, 1.5. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 4.5, -1, -3 \u00b7 last 4.5, 1, -3. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "bRead": "FIVE \u00b7 signed chart B \u00b7 Purchasing Surfacing 11, 4.434213562, -4.014213562 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 7.5, 5.02, -7.6 \u2192 7.5, 6.52, -6.1. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 7.5, 2.02, 1.4 \u00b7 last 7.5, 2.02, -0.6. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "exactReturn": true,
+        "repeatNoReceipt": true
+      },
+      {
+        "method": "touch",
+        "aRead": "FIVE \u00b7 signed chart A \u00b7 Purchasing Surfacing 8, 4.414213562, -0.585786438 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 4.5, 8, 0 \u2192 4.5, 6.5, 1.5. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 4.5, -1, -3 \u00b7 last 4.5, 1, -3. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "bRead": "FIVE \u00b7 signed chart B \u00b7 Purchasing Surfacing 11, 4.434213562, -4.014213562 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 7.5, 5.02, -7.6 \u2192 7.5, 6.52, -6.1. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 7.5, 2.02, 1.4 \u00b7 last 7.5, 2.02, -0.6. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "exactReturn": true,
+        "repeatNoReceipt": true
+      },
+      {
+        "method": "pointer",
+        "aRead": "FIVE \u00b7 signed chart A \u00b7 Purchasing Surfacing 8, 4.414213562, -0.585786438 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 4.5, 8, 0 \u2192 4.5, 6.5, 1.5. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 4.5, -1, -3 \u00b7 last 4.5, 1, -3. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "bRead": "FIVE \u00b7 signed chart B \u00b7 Purchasing Surfacing 11, 4.434213562, -4.014213562 \u00b7 priv/tuple/canonical_tuple_positions.md \u00b7 Purchase Surface.\nTHIS ENCOUNTERINGMENTING WHARF \u00b7 Crystal Ball Elevator \u00b7 c3c4e06021f6078fbf9db06bc40a6abd8a849f6d \u00b7 ONE.\nOffered Pocketing rooming:pretend/01/pocketing/02. Saved TWO affords a separate receipt election at rooming:pretend/01/pocketing/02.\nDOWN from NINTH 7.5, 5.02, -7.6 \u2192 7.5, 6.52, -6.1. Finite FOUR forward REFUSED \u00b7 signed t -0.195107807.\nExisting Elevator course \u00b7 17 prepared stations \u00b7 first 7.5, 2.02, 1.4 \u00b7 last 7.5, 2.02, -0.6. docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil.\nMounted FIVE-to-Wharf and Pocketing-to-Elevator correspondence NIL. Selected Regarding adds zero receipt, debit or TURN.",
+        "exactReturn": true,
+        "repeatNoReceipt": true
+      }
+    ],
+    "savedTwo": true,
+    "wrongRecipientRefused": true,
+    "withdrawnSelectionRefused": true,
+    "exactReload": true
+  },
+  "twoMarks": {
+    "monitor": {
+      "source": "civic-registration.json#/registration/monitor \u00b7 monitor-native-here-face",
+      "eye": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "center": [
+        3.0,
+        2.4,
+        -1.0
+      ],
+      "faces": {
+        "A": {
+          "origin": [
+            3,
+            2.4,
+            -1.01
+          ],
+          "eye": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "B": {
+          "origin": [
+            6.0,
+            4.01,
+            -2.0
+          ],
+          "eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "centerward": [
+        0.0,
+        0.77,
+        2.0
+      ],
+      "dimensions": [
+        2.4000000000000004,
+        1.7999999999999998
+      ]
+    },
+    "build": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "gauge": {
+      "a1": {
+        "positive": {
+          "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": true,
+            "entered": 0.06948195046060879,
+            "ratio": 0.96042204682388
+          },
+          "inverseError": 1.249000902703301e-16,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.120357532624496,
+            1.68550355788428,
+            -2.060167716954405
+          ],
+          "pointB": [
+            7.120357532624496,
+            2.9598322830455945,
+            -1.2855035578842802
+          ],
+          "frameResidual": 0.0
+        },
+        "zero": {
+          "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": false,
+            "entered": 0.0,
+            "ratio": 1.0
+          },
+          "inverseError": 0.0,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.07977911644401,
+            1.7410071157685598,
+            -2.070192119294704
+          ],
+          "pointB": [
+            7.07977911644401,
+            2.9498078807052956,
+            -1.34100711576856
+          ],
+          "frameResidual": 0.0
+        },
+        "stand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "standB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "returnStand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "returnStandExact": true,
+        "beforeGauge": null,
+        "restoredGauge": null,
+        "previewEntered": null,
+        "matchesAcquiredRoad": true,
+        "matchingGauge": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.06948195046060879,
+          "law": "inverse native length",
+          "ratio": 0.96042204682388,
+          "road": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "source": "UpstandingRegarding \u00b7 acquired COB Gauge"
+        },
+        "wrongSourceRefused": true
+      },
+      "b1": {
+        "positive": {
+          "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": true,
+            "entered": 0.06948195046060879,
+            "ratio": 0.96042204682388
+          },
+          "inverseError": 1.249000902703301e-16,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.120357532624496,
+            1.68550355788428,
+            -2.060167716954405
+          ],
+          "pointB": [
+            7.120357532624496,
+            2.9598322830455945,
+            -1.2855035578842802
+          ],
+          "frameResidual": 0.0
+        },
+        "zero": {
+          "source": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": false,
+            "entered": 0.0,
+            "ratio": 1.0
+          },
+          "inverseError": 0.0,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.07977911644401,
+            1.7410071157685598,
+            -2.070192119294704
+          ],
+          "pointB": [
+            7.07977911644401,
+            2.9498078807052956,
+            -1.34100711576856
+          ],
+          "frameResidual": 0.0
+        },
+        "stand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "standB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "returnStand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "returnStandExact": true,
+        "beforeGauge": null,
+        "restoredGauge": null,
+        "previewEntered": null,
+        "matchesAcquiredRoad": true,
+        "matchingGauge": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.06948195046060879,
+          "law": "inverse native length",
+          "ratio": 0.96042204682388,
+          "road": "af80f15c15ad2ec11b69e404f729a633bfd151a8345e0442dfbf8d67801b9f54",
+          "source": "UpstandingRegarding \u00b7 acquired COB Gauge"
+        },
+        "wrongSourceRefused": true
+      },
+      "b2": {
+        "positive": {
+          "source": "e0e88dabcd363a3537cbb782b13492181a4e9d88b19a762986a873e0745c83c9",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": true,
+            "entered": 0.06948195046060879,
+            "ratio": 0.96042204682388
+          },
+          "inverseError": 1.249000902703301e-16,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.120357532624496,
+            1.68550355788428,
+            -2.060167716954405
+          ],
+          "pointB": [
+            7.120357532624496,
+            2.9598322830455945,
+            -1.2855035578842802
+          ],
+          "frameResidual": 0.0
+        },
+        "zero": {
+          "source": "e0e88dabcd363a3537cbb782b13492181a4e9d88b19a762986a873e0745c83c9",
+          "ratio": {
+            "available": 0.13896390092121758,
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "eligible": false,
+            "entered": 0.0,
+            "ratio": 1.0
+          },
+          "inverseError": 0.0,
+          "axis": [
+            0,
+            0.7071067811865469,
+            0.707106781186548
+          ],
+          "units": "native extent",
+          "pointA": [
+            4.07977911644401,
+            1.7410071157685598,
+            -2.070192119294704
+          ],
+          "pointB": [
+            7.07977911644401,
+            2.9498078807052956,
+            -1.34100711576856
+          ],
+          "frameResidual": 0.0
+        },
+        "stand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "standB": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "returnStand": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "returnStandExact": true,
+        "beforeGauge": null,
+        "restoredGauge": null,
+        "previewEntered": null,
+        "matchesAcquiredRoad": true,
+        "matchingGauge": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.06948195046060879,
+          "law": "inverse native length",
+          "ratio": 0.96042204682388,
+          "road": "e0e88dabcd363a3537cbb782b13492181a4e9d88b19a762986a873e0745c83c9",
+          "source": "UpstandingRegarding \u00b7 acquired COB Gauge"
+        },
+        "wrongSourceRefused": true
+      }
+    },
+    "bar": {
+      "reverse": {
+        "turn": null,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121802,
+          "chord": 1.6860901518009055,
+          "degrees": -27.0,
+          "developed": 1.8250540527221235,
+          "eligible": true,
+          "entered": 0.08337834055273081,
+          "ratio": 0.952879443226578,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": -3
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            2.1451508876542484,
+            -1.8040988114777792
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "initial": {
+        "turn": null,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 0.0,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0.0,
+          "ratio": 1.0,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 0
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "directed": {
+        "turn": null,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 27.0,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.08337834055273055,
+          "ratio": 0.9528794432265781,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 3
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.2826990650956651,
+            -2.5032441810766812
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "withheld": {
+        "turn": null,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 0.0,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0.0,
+          "ratio": 1.0,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 0
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "acquiredModel1": {
+        "turn": 1,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 27.0,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.08337834055273055,
+          "ratio": 0.9528794432265781,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 3
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.2826990650956651,
+            -2.5032441810766812
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "nextPrepared": {
+        "turn": 1,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 27.0,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.08337834055273055,
+          "ratio": 0.9528794432265781,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 3
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.2826990650956651,
+            -2.5032441810766812
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "acquiredModel2": {
+        "turn": 2,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 27.0,
+          "developed": 1.825054052722123,
+          "eligible": true,
+          "entered": 0.08337834055273055,
+          "ratio": 0.9528794432265781,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 3
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.2826990650956651,
+            -2.5032441810766812
+          ]
+        ],
+        "acquiredGauge": false
+      },
+      "restored": {
+        "turn": 2,
+        "election": null,
+        "bar": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "degrees": 0.0,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0.0,
+          "ratio": 1.0,
+          "roadMatchesBar": true,
+          "source": "FurnishingSurface.ordinary_proposal/2 \u00b7 wedgings",
+          "station": 0
+        },
+        "barEndpoints": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        ],
+        "acquiredGauge": false
+      }
+    },
+    "civicCOB": {
+      "id": "cob",
+      "origin": [
+        3,
+        6.13,
+        1.5
+      ],
+      "source": "priv/grounding/eighteenth/civic-registration.json#/registration/cob",
+      "standing": "Measured reference"
+    },
+    "swappedGaugeControl": {
+      "sameGeometryA1B1ExposesWhyOwnerCheckIsExternal": true,
+      "mismatchedRoadA1B2Refused": true
+    },
+    "calibration": {
+      "invalid": null,
+      "limit": 5,
+      "exampleVariance": {
+        "available": 0.5,
+        "four": {
+          "developed": 2.5,
+          "return": 2.1
+        },
+        "humanFraction": 0.2,
+        "particular": 0.1,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.4,
+        "three": {
+          "projected": 2.1,
+          "reliable": 2
+        }
+      }
+    },
+    "standingTip": {
+      "prepared": {
+        "tip": null,
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ]
+      },
+      "initial": {
+        "tip": null,
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ]
+      },
+      "model1": {
+        "tip": null,
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ]
+      },
+      "model2": {
+        "tip": null,
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ]
+      }
+    },
+    "ownerCustody": {
+      "modelA": 1,
+      "modelB": 2,
+      "retainedFirst": true,
+      "sourceOccurrencesDiffer": true,
+      "roadRevisionChanges": true,
+      "turns": [
+        1,
+        2
+      ],
+      "sameOwnerPredecessor": true,
+      "wrongHoldingRefused": true,
+      "terminalChartResiduals": [
+        0.0,
+        0.0
+      ]
+    },
+    "detachedMarkComparison": {
+      "A": [
+        -0.04057841618048563,
+        0.40280449278861497,
+        0.4430764641222762
+      ],
+      "B": [
+        -0.04057841618048563,
+        0.4430764641222762,
+        -0.40280449278861497
+      ],
+      "reverseA": [
+        0.04057841618048563,
+        -0.40280449278861497,
+        -0.4430764641222762
+      ],
+      "gaugeMinusBarRatio": 0.007542603597301856,
+      "reverseRatio": -0.007542603597301856,
+      "actualQualifiedSameOccurrence": false
+    }
+  },
+  "guardedOwners": {
+    "a": {
+      "turn": 1,
+      "entering": 0,
+      "repeatRefused": true,
+      "wrongFaceRefused": true,
+      "reverseRefused": true
+    },
+    "b1": {
+      "turn": 1,
+      "entering": 0,
+      "repeatRefused": true,
+      "wrongFaceRefused": true,
+      "reverseRefused": true
+    },
+    "b2": {
+      "turn": 2,
+      "entering": 1,
+      "repeatRefused": true,
+      "wrongFaceRefused": true,
+      "reverseRefused": true
+    },
+    "aUnaffected": true,
+    "bCurrentTurn": 2,
+    "foreignMaterialRefused": true,
+    "staleFileRevisionRefused": true,
+    "b1SignedTermAndFile": true,
+    "bTermsDiffer": true,
+    "bRoadsDiffer": false,
+    "samePocket": true,
+    "aTail": {
+      "from": [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "stoodOffGround": true
+    },
+    "bTail1": {
+      "from": [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "stoodOffGround": true
+    },
+    "bTail2": {
+      "from": [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "stoodOffGround": true
+    },
+    "bReceiverAimedAndAdverse": {
+      "inverse": 0.0,
+      "inside": true,
+      "outside": false,
+      "backward": -1.0
+    },
+    "sameFilePathAfterB2": true,
+    "priorReaderStillResolves": false,
+    "priorStoredExactly": true,
+    "priorStoredTurn": 1,
+    "distinctOwnerTailSource": true
+  },
+  "ordinaryOwners": [
+    {
+      "owner": "B",
+      "turn": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "exactReload": true,
+      "regardingRetained": true,
+      "dryAvailable": true,
+      "dryTurnPreserved": true,
+      "acquiredReadPresent": true
+    },
+    {
+      "owner": "A",
+      "turn": 1,
+      "viewport": {
+        "width": 1280,
+        "height": 920
+      },
+      "exactReload": true,
+      "regardingRetained": true,
+      "dryAvailable": true,
+      "dryTurnPreserved": true,
+      "acquiredReadPresent": true
+    }
+  ],
+  "staticLayout": [
+    {
+      "file": "regarding.svg",
+      "width": 360,
+      "height": 800,
+      "title": "Monitor-centered Regard",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 360,
+      "actualHeight": 800,
+      "screenFont": 6.27906976744186
+    },
+    {
+      "file": "purchasing.svg",
+      "width": 360,
+      "height": 800,
+      "title": "Eight Groundward purchases",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 360,
+      "actualHeight": 800,
+      "screenFont": 6.6976744186046515
+    },
+    {
+      "file": "inverse.svg",
+      "width": 360,
+      "height": 800,
+      "title": "Inverse Detents",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 360,
+      "actualHeight": 800,
+      "screenFont": 6.6976744186046515
+    },
+    {
+      "file": "custody.svg",
+      "width": 360,
+      "height": 800,
+      "title": "TWO Tails ALONGSIDE WITH",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 360,
+      "actualHeight": 800,
+      "screenFont": 6.6976744186046515
+    },
+    {
+      "file": "regarding.svg",
+      "width": 390,
+      "height": 844,
+      "title": "Monitor-centered Regard",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 390,
+      "actualHeight": 844,
+      "screenFont": 6.8023255813953485
+    },
+    {
+      "file": "purchasing.svg",
+      "width": 390,
+      "height": 844,
+      "title": "Eight Groundward purchases",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 390,
+      "actualHeight": 844,
+      "screenFont": 7.255813953488372
+    },
+    {
+      "file": "inverse.svg",
+      "width": 390,
+      "height": 844,
+      "title": "Inverse Detents",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 390,
+      "actualHeight": 844,
+      "screenFont": 7.255813953488372
+    },
+    {
+      "file": "custody.svg",
+      "width": 390,
+      "height": 844,
+      "title": "TWO Tails ALONGSIDE WITH",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 390,
+      "actualHeight": 844,
+      "screenFont": 7.255813953488372
+    },
+    {
+      "file": "regarding.svg",
+      "width": 844,
+      "height": 390,
+      "title": "Monitor-centered Regard",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 844,
+      "actualHeight": 390,
+      "screenFont": 14.720930232558139
+    },
+    {
+      "file": "purchasing.svg",
+      "width": 844,
+      "height": 390,
+      "title": "Eight Groundward purchases",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 844,
+      "actualHeight": 390,
+      "screenFont": 15.702325581395348
+    },
+    {
+      "file": "inverse.svg",
+      "width": 844,
+      "height": 390,
+      "title": "Inverse Detents",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 844,
+      "actualHeight": 390,
+      "screenFont": 15.702325581395348
+    },
+    {
+      "file": "custody.svg",
+      "width": 844,
+      "height": 390,
+      "title": "TWO Tails ALONGSIDE WITH",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 844,
+      "actualHeight": 390,
+      "screenFont": 15.702325581395348
+    },
+    {
+      "file": "regarding.svg",
+      "width": 1440,
+      "height": 1000,
+      "title": "Monitor-centered Regard",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 1440,
+      "actualHeight": 1000,
+      "screenFont": 25.11627906976744
+    },
+    {
+      "file": "purchasing.svg",
+      "width": 1440,
+      "height": 1000,
+      "title": "Eight Groundward purchases",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 1440,
+      "actualHeight": 1000,
+      "screenFont": 26.790697674418606
+    },
+    {
+      "file": "inverse.svg",
+      "width": 1440,
+      "height": 1000,
+      "title": "Inverse Detents",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 1440,
+      "actualHeight": 1000,
+      "screenFont": 26.790697674418606
+    },
+    {
+      "file": "custody.svg",
+      "width": 1440,
+      "height": 1000,
+      "title": "TWO Tails ALONGSIDE WITH",
+      "tooWide": [],
+      "crossing": [],
+      "actualWidth": 1440,
+      "actualHeight": 1000,
+      "screenFont": 26.790697674418606
+    }
+  ],
+  "testing": {
+    "nativeBuild": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "focusedExUnit": {
+      "referenceAndOwner": 13,
+      "oagAndTransverse": 12,
+      "failures": 0
+    },
+    "connected": [
+      "First Touch with pointer, portrait touch and keyboard",
+      "Hailing with pointer, portrait touch and keyboard",
+      "Synthetic owner B portrait and owner A desktop with dry RE-CLASP and reload"
+    ]
+  }
+}
