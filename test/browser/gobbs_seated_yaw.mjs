@@ -5,7 +5,8 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
-const retained = JSON.parse(await readFile(process.env.PSM_YAW_RETAINED_FIXTURE, "utf8"))
+const retained = process.env.PSM_YAW_RETAINED_FIXTURE &&
+  JSON.parse(await readFile(process.env.PSM_YAW_RETAINED_FIXTURE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -669,8 +670,79 @@ async function prospectiveLesson(fixture) {
   return {a: {source: aToB.source, read: bRead}, b: {source: bToA.source, read: aRead}, bothRetained: true}
 }
 
+async function workingAppliance(profile, touch) {
+  const actor = await approach(profile, touch)
+  const {page, panel, press, open, state, pose} = actor
+  const entering = await state()
+  const enteringPose = await pose()
+  await actor.enter()
+  if (touch) await actor.change("B")
+  const tuple = panel.locator("[data-conjoint-tupleship]")
+  await open(tuple)
+  await press(tuple.getByRole("button", {name: "Inspect the Situationing Stage and Near Aperture"}))
+  const plate = tuple.locator("[data-tuple-stage-plate]")
+  const mode = plate.getByRole("combobox", {name: "Regarding plate"})
+  const room = plate.getByRole("combobox", {name: "Gallery ROOMING comparison"})
+  const reading = plate.locator("[data-stage-reading]")
+  await mode.selectOption("pretending")
+  await reading.getByText(/Seated Groundward G.*Separation 2 EX-TENTS/).waitFor()
+  assert.equal(await plate.locator("svg text").count(), 18)
+  const initial = await reading.textContent()
+  assert.match(initial, /44\.460822822° from down/)
+  assert.match(initial, /Station 24.*-0\.15/)
+  assert.match(initial, /same-occurrence closure NIL.*Tone unavailable/)
+  assert.match(initial, /Gauge mark withheld/)
+  const gauge = plate.getByRole("button", {name: "Compare the PRETEND Gauge mark"})
+  if (touch) await press(gauge)
+  else await gauge.press("Enter")
+  await reading.getByText(/offered reference mark.*Actual same-occurrence OAG mark and residual unavailable/).waitFor()
+  const offered = await reading.textContent()
+  await room.selectOption("ROOMING/06")
+  await reading.getByText(/ROOMING\/06 · finite forward Tail extrapolation refused/).waitFor()
+  const sixth = await reading.textContent()
+  await room.selectOption("ROOMING/07")
+  await reading.getByText(/ROOMING\/07 · finite forward Tail extrapolation refused/).waitFor()
+  const seventh = await reading.textContent()
+  assert.match(sixth, /nearest regular Ring 02/)
+  assert.match(seventh, /nearest regular Ring 02/)
+  assert.notEqual(sixth, seventh)
+  await room.selectOption("ROOMING/06")
+  assert.equal(await reading.textContent(), sixth)
+  await room.selectOption("")
+  await plate.locator("[data-stage-status]").getByText(/ROOMING withheld/).waitFor()
+  assert.ok(await plate.getByRole("combobox", {name: "Stage Pocketing preview"}).isDisabled())
+  await actor.change(touch ? "A" : "B")
+  assert.equal(await mode.inputValue(), "plan")
+  await actor.change(touch ? "B" : "A")
+  assert.equal(await room.inputValue(), "")
+  await press(actor.action("return"))
+  await actor.settle(enteringPose)
+  assert.deepEqual(await state(), entering)
+
+  const under = page.locator("#at-rest-understage")
+  await open(under)
+  const dry = under.getByRole("button", {name: "RE-CLASP without material"})
+  if (touch) await press(dry)
+  else await dry.press("Enter")
+  const status = under.locator("[data-docent-reclasp-status]")
+  await status.getByText(/Material standing retained. No TURN/).waitFor()
+  const dryReadback = await status.textContent()
+  assert.deepEqual(await state(), entering)
+  await page.reload()
+  await actor.chooseNinth()
+  assert.deepEqual(await state(), entering)
+  await actor.context.close()
+  return {input: touch ? "touch" : "keyboard", initial, offered, sixth, seventh, dryReadback, restored: true}
+}
+
 try {
-  if (process.env.PSM_CR167_LESSON_FIXTURE) {
+  if (process.env.PSM_CR171_ONLY) {
+    const a = await workingAppliance(fixture.teacher, false)
+    const b = await workingAppliance(fixture.pupil, true)
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, a, b}))
+    console.log("CR-171 ordinary native Appliance ·", build)
+  } else if (process.env.PSM_CR167_LESSON_FIXTURE) {
     const lessons = JSON.parse(await readFile(process.env.PSM_CR167_LESSON_FIXTURE, "utf8"))
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, lessons: await prospectiveLesson(lessons)}))
     assert.deepEqual(errors, [])

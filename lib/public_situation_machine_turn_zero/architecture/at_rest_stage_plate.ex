@@ -5,12 +5,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     AtRestEmbodying,
     AtRestRestep,
     CardRelationings,
+    ClaspedSections,
     Computatorium,
     ProjectioningManifold
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @authority "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3"
 
@@ -61,6 +62,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       computers: Map.take(reading.computing, [:real_real, :real_pretend, :pretend_pretend]),
       documents: Map.take(tuple.cubical.groundward, [:source, :folder, :file, :pointer]),
       opening: near,
+      pretending: pretending(tuple, rail.pinning, native_doors, sign),
       stage: %{
         hub: sign.(rail.pinning),
         roof: sign.(rail.roof),
@@ -104,6 +106,100 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
         received: Map.take(tuple.state, [:acquired, :material]),
         physical: nil
       }
+    }
+  end
+
+  defp pretending(tuple, [gx, level, gz] = ground, doors, sign) do
+    [low, high] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]
+    [wx, _, wz] = monitor = scale(add(low, high), 0.5)
+    monitor_ground = [wx, level, wz]
+    radius = 1.5
+
+    ring =
+      for address <- 1..8 do
+        angle = (address - 1) * :math.pi() / 4
+        point = [gx + radius * :math.cos(angle), level, gz - radius * :math.sin(angle)]
+
+        %{
+          address: address,
+          point: sign.(point),
+          monitor_distance: norm(sub(point, monitor_ground))
+        }
+      end
+
+    # The supplied CR-170 detached Tail is a reference specimen, not the selected File.
+    tail = [
+      [5.039645899706738, 2.127460040406896, -1.1970654125734312],
+      [5.498361316135508, 1.63, -0.9558861958891294]
+    ]
+
+    valve = ClaspedSections.valve()
+    gauge = tuple.airiness_doll.gauge
+
+    %{
+      centers: %{
+        seat_ground: sign.(ground),
+        monitor: sign.(monitor),
+        monitor_ground: sign.(monitor_ground),
+        separation: norm(sub(monitor_ground, ground)),
+        ring_radius: radius,
+        ring: ring,
+        bar_center: sign.([3, 1.1, -1]),
+        bar_radius: 2,
+        bar_axes:
+          Enum.map([[1, 0, 0], [0, 1, 0]], fn axis -> sub(sign.(axis), sign.([0, 0, 0])) end)
+      },
+      purchases: Enum.map(doors, &purchase(&1, tail, ground, ring, tuple.chart)),
+      purchase_source: "785469d62bd4efc2952dccab9e9bf3c5c0fa055e · CR-170 detached Tail",
+      fixed_seam: tuple.airiness_doll.seam,
+      doll: Map.take(tuple.airiness_doll.up, [:from, :support_source, :mounted_transform]),
+      gauge: Map.take(gauge, [:source, :fixed, :section, :road_binding]),
+      gauge_control: tuple.airiness_doll.five.cuts,
+      station_24:
+        ClaspedSections.seat_pan(valve.references["Station 24"], tuple.chart)["nativeStation24"],
+      station_25_through_27: nil,
+      detents: %{first: nil, second: nil, paired: nil, tone: nil}
+    }
+  end
+
+  defp purchase(door, [from, toward], ground, ring, chart) do
+    native = &CardRelationings.native_point(&1, chart)
+    [first, second | _] = door.opening
+    post = scale(add(first, second), 0.5)
+    nearest = Enum.min_by(ring, &norm(sub(&1.point, post)))
+    incoming = sub(toward, from)
+    hit = ProjectioningManifold.incidence(Enum.map(door.opening, native), toward, unit(incoming))
+
+    candidate =
+      with %{inside: true, parameter: t, point: entry} when t > 0 <- hit do
+        native_post = native.(post)
+        [x, y, z] = pointer = sub(native_post, entry)
+        horizontal = norm([x, 0, z])
+        inclination = :math.atan2(horizontal, -y) * 180 / :math.pi()
+
+        %{
+          entry: CardRelationings.point(entry, chart),
+          parameter: t,
+          pointer_length: norm(pointer),
+          horizontal: horizontal,
+          down: -y,
+          from_down_degrees: inclination,
+          departure_from_45: inclination - 45,
+          incoming_from_down: degrees(incoming, [0, -1, 0]),
+          turn_to_upward_post: degrees(pointer, [0, 1, 0])
+        }
+      else
+        _ -> nil
+      end
+
+    %{
+      door: door.id,
+      post: post,
+      ground_distance: norm(sub(native.(post), ground)),
+      nearest_ring: nearest.address,
+      nearest_gap: norm(sub(nearest.point, post)),
+      finite_extrapolation: candidate,
+      mounted: nil
     }
   end
 

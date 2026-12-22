@@ -73,4 +73,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     assert a.reciprocal.filed_for != a.reciprocal.filed_four
     assert a.reciprocal.actual_binding == nil
   end
+
+  test "recovers two independent origins, eight offers and one detached finite cut", %{
+    "A" => %{pretending: a},
+    "B" => %{pretending: b}
+  } do
+    assert a.centers.seat_ground == [3, 0, -3]
+    assert a.centers.monitor == [3, 2.4, -1.0]
+    assert a.centers.monitor_ground == [3, 0, -1.0]
+    assert a.centers.separation == 2
+    assert a.centers.ring_radius == 1.5
+    assert Enum.map(a.centers.ring, & &1.address) == Enum.to_list(1..8)
+    assert Enum.at(a.purchases, 5).nearest_ring == 2
+    assert Enum.at(a.purchases, 6).nearest_ring == 2
+    assert Enum.all?(a.purchases, &(abs(&1.ground_distance - 4.6) < 1.0e-10))
+    assert Enum.all?(tl(a.purchases), &is_nil(&1.finite_extrapolation))
+    cut = hd(a.purchases).finite_extrapolation
+    assert_in_delta cut.parameter, 1.941067286, 1.0e-8
+    assert_in_delta cut.from_down_degrees, 44.460822822, 1.0e-8
+    assert_in_delta cut.turn_to_upward_post, 135.539177178, 1.0e-8
+    assert CardRelationings.point(cut.entry, "B") == hd(b.purchases).finite_extrapolation.entry
+    assert a.station_24["margin"] == -0.15
+    refute a.station_24["occupiedPassageAvailable"]
+    assert a.station_25_through_27 == nil
+    assert a.gauge.road_binding == nil
+    assert a.detents == %{first: nil, second: nil, paired: nil, tone: nil}
+  end
 end

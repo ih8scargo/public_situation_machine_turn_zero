@@ -1,6 +1,6 @@
 import {marker, stroke} from "./at-rest-architecture"
 
-const initial = () => ({plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher"})
+const initial = () => ({plate: "plan", door: "ROOMING/01", pocket: "", course: "vertical", role: "teacher", gaugeMark: false})
 const number = n => n == null ? "NIL" : Number(n.toFixed(9))
 const point = p => p?.map(number).join(", ") ?? "NIL"
 const path = p => p.map(point).join(" → ")
@@ -26,6 +26,14 @@ export class AtRestStagePlate {
       const action = event.target.closest("[data-stage-jump]")?.dataset.stageJump
       if (action) this.jump(action)
     })
+    const gaugeMark = panel.querySelector("[data-stage-gauge-mark]")
+    this.fields.gaugeMark = gaugeMark
+    tuple.appliance.listen(gaugeMark, "click", () => {
+      if (!tuple.ready()) return
+      const view = this.views[tuple.reading.chart]
+      view.gaugeMark = !view.gaugeMark
+      tuple.present()
+    })
     tuple.appliance.listen(panel.querySelector("[data-stage-reset]"), "click", () => {
       if (!tuple.ready()) return
       this.views[tuple.reading.chart] = initial()
@@ -46,7 +54,8 @@ export class AtRestStagePlate {
       near: "#at-rest-aperture",
       lock: "#at-rest-native-iii",
       apron: "#at-rest-understage",
-      lesson: "[data-en-harbor]"
+      lesson: "[data-en-harbor]",
+      gauge: "[data-tuple-airiness-doll]"
     }[action]
     const section = root.querySelector(target)
     if (!section || section.hidden) return
@@ -66,33 +75,34 @@ export class AtRestStagePlate {
     const {tuple} = this
     const {context, native} = tuple.appliance
     const door = data.stage.doors.find(item => item.id === state.door)
-    const prospect = door.prospects.find(pocket => pocket.id === state.pocket) ?? door.prospects[0]
+    const prospect = door?.prospects.find(pocket => pocket.id === state.pocket) ?? door?.prospects[0]
     const {prepared, elected_line: locked, acquired, pending_buttoning: pending} = context?.restep ?? {}
     const date = [locked?.pocket, locked?.draft_revision].filter(Boolean).join(" · ")
     if (!f.door.options.length)
-      tuple.options(f.door, data.stage.doors.map(item => [item.id, item.id]), state.door)
+      tuple.options(f.door, [["", "Withhold ROOMING comparison"], ...data.stage.doors.map(item => [item.id, item.id])], state.door)
     for (const key of ["door", "plate", "course", "role"]) f[key].value = state[key]
-    const candidates = door.prospects.map(item => [item.id, item.id])
-    if (f.pocket.dataset.rooming !== door.id) {
+    const candidates = door?.prospects.map(item => [item.id, item.id]) ?? []
+    const doorAddress = door?.id ?? "ROOMING withheld"
+    if (f.pocket.dataset.rooming !== doorAddress) {
       tuple.options(f.pocket, candidates.length ? candidates : [["", "No signed native Pocketing"]], prospect?.id ?? "")
-      f.pocket.dataset.rooming = door.id
+      f.pocket.dataset.rooming = doorAddress
     }
     f.pocket.value = prospect?.id ?? ""
     f.pocket.disabled = !prospect
     const guard = locked ? pending ? "LOCKED · confirmation pending" : "LOCKED · deliberate sweep available through native guard" :
       prepared ? "Prepared source · LOCK available through native guard" : "LOCK refused · no current prepared material source"
     const phase = JSON.stringify(acquired?.seventh_phase ?? null)
-    f.status.textContent = `Chart ${data.chart} · ${door.id} · ${prospect?.id ?? "Pocketing refused"} · ${guard} · TURN ${data.turn}.`
+    f.status.textContent = `Chart ${data.chart} · ${doorAddress} · ${prospect?.id ?? (door ? "Pocketing refused" : "none selected")} · ${guard} · TURN ${data.turn}.`
     const selected = mark ? `Authenticated same source · File ${occurrence.file?.id ?? "NIL"} · revision ${occurrence.file?.revision ?? "NIL"} · TERM ${occurrence.term} · address ${mark.address} of ${occurrence.addresses.length} · reciprocal debit ${occurrence.reciprocal_debit ?? "NIL"}.` :
       "Owner-local File and occurrence await selection."
     const plan = [
       `Fixed Groundward hub ${point(data.stage.hub)} · NINTH ${point(data.ninth)} · Floor ${point(data.stage.floor.ground)} · roof ${point(data.stage.roof)}.`,
       `Seat ${point(data.seat)}, Sacral PITTONING ${point(data.sacral)}, ordered hips ${path(data.hips)}, bodily Eye ${point(data.eye)}. Camera controls retain a separate regard.`,
       `Surveyed ROOMING bearings ${data.stage.doors.map(row => row.id + " " + number(row.bearing_degrees) + "°").join(" · ")}.`,
-      `${door.id} · neighboring bearings ${number(door.sector.previous_spacing)}° / ${number(door.sector.next_spacing)}° · comparative sector ${number(door.sector.span)}°. ${door.sector.scope}.`,
+      door ? `${door.id} · neighboring bearings ${number(door.sector.previous_spacing)}° / ${number(door.sector.next_spacing)}° · comparative sector ${number(door.sector.span)}°. ${door.sector.scope}.` : "ROOMING comparison withheld. No native election.",
       `Inherited elbows right ${point(data.elbows.right)}, left ${point(data.elbows.left)}. Right A / left B and U13 retain their own fitment inquiry. Signed transverse line ${path(data.fixed_reference)}.`,
-      `Through Gallery Door ${path(door.from_here)} · finite comparison ${compare(door.finite?.inside)}. ${prospect ? `Pocketing ${prospect.id} UPON Situationing Stage · prepared signed center ${point(prospect.center)}.` : door.reception.reason}`,
-      `The Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. ${door.source}.`
+      door && `Through Gallery Door ${path(door.from_here)} · finite comparison ${compare(door.finite?.inside)}. ${prospect ? `Pocketing ${prospect.id} UPON Situationing Stage · prepared signed center ${point(prospect.center)}.` : door.reception.reason}`,
+      `The Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. ${door?.source ?? ""}.`
     ]
     const documents = data.documents
     const computing = [
@@ -106,7 +116,7 @@ export class AtRestStagePlate {
     const near = [
       `${data.opening.source} · area ${number(data.opening.area)} EX-TENT² · Near ${path(data.opening.near)} · Far ${path(data.opening.far)}.`,
       `Eye finite Near ${compare(data.opening.eye?.finite?.inside)} · signed t ${number(data.opening.eye?.finite?.parameter)} · UV ${point(data.opening.eye?.finite?.uv)}. Human-directed Light closure stays withdrawn.`,
-      `Preview ${door.id} / ${prospect?.id ?? "NIL"}. Actual elected source ${locked?.pocket ?? prepared?.pocket ?? native?.receipt?.pocket ?? "NIL"} · signed address ${point(locked?.address ?? prepared?.address)}. ${guard}. ${date}`,
+      `Preview ${doorAddress} / ${prospect?.id ?? "NIL"}. Actual elected source ${locked?.pocket ?? prepared?.pocket ?? native?.receipt?.pocket ?? "NIL"} · signed address ${point(locked?.address ?? prepared?.address)}. ${guard}. ${date}`,
       `Acquired receipt TURN ${acquired?.turn ?? "NIL"}. Recorded SEVENTH phase ${phase}. A structured phase stands apart from the voluntary Hailing Marble and its permission.`,
       `RE-CLASPING-able Hamburger · PRETEND and Hold → explicit LOCK → deliberate downward sweep or native equivalent → guarded confirmation. Misplaced, stale and ineligible attempts refuse; ordinary source selection is reversible.`,
       `RE-SOUNDING Cup · ${data.cup.locality} · invitation ${data.cup.invitation}, offered return ${data.cup.offered_return}, material receiving ${data.cup.material_receiving}. Actual placement, Rod custody and PENDING UN-BUTTONING retain their own qualifications.`
@@ -136,12 +146,36 @@ export class AtRestStagePlate {
       state.role === "teacher" ? "Furnishing Traversaling · Teacher fashions and appoints a Lesson from own HERE." :
         "Traversaling Furnishing · Student voluntarily regards an appointed Lesson from own HERE.",
       selected,
-      `Current comparison chart ${data.chart}, Door ${door.id}, prospective Pocketing ${prospect?.id ?? "NIL"}. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.`,
+      `Current comparison chart ${data.chart}, Door ${doorAddress}, prospective Pocketing ${prospect?.id ?? "NIL"}. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.`,
       "The existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit."
     ]
 
-    const assets = {plan, computing, near, guide: guidance, courses, lily, lesson}
-    f.reading.textContent = assets[state.plate].join("\n")
+    const study = data.pretending
+    const centers = study.centers
+    const purchasing = study.purchases.find(item => item.door === door?.id)
+    const cut = purchasing?.finite_extrapolation
+    f.gaugeMark.hidden = state.plate !== "pretending"
+    f.gaugeMark.setAttribute("aria-pressed", String(state.gaugeMark))
+    const gaugeMark = state.gaugeMark ? study.gauge.section[0] : null
+    const references = [
+      `Seated Groundward G (${point(centers.seat_ground)}) · Monitor W (${point(centers.monitor)}) · W projected Groundward (${point(centers.monitor_ground)}). Separation ${number(centers.separation)} EX-TENTS.`,
+      `Eight regular PRETEND Ring points at radius ${centers.ring_radius}, distinct from eight surveyed ROOMINGS. Ring distances to projected W ${centers.ring.map(row => number(row.monitor_distance)).join(" / ")} EX-TENTS.`,
+      `Independent Bar center (${point(centers.bar_center)}) · radius ${centers.bar_radius} · plane axes ${centers.bar_axes.map(point).join(" / ")}. Native Seating and NINTH S-E-A-M stay fixed.`,
+      purchasing && `${doorAddress} · signed Post foot (${point(purchasing.post)}) · nearest regular Ring ${String(purchasing.nearest_ring).padStart(2, "0")} at ${number(purchasing.nearest_gap)} EX-TENTS. Post radius ${number(purchasing.ground_distance)}. O2→O3 mounting held.`
+    ]
+    const pretending = [
+      ...references,
+      `Same seated NINTH S-E-A-M ${path(study.fixed_seam)}. Doll housing (${point(study.doll.from)}) retains its own source ${study.doll.support_source}. Mounted Doll transfer NIL.`,
+      `OAG · ${study.gauge.source} · signed filed section ${path(study.gauge.section)}. ${study.gauge.fixed}. Prepared FIVE Screen controls ${study.gauge_control.map(row => row.result.toUpperCase() + " " + number(row.margin)).join(" / ")} EX-TENTS.`,
+      `PRETENDING FOR PRETENDING · ${gaugeMark ? "offered reference mark (" + point(gaugeMark) + ")" : "Gauge mark withheld"}. ${selected} Actual same-occurrence OAG mark and residual unavailable.`,
+      purchasing && (cut
+        ? `Detached CR-170 Tail extension · finite forward Door cut at t ${number(cut.parameter)}, (${point(cut.entry)}). Pointer to Post ${number(cut.pointer_length)} EX-TENTS · down ${number(cut.down)}, horizontal ${number(cut.horizontal)} · ${number(cut.from_down_degrees)}° from down · departure ${number(cut.departure_from_45)}° · turn to up ${number(cut.turn_to_upward_post)}°. Mounted RODDING held.`
+        : `${doorAddress} · finite forward Tail extrapolation refused in the same detached specimen.`),
+      `Station 24 native Pan refuses occupied passage at signed margin ${number(study.station_24.margin)}. Stations 25–27 and three intervening PRETENDING intervals require native registration. Authored addresses remain separate.`,
+      `SEVENTH · paired Detent witnesses unavailable. First receipt NIL · second receipt NIL · same-occurrence closure NIL · Tone unavailable. PRETENDING FOR REAL goes through the existing qualified RE-STEP guard.`
+    ]
+    const assets = {plan: [...plan, ...references], computing, near, guide: guidance, courses, lily, lesson, pretending}
+    f.reading.textContent = assets[state.plate].filter(Boolean).join("\n")
     this.draw(state, data, door, prospect, course)
   }
 
@@ -150,16 +184,16 @@ export class AtRestStagePlate {
     const native = p => this.tuple.native(p)
     const line = (points, color, options) => layer.add(stroke(points.map(native), color, options))
     const dot = (at, color) => layer.add(marker(native(at), color, .06))
-    if (state.plate === "plan") {
+    if (["plan", "pretending"].includes(state.plate)) {
       for (const row of data.stage.doors) {
         line(row.floor, 0x718f98, {closed: true})
         line([data.stage.hub, row.from_here[2]], row === door ? 0xefbd79 : 0x678886)
       }
-      line(door.jamb, 0xebc28c, {closed: true})
+      if (door) line(door.jamb, 0xebc28c, {closed: true})
       if (prospect) line(prospect.corners, 0x83d8ba, {closed: true})
       this.plan(data, door, prospect, native)
     } else this.fields.diagram.replaceChildren()
-    this.fields.diagram.style.display = state.plate === "plan" ? "" : "none"
+    this.fields.diagram.style.display = ["plan", "pretending"].includes(state.plate) ? "" : "none"
     if (state.plate === "computing") {
       for (const key of ["real_pretend", "pretend_pretend"]) {
         const entry = data.computers[key]?.point?.signed
@@ -184,7 +218,14 @@ export class AtRestStagePlate {
       }
       line(data.reciprocal.bar, 0x83d8ba)
     }
-    if (state.plate === "lesson") line(state.role === "teacher" ? door.from_here : door.toward_here, 0x95bcde)
+    if (state.plate === "pretending") {
+      line(data.pretending.fixed_seam, 0x83d8ba)
+      line(data.pretending.gauge.section, 0x95bcde, {dashed: true})
+      if (state.gaugeMark) dot(data.pretending.gauge.section[0], 0x95bcde)
+      const purchase = data.pretending.purchases.find(item => item.door === door?.id)
+      if (purchase?.finite_extrapolation) line([purchase.finite_extrapolation.entry, purchase.post], 0xefbd79, {dashed: true})
+    }
+    if (state.plate === "lesson" && door) line(state.role === "teacher" ? door.from_here : door.toward_here, 0x95bcde)
     for (const at of [data.seat, data.sacral, ...data.hips]) dot(at, 0xc3a9e4)
     appliance.invalidate()
   }
@@ -219,6 +260,18 @@ export class AtRestStagePlate {
       shape("line", {x1: hub[0], y1: hub[1], x2: at[0], y2: at[1], stroke: color})
       shape("text", {x: at[0], y: at[1] - 6, fill: color, "font-size": 12,
         "text-anchor": "middle"}).textContent = row.id.slice(-2)
+    }
+    const centers = data.pretending.centers
+    const orientedRing = centers.ring.map(row => view(row.point).join(",")).join(" ")
+    shape("polygon", {points: orientedRing, fill: "none", stroke: "#c3a9e4", "stroke-dasharray": "3 4"})
+    for (const row of centers.ring) {
+      const [x, y] = view(row.point)
+      shape("text", {x: x + 5, y: y - 5, fill: "#d5c3ec", "font-size": 10}).textContent = `R${row.address}`
+    }
+    for (const [label, at] of [["G", centers.seat_ground], ["W↓", centers.monitor_ground]]) {
+      const [x, y] = view(at)
+      shape("circle", {cx: x, cy: y, r: 5, fill: "#c3a9e4"})
+      shape("text", {x: x + 7, y: y + 10, fill: "#d5c3ec", "font-size": 12}).textContent = label
     }
     if (prospect) {
       shape("polygon", {points: prospect.corners.map(p => view(p).join(",")).join(" "),

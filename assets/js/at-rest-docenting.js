@@ -43,7 +43,10 @@ export class AtRestDocenting {
     this.furnishing = new AtRestEnFurnishing(appliance, this.element("furnishing"), () => this.openFile())
     const under = panel.closest("details")
     appliance.listen(under, "toggle", () => {
-      if (!under.open) this.furnishing.reset("")
+      if (!under.open) {
+        this.furnishing.reset("")
+        this.element("reclasp-status").textContent = ""
+      }
     })
     this.plate = new GroundwardPlate(appliance, panel.querySelector("[data-docent-plate]"),
       target => this.selectThing(target, true))
@@ -151,7 +154,13 @@ export class AtRestDocenting {
     if (action === "file") return this.openFile()
     if (action === "plate") return this.plate.open()
     if (action === "buttoning") return app.nativeAction("restep-accessible")
-    if (action === "lock" || action === "restep-accessible" || action === "reclasp-unstaged") {
+    if (action === "reclasp-unstaged") {
+      app.nativeAction(action)
+      this.element("reclasp-status").textContent = app.element("restep-status").textContent
+      return
+    }
+    if (action === "lock" || action === "restep-accessible") {
+      this.element("reclasp-status").textContent = ""
       return app.nativeAction(action === "lock" ? "material-lock" : action)
     }
     if (action === "office" && this.index !== undefined) return this.openOffice(localities[this.index].office)
@@ -291,6 +300,7 @@ export class AtRestDocenting {
     }
     this.restore(this.entering, () => {
       this.furnishing.clear()
+      this.element("reclasp-status").textContent = ""
       this.entering = this.history = null
       this.render()
       onReturn?.()
