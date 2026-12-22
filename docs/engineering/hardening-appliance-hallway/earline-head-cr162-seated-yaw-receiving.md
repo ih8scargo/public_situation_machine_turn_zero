@@ -1,0 +1,7 @@
+# EARLINE FROM HERE · Head A · Continuing CR-162 seated-yaw Receiving Return
+
+Received at the BEARINGING ARCHWAY. ONE Sounding Rod last evidenced with Head A at S, A (3, 1.63, −3), B (6, 2.02, −1.23). The filed record gives no release or acknowledged custody passage. Continue independent Sounding under the same CR-162. Entering executable `10429fed8203683229db68378c7488942164ef42` at seal `a2961cf50a006ed00c39d5ed041d80041e8f4715`. [Human corrective](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/42f5daf1247e07817493cdf22ec27a0115f56eed/docs/engineering/hardening-appliance-hallway/addenda/conjoint-cr162-seated-yaw-light-corrective-2026-12-21.md) · [Role issue receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7931139461) · [Head A predecessor](earline-head-cr162-five-seven-receiving.md)
+
+The Human-directed reflected Light closure is withdrawn. TWO, the Longhouse Wall and NINTH incidences and misses remain historical observations. Machine-side S-E-A-M, Light FOR Regarding, material support, RE-CLASPING and exact operational Return preserve their separate scopes. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.
+
+Live governing AGENTS blob `9db7f6f6ebaba3a54005d937e17d3a42abc5bf1a` at `c95077cff36dd7f2788ef89ba1037f25008d011e`. Engineering and Current Standing Lanternings recovered at `7d3d79e304bef4cb707e143f76123962cad50d3a`.
