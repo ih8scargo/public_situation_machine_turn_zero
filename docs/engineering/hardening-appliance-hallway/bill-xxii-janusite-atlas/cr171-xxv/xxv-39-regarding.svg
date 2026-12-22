@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="612" viewBox="0 0 360 612" role="img" aria-labelledby="title">
+<title id="title">Same NINTH reference</title>
+<rect width="360" height="612" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-171  /  XXV-39  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Same NINTH reference</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Fixed Eye · /06 → /07 → /06</text>
+<rect x="12" y="101" width="336" height="106" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">/06 · first Regard</text>
+<polyline points="203.98,142.02 184.09,188.42" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="203.98" cy="142.02" r="3.2" fill="#173849"/>
+<circle cx="184.09" cy="188.42" r="3.2" fill="#a33e21"/>
+<rect x="12" y="219" width="336" height="106" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="240.00" font-size="14" font-weight="700" fill="#14605e">/07 · second Regard</text>
+<polyline points="203.98,260.02 161.39,287.12" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="203.98" cy="260.02" r="3.2" fill="#173849"/>
+<circle cx="161.39" cy="287.12" r="3.2" fill="#a33e21"/>
+<rect x="12" y="337" width="336" height="106" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="358.00" font-size="14" font-weight="700" fill="#14605e">/06 · exact Return</text>
+<polyline points="203.98,378.02 184.09,424.42" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="203.98" cy="378.02" r="3.2" fill="#173849"/>
+<circle cx="184.09" cy="424.42" r="3.2" fill="#a33e21"/>
+<text x="17.00" y="475.00" font-size="16" font-weight="700" fill="#14605e">Matched world point, changed view</text>
+<text x="17.00" y="497.00" font-size="14" font-weight="400" fill="#173849">B-local change, across -0.899484.</text>
+<text x="17.00" y="517.00" font-size="14" font-weight="400" fill="#173849">Depth +0.764539. UP stays fixed.</text>
+<text x="17.00" y="537.00" font-size="14" font-weight="400" fill="#173849">W lies behind both named headings.</text>
+<text x="17.00" y="557.00" font-size="14" font-weight="400" fill="#173849">Exact /06 Return restores the first view.</text>
+<text x="17.00" y="577.00" font-size="14" font-weight="400" fill="#173849">O2/O3 identity remains to be furnished.</text>
+</g>
+</svg>

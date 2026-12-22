@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="600" viewBox="0 0 360 600" role="img" aria-labelledby="title">
+<title id="title">Purchasing Angle</title>
+<rect width="360" height="600" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-171  /  XXV-38  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Purchasing Angle</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">The /01 comparison returned FROM B</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">Side projection · Tail, Pointer and Post</text>
+<polyline points="140.38,180.22 161.78,203.43" fill="none" stroke="#173849" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="161.78,203.43 219.62,266.16" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="219.62,266.16 211.34,279.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="211.34,279.50 211.34,139.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="219.62,266.16 219.62,210.16" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="229.62" y="261.16" font-size="12" font-weight="700" fill="#173849">C</text>
+<text x="193.34" y="280.50" font-size="12" font-weight="700" fill="#173849">F</text>
+<text x="130.38" y="173.22" font-size="12" font-weight="700" fill="#173849">Tail</text>
+<text x="17.00" y="326.00" font-size="16" font-weight="700" fill="#14605e">DOWN from C, then UP at F</text>
+<text x="17.00" y="348.00" font-size="14" font-weight="400" fill="#173849">Pointer 44.460823° from DOWN.</text>
+<text x="17.00" y="368.00" font-size="14" font-weight="400" fill="#173849">Departure -0.539177°; reverse from UP.</text>
+<text x="17.00" y="388.00" font-size="14" font-weight="400" fill="#173849">Turn into UP 135.539177°.</text>
+<text x="17.00" y="408.00" font-size="14" font-weight="400" fill="#173849">Tail to Pointer 66.856987°.</text>
+<text x="17.00" y="428.00" font-size="14" font-weight="400" fill="#173849">Straight Tail to Ground misses F by 0.448138.</text>
+<text x="17.00" y="483.00" font-size="16" font-weight="700" fill="#14605e">Separate controls</text>
+<text x="17.00" y="505.00" font-size="14" font-weight="400" fill="#173849">Equal run and drop give 45° and 135°.</text>
+<text x="17.00" y="525.00" font-size="14" font-weight="400" fill="#173849">Swapped run and drop give 45.539177°.</text>
+<text x="17.00" y="545.00" font-size="14" font-weight="400" fill="#173849">C lies on the extended Tail, past its end.</text>
+<text x="17.00" y="565.00" font-size="14" font-weight="400" fill="#173849">The actual angled File File stays open.</text>
+</g>
+</svg>

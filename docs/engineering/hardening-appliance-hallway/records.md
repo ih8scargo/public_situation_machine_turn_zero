@@ -1672,3 +1672,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-171 · PRETENDING FROM HERE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr171-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr171-pretending/entry.json). VIEW B first for Purchasing, Stations 24–27, NINTH Regarding, OAG and SEVENTH Detents.
+
+[Independent CR-171 PRETENDING Return](bill-xxii-janusite-atlas/cr171-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr171-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr171-pretending/return.json). XXV-38–40 carry the B-first Purchasing Angle, exact /06 Return, bounded SEVENTH stations and the open same-occurrence OAG and Detent witnesses.
