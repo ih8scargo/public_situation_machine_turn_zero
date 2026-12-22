@@ -851,3 +851,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-167 · EARLINE FROM HERE, FROM HERE, Tail B · [Stage, Near Aperture and Lily Pads Receiving](earline-tail-cr167-stage-lily/receiving.md) · B first at NINTH, exact sealed Marble and both owner-local offices.
 
 - CR-167 · EARLINE FROM HERE, FROM HERE, Tail B · [Stage, Near Aperture and Lily Pads Engineering Return](earline-tail-cr167-stage-lily/README.md) · [Linked signed plate](earline-tail-cr167-stage-lily/plate.md) · [Evidence](earline-tail-cr167-stage-lily/evidence.json) · sealed Marble a23f16bc, both prospective Lesson directions, independent 17 and 31 chart Return and measured Pad/Bar comparisons.
+- CR-167 · EARLINE FROM HERE, Head A · [Stage, Near Aperture and Lily Pads Receiving](earline-head-cr167-receiving.md) · [Independent Engineering Return](earline-head-cr167.md) · [Signed evidence](earline-head-cr167.json) · [Combined plate](earline-head-cr167-plates.svg).
