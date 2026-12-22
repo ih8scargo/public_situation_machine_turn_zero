@@ -481,6 +481,20 @@
 #at-rest-rehearsal-status { color: var(--muted); font-size: 0.78rem; }
 
 .at-rest-native-doors { display: flex; gap: 0.3rem; flex-wrap: wrap; inline-size: 100%; }
+.at-rest-door-regard { inline-size: 100%; min-inline-size: 0; }
+.at-rest-door-regard dl {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(0, 2fr);
+  gap: .2rem .65rem;
+  margin-block: .6rem;
+  font-size: .85rem;
+}
+.at-rest-door-regard dd { margin: 0; overflow-wrap: anywhere; }
+.at-rest-door-regard :is([data-door-status], ol) { margin-block: .5rem; }
+.at-rest-door-regard dt { color: var(--muted); }
+.at-rest-door-regard [data-door-field="center"] { color: #f3ca83; }
+.at-rest-door-regard [data-door-field="proposal"] { color: #76c9c6; }
+.at-rest-door-regard [data-door-field="cob"] { color: #a9c5e7; }
 #at-rest-native-status { color: var(--muted); font-size: 0.78rem; }
 
 .at-rest-theatre-controls { display: flex; gap: 0.3rem; flex-wrap: wrap; padding-block: 0.25rem; }
@@ -617,9 +631,15 @@
   margin-block-start: .55rem;
 }
 
+.at-rest-conjoint :is(details, fieldset, pre) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
 .at-rest-conjoint pre {
   max-block-size: 19rem;
   overflow: auto;
+  overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
 }
 

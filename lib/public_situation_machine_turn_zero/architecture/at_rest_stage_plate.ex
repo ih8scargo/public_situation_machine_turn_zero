@@ -170,13 +170,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     road = FurnishingSurface.road_interval(proposal)
     fraction = abs(curve.station) / TransverseRegarding.limit()
     variance = AnchoredProjectioning.variance(arc["developed"], arc["chord"], fraction)
-    standing = CivicInstrument.source()["registration"]["cob"]
-
-    [point, tip] =
-      Enum.map(
-        [false, true],
-        &CardRelationings.point(ResponsiveApproach.cob_base(pose, &1), chart)
-      )
 
     %{
       bar: %{
@@ -198,16 +191,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
           FurnishingSurface.digest(:erlang.term_to_binary(curve.approaching, [:deterministic])),
         measure: mark_measure(arc["chord"], arc["developed"], max(0, variance["particular"]))
       },
-      cob: %{
-        source: "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
-        frame: chart,
-        modeled_anchor: CardRelationings.point(standing["point"], chart),
-        point: point,
-        tip: tip,
-        direction: sub(tip, point),
-        pointer_elected: is_map(pose.pointer)
-      },
+      cob: cob_mark(pose, chart),
       acquired: acquired_mark(cards, pose, chart)
+    }
+  end
+
+  def standing_cob(cards, chart) do
+    cards
+    |> get_in(["native", "A"])
+    |> ResponsiveApproach.restore()
+    |> cob_mark(chart)
+  end
+
+  defp cob_mark(pose, chart) do
+    standing = CivicInstrument.source()["registration"]["cob"]
+    point = CardRelationings.point(ResponsiveApproach.cob_base(pose, false), chart)
+    tip = CardRelationings.point(ResponsiveApproach.cob_base(pose, true), chart)
+
+    %{
+      source: "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      frame: chart,
+      modeled_anchor: CardRelationings.point(standing["point"], chart),
+      point: point,
+      tip: tip,
+      direction: sub(tip, point),
+      pointer_elected: is_map(pose.pointer)
     }
   end
 

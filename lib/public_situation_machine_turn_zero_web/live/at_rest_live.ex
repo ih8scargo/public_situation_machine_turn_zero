@@ -34,6 +34,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestSeatBack,
     AtRestScene,
     AtRestSensory,
+    AtRestStagePlate,
     AtRestStringing,
     AtRestTableGauge,
     NativeNeedleLoading,
@@ -3276,6 +3277,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
         thing ->
           reading = Map.take(thing, [:id, :source, :standing, :origin, :registration])
+
+          reading =
+            if String.starts_with?(thing.id, "ROOMING/"),
+              do: Map.put(reading, :standing_cob, AtRestStagePlate.standing_cob(cards, "A")),
+              else: reading
 
           case InauguralComingAboard.pockets(thing.id) do
             [receiver | _] -> Map.put(reading, :door_receiver, receiver["key"])

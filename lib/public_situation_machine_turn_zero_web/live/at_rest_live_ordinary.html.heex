@@ -198,6 +198,45 @@
               <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
             <% end %>
           </div>
+          <details :if={@succession} id="at-rest-door-regard" class="at-rest-door-regard" hidden>
+            <summary>Direct Door TOUCH</summary>
+            <div class="at-rest-native-doors" aria-label="Direct Door TOUCH">
+              <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
+                <button type="button" data-direct-door={door.id}>Center Door {ordinal}</button>
+              <% end %>
+            </div>
+            <div data-door-particular hidden>
+              <dl data-door-reading>
+                <dt>Door · frame A</dt><dd data-door-field="door"></dd>
+                <dt>Survey source</dt><dd data-door-field="source"></dd>
+                <dt>Door center · original Mark</dt><dd data-door-field="center"></dd>
+                <dt>Positive Door-edge direction</dt><dd data-door-field="axis"></dd>
+                <dt>Proposed Mark</dt><dd data-door-field="proposal"></dd>
+                <dt>Standing COB Mark</dt><dd data-door-field="cob"></dd>
+                <dt>Custody</dt><dd data-door-field="custody"></dd>
+                <dt>Readiness</dt><dd data-door-field="readiness"></dd>
+              </dl>
+              <div class="at-rest-native-doors">
+                <button type="button" data-door-correction="hold">Hold center for PRETEND</button>
+                <button type="button" data-door-correction="preview">Displace preview</button>
+                <button type="button" data-door-correction="push">PUSH +.05</button>
+                <button type="button" data-door-correction="pull">PULL −.05</button>
+                <button type="button" data-door-correction="inverse">Inverse last change</button>
+                <button type="button" data-door-correction="reset">Reset proposal</button>
+                <button type="button" data-door-correction="withhold">Withhold</button>
+                <button type="button" data-door-correction="withdraw">Withdraw election</button>
+                <button type="button" data-door-correction="back">BACK to entering view and selection</button>
+              </div>
+              <ol data-door-corrections aria-label="Ordered proposal changes"></ol>
+              <details>
+                <summary>RE-STEP requirements</summary>
+                <p>
+                  Same-occurrence seated grip, supported leaf and finite Sail Cloth receiver are UNKNOWN. Composite SCOOP is unavailable. Material and Motor TURN are held.
+                </p>
+              </details>
+            </div>
+            <p data-door-status role="status"></p>
+          </details>
           <button type="button" data-native-iii="regard-rooming" hidden>Regard ROOMING FROM WITHIN</button>
           <button type="button" data-native-iii="back-gallery" hidden>Back to Gallery</button>
           <button type="button" data-native-iii="door" hidden>Open ROOMING</button>

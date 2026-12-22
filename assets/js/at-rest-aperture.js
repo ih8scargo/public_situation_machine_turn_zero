@@ -3,6 +3,7 @@ import {readPanel, describe as describeWall} from "./at-rest-wall"
 import {GroundwardLocalFile} from "./groundward-local-file.mjs"
 import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {AtRestDocenting} from "./at-rest-docenting"
+import {AtRestDoorRegard} from "./at-rest-door-regard"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
 import {EncompassingCards} from "./appliance-encompassing-cards"
@@ -255,6 +256,8 @@ class Aperture {
     this.openRetained = new Set()
     this.rehearsal = {phase: "rest", step: 0}
     this.native = {phase: "rest"}
+    const doorRegard = this.element("door-regard")
+    if (doorRegard) this.doorRegard = new AtRestDoorRegard(this, doorRegard)
     this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, prospect: false}
     this.furnishingHistory = []
     this.furnishingSequence = 0
@@ -4154,6 +4157,7 @@ class Aperture {
           this.native.phase === "seated") this.renderFirstTouch(purchase)
       if (action==="restep-sweep" && (current===entering || current===this.context)) {
         showDetent(this.element("detent"),claspReceipt(entering,params,reply,this.context))
+        this.doorRegard?.render()
       }
       if (reply.refusal) {
         const target = action.startsWith("material-") || action === "restep-sweep" ?
@@ -4230,6 +4234,7 @@ class Aperture {
 
   renderNative() {
     this.renderInauguralPreparation()
+    this.doorRegard?.render()
     const native = this.native
     const panel = this.element("native-iii")
     const rooming = native.phase === "rooming"
@@ -4736,6 +4741,7 @@ class Aperture {
   }
 
   destroy() {
+    this.doorRegard?.clearMarkers()
     this.cancelOnOnDrag()
     this.conjointRegard?.release(false, false)
     if (this.roomingRegard) discard(this.roomingRegard.drawing)
