@@ -83,3 +83,35 @@ ribbon.paragraph(22,578,"At every section file tangent, width and oriented norma
 ribbon.paragraph(22,632,"Incoming twist withdrawn. Later twist, angle and hand remain unappointed.")
 ribbon.text(22,698,"Native bound_intervals is NIL.",13,MUTED)
 ribbon.save("ribbon-contact.svg")
+
+contacts = Sheet(
+    "Two ordered contacts",
+    "Schematic, unqualified S-E-A-M exit and transverse Bar entry candidates on one elected Line.",
+    743,
+)
+contacts.text(22, 89, "Straight incoming Ribbon · schematic", 14, MUTED)
+contacts.rectangle(18, 110, 354, 187, "#fff", "#bacbd2", 7)
+contacts.text(32, 138, "ONE finite receiving Line", 17, INK, 650)
+contacts.text(32, 163, "Retain Holding, face, revision and frame", 13, MUTED)
+arrow(contacts, (44, 214), (349, 214), TEAL)
+contacts.text(32, 240, "FROM", 12, TEAL, 650)
+contacts.text(306, 240, "TOWARD", 12, TEAL, 650)
+for x, number, label in [(129, "1", "S-E-A-M exit"), (258, "2", "Bar entry")]:
+    contacts.line(x, 181, x, 228, YELLOW, dashed=True)
+    contacts.rectangle(x - 9, 197, 18, 18, "#f3dcbb", YELLOW, 9)
+    contacts.text(x - 4, 210, number, 13, INK, 700)
+    contacts.text(x - 36, 266, label, 13, INK, 650)
+contacts.text(32, 286, "Both marks are candidate sections", 13, YELLOW)
+
+for y, title, note in [
+    (330, "Track one material occurrence", "Carry the File revision, TERM and the same tracked Ribbon marks through both sections."),
+    (415, "Witness each finite contact", "Record actual touch, point, signed normal, tangent and width. Keep the side and clearance."),
+    (500, "Establish order on the Line", "Both addresses lie inside its finite limits. Latest at 1 precedes earliest at 2."),
+    (585, "Read the same pair back", "Recover both marks and points through the inverse. Restore the original election and Regard."),
+]:
+    contacts.text(22, y, title, 17, TEAL, 650)
+    contacts.paragraph(22, y + 25, note, columns=43)
+
+contacts.text(22, 680, "J06 through-edge counts 0, 1, 2, 2", 14, RED, 650)
+contacts.text(22, 706, "Bound intervals remain NIL.", 14, MUTED)
+contacts.save("two-ordered-contacts.svg")

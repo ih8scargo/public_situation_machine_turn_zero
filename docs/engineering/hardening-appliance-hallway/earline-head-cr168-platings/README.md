@@ -24,4 +24,6 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 
 [Continuing Head A Calibrationing and straight incoming Ribbon Platings](calibrationing.md) add two source-pinned annotations and the independent A/B ordinary readback.
 
+[Two-contact Plating](two-ordered-contacts.md) shows what would establish the pair on one elected Line and the same material occurrence.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**
