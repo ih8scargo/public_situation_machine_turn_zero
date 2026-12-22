@@ -69,19 +69,20 @@ export class AtRestCurvedLeaves {
     const count = occurrence?.addresses.length ?? 0
     const placed = occurrence?.addresses.filter(row => row.position).length ?? 0
     this.reservation.textContent = mark
-      ? `Selected ${mark.address} of ${count} · ${JSON.stringify(mark.glyph)} · ${mark.identity}. File ${occurrence.file?.id ?? "unregistered"}, TERM ${occurrence.term}. The other ${count - 1} addresses remain in the ordered reservation before, during and after this Regarding. ${placed} computational placement${placed === 1 ? "" : "s"} in this phase. Supply, gathering, tether load, buoyancy and physical occupancy are unregistered throughout the passage. The ordered list accounts for all ${count} separately from what the opening shows.`
+      ? `Selected ${mark.address} of ${count} · ${JSON.stringify(mark.glyph)} · ${mark.identity}. File ${occurrence.file?.id ?? "unregistered"}, TERM ${occurrence.term}. The other ${count - 1} addresses remain in the ordered reservation before, during and after this Regarding. ${placed} computational placement${placed === 1 ? "" : "s"} in this phase. Measured Stringing supply and gathering, CO-BOBBINING Chaining and tether, and BOBBINGING buoyancy remain unregistered throughout the passage. Reciprocal debit ${occurrence.reciprocal_debit ?? "NIL pending filed receipt"}. The ordered list accounts for all ${count} separately from what the opening shows.`
       : "No authored occurrence selected. The two leaves and finite references remain available for PRETEND inspection."
 
     const {seat, center, sacral, table, diameter_center, voicing, cage, slit, slate, screen, road} = data.references
     const {ribbon_thickness: thickness, open_axial: opening, full_edge_excess: shortage} = data.comparison.stock
-    const legacy = data.comparison.center_upright.cage
+    const {center_upright, departure_offset, mouth_to_slate, cap_fixture} = data.comparison
+    const legacy = center_upright.cage
     const detail = cut => cut
       ? `center ${cut.inside ? "inside" : "outside"} at UV ${coordinate(cut.uv)} · signed incidence ${cut.signed.toFixed(6)}`
       : "no finite-segment center incidence"
     this.reading.textContent = [
       `View ${data.chart} · ${places[selected]} · ${reference.source}. ${selected === "slit" ? "PRETEND opening" : "Registered finite reference"}. Ordered corners ${reference.corners.map(coordinate).join(" through ")}.`,
       `Fixed Seat ${coordinate(seat.point)} · ${seat.source}. Sacral ${coordinate(sacral.point)} · ${sacral.source}. CENTER ${coordinate(center.point)} · ${center.source}. Table ${coordinate(table.point)} · ${table.source}. Diameter datum ${coordinate(diameter_center.point)} · ${diameter_center.source}.`,
-      `Mouth → Neck → rear Cup ${voicing.points.map(coordinate).join(" through ")} · ${voicing.source}. The curved departure and Slit mounts are unregistered. Slate IS the Keyboard. Its finite face is upright in A, in a separate plane from the PRETEND Slit.`,
+      `Mouth → Neck → rear Cup ${voicing.points.map(coordinate).join(" through ")} · ${voicing.source}. The PRETEND issuing departure sits ${departure_offset.toFixed(6)} EX-TENT from Mouth. The curved departure and Slit mounts are unregistered. Slate IS the Keyboard. Its finite face is upright in A, in a separate plane from the PRETEND Slit.`,
       `Cage ${coordinate(cage.center)} · ${cage.source}. Screen ${coordinate(screen.center)} · ${screen.source}. Road ${road.phase}, TURN ${road.turn}. OAG arrival is ${road.oag_arrival ? "filed" : "unregistered"}.`,
       ...leaves.map(({key, leaf, station}) => {
         const {center, tangent, lateral, upright, width, section} = station
@@ -90,6 +91,7 @@ export class AtRestCurvedLeaves {
         const outline = backwards ? [section[1], section[0], section[3], section[2]] : section
         return `${labels[key]} · station ${index} of ${data.parameters.sample_intervals} · width ${width.toFixed(4)} · center ${coordinate(center)} · direction ${coordinate(backwards ? reverse(tangent) : tangent)} · transverse ${coordinate(backwards ? reverse(lateral) : lateral)} · UP ${coordinate(upright)} · ordered section ${outline.map(coordinate).join(" through ")}. Sampled extent ${leaf.developed_sampled.toFixed(6)}, chord ${leaf.chord.toFixed(6)}. ${detail(finite.center[0])}. Edge clearance ${margin == null ? "unregistered for all four sampled tracks" : margin.toFixed(6) + " EX-TENT"}.`
       }),
+      `Registered Mouth → Slate comparison ${detail(mouth_to_slate.incidence)} · ${mouth_to_slate.source}. Historical placed cap margin ${cap_fixture.projected_margin.toFixed(9)} EX-TENT · ${cap_fixture.source}. Those trials retain their own sources.`,
       `Historical CENTER/+UP Cage control ${detail(legacy)}. Ribbon ${thickness.toFixed(3)}, opening ${opening.toFixed(3)}, shortage ${shortage.toFixed(3)} in its own comparison. Occupied cap, Loading extent and support remain unregistered.`,
       hand === "reflected"
         ? "Reflection changes the lateral bow at the fixed Seat and reference faces. This alternative carries no physical twist."

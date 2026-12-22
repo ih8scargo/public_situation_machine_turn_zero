@@ -20,7 +20,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
     point = &CardRelationings.point(&1, chart)
     vector = &sub(point.(&1), point.([0, 0, 0]))
     medium = TraversalingPurchase.medium()
-    [mouth, neck, cup] = hd(CardThreshold.source()["paths"]["c-voice"])
+    paths = CardThreshold.source()["paths"]
+    [mouth, neck, cup] = hd(paths["c-voice"])
+    [mouth_ray_start, mouth_ray_end] = paths["c-mouth-to-slate"] |> hd() |> Enum.map(point)
     cage = tuple.cage_ray.cage
     [x, y, z] = CardRelationings.native_point(cage.machine_center, chart)
     location = fn dx, up, dz -> [x + dx, y + up, z + dz] end
@@ -98,6 +100,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
         },
         center: %{point: cage.machine_center, source: "AtRestCenterRegarding · machine CENTER"},
         table: %{
+          point: tuple.gallery_handle.handle.placement.toward_table,
+          source: tuple.gallery_handle.handle.placement.source
+        },
+        diameter_center: %{
           point: tuple.five_seven.diameter.center,
           source: tuple.five_seven.diameter.source
         },
@@ -109,6 +115,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
       },
       comparison: %{
         center_upright: cage.center_upright_trial,
+        mouth_to_slate: %{
+          source: "CardThreshold.source/0 · c-mouth-to-slate",
+          endpoints: [mouth_ray_start, mouth_ray_end],
+          incidence:
+            ProjectioningManifold.incidence(
+              cage.slate.corners,
+              mouth_ray_start,
+              sub(mouth_ray_end, mouth_ray_start)
+            )
+        },
+        departure_offset: norm(sub(hd(issuing), mouth)),
+        cap_fixture: %{
+          source: "Bill Green XXVI · CR-163 · Native cap → Cage exit",
+          commit: "ca6629d62bc709faeedb01acb1f7f563a7076e61",
+          projected_margin: -0.840109401
+        },
         stock: cage.clearance,
         occupied_cap: nil,
         loading_extent: nil,
