@@ -1,0 +1,288 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr168-view-b/entry.json",
+    "commit": "0ab2d01de157ca427b5b8d37f20109d8521c9ce8"
+  },
+  "candidate": "2900210f8c58ece52e082e421b2baa4e238b4883",
+  "executable": {
+    "commit": "73d32204b75931e791d523e8f0148a649cdcf342",
+    "profile": "Read-only Bill review and numerical replay of the exact public Gobbs source checkpoint."
+  },
+  "register": {
+    "commit": "2900210f8c58ece52e082e421b2baa4e238b4883",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr168-view-b/entry.json",
+    "docs/architecture/inspectioning/one-working-machine/round-one/A09-bearing-ancestry.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/A10-reciprocal-projection.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/A11-square-over-circle.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/B03-groundward-axle.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/B04-mounted-center.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/G03-ribbon-contacts.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/G04-reclasping-detent.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/H02-conjoint-bearing.svg",
+    "docs/architecture/inspectioning/one-working-machine/round-one/README.md",
+    "docs/architecture/inspectioning/one-working-machine/round-one/crosswalk.csv",
+    "docs/architecture/inspectioning/one-working-machine/round-one/joints.md",
+    "docs/architecture/inspectioning/one-working-machine/round-one/view-b-evidence.json",
+    "docs/architecture/inspectioning/one-working-machine/round-one/view-b.md",
+    "docs/architecture/inspectioning/one-working-machine/round-one/view-b.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Retain the current protected Registry and report the unresolved declared dependency."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Operative CENTER to finite HERE remains held."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Keep actual RE-STEP, Projectioning Law and consequential qualification held."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve the addressed signed predecessor’s standing and the open qualifications in this Return."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING.",
+    "Carry CR-131 SIX and the inherited CR-130 holds, including supported passage, WIDTH and PINNING, paired .01 mounting, A04 arrival, load, IA-03, full precommit and postflight, and Human acceptance.",
+    "Preserve independent receiver custody, one COB, one motor Directioning, and the exact elected occurrence.",
+    "Preserve IA-01, the bounded IA-02 exception, IA-03 independent qualification and all CR-132 SEVEN holds.",
+    "U13 is appointed. Preserve its unresolved operative mounting, native Projectioning Law conformity, reliable UP BY, bounded IA-03 GREEN, both originating FROMs, and elected finite N18 MISS.",
+    "Preserve measured same-occurrence U13 CENTER, oriented ZEROETH Bearing and finite HERE incidence, the independent transverse axis and supported tines, mounted maximum UP, 135° LOCKING, and the protected CI-085 to CI-088 dependency succession as open.",
+    "NO MOTOR TURN WITHOUT RE-STEPPING. No consequential advancement, integration, deployment, release or Human acceptance.",
+    "Carry the complete CR-150 TEN holds. Keep the proposed face-local SIXTEEN separate from the established SIXTEEN intervals and SEVENTEEN positions. Preserve source-owned FOR/FOUR Inscriptionings and the signed inverse.",
+    "Under CR-158 actual Crystal Ball envelope, mounted Elevator and Copper PIN, reciprocal release and consequential TURN remain held. Carry CR-151 through CR-155 adverse evidence."
+  ],
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Replayed original Collar and CR-125 geometry, the fixed axle and signed Groundward extrapolation, the A/B source-circle projection and inverse, exact square displacements, prepared C1 and finite Bar refusal and the historical Round FOUR Detent. Eight regenerated SVGs and evidence were byte-tested. All 39 forward SVGs rendered in both phone orientations. Independent XXV and Head A source returns are indexed.",
+      "evidence": {
+        "commit": "2900210f8c58ece52e082e421b2baa4e238b4883",
+        "path": "docs/architecture/inspectioning/one-working-machine/round-one/view-b.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Source-addressed documentary and SVG work. Inherited ordinary native use retains its prior exact scope. No new executable action, fitted optical or material engagement, authorised CLICK or House advancement was tested."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Published readback follows the sealed Return."
+    },
+    "independent": {
+      "result": "inapplicable",
+      "account": "Independent Sounding remains with Earline and requires its own exact witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Committed CR-168 preflight passed with 137 dependencies.",
+      "evidence": {
+        "commit": "0ab2d01de157ca427b5b8d37f20109d8521c9ce8",
+        "path": "docs/architecture/constitutional-invariants/rounds/bill-xxvi-cr168-view-b/entry.json"
+      }
+    }
+  }
+}
