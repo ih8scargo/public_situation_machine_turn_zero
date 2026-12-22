@@ -9,6 +9,10 @@
 | [XXV-03 · Seated Arrangementing](xxv-03-seated.svg) | Same U13 tines in both charts, independent filed A and B viewing operands, native hips, sacral P and the prepared .05 lift. Eye, Light and sacral directions use independent origins and unit display lengths. | Add as the signed comparative section. Retain both origin A references, the registered seated datum and independent filed A view, alongside the separately filed B view. |
 | [XXV-04 · Explicit RE-STEP](xxv-04-re-step.svg) | Neutral finite misses in both charts, the separate synthetic /02 LOCK followed by deliberate confirmation, reciprocal Lily Pads and detached route comparisons. | Add as the guarded sequence with refusal and retained Return. Keep the developed Ring measurements and the two older detached approach lines separate. |
 
+## Calibrationing continuation
+
+[XXV-05–07 · Collar, straight incoming Ribbon and UP receivers](calibrationing/README.md). These comparative sections carry the corrective PRINT into the common Round ONE register.
+
 ## Shared datum and source custody
 
 All four plates use EX-TENTS and isotropic scale within each orthographic view. Scale varies by panel for phone readability. The geometry charts use B = Q(A) + (3, 5.02, .4), with Q(x,y,z) = (x,z,−y), determinant +1. The inverse uses the transpose against the translated point. Orthographic labels identify the display axes. The axonometric is a schematic linear projection. The preceding CR-167 source names a +25° bearing about −Y relative to its fixed drawing basis. The projections do not elect a new bearing. The maximum chart round-trip on the drawn stock is in the numerical companion, with ordered corner and U13 checks and immutable links to the generating inputs. Independently filed viewing operands retain their own owner-local source and are compared in local coordinates. [Numerical companion](evidence.json) · [Generator](generate.py)

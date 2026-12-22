@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="845" viewBox="0 0 360 845" role="img" aria-labelledby="title">
+<title id="title">Collar and THREE Bumps</title>
+<rect width="360" height="845" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-05  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Collar and THREE Bumps</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">SIX EX-TENTS · reciprocal station offices</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A · signed Collar comparison</text>
+<polyline points="122.43,256.80 237.57,279.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="122.43,256.80 122.43,139.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="122.43,139.50 122.43,256.80" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="136.77,267.21 136.77,149.91" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="110.43" y="261.80" font-size="12" font-weight="700" fill="#173849">P</text>
+<text x="142.77" y="274.21" font-size="12" font-weight="700" fill="#173849">T</text>
+<text x="221.57" y="293.50" font-size="12" font-weight="700" fill="#173849">XT</text>
+<text x="128.43" y="140.50" font-size="12" font-weight="700" fill="#173849">YT</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">B · signed Collar comparison</text>
+<polyline points="237.57,461.80 122.43,484.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="237.57,461.80 237.57,344.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="237.57,344.50 237.57,461.80" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="223.23,472.21 223.23,354.91" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="225.57" y="466.80" font-size="12" font-weight="700" fill="#173849">P</text>
+<text x="229.23" y="479.21" font-size="12" font-weight="700" fill="#173849">T</text>
+<text x="106.43" y="498.50" font-size="12" font-weight="700" fill="#173849">XT</text>
+<text x="243.57" y="345.50" font-size="12" font-weight="700" fill="#173849">YT</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Separate signed routes</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">Teal · P → P+6X  /  XT TO XT</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">Violet · P → P+6Y  /  XT TOWARD YT</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Reverse · P+6Y → P  /  YT TOWARD XT</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">Rust · T → T+6Y  /  YT TOWARD YT</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">P to terminal T: 1.686 EX-TENTS.</text>
+<text x="17.00" y="688.00" font-size="16" font-weight="700" fill="#14605e">Nominal stations · ONE–THREE–ONE</text>
+<text x="17.00" y="710.00" font-size="14" font-weight="400" fill="#173849">0→1 · 0–.50 · Large / Big</text>
+<text x="17.00" y="730.00" font-size="14" font-weight="400" fill="#173849">1→4 · .50–2.00 · Medium</text>
+<text x="17.00" y="750.00" font-size="14" font-weight="400" fill="#173849">4→5 · 2.00–2.50 · Little</text>
+<text x="17.00" y="770.00" font-size="14" font-weight="400" fill="#173849">Rotate the view, preserve endpoint office.</text>
+<text x="17.00" y="790.00" font-size="14" font-weight="400" fill="#173849">Keep Groundward ONE and Bar FOUR.</text>
+<text x="17.00" y="810.00" font-size="14" font-weight="400" fill="#173849">Loaded Seat Cushion ledger remains open.</text>
+</g>
+</svg>

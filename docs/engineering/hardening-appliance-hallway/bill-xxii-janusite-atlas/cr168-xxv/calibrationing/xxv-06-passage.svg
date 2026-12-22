@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1401" viewBox="0 0 360 1401" role="img" aria-labelledby="title">
+<title id="title">Straight incoming Ribbon</title>
+<rect width="360" height="1401" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-06  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Straight incoming Ribbon</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Corrective PRINT · mounted fit remains open</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A elevation · +Z right, +Y up</text>
+<polyline points="128.39,222.94 229.76,179.06" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="229.76,179.06 231.61,178.26" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="231.61,247.62 231.61,247.62" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="229.76,218.61 229.76,218.61 229.76,139.50 229.76,139.50 229.76,218.61" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="128.92" cy="279.50" r="3.2" fill="#52616d"/>
+<polyline points="210.51,242.35 210.51,223.89" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="231.61" cy="179.06" r="3.2" fill="#52616d"/>
+<text x="83.39" y="225.94" font-size="12" font-weight="700" fill="#173849">Mouth</text>
+<text x="134.92" y="282.50" font-size="12" font-weight="700" fill="#173849">Cage</text>
+<text x="237.76" y="172.06" font-size="12" font-weight="700" fill="#173849">Slate</text>
+<text x="239.61" y="260.62" font-size="12" font-weight="700" fill="#173849">Bar</text>
+<text x="172.51" y="217.89" font-size="12" font-weight="700" fill="#173849">Needle</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">A at Monitor · +X right, +Y up</text>
+<polyline points="118.54,446.94 241.46,446.94 241.46,344.50 118.54,344.50 118.54,446.94" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="98.05,484.50 261.95,484.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="43.41,484.50 316.59,484.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="180.00" cy="394.68" r="3.2" fill="#14605e"/>
+<polyline points="180.00,394.68 180.00,484.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="187.00" y="390.68" font-size="12" font-weight="700" fill="#173849">projected ray</text>
+<text x="106.05" y="478.50" font-size="12" font-weight="700" fill="#173849">Bar</text>
+<rect x="12" y="511" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="532.00" font-size="14" font-weight="700" fill="#14605e">B at Monitor · −XB right, −ZB up</text>
+<polyline points="241.46,651.94 118.54,651.94 118.54,549.50 241.46,549.50 241.46,651.94" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="98.05,689.50 261.95,689.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,689.50 180.00,599.68" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="180.00" cy="599.68" r="3.2" fill="#14605e"/>
+<text x="187.00" y="595.68" font-size="12" font-weight="700" fill="#173849">return cut</text>
+<text x="104.05" y="683.50" font-size="12" font-weight="700" fill="#173849">Bar</text>
+<text x="17.00" y="736.00" font-size="16" font-weight="700" fill="#14605e">Two candidate contacts checked</text>
+<text x="17.00" y="758.00" font-size="14" font-weight="400" fill="#173849">Slate centre · +0.750 face margin.</text>
+<text x="17.00" y="778.00" font-size="14" font-weight="400" fill="#173849">Straight extension · Bar MISS 1.315.</text>
+<text x="17.00" y="798.00" font-size="14" font-weight="400" fill="#173849">Cage clearance shortage · 0.025.</text>
+<text x="17.00" y="818.00" font-size="14" font-weight="400" fill="#173849">Reverse recovers the cut and flips travel.</text>
+<text x="17.00" y="838.00" font-size="14" font-weight="400" fill="#173849">Elected Line + same authored ID absent.</text>
+<text x="17.00" y="858.00" font-size="14" font-weight="400" fill="#173849">Native bound_intervals stays empty.</text>
+<rect x="12" y="893" width="336" height="105" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="914.00" font-size="14" font-weight="700" fill="#14605e">Trial · Issued start · width 0.120</text>
+<polyline points="123.27,983.50 236.73,983.50 236.73,931.50 123.27,931.50 123.27,983.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="123.27,957.50 236.73,957.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="12" y="1010" width="336" height="105" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="1031.00" font-size="14" font-weight="700" fill="#14605e">Trial · Middle · width 0.440</text>
+<polyline points="41.00,1091.87 319.00,1091.87 319.00,1057.13 41.00,1057.13 41.00,1091.87" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="41.00,1074.50 319.00,1074.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="12" y="1127" width="336" height="105" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="1148.00" font-size="14" font-weight="700" fill="#14605e">Trial · Issued end · width 0.760</text>
+<polyline points="41.00,1201.56 319.00,1201.56 319.00,1181.44 41.00,1181.44 41.00,1201.56" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="41.00,1191.50 319.00,1191.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="17.00" y="1264.00" font-size="16" font-weight="700" fill="#14605e">Signed section disposition</text>
+<text x="17.00" y="1286.00" font-size="14" font-weight="400" fill="#173849">Trial frames · width, normal and tangent.</text>
+<text x="17.00" y="1306.00" font-size="14" font-weight="400" fill="#173849">Their source is CR-164 prepared geometry.</text>
+<text x="17.00" y="1326.00" font-size="14" font-weight="400" fill="#173849">Incoming correction · straight ahead.</text>
+<text x="17.00" y="1346.00" font-size="14" font-weight="400" fill="#173849">Needle, S-E-A-M and Bar mount open.</text>
+<text x="17.00" y="1366.00" font-size="14" font-weight="400" fill="#173849">Later rotation, angle and hand unassigned.</text>
+</g>
+</svg>
