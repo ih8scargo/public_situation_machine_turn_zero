@@ -132,3 +132,16 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | Inaugural THUNK, held drawer, one native text CLICK and separate elective Sounding | Two coupled, signed SEVENTH detents and actual Tone | Both finite contacts and times in one allowed phase with an audible witness. |
 
 [Forward Return](cr171.md)
+
+## CR-172 · First Touch · Two HALFs · PRETENDING Bar
+
+| Demonstrated reference | Open joint | Decisive evidence |
+| --- | --- | --- |
+| Fixed G, E, W and P, calibrated-in-model Monitor front and finite projection inverse | Actual elected first-contact Offset and physical purchase | Native viewport rectangle, exact face/ray hit, signed offset from the fixed centerward reference and same receiver on return. |
+| Archived named touch, SWIRL, Door and LOCK controls | Physical motion and acquired opening | Registered receiver, actual source, phase and elected qualifying RE-STEP. |
+| Separate Groundward HALF partition and OAG two HALF increments | Conjoint HALF from DOWN UNDER through appointed SEVENTH | Same occurrence and mounted ordered contact frames. |
+| /01 cut, fixed Foot and signed Pointer with seven adverse cuts | Supported transition and actual File File/Folder File, O2→O3 | Named native owner-local receiver, exact pivot/source and occupied retention. |
+| Native VII, Layering ZERO and assembly 27→24, three lengths | Actual carried PRETENDING Bar interval and same-occurrence COB mark | Authorized preparation, filing and carried records with supported endpoints and signed readback. |
+| Separate 65-point connector and native coil collision, historical detents and text CLICK | Physical foot purchase and paired audible closure | Common mounted course, lawful guard, two signed simultaneous contacts and an observable Tone. |
+
+[Forward Return](cr172.md)

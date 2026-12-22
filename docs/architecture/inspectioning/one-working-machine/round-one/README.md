@@ -233,6 +233,25 @@ Eight fixed offers, the 44.460823° Purchasing comparison, matched native Regard
 
 [cr171-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6217bd320728a647c69b2e636acfe44530709889/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr171-xxv/README.md
 
+## CR-172 · FIRST TOUCH sets the Monitor OFFSET
+
+The supplemental Recovery appoints a particular Monitor offset through the first touch or equivalent Selectioning. The centered reference, finite screen case, two HALF inquiries and three independent PRETENDING Bar registries retain their own frames. [Exact PRINT][cr172-print] · [Emergency Recovery][cr172-recovery]
+
+| Plate | Regard |
+| --- | --- |
+| [E11 · Monitor OFFSET](E11-monitor-offset.svg) | Fixed Eye, finite face, eight offered Monitor points and orientation inverse. |
+| [A19 · First touch](A19-first-touch.svg) | Native input capture and SWIRL, older Lock and exact Return, independent /01 viewing trial. |
+| [B10 · HALFs and remainders](B10-half-remainders.svg) | Signed Groundward partition, OAG increments and the occupied Gauge. |
+| [C08 · Purchasing reference](C08-purchasing-reference.svg) | /01 cut and signed Pointer, seven refusals and distinct Ring 02/03. |
+| [F12 · PRETENDING Bar](F12-bar-return.svg) | Three separate 27→24 readings, same-registry inverse and phase distinction. |
+| [G09 · Footing and antecedents](G09-footing-detents.svg) | Five candidate depths, finite interference, 65 samples and the contingent THUNK. |
+
+[First-person and Engineering Return](cr172.md) · [Signed numerical companion](cr172.json) · [Joint register](joints.md#cr-172--first-touch--two-halfs--pretending-bar)
+
+[cr172-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b3aae50c18243f40fe0c070f74b9e5fd9c7ed219/docs/correspondencing/conjoint-cr172-first-touch-two-halves-pretending-bar-re-stepping-2026-12-22.md
+
+[cr172-recovery]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8ed21f791d584d15099ea02b07b6362765d2996/docs/correspondencing/cr172-emergency-recovery-first-touch-monitor-offset-2026-12-22.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
