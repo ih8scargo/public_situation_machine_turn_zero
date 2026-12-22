@@ -843,3 +843,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-166 · EARLINE FROM HERE, Head A · [Hailing Marble and Wharf Receiving](earline-head-cr166-wharf-receiving.md).
 
 - Continuing CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Hailing Marble and Wharf Receiving Return](earline-tail-cr166-wharf/receiving.md) · B first, authorized Hailing and exact Return.
+
+- Continuing CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Hailing Marble and Wharf Engineering Return](earline-tail-cr166-wharf/README.md) · [signed evidence and owner-local controls](earline-tail-cr166-wharf/evidence.json) · exact sealed entering Hailing, prepared Elevator return, distinct consensual informational receives and zero material TURN.
