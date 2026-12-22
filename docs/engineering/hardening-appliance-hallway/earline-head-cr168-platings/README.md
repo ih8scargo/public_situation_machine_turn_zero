@@ -22,4 +22,6 @@ The contrast compares computed foreground RGB (48, 42, 32) against background RG
 
 The signed A section annotates CR-167’s combined plate. The two screen plans extend the ordinary presentation evidence. The forward crosswalk remains with Bill Green XXVI. Run **python3 generate.py** here to regenerate the three SVGs from the committed measurements. [Generator](generate.py) · [Evidence](evidence.json) · [CR-119 working edition](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/README.md)
 
+[Continuing Head A Calibrationing and straight incoming Ribbon Platings](calibrationing.md) add two source-pinned annotations and the independent A/B ordinary readback.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**
