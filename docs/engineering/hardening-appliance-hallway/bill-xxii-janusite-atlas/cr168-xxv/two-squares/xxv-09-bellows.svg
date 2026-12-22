@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1561" viewBox="0 0 360 1561" role="img" aria-labelledby="title">
+<title id="title">Bellows · four windows</title>
+<rect width="360" height="1561" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-09  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Bellows · four windows</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Same held S→W · reciprocal A and B</text>
+<rect x="12" y="101" width="336" height="126" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">0° · HIT · margin +0.05635</text>
+<polyline points="142.10,172.96 185.12,172.96 185.12,139.50 142.10,139.50 142.10,172.96" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="163.61" cy="159.49" r="3.2" fill="#a33e21"/>
+<text x="169.61" y="156.49" font-size="12" font-weight="700" fill="#173849">S→W</text>
+<text x="17.00" y="259.00" font-size="16" font-weight="700" fill="#14605e">Inherited section t=0.982500</text>
+<text x="17.00" y="281.00" font-size="14" font-weight="400" fill="#173849">Reverse 1−t = +0.017500.</text>
+<text x="17.00" y="301.00" font-size="14" font-weight="400" fill="#173849">Same finite window in B.</text>
+<rect x="12" y="336" width="336" height="126" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="357.00" font-size="14" font-weight="700" fill="#14605e">12° · HIT · margin +0.01585</text>
+<polyline points="146.44,424.17 189.47,424.17 189.47,390.71 146.44,390.71 146.44,424.17" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="163.61" cy="394.49" r="3.2" fill="#a33e21"/>
+<text x="169.61" y="391.49" font-size="12" font-weight="700" fill="#173849">S→W</text>
+<text x="17.00" y="494.00" font-size="16" font-weight="700" fill="#14605e">Inherited section t=1.078150</text>
+<text x="17.00" y="516.00" font-size="14" font-weight="400" fill="#173849">Reverse 1−t = -0.078150.</text>
+<text x="17.00" y="536.00" font-size="14" font-weight="400" fill="#173849">Same finite window in B.</text>
+<rect x="12" y="571" width="336" height="126" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="592.00" font-size="14" font-weight="700" fill="#14605e">24° · MISS · margin -0.03881</text>
+<polyline points="157.97,672.23 201.00,672.23 201.00,638.77 157.97,638.77 157.97,672.23" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="163.61" cy="629.49" r="3.2" fill="#a33e21"/>
+<text x="169.61" y="626.49" font-size="12" font-weight="700" fill="#173849">S→W</text>
+<text x="17.00" y="729.00" font-size="16" font-weight="700" fill="#14605e">Inherited section t=1.182853</text>
+<text x="17.00" y="751.00" font-size="14" font-weight="400" fill="#173849">Reverse 1−t = -0.182853.</text>
+<text x="17.00" y="771.00" font-size="14" font-weight="400" fill="#173849">Same finite window in B.</text>
+<rect x="12" y="806" width="336" height="126" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="827.00" font-size="14" font-weight="700" fill="#14605e">36° · MISS · margin -0.08176</text>
+<polyline points="174.88,917.50 217.90,917.50 217.90,884.04 174.88,884.04 174.88,917.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="163.61" cy="864.49" r="3.2" fill="#a33e21"/>
+<text x="169.61" y="861.49" font-size="12" font-weight="700" fill="#173849">S→W</text>
+<text x="17.00" y="964.00" font-size="16" font-weight="700" fill="#14605e">Inherited section t=1.309444</text>
+<text x="17.00" y="986.00" font-size="14" font-weight="400" fill="#173849">Reverse 1−t = -0.309444.</text>
+<text x="17.00" y="1006.00" font-size="14" font-weight="400" fill="#173849">Same finite window in B.</text>
+<rect x="12" y="1041" width="336" height="126" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="1062.00" font-size="14" font-weight="700" fill="#14605e">36° reverse B · same finite MISS</text>
+<polyline points="185.12,1152.50 142.10,1152.50 142.10,1119.04 185.12,1119.04 185.12,1152.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="196.39" cy="1099.49" r="3.2" fill="#a33e21"/>
+<text x="202.39" y="1096.49" font-size="12" font-weight="700" fill="#173849">W→S</text>
+<rect x="12" y="1179" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="1200.00" font-size="14" font-weight="700" fill="#14605e">A elevation · optical sources and cap</text>
+<polyline points="119.83,1304.51 206.84,1271.01" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="206.84,1217.50 246.34,1229.21" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="123.77,1357.50 113.66,1357.50 120.51,1350.21 130.62,1350.21 123.77,1357.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="206.40,1271.18 123.77,1357.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="206.40,1271.18 113.66,1357.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="206.40,1271.18 120.51,1350.21" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="206.40,1271.18 130.62,1350.21" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="111.83" y="1317.51" font-size="12" font-weight="700" fill="#173849">S</text>
+<text x="210.84" y="1211.50" font-size="12" font-weight="700" fill="#173849">Light</text>
+<text x="211.40" y="1279.18" font-size="12" font-weight="700" fill="#173849">Port</text>
+<text x="17.00" y="1404.00" font-size="16" font-weight="700" fill="#14605e">Two Bump readings stay open</text>
+<text x="17.00" y="1426.00" font-size="14" font-weight="400" fill="#173849">BIG 24° / LITTLE 36°.</text>
+<text x="17.00" y="1446.00" font-size="14" font-weight="400" fill="#173849">BIG 36° / LITTLE 24°.</text>
+<text x="17.00" y="1466.00" font-size="14" font-weight="400" fill="#173849">0° and 12° · proposed ROOMING reads.</text>
+<text x="17.00" y="1486.00" font-size="14" font-weight="400" fill="#173849">Port–cap lines are behind the port in A.</text>
+<text x="17.00" y="1506.00" font-size="14" font-weight="400" fill="#173849">Independent Light and Eye keep origins.</text>
+<text x="17.00" y="1526.00" font-size="14" font-weight="400" fill="#173849">No optical fan or loaded reverse inferred.</text>
+</g>
+</svg>
