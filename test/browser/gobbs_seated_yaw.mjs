@@ -149,14 +149,11 @@ async function witness(profile, touch, first) {
   await change(alternate)
   const otherFiled = await pose()
   await change(first)
-  await settle(first === "A" ? modified : initialView)
-  const baseline = await pose()
+  await settle(modified)
+  const retainedFirst = await pose()
   const filedB = first === "B" ? initialView : otherFiled
 
   await open(panel.locator("[data-seated-yaw]"))
-  const compare = panel.locator("[data-seated-yaw-compare]")
-  assert.equal(await compare.isChecked(), false)
-  await compare.check()
   const sample = await actor.drag()
   const changedFirst = await edit(["+"])
   assert.equal(changedFirst.zoom, sample.zoom * 1.2)
@@ -176,7 +173,6 @@ async function witness(profile, touch, first) {
   const cdp = await actor.context.newCDPSession(page)
   try {
     const {nodes} = await cdp.send("Accessibility.getFullAXTree")
-    assert.ok(nodes.some(node => node.name?.value === "Compare keeping each view during this inspection"))
     assert.ok(nodes.some(node => node.name?.value === "Reset this view to entry"))
     assert.ok(nodes.some(node => node.name?.value?.includes("Signed yaw axis")))
   } finally {
@@ -185,7 +181,10 @@ async function witness(profile, touch, first) {
 
   await delayReply(actor, alternate)
   const during = await edit(["ArrowRight", "ArrowUp"])
-  assert.equal(await compare.isDisabled(), true)
+  assert.equal(await panel.locator("[data-seated-yaw-reset]").isDisabled(), true)
+  assert.equal(await action(alternate).isDisabled(), true)
+  await action(alternate).dispatchEvent("click")
+  await actor.chart(first)
   await page.evaluate(() => window.finishYawRead())
   await actor.chart(alternate)
   await settle(changedSecond)
@@ -199,16 +198,13 @@ async function witness(profile, touch, first) {
   await change(first)
   await settle(reset)
 
-  await compare.uncheck()
   await change(alternate)
+  await settle(changedSecond)
+  await panel.locator("[data-seated-yaw-reset]").press("Enter")
+  await settle(alternate === "A" ? filedA : filedB)
   await change(first)
-  await settle(first === "A" ? filedA : filedB)
+  await settle(reset)
   await delayReply(actor, alternate)
-  const baselineDuring = await edit(["ArrowRight", "ArrowDown"])
-  await page.evaluate(() => window.finishYawRead())
-  await actor.chart(alternate)
-  await settle(baselineDuring)
-  await delayReply(actor, first)
   await action("return").press("Enter")
   await settle(original)
   await page.evaluate(() => window.finishYawRead())
@@ -225,14 +221,13 @@ async function witness(profile, touch, first) {
   await actor.chooseNinth()
   await actor.enter()
   await open(panel.locator("[data-seated-yaw]"))
-  assert.equal(await compare.isChecked(), false)
   await change("B")
   await settle(filedB)
   assert.deepEqual(await state(), initial)
   await action("return").press("Enter")
   await actor.context.close()
-  return {first, filedA, filedB, modified, baseline, changedFirst, changedSecond, during, reset,
-    pivotReadback, baselineDuring, beforeHome, globalHome, exactReturn: true, lateReplyIgnored: true, freshReloadUsesBaseline: true, ordinaryStateUnchanged: true}
+  return {first, filedA, filedB, modified, retainedFirst, changedFirst, changedSecond, during, reset,
+    pivotReadback, beforeHome, globalHome, exactReturn: true, lateReplyIgnored: true, freshReloadUsesEntry: true, ordinaryStateUnchanged: true}
 }
 
 async function archived(profile, marks, first) {
@@ -255,7 +250,6 @@ async function archived(profile, marks, first) {
   assert.equal(held.lightPolicy, "withdrawn")
   assert.equal(held.retained.addresses.length, marks)
   await actor.open(actor.panel.locator("[data-seated-yaw]"))
-  await actor.panel.locator("[data-seated-yaw-compare]").check()
   const changed = await actor.edit(["ArrowLeft", "ArrowUp"])
   await actor.change(first === "B" ? "A" : "B")
   const across = await visible()
@@ -294,7 +288,7 @@ try {
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
     build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne]
   }))
-  console.log("CR-162 existing reconstruction and independently retained comparison ·", build)
+  console.log("CR-163 ordinary independent A/B Regarding ·", build)
 } finally {
   await browser.close()
 }

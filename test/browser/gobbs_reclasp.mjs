@@ -1261,7 +1261,7 @@ async function regardMotor(actor, firstChart) {
   if (tupleOnly || centerRegardOnly || cubicalOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly) assert.deepEqual(returned.tuple,first.tuple)
   if (oagOnly || axleOnly || centerRegardOnly || planeOnly || akimboOnly || transverseOnly || ninthCrossingOnly || reseatingOnly || galleryHandleOnly) {
     assert.deepEqual(returned.oag,first.oag)
-    const expected=firstChart==="B"?filedPose:pivotedPose
+    const expected=pivotedPose
     await page.waitForFunction(pose=>document.querySelector("#at-rest-aperture").dataset.view===pose,expected)
     const settled=await view()
     console.log(centerRegardOnly ? "CR-158 intermediate pivot" : axleOnly ? "CR-156 intermediate pivot" : "CR-154 intermediate pivot",firstChart,

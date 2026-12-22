@@ -10,7 +10,7 @@ const inscriptionSource = source => typeof source === "string" ? source :
 const copyView = view => ({...view, center: view.center.clone()})
 const sameView = (a, b) => a.center.equals(b.center) &&
   ["yaw", "elevation", "range", "zoom"].every(axis => a[axis] === b[axis])
-const sourceKey = context => JSON.stringify([context?.geometry_revision, context?.receiver_revision,
+const sourceKey = context => JSON.stringify([context?.scope, context?.geometry_revision, context?.receiver_revision,
   context?.selected?.source])
 
 export class AtRestConjoint {
@@ -32,18 +32,11 @@ export class AtRestConjoint {
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     const seated = panel.querySelector("[data-seated-yaw]")
-    this.yawCompare = seated.querySelector("[data-seated-yaw-compare]")
     this.yawReset = seated.querySelector("[data-seated-yaw-reset]")
     this.yawPivots = seated.querySelector("[data-seated-yaw-pivots]")
     this.yawStatus = seated.querySelector("[data-seated-yaw-status]")
     this.yawReading = seated.querySelector("[data-seated-yaw-reading]")
     this.inspectionViews = new Map()
-    appliance.listen(this.yawCompare, "change", () => {
-      this.inspectionViews.clear()
-      this.yawStatus.textContent = this.yawCompare.checked
-        ? "Comparison active for this inspection. Each View keeps its own camera pose."
-        : "Ordinary reconstruction restored for the next chart change."
-    })
     appliance.listen(this.yawReset, "click", () => this.resetInspectionView())
     appliance.listen(this.yawPivots, "click", () => this.readInspectionPivots())
 
@@ -665,7 +658,8 @@ export class AtRestConjoint {
     this.releaseStory(false)
     this.restoreIndex(false)
     this.tupleship.suspend(false)
-    this.resume = {chart: this.chart || "A", fromA: this.fromA}
+    this.resume = this.chart || "A"
+    this.chart = null
     this.request = this.token = null
     this.references.clear()
     this.controls()
@@ -692,7 +686,7 @@ export class AtRestConjoint {
       this.tupleship.suspend(true)
     }
     this.captureEntry()
-    const request = this.request = {view: copyView(appliance.model.view)}
+    const request = this.request = {}
     this.bound = context
     this.controls()
     appliance.sendPreference("at-rest-conjoint", {
@@ -718,33 +712,20 @@ export class AtRestConjoint {
       }
       this.references.set(reading.chart, {id: reference, reading})
       if (!this.group.parent) appliance.scene.add(this.group)
-      const independentlyMoved = !sameView(request.view, appliance.model.view)
-      if (this.resume) {
-        if (reading.chart !== this.resume.chart) {
-          this.token = token
-          this.read(this.resume.chart)
-          return
-        }
-        this.fromA = this.resume.fromA
-        this.resume = null
-      } else if (this.yawCompare.checked && this.chart && reading.chart !== this.chart) {
-        const departing = copyView(appliance.model.view)
-        this.inspectionViews.set(this.chart, departing)
-        if (this.chart === "A") this.fromA = departing
-        const kept = this.inspectionViews.get(reading.chart)
-        this.restoreInspectionView(reading, kept)
-        if (reading.chart === "A") this.fromA = null
-        this.yawReading.hidden = true
-        this.yawStatus.textContent = `View ${reading.chart} · ${kept ? "kept comparison pose" : "entry pose"}.`
-      } else if (reading.chart === "B" && this.chart !== "B") {
-        this.fromA = request.view
-        if (!independentlyMoved)
-          appliance.viewFrom(reading.regarding.reciprocal_from, reading.regarding.reciprocal_toward)
-      } else if (reading.chart === "A" && this.fromA) {
-        if (!independentlyMoved) appliance.model.view = this.fromA
-        this.fromA = null
+      if (this.resume && reading.chart !== this.resume) {
+        this.token = token
+        this.read(this.resume)
+        return
       }
-      if (reading.chart !== this.chart) this.yawReading.hidden = true
+      if (this.chart && reading.chart !== this.chart)
+        this.inspectionViews.set(this.chart, copyView(appliance.model.view))
+      if (this.resume || reading.chart !== this.chart) {
+        const kept = this.inspectionViews.get(reading.chart)
+        if (this.chart || this.resume) this.restoreInspectionView(reading, kept)
+        this.yawReading.hidden = true
+        this.yawStatus.textContent = `View ${reading.chart} · ${kept ? "retained pose" : "entry pose"}.`
+      }
+      this.resume = null
       this.chart = reading.chart
       this.token = token
       this.draw(reading)
@@ -765,7 +746,7 @@ export class AtRestConjoint {
     if (kept) this.appliance.model.view = copyView(kept)
     else if (reading.chart === "B")
       this.appliance.viewFrom(reading.regarding.reciprocal_from, reading.regarding.reciprocal_toward)
-    else this.appliance.model.view = copyView(this.fromA || this.entry.view)
+    else this.appliance.model.view = copyView(this.entry.view)
     this.appliance.invalidate()
   }
 
@@ -776,7 +757,7 @@ export class AtRestConjoint {
     this.restoreCageView()
     this.tupleship.suspend(true)
     this.inspectionViews.delete(this.chart)
-    this.restoreInspectionView(this.measurement, this.chart === "A" ? this.entry.view : null)
+    this.restoreInspectionView(this.measurement)
     this.yawReading.hidden = true
     this.yawStatus.textContent = `View ${this.chart} reset to entry.`
   }
@@ -792,10 +773,11 @@ export class AtRestConjoint {
     const signed = (v, base) => axes.reduce((point, axis, i) =>
       point.map((coordinate, j) => coordinate + v[i] * axis[j]), base)
     const format = vector => vector.map(value => value.toFixed(6)).join(", ")
+    const travel = eye => Math.hypot(...eye.map((v, i) => v - starting.eye[i])).toFixed(6)
     this.yawReading.textContent = [
       `View ${this.chart}. Signed yaw axis ${format(signed(yawAxis, [0, 0, 0]))}. Signed elevation axis ${format(signed(elevationAxis, [0, 0, 0]))}.`,
       ...[["Current camera", starting], ["Orbit about fixed target", orbit], ["Look from fixed Eye", fixedEye]].map(([label, pose]) =>
-        `${label} · Eye ${format(signed(pose.eye, origin))} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`)
+        `${label} · Eye ${format(signed(pose.eye, origin))} · Eye travel ${travel(pose.eye)} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`)
     ].join("\n")
     this.yawReading.hidden = false
     this.yawStatus.textContent = "Signed comparison ready. The seated locality and live view stand."
@@ -803,7 +785,6 @@ export class AtRestConjoint {
 
   clearInspectionViews() {
     this.inspectionViews.clear()
-    this.yawCompare.checked = false
     this.yawReading.hidden = true
     this.yawReading.textContent = this.yawStatus.textContent = ""
   }
@@ -2125,7 +2106,7 @@ export class AtRestConjoint {
 
   controls() {
     const busy = !this.token || Boolean(this.request || this.resume)
-    this.yawCompare.disabled = this.yawReset.disabled = this.yawPivots.disabled = busy
+    this.yawReset.disabled = this.yawPivots.disabled = busy
     for (const button of this.panel.querySelectorAll("[data-conjoint-action]")) {
       const action = button.dataset.conjointAction
       button.disabled = action === "return" ? !this.entry :
@@ -2202,7 +2183,7 @@ export class AtRestConjoint {
     this.historyStatus.textContent = ""
     if (restore && this.entry) appliance.model.view = this.entry.view
     appliance.invalidate()
-    this.entry = this.resume = this.fromA = this.chart = this.token = this.bound = null
+    this.entry = this.resume = this.chart = this.token = this.bound = null
     delete this.panel.dataset.chart
     this.inscription.textContent = this.measures.textContent = this.status.textContent = ""
     if (this.facingStatus) {
