@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr166",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "4a07684839651053a63ff9393dc9caf11c648d5b",
+  "baseline": "78cecaed1eb00d47a3ba17d76e5882faf05889fe",
   "scope": "Independent Head A CR-166 Sounding of the same authored Letter, Leading/Trailing Toe signatures, curved Road and COB Return through exact ordinary NINTH.",
   "authority": {
     "commit": "9dce8fef43af70b9d41132f4bdeb57733702e27a",
@@ -10,11 +10,11 @@
     "sha256": "cfa92833d6863cbf0f1493531de25e01271c72efde274f035245ee748e9708e6"
   },
   "executable": {
-    "commit": "4a07684839651053a63ff9393dc9caf11c648d5b",
-    "profile": "Documentary baseline. Exact entering 5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7 at d913f8873cbf20cf90afecaea688315cd58c3197 and separately identified exact successor."
+    "commit": "78cecaed1eb00d47a3ba17d76e5882faf05889fe",
+    "profile": "Documentary baseline. Exact entering 5d4c8f0f6c1b2cd0b16c42298c6ad009b8de1ae7 at d913f8873cbf20cf90afecaea688315cd58c3197 and separately identified exact successor. Integrated 7c589b5ffb513077138979a8ec275c8bcd2e59ea at seal 9957fd1bd7629e829c2c5150c3669f54a6c3735e independently replayed."
   },
   "register": {
-    "commit": "4a07684839651053a63ff9393dc9caf11c648d5b",
+    "commit": "78cecaed1eb00d47a3ba17d76e5882faf05889fe",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
