@@ -4264,9 +4264,18 @@ class Aperture {
     visible["back-gallery"] = Boolean(regarding)
     this.element("native-doors").hidden = !within || Boolean(regarding)
     const offer = this.element("first-turn-offer")
-    offer.hidden = !native.gallery || Boolean(regarding)
-    offer.textContent = native.gallery ?
-      `FIRST TURN · ${native.gallery.doors} surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.` : ""
+    const prepared = native.gallery?.prepared
+    offer.hidden = !prepared || Boolean(regarding)
+    const prospect = prepared && native.prospect?.pocket === prepared.pocket ? native.prospect : null
+    const reading = prepared ? [
+      `Crossing prepared · ${prepared.door} · Pocketing ${prepared.pocket.split("/").at(-1)}.`,
+      `Pocketing survey center in A (${prepared.center.map(formatValue).join(", ")}).`,
+      `Selected · ${this.things.get(this.selected)?.label ?? "awaiting selection"}.`,
+      native.door ? `Native ROOMING · ${native.door.id}.` : "Native ROOMING election pending.",
+      prospect ? `Pocketing address [${prospect.address.join(", ")}].` : "",
+      native.token ? "Native LOCK held." : "Native LOCK open."
+    ].filter(Boolean).join(" ") : ""
+    if (offer.textContent !== reading) offer.textContent = reading
     const observation = this.element("approach-terminal")
     const trace = native.approach?.terminal
     const elected = native.approach?.door
