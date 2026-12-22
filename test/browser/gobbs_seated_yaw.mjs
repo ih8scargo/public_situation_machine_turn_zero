@@ -277,6 +277,44 @@ async function archived(profile, marks, first) {
   assert.ok(await next.isDisabled())
   await course.getByText(/First unsupported physical joint/).waitFor()
   await course.getByText(/transverse frame for this address are unregistered/).waitFor()
+  const groundward = tuple.locator("[data-tuple-groundward-gallery]")
+  await actor.open(groundward)
+  const offsetReading = groundward.locator("[data-groundward-reading]")
+  const offsetStatus = groundward.locator("[data-groundward-status]")
+  const offsetNext = groundward.getByRole("button", {name: "Next PRETEND quarter"})
+  const offsetPrior = groundward.getByRole("button", {name: "Previous offset"})
+  const offsetReset = groundward.getByRole("button", {name: "Restore comparison baseline"})
+  await offsetReading.getByText(/CUBICAL 35\.264389683/).waitFor()
+  await offsetReading.getByText(/YT above XT/).waitFor()
+  await groundward.getByRole("combobox", {name: "WEDGING"}).selectOption("ROOMING/02")
+  await groundward.getByRole("combobox", {name: "Groundward view"}).selectOption("under")
+  const groundCamera = await actor.pose()
+  await groundward.getByRole("button", {name: "Frame the Groundward view"}).press("Enter")
+  await actor.page.waitForFunction(value =>
+    document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(value), groundCamera)
+  await groundward.getByRole("button", {name: "Return to the prior camera"}).press("Enter")
+  await actor.settle(groundCamera)
+  await offsetStatus.getByText(/ROOMING\/02.*0°.*debit 0/).waitFor()
+  await offsetNext.press("Enter")
+  await offsetStatus.getByText(/90°/).waitFor()
+  const firstOffset = await offsetReading.textContent()
+  for (let index = 0; index < 4; index++) await offsetNext.press("Enter")
+  await offsetStatus.getByText(/450°/).waitFor()
+  assert.ok(await offsetNext.isDisabled())
+  await offsetPrior.press("Enter")
+  await offsetStatus.getByText(/360°/).waitFor()
+  const winding = await offsetReading.textContent()
+  const offsetMode = groundward.getByRole("combobox", {name: "Offset comparison"})
+  await offsetMode.selectOption("zero")
+  const zero = await offsetReading.textContent()
+  assert.notEqual(zero, winding)
+  await offsetMode.selectOption("applied")
+  assert.equal(await offsetReading.textContent(), winding)
+  await offsetReset.press("Enter")
+  await offsetStatus.getByText(/0°/).waitFor()
+  assert.ok(await offsetPrior.isDisabled())
+  await groundward.getByRole("combobox", {name: "Groundward view"}).selectOption("section")
+  assert.deepEqual(await actor.state(), entering)
   const leaves = tuple.locator("[data-tuple-curved-leaves]")
   await actor.open(leaves)
   const sections = leaves.locator("[data-leaves-reading]")
@@ -331,6 +369,8 @@ async function archived(profile, marks, first) {
   assert.deepEqual(across.retained.addresses.map(row => row.identity), held.retained.addresses.map(row => row.identity))
   await sections.getByText(new RegExp(`View ${first === "A" ? "B" : "A"}`)).waitFor()
   const reciprocalLeaves = await sections.textContent()
+  await offsetStatus.getByText(new RegExp(`View ${first === "A" ? "B" : "A"}.*ROOMING/02`)).waitFor()
+  const reciprocalGround = await offsetReading.textContent()
   assert.equal(across.retained.term, held.retained.term)
   assert.deepEqual(across.retained.file, held.retained.file)
   assert.deepEqual(across.nativeLetter, held.nativeLetter)
@@ -352,7 +392,7 @@ async function archived(profile, marks, first) {
     interval: held.retained.road.geometry.interval,
     purchasingAngle: held.retained.signed_angle,
     sameFileTermLetterAndBudget: true, incrementalDebit: across.retained.reciprocal_debit,
-    exactReturnAndReload: true, forward, reverse, leaves: {directed, reflected, behindSeat, reciprocalLeaves}
+    exactReturnAndReload: true, forward, reverse, groundward: {firstOffset, winding, zero, reciprocalGround}, leaves: {directed, reflected, behindSeat, reciprocalLeaves}
   }
 }
 

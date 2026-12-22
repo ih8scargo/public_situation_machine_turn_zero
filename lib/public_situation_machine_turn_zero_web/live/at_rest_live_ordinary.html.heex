@@ -1688,6 +1688,40 @@
             <button type="button" data-tuple-action="address-previous" disabled>Previous authored address</button>
             <button type="button" data-tuple-action="address-next" disabled>Next authored address</button>
             <p data-tuple-address-status role="status"></p>
+            <details data-tuple-groundward-gallery>
+              <summary>Groundward Gallery and Wedding Ring</summary>
+              <div class="at-rest-draft-actions">
+                <label>WEDGING <select data-groundward-wedging></select></label>
+                <label>Groundward view
+                  <select data-groundward-view>
+                    <option value="plan">Ground plan</option>
+                    <option value="under">FROM DOWN UNDER</option>
+                    <option value="section">Full-height section</option>
+                  </select>
+                </label>
+                <label>Offset comparison
+                  <select data-groundward-mode>
+                    <option value="applied">Rotate, then apply inherited first offset</option>
+                    <option value="zero">Zero offset</option>
+                    <option value="opposite_order">Apply offset, then rotate</option>
+                    <option value="displaced_origin">Displaced origin</option>
+                    <option value="lateral_after">Lateral control after rotation</option>
+                    <option value="lateral_before">Lateral control before rotation</option>
+                  </select>
+                </label>
+                <button type="button" data-groundward-frame>Frame the Groundward view</button>
+                <button type="button" data-groundward-return>Return to the prior camera</button>
+                <button type="button" data-groundward-back>Previous offset</button>
+                <button type="button" data-groundward-forward>Next PRETEND quarter</button>
+                <button type="button" data-groundward-reset>Restore comparison baseline</button>
+              </div>
+              <canvas data-groundward-drawing width="760" height="380" role="img"
+                aria-label="Signed Groundward Gallery plan and cutaway"
+                style="max-width:100%;height:auto"></canvas>
+              <p data-groundward-status role="status"></p>
+              <pre data-groundward-reading aria-label="Signed Post, Bellows and offset history"
+                tabindex="0" style="white-space:pre-wrap"></pre>
+            </details>
             <details data-tuple-curved-leaves>
               <summary>Two curved leaves through CENTER</summary>
               <div class="at-rest-draft-actions">
