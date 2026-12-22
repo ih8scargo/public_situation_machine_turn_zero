@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr167",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "8f6f7357302cd6177649a72c2274dbfee4562914",
+  "baseline": "4d7fbf8b657f97ea1ee0cc498ebf2ea1cc531796",
   "scope": "Independent Head A CR-167 Sounding of sealed Marble, particular Pocketing on Stage, signed guide, Near Aperture/Re-STEP and reciprocal Lily Pads.",
   "authority": {
     "commit": "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3",
@@ -10,11 +10,11 @@
     "sha256": "50344f171be0ea1f38fbab2a5357ee964d5ddfd06a73ce7708f90a2f90c37013"
   },
   "executable": {
-    "commit": "8f6f7357302cd6177649a72c2274dbfee4562914",
-    "profile": "Documentary baseline. Exact entering a23f16bccab4db793e5b18be0d6f7c94f27b726b at b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and separately identified exact successors."
+    "commit": "4d7fbf8b657f97ea1ee0cc498ebf2ea1cc531796",
+    "profile": "Documentary baseline. Exact sealed Marble entering a23f16bccab4db793e5b18be0d6f7c94f27b726b at b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and connected CR-167 candidate 277d9cbadd44247c5246e97564394be628b4db94. Earlier connected candidate also inspected at 230e314e1ba64d1d9a56b253aad44242fba3083b."
   },
   "register": {
-    "commit": "8f6f7357302cd6177649a72c2274dbfee4562914",
+    "commit": "4d7fbf8b657f97ea1ee0cc498ebf2ea1cc531796",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
