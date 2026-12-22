@@ -1075,3 +1075,7 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 
 - [Receiving Return](gobbs-groundward-standing/curved-leaves-cr164-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr164-curved-leaves-xxxvi.json)
 - [Engineering Return and replay](gobbs-groundward-standing/curved-leaves-cr164-xxxvi.md#engineering-return) · [Signed section and reservation evidence](gobbs-groundward-standing/curved-leaves-cr164-a-b.json) · [Hallway Return](returns/gobbs-cr164-curved-leaves-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr164-curved-leaves-xxxvi/return.json)
+
+### Continuing CR-164 · Groundward Gallery and Wedding Ring
+
+- [Receiving Return](gobbs-groundward-standing/groundward-gallery-cr164-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr164-groundward-gallery-xxxvi.json)
