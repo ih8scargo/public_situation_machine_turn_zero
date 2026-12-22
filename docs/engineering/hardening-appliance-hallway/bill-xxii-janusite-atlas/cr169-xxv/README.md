@@ -8,6 +8,8 @@
 | [XXV-28 · Traversaling Seat](xxv-28-seat.svg) | Same prepared marks in A, fixed Pan and Seat-back, inherited U3 versus a rotated trial, and both inward diameter comparisons. |
 | [XXV-29 · Observationing Harbor](xxv-29-harbor.svg) | Square with recorded available FOUR UVs and a separate signed engineering overlay showing the same two marks, inlet and obstruction. Placement of either Door mark in the actual Harbor view awaits its optical transform. |
 
+[CR-169 continuation · Two origins, Little ROUNDING Footing and TERM](footing-term/README.md). The /06 and /07 return, far-rim receivers, finite Valve output and R59 square.
+
 ## Reverse FIVE and the eight individual Doors
 
 Prepared FIVE A=(8,4.414213562,−.585786438), B=(11,4.434213562,−4.014213562). The inherited Table source is (6,3,−2). Its fixed prepared line measures √8 along the independently registered +45° projection. The native target-to-FIVE offset remains bookkeeping when added back to its own target. Here the endpoint comparison independently follows each Door's native vertical Post from its actual threshold, carries THROUGH TABLE THREE to EIGHT, and measures the Post and Ring endpoints at FIVE’s elevation. The signed vectors from those independent points to FIVE appear in the evidence file. The reverse FIVE line is also tested against each finite WEDGING face. A supporting-plane cut alone qualifies none of the eight.

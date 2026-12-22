@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="845" viewBox="0 0 360 845" role="img" aria-labelledby="title">
+<title id="title">Seat and Mixing · finite</title>
+<rect width="360" height="845" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-169  /  XXV-32  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Seat and Mixing · finite</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">/06 and /07 through fixed occupied stock</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">Section · W→X passes above Chamber</text>
+<polyline points="297.12,139.50 170.24,215.33" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="170.24,215.33 62.88,279.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="157.12,272.50 157.12,229.92 203.78,229.92 203.78,272.50 157.12,272.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="170.24,215.33 164.38,218.83" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="179.28,225.83 179.28,210.08 179.28,193.75" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="232.95,194.92 190.95,240.42" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="302.12" y="143.50" font-size="12" font-weight="700" fill="#173849">W</text>
+<text x="175.24" y="212.33" font-size="12" font-weight="700" fill="#173849">P</text>
+<text x="184.28" y="211.08" font-size="12" font-weight="700" fill="#173849">Valve</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">Same /06 and /07 marks · Seat overlay</text>
+<polyline points="228.35,409.24 41.00,409.24" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="266.05,409.24 156.62,409.24" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="319.00,409.24 317.68,419.76" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="232.35" y="402.24" font-size="12" font-weight="700" fill="#173849">/06 mark</text>
+<text x="229.05" y="423.24" font-size="12" font-weight="700" fill="#173849">/07 mark</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Carry the actual valve cut</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">ONWARD .92 → Valve 1.19 → 1.47.</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">Exact Valve cut · margin +.010.</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Continue .28 from that same output.</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">Reverse recovers all .55; Pan still blocks.</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">W→X hits Pan and misses finite Valve.</text>
+<text x="17.00" y="653.00" font-size="14" font-weight="400" fill="#173849">Chamber rear Y=.965517; roof .85.</text>
+<text x="17.00" y="708.00" font-size="16" font-weight="700" fill="#14605e">Fixed stock · three U3 comparisons</text>
+<text x="17.00" y="730.00" font-size="14" font-weight="400" fill="#173849">Relative /01, absolute +Z, fixed Mixing.</text>
+<text x="17.00" y="750.00" font-size="14" font-weight="400" fill="#173849">/02 shows convention-dependent result.</text>
+<text x="17.00" y="770.00" font-size="14" font-weight="400" fill="#173849">Padding .015 and Needle .015 differ.</text>
+<text x="17.00" y="790.00" font-size="14" font-weight="400" fill="#173849">1/65 − .015 = 1/2600; ratio 40/39.</text>
+<text x="17.00" y="810.00" font-size="14" font-weight="400" fill="#173849">Station 24 · −.15; Pan .06; closure .04.</text>
+</g>
+</svg>
