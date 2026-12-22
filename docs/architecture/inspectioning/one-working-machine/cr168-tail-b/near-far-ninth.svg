@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 780" width="390" height="780" role="img" aria-labelledby="title description">
+<title id="title">Near and Far · NINTH</title>
+<desc id="description">B face and side · common signed source</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="780" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  A/G · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Near and Far · NINTH</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">B face and side · common signed source</text>
+<rect x="20" y="116" width="350" height="255" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="140.000" font-size="14" font-weight="650" text-anchor="start" fill="#182e30">Face look · +X right / +Z down</text>
+<path d="M 106.000 218.880 L 211.400 218.880 L 211.400 173.000 L 106.000 173.000 Z" stroke="#146763" stroke-width="2" fill="#cfe6dc" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="109.720" cy="337.300" r="5" fill="#923b2d" stroke="#923b2d"/>
+<circle cx="109.720" cy="213.300" r="4" fill="#146763" stroke="#146763"/>
+<text x="118.720" y="217.300" font-size="13" font-weight="650" text-anchor="start" fill="#146763">Independent Light</text>
+<text x="119.720" y="342.300" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Eye plane point · MISS</text>
+<text x="106.000" y="166.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">1.70 EX-TENTS</text>
+<text x="255.000" y="207.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">.74</text>
+<text x="32.000" y="360.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Area 1.258 EX-TENT² · Near and Far overlap here.</text>
+<rect x="20" y="387" width="350" height="188" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="411.000" font-size="14" font-weight="650" text-anchor="start" fill="#182e30">Side · +Y right / +Z down</text>
+<path d="M 161.000 465.080 L 161.000 434.000" stroke="#146763" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<path d="M 166.040 465.080 L 166.040 434.000" stroke="#79530d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="179.040" y="440.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">Near→Far .12</text>
+<path d="M 77.000 545.300 L 166.040 545.300" stroke="#923b2d" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="77.000" cy="545.300" r="4" fill="#182e30" stroke="#182e30"/>
+<circle cx="161.000" cy="545.300" r="4" fill="#923b2d" stroke="#923b2d"/>
+<text x="32.000" y="559.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">Eye (6, 2.02, −1.23) · +Y ray</text>
+<text x="20.000" y="605.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Near t = 2.00 · Far t = 2.12</text>
+<text x="20.000" y="625.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Near UV (0.035294, -2.581081) · outside face</text>
+<text x="20.000" y="645.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Reversed ray: Near t = -2.00</text>
+<rect x="20" y="684" width="350" height="63" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="684" width="4" height="63" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="707.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">Required same-occurrence witness</text>
+<text x="32.000" y="731.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Survey finite clearance at the elected face.</text>
+<path d="M 20.000 737.000 L 370.000 737.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="754.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="754.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>
