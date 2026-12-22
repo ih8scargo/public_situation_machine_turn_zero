@@ -1119,3 +1119,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### CR-173 · GREEN Standing and Native RE-REFERENCING
 
 - [Receiving Return](gobbs-groundward-standing/cr173-native-referencing.md#receiving-return) · [Hallway Entry](entries/gobbs-cr173-native-referencing.json)
+- [Engineering Return and Immediate Recovery](gobbs-groundward-standing/cr173-native-referencing.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr173-native-referencing-a-b.json) · [Hallway Return](returns/gobbs-cr173-native-referencing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr173-native-referencing/return.json)
