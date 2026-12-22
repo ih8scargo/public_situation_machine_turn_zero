@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-label="CR-165 four points, plan and elevation"><rect width="1000" height="800" fill="#f5f1e7"/>
+<g font-family="system-ui,sans-serif" fill="#172b35">
+<text x="30.0" y="48.0" font-size="31">CR-165   FOUR points TOWARD HERE</text>
+<text x="30.0" y="76.0" font-size="15">Fixed native A chart · PRETEND two-Eye rays · supported landmarks remain distinct</text>
+<rect x="26" y="100" width="457" height="448" rx="9" fill="#fffdf6" stroke="#c6cabc"/>
+<rect x="515" y="100" width="457" height="448" rx="9" fill="#fffdf6" stroke="#c6cabc"/>
+<text x="46.0" y="133.0" font-size="18">Plan · OUT right, across up</text>
+<text x="535.0" y="133.0" font-size="18">Elevation · OUT right, UP</text>
+<polyline points="364.75,544.20 364.75,325.80" stroke="#3a617b" stroke-width="2" fill="none" stroke-dasharray=""/>
+<polyline points="851.75,319.50 851.75,169.50" stroke="#3a617b" stroke-width="2" fill="none" stroke-dasharray=""/>
+<text x="331.0" y="446.0" font-size="14">Finite Screen</text>
+<text x="842.0" y="341.0" font-size="14">Screen</text>
+<polyline points="116.00,437.73 364.75,435.00" stroke="#207265" stroke-width="2" fill="none" stroke-dasharray=""/>
+<polyline points="116.00,432.27 364.75,435.00" stroke="#207265" stroke-width="2" fill="none" stroke-dasharray=""/>
+<circle cx="364.75" cy="435.00" r="4" fill="#207265"/>
+<text x="372.8" y="425.0" font-size="12">Near hit</text>
+<polyline points="116.00,437.73 371.51,207.65" stroke="#a44c36" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<polyline points="116.00,432.27 371.51,207.65" stroke="#a44c36" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<circle cx="371.51" cy="207.65" r="4" fill="#a44c36"/>
+<text x="379.5" y="201.6" font-size="12">/02 target</text>
+<circle cx="364.75" cy="213.74" r="4" fill="#a44c36"/>
+<text x="372.8" y="206.7" font-size="12"></text>
+<circle cx="364.75" cy="213.60" r="4" fill="#a44c36"/>
+<text x="372.8" y="206.6" font-size="12"></text>
+<polyline points="603.00,303.25 851.75,207.00" stroke="#207265" stroke-width="2" fill="none" stroke-dasharray=""/>
+<polyline points="603.00,303.25 851.75,207.00" stroke="#207265" stroke-width="2" fill="none" stroke-dasharray=""/>
+<circle cx="851.75" cy="207.00" r="4" fill="#207265"/>
+<text x="859.8" y="197.0" font-size="12">Near hit</text>
+<polyline points="603.00,303.25 858.51,303.25" stroke="#a44c36" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<polyline points="603.00,303.25 858.51,303.25" stroke="#a44c36" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<circle cx="858.51" cy="303.25" r="4" fill="#a44c36"/>
+<text x="866.5" y="297.2" font-size="12">/02 target</text>
+<circle cx="851.75" cy="303.25" r="4" fill="#a44c36"/>
+<text x="859.8" y="296.2" font-size="12"></text>
+<circle cx="851.75" cy="303.25" r="4" fill="#a44c36"/>
+<text x="859.8" y="296.2" font-size="12"></text>
+<circle cx="597.38" cy="307.00" r="4" fill="#614f7e"/>
+<text x="546.4" y="339.0" font-size="12">Head datum</text>
+<circle cx="603.00" cy="303.25" r="4" fill="#172b35"/>
+<text x="611.0" y="294.2" font-size="12">Eye</text>
+<circle cx="587.79" cy="362.62" r="4" fill="#614f7e"/>
+<text x="595.8" y="385.6" font-size="12">XT / YT</text>
+<circle cx="581.12" cy="369.50" r="4" fill="#172b35"/>
+<text x="516.1" y="407.5" font-size="12">Sacral pivot</text>
+<text x="49.0" y="512.0" font-size="14">The /02 optical lines miss the finite Screen</text>
+<text x="538.0" y="512.0" font-size="14">Upper and lower points have separate sources</text>
+<text x="30.0" y="581.0" font-size="16">Upper and lower candidates · front view of the fixed body · same scale in both panels</text>
+<rect x="36" y="599" width="428" height="144" rx="9" fill="#fffdf6" stroke="#c6cabc"/>
+<text x="48.0" y="622.0" font-size="14">Two trial Eyes and two Hips</text>
+<polyline points="293.39,719.62 196.88,711.88" stroke="#a4a1ae" stroke-width="2" fill="none" stroke-dasharray=""/>
+<circle cx="232.60" cy="646.00" r="4" fill="#207265"/>
+<text x="136.6" y="652.0" font-size="12">Left Eye trial</text>
+<circle cx="249.40" cy="646.00" r="4" fill="#207265"/>
+<text x="259.4" y="651.0" font-size="12">Right Eye trial</text>
+<circle cx="293.39" cy="719.62" r="4" fill="#614f7e"/>
+<text x="303.4" y="726.6" font-size="12">XT</text>
+<circle cx="196.88" cy="711.88" r="4" fill="#614f7e"/>
+<text x="171.9" y="704.9" font-size="12">YT</text>
+<rect x="526" y="599" width="428" height="144" rx="9" fill="#fffdf6" stroke="#c6cabc"/>
+<text x="538.0" y="622.0" font-size="14">Separate Head datum and Eye, with two Hips</text>
+<polyline points="783.39,719.62 686.88,711.88" stroke="#a4a1ae" stroke-width="2" fill="none" stroke-dasharray=""/>
+<circle cx="731.00" cy="650.65" r="4" fill="#614f7e"/>
+<text x="635.0" y="670.6" font-size="12">Head</text>
+<circle cx="731.00" cy="646.00" r="4" fill="#172b35"/>
+<text x="741.0" y="651.0" font-size="12">Eye</text>
+<circle cx="783.39" cy="719.62" r="4" fill="#614f7e"/>
+<text x="793.4" y="726.6" font-size="12">XT</text>
+<circle cx="686.88" cy="711.88" r="4" fill="#614f7e"/>
+<text x="661.9" y="704.9" font-size="12">YT</text>
+<text x="30.0" y="775.0" font-size="14">Green  near-face comparison     ·     Rust  /02 receiver path     ·     Purple  Head or Hip landmarks</text>
+</g></svg>

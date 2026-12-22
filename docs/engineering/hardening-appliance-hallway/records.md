@@ -1571,3 +1571,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-165 four points TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/four-points-cr165-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-four-points/entry.json). Reverse finite Regarding, keep the candidate points open, and reconcile the remaining joints by locality and phase.
+
+- [Independent Engineering Return](bill-xxii-janusite-atlas/four-points-cr165-xxv.md#independent-engineering-return) · [Reconciled YELLOW register](bill-xxii-janusite-atlas/four-points-cr165-xxv-register.md) · [Signed evidence](bill-xxii-janusite-atlas/four-points-cr165-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-four-points/return.json). Native Eye–Sacral intersection before Screen. A separate pair hits /02 while missing the Screen. Ten paired Motor Cards, existing conditioning and distinct 31/17 receipts checked.
