@@ -1534,3 +1534,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-164 two curved leaves TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-two-leaves/entry.json). Independent reverse check from wide BEHIND the fixed Seat toward narrow THROUGH.
+
+## Bill Green XXVI · CR-164 signed two-leaf construction
+
+[Engineering Return](bill-xxii-janusite-atlas/curved-leaves-cr164-xxvi.md) · [Plans and sections](bill-xxii-janusite-atlas/cr164-leaves/sections.svg) · [3D mesh](bill-xxii-janusite-atlas/cr164-leaves/leaves.obj) · [Exact evidence](bill-xxii-janusite-atlas/cr164-leaves/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-curved-leaves/return.json). On exact 2460c05d / fc6b0668 the PRETEND throat fits the separate trial Slit. Issuing curved Keyboard center margin +.100465010 and worst swept rail −.310110453 remain separate. The native address-1 loaded passage and other-thirty placement remain held. 37 native tests passed.
