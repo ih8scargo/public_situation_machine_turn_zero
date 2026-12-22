@@ -108,3 +108,15 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | Ordinary ROOMING pose, NINTH Flat pose, Harbor FIVE pose and positive native R59 FOUR read | Installed optical transform through the elected Door and recorded portrait visibility | Same-mark calibrated NINTH-to-Door-to-Harbor projection and usable visible square in the actual layout. |
 
 [Forward Return and replay](cr169-footing.md)
+
+## CR-170 · Two ZEROES · U13 · Tail Rodding
+
+| Joined reference | Still open | Decisive operand |
+| --- | --- | --- |
+| Twenty-five civic frames and ordered 26→27 in its authored TERM | Same supported Toe through U13 at .50 | Source-addressed finite Toe sections, each active face and signed support transported into the measured U receiver. |
+| One native seated Eye, Head datum and reversible image-depth control | Two bodily EYES through authored I26/I27 | Two same-occurrence optical origins and directed bearings through the selected finite U and forehead reference. |
+| Reliable HERE and Monitor corners, original W seam, alternate signed Apron and Axle comparisons | Fitted reversible loaded flap and elected side | Registered thickness and supported clearance past the first occupied contacts, with a signed mounted hinge tied to the Toe frame. |
+| Filed Tail to Caging/Head target and exact return, historical antecedent PIN | Finite turn into a Post and Folder File transport | Tail extension meets /01 only beyond the finite segment. The cut carried to THREE misses /01 Post. Obtain the supported turn and actual owner-local receiving record. |
+| Existing prior receipts, retained Regard and separate bodily ZERO references | Same-Pocketing second Confirmationing | Actual first appointment and distinct second signed PINNING with retained source, authority, Footing and TURN. |
+
+[Forward Return](cr170.md)

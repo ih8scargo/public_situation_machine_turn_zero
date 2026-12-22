@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1061" width="500" role="img" aria-labelledby="title">
+<title id="title">B09-two-eye-frames Two EYES, one source test</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">B09-two-eye-frames   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Two EYES, one source test</text>
+<text class="status" x="24.00" y="122.00">Near and far reference offices ·</text>
+<text class="status" x="24.00" y="143.00">installed paired registration open</text>
+<text class="label" x="24.00" y="178.00">Seated Eye and detached two-ray control</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="245.00"/>
+<polyline points="250.00,393.82 250.00,208.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="247.21,393.82 250.00,208.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="252.79,393.82 250.00,208.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<circle cx="250.00" cy="398.00" r="4" fill="#674480"/>
+<polyline points="247.21,393.82 244.43,208.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="252.79,393.82 255.57,208.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,418.00 135.91,418.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="147.91" y="423.00">1 EX-TENT</text>
+<polyline points="24.00,459.00 40.00,459.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="464.00">Filed Eye and native axis</text>
+<polyline points="252.00,459.00 268.00,459.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="464.00">Two trial origins</text>
+<polyline points="24.00,482.00 40.00,482.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="487.00">Head reference</text>
+<polyline points="252.00,482.00 268.00,482.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="487.00">Exchanged bearings</text>
+<text class="label" x="24.00" y="530.00">Same screen coordinate, unequal depth</text>
+<rect class="frame" x="24.00" y="543.00" width="452.00" height="215.00"/>
+<circle cx="136.63" cy="705.45" r="4" fill="#674480"/>
+<polyline points="388.56,560.00 111.44,720.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="136.63,705.45 111.44,720.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,740.00 221.14,740.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="233.14" y="745.00">1 EX-TENT</text>
+<polyline points="24.00,781.00 40.00,781.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="786.00">Native U center and plane</text>
+<polyline points="252.00,781.00 268.00,781.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="786.00">Same optical line</text>
+<polyline points="24.00,804.00 40.00,804.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="809.00">Depth difference .20</text>
+<text class="label" x="24.00" y="852.00">Separate fixed references</text>
+<text class="copy" x="24.00" y="878.00">The native bodily Eye stands at (3,1.63,−3). The</text>
+<text class="copy" x="24.00" y="901.00">Head datum, two historical Card Eyes, two</text>
+<text class="copy" x="24.00" y="924.00">PRETEND same-body origins, Perch pupil and Light</text>
+<text class="copy" x="24.00" y="947.00">retain their own offices. I26 and I27 still lack</text>
+<text class="copy" x="24.00" y="970.00">a same-occurrence eye registration.</text>
+<path d="M24 999.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1022.00">Card Motor · NinthPerch · CR-165 independent trial eyes ·</text>
+<text class="small" x="24.00" y="1040.00">north and south hand withheld</text>
+</svg>

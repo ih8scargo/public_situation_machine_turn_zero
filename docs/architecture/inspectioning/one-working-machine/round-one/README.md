@@ -195,6 +195,26 @@ The same eight courses develop 9.47 from the prepared Pocketing and 7.97 from th
 
 [cr169-footing-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1ef0875d4f5b3f8b7cb6461b122b5327a73862a4/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr169-xxv/footing-term/README.md
 
+## CR-170 · Two ZEROES, U13 and Tail Rodding
+
+The proposed inner stitch is at U13, with four separate Toe identities. The native civic Toe trial and the historical 26→27 authored adjacency leave the common material fitting open. The reliable W seam and detached Apron show withholding, each separate sweep, first contact and restoration. [Exact CR-170 PRINT][cr170-print]
+
+| Plate | Regard |
+| --- | --- |
+| [H06 · Ordered inscription](H06-ordered-inscription.svg) | Twenty-five civic letters, five FROMs, N18 twist and separate authored order. |
+| [A17 · Two numeral ZEROES](A17-two-zeroes.svg) | Four Toe offices, signed U-frame residuals and off-center coincidence. |
+| [B09 · Two EYES](B09-two-eye-frames.svg) | Distinct Eye and Head references, swapped-ray and depth controls. |
+| [D04 · One flap](D04-one-flap.svg) | Withholding, separate reliable W and detached Apron sweeps, and first occupied contacts. |
+| [C06 · Tail Rodding](C06-tail-rodding.svg) | Signed Tail, extrapolated /01, fixed Posts and independent bodily ZEROes. |
+
+[Forward Return](cr170.md) · [Twenty-five address rows](cr170-addresses.csv) · [Signed evidence](cr170.json) · [Joint register](joints.md#cr-170--two-zeroes--u13--tail-rodding) · [XXV-34–37 independent Closure][cr170-xxv] · [Head A’s independent Return][cr170-head]
+
+[cr170-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8fd2bad802738b3b99d524530403bafee2b32706/docs/correspondencing/conjoint-cr170-two-zeroes-u-tail-rodding-fold-2026-12-22.md
+
+[cr170-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/929469b33ed9624a8e6d5dd70d6f397ff6d28eea/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr170-xxv/README.md
+
+[cr170-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/22edd11c472e9b65d1758d065c4db318e95fb748/docs/engineering/hardening-appliance-hallway/earline-head-cr170/README.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
