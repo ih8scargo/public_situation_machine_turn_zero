@@ -1520,3 +1520,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-163 same authored material
 
 - [Receiving Return](bill-xxii-janusite-atlas/same-material-cr163-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr163-same-authored-material/entry.json). From the receiving end, exact authored identity, finite joints, adverse controls and elected independent retention.
+
+- [Independent Closure TOWARD HERE](bill-xxii-janusite-atlas/same-material-cr163-xxv.md#independent-closure-toward-here) · [Signed receiving and phase evidence](bill-xxii-janusite-atlas/same-material-cr163-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr163-same-authored-material/return.json). Address 1 through its computational Head and bounded Road/receiver, exact B-first inverse and wrong-source/finite controls. Entering retention comparison verified; ordinary default and fitted joints remain in construction.

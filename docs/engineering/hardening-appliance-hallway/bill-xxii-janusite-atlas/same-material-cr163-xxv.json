@@ -1,0 +1,2242 @@
+{
+  "adverse": {
+    "civic_two_to_fixed_table": {
+      "excess_over_1_50": 0.10822883943797001,
+      "from_a": [
+        3,
+        2.4,
+        -1
+      ],
+      "lower_bound": 1.60822883943797,
+      "to_a": [
+        4.5,
+        2.98,
+        -1
+      ]
+    },
+    "displaced_receiver": {
+      "inside": false,
+      "parameter": 1.0,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "signed": 0.40187368210655683,
+      "uv": [
+        -0.5,
+        0.5
+      ]
+    },
+    "duplicate_roll_refused": true,
+    "duplicate_turn_refused": true,
+    "mirrored_oriented_measure": -0.008100000000000008,
+    "native_oriented_measure": 0.008100000000000008,
+    "native_terminal_b": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "placed_endpoint_gap": 7.500207364474597,
+    "placed_p_b": [
+      6.0,
+      2.0199999999999996,
+      -8.0
+    ],
+    "sampled_road_segments_entering_longhouse": 0,
+    "signed_chart_oriented_measure": 0.008100000000000008,
+    "unsupported_load": {
+      "measured_shortage": 0.025,
+      "mounted_thickness": null
+    },
+    "wrong_door": {
+      "inside": false,
+      "parameter": 5.440639118395971,
+      "point": [
+        4.720481154114177,
+        1.63,
+        2.16144346234253
+      ],
+      "signed": 0.8454889030309711,
+      "uv": [
+        -2.9586466165413534,
+        0.7951219512195121
+      ]
+    },
+    "wrong_occurrence_refused": true
+  },
+  "browser_same_material": {
+    "addressed_count": 31,
+    "authored_head": {
+      "address": 1,
+      "authored_head": true,
+      "glyph": "A",
+      "position": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "position_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+      "predecessor": null,
+      "successor": 2,
+      "transverse_letter_orientation": null
+    },
+    "other_owner_unchanged": true,
+    "phase_trace": [
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "prospective reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "prepared",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": null,
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "head": {
+          "direction": [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          "point": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "before election",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 0
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "prospective reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "prepared",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": null,
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "head": {
+          "direction": [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          "point": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "approach and RE-SEATING",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 0
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "prospective reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "held",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": null,
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "head": {
+          "direction": [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          "point": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "locked": true,
+        "markCount": 31,
+        "phase": "immediately before guarded RE-STEP",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 0
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "retained computational reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "filed",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": {
+            "material": "card-pretend/9",
+            "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "turn": 1
+          },
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "immediately after guarded RE-STEP",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 1
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "retained computational reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "filed",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": {
+            "material": "card-pretend/9",
+            "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "turn": 1
+          },
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "reciprocal Regarding",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 1
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "retained computational reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "filed",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": {
+            "material": "card-pretend/9",
+            "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "turn": 1
+          },
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "Return",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 1
+      },
+      {
+        "budget": {
+          "chaining": {
+            "available_allocation": null,
+            "remaining_allowance": null,
+            "reservation": {
+              "disposition": "retained computational reservation",
+              "road": {
+                "developed": 3.592112571238583,
+                "identity": "ribbon-source-25",
+                "interval": [
+                  0,
+                  0.44901407140482286
+                ],
+                "receivingAddress": [
+                  "rooming:pretend/01/pocketing/02",
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+              }
+            },
+            "returned": null,
+            "secured": null,
+            "source": "Globular reservations FOR Projectioning",
+            "used": null
+          },
+          "head": {
+            "authoredPredecessor": null,
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "projected": {
+              "direction": [
+                0.47089314768550505,
+                0.43671457971834265,
+                0.7665115911219273
+              ],
+              "point": [
+                4.27512825676143,
+                0.49555216603213137,
+                -2.9470434749072902
+              ],
+              "toward": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+          },
+          "holds": {
+            "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+            "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+            "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+            "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+          },
+          "phase": "filed",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "receipt": {
+            "material": "card-pretend/9",
+            "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "turn": 1
+          },
+          "receiver": [
+            0,
+            0
+          ],
+          "stringing": {
+            "appointment": {
+              "appointment": "rooming:pretend/01/pocketing/02",
+              "extent": 1.5,
+              "occasion": "newly appointed Pocketing",
+              "scope": "Human apparatus · taking on, reserving and holding extent"
+            },
+            "gathered": null,
+            "issued": null,
+            "opening_supply": null,
+            "paid_out": null,
+            "released": null,
+            "remaining_supply": null,
+            "returned": null,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+            },
+            "secured": null
+          },
+          "tail": {
+            "charts": {
+              "A": {
+                "axis": [
+                  0,
+                  1,
+                  0
+                ],
+                "direction": [
+                  0.6385514145359777,
+                  -0.6924855827823999,
+                  0.3357317510046103
+                ],
+                "from": [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                "point": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              },
+              "B": {
+                "axis": [
+                  0,
+                  0,
+                  -1
+                ],
+                "direction": [
+                  0.6385514145359776,
+                  0.3357317510046105,
+                  0.6924855827824001
+                ],
+                "from": [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                "point": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              }
+            },
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+        },
+        "locked": false,
+        "markCount": 31,
+        "phase": "reload",
+        "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 1
+      }
+    ],
+    "selected": {
+      "address": 1,
+      "cumulativeCount": 1,
+      "identity": "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+      "mark": "A"
+    },
+    "synthetic_file_id": "garden-notes",
+    "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+  },
+  "browsers": {
+    "retained": [
+      {
+        "exactReturnAndReload": true,
+        "first": "B",
+        "head": [
+          7.27512825676143,
+          2.0729565250927093,
+          -0.09555216603213146
+        ],
+        "incrementalDebit": 0,
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "marks": 17,
+        "purchasingAngle": 129.45793926900856,
+        "sameFileTermLetterAndBudget": true,
+        "tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "turn": 1
+      },
+      {
+        "exactReturnAndReload": true,
+        "first": "A",
+        "head": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "incrementalDebit": 0,
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "marks": 31,
+        "purchasingAngle": 129.43144043187002,
+        "sameFileTermLetterAndBudget": true,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "turn": 1
+      }
+    ],
+    "retention": [
+      {
+        "baseline": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.7985647826693716,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "range": 6.79830125840272,
+          "yaw": 0.3217505543966422,
+          "zoom": 1
+        },
+        "baselineDuring": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.5925587070241393,
+          "eye": [
+            2.4916796752634482,
+            5.426751542836138,
+            2.616332270212575
+          ],
+          "range": 6.79830125840272,
+          "yaw": -0.09026159689382252,
+          "zoom": 1
+        },
+        "changedFirst": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.9187349934624238,
+          "eye": [
+            1.7280279711025373,
+            7.033525178364863,
+            0.9243984003257673
+          ],
+          "range": 6.79830125840272,
+          "yaw": -0.3134348455094909,
+          "zoom": 1.2
+        },
+        "changedSecond": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.27399392435476766,
+          "eye": [
+            -8.135396304611136,
+            9.097394135520224,
+            10.51024277687592
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.770782821561037,
+          "zoom": 1
+        },
+        "during": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 1.1247410691076563,
+          "eye": [
+            1.0541381593100854,
+            7.76312771896265,
+            -0.8056285456106438
+          ],
+          "range": 6.79830125840272,
+          "yaw": -0.7254469967999556,
+          "zoom": 1.2
+        },
+        "exactReturn": true,
+        "filedA": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.48,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.35877067027057225,
+          "zoom": 1
+        },
+        "filedB": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.7985647826693716,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "range": 6.79830125840272,
+          "yaw": 0.3217505543966422,
+          "zoom": 1
+        },
+        "first": "B",
+        "freshReloadUsesBaseline": true,
+        "lateReplyIgnored": true,
+        "modified": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.7985647826693716,
+          "eye": [
+            6.176517932161206,
+            6.5,
+            0.5227452117146214
+          ],
+          "range": 6.79830125840272,
+          "yaw": 0.7337627056871069,
+          "zoom": 1
+        },
+        "ordinaryStateUnchanged": true,
+        "reset": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.7985647826693716,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "range": 6.79830125840272,
+          "yaw": 0.3217505543966422,
+          "zoom": 1
+        }
+      },
+      {
+        "baseline": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.7941592653589793,
+          "eye": [
+            8.016134925076347,
+            17.43728860030744,
+            10.227103131560408
+          ],
+          "range": 18.83887161856221,
+          "yaw": 0.2695478604473864,
+          "zoom": 1
+        },
+        "baselineDuring": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.16584073464102067,
+          "eye": [
+            -11.003956659175717,
+            7.10995086034705,
+            7.740049678458416
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.9870892009885308,
+          "zoom": 1
+        },
+        "changedFirst": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 1.0428686837681713,
+          "eye": [
+            -3.2790511145560695,
+            20.27401317542363,
+            2.9356179762682775
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.960909262208616,
+          "zoom": 1.2
+        },
+        "changedSecond": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.4844055173103923,
+          "eye": [
+            1.18438961457972,
+            4.795848927470987,
+            2.7356655670274943
+          ],
+          "range": 6.79830125840272,
+          "yaw": -0.30656797632131644,
+          "zoom": 1
+        },
+        "during": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 1.3570279491271506,
+          "eye": [
+            0.5041252366576949,
+            22.410069071302043,
+            -2.5736581715813007
+          ],
+          "range": 18.83887161856221,
+          "yaw": -1.5892277929265748,
+          "zoom": 1.2
+        },
+        "exactReturn": true,
+        "filedA": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.48,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.35877067027057225,
+          "zoom": 1
+        },
+        "filedB": {
+          "center": [
+            3,
+            1.63,
+            -3
+          ],
+          "elevation": 0.7985647826693716,
+          "eye": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "range": 6.79830125840272,
+          "yaw": 0.3217505543966422,
+          "zoom": 1
+        },
+        "first": "A",
+        "freshReloadUsesBaseline": true,
+        "lateReplyIgnored": true,
+        "modified": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.7941592653589793,
+          "eye": [
+            8.016134925076347,
+            17.43728860030744,
+            10.227103131560408
+          ],
+          "range": 18.83887161856221,
+          "yaw": 0.2695478604473864,
+          "zoom": 1
+        },
+        "ordinaryStateUnchanged": true,
+        "reset": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "elevation": 0.48,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ],
+          "range": 18.83887161856221,
+          "yaw": -0.35877067027057225,
+          "zoom": 1
+        }
+      }
+    ]
+  },
+  "build": "7d1d0c15b0d8f269e2bfc2bb2def82e3b8a4f491",
+  "cage_slate": {
+    "cage_source": "twentieth-c-relationings.json#/paths/c-cage/0",
+    "center_up": {
+      "inside": false,
+      "parameter": 1.137711991325764,
+      "point": [
+        3.0,
+        1.137711991325764,
+        -3.0
+      ],
+      "signed": 0.829652226452459,
+      "uv": [
+        3.324614988274771,
+        4.334152406817945
+      ]
+    },
+    "civic_source": "civic-registration.json#/registration/inscription/letters",
+    "face_a": [
+      [
+        4.466389638664956,
+        0.4118100821035249,
+        -2.9095421793076968
+      ],
+      [
+        4.276676691691278,
+        0.4118100821035249,
+        -3.1419405393504523
+      ],
+      [
+        4.083866874857905,
+        0.5792942499607378,
+        -2.984544770506883
+      ],
+      [
+        4.273579821831583,
+        0.5792942499607378,
+        -2.7521464104641273
+      ]
+    ],
+    "face_b": [
+      [
+        7.466389638664956,
+        2.110457820692303,
+        -0.011810082103524966
+      ],
+      [
+        7.276676691691278,
+        1.8780594606495473,
+        -0.011810082103524966
+      ],
+      [
+        7.083866874857905,
+        2.0354552294931167,
+        -0.17929424996073795
+      ],
+      [
+        7.273579821831583,
+        2.2678535895358722,
+        -0.17929424996073795
+      ]
+    ],
+    "mounted_passage": null,
+    "native_inverse": 5.044228672883464e-16,
+    "opening_a": [
+      4.27512825676143,
+      0.49555216603213137,
+      -2.9470434749072902
+    ],
+    "opening_b": [
+      7.27512825676143,
+      2.0729565250927093,
+      -0.09555216603213146
+    ],
+    "opening_to_slate_separation": 2.9847585955034783,
+    "registered_transverse_letter_orientation": null,
+    "ribbon_minus_opening": 0.025,
+    "slate_point_a": [
+      3.0,
+      2.4,
+      -1.035
+    ],
+    "slate_point_b": [
+      6.0,
+      3.9849999999999994,
+      -2.0
+    ]
+  },
+  "independent_native_fixture": {
+    "angle": {
+      "A": 129.15527366016522,
+      "B": 129.15527366016522
+    },
+    "authored_before_election": {
+      "addresses": 31,
+      "turn": 0
+    },
+    "authored_head": {
+      "address": 1,
+      "identity": "b3aca5bf841ad8daa19e48c674891e494d26a0f360aa966b563ab0e68819dcc3",
+      "material": "card-pretend/8",
+      "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+    },
+    "before_authorship": {
+      "addresses": 0,
+      "turn": 0
+    },
+    "file": {
+      "descriptor": {
+        "id": "xxv-163-31",
+        "revision": "synthetic-xxv-163"
+      },
+      "path": [
+        "bounded-comparison"
+      ]
+    },
+    "filed": {
+      "chaining": {
+        "available_allocation": null,
+        "remaining_allowance": null,
+        "reservation": {
+          "disposition": "retained computational reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+          }
+        },
+        "returned": null,
+        "secured": null,
+        "source": "Globular reservations FOR Projectioning",
+        "used": null
+      },
+      "head": {
+        "authoredPredecessor": null,
+        "originating": "civic-registration.json#/registration/inscription/letters",
+        "projected": {
+          "direction": [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          "point": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+      },
+      "holds": {
+        "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+        "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+        "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+        "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+      },
+      "phase": "filed",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "receipt": {
+        "material": "card-pretend/8",
+        "revision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+        "turn": 1
+      },
+      "receiver": [
+        0.0,
+        0.0
+      ],
+      "stringing": {
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "gathered": null,
+        "issued": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "released": null,
+        "remaining_supply": null,
+        "returned": null,
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+        },
+        "secured": null
+      },
+      "tail": {
+        "charts": {
+          "A": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "B": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "direction": [
+              0.6385514145359776,
+              0.3357317510046105,
+              0.6924855827824001
+            ],
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          }
+        },
+        "direction": [
+          0.6385514145359777,
+          -0.6924855827823999,
+          0.3357317510046103
+        ],
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+    },
+    "head": {
+      "authoredPredecessor": null,
+      "draftRevision": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+      "frame": {
+        "basis": [
+          [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          [
+            -0.4693081143855965,
+            0.8597332918765335,
+            -0.2015156584758992
+          ],
+          [
+            -0.7470003595947414,
+            -0.2648377667565016,
+            0.6097962119140756
+          ]
+        ],
+        "origin": [
+          4.648628436558801,
+          0.6279710494103822,
+          -3.251941580864328
+        ]
+      },
+      "originating": "civic-registration.json#/registration/inscription/letters",
+      "projected": {
+        "direction": [
+          0.47089314768550505,
+          0.43671457971834265,
+          0.7665115911219273
+        ],
+        "point": [
+          4.27512825676143,
+          0.49555216603213137,
+          -2.9470434749072902
+        ],
+        "toward": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+    },
+    "mounted_support": null,
+    "prepared": {
+      "chaining": {
+        "available_allocation": null,
+        "remaining_allowance": null,
+        "reservation": {
+          "disposition": "prospective reservation",
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+          }
+        },
+        "returned": null,
+        "secured": null,
+        "source": "Globular reservations FOR Projectioning",
+        "used": null
+      },
+      "head": {
+        "authoredPredecessor": null,
+        "originating": "civic-registration.json#/registration/inscription/letters",
+        "projected": {
+          "direction": [
+            0.47089314768550505,
+            0.43671457971834265,
+            0.7665115911219273
+          ],
+          "point": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+      },
+      "holds": {
+        "chaining": "The Road reserves geometry. Actual allocation and securing need a separate signed material receipt.",
+        "ordinary_correspondence": "same-occurrence native correspondence unqualified",
+        "stringing": "Opening stock, payout and remaining supply need an authorized measured issue and gather on the supported route.",
+        "wall_pin": "The historical Seventeenth Wall pin retains TERM, Line, Head, Tail, last toe and Road. This elected receiver lacks its signed continuation."
+      },
+      "phase": "prepared",
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "receipt": null,
+      "receiver": [
+        0.0,
+        0.0
+      ],
+      "stringing": {
+        "appointment": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "gathered": null,
+        "issued": null,
+        "opening_supply": null,
+        "paid_out": null,
+        "released": null,
+        "remaining_supply": null,
+        "returned": null,
+        "road": {
+          "chord": 3.318600685547896,
+          "developed": 3.592112571238583,
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+        },
+        "secured": null
+      },
+      "tail": {
+        "charts": {
+          "A": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "direction": [
+              0.6385514145359777,
+              -0.6924855827823999,
+              0.3357317510046103
+            ],
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "B": {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "direction": [
+              0.6385514145359776,
+              0.3357317510046105,
+              0.6924855827824001
+            ],
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          }
+        },
+        "direction": [
+          0.6385514145359777,
+          -0.6924855827823999,
+          0.3357317510046103
+        ],
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981"
+    },
+    "receiver": [
+      "rooming:pretend/01/pocketing/02",
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "receiver_a": {
+      "inside": true,
+      "parameter": 0.9999999999999999,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "signed": 0.40187368210655683,
+      "uv": [
+        0.5,
+        0.5
+      ]
+    },
+    "receiver_b": {
+      "inside": true,
+      "parameter": 1.0000000000000002,
+      "point": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "signed": 0.4018736821065566,
+      "uv": [
+        0.5,
+        0.5
+      ]
+    },
+    "reverse_a": [
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      [
+        4.519750077955546,
+        2.4731790671944003,
+        -1.5525637163756123
+      ],
+      [
+        3.9788823931769075,
+        2.6392377215706224,
+        -1.9953320975813424
+      ],
+      [
+        3.459013423462734,
+        2.614208282968721,
+        -2.490463056130661
+      ],
+      [
+        3.0,
+        2.4,
+        -3.0
+      ]
+    ],
+    "reverse_b": [
+      [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      [
+        8.039645899706738,
+        3.8229345874265683,
+        -1.7274600404068963
+      ],
+      [
+        7.519750077955546,
+        3.4674362836243873,
+        -2.0731790671944004
+      ],
+      [
+        6.9788823931769075,
+        3.024667902418657,
+        -2.2392377215706225
+      ],
+      [
+        6.459013423462734,
+        2.5295369438693385,
+        -2.214208282968721
+      ],
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ]
+    ],
+    "road": {
+      "chord": 3.318600685547896,
+      "developed": 3.592112571238583,
+      "identity": "ribbon-source-25",
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+    },
+    "tail": {
+      "charts": {
+        "A": {
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "from": [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "direction": [
+            0.6385514145359776,
+            0.3357317510046105,
+            0.6924855827824001
+          ],
+          "from": [
+            8.039645899706738,
+            3.8229345874265683,
+            -1.7274600404068963
+          ],
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        }
+      },
+      "direction": [
+        0.6385514145359777,
+        -0.6924855827823999,
+        0.3357317510046103
+      ],
+      "from": [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "precedingBendDegrees": 15.969717576977446
+    },
+    "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+    "turn": 1
+  }
+}

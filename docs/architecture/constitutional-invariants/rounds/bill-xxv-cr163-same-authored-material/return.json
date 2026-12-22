@@ -1,0 +1,235 @@
+{
+  "entry": {
+    "commit": "ea4c683a97a3ce1dbf557131f4351f88a61815ab",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr163-same-authored-material/entry.json"
+  },
+  "candidate": "379a38ec0845eccb426a1169dcd8e31c17c43392",
+  "executable": {
+    "commit": "980c18ca2f7a4d612550f34395a564460f9ed5ce",
+    "profile": "Bill documentary baseline; exact Gobbs entering 7d1d0c15 / c6a7ee9f and separately recorded verified successors."
+  },
+  "register": {
+    "commit": "379a38ec0845eccb426a1169dcd8e31c17c43392",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxv-cr163-same-authored-material/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Carry the originating common CENTER and governing source authority."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Keep consequential RE-STEPPING held for signed, finite, supported same-occurrence placement and the existing election."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Keep independent Sounding within Earline custody and the acknowledged Rod requirements."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve the authored text, exact word and position order, and source identity."
+    },
+    "CI-118": {
+      "standing": "held",
+      "account": "The finite computational Tail and same authored address 1 Head association close in their own source scopes. Actual common Cage-to-Screen, FT/TF support, Toe Loop mount and physical receiving closure remain unregistered."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "One authorized originating computational receipt per fixture, unchanged other owner, repeat B/A receipt without material debit and no duplicate TURN or roll."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Keep integrated Projectioning Law and protected Registry correction held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "B-first signed inverse, one same address identity, separated reflection and Door/endpoint substitutions, exact comparison view Return. CR-163 elected retention has an entering opt-in witness; native default implementation remains Gobbs construction."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "44 focused native tests on 7d1d0c15 and byte-exact repeated source probe. B-first guarded /02 inverse, valid authored address 1, finite receiver, foreign occurrence and duplicate roll and TURN refusal, distinct wrong Door, P separation, mirror and unqualified finite load.",
+      "evidence": {
+        "commit": "379a38ec0845eccb426a1169dcd8e31c17c43392",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected entering 31-address phase/selector and reload, independent 17/31 originators and retained receipts with no extra debit, A/B opt-in retention and baseline reconstruction, pending and delayed exit, exact Return and focus. Elected retention as default awaits a sealed implemented successor. Standalone speech unexecuted.",
+      "evidence": {
+        "commit": "379a38ec0845eccb426a1169dcd8e31c17c43392",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline independent operative Sounding remains in that Office custody. Prior exact Head/Tail returns retain their independent scope."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Tested private local synthetic Chromium. GitHub publication is documentary."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "137-dependency Entry preflight and exact entering Gobbs receipt passed. Documentary Bill scope only.",
+      "evidence": {
+        "commit": "379a38ec0845eccb426a1169dcd8e31c17c43392",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/same-material-cr163-xxv.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. RE-SOUNDING PENDING UN-BUTTONING. NO MOTOR TURN WITHOUT RE-STEPPING.",
+    "Source-bound mounted Cage/Slate and Screen passage, fitted same-occurrence Tail/Head and FT/TF support, stock, registry, release and actual acceptance remain held where unqualified.",
+    "Independent view retention for the same Inspectioning is elected under CR-163. Machine-side S-E-A-M and support retain their scope. ONE Flag with XXVI. ONE Rod last evidenced Head A at S."
+  ]
+}
