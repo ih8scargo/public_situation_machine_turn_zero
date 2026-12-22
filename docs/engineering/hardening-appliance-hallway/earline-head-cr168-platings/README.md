@@ -34,4 +34,6 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 
 [TWO Circle CENTERs, common Crossing and STANDING UP BY ONE](two-centers.md) adds the shared endpoint, the signed carried ZERO comparison and the Head A support and acquisition qualifications.
 
+[HALF FOR HERE, HALF FOR OVER ACROSS and COB Tip](half-cob.md) adds five source Platings on the Groundward and prepared HALFs, finite Tip comparisons, Sacral PITTONING, ROOMING and the same elected COB.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**

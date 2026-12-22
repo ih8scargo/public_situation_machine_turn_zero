@@ -877,3 +877,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 · Head A · [Two Circle CENTERs, common Crossing and STANDING UP BY ONE](earline-head-cr168-platings/two-centers.md) · [Signed source evidence](earline-head-cr168-platings/two-centers-evidence.json).
 
 - Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal HALFs, COB tip and Sacral THREE](../../architecture/inspectioning/one-working-machine/cr168-tail-b/half-tip-supplement.md) · finite R58 patch, opposed tip offsets, opposing Groundward bounds and held transport.
+
+- Continuing CR-168 · Head A · [HALF FOR HERE, HALF FOR OVER ACROSS and COB Tip](earline-head-cr168-platings/half-cob.md) · [Signed native evidence](earline-head-cr168-platings/half-cob-evidence.json).
