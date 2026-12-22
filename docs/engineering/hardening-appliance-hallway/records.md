@@ -799,3 +799,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [Seated camera orbit, fixed Eye, retained 17 and 31, and exact Return](earline-tail-cr162-seated-yaw/README.md) · [Baseline and independent chart retention comparison](earline-tail-cr162-seated-yaw/evidence.json) · exact 10429fed8 / a2961cf5; 54 focused tests, no new detents and no governing camera policy change.
 
 - Continuing CR-162 seated-yaw corrective · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-seated-yaw-receiving.md) · entering 10429fed8 / a2961cf5. Human-directed optical closure withdrawn.
+
+- Continuing CR-162 seated-yaw corrective · EARLINE FROM HERE, Head A · [Seated orbit, A/B Return and the Light corrective](earline-head-cr162-seated-yaw.md) · [Baseline camera and candidate evidence](earline-head-cr162-seated-yaw.json) · exact 10429fed8 / a2961cf5, 24 focused native tests.
