@@ -78,7 +78,6 @@ try {
     })
     const pane = await survey.evaluate(measure)
     if (!baseline) assert.ok(pane.width <= pane.viewport && pane.scrollWidth <= pane.viewport, JSON.stringify(pane))
-    await act(tuple.locator('[data-tuple-action="survey-return"]'))
     const leaves = tuple.locator("[data-tuple-curved-leaves]")
     await open(leaves)
     await leaves.locator("[data-leaves-reference]").selectOption("seat_back_front")
@@ -87,6 +86,8 @@ try {
     const leafPane = await leaf.evaluate(measure)
     if (!baseline) assert.ok(leafPane.width <= leafPane.viewport && leafPane.scrollWidth <= leafPane.viewport,
       JSON.stringify(leafPane))
+    await act(leaves.locator(":scope > summary"))
+    await act(tuple.locator('[data-tuple-action="survey-return"]'))
     await act($("conjoint").locator(":scope > summary"))
     await open(native)
     await establishedPhase("rest")
