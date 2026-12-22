@@ -1688,3 +1688,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-173 · GREEN Standing and TWO Tails
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-two-tails/entry.json). VIEW B first for the appointed Monitor, eight Purchasing comparisons, reverse Detent offers and owner-local Tail reference.
+
+[Independent CR-173 GREEN and TWO Tails Return](bill-xxii-janusite-atlas/cr173-xxv/README.md) · [Signed operands](bill-xxii-janusite-atlas/cr173-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-two-tails/return.json). XXV-44–46 carry eight Purchasing routes and finite refusals, the appointed Monitor CENTER and exact bounded OFFSET replay, and two independent Tail records with optional reverse Detent offers.
