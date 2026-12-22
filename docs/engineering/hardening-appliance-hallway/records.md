@@ -1599,3 +1599,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Continuing CR-166 Hailing Marble TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/hailing-marble-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-hailing-marble/entry.json). Reverse the Hailing Marble approach, its owner-local registration and the distinct phases at the Encounteringmenting Wharf.
+
+## Bill Green XXVI · CR-166 Engineering Return and Hailing Marble
+
+[Signed Engineering Return](bill-xxii-janusite-atlas/two-toe-stitchings-cr166-xxvi.md) · [Detached readout](bill-xxii-janusite-atlas/cr166-toes/readout.html) · [Numerical sections](bill-xxii-janusite-atlas/cr166-toes/evidence.json) · [Supplement receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7937555478) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr166-two-toes/return.json). Both ordered workshop Toes and the separate guide are recovered. The retained A Head still lacks a signed Toe pair and Doll frame. The signed Wharf leg and finite Table cuts keep the existing Elevator, FIVE and Pocketing sources distinct.
