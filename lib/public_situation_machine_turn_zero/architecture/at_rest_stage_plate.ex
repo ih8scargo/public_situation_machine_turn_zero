@@ -1,0 +1,212 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
+  @moduledoc "Signed NINTH Stage, Near Aperture, guide and Lily Pad comparisons."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestEmbodying,
+    AtRestRestep,
+    CardRelationings,
+    ClaspedSections,
+    Computatorium,
+    ProjectioningManifold
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @authority "8b2bb6a395dc30c5e09c8f55bc16d5a5d2221cf3"
+
+  def read(tuple, reading, cards) do
+    chart = tuple.chart
+    sign = &CardRelationings.point(&1, chart)
+    vector = &ClaspedSections.vector(&1, chart)
+    gallery = tuple.reciprocal_gallery.views[chart]
+    floor = tuple.center.frames.machine
+    aperture = tuple.ninth_crossing.aperture
+    cross_rays = tuple.ninth_crossing.reference_lines
+    [u, v] = aperture.basis
+    surface_normal = unit(cross(u, v))
+    [_x, _z, up] = floor.axes
+    rail = Computatorium.vertical_rail()
+    body = tuple.gallery_handle.bodies.a.landmarks
+    pupil = tuple.four_points.upper.native["eye"]["origin"]
+    [old | _] = tuple.toe_curvature.letters
+    [guide_tangent, guide_across] = [old.frame.tangent, old.frame.transverse]
+    historical_normal = unit(cross(guide_tangent, guide_across))
+    native_doors = tuple.gallery_handle.gallery.surveyed
+    rooming_sectors = bearings(native_doors)
+
+    near = %{
+      source: aperture.source,
+      area: aperture.area,
+      near: aperture.near,
+      far: aperture.far,
+      normal: surface_normal,
+      eye: cross_rays.near_eye,
+      independent_light: cross_rays.near_light
+    }
+
+    %{
+      authority: @authority,
+      chart: chart,
+      build: tuple.state.build,
+      turn: tuple.state.turn,
+      frame: floor,
+      seat: body["seat"],
+      sacral: body["sacral"],
+      hips: [body["Lhip"], body["Rhip"]],
+      elbows: %{right: body["Relbow"], left: body["Lelbow"], mounted: nil},
+      eye: pupil,
+      ninth: reading.appointed_body.ninth.origin,
+      fixed_reference: reading.sixth_to.xt_to_xt.seated_bar.signed,
+      cup: AtRestRestep.wharf_receiving(),
+      computers: Map.take(reading.computing, [:real_real, :real_pretend, :pretend_pretend]),
+      documents: Map.take(tuple.cubical.groundward, [:source, :folder, :file, :pointer]),
+      opening: near,
+      stage: %{
+        hub: sign.(rail.pinning),
+        roof: sign.(rail.roof),
+        doors:
+          Enum.map(gallery.doors, fn door ->
+            native = Enum.find(native_doors, &(&1.id == door.id))
+            sector = Map.fetch!(rooming_sectors, door.id)
+
+            door
+            |> Map.take([:id, :source, :floor, :jamb, :from_here, :toward_here, :reception])
+            |> Map.merge(%{
+              bearing_degrees: native.angle_deg,
+              sector: sector,
+              finite: door.roundabout.intersection,
+              prospects:
+                Enum.filter(gallery.fixed.receivers, &(&1.id in door.reception.native_prospects))
+            })
+          end),
+        floor: Map.take(tuple.groundward_gallery.levels, [:ground, :Seat, :SIX_roof]),
+        mounted_pocket: nil
+      },
+      guide: %{
+        floor_normal: up,
+        near_normal: surface_normal,
+        candidate_axis: unit(cross(up, surface_normal)),
+        unsigned_normal_angle: degrees(up, surface_normal),
+        directed_eye: cross_rays.near_eye,
+        standing_up: cross_rays.standing_from,
+        historical_source: tuple.toe_curvature.source,
+        historical_normal: historical_normal,
+        historical_comparison_angle: degrees(historical_normal, surface_normal),
+        historical_loop: old.guide.points,
+        toe_roll: old.without_guide.crown_displacement,
+        existing_doll_miss: tuple.toe_curvature.doll.direct_miss,
+        whole_guide_to_material: nil
+      },
+      courses: courses(tuple, near),
+      reciprocal: lily(tuple, cards, vector),
+      admitted: %{
+        position: tuple.ninth_crossing.where,
+        received: Map.take(tuple.state, [:acquired, :material]),
+        physical: nil
+      }
+    }
+  end
+
+  defp bearings(doors) do
+    ordered = Enum.sort_by(doors, & &1.angle_deg)
+    first = hd(ordered)
+    last = List.last(ordered)
+
+    cyclic =
+      [%{last | angle_deg: last.angle_deg - 360} | ordered] ++
+        [%{first | angle_deg: first.angle_deg + 360}]
+
+    cyclic
+    |> Enum.chunk_every(3, 1, :discard)
+    |> Map.new(fn [before, door, after_door] ->
+      low = (before.angle_deg + door.angle_deg) / 2
+      high = (door.angle_deg + after_door.angle_deg) / 2
+
+      {door.id,
+       %{
+         from: low,
+         toward: high,
+         span: high - low,
+         previous_spacing: door.angle_deg - before.angle_deg,
+         next_spacing: after_door.angle_deg - door.angle_deg,
+         scope: "Comparative neighbors bisected from surveyed bearings, no physical boundary"
+       }}
+    end)
+  end
+
+  defp courses(tuple, near) do
+    ring = tuple.groundward_gallery.ring
+    root = "AtRestGroundwardGallery.read/3 · common ordered Ring samples"
+
+    Map.new([vertical: ring.helical, lateral: ring.table_rim], fn {name, points} ->
+      route =
+        points
+        |> Enum.chunk_every(2, 1, :discard)
+        |> Enum.reduce(%{length: 0.0, crossings: []}, fn [a, b], acc ->
+          d = sub(b, a)
+
+          intersections =
+            for {face, office} <- [{near.near, :near}, {near.far, :far}],
+                %{parameter: t} = hit <- [ProjectioningManifold.incidence(face, a, d)],
+                t >= 0 and t <= 1 do
+              %{
+                office: office,
+                result: if(hit.inside, do: :hit, else: :miss),
+                point: hit.point,
+                uv: hit.uv,
+                parameter: t
+              }
+            end
+
+          %{length: acc.length + norm(d), crossings: acc.crossings ++ intersections}
+        end)
+
+      {name, Map.merge(route, %{source: root, path: points, occupied: nil})}
+    end)
+  end
+
+  defp lily(tuple, cards, vector) do
+    inherited = AtRestEmbodying.read(cards).lily
+    pads = tuple.groundward_gallery.lily
+    {first, second} = List.to_tuple(pads.intervals)
+    [first_pad, second_pad] = pads.lily_points
+    [bar_from, bar_to] = tuple.akimbo.holding.bar
+    bar = sub(bar_to, bar_from)
+
+    %{
+      ordered: [4, 3, 3, 4],
+      reciprocal_ordered: [4, 3, 3, 4],
+      pads: [first_pad, second_pad],
+      directions_dot: pads.appointed_pair_dot,
+      opposed_dot: pads.opposed_control_dot,
+      endpoints: [first, second],
+      historical: inherited.intervals,
+      source: inherited.source,
+      gap: norm(sub(hd(second), List.last(first))),
+      developing_labels: %{
+        paired: [0.28, 0.28],
+        two: 0.14,
+        subdivision: "SEVEN and TWO",
+        units: nil
+      },
+      distinct_diagonal: :math.sqrt(8),
+      bar: [bar_from, bar_to],
+      bar_direction: unit(bar),
+      bar_reverse: unit(scale(bar, -1)),
+      returned_axes: vector.([1, 0, 0]),
+      phrase: "THIS ONE MACHINE FOR EVERYONE",
+      filed_for: "THIS ONE MACHINE FOR EVERY ONE",
+      filed_four: "THIS ONE MACHINE FOUR EVERY ONE",
+      inscription_source: "braining-stemming-cr150-xxxvi.md · WHAT FOR UPON WHAT FOR",
+      four_scope: %{centered_intervals: 16, centered_addresses: 17, mounted_face_binding: nil},
+      separate_screen_line: %{extent: 4, area: 0, normals_degrees: 50.986759909},
+      actual_binding: nil
+    }
+  end
+
+  defp degrees(a, b) do
+    value = dot(a, b) / (norm(a) * norm(b))
+    :math.acos(max(-1, min(1, value))) * 180 / :math.pi()
+  end
+end

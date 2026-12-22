@@ -1586,6 +1586,7 @@
               <button type="button" data-tuple-action="reciprocal-return">Return from reciprocal Gallery</button>
               <button type="button" data-tuple-action="five-seven">Read FIVE and SEVEN territories</button>
               <button type="button" data-tuple-action="authored-addresses">Read ordered authored addresses</button>
+              <button type="button" data-tuple-action="stage-plate">Inspect the Situationing Stage and Near Aperture</button>
               <button type="button" data-tuple-action="toe-curvature">Inspect Toe Stitchings and COB Return</button>
               <button type="button" data-tuple-action="airiness-doll">Regard DOWN or UP with the AIRINESS GAUGE</button>
               <button type="button" data-tuple-action="four-points">Inspect FOUR points and supporting relations</button>
@@ -1708,6 +1709,47 @@
             <button type="button" data-tuple-action="address-previous" disabled>Previous authored address</button>
             <button type="button" data-tuple-action="address-next" disabled>Next authored address</button>
             <p data-tuple-address-status role="status"></p>
+            <details data-tuple-stage-plate>
+              <summary>NINTH · Situationing Stage and Near Aperture</summary>
+              <div class="at-rest-draft-actions">
+                <label>Regarding plate
+                  <select data-stage-plate data-stage-choice="plate">
+                    <option value="plan">Whole Diorama · Groundward Gallery plan</option>
+                    <option value="computing">Three Computers and two Folder Files</option>
+                    <option value="near">Near Aperture · LOCK and RE-STEP</option>
+                    <option value="guide">Whole Guide and 90° Bearinging</option>
+                    <option value="courses">Vertical and lateral Return courses</option>
+                    <option value="lily">Reciprocal Lily Pads and Bar</option>
+                    <option value="lesson">Teacher and Student Regarding</option>
+                  </select>
+                </label>
+                <label>Gallery ROOMING <select data-stage-door data-stage-choice="door"></select></label>
+                <label>Stage Pocketing preview <select data-stage-pocket data-stage-choice="pocket"></select></label>
+                <label>Return comparison
+                  <select data-stage-course data-stage-choice="course">
+                    <option value="vertical">Inherited vertical helix</option>
+                    <option value="lateral">Side course at Table level</option>
+                  </select>
+                </label>
+                <label>Lesson office
+                  <select data-stage-role data-stage-choice="role">
+                    <option value="teacher">Teacher · Furnishing Traversaling</option>
+                    <option value="student">Student · Traversaling Furnishing</option>
+                  </select>
+                </label>
+                <button type="button" data-stage-reset>Restore this Stage comparison</button>
+              </div>
+              <p data-stage-status role="status"></p>
+              <svg data-stage-diagram viewBox="0 0 560 290" aria-label="Surveyed Gallery Floor and spokes" role="img" style="width:100%;background:#182a30"></svg>
+              <pre data-stage-reading tabindex="0" aria-label="Signed Situationing Stage plate" style="white-space:pre-wrap"></pre>
+              <div class="at-rest-draft-actions">
+                <button type="button" data-stage-jump="rooming">Go to native ROOMING</button>
+                <button type="button" data-stage-jump="near">Focus the Near Aperture</button>
+                <button type="button" data-stage-jump="lock">Go to native LOCK and RE-STEP</button>
+                <button type="button" data-stage-jump="apron">Go to Understage and RE-CLASPING</button>
+                <button type="button" data-stage-jump="lesson">Go to Observationing Harbor for a Lesson</button>
+              </div>
+            </details>
             <details data-tuple-toe-curvature>
               <summary>TWO Toe Stitchings · COB Return</summary>
               <div class="at-rest-draft-actions">
