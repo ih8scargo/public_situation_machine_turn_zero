@@ -6,6 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CagingPassage do
 
   @workshop JanusiteInheritance.model(JanusiteInheritance.new())
 
+  def specimen, do: @workshop
+
   def read(cards, chart) do
     point = &CardRelationings.point(&1, chart)
     source = @workshop.source_line
