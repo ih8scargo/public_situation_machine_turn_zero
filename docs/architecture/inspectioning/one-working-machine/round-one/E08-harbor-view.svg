@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1628" width="500" role="img" aria-labelledby="title">
+<title id="title">E08-harbor-view Harbor · square Eye view</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">E08-harbor-view   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Harbor · square Eye view</text>
+<text class="status" x="24.00" y="122.00">Fixed Eye · /02 and /01 · static</text>
+<text class="status" x="24.00" y="143.00">Comparisoning</text>
+<text class="label" x="24.00" y="178.00">ROOMING/02  /  same square projection</text>
+<rect class="frame" x="75.00" y="192.00" width="350.00" height="350.00"/>
+<polyline points="250.00,410.75 296.48,399.81" fill="none" stroke="#176357" stroke-width="1.5"/>
+<polyline points="296.48,399.81 339.63,384.07" fill="none" stroke="#176357" stroke-width="1.5"/>
+<polyline points="291.10,430.43 326.64,434.42" fill="none" stroke="#674480" stroke-width="1.5"/>
+<polyline points="326.64,434.42 326.64,349.63" fill="none" stroke="#674480" stroke-width="1.5"/>
+<polyline points="326.64,349.63 291.10,350.65" fill="none" stroke="#674480" stroke-width="1.5"/>
+<polyline points="291.10,350.65 291.10,430.43" fill="none" stroke="#674480" stroke-width="1.5"/>
+<circle cx="308.33" cy="367.00" r="4" fill="#67645c"/>
+<circle cx="152.78" cy="367.00" r="4" fill="#67645c"/>
+<circle cx="339.63" cy="384.07" r="4" fill="#176357"/>
+<circle cx="308.33" cy="367.00" r="4" fill="#674480"/>
+<text class="label" x="24.00" y="569.00">Green: inlet · purple: elected Door</text>
+<text class="copy" x="24.00" y="595.00">The elected center lies inside this square. Grey</text>
+<text class="copy" x="24.00" y="618.00">marks and Seat stock share the same fixed Eye</text>
+<text class="copy" x="24.00" y="641.00">and ±1 tangent bounds.</text>
+<text class="label" x="24.00" y="674.00">ROOMING/01  /  same square projection</text>
+<rect class="frame" x="75.00" y="688.00" width="350.00" height="350.00"/>
+<polyline points="250.00,906.75 296.48,895.81" fill="none" stroke="#176357" stroke-width="1.5"/>
+<polyline points="296.48,895.81 339.63,880.07" fill="none" stroke="#176357" stroke-width="1.5"/>
+<circle cx="308.33" cy="863.00" r="4" fill="#67645c"/>
+<circle cx="152.78" cy="863.00" r="4" fill="#67645c"/>
+<circle cx="339.63" cy="880.07" r="4" fill="#176357"/>
+<text class="label" x="24.00" y="1065.00">Green: inlet · purple: elected Door</text>
+<text class="copy" x="24.00" y="1091.00">The elected center is beyond the right edge in</text>
+<text class="copy" x="24.00" y="1114.00">this square. Grey marks and Seat stock share the</text>
+<text class="copy" x="24.00" y="1137.00">same fixed Eye and ±1 tangent bounds.</text>
+<text class="label" x="24.00" y="1170.00">Native FOUR  /  separate frame</text>
+<rect class="frame" x="24.00" y="1183.00" width="452.00" height="188.00"/>
+<polyline points="193.48,1333.00 299.88,1333.00 299.88,1200.00 193.48,1200.00 193.48,1333.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="246.68" cy="1266.50" r="4" fill="#235880"/>
+<circle cx="306.52" cy="1266.50" r="4" fill="#ac4629"/>
+<polyline points="43.00,1353.00 109.50,1353.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="121.50" y="1358.00">1 EX-TENT</text>
+<polyline points="24.00,1394.00 40.00,1394.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1399.00">Finite FOUR face</text>
+<polyline points="252.00,1394.00 268.00,1394.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1399.00">Received center</text>
+<polyline points="24.00,1417.00 40.00,1417.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="1422.00">Outside control</text>
+<text class="status" x="24.00" y="1465.00">Actual available Regard</text>
+<text class="copy" x="24.00" y="1491.00">The surveyed inlet and native FOUR read</text>
+<text class="copy" x="24.00" y="1514.00">separately. The latter takes the R59 ray at t=1.</text>
+<text class="copy" x="24.00" y="1537.00">The gauge still crosses occupied back stock.</text>
+<path d="M24 1566.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1589.00">Static seated Eye projection · surveyed inlet · exact R59</text>
+<text class="small" x="24.00" y="1607.00">positive and exterior FOUR operands</text>
+</svg>

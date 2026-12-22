@@ -83,3 +83,15 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | **J168-42 · One held return through the Crossing** · [H04](H04-conjoint-half-tip.svg) | Two Circle CENTERs, disjoint disk sections and shared W remain. Straight Ribbon and Bar refusals leave C1/C2 open. | Register actual supported same-COB movement with finite tip and both ordered contacts, qualified release and returned Regard before claiming Groundward acquisition. |
 
 [Signed HALF and Tip Return](half-tip.md)
+
+## CR-169 · Roddings · FIFTH · Harbor
+
+| Joint and plate | Filed disposition | Smallest next operand |
+| --- | --- | --- |
+| **J169-01 · Elected Door→Post and Ring rise** · [A14](A14-roddings.svg) | All eight Door cuts carry into their own Post centerline and return over 9.47 EX-TENTS. Outgoing +Y is tangent to the finite Door face. Posts are still 3.109–3.255 from their bearing-nearest Ring bases. | Measure the supported directed turn through the actual Door, and an oriented mount from the Post to the prescribed Ring rise. |
+| **J169-02 · One Purchasing Point at FIFTH** · [C04](C04-fifth.svg) | Individual Post outputs carried in two directions miss common FIFTH. Direct reverse misses all eight finite WEDGING faces. Named Table source rises within the bore. | Survey the elected Ring-to-FIFTH directed patch with actual stock and support into the same registered Point. |
+| **J169-03 · FORE-oblique Regarding and occupied Mixing** · [B08](B08-fore-oblique.svg) | U3 and /02 clear the checked bodies and cabinet bars. Six rotated alternatives touch bars. Valve accepts a mathematical cut while closed Pan obstructs the directed passage. | Measure the installed elected view axis and remaining local stock. File occupied contact, signed clearance and exact Return on the same marked medium through Pan and Valve. |
+| **J169-04 · Harbor view and fixed obstructions** · [E06](E06-harbor-plan.svg) · [E07](E07-harbor-seat.svg) · [E08](E08-harbor-view.svg) | Same /01 and /02 marks are carried through the plan, Seat and square Eye comparison. Native FOUR receives R59 and the independent Gauge remains blocked by the Seat-back. | Recover the actual NINTH optical transform and supported inlet for the elected ROOMING. |
+| **J169-05 · Reciprocal diameter and marked HALF** · [F09](F09-diameter-return.svg) | Separate TWO and 2.175 comparisons hit the signed Axle/Seat and sacral references. Reverse restores the diameter. | Show actual reciprocal Bearing selecting the diameter and one traceable HALF through the loaded support and guarded phase Return. |
+
+[CR-169 signed Return](cr169.md) · [Eight-row course register](cr169-roomings.csv) · [XXV reciprocal companion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/667db0efc3ffade28c97af52f5215fc544a352b0/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr169-xxv/README.md)

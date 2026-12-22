@@ -152,6 +152,30 @@ The continuing PRINT distinguishes HALF OUT toward UP BY ONE from the whole ONE 
 
 [half-tip-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4cdf68bd89932da62aaa30cdee6552586d11fffa/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/half-tip-supplement.md
 
+## CR-169 · EIGHT Roddings, common FIFTH and Harbor
+
+Eight fixed Door and Post references with one elected ROOMING. The native FOUR Regard carries its actual cut into the next R59 leg. The fitted join from the threshold Posts to the Ring and prepared FIFTH remains open. [Exact Human PRINT][cr169-print]
+
+| Plate | Regard |
+| --- | --- |
+| [A14 · EIGHT Roddings](A14-roddings.svg) | Uneven surveyed bearings, eight 45° rises and the first unmatched feet. |
+| [B08 · FORE-oblique Seat](B08-fore-oblique.svg) | Original U3, rotated ROOMING trials, occupied bars and the Pan refusal. |
+| [C04 · Common FIFTH](C04-fifth.svg) | Eight independent endpoints, alternative Door bearings and the Table bore. |
+| [E06 · Harbor plan](E06-harbor-plan.svg) | Matched /02 and /01 elections with the same surveyed inlet and fixed stock. |
+| [E07 · Harbor Seat section](E07-harbor-seat.svg) | Elected mark, rising Post, Seat Pan and Seat-back obstruction. |
+| [E08 · Square Harbor Regard](E08-harbor-view.svg) | Fixed Eye projection of the same marks and independent native FOUR Regard. |
+| [F09 · Diameter Return](F09-diameter-return.svg) | B first, independent A, TWO and 2.175 translations and exact inverse. |
+| [H05 · Conjoint joined course](H05-courses-return.svg) | Joined Door/Post and FOUR/R59 references, fitment breaks and Return. |
+
+[Signed Return](cr169.md) · [Eight Door rows](cr169-roomings.csv) · [Exact operands](cr169-evidence.json) · [Joint register](joints.md#cr-169--roddings--fifth--harbor) · [XXV-27–29 reciprocal Platings][cr169-xxv] · [Head A’s fore and Harbor Platings][cr169-head] · [Tail B’s connected Harbor and Return][cr169-tail]
+
+[cr169-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cfb7da216f0abc11dd1d13d75ca4d5a1024f0c90/docs/correspondencing/conjoint-cr169-eight-roddings-one-fifth-fore-oblique-harbor-2026-12-22.md
+
+[cr169-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/667db0efc3ffade28c97af52f5215fc544a352b0/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr169-xxv/README.md
+
+[cr169-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ce6a05d13b282fdcffcd1f6a4205ab95a9e10ccf/docs/engineering/hardening-appliance-hallway/earline-head-cr169/README.md
+[cr169-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e33c5618881db63a248b26b62ac645b8eada9458/docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
