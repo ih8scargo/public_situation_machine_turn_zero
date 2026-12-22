@@ -1373,6 +1373,18 @@
           <button type="button" data-conjoint-action="A" disabled>Regard FROM HERE</button>
           <button type="button" data-conjoint-action="B" disabled>Regard FROM OVER ACROSS</button>
           <button type="button" data-conjoint-action="return" disabled>Exact Return</button>
+          <details data-seated-yaw>
+            <summary>Seated yaw and view comparison</summary>
+            <label>
+              <input type="checkbox" data-seated-yaw-compare disabled />
+              Compare keeping each view during this inspection
+            </label>
+            <button type="button" data-seated-yaw-reset disabled>Reset this view to entry</button>
+            <button type="button" data-seated-yaw-pivots disabled>Compare fixed Eye and camera orbit</button>
+            <p data-seated-yaw-status role="status"></p>
+            <pre data-seated-yaw-reading aria-label="Signed pivot comparison" tabindex="0" hidden style="white-space:pre-wrap"></pre>
+          </details>
+
           <button
             :if={@identity == :recognized}
             type="button"

@@ -112,11 +112,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCageRay do
         },
         courses: Enum.map(tuple.gallery_handle.gallery.surveyed, &course(&1, two, seam, light)),
         optical_closure: nil,
+        human_directed_light_return: :withdrawn,
         common_forward_light: nil,
         machine_regarding_light_binding: nil,
         mechanical_reclasping: nil,
         required:
-          "Bind the opening and return to a named regarded address and actual independent Light leg, with positive finite contact on the same COB S-E-A-M."
+          "Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase."
       }
     }
   end

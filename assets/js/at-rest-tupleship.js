@@ -536,7 +536,7 @@ export class AtRestTupleship {
       : office === "handle"
         ? "PRETEND Handle and issuing YT TOWARD YT. The retained terminal stays separate."
         : office === "ray"
-          ? "Architectural TWO is the appointed closing locality. Optical closure held."
+          ? "Architectural TWO is the machine-side seam reference. The Human-directed Light return was withdrawn."
           : office === "cage"
             ? "Letter Cage through Slate and Longhouse AS Near Aperture. Mounted passage held."
             : `${door.id} · ${returned ? "Reciprocal toward HERE" : "From HERE toward the surveyed Door"} · ${door.angle_deg.toFixed(3)}° native bearing`
@@ -548,7 +548,7 @@ export class AtRestTupleship {
       `Both bodies have their own HERE and retain L → S → R, ZERO, Eye, Seat and Screen. Entering body-relative Screen ${format(bodies.a.screen_local)}. Opposed comparison ${format(bodies.b.screen_opposed)}.`,
       `Handle from ${format(handle.ordered_line.from)} toward ${format(handle.ordered_line.toward)}. Length ${handle.ordered_line.length.toFixed(6)} EX-TENTS. Appointed continuation from ${format(handle.issuing_yt.from)} toward ${format(handle.issuing_yt.toward)}.`,
       `Crossing toward Table placement at ${format(handle.placement.at_1_50)}, exactly 1.50 EX-TENTS from ${format(handle.placement.origin)}. The independent projected Footing purchase is ${format(handle.placement.distinct_footing_purchase)}.`,
-      `Ray: “${rays.appointment}”. Architectural TWO retains its own finite face. Numeric two reaches ${format(rays.numerical_two.eye_at_two)}${finite ? `, ${finite.inside ? "inside" : "outside"} the named Near Aperture` : ""}. Architectural TWO is the appointed closing locality. The exact opening and optical closure remain held.`,
+      `Ray: “${rays.appointment}”. Architectural TWO retains its own finite face. Numeric two reaches ${format(rays.numerical_two.eye_at_two)}${finite ? `, ${finite.inside ? "inside" : "outside"} the named Near Aperture` : ""}. Architectural TWO retains the machine-side seam scope. The Human-directed Light return was withdrawn.`,
       ...this.describeCageRay(supplement, rayCourse, office, format),
       gallery.current_authorization, dispositions.unregistered, dispositions.purposeful
     ].join("\n")
@@ -573,7 +573,7 @@ export class AtRestTupleship {
     return [
       `${course.address} finite regarded Door. ${returning ? "Geometric return" : "Outgoing comparison"} ${direction.map(format).join(" toward ")}. Bearing ${format(bearing)}.`,
       `The return ${course.trial_two_on_return ? "reaches the finite TWO face" : "does not reach the finite TWO face"}${hit ? ` at signed parameter ${hit.parameter.toFixed(6)}` : ""}. Neutral Eye-to-SEAM distance ${ray.neutral_seam_distance?.toFixed(6) ?? "unregistered"} EX-TENTS.`,
-      `${order.join(" then ")}. Independent Light origin ${format(ray.independent_light.origin)}. ${ray.required}`
+      `${order.join(" then ")}. Independent Light origin ${format(ray.independent_light.origin)}. ${ray.required} Human-directed Light return ${ray.human_directed_light_return}.`
     ]
   }
 

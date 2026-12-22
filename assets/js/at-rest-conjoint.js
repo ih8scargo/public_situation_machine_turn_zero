@@ -1,6 +1,7 @@
 import {ArrowHelper, Raycaster, BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 import {AtRestTupleship} from "./at-rest-tupleship"
+import {comparePivots} from "./at-rest-orbit"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
 const inscriptionsInk = {reference: 0xaedfff, directed: 0xffd18b, dimension: 0xa4e4cf, comparison: 0xdbbbff, held: 0xf1b2ab}
@@ -30,6 +31,22 @@ export class AtRestConjoint {
     this.cameraProbe = new Raycaster()
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
+    const seated = panel.querySelector("[data-seated-yaw]")
+    this.yawCompare = seated.querySelector("[data-seated-yaw-compare]")
+    this.yawReset = seated.querySelector("[data-seated-yaw-reset]")
+    this.yawPivots = seated.querySelector("[data-seated-yaw-pivots]")
+    this.yawStatus = seated.querySelector("[data-seated-yaw-status]")
+    this.yawReading = seated.querySelector("[data-seated-yaw-reading]")
+    this.inspectionViews = new Map()
+    appliance.listen(this.yawCompare, "change", () => {
+      this.inspectionViews.clear()
+      this.yawStatus.textContent = this.yawCompare.checked
+        ? "Comparison active for this inspection. Each View keeps its own camera pose."
+        : "Ordinary reconstruction restored for the next chart change."
+    })
+    appliance.listen(this.yawReset, "click", () => this.resetInspectionView())
+    appliance.listen(this.yawPivots, "click", () => this.readInspectionPivots())
+
     this.facingStatus = panel.querySelector("[data-conjoint-facing]")
     this.wall = panel.querySelector("[data-seated-wall]")
     this.wallElection = this.wall?.querySelector("[data-wall-elect]")
@@ -644,6 +661,7 @@ export class AtRestConjoint {
 
   disconnect() {
     if (!this.entry || !this.panel.open) return
+    this.clearInspectionViews()
     this.releaseStory(false)
     this.restoreIndex(false)
     this.tupleship.suspend(false)
@@ -709,6 +727,15 @@ export class AtRestConjoint {
         }
         this.fromA = this.resume.fromA
         this.resume = null
+      } else if (this.yawCompare.checked && this.chart && reading.chart !== this.chart) {
+        const departing = copyView(appliance.model.view)
+        this.inspectionViews.set(this.chart, departing)
+        if (this.chart === "A") this.fromA = departing
+        const kept = this.inspectionViews.get(reading.chart)
+        this.restoreInspectionView(reading, kept)
+        if (reading.chart === "A") this.fromA = null
+        this.yawReading.hidden = true
+        this.yawStatus.textContent = `View ${reading.chart} · ${kept ? "kept comparison pose" : "entry pose"}.`
       } else if (reading.chart === "B" && this.chart !== "B") {
         this.fromA = request.view
         if (!independentlyMoved)
@@ -717,6 +744,7 @@ export class AtRestConjoint {
         if (!independentlyMoved) appliance.model.view = this.fromA
         this.fromA = null
       }
+      if (reading.chart !== this.chart) this.yawReading.hidden = true
       this.chart = reading.chart
       this.token = token
       this.draw(reading)
@@ -731,6 +759,53 @@ export class AtRestConjoint {
       this.controls()
       afterRead?.()
     })
+  }
+
+  restoreInspectionView(reading, kept) {
+    if (kept) this.appliance.model.view = copyView(kept)
+    else if (reading.chart === "B")
+      this.appliance.viewFrom(reading.regarding.reciprocal_from, reading.regarding.reciprocal_toward)
+    else this.appliance.model.view = copyView(this.fromA || this.entry.view)
+    this.appliance.invalidate()
+  }
+
+  resetInspectionView() {
+    if (!this.token || this.request || this.bound !== this.appliance.context) return
+    this.releaseStory(false)
+    this.restoreIndex(false)
+    this.restoreCageView()
+    this.tupleship.suspend(true)
+    this.inspectionViews.delete(this.chart)
+    this.restoreInspectionView(this.measurement, this.chart === "A" ? this.entry.view : null)
+    this.yawReading.hidden = true
+    this.yawStatus.textContent = `View ${this.chart} reset to entry.`
+  }
+
+  readInspectionPivots() {
+    if (!this.token || this.request || this.bound !== this.appliance.context) return
+    const view = this.appliance.model.view
+    const {starting, orbit, fixedEye, yawAxis, elevationAxis} = comparePivots(
+      {...view, center: view.center.toArray()},
+      {yaw: view.yaw + Math.PI / 12, elevation: Math.min(view.elevation + Math.PI / 36, Math.PI / 2 - .03)}
+    )
+    const {origin, axes} = this.measurement.tupleship.frame
+    const signed = (v, base) => axes.reduce((point, axis, i) =>
+      point.map((coordinate, j) => coordinate + v[i] * axis[j]), base)
+    const format = vector => vector.map(value => value.toFixed(6)).join(", ")
+    this.yawReading.textContent = [
+      `View ${this.chart}. Signed yaw axis ${format(signed(yawAxis, [0, 0, 0]))}. Signed elevation axis ${format(signed(elevationAxis, [0, 0, 0]))}.`,
+      ...[["Current camera", starting], ["Orbit about fixed target", orbit], ["Look from fixed Eye", fixedEye]].map(([label, pose]) =>
+        `${label} · Eye ${format(signed(pose.eye, origin))} · target ${format(signed(pose.target, origin))} · direction ${format(signed(pose.direction, [0, 0, 0]))} · yaw ${pose.yaw.toFixed(6)} rad · elevation ${pose.elevation.toFixed(6)} rad · range ${pose.range.toFixed(6)} · zoom ${pose.zoom.toFixed(6)}.`)
+    ].join("\n")
+    this.yawReading.hidden = false
+    this.yawStatus.textContent = "Signed comparison ready. The seated locality and live view stand."
+  }
+
+  clearInspectionViews() {
+    this.inspectionViews.clear()
+    this.yawCompare.checked = false
+    this.yawReading.hidden = true
+    this.yawReading.textContent = this.yawStatus.textContent = ""
   }
 
   clearCircuit() {
@@ -2049,6 +2124,8 @@ export class AtRestConjoint {
   }
 
   controls() {
+    const busy = !this.token || Boolean(this.request || this.resume)
+    this.yawCompare.disabled = this.yawReset.disabled = this.yawPivots.disabled = busy
     for (const button of this.panel.querySelectorAll("[data-conjoint-action]")) {
       const action = button.dataset.conjointAction
       button.disabled = action === "return" ? !this.entry :
@@ -2066,6 +2143,7 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
+    this.clearInspectionViews()
     this.storyEntry = null
     this.storyStatus.textContent = ""
     this.indexEntry = null

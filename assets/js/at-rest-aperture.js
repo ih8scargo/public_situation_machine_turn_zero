@@ -21,7 +21,7 @@ import {TwoOriginsRegarding} from "./at-rest-two-origins"
 import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
 import {fitmentTreadmillStep} from "./elementary_opening_fitment.js"
 import {RibbonPreview} from "./at-rest-ribbon"
-import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
+import {orbitOffset, orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
 import {theatrePresentation} from "./at-rest-theatre"
 import {AtRestTamping, RoundaboutRegarding} from "./at-rest-roundabout"
@@ -914,10 +914,8 @@ class Aperture {
   }
 
   draw() {
-    const {center, yaw, elevation, range, zoom} = this.model.view
-    const horizontal = range * Math.cos(elevation)
-    this.camera.position.set(horizontal * Math.sin(yaw), range * Math.sin(elevation),
-      horizontal * Math.cos(yaw)).add(center)
+    const {center, zoom} = this.model.view
+    this.camera.position.set(...orbitOffset(this.model.view)).add(center)
     this.camera.lookAt(center)
     this.camera.zoom = zoom
     this.camera.updateMatrixWorld()

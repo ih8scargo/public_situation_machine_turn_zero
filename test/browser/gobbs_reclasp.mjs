@@ -1179,7 +1179,7 @@ async function regardMotor(actor, firstChart) {
       await output.getByText(/Letter Cage through Slate and Longhouse AS Near Aperture/).waitFor()
       await detail.locator("[data-tuple-survey-details]").getByText(/Cage opening.*Grounded CENTER/s).waitFor()
       await button(pick("ray"))
-      await output.getByText(/Architectural TWO is the appointed closing locality/).waitFor()
+      await output.getByText(/Architectural TWO is the machine-side seam reference.*Human-directed Light return was withdrawn/).waitFor()
       const details = detail.locator("[data-tuple-survey-details]")
       await details.getByText(/Outgoing comparison.*Ray FOR Regarding then independent Light/s).waitFor()
       await pick("back").press("Enter")

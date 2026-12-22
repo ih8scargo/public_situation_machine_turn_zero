@@ -1,0 +1,300 @@
+import assert from "node:assert/strict"
+import {readFile, writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR094_FIXTURE_FILE, "utf8"))
+const retained = JSON.parse(await readFile(process.env.PSM_YAW_RETAINED_FIXTURE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+
+async function approach(profile, touch) {
+  const context = await browser.newContext({
+    viewport: touch ? {width: 390, height: 844} : {width: 1280, height: 920},
+    hasTouch: touch, reducedMotion: "reduce"
+  })
+  const page = await context.newPage()
+  page.setDefaultTimeout(45000)
+  page.on("pageerror", error => errors.push(error.message))
+  const press = locator => touch ? locator.tap() : locator.click()
+  const open = async details => {
+    if (await details.getAttribute("open") === null) await press(details.locator(":scope > summary"))
+  }
+
+  assert.equal((await page.goto(entrance)).status(), 200)
+  await open(page.locator(".phx-connected #steward-profile"))
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}),
+    press(form.locator('[name="profile[action]"][value="return"]'))])
+
+  const panel = page.locator("#at-rest-conjoint")
+  const aperture = page.locator("#at-rest-aperture")
+  const canvas = page.locator("#at-rest-canvas")
+  const action = name => panel.locator(`[data-conjoint-action="${name}"]`)
+  const chart = name => panel.and(page.locator(`[data-chart="${name}"]`)).waitFor()
+  const pose = async () => JSON.parse(await aperture.getAttribute("data-view"))
+  const settle = expected => page.waitForFunction(value =>
+    document.querySelector("#at-rest-aperture").dataset.view === JSON.stringify(value), expected)
+  const chooseNinth = async () => {
+    await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+    await open(page.locator("#at-rest-things"))
+    await press(page.locator("#at-rest-choice-ninth-perch"))
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    await aperture.waitFor()
+  }
+  const enter = async () => {
+    await open(panel)
+    await chart("A")
+  }
+  const change = async name => {
+    await press(action(name))
+    await chart(name)
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(resolve)))
+  }
+  const edit = async keys => {
+    const before = await pose()
+    for (const key of keys) await canvas.press(key)
+    await page.waitForFunction(value =>
+      document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(value), before)
+    return pose()
+  }
+  const drag = async () => {
+    await canvas.scrollIntoViewIfNeeded()
+    const bounds = await canvas.boundingBox()
+    const x = bounds.x + bounds.width * .55
+    const y = bounds.y + Math.min(bounds.height * .45, 145)
+    const prior = await pose()
+    if (touch) {
+      const cdp = await context.newCDPSession(page)
+      try {
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [{x, y}]})
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchMove", touchPoints: [{x: x + 37, y: y + 14}]})
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []})
+      } finally {
+        await cdp.detach()
+      }
+    } else {
+      await page.mouse.move(x, y)
+      await page.mouse.down()
+      await page.mouse.move(x + 47, y + 19, {steps: 3})
+      await page.mouse.up()
+    }
+    await page.waitForFunction(value =>
+      document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(value), prior)
+    return pose()
+  }
+  const state = () => page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    return {standing: app.context.standing, restep: app.context.restep,
+      detent: document.querySelector("#at-rest-detent").textContent}
+  })
+
+  await chooseNinth()
+  const fixed = () => page.locator("#at-rest-hook").evaluate(node => {
+    const tuple = window.liveSocket.owner(node).getHook(node).appliance.conjointRegard.measurement.tupleship
+    return {table: tuple.five_seven.diameter, crossing: tuple.ninth_crossing.allocations,
+      gallery: tuple.reciprocal_gallery.fixed, letter: tuple.reciprocal_gallery.letter}
+  })
+  return {page, context, panel, action, chart, pose, settle, chooseNinth, enter, change, edit, drag, open, press, state, fixed}
+}
+
+const sameTargetDifferentEye = (from, to) => {
+  assert.deepEqual(from.center, to.center)
+  assert.notDeepEqual(from.eye, to.eye)
+}
+
+async function delayReply(actor, destination) {
+  await actor.page.locator("#at-rest-hook").evaluate((node, chart) => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    const send = app.sendPreference
+    app.sendPreference = function(event, params, callback) {
+      if (event !== "at-rest-conjoint" || params.action !== chart)
+        return send.call(this, event, params, callback)
+      this.sendPreference = send
+      return send.call(this, event, params, data => {
+        window.finishYawRead = () => {
+          delete window.finishYawRead
+          callback(data)
+        }
+      })
+    }
+  }, destination)
+  await actor.action(destination).press("Enter")
+  await actor.page.waitForFunction(() => typeof window.finishYawRead === "function")
+}
+
+async function witness(profile, touch, first) {
+  const actor = await approach(profile, touch)
+  const {page, panel, change, edit, pose, settle, action, state, open} = actor
+  const original = await pose()
+  const initial = await state()
+  await actor.enter()
+  const filedA = await pose()
+  if (first === "B") await change("B")
+  const initialView = await pose()
+  const enteringFixed = await actor.fixed()
+  const modified = await edit(["ArrowLeft", "ArrowUp"])
+  sameTargetDifferentEye(initialView, modified)
+  const alternate = first === "A" ? "B" : "A"
+  await change(alternate)
+  const otherFiled = await pose()
+  await change(first)
+  await settle(first === "A" ? modified : initialView)
+  const baseline = await pose()
+  const filedB = first === "B" ? initialView : otherFiled
+
+  await open(panel.locator("[data-seated-yaw]"))
+  const compare = panel.locator("[data-seated-yaw-compare]")
+  assert.equal(await compare.isChecked(), false)
+  await compare.check()
+  const sample = await actor.drag()
+  const changedFirst = await edit(["+"])
+  assert.equal(changedFirst.zoom, sample.zoom * 1.2)
+  await change(alternate)
+  const changedSecond = await edit(["ArrowRight", "ArrowDown"])
+  await change(first)
+  await settle(changedFirst)
+  await change(alternate)
+  await settle(changedSecond)
+  await change(first)
+  await settle(changedFirst)
+
+  await panel.locator("[data-seated-yaw-pivots]").press("Enter")
+  const signed = panel.locator("[data-seated-yaw-reading]")
+  await signed.getByText(/Orbit about fixed target.*Look from fixed Eye/s).waitFor()
+  const pivotReadback = await signed.textContent()
+  const cdp = await actor.context.newCDPSession(page)
+  try {
+    const {nodes} = await cdp.send("Accessibility.getFullAXTree")
+    assert.ok(nodes.some(node => node.name?.value === "Compare keeping each view during this inspection"))
+    assert.ok(nodes.some(node => node.name?.value === "Reset this view to entry"))
+    assert.ok(nodes.some(node => node.name?.value?.includes("Signed yaw axis")))
+  } finally {
+    await cdp.detach()
+  }
+
+  await delayReply(actor, alternate)
+  const during = await edit(["ArrowRight", "ArrowUp"])
+  assert.equal(await compare.isDisabled(), true)
+  await page.evaluate(() => window.finishYawRead())
+  await actor.chart(alternate)
+  await settle(changedSecond)
+  await change(first)
+  await settle(during)
+  assert.deepEqual(await actor.fixed(), enteringFixed)
+  await panel.locator("[data-seated-yaw-reset]").press("Enter")
+  await settle(first === "A" ? filedA : filedB)
+  const reset = await pose()
+  await change(alternate)
+  await change(first)
+  await settle(reset)
+
+  await compare.uncheck()
+  await change(alternate)
+  await change(first)
+  await settle(first === "A" ? filedA : filedB)
+  await delayReply(actor, alternate)
+  const baselineDuring = await edit(["ArrowRight", "ArrowDown"])
+  await page.evaluate(() => window.finishYawRead())
+  await actor.chart(alternate)
+  await settle(baselineDuring)
+  await delayReply(actor, first)
+  await action("return").press("Enter")
+  await settle(original)
+  await page.evaluate(() => window.finishYawRead())
+  assert.equal(await panel.getAttribute("open"), null)
+  assert.ok(await panel.locator(":scope > summary").evaluate(node => document.activeElement === node))
+  await settle(original)
+  assert.deepEqual(await state(), initial)
+  const beforeHome = await edit(["ArrowLeft"])
+  const globalHome = await edit(["Home"])
+  assert.notDeepEqual(globalHome, beforeHome)
+  assert.deepEqual(await state(), initial)
+
+  await page.reload({waitUntil: "domcontentloaded"})
+  await actor.chooseNinth()
+  await actor.enter()
+  await open(panel.locator("[data-seated-yaw]"))
+  assert.equal(await compare.isChecked(), false)
+  await change("B")
+  await settle(filedB)
+  assert.deepEqual(await state(), initial)
+  await action("return").press("Enter")
+  await actor.context.close()
+  return {first, filedA, filedB, modified, baseline, changedFirst, changedSecond, during, reset,
+    pivotReadback, baselineDuring, beforeHome, globalHome, exactReturn: true, lateReplyIgnored: true, freshReloadUsesBaseline: true, ordinaryStateUnchanged: true}
+}
+
+async function archived(profile, marks, first) {
+  const actor = await approach(profile, false)
+  const entering = await actor.state()
+  assert.equal(entering.restep.acquired.marks.count, marks)
+  await actor.enter()
+  if (first === "B") await actor.change("B")
+
+  const visible = () => actor.page.locator("#at-rest-hook").evaluate(node => {
+    const app = window.liveSocket.owner(node).getHook(node).appliance
+    const tuple = app.conjointRegard.measurement.tupleship
+    return {
+      nativeLetter: tuple.reciprocal_gallery.letter,
+      retained: tuple.five_seven.authored.retained,
+      lightPolicy: tuple.cage_ray.ray.human_directed_light_return
+    }
+  })
+  const held = await visible()
+  assert.equal(held.lightPolicy, "withdrawn")
+  assert.equal(held.retained.addresses.length, marks)
+  await actor.open(actor.panel.locator("[data-seated-yaw]"))
+  await actor.panel.locator("[data-seated-yaw-compare]").check()
+  const changed = await actor.edit(["ArrowLeft", "ArrowUp"])
+  await actor.change(first === "B" ? "A" : "B")
+  const across = await visible()
+  assert.equal(across.retained.term, held.retained.term)
+  assert.deepEqual(across.retained.file, held.retained.file)
+  assert.deepEqual(across.nativeLetter, held.nativeLetter)
+  assert.deepEqual(across.retained.stringing, held.retained.stringing)
+  assert.deepEqual(across.retained.chaining, held.retained.chaining)
+  assert.equal(across.retained.reciprocal_debit, 0)
+  await actor.change(first)
+  await actor.settle(changed)
+  assert.deepEqual(await visible(), held)
+  assert.deepEqual(await actor.state(), entering)
+  await actor.action("return").press("Enter")
+  await actor.page.reload({waitUntil: "domcontentloaded"})
+  await actor.chooseNinth()
+  assert.deepEqual(await actor.state(), entering)
+  await actor.context.close()
+  return {
+    first, marks, turn: held.retained.turn,
+    head: held.retained.head.point, tail: held.retained.tail.point,
+    interval: held.retained.road.geometry.interval,
+    purchasingAngle: held.retained.signed_angle,
+    sameFileTermLetterAndBudget: true, incrementalDebit: across.retained.reciprocal_debit,
+    exactReturnAndReload: true
+  }
+}
+
+try {
+  const b = await witness(fixture.pupil, true, "B")
+  const a = await witness(fixture.teacher, false, "A")
+  assert.deepEqual(a.filedB, b.filedB)
+  const seventeen = await archived(retained.pupil, 17, "B")
+  const thirtyOne = await archived(retained.teacher, 31, "A")
+  assert.deepEqual(errors, [])
+  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
+    build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne]
+  }))
+  console.log("CR-162 existing reconstruction and independently retained comparison ·", build)
+} finally {
+  await browser.close()
+}
