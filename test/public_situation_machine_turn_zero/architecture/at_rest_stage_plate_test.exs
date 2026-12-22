@@ -160,6 +160,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
 
     assert a.detent_reference.furnishing == Enum.reverse(a.detent_reference.traversaling)
     assert a.detent_reference.stations == [0, 1, 4, 5]
+    assert [8.0, y, z] = a.five.center
+    assert_in_delta y, 4.414213562, 1.0e-9
+    assert_in_delta z, -0.585786438, 1.0e-9
     assert length(a.five.courses) == 8
     assert length(Enum.uniq_by(a.five.courses, & &1.plan.bearing)) == 8
     assert Enum.map(a.five.courses, & &1.pin) == Enum.map(a.purchases, & &1.nearest_ring)

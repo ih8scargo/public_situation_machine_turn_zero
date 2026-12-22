@@ -48,7 +48,7 @@ async function actor(profile, touch) {
   })
   const rows = () => hook.evaluate(node => {
     const app = window.liveSocket.owner(node).getHook(node).appliance
-    return app.conjoint.tupleship.reading.stage_plate.turn_references
+    return app.conjointRegard.tupleship.reading.stage_plate.turn_references
   })
   async function lesson(chart) {
     await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})

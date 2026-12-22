@@ -282,7 +282,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
 
     valve = ClaspedSections.valve()
     gauge = tuple.airiness_doll.gauge
-    five = NinthPerch.read().optics.five_control.from
+    five = FurnishingSurface.fifth_projection().point
     here = tuple.center.frames.machine.origin
     horizontal = norm(sub(monitor_ground, ground))
     elevation = height - Enum.at(eye, 1)
@@ -332,7 +332,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       purchases: Enum.map(doors, &purchase(&1, tail, ground, ring, tuple.chart)),
       purchase_source: "785469d62bd4efc2952dccab9e9bf3c5c0fa055e · CR-170 detached Tail",
       five: %{
-        source: "NinthPerch.read/0 · optics.five_control.from · structural comparison",
+        source: "FurnishingSurface.fifth_projection/0 · structural Purchasing FIVE",
         center: sign.(five),
         here: here,
         courses: Enum.map(doors, &five_course(&1, sign.(five), here, ring, tuple.chart))
