@@ -1530,3 +1530,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-164 two curved leaves
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr164-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-receiving/entry.json). ONE Flag continues on the exact 2460c05d / fc6b0668 warrant.
+
+## Bill Green XXV · CR-164 two curved leaves TOWARD HERE
+
+- [Receiving Return](bill-xxii-janusite-atlas/two-leaves-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-two-leaves/entry.json). Independent reverse check from wide BEHIND the fixed Seat toward narrow THROUGH.
