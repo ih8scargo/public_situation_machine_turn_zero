@@ -2,7 +2,11 @@
 
 **EARLINE FROM HERE, FROM HERE · B first FROM DOWN UNDER at seated NINTH.** This first batch supplies independent comparisons for the maintained Atlas register. [Machine Atlas entrance](../README.md) · [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b1632150812b2836c1787f3c04f3233cae6fc03/docs/correspondencing/conjoint-cr168-machine-atlas-round-one-platings-2026-12-21.md) · [Receiving Return](receiving.md)
 
-## Current Re-Platings · Human RE-SOUNDING
+## Current Re-Plating · TWO PURCHASES and RE-STANDING
+
+[Open Tail B's worked case](../cr173-tail-b/two-purchases/README.md) · [Two Purchases plate](../cr173-tail-b/two-purchases/purchases.svg) · [A–I and next witness](../cr173-tail-b/two-purchases/crosswalk.md).
+
+## Continuing Re-Platings · Human RE-SOUNDING
 
 [Open Tail B's frozen ordinary baseline](../cr173-tail-b/resounding/README.md) · [Door and Return](../cr173-tail-b/resounding/encounter.svg) · [Owner-local prior standing](../cr173-tail-b/resounding/inheritance.svg) · [Signed reciprocal sections](../cr173-tail-b/resounding/sections.svg) · [A–I and Invariants crosswalk](../cr173-tail-b/resounding/crosswalk.md).
 
