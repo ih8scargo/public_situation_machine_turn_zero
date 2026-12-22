@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 856" width="390" height="856" role="img" aria-labelledby="title description">
+<title id="title">Sacral and both Hip points</title>
+<desc id="description">B source coordinates · projection and inverse</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="856" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  SACRAL THREE · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Sacral and both Hip points</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">B source coordinates · projection and inverse</text>
+<rect x="20" y="117" width="350" height="271" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<path d="M 281.906 279.326 L 179.000 250.000 L 92.330 312.753 Z" stroke="#146763" stroke-width="2" fill="#d9e9df" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="281.906" cy="279.326" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="242.906" y="304.326" font-size="14" font-weight="700" text-anchor="start" fill="#146763">Left Hip</text>
+<circle cx="179.000" cy="250.000" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="148.000" y="236.000" font-size="14" font-weight="700" text-anchor="start" fill="#146763">P · Sacral</text>
+<circle cx="92.330" cy="312.753" r="3.8" fill="#146763" stroke="#146763"/>
+<text x="64.330" y="337.753" font-size="14" font-weight="700" text-anchor="start" fill="#146763">Right Hip</text>
+<text x="32.000" y="143.000" font-size="13" font-weight="650" text-anchor="start" fill="#415b5c">B X′/Y′ plan · depth listed below</text>
+<text x="32.000" y="359.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Both Hip points z′ = −.780 · P z′ = −.700</text>
+<text x="20.000" y="424.000" font-size="16" font-weight="700" text-anchor="start" fill="#182e30">B · signed position</text>
+<text x="20.000" y="452.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Left (6.187101, 1.898320, −.78)</text>
+<text x="20.000" y="472.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">P (6, 1.845000, −.70)</text>
+<text x="20.000" y="492.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Right (5.842419, 1.959097, −.78)</text>
+<text x="20.000" y="512.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Hip span .35 EX-TENT.</text>
+<rect x="20" y="557" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="557" width="4" height="103" rx="0" fill="#79530d" stroke="none"/>
+<text x="32.000" y="580.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">Keep the two directed courses</text>
+<text x="32.000" y="604.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">K→P has ΔY′ = −2.175 in the Bar normal.</text>
+<text x="32.000" y="624.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">W→P includes ΔZ′ = +1.30.</text>
+<text x="32.000" y="644.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The fixed Seat remains separate.</text>
+<rect x="20" y="696" width="350" height="83" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="696" width="4" height="83" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="719.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">First missing support</text>
+<text x="32.000" y="743.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">A surveyed three-point mount and the</text>
+<text x="32.000" y="763.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">same carried mark in both phases.</text>
+<path d="M 20.000 813.000 L 370.000 813.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="830.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="830.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>

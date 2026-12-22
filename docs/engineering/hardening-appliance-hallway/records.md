@@ -875,3 +875,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Two CENTERs, Crossing and Standing UP BY ONE](../../architecture/inspectioning/one-working-machine/cr168-tail-b/two-centers-supplement.md) · signed finite K cut, absent G contact and detached reciprocal ONE.
 
 - Continuing CR-168 · Head A · [Two Circle CENTERs, common Crossing and STANDING UP BY ONE](earline-head-cr168-platings/two-centers.md) · [Signed source evidence](earline-head-cr168-platings/two-centers-evidence.json).
+
+- Continuing CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal HALFs, COB tip and Sacral THREE](../../architecture/inspectioning/one-working-machine/cr168-tail-b/half-tip-supplement.md) · finite R58 patch, opposed tip offsets, opposing Groundward bounds and held transport.

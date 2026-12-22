@@ -27,6 +27,10 @@
 
 [Supplement and numerical readback](two-centers-supplement.md) · [Two CENTERs and Crossing](centers-crossing.svg) · [Two Monitor landmarks](centers-monitor.svg) · [Standing UP BY ONE](centers-upstanding.svg) · [ONE movement at a time](centers-holding.svg). The filed FOUR Crossing cuts K and stays above G's Ground. The detached Groundward hinge returns exactly while the native fold stays NIL.
 
+## Continuing Round ONE · Two HALFs and COB tip
+
+[Supplement and numerical readback](half-tip-supplement.md) · [Two Groundward HALFs](half-groundward.svg) · [Purchasing within .10](half-tip-allowances.svg) · [Sacral and both Hip points](half-sacral.svg) · [The same HALF on Return](half-standing.svg). Two .50 endpoints are filed. The opposed .01 tip sides have zero signed Groundward projection in the recovered frame.
+
 ## Noticingmentings for the common plate register
 
 - **Human, Eye and the three Computers.** The B datum retains NINTH (4.97, 4.02, −3.51), Seat (6, 2.02, −.6), Sacral (6, 1.845, −.7) and the independent Eye (6, 2.02, −1.23). The REAL REAL device holds ordinary resource custody and has a NIL World point. The historical REAL PRETEND and PRETEND PRETEND marks have different coordinates and offices. Use those three offices in the whole-Machine plate and retain the fitted support gaps. The two Folder File offices preserve antecedent authority and the prospective ROOMING selection separately. [Signed operands](witness.json)
