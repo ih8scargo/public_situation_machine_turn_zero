@@ -78,6 +78,7 @@ try {
     })
     const pane = await survey.evaluate(measure)
     if (!baseline) assert.ok(pane.width <= pane.viewport && pane.scrollWidth <= pane.viewport, JSON.stringify(pane))
+    await act(tuple.locator('[data-tuple-action="authored-addresses"]'))
     const leaves = tuple.locator("[data-tuple-curved-leaves]")
     await open(leaves)
     await leaves.locator("[data-leaves-reference]").selectOption("seat_back_front")
