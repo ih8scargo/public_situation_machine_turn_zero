@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="786" viewBox="0 0 360 786" role="img" aria-labelledby="title">
+<title id="title">WEDGING · single flap</title>
+<rect width="360" height="786" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-170  /  XXV-36  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">WEDGING · single flap</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Filed K-hinged stock · detached comparison</text>
+<rect x="12" y="101" width="336" height="148" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">AT REST · withholding · no side elected</text>
+<polyline points="180.00,187.00 180.00,187.00 180.00,139.50 180.00,139.50 180.00,187.00" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,234.50 180.00,234.50 180.00,187.00 180.00,187.00 180.00,234.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="187.00" y="183.00" font-size="12" font-weight="700" fill="#173849">K</text>
+<rect x="12" y="261" width="336" height="162" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="282.00" font-size="14" font-weight="700" fill="#14605e">first-only · +45° about +X</text>
+<polyline points="160.73,408.50 160.73,408.50 160.73,354.00 160.73,354.00 160.73,408.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="160.73,354.00 160.73,354.00 160.73,299.50 160.73,299.50 160.73,354.00" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="160.73,354.00 160.73,354.00 199.27,315.46 199.27,315.46 160.73,354.00" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="167.73" y="350.00" font-size="12" font-weight="700" fill="#173849">K</text>
+<rect x="12" y="435" width="336" height="162" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="456.00" font-size="14" font-weight="700" fill="#14605e">opposite-only · -45° about +X</text>
+<polyline points="160.73,528.00 160.73,528.00 160.73,473.50 160.73,473.50 160.73,528.00" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="160.73,582.50 160.73,582.50 160.73,528.00 160.73,528.00 160.73,582.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="199.27,566.54 199.27,566.54 160.73,528.00 160.73,528.00 199.27,566.54" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="167.73" y="524.00" font-size="12" font-weight="700" fill="#173849">K</text>
+<text x="17.00" y="629.00" font-size="16" font-weight="700" fill="#14605e">Reverse and wrong-axis controls</text>
+<text x="17.00" y="651.00" font-size="14" font-weight="400" fill="#173849">Undo the elected side before the other.</text>
+<text x="17.00" y="671.00" font-size="14" font-weight="400" fill="#173849">Swapped sign · 5.656854 max.</text>
+<text x="17.00" y="691.00" font-size="14" font-weight="400" fill="#173849">W in place of K · 0.994977 max.</text>
+<text x="17.00" y="711.00" font-size="14" font-weight="400" fill="#173849">Sweep records any original stock overlap.</text>
+<text x="17.00" y="731.00" font-size="14" font-weight="400" fill="#173849">Neutral upper overlaps native Monitor.</text>
+<text x="17.00" y="751.00" font-size="14" font-weight="400" fill="#173849">CENTER-hinge and side-to-HEAD map open.</text>
+</g>
+</svg>

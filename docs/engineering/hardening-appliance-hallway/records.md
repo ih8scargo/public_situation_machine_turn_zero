@@ -1664,3 +1664,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-170 · TWO ZEROES and U13
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr170-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr170-two-zeroes/entry.json). Reciprocal authored adjacency, independent U frames, withheld and single-side fold trials, and Tail RODDING.
+
+[Independent CR-170 TWO ZEROES Return](bill-xxii-janusite-atlas/cr170-xxv/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr170-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr170-two-zeroes/return.json). XXV-34–37 recover the exact authored Toe order, quantify the civic U13 gap, reverse each detached flap separately, and retain the independent Tail, Post and fixed straight SIX.
