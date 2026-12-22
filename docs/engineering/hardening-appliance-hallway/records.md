@@ -1109,3 +1109,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### Continuing CR-171 · Working Appliance through the recovered Machine Atlas
 
 - [Receiving Return](gobbs-groundward-standing/cr171-working-appliance.md#receiving-return) · [Hallway Entry](entries/gobbs-cr171-working-appliance.json)
+- [Engineering Return and ordinary replay](gobbs-groundward-standing/cr171-working-appliance.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/cr171-working-appliance-a-b.json) · [Hallway Return](returns/gobbs-cr171-working-appliance.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr171-working-appliance/return.json)
