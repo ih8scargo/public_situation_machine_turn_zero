@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="688" viewBox="0 0 360 688" role="img" aria-labelledby="title">
+<title id="title">ROOMING and 3.50</title>
+<rect width="360" height="688" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-25  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">ROOMING and 3.50</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Vertical arithmetic and 3D receiver separation</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A elevation · two retained UP courses</text>
+<polyline points="115.32,279.50 244.68,139.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="172.81,213.96 191.11,213.20" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="244.68,139.50 191.11,213.20" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="250.68" y="141.50" font-size="12" font-weight="700" fill="#173849">NINTH</text>
+<text x="197.11" y="215.20" font-size="12" font-weight="700" fill="#173849">Wall</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">B reciprocal · same receiver separation</text>
+<polyline points="244.68,344.50 115.32,484.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="191.11,418.20 172.81,418.96" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="250.68" y="346.50" font-size="12" font-weight="700" fill="#173849">NINTH</text>
+<text x="197.11" y="420.20" font-size="12" font-weight="700" fill="#173849">Wall</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Different metrics · EX-TENTS</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">ROOMING /01 approach is horizontal.</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">(1.10 + 2.40) / 2 = 1.75 height.</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Candidate 1.00–2.50 keeps midpoint.</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">2 × 1.75 = 3.50 numerical comparison.</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">3D distance 3.506435 · residual 0.006435.</text>
+<text x="17.00" y="653.00" font-size="14" font-weight="400" fill="#173849">Finite Doll misses survive both charts.</text>
+</g>
+</svg>

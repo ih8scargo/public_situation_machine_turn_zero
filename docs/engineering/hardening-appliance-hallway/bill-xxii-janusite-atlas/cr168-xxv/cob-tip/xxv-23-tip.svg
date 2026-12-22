@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="802" viewBox="0 0 360 802" role="img" aria-labelledby="title">
+<title id="title">COB Tip · two .01s</title>
+<rect width="360" height="802" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-168  /  XXV-23  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">COB Tip · two .01s</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Source frames alongside proposed allowance</text>
+<rect x="12" y="101" width="336" height="150" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">R58 terminal section · width and UP</text>
+<polyline points="41.00,211.17 319.00,211.17 319.00,164.83 41.00,164.83 41.00,211.17" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="180.00,211.17 180.00,164.83" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="180.00" cy="188.00" r="3.2" fill="#14605e"/>
+<text x="189.00" y="206.17" font-size="12" font-weight="700" fill="#173849">−.01</text>
+<text x="189.00" y="174.83" font-size="12" font-weight="700" fill="#173849">+.01</text>
+<rect x="12" y="263" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="284.00" font-size="14" font-weight="700" fill="#14605e">R58 Tail → COB, beside Table datum</text>
+<polyline points="118.83,441.50 241.17,437.42" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="241.17,437.42 241.17,301.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="83.83" y="436.50" font-size="12" font-weight="700" fill="#173849">Table</text>
+<text x="245.17" y="432.42" font-size="12" font-weight="700" fill="#173849">Tail</text>
+<text x="246.17" y="306.50" font-size="12" font-weight="700" fill="#173849">COB</text>
+<text x="17.00" y="488.00" font-size="16" font-weight="700" fill="#14605e">True local frames and return</text>
+<text x="17.00" y="510.00" font-size="14" font-weight="400" fill="#173849">R58 width −Z · UP +Y · normal +X.</text>
+<text x="17.00" y="530.00" font-size="14" font-weight="400" fill="#173849">Opposing .01 UP sides · 0 along ACROSS.</text>
+<text x="17.00" y="550.00" font-size="14" font-weight="400" fill="#173849">Independent .01 HERE ends at Road Tail.</text>
+<text x="17.00" y="570.00" font-size="14" font-weight="400" fill="#173849">Independent .01 OVER ACROSS ends at Glass.</text>
+<text x="17.00" y="590.00" font-size="14" font-weight="400" fill="#173849">Chart inverse keeps both source endpoints.</text>
+<text x="17.00" y="610.00" font-size="14" font-weight="400" fill="#173849">No registered common loaded Tip patch.</text>
+<text x="17.00" y="665.00" font-size="16" font-weight="700" fill="#14605e">Two distinct arithmetic comparisons</text>
+<text x="17.00" y="687.00" font-size="14" font-weight="400" fill="#173849">.90 − .01 − .01 = .88 · CR-074.</text>
+<text x="17.00" y="707.00" font-size="14" font-weight="400" fill="#173849">.09 + .01 + 1.30 + .01 + .09 = 1.50.</text>
+<text x="17.00" y="727.00" font-size="14" font-weight="400" fill="#173849">.01 WITHIN each .10 allowance.</text>
+<text x="17.00" y="747.00" font-size="14" font-weight="400" fill="#173849">Bar height Y and Ground XZ differ.</text>
+<text x="17.00" y="767.00" font-size="14" font-weight="400" fill="#173849">No supported transport binds those totals.</text>
+</g>
+</svg>
