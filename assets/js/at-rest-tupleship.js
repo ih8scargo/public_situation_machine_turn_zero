@@ -1,5 +1,6 @@
 import {ArrowHelper, Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
+import {AtRestAirinessDoll} from "./at-rest-airiness-doll"
 import {AtRestFourPoints} from "./at-rest-four-points"
 import {AtRestGroundwardGallery} from "./at-rest-groundward-gallery"
 import {AtRestCurvedLeaves} from "./at-rest-manifold"
@@ -43,6 +44,7 @@ export class AtRestTupleship {
     this.materialCourse = panel.querySelector("[data-tuple-material-course]")
     this.curvedLeaves = new AtRestCurvedLeaves(this, panel.querySelector("[data-tuple-curved-leaves]"))
     this.groundwardGallery = new AtRestGroundwardGallery(this, panel.querySelector("[data-tuple-groundward-gallery]"))
+    this.airinessDoll = new AtRestAirinessDoll(this, panel.querySelector("[data-tuple-airiness-doll]"))
     this.fourPoints = new AtRestFourPoints(this, panel.querySelector("[data-tuple-four-points]"))
     this.planeDetail = panel.querySelector("[data-tuple-plane-detail]")
     this.state = panel.querySelector("[data-tuple-state]")
@@ -157,8 +159,14 @@ export class AtRestTupleship {
   }
 
   choose(action) {
+    if (action === "airiness-doll") {
+      if (this.mode !== "authored-addresses") this.choose("authored-addresses")
+      this.airinessDoll.panel.open = true
+      this.airinessDoll.panel.querySelector("summary").focus()
+      return
+    }
     if (action === "four-points") {
-      this.choose("authored-addresses")
+      if (this.mode !== "authored-addresses") this.choose("authored-addresses")
       this.fourPoints.panel.open = true
       this.fourPoints.panel.querySelector("summary").focus()
       return
@@ -822,6 +830,7 @@ export class AtRestTupleship {
     this.groundwardGallery.present(this.reading.groundward_gallery, occurrence, mark)
     this.curvedLeaves.present(this.reading.curved_leaves, occurrence, mark)
     this.fourPoints.present(this.reading.four_points, occurrence, mark)
+    this.airinessDoll.present(this.reading.airiness_doll, occurrence, mark)
     this.materialCourse.replaceChildren()
     if (!mark) return
     const {chart, cage_ray: {cage, longhouse, ray}, reciprocal_gallery: gallery,
@@ -1186,6 +1195,7 @@ export class AtRestTupleship {
     this.curvedLeaves.clear()
     this.groundwardGallery.clear()
     this.fourPoints.clear()
+    this.airinessDoll.clear()
     this.addressStatus.textContent = ""
     for (const select of [this.card, this.move, this.door, this.address, this.ribbon, this.prepared, this.glyph, this.centerStation, this.cubeAxis, this.plane, this.corner]) select.replaceChildren()
     delete this.panel.dataset.mode
