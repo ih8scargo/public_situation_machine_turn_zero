@@ -115,7 +115,7 @@ def stage_plate():
     stage = EVIDENCE["finiteNear"]
     sheet = Sheet("Near Aperture and RE-STEP",
                   "Signed A side section and ordered comparison of preview, native LOCK and explicit RE-STEP.", 691)
-    sheet.text(22, 90, "Chart A   /   Y–Z section   /   EX-TENTS", 14, MUTED)
+    sheet.text(22, 90, "Chart A   /   Y–Z   /   unequal plot scales", 14, MUTED)
     sheet.rectangle(18, 108, 354, 251, "#fff", "#ccd8de", 8)
     opening = stage["opening"]
     eye = stage["eye"]
