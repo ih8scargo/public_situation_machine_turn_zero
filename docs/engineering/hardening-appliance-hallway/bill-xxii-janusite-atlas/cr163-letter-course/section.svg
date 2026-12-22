@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650" role="img" aria-labelledby="title desc">
+<title id="title">CR-163 selected Letter finite section</title>
+<desc id="desc">Side elevation of the grounded center trial, filed Cage, Slate and Screen, and detached leading cap with finite Cage opening.</desc>
+<rect width="1160" height="650" fill="#f6f5ee"/>
+<style>text{font-family:system-ui,sans-serif;fill:#162b31;font-size:14px}.headline{font-size:29px;font-weight:700}.label{font-size:14px;font-weight:700;paint-order:stroke;stroke:#fffdf8;stroke-width:4px}.section{font-size:19px;font-weight:700}</style>
+<text x="25" y="44" class="headline">Where the selected Letter’s passage stops</text>
+<text x="26" y="72" class="">Signed elevation and cap projection for synthetic A, address 1. Distances are in EX-TENTS.</text>
+<rect x="25" y="100" width="537" height="452" rx="11" fill="#fffdf8" stroke="#cbd5cd"/>
+<rect x="597" y="100" width="537" height="452" rx="11" fill="#fffdf8" stroke="#cbd5cd"/>
+<text x="42" y="132" class="section">Elevation in chart A</text>
+<text x="614" y="132" class="section">Leading Cage cap in opening coordinates</text>
+<polyline points="173.4144806623841,404.703205155892 145.7590758172962,404.703205155892 164.48917230968095,394.82163925231646 192.14457715476885,394.82163925231646 173.4144806623841,404.703205155892" fill="none" stroke="#79539a" stroke-width="3"/>
+<text x="122.48917230968095" y="380.82163925231646" class="label">Cage</text>
+<polyline points="396.48500000000007,331.65 396.48500000000007,331.65 396.48500000000007,243.15 396.48500000000007,243.15 396.48500000000007,331.65" fill="none" stroke="#a77437" stroke-width="3"/>
+<text x="410.48500000000007" y="233.15" class="label">Slate</text>
+<polyline points="400.65000000000003,287.4 400.65000000000003,287.4 400.65000000000003,523.4 400.65000000000003,523.4 400.65000000000003,287.4" fill="none" stroke="#547e72" stroke-width="3"/>
+<text x="414.65000000000003" y="480" class="label">Screen</text>
+<polyline points="162.65,429 162.65,228.4" fill="none" stroke="#526b80" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="168.95182648603247,399.76242220410427 405.8995426891936,332.83000000000004" fill="none" stroke="#168281" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="162.65" cy="429" r="5" fill="#168281"/>
+<text x="171.65" y="447" class="label">Grounded CENTER</text>
+<circle cx="168.95182648603247" cy="399.76242220410427" r="5" fill="#168281"/>
+<text x="177.95182648603247" y="417.76242220410427" class="label">Head at Cage</text>
+<circle cx="405.8995426891936" cy="332.83000000000004" r="5" fill="#168281"/>
+<text x="414.8995426891936" y="350.83000000000004" class="label">/02 receiver</text>
+<text x="43" y="161" class="">Dashed lines are reference trials. A signed mounted joint is required.</text>
+<polyline points="814.2,329.8 865.8,329.8 865.8,278.2 814.2,278.2 814.2,329.8" fill="none" stroke="#79539a" stroke-width="4"/>
+<polyline points="801.0518229281741,474.29881703440105 878.9481770718263,358.04905403011855 878.9481770718261,245.8751184978588 801.051822928174,362.12488150214125 801.0518229281741,474.29881703440105" fill="none" stroke="#168281" stroke-width="3"/>
+<circle cx="840" cy="304" r="5" fill="#79539a"/>
+<text x="868" y="295" class="label">.30 × .30 finite opening</text>
+<text x="615" y="504" class="">Negative cap margin -0.840109</text>
+<text x="615" y="527" class="">The toe shares the center. The projected cap exceeds the opening.</text>
+<text x="26" y="588" class="">Cage, Slate and Screen carry their own source frames. The /02 Road comparison retains the same File/TERM.</text>
+<text x="26" y="615" class="">The reported .040 stock against .015 clearance is a separate axial fixture and retains a .025 shortage.</text>
+</svg>
