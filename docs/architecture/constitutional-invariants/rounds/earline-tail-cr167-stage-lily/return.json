@@ -3,9 +3,10 @@
     "commit": "83f3ef259c25907881150ed8cde77bfc0a4c1718",
     "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr167-stage-lily/entry.json"
   },
-  "candidate": "00a56830cf9759d7d9f6c3cf7a2701059646161f",
+  "candidate": "3af266b401401400e6e178fb507379c38c01574e",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-tail-cr167-stage-lily/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr167-stage-lily/return.json",
     "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/README.md",
     "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/evidence.json",
     "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/plate.md",
@@ -17,7 +18,7 @@
     "profile": "Documentation-only Tail B. Re-anchor exact a23f16bccab4db793e5b18be0d6f7c94f27b726b / b97e6730c5febbf6179318cc4e7e4c1e5b199d40 and independently replay any published CR-167 successor within the stated read-only and isolated synthetic scope."
   },
   "register": {
-    "commit": "00a56830cf9759d7d9f6c3cf7a2701059646161f",
+    "commit": "3af266b401401400e6e178fb507379c38c01574e",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -207,7 +208,7 @@
     },
     "CI-030": {
       "standing": "held",
-      "account": "Exact sealed Marble independently exercised with pointer, touch and keyboard. Existing ordinary RE-CLASP handler retained material and suppressed TURN, with its status hidden. Integrated Stage and Near Aperture successor pending."
+      "account": "Exact sealed Marble independently exercised with pointer, touch and keyboard. Existing ordinary RE-CLASP handler retained material and suppressed TURN, with its status hidden. Candidate 277d9cba independently verified the linked Stage and Near Aperture plate. Its claimed current source label falls back to a prior /01 receipt when only /02 is retained."
     },
     "CI-031": {
       "standing": "preserved",
@@ -354,25 +355,25 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Exact sealed Marble focused suite, 45 tests and zero failures with incidental PostgreSQL pool warnings. Signed inverse, unequal Gallery placements, guide and Lily/Bar comparisons are bound to the evidence dossier.",
+      "account": "Exact sealed Marble focused suite, 45 tests and zero failures with incidental PostgreSQL pool warnings. Candidate 277d9cba compiled and passed 32 tests in an isolated migrated database. Signed inverse, unequal Gallery placements, guide and Lily/Bar comparisons were also read in the connected Stage.",
       "evidence": {
-        "commit": "00a56830cf9759d7d9f6c3cf7a2701059646161f",
+        "commit": "3af266b401401400e6e178fb507379c38c01574e",
         "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/README.md"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "B first in both ordinary retained 17 and 31; both charts restored exactly. Sealed Marble verified with and without saved TWO. RE-CLASP no-TURN status text was present but hidden.",
+      "account": "B first in both ordinary retained 17 and 31; both charts restored exactly. Sealed Marble verified with and without saved TWO. B-first candidate Stage views and Rooming refusal verified in 17 and 31. RE-CLASP no-TURN status text was present but hidden.",
       "evidence": {
-        "commit": "00a56830cf9759d7d9f6c3cf7a2701059646161f",
+        "commit": "3af266b401401400e6e178fb507379c38c01574e",
         "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/README.md"
       }
     },
     "independent": {
       "result": "passed",
-      "account": "Two separately originated prospective Lesson directions preserved the same authorized File revision and TURN 0. Separate synthetic fixture verified exact LOCK, wrong-face/reverse refusal, one deliberately eligible downward action and duplicate refusal.",
+      "account": "Both sealed and candidate prospective Lesson directions preserved the same authorized File revision and TURN 0, with both linked Stage offices read B first on the candidate. Separate synthetic fixture verified exact LOCK, wrong-face/reverse refusal, one deliberately eligible downward action and duplicate refusal.",
       "evidence": {
-        "commit": "00a56830cf9759d7d9f6c3cf7a2701059646161f",
+        "commit": "3af266b401401400e6e178fb507379c38c01574e",
         "path": "docs/engineering/hardening-appliance-hallway/earline-tail-cr167-stage-lily/README.md"
       }
     },
