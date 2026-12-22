@@ -315,6 +315,17 @@ Bill Green XXV returns five B-first Platings to the A–I Atlas. The preceding l
 
 [Tail B independent RE-PLATINGS and ordinary viewport](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7e85156d5aff17bc372a2e6755dfd2b5ea889a25/docs/architecture/inspectioning/one-working-machine/cr173-tail-b/replatings/README.md)
 
+## Continuing CR-173 · ONE Handle and U13 Passageing
+
+| Individual Plating | What to regard |
+| --- | --- |
+| [A23 · ONE Handle and ONE TABLE](A23-one-handle.svg) | Directed SIX, issued continuation, independent Bar and fixed rim and bore. |
+| [B12 · U13 Passageing Way](B12-u13-passage.svg) | Perpendicular Monitor Regarding, paired FOURs, Valve–Collar, single sacral point and 180° Cloth. |
+| [D08 · Two leaves and two ZEROES](D08-two-leaves.svg) | Existing paired curves, invariant Stitch, separately elected Toe paths and finite loop controls. |
+| [F17 · Cage frames and locked curves](F17-cage-push-pull.svg) | Cage sections, prepared prefixes, grip and separate held ends with exact neutral Return. |
+| [H08 · A to B to A](H08-mutual-regarding.svg) | Furnished curvature, own FIVE, independent owner frames and reciprocal AT REST conditioning. |
+
+[Human instructioning and forward Return](cr173-one-handle.md) · [Signed numerical packet](cr173-one-handle.json) · [Smallest remaining joints](joints.md#continuing-cr-173--one-handle-and-u13-passageing)
 ## CR-173 / CR-168 · ONE Handle, Table and Letter Caging · XXV
 
 B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and same-source Letter frames. Each plate has a signed inverse and a stated remaining physical joint.
@@ -327,3 +338,5 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 | [XXV-59 · PULL, PUSH and Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/xxv-59-pull-plan.svg) | Independent held ends, exact same-end inverse, fixed COB Mark and six depth-separated projected crossings. |
 
 [Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/README.md) · [Signed packet](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/evidence.json) · [Joint register](joints.md#cr-173--cr-168--one-handle-table-and-letter-caging--xxv) · [Source crosswalk](crosswalk.csv)
+
+[XXVI companion U13 Passageing Way](cr173-one-handle.md#the-human-appointed-passageing-way) carries the Human's Monitor–Groundward–Valve/Collar–sacral–180° Cloth route, A → B → A and first-PUFFING OFFSET. Both Standings retain the measured coupling and finite passage as open.
