@@ -1708,3 +1708,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE Replatings · Preceding Loop
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-replatings-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/entry.json). Independent B-first source comparisons for the living Atlas and its Build Plan.
+
+[Five B-first Platings and Reciprocal Return](bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md) · [Signed evidence](bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-replatings/return.json). XXV-51–55 retain the ordered Stitching states, projected-depth refusals, Lily Pad sections, Cloth and Bar comparisons, and separate flap elections. The mounted U13 section and the actual COB passage remain open.

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="655" viewBox="0 0 360 655" role="img" aria-labelledby="title">
+<title id="title">Two Lily Pad sections</title>
+<rect width="360" height="655" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-173  /  XXV-53  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Two Lily Pad sections</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Ground-first and Bellows-first, each in source</text>
+<rect x="12" y="101" width="336" height="185" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">VIEW B · Ground-first and the two rays</text>
+<polyline points="159.71,271.50 159.71,271.50 159.71,252.64 159.71,195.69 159.71,139.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="159.71,221.91 196.76,207.39" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="159.71,221.91 200.29,207.39" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="195.73,194.19 178.57,195.51" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="166.71" y="143.50" font-size="12" font-weight="700" fill="#173849">trial Post</text>
+<text x="134.71" y="235.91" font-size="12" font-weight="700" fill="#173849">Eye</text>
+<rect x="12" y="298" width="336" height="168" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="319.00" font-size="14" font-weight="700" fill="#14605e">Ordered Bellows sections · finite openings</text>
+<polyline points="120.77,451.50 221.02,451.50 221.02,451.50 120.77,451.50 120.77,451.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="125.04,410.82 223.10,431.67 223.10,431.67 125.04,410.82 125.04,410.82" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="137.68,371.92 229.26,412.70 229.26,412.70 137.68,371.92 137.68,371.92" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="158.13,336.50 239.23,395.43 239.23,395.43 158.13,336.50 158.13,336.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="156.34,447.46 185.44,447.46 185.44,447.46 156.34,447.46 156.34,447.46" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="159.28,447.46 188.38,447.46 188.38,447.46 159.28,447.46 159.28,447.46" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="167.08,447.46 196.18,447.46 196.18,447.46 167.08,447.46 167.08,447.46" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="178.51,447.46 207.62,447.46 207.62,447.46 178.51,447.46 178.51,447.46" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="17.00" y="498.00" font-size="16" font-weight="700" fill="#14605e">Held frames and misses</text>
+<text x="17.00" y="520.00" font-size="14" font-weight="400" fill="#173849">Both Pad pointing vectors give unit dot +1.</text>
+<text x="17.00" y="540.00" font-size="14" font-weight="400" fill="#173849">Pointing, face normal and tangent differ.</text>
+<text x="17.00" y="560.00" font-size="14" font-weight="400" fill="#173849">0° and 12° windows hit on the long ray.</text>
+<text x="17.00" y="580.00" font-size="14" font-weight="400" fill="#173849">24° and 36° windows miss.</text>
+<text x="17.00" y="600.00" font-size="14" font-weight="400" fill="#173849">Native short Eye → W reaches only 0°.</text>
+<text x="17.00" y="620.00" font-size="14" font-weight="400" fill="#173849">THERE and stock keep their adverse fits.</text>
+</g>
+</svg>

@@ -285,3 +285,17 @@ Round ONE remains open for Human Regarding and RE-PLATINGS. **AT REST YELLOW. CO
 | [H07 · COB and Netting](H07-cob-netting.svg) | Actual standing Pointing line, curved archived sweep, finite Monitor refusal and precise pending fit. |
 
 [Forward Return](cr173-w-seam.md) · [Signed comparison data](cr173-w-seam.json) · [Joint register](joints.md#continuing-cr-173--w-seam-and-u13)
+
+## CR-173 / CR-168 · Preceding Loop Replatings · XXV
+
+Bill Green XXV returns five B-first Platings to the A–I Atlas. The preceding loop stands THROUGH the common Stitch and furnishes Purchase for the succeeding Stitching. The finite section, ordered Stitching states and held mounted receiver have separate evidence.
+
+| Plating | Reciprocal B |
+| --- | --- |
+| [XXV-51 · Preceding loop](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-51-loop-states.svg) | Three ordered Stitching states and a finite signed Workshop section. |
+| [XXV-52 · Roundabout plan](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-52-plan.svg) | Civic Tunnel and Layering ZERO, with a separate Workshop plan. |
+| [XXV-53 · Two Lily Pad sections](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-53-sections.svg) | Ground-first and Bellows-first in their own source frames. |
+| [XXV-54 · Cloth, Bar and PULL](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-54-cloth-pull.svg) | Independent edge holds and the reciprocal end comparison. |
+| [XXV-55 · Either flap or neither](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-55-flaps.svg) | Fixed W, invariant U13 and each first stock contact. |
+
+[Independent Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/README.md) · [Signed evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/evidence.json) · [Joint register](joints.md#cr-173--cr-168--preceding-loop-replatings--xxv) · [Source crosswalk](crosswalk.csv)

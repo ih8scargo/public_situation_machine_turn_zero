@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="720" viewBox="0 0 360 720" role="img" aria-labelledby="title">
+<title id="title">Cloth, Bar and inverse PULL</title>
+<rect width="360" height="720" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-173  /  XXV-54  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Cloth, Bar and inverse PULL</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">B keeps the originating held endpoint</text>
+<rect x="12" y="101" width="336" height="128" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">Lower held · .96 × .22 source Cloth</text>
+<polyline points="51.37,207.67 319.00,207.67 319.00,146.33 51.37,146.33 51.37,207.67" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="51.37,207.67 319.00,207.67 308.63,147.22 41.00,147.22 51.37,207.67" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="12" y="241" width="336" height="128" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="262.00" font-size="14" font-weight="700" fill="#14605e">Upper held · .96 × .22 source Cloth</text>
+<polyline points="41.00,347.67 308.63,347.67 308.63,286.33 41.00,286.33 41.00,347.67" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="51.37,346.78 319.00,346.78 308.63,286.33 41.00,286.33 51.37,346.78" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="12" y="381" width="336" height="150" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="402.00" font-size="14" font-weight="700" fill="#14605e">Prepared PULL and the PUSH comparator</text>
+<polyline points="149.68,420.24 175.19,419.50 197.68,426.57 215.42,440.91 226.98,461.46 231.52,486.58" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="149.68,420.24 172.75,431.16 189.57,447.67 198.86,468.50 199.84,492.06 192.48,516.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="231.52,486.58 216.07,466.26 196.44,453.20 174.13,448.48 150.88,452.38 128.48,464.62" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="17.00" y="563.00" font-size="16" font-weight="700" fill="#14605e">Inverse keeps its own hinge and phase</text>
+<text x="17.00" y="585.00" font-size="14" font-weight="400" fill="#173849">Cloth comparison −9.735610317°.</text>
+<text x="17.00" y="605.00" font-size="14" font-weight="400" fill="#173849">Each free edge moves .037337105.</text>
+<text x="17.00" y="625.00" font-size="14" font-weight="400" fill="#173849">Separate B J06 depth shortfall .053949487.</text>
+<text x="17.00" y="645.00" font-size="14" font-weight="400" fill="#173849">PULL differs from reversed PUSH by .570893.</text>
+<text x="17.00" y="665.00" font-size="14" font-weight="400" fill="#173849">Prior .20 prepared and filed; zero carried.</text>
+<text x="17.00" y="685.00" font-size="14" font-weight="400" fill="#173849">Actual Collar, Gauge pair and Tone open.</text>
+</g>
+</svg>

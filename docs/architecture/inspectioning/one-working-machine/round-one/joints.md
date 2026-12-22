@@ -164,3 +164,13 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | [D05 · Appointed invariant Stitch](D05-u13-flap-sweeps.svg) | Signed common material hinge at U13, both Toe attachments and each Eye registration. The W and Apron stock refusals stand. |
 | [F15 · PUSH and reciprocal PULL comparator](F15-push-pull-bar.svg) | Same Hailing/Cloth occurrence, actual operative signed contact, supported Framing and independent successor B Tail receipt. |
 | [H07 · Observationary Netting](H07-cob-netting.svg) | Finite Tip support and clearance over the whole sourced curved passage, signed same-occasion PINNING, and both OAG Marks through the qualified elected RE-STEP. |
+
+## CR-173 / CR-168 · Preceding Loop Replatings · XXV
+
+| Existing joint | B-first Plating and evidence | Exact remaining operand |
+| --- | --- | --- |
+| J168-03, J168-05, J168-16 | [XXV-51 · Preceding loop](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-51-loop-states.svg). The centered detached trial crosses the retained outline. The displaced, depth-separated and open-outline trials refuse. | One source-identified preceding and succeeding loop pair at the same mounted U13 receiver, with both EYES, loaded width, entry and exit and the inverse. |
+| J168-18, J168-32 | [XXV-52 · Roundabout plan](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-52-plan.svg). All six interior projected intersections have unequal depth. The raw FOUR comparison has its own signed foot. | An actual finite common receiver, signed ordered courses, and their same-occurrence fit. |
+| J168-18, J168-21 | [XXV-53 · Two Lily Pad sections](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-53-sections.svg). The 24° and 36° windows miss and the prepared THERE refusal stands. | Both actual receiver frames at one occurrence with the Post, Table, contact and fitted stock edges. |
+| J168-35 | [XXV-54 · Cloth, Bar and PULL](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-54-cloth-pull.svg). Each Cloth inverse restores its start. Bar endpoints and OAG phases retain separate source references. | An actual signed Cloth and Bar support, independent Tail receipt, and common-reference 27 TO 24 Gauge carry. |
+| J168-03, J168-35 | [XXV-55 · Either flap or neither](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/replatings/xxv-55-flaps.svg). HERE and Monitor leaf sweeps restore their own starts. Withholding keeps both ordered sheets. | Both loaded Toe attachments and EYES at the common Stitch, signed hand and full swept clearance. |
