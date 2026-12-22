@@ -1517,3 +1517,6 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-163 same authored material
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr163-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr163-receiving/entry.json). ONE Flag continues from the exact Gobbs 7d1d0c15 / c6a7ee9f warrant.
+## Bill Green XXV · CR-163 same authored material
+
+- [Receiving Return](bill-xxii-janusite-atlas/same-material-cr163-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr163-same-authored-material/entry.json). From the receiving end, exact authored identity, finite joints, adverse controls and elected independent retention.
