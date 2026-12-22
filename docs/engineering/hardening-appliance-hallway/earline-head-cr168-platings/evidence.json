@@ -1,0 +1,717 @@
+{
+  "qualification": "Head A inspection annotations. The native captures are read-only. The signed section carries the preceding separately authorized synthetic replay.",
+  "ordinary": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "route": "/machine/at-rest",
+    "portrait": {
+      "name": "portrait",
+      "input": "touch",
+      "first": {
+        "viewport": {
+          "w": 390,
+          "h": 844,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 12,
+          "y": 320.5,
+          "w": 366,
+          "h": 366
+        },
+        "canvas": {
+          "x": 12,
+          "y": 320.5,
+          "w": 366,
+          "h": 366
+        },
+        "backing": [
+          366,
+          366
+        ],
+        "shorterUse": 94,
+        "controls": {
+          "cob": null,
+          "here": null,
+          "navigation": null,
+          "understage": {
+            "x": 12,
+            "y": 160.16,
+            "w": 366,
+            "h": 58.38
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 29,
+            "y": 2177.92,
+            "w": 326.52,
+            "h": 36
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "zoomed": {
+        "viewport": {
+          "w": 390,
+          "h": 844,
+          "scale": 1.25
+        },
+        "aperture": {
+          "x": 12,
+          "y": 320.5,
+          "w": 366,
+          "h": 366
+        },
+        "canvas": {
+          "x": 12,
+          "y": 320.5,
+          "w": 366,
+          "h": 366
+        },
+        "backing": [
+          366,
+          366
+        ],
+        "shorterUse": 94,
+        "controls": {
+          "cob": null,
+          "here": null,
+          "navigation": null,
+          "understage": {
+            "x": 12,
+            "y": 160.16,
+            "w": 366,
+            "h": 58.38
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 29,
+            "y": 2177.92,
+            "w": 326.52,
+            "h": 36
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "enlarged": {
+        "viewport": {
+          "w": 390,
+          "h": 844,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 18,
+          "y": 549.06,
+          "w": 354,
+          "h": 354
+        },
+        "canvas": {
+          "x": 18,
+          "y": 549.06,
+          "w": 354,
+          "h": 354
+        },
+        "backing": [
+          366,
+          366
+        ],
+        "shorterUse": 91,
+        "controls": {
+          "cob": null,
+          "here": null,
+          "navigation": null,
+          "understage": {
+            "x": 18,
+            "y": 284.95,
+            "w": 354,
+            "h": 116.95
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 43,
+            "y": 3997.69,
+            "w": 381,
+            "h": 77.56
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "rotated": {
+        "viewport": {
+          "w": 844,
+          "h": 390,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 182,
+          "y": -0.25,
+          "w": 480,
+          "h": 480
+        },
+        "canvas": {
+          "x": 182,
+          "y": -0.25,
+          "w": 480,
+          "h": 480
+        },
+        "backing": [
+          480,
+          480
+        ],
+        "shorterUse": 123,
+        "controls": {
+          "cob": null,
+          "here": {
+            "x": 339.84,
+            "y": 359.33,
+            "w": 68.16,
+            "h": 42
+          },
+          "navigation": null,
+          "understage": {
+            "x": 18,
+            "y": -205.58,
+            "w": 672.55,
+            "h": 58.17
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 78.38,
+            "y": 2211.52,
+            "w": 488.77,
+            "h": 54
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "focus": [
+        "Near Aperture canvas",
+        "Understage summary"
+      ],
+      "exactViewAndStandingAfterReturnAndReload": true,
+      "addressCount": 31,
+      "startTurn": 1,
+      "endTurn": 1
+    },
+    "landscape": {
+      "name": "landscape",
+      "input": "keyboard",
+      "first": {
+        "viewport": {
+          "w": 844,
+          "h": 390,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 262,
+          "y": 70.14,
+          "w": 320,
+          "h": 320
+        },
+        "canvas": {
+          "x": 262,
+          "y": 70.14,
+          "w": 320,
+          "h": 320
+        },
+        "backing": [
+          320,
+          320
+        ],
+        "shorterUse": 82,
+        "controls": {
+          "cob": null,
+          "here": {
+            "x": 366.91,
+            "y": 309.87,
+            "w": 46.08,
+            "h": 28
+          },
+          "navigation": null,
+          "understage": {
+            "x": 156.77,
+            "y": -23.83,
+            "w": 448.36,
+            "h": 44
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 191.92,
+            "y": 1567.28,
+            "w": 326.52,
+            "h": 36
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "zoomed": {
+        "viewport": {
+          "w": 844,
+          "h": 390,
+          "scale": 1.25
+        },
+        "aperture": {
+          "x": 262,
+          "y": 70.14,
+          "w": 320,
+          "h": 320
+        },
+        "canvas": {
+          "x": 262,
+          "y": 70.14,
+          "w": 320,
+          "h": 320
+        },
+        "backing": [
+          320,
+          320
+        ],
+        "shorterUse": 82,
+        "controls": {
+          "cob": null,
+          "here": {
+            "x": 366.91,
+            "y": 309.87,
+            "w": 46.08,
+            "h": 28
+          },
+          "navigation": null,
+          "understage": {
+            "x": 156.77,
+            "y": -23.83,
+            "w": 448.36,
+            "h": 44
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 191.92,
+            "y": 1567.28,
+            "w": 326.52,
+            "h": 36
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "enlarged": {
+        "viewport": {
+          "w": 844,
+          "h": 390,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 182,
+          "y": 284.75,
+          "w": 480,
+          "h": 480
+        },
+        "canvas": {
+          "x": 182,
+          "y": 284.75,
+          "w": 480,
+          "h": 480
+        },
+        "backing": [
+          320,
+          320
+        ],
+        "shorterUse": 123,
+        "controls": {
+          "cob": null,
+          "here": {
+            "x": 339.84,
+            "y": 644.33,
+            "w": 68.16,
+            "h": 42
+          },
+          "navigation": null,
+          "understage": {
+            "x": 18,
+            "y": 79.42,
+            "w": 672.55,
+            "h": 58.17
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 78.38,
+            "y": 2496.52,
+            "w": 488.77,
+            "h": 54
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "rotated": {
+        "viewport": {
+          "w": 390,
+          "h": 844,
+          "scale": 1
+        },
+        "aperture": {
+          "x": 18,
+          "y": 458.06,
+          "w": 354,
+          "h": 354
+        },
+        "canvas": {
+          "x": 18,
+          "y": 458.06,
+          "w": 354,
+          "h": 354
+        },
+        "backing": [
+          354,
+          354
+        ],
+        "shorterUse": 91,
+        "controls": {
+          "cob": null,
+          "here": null,
+          "navigation": null,
+          "understage": {
+            "x": 18,
+            "y": 193.95,
+            "w": 354,
+            "h": 116.95
+          },
+          "lock": null,
+          "explicit": null,
+          "gauge": {
+            "x": 43,
+            "y": 3906.69,
+            "w": 381,
+            "h": 77.56
+          },
+          "toward": null,
+          "from": null
+        },
+        "roleText": {
+          "aperture": "Bug-Eyed aperture",
+          "cob": "COB Regard"
+        },
+        "printedSource": {
+          "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+        },
+        "view": {
+          "center": [
+            4.5,
+            4,
+            -2.5
+          ],
+          "yaw": -0.35877067027057225,
+          "elevation": 0.48,
+          "range": 18.83887161856221,
+          "zoom": 1,
+          "eye": [
+            -1.3672669071733017,
+            12.699398604151499,
+            13.146045085795473
+          ]
+        },
+        "chart": null
+      },
+      "focus": [
+        "Near Aperture canvas",
+        "Understage summary"
+      ],
+      "exactViewAndStandingAfterReturnAndReload": true,
+      "addressCount": 31,
+      "startTurn": 1,
+      "endTurn": 1
+    }
+  },
+  "contrast": [
+    {
+      "name": "Shade the draft",
+      "foreground": "rgb(48, 42, 32)",
+      "background": "rgb(28, 43, 52)",
+      "opacity": "1",
+      "disabled": false,
+      "rect": {
+        "x": 29,
+        "y": 713.296875,
+        "w": 119.421875,
+        "h": 36
+      },
+      "states": {
+        "hover": false,
+        "focus": false
+      },
+      "ratio": 1.02299
+    },
+    {
+      "name": "Regard the NINTH Flat",
+      "foreground": "rgb(48, 42, 32)",
+      "background": "rgb(28, 43, 52)",
+      "opacity": "1",
+      "disabled": false,
+      "rect": {
+        "x": 155.609375,
+        "y": 713.296875,
+        "w": 165.671875,
+        "h": 36
+      },
+      "states": {
+        "hover": false,
+        "focus": false
+      },
+      "ratio": 1.02299
+    },
+    {
+      "name": "Regard OVER ACROSS",
+      "foreground": "rgb(48, 42, 32)",
+      "background": "rgb(28, 43, 52)",
+      "opacity": "1",
+      "disabled": false,
+      "rect": {
+        "x": 29,
+        "y": 756.484375,
+        "w": 160.6875,
+        "h": 36
+      },
+      "states": {
+        "hover": false,
+        "focus": false
+      },
+      "ratio": 1.02299
+    }
+  ],
+  "finiteNear": {
+    "origin": "NinthPerch.read/0 · aperture/0",
+    "chart": "A",
+    "unit": "EX-TENTS",
+    "eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "intersection": [
+      3,
+      1.63,
+      -1
+    ],
+    "signedT": 2,
+    "margin": -1.91,
+    "opening": {
+      "z": -1,
+      "bottom": 3.54,
+      "top": 4.28,
+      "width": 1.7,
+      "depth": 0.12
+    }
+  },
+  "guard": {
+    "refusal": {
+      "eligible": false,
+      "channel": "touch sweep with insufficient downward displacement",
+      "status": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+      "after": 0,
+      "consequentialReceipt": false
+    },
+    "eligible": {
+      "eligible": true,
+      "channel": "keyboard explicit sweep equivalent",
+      "status": "RE-CLASPED at TURN 1",
+      "after": 1,
+      "consequentialReceipt": true,
+      "physicalMount": false,
+      "reloadExact": true
+    }
+  },
+  "focusAndReturn": "Existing canvas/Understage focus and exact outer Return/reload passed in both samples.",
+  "untested": [
+    "Physical phone feel",
+    "Standalone assistive speech",
+    "Actual mounting, transfer and Human acceptance",
+    "Full steering control and cross-browser parity"
+  ],
+  "source": {
+    "commissioning": "3b1632150812b2836c1787f3c04f3233cae6fc03",
+    "executable": "277d9cbadd44247c5246e97564394be628b4db94",
+    "gobbsSeal": "03e356429609ce12a2f623da522b338eae709c64",
+    "precedingHeadASealedReturn": "210df9738daae6c640a0ced5e9db7409ee05b9ec",
+    "registerRetreading": "a0a969c2dd67fbef4685e6faa595357a98353bf5",
+    "huAcceptanceBlob": "9423f2783e42f94ca9e0c86e1d5ad667280c94d4",
+    "viewerRequirementsBlob": "42b958dc39e614208a959fb1b41c73b3a999d999"
+  }
+}

@@ -856,3 +856,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal Platings Receiving Return](../../architecture/inspectioning/one-working-machine/cr168-tail-b/receiving.md) · B first FROM DOWN UNDER and published CR-167 seal recovered.
 
 - CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [Reciprocal SVG Platings and first Engineering Return](../../architecture/inspectioning/one-working-machine/cr168-tail-b/README.md) · signed Gallery/Stage and finite Near/Far, reciprocal Lesson and explicit RE-STEP, native portrait width readback.
+- CR-168 · EARLINE FROM HERE, Head A · [Round ONE Platings Receiving Return](earline-head-cr168-platings/receiving.md) · [First independent SVG inspections](earline-head-cr168-platings/README.md) · [Measured source](earline-head-cr168-platings/evidence.json).
