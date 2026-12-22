@@ -57,3 +57,7 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 ## CR-173 / CR-168 · RE-STANDING and Human RE-SOUNDING
 
 [Head A Return](../earline-head-cr173-restand/README.md) · [A–I Build Plan](../earline-head-cr173-restand/build-plan.md) · [Ordinary Door and Return](../earline-head-cr173-restand/ordinary.svg) · [Two detached corrections](../earline-head-cr173-restand/correction.svg) · [Elected RE-SOUNDING](../earline-head-cr173-restand/sounding.svg).
+
+## CR-173 / CR-168 · Independent ordinary successor replay
+
+[Head A matched before/after Return](../earline-head-cr173-successor/README.md) · [Direct Door and portrait](../earline-head-cr173-successor/ordinary.svg) · [Two ordinary corrections](../earline-head-cr173-successor/correction.svg).
