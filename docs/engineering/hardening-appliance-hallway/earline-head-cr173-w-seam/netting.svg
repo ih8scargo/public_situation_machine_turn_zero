@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="720" viewBox="0 0 390 720" role="img" aria-labelledby="title description">
+<title id="title">CATCHING THE COB</title>
+<desc id="description">Plan of four native Bellows sections with a finite straight TIP comparison and an adverse outer edge.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="720.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-173   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">CATCHING THE COB</text>
+<text x="22.00" y="96.00" font-size="14" fill="#425869" font-weight="450">Plan A · +X right · +Z down</text>
+<line x1="86.40" y1="145.00" x2="247.60" y2="145.00" stroke="#425869" stroke-width="1.5"/>
+<circle cx="167.00" cy="145.00" r="4" fill="#075d58"/>
+<text x="175.00" y="150.00" font-size="13" fill="#075d58" font-weight="450">0°</text>
+<line x1="93.27" y1="217.96" x2="250.95" y2="180.57" stroke="#425869" stroke-width="1.5"/>
+<circle cx="172.11" cy="199.26" r="4" fill="#075d58"/>
+<text x="180.11" y="204.26" font-size="13" fill="#075d58" font-weight="450">12°</text>
+<line x1="113.60" y1="287.72" x2="260.86" y2="214.59" stroke="#425869" stroke-width="1.5"/>
+<circle cx="187.23" cy="251.16" r="4" fill="#075d58"/>
+<text x="195.23" y="256.16" font-size="13" fill="#075d58" font-weight="450">24°</text>
+<line x1="146.48" y1="351.25" x2="276.90" y2="245.57" stroke="#425869" stroke-width="1.5"/>
+<circle cx="211.69" cy="298.41" r="4" fill="#075d58"/>
+<text x="219.69" y="303.41" font-size="13" fill="#075d58" font-weight="450">36°</text>
+<line x1="167.00" y1="145.00" x2="172.11" y2="199.26" stroke="#075d58" stroke-width="1.5"/>
+<line x1="172.11" y1="199.26" x2="187.23" y2="251.16" stroke="#075d58" stroke-width="1.5"/>
+<line x1="187.23" y1="251.16" x2="211.69" y2="298.41" stroke="#075d58" stroke-width="1.5"/>
+<line x1="167.00" y1="145.00" x2="87.44" y2="173.54" stroke="#a02932" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="87.44" cy="173.54" r="4" fill="#a02932"/>
+<text x="21.00" y="198.00" font-size="13" fill="#a02932" font-weight="450">Straight center</text>
+<text x="21.00" y="218.00" font-size="13" fill="#a02932" font-weight="450">leaves outer side</text>
+<text x="22.00" y="342.00" font-size="16" fill="#075d58" font-weight="650">Four registered sections · .62 × .62</text>
+<text x="22.00" y="367.00" font-size="14" fill="#162934" font-weight="450">The Bellows bends 36° at radius .90. Its</text>
+<text x="22.00" y="386.00" font-size="14" fill="#162934" font-weight="450">rails and the independent Civic tube</text>
+<text x="22.00" y="405.00" font-size="14" fill="#162934" font-weight="450">retain their own endpoints.</text>
+<text x="22.00" y="451.00" font-size="16" fill="#a02932" font-weight="650">Finite entrance · adverse next interval</text>
+<text x="22.00" y="476.00" font-size="14" fill="#162934" font-weight="450">The straight TIP center and four trial</text>
+<text x="22.00" y="495.00" font-size="14" fill="#162934" font-weight="450">corners enter section 0. The straight</text>
+<text x="22.00" y="514.00" font-size="14" fill="#162934" font-weight="450">course misses before the next section.</text>
+<text x="22.00" y="558.00" font-size="16" fill="#8a4b00" font-weight="650">Separate flat optical hit</text>
+<text x="22.00" y="583.00" font-size="14" fill="#162934" font-weight="450">Eye and Light meet the prepared .30 × .20</text>
+<text x="22.00" y="602.00" font-size="14" fill="#162934" font-weight="450">Net section. The mounted receiver and</text>
+<text x="22.00" y="621.00" font-size="14" fill="#162934" font-weight="450">actual catch remain open.</text>
+</svg>
