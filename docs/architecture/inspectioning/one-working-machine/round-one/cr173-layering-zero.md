@@ -14,6 +14,8 @@ The prior route remains Monitor and perpendicular Ray → Computatorium FOUR HER
 
 ## Forward crossing comparison
 
+**Plan count corrected in the Loading the Machine commissioning.** The six strict interior pairs occupy three Civic addresses and two distinct X/Z positions. C7 and C25 share X/Z=(4.35, −2.34691997444602) at different heights. The two C2 endpoint controls remain outside the six. [Corrected forward readback](cr173-loaded-at-rest.md#crossing-count-correction)
+
 | Civic / Layering | A height | B depth | Absolute gap − FOUR | Remainder − continuous helix |
 | --- | ---: | ---: | ---: | ---: |
 | 0 / 18 | −3.295893701 | +3.295893701 | −.704106299 | −1.000283835 |
@@ -33,7 +35,7 @@ The preceding loop stands THROUGH invariant U13. The succeeding Stitch takes pur
 
 | Plating | Readback |
 | --- | --- |
-| [A24 · Plan](A24-layering-six-plan.svg) | Winding plan with three repeated positions and six addresses. |
+| [A24 · Plan](A24-layering-six-plan.svg) | Winding plan with two distinct positions, three Civic addresses and six pairs. |
 | [B13 · Elevation](B13-layering-six-elevation.svg) | Six signed heights and reciprocal depths with the same residual comparator. |
 | [D09 · Finite sections](D09-layering-six-sections.svg) | Both source segments and separation at each crossing. |
 | [F18 · Key and three holds](F18-key-three-holds.svg) | Separate held ends, detached hip sequence and the three PRETEND cases. |

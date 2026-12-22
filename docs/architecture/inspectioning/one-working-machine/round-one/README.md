@@ -343,6 +343,8 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 
 ## CR-173 / CR-168 · TWO Leaves at SIX along through FIVE · XXV
 
+XXV-60's three course addresses occupy two distinct flat positions. The C2 endpoints have their own disposition. [XXV-63 correction](#cr-173--cr-168--loaded-at-rest-scoop-and-sail-cloth--xxv)
+
 | Plating | Reciprocal B |
 | --- | --- |
 | [XXV-60 · Six crossings, three addresses](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-60-windings.svg) | Six source cuts retain signed depth over three plan addresses. Each winding companion repeats after 96 samples. |
@@ -355,13 +357,23 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 
 | Plating | Forward witness |
 | --- | --- |
-| [A24 · Plan](A24-layering-six-plan.svg) | Three repeating plan places and six Civic/Layering segment pairs. |
+| [A24 · Plan](A24-layering-six-plan.svg) | Two distinct plan positions, three Civic addresses and six Civic/Layering pairs. |
 | [B13 · Elevation](B13-layering-six-elevation.svg) | Signed A/B separation and FOUR remainder at each crossing. |
 | [D09 · Finite source sections](D09-layering-six-sections.svg) | Six depth-separated pairs and the unresolved loaded leaf sweep. |
 | [F18 · Heart Key and three holds](F18-key-three-holds.svg) | Independent PRETEND for Center Bar, XT, and YT with detached HIP and Bar trials. |
 | [H09 · U13 enclosure course](H09-u13-enclosure-course.svg) | Sixteen prepared square addresses and the perpendicular HERE and THERE references. |
 
 [Human furnishing and forward Return](cr173-layering-zero.md) · [Signed packet](cr173-layering-zero.json) · [Joint register](joints.md#continuing-cr-173--two-leaves-at-six-and-layering-zero)
+
+## Continuing CR-173 · Loading the Machine AT REST
+
+| Plating | Forward readback |
+| --- | --- |
+| [A25 · Seated grip and SCOOP](A25-loaded-seated-scoop.svg) | Seat, Monitor, separate TOUCH and sweep, and inherited winding Plan. |
+| [F19 · Pointer, Wrist and Cup](F19-pointer-wrist-cup.svg) | Carried Table frame and exact inverse with the three PRETEND holders. |
+| [H10 · Sail Cloth succession](H10-sail-cloth-succession.svg) | The retained Stitch, prepared Collar and a finite detached Sail Cloth comparison. |
+
+[Human furnishing and twelve-stage forward Return](cr173-loaded-at-rest.md) · [Exact comparison](cr173-loaded-at-rest.json) · [Joint register](joints.md#continuing-cr-173--loading-the-machine-at-rest)
 
 ## CR-173 / CR-168 · Loaded at Rest, Scoop and Sail Cloth · XXV
 
