@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="720" viewBox="0 0 390 720" role="img" aria-labelledby="title description">
+<title id="title">The /01 Purchasing Angle</title>
+<desc id="description">Detached Tail extension and rising Post in local Door-plane coordinates.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="720.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-171   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">The /01 Purchasing Angle</text>
+<text x="22.00" y="96.00" font-size="14" fill="#425869" font-weight="450">Finite Door plane · A · EX-TENTS</text>
+<line x1="22.00" y1="344.00" x2="367.00" y2="344.00" stroke="#425869" stroke-width="1.5"/>
+<line x1="148.18" y1="243.96" x2="148.18" y2="174.00" stroke="#425869" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="50.00" y1="344.00" x2="50.00" y2="145.00" stroke="#075d58" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="148.18" y1="243.96" x2="50.00" y2="344.00" stroke="#075d58" stroke-width="1.5"/>
+<line x1="148.18" y1="243.96" x2="50.00" y2="342.13" stroke="#8a4b00" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="148.18" cy="243.96" r="3.5" fill="#075d58"/>
+<circle cx="50.00" cy="344.00" r="3.5" fill="#075d58"/>
+<text x="159.18" y="236.96" font-size="14" fill="#075d58" font-weight="450">C · extrapolated cut</text>
+<text x="61.00" y="365.00" font-size="14" fill="#075d58" font-weight="450">F · fixed Post foot</text>
+<text x="61.00" y="163.00" font-size="14" fill="#075d58" font-weight="450">UP along /01 Post</text>
+<text x="159.00" y="294.00" font-size="14" fill="#162934" font-weight="640">44.460823° from DOWN</text>
+<text x="159.00" y="318.00" font-size="13" fill="#8a4b00" font-weight="450">45° leaves +.005329729</text>
+<text x="22.00" y="400.00" font-size="16" fill="#a02932" font-weight="650">Tail ends 1.941067286 before C</text>
+<text x="22.00" y="425.00" font-size="14" fill="#162934" font-weight="450">The signed extension meets the finite</text>
+<text x="22.00" y="444.00" font-size="14" fill="#162934" font-weight="450">Door. The filed Tail ends before that</text>
+<text x="22.00" y="463.00" font-size="14" fill="#162934" font-weight="450">cut.</text>
+<text x="22.00" y="513.00" font-size="16" fill="#075d58" font-weight="650">The Pointer lies in the finite Door</text>
+<text x="22.00" y="538.00" font-size="14" fill="#162934" font-weight="450">Run 0.280509161. Down 0.285838889.</text>
+<text x="22.00" y="557.00" font-size="14" fill="#162934" font-weight="450">Immediate UP from C misses the Post axis.</text>
+<text x="22.00" y="626.00" font-size="16" fill="#075d58" font-weight="650">Exact reciprocal · UP from F</text>
+<text x="22.00" y="651.00" font-size="14" fill="#162934" font-weight="450">44.460823° from UP. The turn into the</text>
+<text x="22.00" y="670.00" font-size="14" fill="#162934" font-weight="450">Post is 135.539177° in the detached</text>
+<text x="22.00" y="689.00" font-size="14" fill="#162934" font-weight="450">comparison.</text>
+</svg>

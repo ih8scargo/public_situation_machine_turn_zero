@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="795" viewBox="0 0 390 795" role="img" aria-labelledby="title description">
+<title id="title">One seam, two Regards</title>
+<desc id="description">Same finite W seam at two bearings and exact Return, with a distinct Gauge comparison.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="795.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-171   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">One seam, two Regards</text>
+<text x="22.00" y="96.00" font-size="14" fill="#425869" font-weight="450">Same origin G · signed source projection</text>
+<rect x="22.00" y="141.00" width="346.00" height="88.00" rx="5" fill="#e5edf0" stroke="none"/>
+<text x="32.00" y="162.00" font-size="14" fill="#075d58" font-weight="650">0° · entering</text>
+<line x1="74.63" y1="196.31" x2="292.19" y2="196.31" stroke="#075d58" stroke-width="1.5"/>
+<circle cx="74.63" cy="196.31" r="3.5" fill="#075d58"/>
+<circle cx="292.19" cy="196.31" r="3.5" fill="#075d58"/>
+<rect x="22.00" y="245.00" width="346.00" height="88.00" rx="5" fill="#e5edf0" stroke="none"/>
+<text x="32.00" y="266.00" font-size="14" fill="#8a4b00" font-weight="650">+24° · alternate</text>
+<line x1="39.79" y1="316.76" x2="238.54" y2="289.63" stroke="#8a4b00" stroke-width="1.5"/>
+<circle cx="39.79" cy="316.76" r="3.5" fill="#8a4b00"/>
+<circle cx="238.54" cy="289.63" r="3.5" fill="#8a4b00"/>
+<rect x="22.00" y="349.00" width="346.00" height="88.00" rx="5" fill="#e5edf0" stroke="none"/>
+<text x="32.00" y="370.00" font-size="14" fill="#075d58" font-weight="650">0° · exact Return</text>
+<line x1="74.63" y1="404.31" x2="292.19" y2="404.31" stroke="#075d58" stroke-width="1.5"/>
+<circle cx="74.63" cy="404.31" r="3.5" fill="#075d58"/>
+<circle cx="292.19" cy="404.31" r="3.5" fill="#075d58"/>
+<text x="22.00" y="482.00" font-size="16" fill="#075d58" font-weight="650">Projection changes with Bearing</text>
+<text x="22.00" y="507.00" font-size="14" fill="#162934" font-weight="450">Length 148.000000 to 138.384841 screen</text>
+<text x="22.00" y="526.00" font-size="14" fill="#162934" font-weight="450">units. The seam and seated origin retain</text>
+<text x="22.00" y="545.00" font-size="14" fill="#162934" font-weight="450">the same coordinates.</text>
+<text x="22.00" y="595.00" font-size="16" fill="#075d58" font-weight="650">Ordinary A → B → A</text>
+<text x="22.00" y="620.00" font-size="14" fill="#162934" font-weight="450">Keyboard and touch restored the full pose</text>
+<text x="22.00" y="639.00" font-size="14" fill="#162934" font-weight="450">and W projection at TURN 0. The browser</text>
+<text x="22.00" y="658.00" font-size="14" fill="#162934" font-weight="450">used its own signed camera registrations.</text>
+<text x="22.00" y="708.00" font-size="16" fill="#8a4b00" font-weight="650">OAG remains separate</text>
+<text x="22.00" y="733.00" font-size="14" fill="#162934" font-weight="450">A04 address 12 is a prospective mark. The</text>
+<text x="22.00" y="752.00" font-size="14" fill="#162934" font-weight="450">Gauge ray meets the Table plane only</text>
+<text x="22.00" y="771.00" font-size="14" fill="#162934" font-weight="450">behind its origin.</text>
+</svg>
