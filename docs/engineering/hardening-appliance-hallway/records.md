@@ -1526,3 +1526,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-163 signed forward Letter and receiving boundaries
 
 [Engineering Return](bill-xxii-janusite-atlas/letter-course-cr163-xxvi.md) · [Signed section plate](bill-xxii-janusite-atlas/cr163-letter-course/section.svg) · [Exact evidence](bill-xxii-janusite-atlas/cr163-letter-course/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr163-letter-course/return.json). On 7d1d0c15 / c6a7ee9f, address 1 binds computationally at the Cage toe, with cap projection −.840109401 and separate finite Slate/Screen misses. Signed fixtures preserve independent 31/17, exact return and finite refusal. 35 native tests passed. The loaded forward exit and reverse supported Leading Toe Loop remain held.
+
+## Bill Green XXVI · CR-164 two curved leaves
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr164-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-receiving/entry.json). ONE Flag continues on the exact 2460c05d / fc6b0668 warrant.
