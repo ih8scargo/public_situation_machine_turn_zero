@@ -1577,3 +1577,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-165 Airiness Gauge and NINTH Perch
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr165-airiness-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr165-airiness-receiving/entry.json). Signed DOWN and UP Regarding, the particular Gauge return, and the Doll’s independent PRETEND locality received.
+
+## Bill Green XXV · Continuing CR-165 Airiness Gauge TOWARD HERE
+
+- [Receiving Return](bill-xxii-janusite-atlas/airiness-gauge-cr165-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr165-airiness-gauge/entry.json). NINTH DOWN/UP reciprocal, particular A04 WHERE WITHIN and the first unsupported Doll and material joints.
