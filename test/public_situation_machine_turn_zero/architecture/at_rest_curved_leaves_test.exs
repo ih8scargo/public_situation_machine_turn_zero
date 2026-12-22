@@ -79,6 +79,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeavesTest do
     refute a.comparison.center_upright.cage.inside
     assert_in_delta a.comparison.stock.full_edge_excess, 0.025, 1.0e-10
     assert a.comparison.occupied_cap == nil
+    assert hd(a.hands.directed.issuing.slate_chord).inside
+
+    for side <- [:front, :rear] do
+      [hit] = a.comparison.voicing_seat_back[side]
+      assert hit.inside
+      assert hit.parameter > 0 and hit.parameter < 1
+    end
   end
 
   defp compare_points(first, second) do

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    NinthPerch,
     ProjectioningManifold,
     TraversalingPurchase
   }
@@ -15,13 +16,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
   @steps 24
   @epsilon 1.0e-9
 
-  def read(tuple) do
+  def read(tuple, appointed_body) do
     chart = tuple.chart
     point = &CardRelationings.point(&1, chart)
     vector = &sub(point.(&1), point.([0, 0, 0]))
     medium = TraversalingPurchase.medium()
     paths = CardThreshold.source()["paths"]
-    [mouth, neck, cup] = hd(paths["c-voice"])
+    [mouth, _neck, _cup] = voicing = hd(paths["c-voice"])
+    signed_voicing = Enum.map(voicing, point)
+    seat_back = seat_back_faces(NinthPerch.read().groundward.seat_back, point)
     [mouth_ray_start, mouth_ray_end] = paths["c-mouth-to-slate"] |> hd() |> Enum.map(point)
     cage = tuple.cage_ray.cage
     [x, y, z] = CardRelationings.native_point(cage.machine_center, chart)
@@ -66,7 +69,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
       slit: slit.corners,
       cage: cage.aperture.corners,
       slate: cage.slate.corners,
-      screen: cage.screen_reference.corners
+      screen: cage.screen_reference.corners,
+      seat_back_front: seat_back.front.corners,
+      seat_back_rear: seat_back.rear.corners
     }
 
     hands =
@@ -88,7 +93,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
       frame: tuple.frame,
       references: %{
         voicing: %{
-          points: Enum.map([mouth, neck, cup], point),
+          points: signed_voicing,
+          chest: %{point: appointed_body.body.chest, source: appointed_body.source},
           source: "CardThreshold.source/0 · c-voice: Mouth, Neck, rear Cup",
           status: :registered_reference,
           installed_interface: nil
@@ -111,6 +117,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
         slit: slit,
         slate: cage.slate,
         screen: cage.screen_reference,
+        seat_back_front: seat_back.front,
+        seat_back_rear: seat_back.rear,
         road: Map.take(tuple.cage_ray.road, [:phase, :turn, :oag_arrival])
       },
       comparison: %{
@@ -126,6 +134,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
             )
         },
         departure_offset: norm(sub(hd(issuing), mouth)),
+        voicing_seat_back:
+          Map.new(seat_back, fn {side, face} ->
+            segments =
+              signed_voicing
+              |> Enum.with_index(&%{center: &1, station: &2})
+              |> Enum.chunk_every(2, 1, :discard)
+
+            {side, cuts(segments, & &1.center, face.corners)}
+          end),
         cap_fixture: %{
           source: "Bill Green XXVI · CR-163 · Native cap → Cage exit",
           commit: "ca6629d62bc709faeedb01acb1f7f563a7076e61",
@@ -141,6 +158,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
       physical_twist: nil,
       physical_transfer: nil
     }
+  end
+
+  defp seat_back_faces([[x0, y0, z0], [x1, y1, z1]], point) do
+    Map.new([front: max(z0, z1), rear: min(z0, z1)], fn {side, z} ->
+      {side,
+       %{
+         source: "NinthPerch.read/0 · cb:seat-back",
+         corners: Enum.map([[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], point)
+       }}
+    end)
   end
 
   defp leaf([a, b, c, d], {narrow, wide}, sign_point, sign_vector, apertures) do
@@ -184,6 +211,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestCurvedLeaves do
       stations: stations,
       developed_sampled: extent,
       chord: norm(sub(hd(stations).center, List.last(stations).center)),
+      slate_chord: cuts([[hd(stations), List.last(stations)]], & &1.center, apertures.slate),
       finite: Map.new(apertures, fn {id, corners} -> {id, section_cuts(stations, corners)} end),
       reverse_finite:
         Map.new(apertures, fn {id, corners} ->
