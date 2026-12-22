@@ -89,8 +89,13 @@ export class AtRestCurvedLeaves {
         const {center, tangent, lateral, upright, width, section} = station
         const finite = (backwards ? leaf.reverse_finite : leaf.finite)[selected]
         const margin = finite.sampled_edge_clearance
+        const inside = finite.four_corner_tracks.filter(track => track.some(cut => cut.inside)).length
+        const marginLabel = margin == null ? "unregistered for all four sampled tracks" : margin.toFixed(6) + " EX-TENT"
+        const fit = selected.startsWith("seat_back_")
+          ? `${inside} of 4 corner tracks enter the stock face. The full swept section and mounting remain unqualified.`
+          : `Sampled edge margin ${marginLabel}.`
         const outline = backwards ? [section[1], section[0], section[3], section[2]] : section
-        return `${labels[key]} · station ${index} of ${data.parameters.sample_intervals} · width ${width.toFixed(4)} · center ${coordinate(center)} · direction ${coordinate(backwards ? reverse(tangent) : tangent)} · transverse ${coordinate(backwards ? reverse(lateral) : lateral)} · UP ${coordinate(upright)} · ordered section ${outline.map(coordinate).join(" through ")}. Sampled extent ${leaf.developed_sampled.toFixed(6)}, chord ${leaf.chord.toFixed(6)}. ${detail(finite.center[0])}. Edge clearance ${margin == null ? "unregistered for all four sampled tracks" : margin.toFixed(6) + " EX-TENT"}. ${selected === "slate" ? "Same-endpoint chord " + detail(leaf.slate_chord[0]) + "." : ""}`
+        return `${labels[key]} · station ${index} of ${data.parameters.sample_intervals} · width ${width.toFixed(4)} · center ${coordinate(center)} · direction ${coordinate(backwards ? reverse(tangent) : tangent)} · transverse ${coordinate(backwards ? reverse(lateral) : lateral)} · UP ${coordinate(upright)} · ordered section ${outline.map(coordinate).join(" through ")}. Sampled extent ${leaf.developed_sampled.toFixed(6)}, chord ${leaf.chord.toFixed(6)}. ${detail(finite.center[0])}. ${fit} ${selected === "slate" ? "Same-endpoint chord " + detail(leaf.slate_chord[0]) + "." : ""}`
       }),
       `Registered Mouth → Slate comparison ${detail(mouth_to_slate.incidence)} · ${mouth_to_slate.source}. Historical placed cap margin ${cap_fixture.projected_margin.toFixed(9)} EX-TENT · ${cap_fixture.source}. Those trials retain their own sources.`,
       `Voicing against registered Seat-back depth faces · front ${detail(voicing_seat_back.front[0])} · rear ${detail(voicing_seat_back.rear[0])}. These are finite stock face tests.`,

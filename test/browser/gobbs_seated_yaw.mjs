@@ -292,6 +292,7 @@ async function archived(profile, marks, first) {
   await leaves.locator("[data-leaves-reference]").selectOption("seat_back_rear")
   await sections.getByText(/Seat-back rear.*NinthPerch/s).waitFor()
   await sections.getByText(/Voicing against registered Seat-back depth faces/).waitFor()
+  await sections.getByText(/2 of 4 corner tracks enter the stock face/).waitFor()
   await leaves.locator("[data-leaves-reference]").selectOption("slit")
   await leaves.locator("[data-leaves-hand]").selectOption("reflected")
   const reflected = await sections.textContent()
