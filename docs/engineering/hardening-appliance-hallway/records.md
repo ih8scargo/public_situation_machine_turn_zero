@@ -1084,3 +1084,4 @@ The existing Pathway controls now carry reciprocal authored condition, independe
 ### CR-165 · FOUR points standing in Relationing
 
 - [Receiving Return](gobbs-groundward-standing/four-points-cr165-xxxvi.md#receiving-return) · [Hallway Entry](entries/gobbs-cr165-four-points-xxxvi.json)
+- [Engineering Return and ordinary replay](gobbs-groundward-standing/four-points-cr165-xxxvi.md#engineering-return) · [Signed A/B and connected evidence](gobbs-groundward-standing/four-points-cr165-a-b.json) · [Hallway Return](returns/gobbs-cr165-four-points-xxxvi.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr165-four-points-xxxvi/return.json)
