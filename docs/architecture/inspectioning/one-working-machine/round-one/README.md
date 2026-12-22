@@ -389,6 +389,16 @@ The earlier XXV-60 phrase “three plan addresses” records three Civic course 
 
 [Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/README.md) · [Signed data and twelve-stage ledger](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/loaded-rest/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--loaded-at-rest-scoop-and-sail-cloth--xxv) · [Source crosswalk](crosswalk.csv)
 
+## Continuing CR-173 · Human RE-SOUNDING
+
+| Plating | Forward witness |
+| --- | --- |
+| [A26 · Held center](A26-held-center.svg) | Monitor and TABLE centers, original bearing and standing COB TIP. |
+| [F20 · Hand and TABLE](F20-hand-table.svg) | Archived Hand, proposed Wrist, triangular HERE specimen and separate held stock. |
+| [H11 · Same Particular, twice corrected](H11-two-corrections.svg) | Two signed PRETEND revisions, original furnished Mark, and independent Returns. |
+
+[Forward Return and A–I Build Plan](cr173-resounding.md) · [Signed replay](cr173-resounding.json) · [First missing operative connections](joints.md#continuing-cr-173--human-re-sounding)
+
 ## CR-173 / CR-168 · Human RE-SOUNDING Build Plan · XXV
 
 | Plating | Reciprocal B |

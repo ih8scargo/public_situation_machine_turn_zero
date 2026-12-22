@@ -1,0 +1,3054 @@
+{
+  "adverse": {
+    "Pull_versus_reversed_Push": 0.5708925770883362,
+    "bellows_civic": 0.968877445,
+    "cloth_shift": {
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.7739572992033209
+        ],
+        [
+          0.0,
+          0.9999999999999999,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          -0.0,
+          0.6332377902572627
+        ]
+      ],
+      "delta_from_center": [
+        -5.551115123125783e-17,
+        0.1999999999999999
+      ],
+      "inside": false,
+      "margin": -0.09000000000000002,
+      "margins": [
+        0.48,
+        0.4800000000000001,
+        0.3099999999999998,
+        -0.09000000000000002
+      ],
+      "normalized_uv": [
+        0.49999999999999994,
+        1.4090909090909096
+      ],
+      "point": [
+        2.404791459840664,
+        1.5849999999999997,
+        -1.2983524419485477
+      ],
+      "size": [
+        0.9600000000000001,
+        0.21999999999999975
+      ],
+      "t": 0.4999999999999998,
+      "uv": [
+        0.48,
+        0.3099999999999998
+      ],
+      "within_segment": true
+    },
+    "hand_slate": 0.983,
+    "held_ends": {
+      "pull": {
+        "angle": -27,
+        "end": "TOWARD",
+        "end_stock": {
+          "A": [
+            [
+              3.0,
+              1.8848491123457516,
+              -3.2460445031363268
+            ],
+            [
+              3.2132938822100416,
+              2.0268916557883423,
+              -2.98607908855481
+            ],
+            [
+              3.454866056623527,
+              2.0722317416347225,
+              -2.7162683274062447
+            ],
+            [
+              3.7061958922045974,
+              2.0173984211215363,
+              -2.4572967245143333
+            ],
+            [
+              3.9477805441948335,
+              1.8658723781782864,
+              -2.2294251212420932
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              1.7739554968636728,
+              -1.4848491123457515
+            ],
+            [
+              6.213293882210042,
+              2.0339209114451897,
+              -1.6268916557883424
+            ],
+            [
+              6.454866056623527,
+              2.303731672593755,
+              -1.6722317416347225
+            ],
+            [
+              6.706195892204597,
+              2.5627032754856662,
+              -1.6173984211215364
+            ],
+            [
+              6.947780544194833,
+              2.7905748787579063,
+              -1.4658723781782865
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ],
+          "inverse_A": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              3.947780544194833,
+              1.8658723781782864,
+              -2.2294251212420932
+            ],
+            [
+              3.7061958922045974,
+              2.0173984211215363,
+              -2.4572967245143333
+            ],
+            [
+              3.454866056623527,
+              2.0722317416347225,
+              -2.7162683274062447
+            ],
+            [
+              3.213293882210042,
+              2.0268916557883423,
+              -2.98607908855481
+            ],
+            [
+              3.0,
+              1.8848491123457514,
+              -3.2460445031363268
+            ]
+          ]
+        },
+        "held": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "restore_error": 4.440892098500626e-16
+      },
+      "push": {
+        "angle": 27,
+        "end": "FROM",
+        "end_stock": {
+          "A": [
+            [
+              3.0,
+              2.4,
+              -3.0
+            ],
+            [
+              3.2132938822100416,
+              2.2731740738874917,
+              -2.732281331633588
+            ],
+            [
+              3.454866056623527,
+              2.08154281665124,
+              -2.537009645344514
+            ],
+            [
+              3.7061958922045974,
+              1.8398001717192862,
+              -2.429151044555282
+            ],
+            [
+              3.9477805441948335,
+              1.5663833987563,
+              -2.417798620567095
+            ],
+            [
+              4.1609359488049815,
+              1.2826990650956651,
+              -2.5032441810766812
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6.213293882210042,
+              2.2877186683664115,
+              -1.8731740738874918
+            ],
+            [
+              6.454866056623527,
+              2.4829903546554855,
+              -1.6815428166512403
+            ],
+            [
+              6.706195892204597,
+              2.5908489554447174,
+              -1.4398001717192863
+            ],
+            [
+              6.947780544194833,
+              2.6022013794329046,
+              -1.1663833987563001
+            ],
+            [
+              7.1609359488049815,
+              2.5167558189233183,
+              -0.8826990650956651
+            ]
+          ],
+          "inverse_A": [
+            [
+              4.1609359488049815,
+              1.2826990650956651,
+              -2.5032441810766812
+            ],
+            [
+              3.947780544194833,
+              1.5663833987563,
+              -2.417798620567095
+            ],
+            [
+              3.7061958922045974,
+              1.8398001717192862,
+              -2.429151044555282
+            ],
+            [
+              3.454866056623527,
+              2.08154281665124,
+              -2.537009645344514
+            ],
+            [
+              3.213293882210042,
+              2.2731740738874917,
+              -2.732281331633588
+            ],
+            [
+              3.0,
+              2.4,
+              -3.0
+            ]
+          ]
+        },
+        "held": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "restore_error": 0.0
+      }
+    },
+    "net_refusals": [
+      -2.011871897609963,
+      -2.043637361624438,
+      -2.146432562512101,
+      -2.3475303207425346
+    ]
+  },
+  "correction": {
+    "amendments": [
+      {
+        "action": "PULL",
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            2.9200000000000004,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "before": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.24,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 1,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "distance": 0.32,
+        "signed_A": [
+          -0.32,
+          0,
+          0
+        ],
+        "signed_B": [
+          -0.3200000000000003,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "action": "PUSH",
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.0000000000000004,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 3,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "before": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            2.9200000000000004,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "distance": 0.08,
+        "signed_A": [
+          0.08,
+          0,
+          0
+        ],
+        "signed_B": [
+          0.08000000000000007,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "changed_fields": {
+      "back": {
+        "camera": {
+          "after": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "before": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          }
+        },
+        "regard_revision": {
+          "after": 2,
+          "before": 1
+        },
+        "selection": {
+          "after": "ninth-perch",
+          "before": "ROOMING/01 (fixture)"
+        }
+      },
+      "individual_inverse": {
+        "preview": {
+          "after": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "before": [
+            3.24,
+            2.39615,
+            -1.01
+          ]
+        },
+        "regard_revision": {
+          "after": 2,
+          "before": 1
+        }
+      },
+      "reset_only_proposal": {
+        "preview": {
+          "after": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "before": [
+            3.24,
+            2.39615,
+            -1.01
+          ]
+        },
+        "regard_revision": {
+          "after": 2,
+          "before": 1
+        }
+      },
+      "withdraw_election": {
+        "election": {
+          "after": null,
+          "before": "PRETEND"
+        },
+        "regard_revision": {
+          "after": 2,
+          "before": 1
+        }
+      },
+      "withhold": {}
+    },
+    "displaced": {
+      "File": null,
+      "Folder": null,
+      "Revision": null,
+      "TERM": null,
+      "TURN": 0,
+      "Tail": "original Tail token (fixture)",
+      "camera": {
+        "center": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "elevation": 0.48,
+        "eye": [
+          -2.8672669071733017,
+          9.799398604151499,
+          12.471045085795474
+        ],
+        "range": 18.83887161856221,
+        "yaw": -0.35877067027057225,
+        "zoom": 1
+      },
+      "center": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "detent": "UNKNOWN",
+      "door": "ROOMING/01 (fixture)",
+      "election": "PRETEND",
+      "focus": "center (fixture)",
+      "lock": "UNKNOWN",
+      "material": null,
+      "owner": "A fixture",
+      "particular": "same-Particular fixture",
+      "preview": [
+        3.24,
+        2.39615,
+        -1.01
+      ],
+      "projected_Human_mark": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "regard_revision": 1,
+      "selection": "ROOMING/01 (fixture)",
+      "standing_COB_tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "entering": {
+      "File": null,
+      "Folder": null,
+      "Revision": null,
+      "TERM": null,
+      "TURN": 0,
+      "Tail": "original Tail token (fixture)",
+      "camera": {
+        "center": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "elevation": 0.48,
+        "eye": [
+          -2.8672669071733017,
+          9.799398604151499,
+          12.471045085795474
+        ],
+        "range": 18.83887161856221,
+        "yaw": -0.35877067027057225,
+        "zoom": 1
+      },
+      "center": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "detent": "UNKNOWN",
+      "door": "ROOMING/01 (fixture)",
+      "election": "PRETEND",
+      "focus": "center (fixture)",
+      "lock": "UNKNOWN",
+      "material": null,
+      "owner": "A fixture",
+      "particular": "same-Particular fixture",
+      "preview": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "projected_Human_mark": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "regard_revision": 0,
+      "selection": "ROOMING/01 (fixture)",
+      "standing_COB_tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "frozen": {
+      "File": null,
+      "Folder": null,
+      "Revision": null,
+      "TERM": null,
+      "TURN": 0,
+      "Tail": "original Tail token (fixture)",
+      "camera": {
+        "center": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "elevation": 0.48,
+        "eye": [
+          -2.8672669071733017,
+          9.799398604151499,
+          12.471045085795474
+        ],
+        "range": 18.83887161856221,
+        "yaw": -0.35877067027057225,
+        "zoom": 1
+      },
+      "center": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "detent": "UNKNOWN",
+      "door": "ROOMING/01 (fixture)",
+      "election": "PRETEND",
+      "focus": "center (fixture)",
+      "lock": "UNKNOWN",
+      "material": null,
+      "owner": "A fixture",
+      "particular": "same-Particular fixture",
+      "preview": [
+        3.24,
+        2.39615,
+        -1.01
+      ],
+      "projected_Human_mark": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "regard_revision": 1,
+      "selection": "ROOMING/01 (fixture)",
+      "standing_COB_tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "independent_alternatives": {
+      "back": {
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              4.5,
+              4,
+              -2.5
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -1.3672669071733017,
+              12.699398604151499,
+              13.146045085795473
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.24,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ninth-perch",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "mechanism": "re-regard the prior view and selection while retaining Door and furnishing"
+      },
+      "individual_inverse": {
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "mechanism": "undo the opening displacement by -0.24 in A"
+      },
+      "reset_only_proposal": {
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "mechanism": "copy the original proposal value from the retained entry"
+      },
+      "withdraw_election": {
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": null,
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.24,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 2,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "mechanism": "withdraw PRETEND election while retaining proposal"
+      },
+      "withhold": {
+        "after": {
+          "File": null,
+          "Folder": null,
+          "Revision": null,
+          "TERM": null,
+          "TURN": 0,
+          "Tail": "original Tail token (fixture)",
+          "camera": {
+            "center": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "elevation": 0.48,
+            "eye": [
+              -2.8672669071733017,
+              9.799398604151499,
+              12.471045085795474
+            ],
+            "range": 18.83887161856221,
+            "yaw": -0.35877067027057225,
+            "zoom": 1
+          },
+          "center": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "detent": "UNKNOWN",
+          "door": "ROOMING/01 (fixture)",
+          "election": "PRETEND",
+          "focus": "center (fixture)",
+          "lock": "UNKNOWN",
+          "material": null,
+          "owner": "A fixture",
+          "particular": "same-Particular fixture",
+          "preview": [
+            3.24,
+            2.39615,
+            -1.01
+          ],
+          "projected_Human_mark": [
+            3.0,
+            2.39615,
+            -1.01
+          ],
+          "regard_revision": 1,
+          "selection": "ROOMING/01 (fixture)",
+          "standing_COB_tip": [
+            3,
+            0.52,
+            -2.5
+          ]
+        },
+        "mechanism": "retain the held preview"
+      }
+    },
+    "inverse_of_last_amendment": {
+      "File": null,
+      "Folder": null,
+      "Revision": null,
+      "TERM": null,
+      "TURN": 0,
+      "Tail": "original Tail token (fixture)",
+      "camera": {
+        "center": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "elevation": 0.48,
+        "eye": [
+          -2.8672669071733017,
+          9.799398604151499,
+          12.471045085795474
+        ],
+        "range": 18.83887161856221,
+        "yaw": -0.35877067027057225,
+        "zoom": 1
+      },
+      "center": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "detent": "UNKNOWN",
+      "door": "ROOMING/01 (fixture)",
+      "election": "PRETEND",
+      "focus": "center (fixture)",
+      "lock": "UNKNOWN",
+      "material": null,
+      "owner": "A fixture",
+      "particular": "same-Particular fixture",
+      "preview": [
+        2.9200000000000004,
+        2.39615,
+        -1.01
+      ],
+      "projected_Human_mark": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "regard_revision": 4,
+      "selection": "ROOMING/01 (fixture)",
+      "standing_COB_tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "next_center_detached": [
+      3.0000000000000004,
+      2.39615,
+      -1.01
+    ],
+    "predecessor_retained": {
+      "File": null,
+      "Folder": null,
+      "Revision": null,
+      "TERM": null,
+      "TURN": 0,
+      "Tail": "original Tail token (fixture)",
+      "camera": {
+        "center": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "elevation": 0.48,
+        "eye": [
+          -2.8672669071733017,
+          9.799398604151499,
+          12.471045085795474
+        ],
+        "range": 18.83887161856221,
+        "yaw": -0.35877067027057225,
+        "zoom": 1
+      },
+      "center": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "detent": "UNKNOWN",
+      "door": "ROOMING/01 (fixture)",
+      "election": "PRETEND",
+      "focus": "center (fixture)",
+      "lock": "UNKNOWN",
+      "material": null,
+      "owner": "A fixture",
+      "particular": "same-Particular fixture",
+      "preview": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "projected_Human_mark": [
+        3.0,
+        2.39615,
+        -1.01
+      ],
+      "regard_revision": 0,
+      "selection": "ROOMING/01 (fixture)",
+      "standing_COB_tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "preview_course": {
+      "A": [
+        [
+          3.24,
+          2.39615,
+          -1.01
+        ],
+        [
+          2.9200000000000004,
+          2.39615,
+          -1.01
+        ],
+        [
+          3.0000000000000004,
+          2.39615,
+          -1.01
+        ]
+      ],
+      "B": [
+        [
+          6.24,
+          4.01,
+          -1.99615
+        ],
+        [
+          5.92,
+          4.01,
+          -1.99615
+        ],
+        [
+          6.0,
+          4.01,
+          -1.99615
+        ]
+      ],
+      "inverse_A": [
+        [
+          3.0,
+          2.39615,
+          -1.0099999999999998
+        ],
+        [
+          2.92,
+          2.39615,
+          -1.0099999999999998
+        ],
+        [
+          3.24,
+          2.39615,
+          -1.0099999999999998
+        ]
+      ]
+    },
+    "real_boundary": {
+      "consequent_TURN": null,
+      "evidence": {
+        "actual_LOCK": false,
+        "consequential_consent": false,
+        "elected_Tail_with_receipt": false,
+        "fitted_receiver": false,
+        "same_occurrence_COB_clearance": false
+      },
+      "qualified": false
+    }
+  },
+  "frozen_source": {
+    "commit": "7dd0d6f9179c4ee20208c1641b6e38967aa3e07a",
+    "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr173-scoop/evidence.json"
+  },
+  "geometry": {
+    "actual_Doll_stand_mount": null,
+    "archival_wrists": [
+      {
+        "archive": {
+          "A": [
+            [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ]
+          ],
+          "B": [
+            [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000001
+            ],
+            [
+              6.175,
+              2.5019999999999993,
+              -0.9500000000000001
+            ]
+          ],
+          "inverse_A": [
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              3.175,
+              1.36,
+              -2.6
+            ]
+          ]
+        },
+        "inverse_translation": [
+          -0.0,
+          0.010000000000000009,
+          -0.08199999999999985
+        ],
+        "native_dynamic_Wrist": null,
+        "proposed": {
+          "A": [
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              3.175,
+              1.34,
+              -2.4360000000000004
+            ]
+          ],
+          "B": [
+            [
+              6.175,
+              2.5019999999999993,
+              -0.9500000000000001
+            ],
+            [
+              6.175,
+              2.583999999999999,
+              -0.9400000000000001
+            ]
+          ],
+          "inverse_A": [
+            [
+              3.175,
+              1.34,
+              -2.4360000000000004
+            ],
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ]
+          ]
+        },
+        "role": "World +X",
+        "seated_to_same_pointer": {
+          "A": [
+            [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            [
+              3.0,
+              2.39615,
+              -1.01
+            ]
+          ],
+          "B": [
+            [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000001
+            ],
+            [
+              6.0,
+              4.01,
+              -1.99615
+            ]
+          ],
+          "inverse_A": [
+            [
+              3.0,
+              2.39615,
+              -1.0099999999999998
+            ],
+            [
+              3.175,
+              1.36,
+              -2.6
+            ]
+          ]
+        }
+      },
+      {
+        "archive": {
+          "A": [
+            [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ]
+          ],
+          "B": [
+            [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000001
+            ],
+            [
+              5.825,
+              2.5019999999999993,
+              -0.9500000000000001
+            ]
+          ],
+          "inverse_A": [
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              2.825,
+              1.36,
+              -2.6
+            ]
+          ]
+        },
+        "inverse_translation": [
+          -0.0,
+          0.010000000000000009,
+          -0.08199999999999985
+        ],
+        "native_dynamic_Wrist": null,
+        "proposed": {
+          "A": [
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              2.825,
+              1.34,
+              -2.4360000000000004
+            ]
+          ],
+          "B": [
+            [
+              5.825,
+              2.5019999999999993,
+              -0.9500000000000001
+            ],
+            [
+              5.825,
+              2.583999999999999,
+              -0.9400000000000001
+            ]
+          ],
+          "inverse_A": [
+            [
+              2.825,
+              1.34,
+              -2.4360000000000004
+            ],
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ]
+          ]
+        },
+        "role": "World \u2212X",
+        "seated_to_same_pointer": {
+          "A": [
+            [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            [
+              3.0,
+              2.39615,
+              -1.01
+            ]
+          ],
+          "B": [
+            [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000001
+            ],
+            [
+              6.0,
+              4.01,
+              -1.99615
+            ]
+          ],
+          "inverse_A": [
+            [
+              3.0,
+              2.39615,
+              -1.0099999999999998
+            ],
+            [
+              2.825,
+              1.36,
+              -2.6
+            ]
+          ]
+        }
+      }
+    ],
+    "bore_margin": -3.6566988719326012,
+    "cloth": {
+      "course": {
+        "A": [
+          [
+            2.327395729920332,
+            1.3849999999999998,
+            -1.361676220974274
+          ],
+          [
+            2.4821871897609964,
+            1.3849999999999998,
+            -1.2350286629228213
+          ]
+        ],
+        "B": [
+          [
+            5.327395729920331,
+            3.6583237790257255,
+            -0.9849999999999998
+          ],
+          [
+            5.482187189760996,
+            3.7849713370771783,
+            -0.9849999999999998
+          ]
+        ],
+        "inverse_A": [
+          [
+            2.482187189760996,
+            1.3849999999999998,
+            -1.2350286629228213
+          ],
+          [
+            2.3273957299203314,
+            1.3849999999999998,
+            -1.361676220974274
+          ]
+        ]
+      },
+      "forward": {
+        "basis": [
+          [
+            0.6332377902572627,
+            0.0,
+            -0.7739572992033209
+          ],
+          [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          [
+            0.773957299203321,
+            -0.0,
+            0.6332377902572627
+          ]
+        ],
+        "delta_from_center": [
+          -5.551115123125783e-17,
+          -1.3877787807814457e-17
+        ],
+        "inside": true,
+        "margin": 0.10999999999999986,
+        "margins": [
+          0.48,
+          0.4800000000000001,
+          0.10999999999999986,
+          0.10999999999999989
+        ],
+        "normalized_uv": [
+          0.49999999999999994,
+          0.49999999999999994
+        ],
+        "point": [
+          2.404791459840664,
+          1.3849999999999998,
+          -1.2983524419485477
+        ],
+        "size": [
+          0.9600000000000001,
+          0.21999999999999975
+        ],
+        "t": 0.4999999999999998,
+        "uv": [
+          0.48,
+          0.10999999999999986
+        ],
+        "within_segment": true
+      },
+      "inverse": {
+        "basis": [
+          [
+            0.6332377902572627,
+            0.0,
+            -0.7739572992033209
+          ],
+          [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          [
+            0.773957299203321,
+            -0.0,
+            0.6332377902572627
+          ]
+        ],
+        "delta_from_center": [
+          -5.551115123125783e-17,
+          -1.3877787807814457e-17
+        ],
+        "inside": true,
+        "margin": 0.10999999999999986,
+        "margins": [
+          0.48,
+          0.4800000000000001,
+          0.10999999999999986,
+          0.10999999999999989
+        ],
+        "normalized_uv": [
+          0.49999999999999994,
+          0.49999999999999994
+        ],
+        "point": [
+          2.404791459840664,
+          1.3849999999999998,
+          -1.2983524419485477
+        ],
+        "size": [
+          0.9600000000000001,
+          0.21999999999999975
+        ],
+        "t": 0.5000000000000001,
+        "uv": [
+          0.48,
+          0.10999999999999986
+        ],
+        "within_segment": true
+      },
+      "mounted": false,
+      "short_control": {
+        "basis": [
+          [
+            0.6332377902572627,
+            0.0,
+            -0.7739572992033209
+          ],
+          [
+            0.0,
+            0.9999999999999999,
+            0.0
+          ],
+          [
+            0.773957299203321,
+            -0.0,
+            0.6332377902572627
+          ]
+        ],
+        "delta_from_center": [
+          -2.7755575615628914e-16,
+          -1.3877787807814457e-17
+        ],
+        "inside": true,
+        "margin": 0.10999999999999986,
+        "margins": [
+          0.47999999999999976,
+          0.4800000000000003,
+          0.10999999999999986,
+          0.10999999999999989
+        ],
+        "normalized_uv": [
+          0.4999999999999997,
+          0.49999999999999994
+        ],
+        "point": [
+          2.404791459840664,
+          1.3849999999999998,
+          -1.2983524419485475
+        ],
+        "size": [
+          0.9600000000000001,
+          0.21999999999999975
+        ],
+        "t": 1.9999999999999964,
+        "uv": [
+          0.47999999999999976,
+          0.10999999999999986
+        ],
+        "within_segment": false
+      }
+    },
+    "eye_to_pointer": {
+      "A": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3.0,
+          2.39615,
+          -1.01
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        [
+          6.0,
+          4.01,
+          -1.99615
+        ]
+      ],
+      "inverse_A": [
+        [
+          3.0,
+          2.39615,
+          -1.0099999999999998
+        ],
+        [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      ]
+    },
+    "fitting_unknown": [
+      "Same owner-local Door center \u2192 retained reference/actual LOCK and held Seat end",
+      "Supported wrist and pivot-to-moving-stock transmission in that occurrence",
+      "Finite TABLE/FIVE \u2192 same ordered Cage/loop receiver at fixed SIX \u2192 COB TIP"
+    ],
+    "gap": 3.2201380129584507,
+    "held_handle_cut": {
+      "bore_margin": -2.8422776601683797,
+      "forward": {
+        "point": [
+          3.0,
+          3.02,
+          -3.0
+        ],
+        "t": 0.10333333333333335,
+        "within_segment": true
+      },
+      "radius": 3.1622776601683795,
+      "reverse": {
+        "point": [
+          3.0,
+          3.0199999999999996,
+          -3.0
+        ],
+        "t": 0.8966666666666668,
+        "within_segment": true
+      },
+      "rim_margin": -1.6622776601683795
+    },
+    "monitor": {
+      "A": [
+        [
+          1.8,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          1.5,
+          -1.01
+        ],
+        [
+          4.2,
+          3.3,
+          -1.01
+        ],
+        [
+          1.8,
+          3.3,
+          -1.01
+        ]
+      ],
+      "B": [
+        [
+          4.8,
+          4.01,
+          -1.1
+        ],
+        [
+          7.2,
+          4.01,
+          -1.1
+        ],
+        [
+          7.2,
+          4.01,
+          -2.9
+        ],
+        [
+          4.8,
+          4.01,
+          -2.9
+        ]
+      ],
+      "inverse_A": [
+        [
+          1.7999999999999998,
+          3.3,
+          -1.0099999999999998
+        ],
+        [
+          4.2,
+          3.3,
+          -1.0099999999999998
+        ],
+        [
+          4.2,
+          1.5,
+          -1.0099999999999998
+        ],
+        [
+          1.7999999999999998,
+          1.5,
+          -1.0099999999999998
+        ]
+      ]
+    },
+    "monitor_pointer": [
+      3.0,
+      2.39615,
+      -1.01
+    ],
+    "new_direction_monitor_to_bore": [
+      0.9316370875805406,
+      0.19373393236237343,
+      -0.3074402389015784
+    ],
+    "original_bearing_table_cut": {
+      "point": [
+        3.0,
+        3.02,
+        0.6103896103896105
+      ],
+      "t": 1.814266135874176,
+      "within_segment": false
+    },
+    "pointer_to_table": {
+      "A": [
+        [
+          3.0,
+          2.39615,
+          -1.01
+        ],
+        [
+          6.0,
+          3.02,
+          -2.0
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          4.01,
+          -1.99615
+        ],
+        [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ]
+      ],
+      "inverse_A": [
+        [
+          6.0,
+          3.02,
+          -2.0
+        ],
+        [
+          3.0,
+          2.39615,
+          -1.0099999999999998
+        ]
+      ]
+    },
+    "prepared_monitor_wrist": {
+      "A": [
+        [
+          3.0,
+          2.39615,
+          -1.01
+        ],
+        [
+          3.0,
+          2.38615,
+          -0.928
+        ]
+      ],
+      "B": [
+        [
+          6.0,
+          4.01,
+          -1.99615
+        ],
+        [
+          6.0,
+          4.092,
+          -1.9861500000000003
+        ]
+      ],
+      "inverse_A": [
+        [
+          3.0,
+          2.38615,
+          -0.9279999999999999
+        ],
+        [
+          3.0,
+          2.39615,
+          -1.0099999999999998
+        ]
+      ]
+    },
+    "projected_COB": {
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "delta_from_center": [
+        -2.220446049250313e-16,
+        -5.187799999999999
+      ],
+      "inside": false,
+      "margin": -4.2878,
+      "margins": [
+        1.2,
+        1.2000000000000004,
+        -4.2878,
+        6.0878
+      ],
+      "normalized_uv": [
+        0.4999999999999999,
+        -2.382111111111111
+      ],
+      "point": [
+        3.0,
+        -2.7878,
+        -1.01
+      ],
+      "size": [
+        2.4000000000000004,
+        1.7999999999999998
+      ],
+      "t": 3.98,
+      "uv": [
+        1.2,
+        -4.2878
+      ],
+      "within_segment": false
+    },
+    "reverse_bearing_table_cut": {
+      "point": [
+        3.0,
+        3.02,
+        0.61038961038961
+      ],
+      "t": -0.814266135874176,
+      "within_segment": false
+    },
+    "rim_margin": -2.476698871932601,
+    "seat": {
+      "A": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          3,
+          1.1,
+          -3.175
+        ]
+      ],
+      "B": [
+        [
+          6,
+          2.0199999999999996,
+          -0.6
+        ],
+        [
+          6.0,
+          1.8449999999999998,
+          -0.7000000000000001
+        ]
+      ],
+      "inverse_A": [
+        [
+          3.0,
+          1.1,
+          -3.175
+        ],
+        [
+          3.0,
+          1.0,
+          -3.0
+        ]
+      ]
+    },
+    "signed_delta": [
+      3.0,
+      0.62385,
+      -0.99
+    ],
+    "stand_specimen": {
+      "A": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      "B": [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ]
+      ],
+      "inverse_A": [
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          1.0,
+          2.4,
+          -1.0
+        ]
+      ]
+    },
+    "stationary_COB": {
+      "direction": [
+        0,
+        0,
+        0.5
+      ],
+      "frame": "A",
+      "modeled_anchor": [
+        3,
+        6.13,
+        1.5
+      ],
+      "point": [
+        3,
+        0.52,
+        -3
+      ],
+      "pointer_elected": false,
+      "source": "ResponsiveApproach.cob_base/2 \u00b7 Pointing-able Thing",
+      "tip": [
+        3,
+        0.52,
+        -2.5
+      ]
+    },
+    "table_bore": [
+      6.0,
+      3.02,
+      -2.0
+    ],
+    "table_rim": {
+      "A": [
+        [
+          7.5,
+          3.02,
+          -2.0
+        ],
+        [
+          7.471177920604846,
+          3.02,
+          -1.7073645169758076
+        ],
+        [
+          7.38581929876693,
+          3.02,
+          -1.4259748514523654
+        ],
+        [
+          7.247204418453817,
+          3.02,
+          -1.1666446504705967
+        ],
+        [
+          7.060660171779821,
+          3.02,
+          -0.9393398282201788
+        ],
+        [
+          6.833355349529404,
+          3.02,
+          -0.7527955815461822
+        ],
+        [
+          6.574025148547634,
+          3.02,
+          -0.61418070123307
+        ],
+        [
+          6.292635483024193,
+          3.02,
+          -0.5288220793951544
+        ],
+        [
+          6.0,
+          3.02,
+          -0.5
+        ],
+        [
+          5.707364516975808,
+          3.02,
+          -0.5288220793951544
+        ],
+        [
+          5.425974851452366,
+          3.02,
+          -0.61418070123307
+        ],
+        [
+          5.166644650470597,
+          3.02,
+          -0.752795581546182
+        ],
+        [
+          4.939339828220179,
+          3.02,
+          -0.9393398282201786
+        ],
+        [
+          4.752795581546182,
+          3.02,
+          -1.1666446504705967
+        ],
+        [
+          4.61418070123307,
+          3.02,
+          -1.4259748514523651
+        ],
+        [
+          4.528822079395154,
+          3.02,
+          -1.7073645169758072
+        ],
+        [
+          4.5,
+          3.02,
+          -1.9999999999999998
+        ],
+        [
+          4.528822079395154,
+          3.02,
+          -2.2926354830241924
+        ],
+        [
+          4.61418070123307,
+          3.02,
+          -2.5740251485476344
+        ],
+        [
+          4.752795581546182,
+          3.02,
+          -2.833355349529403
+        ],
+        [
+          4.939339828220179,
+          3.02,
+          -3.060660171779821
+        ],
+        [
+          5.166644650470596,
+          3.02,
+          -3.247204418453818
+        ],
+        [
+          5.425974851452365,
+          3.02,
+          -3.38581929876693
+        ],
+        [
+          5.707364516975807,
+          3.02,
+          -3.4711779206048456
+        ],
+        [
+          6.0,
+          3.02,
+          -3.5
+        ],
+        [
+          6.292635483024193,
+          3.02,
+          -3.4711779206048456
+        ],
+        [
+          6.574025148547635,
+          3.02,
+          -3.38581929876693
+        ],
+        [
+          6.833355349529403,
+          3.02,
+          -3.2472044184538182
+        ],
+        [
+          7.060660171779821,
+          3.02,
+          -3.0606601717798214
+        ],
+        [
+          7.247204418453817,
+          3.02,
+          -2.8333553495294033
+        ],
+        [
+          7.38581929876693,
+          3.02,
+          -2.5740251485476353
+        ],
+        [
+          7.471177920604846,
+          3.02,
+          -2.292635483024193
+        ],
+        [
+          7.5,
+          3.02,
+          -2.0
+        ]
+      ],
+      "B": [
+        [
+          10.5,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          10.471177920604845,
+          3.312635483024192,
+          -2.62
+        ],
+        [
+          10.385819298766929,
+          3.594025148547634,
+          -2.62
+        ],
+        [
+          10.247204418453817,
+          3.853355349529403,
+          -2.62
+        ],
+        [
+          10.060660171779821,
+          4.0806601717798205,
+          -2.62
+        ],
+        [
+          9.833355349529404,
+          4.267204418453817,
+          -2.62
+        ],
+        [
+          9.574025148547634,
+          4.40581929876693,
+          -2.62
+        ],
+        [
+          9.292635483024192,
+          4.491177920604845,
+          -2.62
+        ],
+        [
+          9.0,
+          4.52,
+          -2.62
+        ],
+        [
+          8.707364516975808,
+          4.491177920604845,
+          -2.62
+        ],
+        [
+          8.425974851452366,
+          4.40581929876693,
+          -2.62
+        ],
+        [
+          8.166644650470598,
+          4.267204418453818,
+          -2.62
+        ],
+        [
+          7.939339828220179,
+          4.0806601717798205,
+          -2.62
+        ],
+        [
+          7.752795581546182,
+          3.853355349529403,
+          -2.62
+        ],
+        [
+          7.61418070123307,
+          3.5940251485476344,
+          -2.62
+        ],
+        [
+          7.528822079395154,
+          3.3126354830241924,
+          -2.62
+        ],
+        [
+          7.5,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          7.528822079395154,
+          2.727364516975807,
+          -2.62
+        ],
+        [
+          7.61418070123307,
+          2.445974851452365,
+          -2.62
+        ],
+        [
+          7.752795581546182,
+          2.1866446504705968,
+          -2.62
+        ],
+        [
+          7.939339828220179,
+          1.9593398282201786,
+          -2.62
+        ],
+        [
+          8.166644650470596,
+          1.7727955815461818,
+          -2.62
+        ],
+        [
+          8.425974851452365,
+          1.6341807012330696,
+          -2.62
+        ],
+        [
+          8.707364516975808,
+          1.548822079395154,
+          -2.62
+        ],
+        [
+          9.0,
+          1.5199999999999996,
+          -2.62
+        ],
+        [
+          9.292635483024192,
+          1.548822079395154,
+          -2.62
+        ],
+        [
+          9.574025148547635,
+          1.6341807012330696,
+          -2.62
+        ],
+        [
+          9.833355349529402,
+          1.7727955815461813,
+          -2.62
+        ],
+        [
+          10.060660171779821,
+          1.9593398282201782,
+          -2.62
+        ],
+        [
+          10.247204418453817,
+          2.1866446504705963,
+          -2.62
+        ],
+        [
+          10.385819298766929,
+          2.4459748514523643,
+          -2.62
+        ],
+        [
+          10.471177920604845,
+          2.7273645169758067,
+          -2.62
+        ],
+        [
+          10.5,
+          3.0199999999999996,
+          -2.62
+        ]
+      ],
+      "inverse_A": [
+        [
+          7.5,
+          3.02,
+          -2.0
+        ],
+        [
+          7.471177920604845,
+          3.02,
+          -2.292635483024193
+        ],
+        [
+          7.385819298766929,
+          3.02,
+          -2.5740251485476353
+        ],
+        [
+          7.247204418453817,
+          3.02,
+          -2.8333553495294033
+        ],
+        [
+          7.060660171779821,
+          3.02,
+          -3.0606601717798214
+        ],
+        [
+          6.833355349529402,
+          3.02,
+          -3.2472044184538182
+        ],
+        [
+          6.574025148547635,
+          3.02,
+          -3.38581929876693
+        ],
+        [
+          6.292635483024192,
+          3.02,
+          -3.4711779206048456
+        ],
+        [
+          6.0,
+          3.02,
+          -3.5
+        ],
+        [
+          5.707364516975808,
+          3.02,
+          -3.4711779206048456
+        ],
+        [
+          5.425974851452365,
+          3.02,
+          -3.38581929876693
+        ],
+        [
+          5.166644650470596,
+          3.02,
+          -3.247204418453818
+        ],
+        [
+          4.939339828220179,
+          3.02,
+          -3.060660171779821
+        ],
+        [
+          4.752795581546182,
+          3.02,
+          -2.833355349529403
+        ],
+        [
+          4.61418070123307,
+          3.02,
+          -2.5740251485476344
+        ],
+        [
+          4.528822079395154,
+          3.02,
+          -2.2926354830241924
+        ],
+        [
+          4.5,
+          3.02,
+          -2.0
+        ],
+        [
+          4.528822079395154,
+          3.02,
+          -1.7073645169758072
+        ],
+        [
+          4.61418070123307,
+          3.02,
+          -1.4259748514523651
+        ],
+        [
+          4.752795581546182,
+          3.02,
+          -1.1666446504705967
+        ],
+        [
+          4.939339828220179,
+          3.02,
+          -0.939339828220179
+        ],
+        [
+          5.166644650470598,
+          3.02,
+          -0.7527955815461818
+        ],
+        [
+          5.4259748514523665,
+          3.02,
+          -0.61418070123307
+        ],
+        [
+          5.707364516975808,
+          3.02,
+          -0.5288220793951544
+        ],
+        [
+          6.0,
+          3.02,
+          -0.5
+        ],
+        [
+          6.292635483024192,
+          3.02,
+          -0.5288220793951544
+        ],
+        [
+          6.5740251485476335,
+          3.02,
+          -0.61418070123307
+        ],
+        [
+          6.833355349529404,
+          3.02,
+          -0.7527955815461826
+        ],
+        [
+          7.060660171779821,
+          3.02,
+          -0.939339828220179
+        ],
+        [
+          7.247204418453817,
+          3.02,
+          -1.1666446504705967
+        ],
+        [
+          7.385819298766929,
+          3.02,
+          -1.4259748514523656
+        ],
+        [
+          7.471177920604845,
+          3.02,
+          -1.7073645169758076
+        ],
+        [
+          7.5,
+          3.02,
+          -2.0
+        ]
+      ]
+    }
+  },
+  "inherited_twelve": [
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I take seated Standing",
+      "actual_acquisition": null,
+      "comparator": "cloth.chair",
+      "elected_Tail": null,
+      "held": "Prepared unmounted Handle",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": null,
+      "scope": "Human appointment; prepared source geometry",
+      "stage": 1,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I point to a Door or elect SWIRL",
+      "actual_acquisition": null,
+      "comparator": "scoop.contact",
+      "elected_Tail": null,
+      "held": "Current independent action unexecuted",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 1,
+      "scope": "Separate archived controls",
+      "stage": 2,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I TOUCH Pocketing",
+      "actual_acquisition": null,
+      "comparator": "scoop.contact",
+      "elected_Tail": null,
+      "held": "Same-occurrence Pocketing input unavailable",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 2,
+      "scope": "Human appointment",
+      "stage": 3,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I regard a loaded Detent",
+      "actual_acquisition": null,
+      "comparator": "phase",
+      "elected_Tail": null,
+      "held": "Actual mount and carry held",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 3,
+      "scope": "Human appointment and archived prepared phase",
+      "stage": 4,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I sweep DOWN UNDER and bring UP",
+      "actual_acquisition": null,
+      "comparator": "scoop.detached_path",
+      "elected_Tail": null,
+      "held": "OAG finite passage held",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 4,
+      "scope": "Detached PRETEND section",
+      "stage": 5,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I pause and may open Understage",
+      "actual_acquisition": null,
+      "comparator": "scoop.original_camera_ray",
+      "elected_Tail": null,
+      "held": "Freeze-time/room action unverified",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 5,
+      "scope": "Human appointment",
+      "stage": 6,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I appoint Wrist where Pointer was",
+      "actual_acquisition": null,
+      "comparator": "wrist.succeeding_frame",
+      "elected_Tail": null,
+      "held": "Anatomical reach and mounted joint held",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 6,
+      "scope": "Detached signed translation",
+      "stage": 7,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I Fashion around TABLE and Doll Stand",
+      "actual_acquisition": null,
+      "comparator": "key_holdings",
+      "elected_Tail": null,
+      "held": "Triangular platter fit open",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 7,
+      "scope": "Historical source and prepared three holds",
+      "stage": 8,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I regard a reserved Character through Cup and Slate",
+      "actual_acquisition": null,
+      "comparator": "leaves.ordered_Cage_labels",
+      "elected_Tail": null,
+      "held": "Globular transition unregistered",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 8,
+      "scope": "Human appointment; historical Voice and ordered Cage references",
+      "stage": 9,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I PRETEND Airplane retreat by TERM",
+      "actual_acquisition": null,
+      "comparator": "marks",
+      "elected_Tail": null,
+      "held": "Mechanical retreat and Character/TERM binding held",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 9,
+      "scope": "Ordered custody rule and retained Marks",
+      "stage": 10,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I regard Sail Cloth receiving the loop",
+      "actual_acquisition": null,
+      "comparator": "cloth.transported_Cloth",
+      "elected_Tail": null,
+      "held": "Physical receiver continuity and loaded Tail held",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 10,
+      "scope": "Human appointment and prepared Cloth transport",
+      "stage": 11,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    },
+    {
+      "File": null,
+      "TERM": null,
+      "TURN": null,
+      "action": "I withhold or Return from here",
+      "actual_acquisition": null,
+      "comparator": "wrist.returned_frame",
+      "elected_Tail": null,
+      "held": "No consequential election made",
+      "material_phase": "comparison only",
+      "owner": "A-first comparison; no operating owner selected",
+      "predecessor": 11,
+      "scope": "Withheld comparison",
+      "stage": 12,
+      "withheld": {
+        "marks_ref": "marks",
+        "retained": true
+      }
+    }
+  ],
+  "native_attributed": [
+    {
+      "camera_restored": true,
+      "detent": "UNKNOWN",
+      "fields": {
+        "acquired": [
+          null,
+          null
+        ],
+        "file": [
+          null,
+          null
+        ],
+        "reference": [
+          [
+            "personal",
+            1,
+            0,
+            "ninth-perch"
+          ],
+          [
+            "personal",
+            1,
+            2,
+            "ROOMING/01"
+          ]
+        ],
+        "selected": [
+          "ninth-perch",
+          "ROOMING/01"
+        ],
+        "term": [
+          null,
+          null
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "view": [
+          "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+          "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}"
+        ]
+      },
+      "input": "keyboard",
+      "lock": "UNKNOWN",
+      "preSwirlDoors": false,
+      "regard_revision_delta": 2,
+      "viewport": [
+        1280,
+        920
+      ]
+    },
+    {
+      "camera_restored": true,
+      "detent": "UNKNOWN",
+      "fields": {
+        "acquired": [
+          null,
+          null
+        ],
+        "file": [
+          null,
+          null
+        ],
+        "reference": [
+          [
+            "personal",
+            1,
+            0,
+            "seated-human"
+          ],
+          [
+            "personal",
+            1,
+            2,
+            "ROOMING/01"
+          ]
+        ],
+        "selected": [
+          "seated-human",
+          "ROOMING/01"
+        ],
+        "term": [
+          null,
+          null
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "view": [
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}"
+        ]
+      },
+      "input": "pointer",
+      "lock": "UNKNOWN",
+      "preSwirlDoors": false,
+      "regard_revision_delta": 2,
+      "viewport": [
+        1280,
+        920
+      ]
+    },
+    {
+      "camera_restored": true,
+      "detent": "UNKNOWN",
+      "fields": {
+        "acquired": [
+          null,
+          null
+        ],
+        "file": [
+          null,
+          null
+        ],
+        "reference": [
+          [
+            "personal",
+            1,
+            0,
+            "seated-human"
+          ],
+          [
+            "personal",
+            1,
+            1,
+            "seated-human"
+          ]
+        ],
+        "selected": [
+          "seated-human",
+          "seated-human"
+        ],
+        "term": [
+          null,
+          null
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "view": [
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}"
+        ]
+      },
+      "input": "touch",
+      "lock": "UNKNOWN",
+      "preSwirlDoors": false,
+      "regard_revision_delta": 1,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "camera_restored": true,
+      "detent": "UNKNOWN",
+      "fields": {
+        "acquired": [
+          null,
+          null
+        ],
+        "file": [
+          null,
+          null
+        ],
+        "reference": [
+          [
+            "personal",
+            1,
+            0,
+            "seated-human"
+          ],
+          [
+            "personal",
+            1,
+            1,
+            "seated-human"
+          ]
+        ],
+        "selected": [
+          "seated-human",
+          "seated-human"
+        ],
+        "term": [
+          null,
+          null
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "view": [
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+          "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}"
+        ]
+      },
+      "input": "touch",
+      "lock": "UNKNOWN",
+      "preSwirlDoors": false,
+      "regard_revision_delta": 1,
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  ]
+}
