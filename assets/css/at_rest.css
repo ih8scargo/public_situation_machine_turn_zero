@@ -9,6 +9,7 @@
   font: 0.875rem/1.4 system-ui, sans-serif;
   block-size: 100dvh;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto auto minmax(15rem, 1fr) auto;
   gap: clamp(0.45rem, 1.5vmin, 1.15rem);
   padding: max(0.65rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right))
@@ -631,7 +632,8 @@
   margin-block-start: .55rem;
 }
 
-.at-rest-conjoint :is(details, fieldset, pre) {
+.at-rest-conjoint,
+.at-rest-conjoint :is(details, fieldset, pre, select) {
   min-inline-size: 0;
   max-inline-size: 100%;
 }

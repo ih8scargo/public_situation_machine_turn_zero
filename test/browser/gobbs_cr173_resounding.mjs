@@ -5,6 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const baseline = process.env.PSM_RESOUNDING_BASELINE === "1"
+const exactWidth = process.env.PSM_VIEWPORT_WIDTH
 const profiles = JSON.parse(await readFile(process.env.PSM_CR173_RESOUNDING_FIXTURE, "utf8"))
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -14,6 +15,7 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
 const results = []
 try {
   for (const viewport of [{width: 1280, height: 920}, {width: 390, height: 844}]) {
+    if (exactWidth && viewport.width !== Number(exactWidth)) continue
     const portrait = viewport.width === 390
     const context = await browser.newContext({viewport, hasTouch: portrait, reducedMotion: "reduce"})
     const page = await context.newPage()
@@ -70,12 +72,21 @@ try {
     const survey = tuple.locator("[data-tuple-survey-details]")
     await survey.waitFor()
     assert.match(await survey.textContent(), /Length 6\.000000 EX-TENTS/)
-    const pane = await survey.evaluate(node => ({
+    const measure = node => ({
       width: node.getBoundingClientRect().width, scrollWidth: node.scrollWidth,
       viewport: innerWidth, document: document.documentElement.scrollWidth
-    }))
+    })
+    const pane = await survey.evaluate(measure)
     if (!baseline) assert.ok(pane.width <= pane.viewport && pane.scrollWidth <= pane.viewport, JSON.stringify(pane))
     await act(tuple.locator('[data-tuple-action="survey-return"]'))
+    const leaves = tuple.locator("[data-tuple-curved-leaves]")
+    await open(leaves)
+    await leaves.locator("[data-leaves-reference]").selectOption("seat_back_front")
+    const leaf = leaves.locator("[data-leaves-reading]")
+    await leaf.getByText(/Seat-back/).waitFor()
+    const leafPane = await leaf.evaluate(measure)
+    if (!baseline) assert.ok(leafPane.width <= leafPane.viewport && leafPane.scrollWidth <= leafPane.viewport,
+      JSON.stringify(leafPane))
     await act($("conjoint").locator(":scope > summary"))
     await open(native)
     await establishedPhase("rest")
@@ -213,7 +224,7 @@ try {
       swirl = {...swirl, phase: (await state()).phase, status: await $("native-status").textContent()}
     }
     assert.deepEqual(errors, [])
-    results.push({viewport, pane, surveyedDoorHiddenBeforeSwirl: true, direct, swirl})
+    results.push({viewport, pane, leafPane, surveyedDoorHiddenBeforeSwirl: true, direct, swirl})
     await context.close()
     await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, baseline, results}, null, 2) + "\n")
   }
