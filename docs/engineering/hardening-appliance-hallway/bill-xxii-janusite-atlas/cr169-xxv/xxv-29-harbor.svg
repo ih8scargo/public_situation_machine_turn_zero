@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780" role="img" aria-labelledby="title">
+<title id="title">Observationing Harbor</title>
+<rect width="360" height="780" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-169  /  XXV-29  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">Observationing Harbor</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Recorded FOUR view and engineering overlay</text>
+<rect x="12" y="101" width="336" height="285" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">Available FOUR · recorded screen UV</text>
+<polyline points="56.75,371.50 288.75,371.50 288.75,139.50 56.75,139.50 56.75,371.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="172.75" cy="255.50" r="3.2" fill="#14605e"/>
+<circle cx="303.25" cy="255.50" r="3.2" fill="#a33e21"/>
+<text x="179.75" y="258.50" font-size="12" font-weight="700" fill="#173849">Regard</text>
+<text x="214.25" y="269.50" font-size="12" font-weight="700" fill="#173849">Outside FOUR</text>
+<rect x="12" y="398" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="419.00" font-size="14" font-weight="700" fill="#14605e">Engineering overlay · seat and Harbor</text>
+<polyline points="54.08,553.73 54.08,459.27 62.80,459.27 62.80,553.73 54.08,553.73" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="41.00,462.18 112.21,476.71" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="54.08,464.85 62.80,466.63" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="187.77,495.60 205.21,494.15 231.37,488.34" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="250.24" cy="476.71" r="3.2" fill="#14605e"/>
+<circle cx="319.00" cy="476.71" r="3.2" fill="#534393"/>
+<text x="206.37" y="501.34" font-size="12" font-weight="700" fill="#173849">Inlet</text>
+<text x="256.24" y="472.71" font-size="12" font-weight="700" fill="#173849">/01</text>
+<text x="324.00" y="479.71" font-size="12" font-weight="700" fill="#173849">/02</text>
+<text x="17.00" y="623.00" font-size="16" font-weight="700" fill="#14605e">Observed Regard · held Standing</text>
+<text x="17.00" y="645.00" font-size="14" font-weight="400" fill="#173849">Seat-back occupied extent 0.066900.</text>
+<text x="17.00" y="665.00" font-size="14" font-weight="400" fill="#173849">Surveyed inlet has separate origin.</text>
+<text x="17.00" y="685.00" font-size="14" font-weight="400" fill="#173849">Eye, Light, Perch, pupil and U3 differ.</text>
+<text x="17.00" y="705.00" font-size="14" font-weight="400" fill="#173849">Door marks appear in overlay only.</text>
+<text x="17.00" y="725.00" font-size="14" font-weight="400" fill="#173849">Per-Door Harbor transform still needed.</text>
+<text x="17.00" y="745.00" font-size="14" font-weight="400" fill="#173849">Return preserves the original source.</text>
+</g>
+</svg>

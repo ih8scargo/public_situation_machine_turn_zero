@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="688" viewBox="0 0 360 688" role="img" aria-labelledby="title">
+<title id="title">FORE-oblique · Seat section</title>
+<rect width="360" height="688" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-169  /  XXV-28  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">FORE-oblique · Seat section</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Same /01 and /02 source marks</text>
+<rect x="12" y="101" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">A section · fixed Seat stock and U3</text>
+<polyline points="111.08,196.30 111.08,191.50 167.08,191.50 167.08,196.30 111.08,196.30" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="107.08,191.50 107.08,139.50 111.88,139.50 111.88,191.50 107.08,191.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="211.08,163.50 153.48,225.90" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="153.48,163.50 153.48,225.90" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="203.37,163.50 154.67,225.90" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="139.08,149.10 139.08,279.50" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="215.07" cy="149.10" r="3.2" fill="#14605e"/>
+<circle cx="252.92" cy="149.10" r="3.2" fill="#534393"/>
+<text x="192.08" y="176.50" font-size="12" font-weight="700" fill="#173849">U3</text>
+<text x="173.08" y="189.50" font-size="12" font-weight="700" fill="#173849">Pan</text>
+<text x="223.07" y="143.10" font-size="12" font-weight="700" fill="#173849">/01</text>
+<text x="257.92" y="160.10" font-size="12" font-weight="700" fill="#173849">/02</text>
+<rect x="12" y="306" width="336" height="193" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="327.00" font-size="14" font-weight="700" fill="#14605e">Diameter · both inward candidates</text>
+<polyline points="218.06,344.50 218.06,484.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="218.06,414.50 148.06,453.00" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="218.06,414.50 141.94,414.50 141.94,453.00" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="148.06,453.00 148.06,418.00" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="148.06,453.00 141.94,453.00" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="224.06" y="410.50" font-size="12" font-weight="700" fill="#173849">K</text>
+<text x="123.06" y="424.00" font-size="12" font-weight="700" fill="#173849">Seat</text>
+<text x="153.06" y="467.00" font-size="12" font-weight="700" fill="#173849">G</text>
+<text x="17.00" y="531.00" font-size="16" font-weight="700" fill="#14605e">Stock controls · EX-TENTS</text>
+<text x="17.00" y="553.00" font-size="14" font-weight="400" fill="#173849">Fixed U3 clears selected .015-padded stock.</text>
+<text x="17.00" y="573.00" font-size="14" font-weight="400" fill="#173849">Vertical and Eye→Axle meet fixed Pan.</text>
+<text x="17.00" y="593.00" font-size="14" font-weight="400" fill="#173849">Rotated candidates retain fixed stock.</text>
+<text x="17.00" y="613.00" font-size="14" font-weight="400" fill="#173849">Station 24 occupied refusal −.15.</text>
+<text x="17.00" y="633.00" font-size="14" font-weight="400" fill="#173849">Pan .06 · lower closure .04.</text>
+<text x="17.00" y="653.00" font-size="14" font-weight="400" fill="#173849">Depth TWO and 2.175 keep distinct feet.</text>
+</g>
+</svg>

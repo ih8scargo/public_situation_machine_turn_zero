@@ -1652,3 +1652,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-169 · Eight RODDINGS and common FIFTH
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr169-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr169-fifth/entry.json). Reciprocal FIVE, surveyed ROOMINGs, FORE-oblique stock and Harbor.
+
+[Independent CR-169 FIVE, Seat and Harbor Platings](bill-xxii-janusite-atlas/cr169-xxv/README.md) · [Eight exact rows and inverse](bill-xxii-janusite-atlas/cr169-xxv/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr169-fifth/return.json). All eight marks reach their own Door/Post centerline; 56 wrong Doors and all finite reverse FIVE interfaces refuse.
