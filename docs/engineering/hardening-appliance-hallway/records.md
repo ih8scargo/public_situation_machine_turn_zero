@@ -805,3 +805,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-163 · EARLINE FROM HERE, FROM HERE, Tail B · [Same Authored Material Receiving Return](earline-tail-cr163-same-authored-material/receiving.md) · exact entering 7d1d0c15 / c6a7ee9f. B-first /02, separate 31, and same-occurrence receiving boundaries.
 
 - CR-163 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr163-receiving.md) · exact entering 7d1d0c15 / c6a7ee9f and elected particular Regardings.
+
+- CR-163 · EARLINE FROM HERE, Head A · [Entering connected Sounding and first Letter interruption](earline-head-cr163.md) · [Signed authored positions, guarded phase and delayed reply evidence](earline-head-cr163.json) · exact entering 7d1d0c15 / c6a7ee9f.
