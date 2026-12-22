@@ -1,0 +1,7230 @@
+{
+  "stages": [
+    {
+      "number": 1,
+      "name": "Seated Standing",
+      "voice": "I take Standing from the Traversaling Seat and PRETEND the Handle held there.",
+      "scope": "Existing NINTH and Touch",
+      "address": "#at-rest-choice-ninth-perch · #at-rest-native-iii:touch",
+      "withheldDisposition": "Opening the view leaves the Handle fit open.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 2,
+      "name": "TOUCH and SWIRL",
+      "voice": "I TOUCH from my Seat, then use the desktop SWIRL and separately point to Door 1.",
+      "scope": "Existing ordinary route",
+      "address": "at-rest-aperture.js · nativeAction · ROOMING/01",
+      "withheldDisposition": "Before separate Door election the projected Door stays unselected.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 3,
+      "name": "Pocketing",
+      "voice": "I would TOUCH a particular Pocket independently of SWIRL.",
+      "scope": "Existing staged control, withheld",
+      "address": "at_rest_live_ordinary.html.heex · data-native-iii=pocket",
+      "withheldDisposition": "The witness stops at the separate Door Regard. Pocket preparation was left held.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 4,
+      "name": "Loaded Detent",
+      "voice": "I regard the appointed Detent OVER ACROSS and can pause while ready.",
+      "scope": "Human appointment, load unregistered",
+      "address": "at-rest-aperture.js · claspReceipt · #at-rest-detent",
+      "withheldDisposition": "The native Detent receipt follows a signed sweep. No sweep or receipt was exercised.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 5,
+      "name": "SCOOP DOWN UNDER",
+      "voice": "I imagine reaching through the screen, taking Purchase, sweeping DOWN UNDER and raising the path TOWARD HERE.",
+      "scope": "Human PRETEND, gesture unavailable",
+      "address": "W Netting finite section · ordinary first-Touch offset",
+      "withheldDisposition": "A screen ray and the curved Tip course have independent finite sections.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 6,
+      "name": "Pause and Understage",
+      "voice": "I pause and open Understage, regard the Crossing and return.",
+      "scope": "Native view and Return",
+      "address": "data-understage=cross · data-understage=return",
+      "withheldDisposition": "The observed view Return carries no separate Freeze Time command or loaded act.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 7,
+      "name": "Pointer → Wrist",
+      "voice": "I appoint my next Wrist where the Pointer was.",
+      "scope": "Detached archive translation",
+      "address": "body-witness.json · Rwrist → Rfingers",
+      "withheldDisposition": "Rfinger is an archived fingertip marker. Index identity and supported continuation remain open.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 8,
+      "name": "Whole Hand",
+      "voice": "I PRETEND Fashioning around the Table and Doll Upstanding Stand.",
+      "scope": "Filed comparison and Storybooking",
+      "address": "F18 · Center Bar / XT / YT · GIRAFFE 7696–7704",
+      "withheldDisposition": "The Table pivot is sourced. The triangular platter and supported Hand pivot have no joined frame.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 9,
+      "name": "Character and FIRST Cup",
+      "voice": "I regard one Character standing through a reserved Cage and toward Cup at the end of Slate.",
+      "scope": "Existing Cage source, Cup appointment",
+      "address": "InscriptionResolution · I13 .48→.52 · tongue/cup",
+      "withheldDisposition": "The dated Cup axes and prepared Cage do not furnish a common turning fixture.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 10,
+      "name": "Backing up through TERMS",
+      "voice": "I regard the predecessor and the next reserved extent while the COB stays standing.",
+      "scope": "Discrete ledger and fixed Mark",
+      "address": "ribbon-source-25 · prior 24→27 prepared/filed phases",
+      "withheldDisposition": "One Character and one spatial reservation require no new temporal receipt.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 11,
+      "name": "Sail Cloth receives",
+      "voice": "I PRETEND the succeeding Cloth receiving through the preceding loop and invariant U13.",
+      "scope": "Human receiver appointment, finite fit held",
+      "address": "GIRAFFE 7544–7552 · J06 detached depth check",
+      "withheldDisposition": "Both EYES, four Toes, Valve/Collar and elected Tail require the same supported occurrence.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    },
+    {
+      "number": 12,
+      "name": "Withholding and Return",
+      "voice": "I return the camera and reselect NINTH when a Door remains selected. Qualified RE-STEP is a separate election.",
+      "scope": "Existing Return, advancement withheld",
+      "address": "Return from Understage · Return to prior view · 27 TO 24 guard",
+      "withheldDisposition": "No authored BACK ARROW, new acquisition, CATCH or consequential TURN in this witness.",
+      "fixtureMaterial": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "loadedTransform": null
+    }
+  ],
+  "ordinary": [
+    {
+      "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+      "input": "keyboard",
+      "starting": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "initialBounds": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "documentWidth": 1280,
+        "aperture": [
+          511.125,
+          189.953125,
+          257.75,
+          257.75
+        ],
+        "panel": [
+          160.765625,
+          89.375,
+          448.359375,
+          44
+        ]
+      },
+      "openedBounds": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "documentWidth": 1280,
+        "aperture": [
+          547.9375,
+          120.96875,
+          694.78125,
+          694.78125
+        ],
+        "panel": [
+          12,
+          141.375,
+          496.875,
+          579.59375
+        ]
+      },
+      "understageLabels": [
+        [
+          "cross",
+          "Projectioning Crossing"
+        ],
+        [
+          "gauge",
+          "Oscillationing Airiness Gauge"
+        ],
+        [
+          "tables",
+          "Standing-UP Table"
+        ],
+        [
+          "optics",
+          "Eye, Camera and square Glass"
+        ],
+        [
+          "seat",
+          "Cushion and the under-Seat course"
+        ],
+        [
+          "mixing",
+          "Regard THE MIXING REGION on the Gallery Floor"
+        ],
+        [
+          "draft",
+          "STAGING FOR STANDING · Continue on the Slate"
+        ],
+        [
+          "toy",
+          "Toy Box and Storybooking"
+        ],
+        [
+          "return",
+          "Return from Understage"
+        ],
+        [
+          "corner-lower-left",
+          "Lower-left XT"
+        ],
+        [
+          "corner-upper-left",
+          "Upper-left XT"
+        ],
+        [
+          "corner-upper-right",
+          "Upper-right YT"
+        ],
+        [
+          "corner-lower-right",
+          "Lower-right YT"
+        ],
+        [
+          "corner-return",
+          "Return from corner"
+        ]
+      ],
+      "crossState": {
+        "selected": "projectioning-crossing",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "projectioning-crossing"
+        ],
+        "acquired": null
+      },
+      "exactUnderstageReturn": true,
+      "cameraTouch": null,
+      "first": "Keyboard or assistive activation · native first TOUCH accepted. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Screen ray and particular OFFSET unavailable for this control. Physical finger angle remains unmeasured. No material TURN.",
+      "firstEntry": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "afterTouch": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "preSwirlDoors": false,
+      "swirlAndSeparateDoor": {
+        "afterSwirl": {
+          "selected": "ninth-perch",
+          "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+          "turn": 0,
+          "file": null,
+          "term": null,
+          "reference": [
+            "personal",
+            1,
+            2,
+            "ninth-perch"
+          ],
+          "acquired": null
+        },
+        "addressed": {
+          "selected": "ROOMING/01",
+          "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+          "turn": 0,
+          "file": null,
+          "term": null,
+          "reference": [
+            "personal",
+            1,
+            2,
+            "ROOMING/01"
+          ],
+          "acquired": null
+        },
+        "doorWasUnselected": true,
+        "visibleControls": [
+          [
+            "regard-rooming",
+            "Regard ROOMING FROM WITHIN"
+          ],
+          [
+            "door",
+            "Open ROOMING 1"
+          ],
+          [
+            "return",
+            "Return to prior view"
+          ],
+          [
+            "reclasp-unstaged",
+            "RE-CLASP without material"
+          ]
+        ]
+      },
+      "returned": {
+        "selected": "ROOMING/01",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          2,
+          "ROOMING/01"
+        ],
+        "acquired": null
+      },
+      "nativeCameraRestored": true,
+      "backAtNinth": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          2,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "regardRevisionChange": 2,
+      "monitorTouch": null
+    },
+    {
+      "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+      "input": "pointer",
+      "starting": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "initialBounds": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "documentWidth": 1280,
+        "aperture": [
+          511.125,
+          189.953125,
+          257.75,
+          257.75
+        ],
+        "panel": [
+          160.765625,
+          89.375,
+          448.359375,
+          44
+        ]
+      },
+      "openedBounds": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "documentWidth": 1280,
+        "aperture": [
+          547.9375,
+          120.96875,
+          694.78125,
+          694.78125
+        ],
+        "panel": [
+          12,
+          141.375,
+          496.875,
+          579.59375
+        ]
+      },
+      "understageLabels": [
+        [
+          "cross",
+          "Projectioning Crossing"
+        ],
+        [
+          "gauge",
+          "Oscillationing Airiness Gauge"
+        ],
+        [
+          "tables",
+          "Standing-UP Table"
+        ],
+        [
+          "optics",
+          "Eye, Camera and square Glass"
+        ],
+        [
+          "seat",
+          "Cushion and the under-Seat course"
+        ],
+        [
+          "mixing",
+          "Regard THE MIXING REGION on the Gallery Floor"
+        ],
+        [
+          "draft",
+          "STAGING FOR STANDING · Continue on the Slate"
+        ],
+        [
+          "toy",
+          "Toy Box and Storybooking"
+        ],
+        [
+          "return",
+          "Return from Understage"
+        ],
+        [
+          "corner-lower-left",
+          "Lower-left XT"
+        ],
+        [
+          "corner-upper-left",
+          "Upper-left XT"
+        ],
+        [
+          "corner-upper-right",
+          "Upper-right YT"
+        ],
+        [
+          "corner-lower-right",
+          "Lower-right YT"
+        ],
+        [
+          "corner-return",
+          "Return from corner"
+        ]
+      ],
+      "crossState": {
+        "selected": "projectioning-crossing",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "projectioning-crossing"
+        ],
+        "acquired": null
+      },
+      "exactUnderstageReturn": true,
+      "cameraTouch": {
+        "x": 640,
+        "y": 397.72395833333337
+      },
+      "first": "Screen pointer · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722105, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959082° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716591) · ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389864, 0.000000). A point (2.188125, 2.789864, -1.010000), B point (5.188125, 4.010000, -2.389864), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159864, 1.990000), B (-0.811875, 1.990000, -1.159864). Physical finger angle remains unmeasured. No material TURN.",
+      "firstEntry": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "afterTouch": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "preSwirlDoors": false,
+      "swirlAndSeparateDoor": {
+        "afterSwirl": {
+          "selected": "seated-human",
+          "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+          "turn": 0,
+          "file": null,
+          "term": null,
+          "reference": [
+            "personal",
+            1,
+            2,
+            "seated-human"
+          ],
+          "acquired": null
+        },
+        "addressed": {
+          "selected": "ROOMING/01",
+          "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+          "turn": 0,
+          "file": null,
+          "term": null,
+          "reference": [
+            "personal",
+            1,
+            2,
+            "ROOMING/01"
+          ],
+          "acquired": null
+        },
+        "doorWasUnselected": true,
+        "visibleControls": [
+          [
+            "regard-rooming",
+            "Regard ROOMING FROM WITHIN"
+          ],
+          [
+            "door",
+            "Open ROOMING 1"
+          ],
+          [
+            "return",
+            "Return to prior view"
+          ],
+          [
+            "reclasp-unstaged",
+            "RE-CLASP without material"
+          ]
+        ]
+      },
+      "returned": {
+        "selected": "ROOMING/01",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          2,
+          "ROOMING/01"
+        ],
+        "acquired": null
+      },
+      "nativeCameraRestored": true,
+      "backAtNinth": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          2,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "regardRevisionChange": 2,
+      "monitorTouch": {
+        "A": [
+          2.188125,
+          2.789864,
+          -1.01
+        ],
+        "B": [
+          5.188125,
+          4.01,
+          -2.389864
+        ],
+        "precision": "DOM rounded to six places"
+      }
+    },
+    {
+      "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+      "input": "touch",
+      "starting": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "initialBounds": {
+        "viewport": [
+          390,
+          844
+        ],
+        "documentWidth": 390,
+        "aperture": [
+          12,
+          320.5,
+          366,
+          366
+        ],
+        "panel": [
+          12,
+          160.15625,
+          366,
+          58.375
+        ]
+      },
+      "openedBounds": {
+        "viewport": [
+          390,
+          844
+        ],
+        "documentWidth": 390,
+        "aperture": [
+          12,
+          625.03125,
+          366,
+          366
+        ],
+        "panel": [
+          12,
+          160.15625,
+          366,
+          362.90625
+        ]
+      },
+      "understageLabels": [
+        [
+          "cross",
+          "Projectioning Crossing"
+        ],
+        [
+          "gauge",
+          "Oscillationing Airiness Gauge"
+        ],
+        [
+          "tables",
+          "Standing-UP Table"
+        ],
+        [
+          "optics",
+          "Eye, Camera and square Glass"
+        ],
+        [
+          "seat",
+          "Cushion and the under-Seat course"
+        ],
+        [
+          "mixing",
+          "Regard THE MIXING REGION on the Gallery Floor"
+        ],
+        [
+          "draft",
+          "STAGING FOR STANDING · Continue on the Slate"
+        ],
+        [
+          "toy",
+          "Toy Box and Storybooking"
+        ],
+        [
+          "return",
+          "Return from Understage"
+        ],
+        [
+          "corner-lower-left",
+          "Lower-left XT"
+        ],
+        [
+          "corner-upper-left",
+          "Upper-left XT"
+        ],
+        [
+          "corner-upper-right",
+          "Upper-right YT"
+        ],
+        [
+          "corner-lower-right",
+          "Lower-right YT"
+        ],
+        [
+          "corner-return",
+          "Return from corner"
+        ]
+      ],
+      "crossState": {
+        "selected": "projectioning-crossing",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "projectioning-crossing"
+        ],
+        "acquired": null
+      },
+      "exactUnderstageReturn": true,
+      "cameraTouch": {
+        "x": 195,
+        "y": 409.346875
+      },
+      "first": "Screen touch · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959079° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013404. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). Physical finger angle remains unmeasured. No material TURN.",
+      "firstEntry": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "afterTouch": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "preSwirlDoors": false,
+      "swirlAndSeparateDoor": null,
+      "returned": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "nativeCameraRestored": true,
+      "backAtNinth": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "regardRevisionChange": 1,
+      "monitorTouch": {
+        "A": [
+          2.188125,
+          2.789865,
+          -1.01
+        ],
+        "B": [
+          5.188125,
+          4.01,
+          -2.389865
+        ],
+        "precision": "DOM rounded to six places"
+      }
+    },
+    {
+      "build": "93b55e5f68ff60c9950417eb110e2a65b72e90a0",
+      "input": "touch",
+      "starting": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "initialBounds": {
+        "viewport": [
+          844,
+          390
+        ],
+        "documentWidth": 844,
+        "aperture": [
+          262,
+          161.140625,
+          320,
+          320
+        ],
+        "panel": [
+          156.765625,
+          67.171875,
+          448.359375,
+          44
+        ]
+      },
+      "openedBounds": {
+        "viewport": [
+          844,
+          390
+        ],
+        "documentWidth": 844,
+        "aperture": [
+          262,
+          284.828125,
+          320,
+          320
+        ],
+        "panel": [
+          156.765625,
+          67.171875,
+          499.71875,
+          167.6875
+        ]
+      },
+      "understageLabels": [
+        [
+          "cross",
+          "Projectioning Crossing"
+        ],
+        [
+          "gauge",
+          "Oscillationing Airiness Gauge"
+        ],
+        [
+          "tables",
+          "Standing-UP Table"
+        ],
+        [
+          "optics",
+          "Eye, Camera and square Glass"
+        ],
+        [
+          "seat",
+          "Cushion and the under-Seat course"
+        ],
+        [
+          "mixing",
+          "Regard THE MIXING REGION on the Gallery Floor"
+        ],
+        [
+          "draft",
+          "STAGING FOR STANDING · Continue on the Slate"
+        ],
+        [
+          "toy",
+          "Toy Box and Storybooking"
+        ],
+        [
+          "return",
+          "Return from Understage"
+        ],
+        [
+          "corner-lower-left",
+          "Lower-left XT"
+        ],
+        [
+          "corner-upper-left",
+          "Upper-left XT"
+        ],
+        [
+          "corner-upper-right",
+          "Upper-right YT"
+        ],
+        [
+          "corner-lower-right",
+          "Lower-right YT"
+        ],
+        [
+          "corner-return",
+          "Return from corner"
+        ]
+      ],
+      "crossState": {
+        "selected": "projectioning-crossing",
+        "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "projectioning-crossing"
+        ],
+        "acquired": null
+      },
+      "exactUnderstageReturn": true,
+      "cameraTouch": {
+        "x": 422,
+        "y": 184.72395833333334
+      },
+      "first": "Screen touch · seated Human source EmbodiedRegarding.read/4 · seated landmarks. Hit (2.958211, 1.722106, -3.063562) on the registered landmark trace. Presentation ray FROM (-2.867267, 9.799399, 12.471045) along (0.315698, -0.437729, -0.841860) · signed elevation -25.959080° from horizontal. Fixed bodily Eye → Monitor center (0.000000, 0.770000, 2.000000). Viewport (0.500000, 0.466667) · Monitor UV (0.161719, 0.716592) · ray depth 16.013405. Signed Monitor-local OFFSET (-0.811875, 0.389865, 0.000000). A point (2.188125, 2.789865, -1.010000), B point (5.188125, 4.010000, -2.389865), inverse residual 2.22e-16. Bodily Eye → touched point A (-0.811875, 1.159865, 1.990000), B (-0.811875, 1.990000, -1.159865). Physical finger angle remains unmeasured. No material TURN.",
+      "firstEntry": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          0,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "afterTouch": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "preSwirlDoors": false,
+      "swirlAndSeparateDoor": null,
+      "returned": {
+        "selected": "seated-human",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "seated-human"
+        ],
+        "acquired": null
+      },
+      "nativeCameraRestored": true,
+      "backAtNinth": {
+        "selected": "ninth-perch",
+        "view": "{\"center\":[3,1.0999999999999999,-3.175],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-2.8672669071733017,9.799398604151499,12.471045085795474]}",
+        "turn": 0,
+        "file": null,
+        "term": null,
+        "reference": [
+          "personal",
+          1,
+          1,
+          "ninth-perch"
+        ],
+        "acquired": null
+      },
+      "regardRevisionChange": 1,
+      "monitorTouch": {
+        "A": [
+          2.188125,
+          2.789865,
+          -1.01
+        ],
+        "B": [
+          5.188125,
+          4.01,
+          -2.389865
+        ],
+        "precision": "DOM rounded to six places"
+      }
+    }
+  ],
+  "markReadback": [
+    {
+      "input": "keyboard",
+      "viewport": [
+        1280,
+        920
+      ],
+      "openedDetail": [
+        305,
+        6036.640625,
+        670,
+        304
+      ],
+      "documentWidth": 1280,
+      "exactReturn": true,
+      "standing": {
+        "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "direction": [
+          0,
+          0,
+          0.5
+        ],
+        "point": [
+          3,
+          0.52,
+          -3
+        ],
+        "frame": "A",
+        "tip": [
+          3,
+          0.52,
+          -2.5
+        ],
+        "modeled_anchor": [
+          3,
+          6.13,
+          1.5
+        ],
+        "pointer_elected": false
+      },
+      "bar": {
+        "path": "90f15b0724258ca03f2231043f08275a04d83d91832a56e51ebc0689f863cb8b",
+        "term": null,
+        "lock": "from",
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "frame": "FurnishingSurface.geometry/1 · seam",
+        "station": 0,
+        "grip": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "measure": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0,
+          "inverse_entered": 0,
+          "ratio": 1
+        },
+        "road": null,
+        "preceding": 0
+      },
+      "acquired": null
+    },
+    {
+      "input": "pointer",
+      "viewport": [
+        1280,
+        920
+      ],
+      "openedDetail": [
+        305,
+        6036.640625,
+        670,
+        304
+      ],
+      "documentWidth": 1280,
+      "exactReturn": true,
+      "standing": {
+        "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "direction": [
+          0,
+          0,
+          0.5
+        ],
+        "point": [
+          3,
+          0.52,
+          -3
+        ],
+        "frame": "A",
+        "tip": [
+          3,
+          0.52,
+          -2.5
+        ],
+        "modeled_anchor": [
+          3,
+          6.13,
+          1.5
+        ],
+        "pointer_elected": false
+      },
+      "bar": {
+        "path": "90f15b0724258ca03f2231043f08275a04d83d91832a56e51ebc0689f863cb8b",
+        "term": null,
+        "lock": "from",
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "frame": "FurnishingSurface.geometry/1 · seam",
+        "station": 0,
+        "grip": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "measure": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0,
+          "inverse_entered": 0,
+          "ratio": 1
+        },
+        "road": null,
+        "preceding": 0
+      },
+      "acquired": null
+    },
+    {
+      "input": "touch",
+      "viewport": [
+        390,
+        844
+      ],
+      "openedDetail": [
+        29,
+        7224.6875,
+        562.890625,
+        304
+      ],
+      "documentWidth": 659,
+      "exactReturn": true,
+      "standing": {
+        "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "direction": [
+          0,
+          0,
+          0.5
+        ],
+        "point": [
+          3,
+          0.52,
+          -3
+        ],
+        "frame": "A",
+        "tip": [
+          3,
+          0.52,
+          -2.5
+        ],
+        "modeled_anchor": [
+          3,
+          6.13,
+          1.5
+        ],
+        "pointer_elected": false
+      },
+      "bar": {
+        "path": "90f15b0724258ca03f2231043f08275a04d83d91832a56e51ebc0689f863cb8b",
+        "term": null,
+        "lock": "from",
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "frame": "FurnishingSurface.geometry/1 · seam",
+        "station": 0,
+        "grip": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "measure": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0,
+          "inverse_entered": 0,
+          "ratio": 1
+        },
+        "road": null,
+        "preceding": 0
+      },
+      "acquired": null
+    },
+    {
+      "input": "touch",
+      "viewport": [
+        844,
+        390
+      ],
+      "openedDetail": [
+        87,
+        6081.21875,
+        670,
+        304
+      ],
+      "documentWidth": 844,
+      "exactReturn": true,
+      "standing": {
+        "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+        "direction": [
+          0,
+          0,
+          0.5
+        ],
+        "point": [
+          3,
+          0.52,
+          -3
+        ],
+        "frame": "A",
+        "tip": [
+          3,
+          0.52,
+          -2.5
+        ],
+        "modeled_anchor": [
+          3,
+          6.13,
+          1.5
+        ],
+        "pointer_elected": false
+      },
+      "bar": {
+        "path": "90f15b0724258ca03f2231043f08275a04d83d91832a56e51ebc0689f863cb8b",
+        "term": null,
+        "lock": "from",
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "direction": [
+          1,
+          0,
+          0
+        ],
+        "frame": "FurnishingSurface.geometry/1 · seam",
+        "station": 0,
+        "grip": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "held": [
+          3,
+          2.4,
+          -3
+        ],
+        "measure": {
+          "available": 0.13896390092121758,
+          "chord": 1.6860901518009055,
+          "developed": 1.825054052722123,
+          "eligible": false,
+          "entered": 0,
+          "inverse_entered": 0,
+          "ratio": 1
+        },
+        "road": null,
+        "preceding": 0
+      },
+      "acquired": null
+    }
+  ],
+  "scene": {
+    "seat": [
+      3,
+      1,
+      -3
+    ],
+    "eyeToW": {
+      "A": [
+        [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        [
+          3.0,
+          2.386525,
+          -1.035
+        ]
+      ],
+      "reverseB": [
+        [
+          6.0,
+          3.9849999999999994,
+          -1.9865249999999999
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ]
+      ],
+      "restoredA": [
+        [
+          3.0,
+          2.386525,
+          -1.0350000000000001
+        ],
+        [
+          3.0,
+          1.63,
+          -3.0
+        ]
+      ],
+      "residual": 2.220446049250313e-16
+    },
+    "standingTip": {
+      "source": "ResponsiveApproach.cob_base/2 · Pointing-able Thing",
+      "direction": [
+        0,
+        0,
+        0.5
+      ],
+      "point": [
+        3,
+        0.52,
+        -3
+      ],
+      "frame": "A",
+      "tip": [
+        3,
+        0.52,
+        -2.5
+      ],
+      "modeled_anchor": [
+        3,
+        6.13,
+        1.5
+      ],
+      "pointer_elected": false
+    },
+    "tipRay": {
+      "A": [
+        [
+          3,
+          0.52,
+          -3
+        ],
+        [
+          3,
+          0.52,
+          -2.5
+        ]
+      ],
+      "reverseB": [
+        [
+          6,
+          2.5199999999999996,
+          -0.12
+        ],
+        [
+          6,
+          2.0199999999999996,
+          -0.12
+        ]
+      ],
+      "restoredA": [
+        [
+          3,
+          0.52,
+          -2.5
+        ],
+        [
+          3,
+          0.52,
+          -3.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    "netSections": [
+      {
+        "reverse": {
+          "signed": -0.49999999999999994,
+          "parameter": -2.9799999999999995,
+          "point": [
+            3,
+            0.52,
+            -1.0100000000000002
+          ],
+          "inside": false,
+          "uv": [
+            0.5,
+            -12.998545983278836
+          ]
+        },
+        "center": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "opening": [
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.4797964376590325,
+            -1.0100000000000002
+          ]
+        ],
+        "angle": 0,
+        "finite_forward": false,
+        "hit": {
+          "signed": 0.49999999999999994,
+          "parameter": 3.9799999999999995,
+          "point": [
+            3,
+            0.52,
+            -1.0100000000000002
+          ],
+          "inside": false,
+          "uv": [
+            0.5,
+            -12.998545983278836
+          ]
+        }
+      },
+      {
+        "reverse": {
+          "signed": -0.49999999999999994,
+          "parameter": -2.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            0.3989687749814088,
+            -12.514253150137565
+          ]
+        },
+        "center": [
+          3.019667159339575,
+          2.4,
+          -0.8478794782640166
+        ],
+        "opening": [
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.4119954410192546,
+            -1.01
+          ]
+        ],
+        "angle": 12,
+        "finite_forward": false,
+        "hit": {
+          "signed": 0.49999999999999994,
+          "parameter": 3.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            0.3989687749814088,
+            -12.514253150137565
+          ]
+        }
+      },
+      {
+        "reverse": {
+          "signed": -0.49999999999999994,
+          "parameter": -2.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            0.13097406449709897,
+            -12.123854267211687
+          ]
+        },
+        "center": [
+          3.077809088121659,
+          2.4,
+          -0.6689370212317798
+        ],
+        "opening": [
+          [
+            2.976424668390522,
+            2.2173395974096324,
+            -1.01
+          ],
+          [
+            3.156424668390522,
+            2.2173395974096324,
+            -1.01
+          ],
+          [
+            3.156424668390522,
+            2.357339597409632,
+            -1.01
+          ],
+          [
+            2.976424668390522,
+            2.357339597409632,
+            -1.01
+          ]
+        ],
+        "angle": 24,
+        "finite_forward": false,
+        "hit": {
+          "signed": 0.49999999999999994,
+          "parameter": 3.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            0.13097406449709897,
+            -12.123854267211687
+          ]
+        }
+      },
+      {
+        "reverse": {
+          "signed": -0.49999999999999994,
+          "parameter": -2.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            -0.26193896566065905,
+            -11.817092069367039
+          ]
+        },
+        "center": [
+          3.1718847050625474,
+          2.4,
+          -0.5059932729367741
+        ],
+        "opening": [
+          [
+            3.0471490138189186,
+            2.1743928897113816,
+            -1.01
+          ],
+          [
+            3.2271490138189183,
+            2.1743928897113816,
+            -1.01
+          ],
+          [
+            3.2271490138189183,
+            2.3143928897113812,
+            -1.01
+          ],
+          [
+            3.0471490138189186,
+            2.3143928897113812,
+            -1.01
+          ]
+        ],
+        "angle": 36,
+        "finite_forward": false,
+        "hit": {
+          "signed": 0.49999999999999994,
+          "parameter": 3.98,
+          "point": [
+            3,
+            0.52,
+            -1.01
+          ],
+          "inside": false,
+          "uv": [
+            -0.26193896566065905,
+            -11.817092069367039
+          ]
+        }
+      }
+    ],
+    "sameContact": null,
+    "actualCapture": null,
+    "eyeWindow": [
+      0.31000000000000005,
+      0.2965249999999999
+    ],
+    "detachedTip": {
+      "entry": {
+        "parameter": 1.0,
+        "forward": true,
+        "pointA": [
+          3.0,
+          2.4,
+          -1.035
+        ],
+        "pointB": [
+          6.0,
+          3.9849999999999994,
+          -2.0
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "unitNormalA": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "normalB": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "inside": true,
+        "margins": [
+          0.31000000000000005,
+          0.31000000000000005
+        ],
+        "reverseFromCut": {
+          "A": [
+            [
+              3.0,
+              2.4,
+              -1.035
+            ],
+            [
+              6,
+              4,
+              -2
+            ]
+          ],
+          "B": [
+            [
+              6.0,
+              3.9849999999999994,
+              -2.0
+            ],
+            [
+              9,
+              3.0199999999999996,
+              -3.6
+            ]
+          ],
+          "returned": [
+            [
+              3.0,
+              2.4,
+              -1.0350000000000001
+            ],
+            [
+              6,
+              4.0,
+              -2.0
+            ]
+          ],
+          "reverse": [
+            [
+              6,
+              4,
+              -2
+            ],
+            [
+              3.0,
+              2.4,
+              -1.035
+            ]
+          ],
+          "reverseB": [
+            [
+              9,
+              3.0199999999999996,
+              -3.6
+            ],
+            [
+              6.0,
+              3.9849999999999994,
+              -2.0
+            ]
+          ],
+          "residual": 2.220446049250313e-16,
+          "length": 3.5342927156646207
+        }
+      },
+      "wall": {
+        "t": 1.0999477106370692,
+        "surface": "outer radial edge",
+        "angleDegrees": 7.428978689856363,
+        "pointA": [
+          2.7001568680887926,
+          2.2300836629806886,
+          -0.878550459235228
+        ],
+        "pointB": [
+          5.700156868088793,
+          4.141449540764771,
+          -1.8300836629806887
+        ],
+        "inverse": {
+          "A": [
+            [
+              2.7001568680887926,
+              2.2300836629806886,
+              -0.878550459235228
+            ],
+            [
+              6.0,
+              3.9899999999999993,
+              -1.94
+            ]
+          ],
+          "B": [
+            [
+              5.700156868088793,
+              4.141449540764771,
+              -1.8300836629806887
+            ],
+            [
+              9.0,
+              3.0799999999999996,
+              -3.5899999999999994
+            ]
+          ],
+          "returned": [
+            [
+              2.7001568680887926,
+              2.2300836629806886,
+              -0.8785504592352282
+            ],
+            [
+              6.0,
+              3.9899999999999993,
+              -1.94
+            ]
+          ],
+          "reverse": [
+            [
+              6.0,
+              3.9899999999999993,
+              -1.94
+            ],
+            [
+              2.7001568680887926,
+              2.2300836629806886,
+              -0.878550459235228
+            ]
+          ],
+          "reverseB": [
+            [
+              9.0,
+              3.0799999999999996,
+              -3.5899999999999994
+            ],
+            [
+              5.700156868088793,
+              4.141449540764771,
+              -1.8300836629806887
+            ]
+          ],
+          "residual": 2.220446049250313e-16,
+          "length": 3.88753718131657
+        }
+      }
+    }
+  },
+  "hand": {
+    "source": "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+    "archiveScope": "Archived synthetic engineering comparison, with provisional anatomical dimensions in World extents.",
+    "translations": {
+      "L": {
+        "wrist": [
+          3.175,
+          1.36,
+          -2.6
+        ],
+        "priorPointer": [
+          3.175,
+          1.35,
+          -2.5180000000000002
+        ],
+        "appointedWrist": [
+          3.175,
+          1.35,
+          -2.5180000000000002
+        ],
+        "translatedPointer": [
+          3.175,
+          1.34,
+          -2.4360000000000004
+        ],
+        "displacement": [
+          0.0,
+          -0.010000000000000009,
+          0.08199999999999985
+        ],
+        "displacementB": [
+          0.0,
+          0.08199999999999985,
+          0.010000000000000009
+        ],
+        "extent": 0.08260750571225338,
+        "route": {
+          "A": [
+            [
+              3.175,
+              1.36,
+              -2.6
+            ],
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              3.175,
+              1.34,
+              -2.4360000000000004
+            ]
+          ],
+          "reverseB": [
+            [
+              6.175,
+              2.583999999999999,
+              -0.9400000000000001
+            ],
+            [
+              6.175,
+              2.5019999999999993,
+              -0.9500000000000001
+            ],
+            [
+              6.175,
+              2.4199999999999995,
+              -0.9600000000000001
+            ]
+          ],
+          "restoredA": [
+            [
+              3.175,
+              1.34,
+              -2.4360000000000004
+            ],
+            [
+              3.175,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              3.175,
+              1.36,
+              -2.6
+            ]
+          ],
+          "residual": 0.0
+        },
+        "physicalReach": null,
+        "anatomicalIndexResolved": null
+      },
+      "R": {
+        "wrist": [
+          2.825,
+          1.36,
+          -2.6
+        ],
+        "priorPointer": [
+          2.825,
+          1.35,
+          -2.5180000000000002
+        ],
+        "appointedWrist": [
+          2.825,
+          1.35,
+          -2.5180000000000002
+        ],
+        "translatedPointer": [
+          2.825,
+          1.34,
+          -2.4360000000000004
+        ],
+        "displacement": [
+          0.0,
+          -0.010000000000000009,
+          0.08199999999999985
+        ],
+        "displacementB": [
+          0.0,
+          0.08199999999999985,
+          0.010000000000000009
+        ],
+        "extent": 0.08260750571225338,
+        "route": {
+          "A": [
+            [
+              2.825,
+              1.36,
+              -2.6
+            ],
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              2.825,
+              1.34,
+              -2.4360000000000004
+            ]
+          ],
+          "reverseB": [
+            [
+              5.825,
+              2.583999999999999,
+              -0.9400000000000001
+            ],
+            [
+              5.825,
+              2.5019999999999993,
+              -0.9500000000000001
+            ],
+            [
+              5.825,
+              2.4199999999999995,
+              -0.9600000000000001
+            ]
+          ],
+          "restoredA": [
+            [
+              2.825,
+              1.34,
+              -2.4360000000000004
+            ],
+            [
+              2.825,
+              1.35,
+              -2.5180000000000002
+            ],
+            [
+              2.825,
+              1.36,
+              -2.6
+            ]
+          ],
+          "residual": 0.0
+        },
+        "physicalReach": null,
+        "anatomicalIndexResolved": null
+      }
+    },
+    "grips": {
+      "grip to held Needle": {
+        "target": [
+          2.52,
+          1.38,
+          -2.48
+        ],
+        "shoulder_distance": 0.5708984147814742,
+        "outer_reach": 0.583,
+        "margin": 0.012101585218525779,
+        "posed_surface_distance": 0.30881871704933966
+      },
+      "grip to Needle storage": {
+        "target": [
+          2.3,
+          1.55,
+          -1.4
+        ],
+        "shoulder_distance": 1.6503408738803025,
+        "outer_reach": 0.583,
+        "margin": -1.0673408738803025,
+        "posed_surface_distance": 1.2512190056101293
+      },
+      "grip to local Cage": {
+        "target": [
+          4.34,
+          0.62,
+          -3
+        ],
+        "shoulder_distance": 1.7184076931857581,
+        "outer_reach": 0.583,
+        "margin": -1.1354076931857582,
+        "posed_surface_distance": 1.7494139018539892
+      },
+      "grip to Wheel": {
+        "target": [
+          3,
+          1.5,
+          -2.48
+        ],
+        "shoulder_distance": 0.5156791638218476,
+        "outer_reach": 0.583,
+        "margin": 0.06732083617815232,
+        "posed_surface_distance": 0.2336000856164225
+      }
+    },
+    "archivedOpposedLandmarks": {
+      "hip": [
+        3.0,
+        1.18,
+        -2.91
+      ],
+      "chest": [
+        3.0,
+        1.43,
+        -3.04
+      ],
+      "neck": [
+        3.0,
+        1.5,
+        -2.945
+      ],
+      "head": [
+        3.0,
+        1.6,
+        -2.9549999999999996
+      ],
+      "mouth": [
+        3.0,
+        1.568,
+        -3.0429999999999997
+      ],
+      "back": [
+        3.0,
+        1.3399999999999999,
+        -2.92
+      ],
+      "eye": [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      "Lhip": [
+        2.825,
+        1.18,
+        -2.91
+      ],
+      "Lknee": [
+        2.825,
+        0.7853753470121125,
+        -3.2486316335698566
+      ],
+      "Lankle": [
+        2.825,
+        0.245,
+        -3.43
+      ],
+      "Lshoulder": [
+        2.825,
+        1.43,
+        -3.04
+      ],
+      "Lelbow": [
+        2.825,
+        1.2295607120819532,
+        -3.1808868051270465
+      ],
+      "Lwrist": [
+        2.825,
+        1.36,
+        -3.4
+      ],
+      "Lfingers": [
+        2.825,
+        1.35,
+        -3.4819999999999998
+      ],
+      "Ltoe": [
+        2.825,
+        0.21,
+        -3.5650000000000004
+      ],
+      "Leye": [
+        2.965,
+        1.63,
+        -3.0
+      ],
+      "Lear": [
+        2.926,
+        1.6,
+        -2.9549999999999996
+      ],
+      "Lseat": [
+        2.825,
+        1.0999999999999999,
+        -2.91
+      ],
+      "Rhip": [
+        3.175,
+        1.18,
+        -2.91
+      ],
+      "Rknee": [
+        3.175,
+        0.7853753470121125,
+        -3.2486316335698566
+      ],
+      "Rankle": [
+        3.175,
+        0.245,
+        -3.43
+      ],
+      "Rshoulder": [
+        3.175,
+        1.43,
+        -3.04
+      ],
+      "Relbow": [
+        3.175,
+        1.2295607120819532,
+        -3.1808868051270465
+      ],
+      "Rwrist": [
+        3.175,
+        1.36,
+        -3.4
+      ],
+      "Rfingers": [
+        3.175,
+        1.35,
+        -3.4819999999999998
+      ],
+      "Rtoe": [
+        3.175,
+        0.21,
+        -3.5650000000000004
+      ],
+      "Reye": [
+        3.035,
+        1.63,
+        -3.0
+      ],
+      "Rear": [
+        3.074,
+        1.6,
+        -2.9549999999999996
+      ],
+      "Rseat": [
+        3.175,
+        1.0999999999999999,
+        -2.91
+      ]
+    }
+  },
+  "cup": {
+    "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/cup",
+    "centers": {
+      "rear": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "lowerRailMidpoint": [
+        3,
+        1.81,
+        -3.4899999999999998
+      ],
+      "clothChord": [
+        3,
+        1.92,
+        -3.49
+      ],
+      "issuing": [
+        3,
+        2.4,
+        -1
+      ],
+      "table": [
+        6,
+        3,
+        -2
+      ],
+      "tableSurface": [
+        6,
+        3.02,
+        -2
+      ],
+      "camera": [
+        6,
+        6,
+        -2
+      ],
+      "issuingFromRear": [
+        0,
+        0.5899999999999999,
+        2.69
+      ],
+      "issuingDistance": 2.753942628305826
+    },
+    "frame": {
+      "A": [
+        [
+          3,
+          1.81,
+          -3.69
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          6,
+          3.02,
+          -2
+        ]
+      ],
+      "reverseB": [
+        [
+          9,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          6,
+          4.02,
+          -2.0
+        ],
+        [
+          6,
+          1.3299999999999996,
+          -1.4100000000000001
+        ]
+      ],
+      "restoredA": [
+        [
+          6,
+          3.02,
+          -2.0
+        ],
+        [
+          3,
+          2.4,
+          -1.0
+        ],
+        [
+          3,
+          1.81,
+          -3.69
+        ]
+      ],
+      "residual": 0.0
+    },
+    "sameSlateContact": null,
+    "globularTransitionReceipt": null
+  },
+  "table": {
+    "directedSIX": {
+      "A": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          8.4,
+          -3.0
+        ]
+      ],
+      "reverseB": [
+        [
+          6.0,
+          2.0199999999999996,
+          -8.0
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ]
+      ],
+      "returnedA": [
+        [
+          3.0,
+          8.4,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    "issue": {
+      "A": [
+        [
+          3.0,
+          8.4,
+          -3.0
+        ],
+        [
+          3.0,
+          14.4,
+          -3.0
+        ]
+      ],
+      "reverseB": [
+        [
+          6.0,
+          2.0199999999999996,
+          -14.0
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -8.0
+        ]
+      ],
+      "returnedA": [
+        [
+          3.0,
+          14.4,
+          -3.0
+        ],
+        [
+          3.0,
+          8.4,
+          -3.0
+        ]
+      ],
+      "residual": 0.0
+    },
+    "separateNativeStart": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "nativeGap": 6.93418344147312,
+    "preparedTable": {
+      "center": [
+        3.7507660503249376,
+        1.025,
+        -0.017704853047303033
+      ],
+      "outline": [
+        [
+          5.250766050324938,
+          1.025,
+          -0.017704853047303033
+        ],
+        [
+          5.221943970929783,
+          1.025,
+          0.2749306299768894
+        ],
+        [
+          5.136585349091868,
+          1.025,
+          0.5563202955003316
+        ],
+        [
+          4.997970468778755,
+          1.025,
+          0.8156504964821002
+        ],
+        [
+          4.811426222104759,
+          1.025,
+          1.0429553187325182
+        ],
+        [
+          4.584121399854341,
+          1.025,
+          1.2294995654065148
+        ],
+        [
+          4.324791198872572,
+          1.025,
+          1.368114445719627
+        ],
+        [
+          4.04340153334913,
+          1.025,
+          1.4534730675575427
+        ],
+        [
+          3.7507660503249376,
+          1.025,
+          1.482295146952697
+        ],
+        [
+          3.4581305673007456,
+          1.025,
+          1.4534730675575427
+        ],
+        [
+          3.176740901777303,
+          1.025,
+          1.368114445719627
+        ],
+        [
+          2.9174107007955348,
+          1.025,
+          1.229499565406515
+        ],
+        [
+          2.6901058785451166,
+          1.025,
+          1.0429553187325185
+        ],
+        [
+          2.5035616318711194,
+          1.025,
+          0.8156504964821002
+        ],
+        [
+          2.3649467515580076,
+          1.025,
+          0.5563202955003318
+        ],
+        [
+          2.279588129720092,
+          1.025,
+          0.27493062997688983
+        ],
+        [
+          2.2507660503249376,
+          1.025,
+          -0.01770485304730281
+        ],
+        [
+          2.279588129720092,
+          1.025,
+          -0.3103403360714954
+        ],
+        [
+          2.3649467515580076,
+          1.025,
+          -0.5917300015949375
+        ],
+        [
+          2.5035616318711194,
+          1.025,
+          -0.8510602025767059
+        ],
+        [
+          2.6901058785451166,
+          1.025,
+          -1.078365024827124
+        ],
+        [
+          2.917410700795534,
+          1.025,
+          -1.2649092715011208
+        ],
+        [
+          3.1767409017773023,
+          1.025,
+          -1.403524151814233
+        ],
+        [
+          3.4581305673007448,
+          1.025,
+          -1.4888827736521486
+        ],
+        [
+          3.7507660503249376,
+          1.025,
+          -1.517704853047303
+        ],
+        [
+          4.04340153334913,
+          1.025,
+          -1.4888827736521486
+        ],
+        [
+          4.324791198872573,
+          1.025,
+          -1.403524151814233
+        ],
+        [
+          4.58412139985434,
+          1.025,
+          -1.2649092715011212
+        ],
+        [
+          4.811426222104759,
+          1.025,
+          -1.0783650248271244
+        ],
+        [
+          4.997970468778755,
+          1.025,
+          -0.8510602025767063
+        ],
+        [
+          5.136585349091868,
+          1.025,
+          -0.5917300015949384
+        ],
+        [
+          5.221943970929783,
+          1.025,
+          -0.31034033607149586
+        ],
+        [
+          5.250766050324938,
+          1.025,
+          -0.017704853047303033
+        ]
+      ],
+      "t": -0.22916666666666666,
+      "cut": [
+        3.0,
+        1.025,
+        -3.0
+      ],
+      "rimMargin": -1.5753429086620754,
+      "footingRemainder": 0.29336288442883135
+    },
+    "actualTable": {
+      "relation": {
+        "toward": "gauge",
+        "office": "Regard the Gauge from this Table",
+        "refusal": "THREE retains the Table, FOUR reads against SIX. The sensor fit remains open."
+      },
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+      "displacement": [
+        0,
+        3,
+        0
+      ],
+      "finished_table": [
+        6,
+        3.02,
+        -2
+      ],
+      "invariant_camera": [
+        6,
+        6,
+        -2
+      ],
+      "structural_table": [
+        6,
+        3,
+        -2
+      ],
+      "support": {
+        "id": "cubical-table",
+        "source": "responsive-registration.json#/screens/cabinet",
+        "office": "UP BY",
+        "points": [
+          [
+            6,
+            0.0,
+            -2
+          ],
+          [
+            6,
+            1.5,
+            -2
+          ],
+          [
+            6,
+            3.0,
+            -2
+          ],
+          [
+            6,
+            3.02,
+            -2
+          ]
+        ]
+      }
+    },
+    "W": [
+      3,
+      2.4,
+      -1
+    ],
+    "closestStockBox": [
+      4.5,
+      2.98,
+      -1
+    ],
+    "stockBoxGap": 1.60822883943797,
+    "rimRadius": 1.5,
+    "boreRadius": 0.32,
+    "thickness": 0.04,
+    "fittedHandle": null,
+    "linkedCageFrame": null
+  },
+  "caging": {
+    "cages": {
+      "inscription-letter-11": {
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "interval": [
+          0.4,
+          0.44
+        ],
+        "civic": {
+          "frames": [
+            {
+              "origin": [
+                1.6,
+                0.02430759518046717,
+                1.8778370842670886
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.18438021954266287,
+                  0.9828549916653012
+                ],
+                [
+                  0.0,
+                  0.9828549916653013,
+                  -0.1843802195426629
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.4671199006521835,
+                    1.97002719403842
+                  ],
+                  [
+                    2.1,
+                    0.5157350910131179,
+                    1.7856469744957573
+                  ],
+                  [
+                    1.1,
+                    0.5157350910131179,
+                    1.7856469744957573
+                  ],
+                  [
+                    1.1,
+                    -0.4671199006521835,
+                    1.97002719403842
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    6.9900271940384195,
+                    0.8671199006521835
+                  ],
+                  [
+                    4.1,
+                    6.805646974495756,
+                    -0.11573509101311785
+                  ],
+                  [
+                    5.1,
+                    6.805646974495756,
+                    -0.11573509101311785
+                  ],
+                  [
+                    5.1,
+                    6.9900271940384195,
+                    0.8671199006521835
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.46711990065218345,
+                    1.97002719403842
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.5157350910131179,
+                    1.7856469744957568
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.5157350910131179,
+                    1.7856469744957568
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.46711990065218345,
+                    1.97002719403842
+                  ]
+                ],
+                "residual": 6.280369834735101e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                0.054518677937490705,
+                2.0141104721640333
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.25881904510252024,
+                  0.9659258262890683
+                ],
+                [
+                  0.0,
+                  0.9659258262890684,
+                  -0.2588190451025202
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.4284442352070435,
+                    2.143519994715293
+                  ],
+                  [
+                    2.1,
+                    0.5374815910820249,
+                    1.8847009496127731
+                  ],
+                  [
+                    1.1,
+                    0.5374815910820249,
+                    1.8847009496127731
+                  ],
+                  [
+                    1.1,
+                    -0.4284442352070435,
+                    2.143519994715293
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    7.163519994715292,
+                    0.8284442352070436
+                  ],
+                  [
+                    4.1,
+                    6.9047009496127725,
+                    -0.13748159108202485
+                  ],
+                  [
+                    5.1,
+                    6.9047009496127725,
+                    -0.13748159108202485
+                  ],
+                  [
+                    5.1,
+                    7.163519994715292,
+                    0.8284442352070436
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.42844423520704356,
+                    2.1435199947152928
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.5374815910820249,
+                    1.884700949612773
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.5374815910820249,
+                    1.884700949612773
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.42844423520704356,
+                    2.1435199947152928
+                  ]
+                ],
+                "residual": 6.304854800243424e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                0.09649180674254652,
+                2.14723222932107
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.33174954175335264,
+                  0.943367500789825
+                ],
+                [
+                  0.0,
+                  0.943367500789825,
+                  -0.3317495417533527
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.37519194365236597,
+                    2.3131070001977463
+                  ],
+                  [
+                    2.1,
+                    0.568175557137459,
+                    1.9813574584443936
+                  ],
+                  [
+                    1.1,
+                    0.568175557137459,
+                    1.9813574584443936
+                  ],
+                  [
+                    1.1,
+                    -0.37519194365236597,
+                    2.3131070001977463
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    7.333107000197746,
+                    0.775191943652366
+                  ],
+                  [
+                    4.1,
+                    7.001357458444393,
+                    -0.16817555713745902
+                  ],
+                  [
+                    5.1,
+                    7.001357458444393,
+                    -0.16817555713745902
+                  ],
+                  [
+                    5.1,
+                    7.333107000197746,
+                    0.775191943652366
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.37519194365236597,
+                    2.3131070001977463
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.568175557137459,
+                    1.9813574584443936
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.568175557137459,
+                    1.9813574584443936
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.37519194365236597,
+                    2.3131070001977463
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              1.6,
+              0.02430759518046717,
+              1.8778370842670886
+            ],
+            [
+              1.6,
+              0.03074355135483131,
+              1.9121445152258052
+            ],
+            [
+              1.6,
+              0.037926388608106626,
+              1.9463033823009646
+            ],
+            [
+              1.6,
+              0.04585268829878171,
+              1.980297427721877
+            ],
+            [
+              1.6,
+              0.054518677937490705,
+              2.0141104721640333
+            ],
+            [
+              1.6,
+              0.06392023298251406,
+              2.0477264224495872
+            ],
+            [
+              1.6,
+              0.07405287880283691,
+              2.0811292792068374
+            ],
+            [
+              1.6,
+              0.0849117928078309,
+              2.1143031444850586
+            ],
+            [
+              1.6,
+              0.09649180674254652,
+              2.14723222932107
+            ]
+          ],
+          "leading": [
+            1.1,
+            0.02430759518046717,
+            1.8778370842670886
+          ],
+          "trailing": [
+            1.1,
+            0.09649180674254652,
+            2.14723222932107
+          ],
+          "faceCount": 34,
+          "half": 0.5
+        },
+        "preparedNative": {
+          "frames": [
+            {
+              "origin": [
+                3.454868620626519,
+                2.3264440965953206,
+                -2.4428939375061045
+              ],
+              "basis": [
+                [
+                  0.6885369830811082,
+                  -0.45594063344447516,
+                  0.5639458854392114
+                ],
+                [
+                  0.7252012292664469,
+                  0.43288948714758224,
+                  -0.5354342807362426
+                ],
+                [
+                  -2.775557561562892e-17,
+                  0.7776405536566068,
+                  0.6287091293345805
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.0922680059932954,
+                    1.7211790761932262,
+                    -2.4895313618052732
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.1540685633408083,
+                    -3.024965642541516
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.931709116997415,
+                    -2.396256513206936
+                  ],
+                  [
+                    3.0922680059932954,
+                    2.498819629849833,
+                    -1.8608222324706931
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.092268005993295,
+                    3.1591777675293065,
+                    -2.098819629849833
+                  ],
+                  [
+                    6.817469235259742,
+                    2.623743486793064,
+                    -2.531709116997415
+                  ],
+                  [
+                    6.817469235259742,
+                    1.9950343574584837,
+                    -1.7540685633408084
+                  ],
+                  [
+                    6.092268005993295,
+                    2.5304686381947263,
+                    -1.3211790761932263
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.0922680059932954,
+                    2.498819629849833,
+                    -1.8608222324706931
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.931709116997415,
+                    -2.396256513206936
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.1540685633408083,
+                    -3.024965642541516
+                  ],
+                  [
+                    3.0922680059932954,
+                    1.7211790761932262,
+                    -2.4895313618052732
+                  ]
+                ],
+                "residual": 0.0
+              }
+            },
+            {
+              "origin": [
+                3.4800009648549435,
+                2.30980177057795,
+                -2.4223093030313687
+              ],
+              "basis": [
+                [
+                  0.6885369830811064,
+                  -0.45594063344448005,
+                  0.56394588543921
+                ],
+                [
+                  0.7252012292664487,
+                  0.43288948714758124,
+                  -0.5354342807362413
+                ],
+                [
+                  3.219646771412953e-15,
+                  0.7776405536566044,
+                  0.6287091293345831
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1174003502217174,
+                    1.7045367501758573,
+                    -2.4689467273305397
+                  ],
+                  [
+                    3.842601579488166,
+                    2.1374262373234387,
+                    -3.004381008066781
+                  ],
+                  [
+                    3.8426015794881696,
+                    2.9150667909800427,
+                    -2.3756718787321978
+                  ],
+                  [
+                    3.117400350221721,
+                    2.4821773038324615,
+                    -1.8402375979959564
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.117400350221721,
+                    3.179762402004043,
+                    -2.0821773038324616
+                  ],
+                  [
+                    6.84260157948817,
+                    2.644328121267802,
+                    -2.515066790980043
+                  ],
+                  [
+                    6.842601579488166,
+                    2.0156189919332186,
+                    -1.7374262373234388
+                  ],
+                  [
+                    6.117400350221717,
+                    2.55105327266946,
+                    -1.3045367501758571
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.117400350221721,
+                    2.4821773038324615,
+                    -1.8402375979959564
+                  ],
+                  [
+                    3.8426015794881696,
+                    2.9150667909800427,
+                    -2.3756718787321978
+                  ],
+                  [
+                    3.842601579488166,
+                    2.1374262373234387,
+                    -3.004381008066781
+                  ],
+                  [
+                    3.1174003502217174,
+                    1.704536750175857,
+                    -2.4689467273305397
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            },
+            {
+              "origin": [
+                3.505133309083368,
+                2.293159444560579,
+                -2.401724668556633
+              ],
+              "basis": [
+                [
+                  0.6885369830811044,
+                  -0.4559406334444848,
+                  0.5639458854392084
+                ],
+                [
+                  0.7252012292664506,
+                  0.43288948714757997,
+                  -0.5354342807362398
+                ],
+                [
+                  6.467049118441535e-15,
+                  0.7776405536566023,
+                  0.6287091293345857
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1425326944501397,
+                    1.687894424158488,
+                    -2.448362092855806
+                  ],
+                  [
+                    3.86773392371659,
+                    2.120783911306068,
+                    -2.9837963735920456
+                  ],
+                  [
+                    3.8677339237165964,
+                    2.8984244649626705,
+                    -2.3550872442574597
+                  ],
+                  [
+                    3.142532694450146,
+                    2.4655349778150906,
+                    -1.8196529635212202
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.142532694450146,
+                    3.2003470364787794,
+                    -2.0655349778150907
+                  ],
+                  [
+                    6.867733923716596,
+                    2.66491275574254,
+                    -2.4984244649626706
+                  ],
+                  [
+                    6.867733923716591,
+                    2.036203626407954,
+                    -1.720783911306068
+                  ],
+                  [
+                    6.142532694450139,
+                    2.5716379071441935,
+                    -1.287894424158488
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.1425326944501464,
+                    2.4655349778150906,
+                    -1.8196529635212202
+                  ],
+                  [
+                    3.867733923716596,
+                    2.8984244649626705,
+                    -2.3550872442574597
+                  ],
+                  [
+                    3.8677339237165906,
+                    2.120783911306068,
+                    -2.9837963735920456
+                  ],
+                  [
+                    3.1425326944501393,
+                    1.687894424158488,
+                    -2.448362092855806
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.454868620626519,
+              2.3264440965953206,
+              -2.4428939375061045
+            ],
+            [
+              3.4800009648549435,
+              2.30980177057795,
+              -2.4223093030313687
+            ],
+            [
+              3.505133309083368,
+              2.293159444560579,
+              -2.401724668556633
+            ]
+          ],
+          "leading": [
+            3.454868620626519,
+            2.715264373423624,
+            -2.1285393728388144
+          ],
+          "trailing": [
+            3.505133309083371,
+            2.6819797213888803,
+            -2.08737010388934
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "preparedProjection": {
+          "frames": [
+            {
+              "origin": [
+                3.454868620626519,
+                2.3264440965953206,
+                -2.4428939375061045
+              ],
+              "basis": [
+                [
+                  0.6885369830811082,
+                  -0.45594063344447516,
+                  0.5639458854392114
+                ],
+                [
+                  0.7252012292664469,
+                  0.43288948714758224,
+                  -0.5354342807362426
+                ],
+                [
+                  -2.775557561562892e-17,
+                  0.7776405536566068,
+                  0.6287091293345805
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.0922680059932954,
+                    1.7211790761932262,
+                    -2.4895313618052732
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.1540685633408083,
+                    -3.024965642541516
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.931709116997415,
+                    -2.396256513206936
+                  ],
+                  [
+                    3.0922680059932954,
+                    2.498819629849833,
+                    -1.8608222324706931
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.092268005993295,
+                    3.1591777675293065,
+                    -2.098819629849833
+                  ],
+                  [
+                    6.817469235259742,
+                    2.623743486793064,
+                    -2.531709116997415
+                  ],
+                  [
+                    6.817469235259742,
+                    1.9950343574584837,
+                    -1.7540685633408084
+                  ],
+                  [
+                    6.092268005993295,
+                    2.5304686381947263,
+                    -1.3211790761932263
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.0922680059932954,
+                    2.498819629849833,
+                    -1.8608222324706931
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.931709116997415,
+                    -2.396256513206936
+                  ],
+                  [
+                    3.8174692352597424,
+                    2.1540685633408083,
+                    -3.024965642541516
+                  ],
+                  [
+                    3.0922680059932954,
+                    1.7211790761932262,
+                    -2.4895313618052732
+                  ]
+                ],
+                "residual": 0.0
+              }
+            },
+            {
+              "origin": [
+                3.4800009648549435,
+                2.30980177057795,
+                -2.4223093030313687
+              ],
+              "basis": [
+                [
+                  0.6885369830811064,
+                  -0.45594063344448005,
+                  0.56394588543921
+                ],
+                [
+                  0.7252012292664487,
+                  0.43288948714758124,
+                  -0.5354342807362413
+                ],
+                [
+                  3.219646771412953e-15,
+                  0.7776405536566044,
+                  0.6287091293345831
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1174003502217174,
+                    1.7045367501758573,
+                    -2.4689467273305397
+                  ],
+                  [
+                    3.842601579488166,
+                    2.1374262373234387,
+                    -3.004381008066781
+                  ],
+                  [
+                    3.8426015794881696,
+                    2.9150667909800427,
+                    -2.3756718787321978
+                  ],
+                  [
+                    3.117400350221721,
+                    2.4821773038324615,
+                    -1.8402375979959564
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.117400350221721,
+                    3.179762402004043,
+                    -2.0821773038324616
+                  ],
+                  [
+                    6.84260157948817,
+                    2.644328121267802,
+                    -2.515066790980043
+                  ],
+                  [
+                    6.842601579488166,
+                    2.0156189919332186,
+                    -1.7374262373234388
+                  ],
+                  [
+                    6.117400350221717,
+                    2.55105327266946,
+                    -1.3045367501758571
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.117400350221721,
+                    2.4821773038324615,
+                    -1.8402375979959564
+                  ],
+                  [
+                    3.8426015794881696,
+                    2.9150667909800427,
+                    -2.3756718787321978
+                  ],
+                  [
+                    3.842601579488166,
+                    2.1374262373234387,
+                    -3.004381008066781
+                  ],
+                  [
+                    3.1174003502217174,
+                    1.704536750175857,
+                    -2.4689467273305397
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            },
+            {
+              "origin": [
+                3.505133309083368,
+                2.293159444560579,
+                -2.401724668556633
+              ],
+              "basis": [
+                [
+                  0.6885369830811044,
+                  -0.4559406334444848,
+                  0.5639458854392084
+                ],
+                [
+                  0.7252012292664506,
+                  0.43288948714757997,
+                  -0.5354342807362398
+                ],
+                [
+                  6.467049118441535e-15,
+                  0.7776405536566023,
+                  0.6287091293345857
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1425326944501397,
+                    1.687894424158488,
+                    -2.448362092855806
+                  ],
+                  [
+                    3.86773392371659,
+                    2.120783911306068,
+                    -2.9837963735920456
+                  ],
+                  [
+                    3.8677339237165964,
+                    2.8984244649626705,
+                    -2.3550872442574597
+                  ],
+                  [
+                    3.142532694450146,
+                    2.4655349778150906,
+                    -1.8196529635212202
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.142532694450146,
+                    3.2003470364787794,
+                    -2.0655349778150907
+                  ],
+                  [
+                    6.867733923716596,
+                    2.66491275574254,
+                    -2.4984244649626706
+                  ],
+                  [
+                    6.867733923716591,
+                    2.036203626407954,
+                    -1.720783911306068
+                  ],
+                  [
+                    6.142532694450139,
+                    2.5716379071441935,
+                    -1.287894424158488
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.1425326944501464,
+                    2.4655349778150906,
+                    -1.8196529635212202
+                  ],
+                  [
+                    3.867733923716596,
+                    2.8984244649626705,
+                    -2.3550872442574597
+                  ],
+                  [
+                    3.8677339237165906,
+                    2.120783911306068,
+                    -2.9837963735920456
+                  ],
+                  [
+                    3.1425326944501393,
+                    1.687894424158488,
+                    -2.448362092855806
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.454868620626519,
+              2.3264440965953206,
+              -2.4428939375061045
+            ],
+            [
+              3.4800009648549435,
+              2.30980177057795,
+              -2.4223093030313687
+            ],
+            [
+              3.505133309083368,
+              2.293159444560579,
+              -2.401724668556633
+            ]
+          ],
+          "leading": [
+            3.454868620626519,
+            2.715264373423624,
+            -2.1285393728388144
+          ],
+          "trailing": [
+            3.505133309083371,
+            2.6819797213888803,
+            -2.08737010388934
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "neutralProjectedOriginGap": 0.0
+      },
+      "inscription-letter-13": {
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "interval": [
+          0.48,
+          0.52
+        ],
+        "civic": {
+          "frames": [
+            {
+              "origin": [
+                1.6,
+                0.21435935394489808,
+                2.4000000000000004
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.5094169368408467,
+                  0.860519833856076
+                ],
+                [
+                  0.0,
+                  0.8605198338560762,
+                  -0.5094169368408468
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.21590056298314003,
+                    2.6547084684204236
+                  ],
+                  [
+                    2.1,
+                    0.6446192708729361,
+                    2.145291531579577
+                  ],
+                  [
+                    1.1,
+                    0.6446192708729361,
+                    2.145291531579577
+                  ],
+                  [
+                    1.1,
+                    -0.21590056298314003,
+                    2.6547084684204236
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    7.674708468420423,
+                    0.61590056298314
+                  ],
+                  [
+                    4.1,
+                    7.165291531579577,
+                    -0.2446192708729361
+                  ],
+                  [
+                    5.1,
+                    7.165291531579577,
+                    -0.2446192708729361
+                  ],
+                  [
+                    5.1,
+                    7.674708468420423,
+                    0.61590056298314
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.21590056298313998,
+                    2.6547084684204236
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.6446192708729361,
+                    2.145291531579577
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.6446192708729361,
+                    2.145291531579577
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.21590056298313998,
+                    2.6547084684204236
+                  ]
+                ],
+                "residual": 4.47545209131181e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                0.2893567291376131,
+                2.517722298161674
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.5735764363510456,
+                  0.819152044288992
+                ],
+                [
+                  0.0,
+                  0.8191520442889921,
+                  -0.5735764363510457
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.12021929300688294,
+                    2.804510516337197
+                  ],
+                  [
+                    2.1,
+                    0.6989327512821092,
+                    2.230934079986151
+                  ],
+                  [
+                    1.1,
+                    0.6989327512821092,
+                    2.230934079986151
+                  ],
+                  [
+                    1.1,
+                    -0.12021929300688294,
+                    2.804510516337197
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    7.824510516337197,
+                    0.520219293006883
+                  ],
+                  [
+                    4.1,
+                    7.25093407998615,
+                    -0.29893275128210917
+                  ],
+                  [
+                    5.1,
+                    7.25093407998615,
+                    -0.29893275128210917
+                  ],
+                  [
+                    5.1,
+                    7.824510516337197,
+                    0.520219293006883
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.12021929300688294,
+                    2.8045105163371975
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.6989327512821092,
+                    2.2309340799861506
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.6989327512821092,
+                    2.2309340799861506
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.12021929300688294,
+                    2.8045105163371975
+                  ]
+                ],
+                "residual": 6.280369834735101e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                0.3743288910096352,
+                2.628460175498463
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.6343932841636523,
+                  0.7730104533627312
+                ],
+                [
+                  0.0,
+                  0.7730104533627313,
+                  -0.6343932841636524
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    -0.012176335671730487,
+                    2.9456568175802893
+                  ],
+                  [
+                    2.1,
+                    0.7608341176910008,
+                    2.3112635334166365
+                  ],
+                  [
+                    1.1,
+                    0.7608341176910008,
+                    2.3112635334166365
+                  ],
+                  [
+                    1.1,
+                    -0.012176335671730487,
+                    2.9456568175802893
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    7.965656817580289,
+                    0.4121763356717305
+                  ],
+                  [
+                    4.1,
+                    7.331263533416636,
+                    -0.3608341176910008
+                  ],
+                  [
+                    5.1,
+                    7.331263533416636,
+                    -0.3608341176910008
+                  ],
+                  [
+                    5.1,
+                    7.965656817580289,
+                    0.4121763356717305
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    -0.012176335671730487,
+                    2.9456568175802893
+                  ],
+                  [
+                    1.0999999999999996,
+                    0.7608341176910008,
+                    2.3112635334166365
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.7608341176910008,
+                    2.3112635334166365
+                  ],
+                  [
+                    2.0999999999999996,
+                    -0.012176335671730487,
+                    2.9456568175802893
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              1.6,
+              0.21435935394489808,
+              2.4000000000000004
+            ],
+            [
+              1.6,
+              0.23214100692328543,
+              2.4300372130568344
+            ],
+            [
+              1.6,
+              0.25057368669938285,
+              2.4596793733549185
+            ],
+            [
+              1.6,
+              0.2696486203159276,
+              2.4889123728313636
+            ],
+            [
+              1.6,
+              0.2893567291376131,
+              2.517722298161674
+            ],
+            [
+              1.6,
+              0.30968863317202794,
+              2.546095437381732
+            ],
+            [
+              1.6,
+              0.33063465553402377,
+              2.574018286413953
+            ],
+            [
+              1.6,
+              0.3521848270513891,
+              2.601477555494495
+            ],
+            [
+              1.6,
+              0.3743288910096352,
+              2.628460175498463
+            ]
+          ],
+          "leading": [
+            1.1,
+            0.21435935394489808,
+            2.4000000000000004
+          ],
+          "trailing": [
+            1.1,
+            0.3743288910096352,
+            2.628460175498463
+          ],
+          "faceCount": 34,
+          "half": 0.5
+        },
+        "preparedNative": {
+          "frames": [
+            {
+              "origin": [
+                3.5553979975402177,
+                2.259874792525838,
+                -2.360555399607161
+              ],
+              "basis": [
+                [
+                  0.6885369830811109,
+                  -0.455940633444481,
+                  0.5639458854392037
+                ],
+                [
+                  0.7252012292664444,
+                  0.43288948714759085,
+                  -0.535434280736239
+                ],
+                [
+                  -2.775557561562892e-17,
+                  0.7776405536565987,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1927973829069956,
+                    1.654609772123743,
+                    -2.4071928239063367
+                  ],
+                  [
+                    3.91799861217344,
+                    2.087499259271334,
+                    -2.9426271046425754
+                  ],
+                  [
+                    3.91799861217344,
+                    2.8651398129279326,
+                    -2.313917975307985
+                  ],
+                  [
+                    3.1927973829069956,
+                    2.4322503257803416,
+                    -1.7784836945717462
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.1927973829069956,
+                    3.241516305428253,
+                    -2.0322503257803417
+                  ],
+                  [
+                    6.91799861217344,
+                    2.7060820246920145,
+                    -2.4651398129279327
+                  ],
+                  [
+                    6.91799861217344,
+                    2.077372895357424,
+                    -1.687499259271334
+                  ],
+                  [
+                    6.1927973829069956,
+                    2.612807176093663,
+                    -1.254609772123743
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.1927973829069956,
+                    2.4322503257803416,
+                    -1.7784836945717464
+                  ],
+                  [
+                    3.91799861217344,
+                    2.8651398129279326,
+                    -2.313917975307985
+                  ],
+                  [
+                    3.91799861217344,
+                    2.087499259271334,
+                    -2.9426271046425754
+                  ],
+                  [
+                    3.1927973829069956,
+                    1.654609772123743,
+                    -2.4071928239063367
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            },
+            {
+              "origin": [
+                3.5805303417686427,
+                2.243232466508467,
+                -2.339970765132425
+              ],
+              "basis": [
+                [
+                  0.6885369830811077,
+                  -0.4559406334444829,
+                  0.563945885439206
+                ],
+                [
+                  0.7252012292664475,
+                  0.43288948714758896,
+                  -0.5354342807362367
+                ],
+                [
+                  0.0,
+                  0.7776405536565986,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.217929727135419,
+                    1.6379674461063731,
+                    -2.386608189431602
+                  ],
+                  [
+                    3.9431309564018666,
+                    2.070856933253962,
+                    -2.9220424701678387
+                  ],
+                  [
+                    3.9431309564018666,
+                    2.848497486910561,
+                    -2.2933333408332484
+                  ],
+                  [
+                    3.217929727135419,
+                    2.4156079997629716,
+                    -1.7578990600970115
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.217929727135418,
+                    3.262100939902988,
+                    -2.0156079997629717
+                  ],
+                  [
+                    6.943130956401866,
+                    2.726666659166751,
+                    -2.448497486910561
+                  ],
+                  [
+                    6.943130956401866,
+                    2.097957529832161,
+                    -1.6708569332539622
+                  ],
+                  [
+                    6.217929727135418,
+                    2.6333918105683978,
+                    -1.237967446106373
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.2179297271354184,
+                    2.4156079997629716,
+                    -1.7578990600970115
+                  ],
+                  [
+                    3.943130956401866,
+                    2.848497486910561,
+                    -2.2933333408332484
+                  ],
+                  [
+                    3.943130956401866,
+                    2.070856933253962,
+                    -2.9220424701678387
+                  ],
+                  [
+                    3.2179297271354184,
+                    1.637967446106373,
+                    -2.386608189431602
+                  ]
+                ],
+                "residual": 4.965068306494546e-16
+              }
+            },
+            {
+              "origin": [
+                3.6056626859970673,
+                2.226590140491096,
+                -2.3193861306576893
+              ],
+              "basis": [
+                [
+                  0.6885369830811044,
+                  -0.4559406334444848,
+                  0.5639458854392084
+                ],
+                [
+                  0.7252012292664506,
+                  0.4328894871475869,
+                  -0.5354342807362341
+                ],
+                [
+                  -2.7755575615628914e-17,
+                  0.7776405536565987,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.243062071363842,
+                    1.621325120089003,
+                    -2.3660235549568673
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.05421460723659,
+                    -2.9014578356931016
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.8318551608931886,
+                    -2.2727487063585112
+                  ],
+                  [
+                    3.243062071363842,
+                    2.398965673745602,
+                    -1.737314425622277
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.243062071363842,
+                    3.2826855743777226,
+                    -1.998965673745602
+                  ],
+                  [
+                    6.9682633006302925,
+                    2.7472512936414883,
+                    -2.4318551608931886
+                  ],
+                  [
+                    6.9682633006302925,
+                    2.118542164306898,
+                    -1.65421460723659
+                  ],
+                  [
+                    6.243062071363842,
+                    2.6539764450431322,
+                    -1.221325120089003
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.243062071363842,
+                    2.398965673745602,
+                    -1.737314425622277
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.8318551608931886,
+                    -2.2727487063585112
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.05421460723659,
+                    -2.9014578356931016
+                  ],
+                  [
+                    3.243062071363842,
+                    1.6213251200890029,
+                    -2.3660235549568673
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.5553979975402177,
+              2.259874792525838,
+              -2.360555399607161
+            ],
+            [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ],
+            [
+              3.6056626859970673,
+              2.226590140491096,
+              -2.3193861306576893
+            ]
+          ],
+          "leading": [
+            3.5553979975402177,
+            2.648695069354137,
+            -2.0462008349398655
+          ],
+          "trailing": [
+            3.6056626859970673,
+            2.6154104173193953,
+            -2.005031565990394
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "preparedProjection": {
+          "frames": [
+            {
+              "origin": [
+                3.5553979975402177,
+                2.259874792525838,
+                -2.360555399607161
+              ],
+              "basis": [
+                [
+                  0.6885369830811109,
+                  -0.455940633444481,
+                  0.5639458854392037
+                ],
+                [
+                  0.7252012292664444,
+                  0.43288948714759085,
+                  -0.535434280736239
+                ],
+                [
+                  -2.775557561562892e-17,
+                  0.7776405536565987,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.1927973829069956,
+                    1.654609772123743,
+                    -2.4071928239063367
+                  ],
+                  [
+                    3.91799861217344,
+                    2.087499259271334,
+                    -2.9426271046425754
+                  ],
+                  [
+                    3.91799861217344,
+                    2.8651398129279326,
+                    -2.313917975307985
+                  ],
+                  [
+                    3.1927973829069956,
+                    2.4322503257803416,
+                    -1.7784836945717462
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.1927973829069956,
+                    3.241516305428253,
+                    -2.0322503257803417
+                  ],
+                  [
+                    6.91799861217344,
+                    2.7060820246920145,
+                    -2.4651398129279327
+                  ],
+                  [
+                    6.91799861217344,
+                    2.077372895357424,
+                    -1.687499259271334
+                  ],
+                  [
+                    6.1927973829069956,
+                    2.612807176093663,
+                    -1.254609772123743
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.1927973829069956,
+                    2.4322503257803416,
+                    -1.7784836945717464
+                  ],
+                  [
+                    3.91799861217344,
+                    2.8651398129279326,
+                    -2.313917975307985
+                  ],
+                  [
+                    3.91799861217344,
+                    2.087499259271334,
+                    -2.9426271046425754
+                  ],
+                  [
+                    3.1927973829069956,
+                    1.654609772123743,
+                    -2.4071928239063367
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            },
+            {
+              "origin": [
+                3.5805303417686427,
+                2.243232466508467,
+                -2.339970765132425
+              ],
+              "basis": [
+                [
+                  0.6885369830811077,
+                  -0.4559406334444829,
+                  0.563945885439206
+                ],
+                [
+                  0.7252012292664475,
+                  0.43288948714758896,
+                  -0.5354342807362367
+                ],
+                [
+                  0.0,
+                  0.7776405536565986,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.217929727135419,
+                    1.6379674461063731,
+                    -2.386608189431602
+                  ],
+                  [
+                    3.9431309564018666,
+                    2.070856933253962,
+                    -2.9220424701678387
+                  ],
+                  [
+                    3.9431309564018666,
+                    2.848497486910561,
+                    -2.2933333408332484
+                  ],
+                  [
+                    3.217929727135419,
+                    2.4156079997629716,
+                    -1.7578990600970115
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.217929727135418,
+                    3.262100939902988,
+                    -2.0156079997629717
+                  ],
+                  [
+                    6.943130956401866,
+                    2.726666659166751,
+                    -2.448497486910561
+                  ],
+                  [
+                    6.943130956401866,
+                    2.097957529832161,
+                    -1.6708569332539622
+                  ],
+                  [
+                    6.217929727135418,
+                    2.6333918105683978,
+                    -1.237967446106373
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.2179297271354184,
+                    2.4156079997629716,
+                    -1.7578990600970115
+                  ],
+                  [
+                    3.943130956401866,
+                    2.848497486910561,
+                    -2.2933333408332484
+                  ],
+                  [
+                    3.943130956401866,
+                    2.070856933253962,
+                    -2.9220424701678387
+                  ],
+                  [
+                    3.2179297271354184,
+                    1.637967446106373,
+                    -2.386608189431602
+                  ]
+                ],
+                "residual": 4.965068306494546e-16
+              }
+            },
+            {
+              "origin": [
+                3.6056626859970673,
+                2.226590140491096,
+                -2.3193861306576893
+              ],
+              "basis": [
+                [
+                  0.6885369830811044,
+                  -0.4559406334444848,
+                  0.5639458854392084
+                ],
+                [
+                  0.7252012292664506,
+                  0.4328894871475869,
+                  -0.5354342807362341
+                ],
+                [
+                  -2.7755575615628914e-17,
+                  0.7776405536565987,
+                  0.6287091293345906
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.243062071363842,
+                    1.621325120089003,
+                    -2.3660235549568673
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.05421460723659,
+                    -2.9014578356931016
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.8318551608931886,
+                    -2.2727487063585112
+                  ],
+                  [
+                    3.243062071363842,
+                    2.398965673745602,
+                    -1.737314425622277
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.243062071363842,
+                    3.2826855743777226,
+                    -1.998965673745602
+                  ],
+                  [
+                    6.9682633006302925,
+                    2.7472512936414883,
+                    -2.4318551608931886
+                  ],
+                  [
+                    6.9682633006302925,
+                    2.118542164306898,
+                    -1.65421460723659
+                  ],
+                  [
+                    6.243062071363842,
+                    2.6539764450431322,
+                    -1.221325120089003
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.243062071363842,
+                    2.398965673745602,
+                    -1.737314425622277
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.8318551608931886,
+                    -2.2727487063585112
+                  ],
+                  [
+                    3.9682633006302925,
+                    2.05421460723659,
+                    -2.9014578356931016
+                  ],
+                  [
+                    3.243062071363842,
+                    1.6213251200890029,
+                    -2.3660235549568673
+                  ]
+                ],
+                "residual": 2.220446049250313e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.5553979975402177,
+              2.259874792525838,
+              -2.360555399607161
+            ],
+            [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ],
+            [
+              3.6056626859970673,
+              2.226590140491096,
+              -2.3193861306576893
+            ]
+          ],
+          "leading": [
+            3.5553979975402177,
+            2.648695069354137,
+            -2.0462008349398655
+          ],
+          "trailing": [
+            3.6056626859970673,
+            2.6154104173193953,
+            -2.005031565990394
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "neutralProjectedOriginGap": 0.0
+      },
+      "inscription-letter-16": {
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "interval": [
+          0.6,
+          0.64
+        ],
+        "civic": {
+          "frames": [
+            {
+              "origin": [
+                1.6,
+                0.7999999999999998,
+                2.985640646055102
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.8714279253502614,
+                  0.49052356815930803
+                ],
+                [
+                  0.0,
+                  0.49052356815930803,
+                  -0.8714279253502611
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    0.5547382159203458,
+                    3.4213546087302324
+                  ],
+                  [
+                    2.1,
+                    1.0452617840796539,
+                    2.5499266833799714
+                  ],
+                  [
+                    1.1,
+                    1.0452617840796539,
+                    2.5499266833799714
+                  ],
+                  [
+                    1.1,
+                    0.5547382159203458,
+                    3.4213546087302324
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    8.441354608730233,
+                    -0.15473821592034576
+                  ],
+                  [
+                    4.1,
+                    7.569926683379971,
+                    -0.6452617840796538
+                  ],
+                  [
+                    5.1,
+                    7.569926683379971,
+                    -0.6452617840796538
+                  ],
+                  [
+                    5.1,
+                    8.441354608730233,
+                    -0.15473821592034576
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    0.5547382159203458,
+                    3.4213546087302333
+                  ],
+                  [
+                    1.0999999999999996,
+                    1.0452617840796539,
+                    2.5499266833799714
+                  ],
+                  [
+                    2.0999999999999996,
+                    1.0452617840796539,
+                    2.5499266833799714
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.5547382159203458,
+                    3.4213546087302333
+                  ]
+                ],
+                "residual": 9.930136612989092e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                0.9238107812148808,
+                3.0500924592586403
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.9063077870366489,
+                  0.42261826174070194
+                ],
+                [
+                  0.0,
+                  0.42261826174070194,
+                  -0.9063077870366489
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    0.7125016503445298,
+                    3.503246352776965
+                  ],
+                  [
+                    2.1,
+                    1.1351199120852318,
+                    2.5969385657403157
+                  ],
+                  [
+                    1.1,
+                    1.1351199120852318,
+                    2.5969385657403157
+                  ],
+                  [
+                    1.1,
+                    0.7125016503445298,
+                    3.503246352776965
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    8.523246352776965,
+                    -0.3125016503445298
+                  ],
+                  [
+                    4.1,
+                    7.616938565740315,
+                    -0.7351199120852318
+                  ],
+                  [
+                    5.1,
+                    7.616938565740315,
+                    -0.7351199120852318
+                  ],
+                  [
+                    5.1,
+                    8.523246352776965,
+                    -0.3125016503445298
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    0.7125016503445298,
+                    3.5032463527769657
+                  ],
+                  [
+                    1.0999999999999996,
+                    1.1351199120852318,
+                    2.5969385657403157
+                  ],
+                  [
+                    2.0999999999999996,
+                    1.1351199120852318,
+                    2.5969385657403157
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.7125016503445298,
+                    3.5032463527769657
+                  ]
+                ],
+                "residual": 9.930136612989092e-16
+              }
+            },
+            {
+              "origin": [
+                1.6,
+                1.0527677706789298,
+                3.1035081932574538
+              ],
+              "basis": [
+                [
+                  0.0,
+                  0.9359059267573223,
+                  0.35225004792124237
+                ],
+                [
+                  0.0,
+                  0.3522500479212424,
+                  -0.9359059267573224
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    2.1,
+                    0.8766427467183086,
+                    3.571461156636115
+                  ],
+                  [
+                    2.1,
+                    1.228892794639551,
+                    2.6355552298787925
+                  ],
+                  [
+                    1.1,
+                    1.228892794639551,
+                    2.6355552298787925
+                  ],
+                  [
+                    1.1,
+                    0.8766427467183086,
+                    3.571461156636115
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    4.1,
+                    8.591461156636115,
+                    -0.47664274671830853
+                  ],
+                  [
+                    4.1,
+                    7.655555229878792,
+                    -0.8288927946395509
+                  ],
+                  [
+                    5.1,
+                    7.655555229878792,
+                    -0.8288927946395509
+                  ],
+                  [
+                    5.1,
+                    8.591461156636115,
+                    -0.47664274671830853
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    1.0999999999999996,
+                    0.8766427467183086,
+                    3.571461156636115
+                  ],
+                  [
+                    1.0999999999999996,
+                    1.228892794639551,
+                    2.6355552298787925
+                  ],
+                  [
+                    2.0999999999999996,
+                    1.228892794639551,
+                    2.6355552298787925
+                  ],
+                  [
+                    2.0999999999999996,
+                    0.8766427467183086,
+                    3.571461156636115
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              1.6,
+              0.7999999999999998,
+              2.985640646055102
+            ],
+            [
+              1.6,
+              0.83041796972898,
+              3.0027628091320127
+            ],
+            [
+              1.6,
+              0.8612022188239454,
+              3.019217333085155
+            ],
+            [
+              1.6,
+              0.892338095649598,
+              3.0349963864523013
+            ],
+            [
+              1.6,
+              0.9238107812148808,
+              3.0500924592586403
+            ],
+            [
+              1.6,
+              0.9556052962260204,
+              3.0644983665911156
+            ],
+            [
+              1.6,
+              0.9877065082158563,
+              3.078207252018059
+            ],
+            [
+              1.6,
+              1.0200991387460774,
+              3.0912125908524777
+            ],
+            [
+              1.6,
+              1.0527677706789298,
+              3.1035081932574538
+            ]
+          ],
+          "leading": [
+            1.1,
+            0.7999999999999998,
+            2.985640646055102
+          ],
+          "trailing": [
+            1.1,
+            1.0527677706789298,
+            3.1035081932574538
+          ],
+          "faceCount": 34,
+          "half": 0.5
+        },
+        "preparedNative": {
+          "frames": [
+            {
+              "origin": [
+                3.7061920629107665,
+                2.160020836421613,
+                -2.2370475927587457
+              ],
+              "basis": [
+                [
+                  0.6618247726205592,
+                  -0.6532367830903391,
+                  0.36779026028910883
+                ],
+                [
+                  0.7496585691804937,
+                  0.576700251567535,
+                  -0.3246980897637011
+                ],
+                [
+                  2.775557561562892e-17,
+                  0.4906103597150462,
+                  0.8713790650114754
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3313627783205195,
+                    1.6263655307803226,
+                    -2.510388080382633
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.2030657823478577,
+                    -2.835086170146334
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.6936761420629036,
+                    -1.9637071051348585
+                  ],
+                  [
+                    3.3313627783205195,
+                    2.1169758904953686,
+                    -1.6390090153711574
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.3313627783205195,
+                    3.380990984628842,
+                    -1.7169758904953687
+                  ],
+                  [
+                    7.0810213475010135,
+                    3.056292894865141,
+                    -2.2936761420629037
+                  ],
+                  [
+                    7.0810213475010135,
+                    2.1849138298536657,
+                    -1.8030657823478577
+                  ],
+                  [
+                    6.3313627783205195,
+                    2.5096119196173667,
+                    -1.2263655307803227
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.3313627783205195,
+                    2.1169758904953686,
+                    -1.6390090153711574
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.6936761420629036,
+                    -1.9637071051348585
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.2030657823478577,
+                    -2.835086170146334
+                  ],
+                  [
+                    3.3313627783205195,
+                    1.6263655307803226,
+                    -2.510388080382633
+                  ]
+                ],
+                "residual": 0.0
+              }
+            },
+            {
+              "origin": [
+                3.7303492387958075,
+                2.1361771295727325,
+                -2.223622930560882
+              ],
+              "basis": [
+                [
+                  0.6618207675518065,
+                  -0.6532498717684859,
+                  0.3677742196940866
+                ],
+                [
+                  0.749662104854497,
+                  0.576696761700992,
+                  -0.3246961249979967
+                ],
+                [
+                  1.350048397669168e-05,
+                  0.49059703431436064,
+                  0.8713865673394852
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3555114361265708,
+                    1.6025302315650563,
+                    -2.4969681517316262
+                  ],
+                  [
+                    4.105173540981068,
+                    2.1792269932660484,
+                    -2.821664276729623
+                  ],
+                  [
+                    4.105187041465045,
+                    2.669824027580409,
+                    -1.9502777093901376
+                  ],
+                  [
+                    3.3555249366105473,
+                    2.0931272658794167,
+                    -1.6255815843921408
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.355524936610547,
+                    3.3944184156078587,
+                    -1.6931272658794168
+                  ],
+                  [
+                    7.105187041465045,
+                    3.069722290609862,
+                    -2.269824027580409
+                  ],
+                  [
+                    7.105173540981068,
+                    2.1983357232703766,
+                    -1.7792269932660485
+                  ],
+                  [
+                    6.355511436126571,
+                    2.5230318482683733,
+                    -1.2025302315650563
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.3555249366105473,
+                    2.0931272658794167,
+                    -1.6255815843921408
+                  ],
+                  [
+                    4.105187041465045,
+                    2.669824027580409,
+                    -1.9502777093901376
+                  ],
+                  [
+                    4.105173540981068,
+                    2.1792269932660484,
+                    -2.821664276729623
+                  ],
+                  [
+                    3.355511436126571,
+                    1.6025302315650563,
+                    -2.4969681517316262
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            },
+            {
+              "origin": [
+                3.7545062660765187,
+                2.112332325317051,
+                -2.210199359459637
+              ],
+              "basis": [
+                [
+                  0.6618167622126131,
+                  -0.653262960078261,
+                  0.3677581790310068
+                ],
+                [
+                  0.7496656404860571,
+                  0.5766932717852997,
+                  -0.3246941603296808
+                ],
+                [
+                  2.7000805897403606e-05,
+                  0.4905837087259981,
+                  0.8713940692956325
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3796599454305416,
+                    1.5786938350614022,
+                    -2.483549313942613
+                  ],
+                  [
+                    4.1293255859165985,
+                    2.155387106846702,
+                    -2.8082434742722935
+                  ],
+                  [
+                    4.129352586722496,
+                    2.6459708155726998,
+                    -1.9368494049766611
+                  ],
+                  [
+                    3.379686946236439,
+                    2.0692775437874,
+                    -1.6121552446469805
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.379686946236439,
+                    3.407844755353019,
+                    -1.6692775437874001
+                  ],
+                  [
+                    7.129352586722496,
+                    3.0831505950233384,
+                    -2.2459708155727
+                  ],
+                  [
+                    7.1293255859165985,
+                    2.211756525727706,
+                    -1.755387106846702
+                  ],
+                  [
+                    6.379659945430541,
+                    2.5364506860573868,
+                    -1.1786938350614022
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.379686946236439,
+                    2.0692775437874,
+                    -1.6121552446469805
+                  ],
+                  [
+                    4.129352586722496,
+                    2.6459708155726998,
+                    -1.9368494049766611
+                  ],
+                  [
+                    4.1293255859165985,
+                    2.155387106846702,
+                    -2.8082434742722935
+                  ],
+                  [
+                    3.379659945430541,
+                    1.5786938350614022,
+                    -2.483549313942613
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.7061920629107665,
+              2.160020836421613,
+              -2.2370475927587457
+            ],
+            [
+              3.7303492387958075,
+              2.1361771295727325,
+              -2.223622930560882
+            ],
+            [
+              3.7545062660765187,
+              2.112332325317051,
+              -2.210199359459637
+            ]
+          ],
+          "leading": [
+            3.7061920629107665,
+            2.4053260162791363,
+            -1.801358060253008
+          ],
+          "trailing": [
+            3.7545197664794676,
+            2.35762417968005,
+            -1.7745023248118208
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "preparedProjection": {
+          "frames": [
+            {
+              "origin": [
+                3.7061920629107665,
+                2.160020836421613,
+                -2.2370475927587457
+              ],
+              "basis": [
+                [
+                  0.6618247726205592,
+                  -0.6532367830903391,
+                  0.36779026028910883
+                ],
+                [
+                  0.7496585691804937,
+                  0.576700251567535,
+                  -0.3246980897637011
+                ],
+                [
+                  2.775557561562892e-17,
+                  0.4906103597150462,
+                  0.8713790650114754
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3313627783205195,
+                    1.6263655307803226,
+                    -2.510388080382633
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.2030657823478577,
+                    -2.835086170146334
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.6936761420629036,
+                    -1.9637071051348585
+                  ],
+                  [
+                    3.3313627783205195,
+                    2.1169758904953686,
+                    -1.6390090153711574
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.3313627783205195,
+                    3.380990984628842,
+                    -1.7169758904953687
+                  ],
+                  [
+                    7.0810213475010135,
+                    3.056292894865141,
+                    -2.2936761420629037
+                  ],
+                  [
+                    7.0810213475010135,
+                    2.1849138298536657,
+                    -1.8030657823478577
+                  ],
+                  [
+                    6.3313627783205195,
+                    2.5096119196173667,
+                    -1.2263655307803227
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.3313627783205195,
+                    2.1169758904953686,
+                    -1.6390090153711574
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.6936761420629036,
+                    -1.9637071051348585
+                  ],
+                  [
+                    4.0810213475010135,
+                    2.2030657823478577,
+                    -2.835086170146334
+                  ],
+                  [
+                    3.3313627783205195,
+                    1.6263655307803226,
+                    -2.510388080382633
+                  ]
+                ],
+                "residual": 0.0
+              }
+            },
+            {
+              "origin": [
+                3.7303492387958075,
+                2.1361771295727325,
+                -2.223622930560882
+              ],
+              "basis": [
+                [
+                  0.6618207675518065,
+                  -0.6532498717684859,
+                  0.3677742196940866
+                ],
+                [
+                  0.749662104854497,
+                  0.576696761700992,
+                  -0.3246961249979967
+                ],
+                [
+                  1.350048397669168e-05,
+                  0.49059703431436064,
+                  0.8713865673394852
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3555114361265708,
+                    1.6025302315650563,
+                    -2.4969681517316262
+                  ],
+                  [
+                    4.105173540981068,
+                    2.1792269932660484,
+                    -2.821664276729623
+                  ],
+                  [
+                    4.105187041465045,
+                    2.669824027580409,
+                    -1.9502777093901376
+                  ],
+                  [
+                    3.3555249366105473,
+                    2.0931272658794167,
+                    -1.6255815843921408
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.355524936610547,
+                    3.3944184156078587,
+                    -1.6931272658794168
+                  ],
+                  [
+                    7.105187041465045,
+                    3.069722290609862,
+                    -2.269824027580409
+                  ],
+                  [
+                    7.105173540981068,
+                    2.1983357232703766,
+                    -1.7792269932660485
+                  ],
+                  [
+                    6.355511436126571,
+                    2.5230318482683733,
+                    -1.2025302315650563
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.3555249366105473,
+                    2.0931272658794167,
+                    -1.6255815843921408
+                  ],
+                  [
+                    4.105187041465045,
+                    2.669824027580409,
+                    -1.9502777093901376
+                  ],
+                  [
+                    4.105173540981068,
+                    2.1792269932660484,
+                    -2.821664276729623
+                  ],
+                  [
+                    3.355511436126571,
+                    1.6025302315650563,
+                    -2.4969681517316262
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            },
+            {
+              "origin": [
+                3.7545062660765187,
+                2.112332325317051,
+                -2.210199359459637
+              ],
+              "basis": [
+                [
+                  0.6618167622126131,
+                  -0.653262960078261,
+                  0.3677581790310068
+                ],
+                [
+                  0.7496656404860571,
+                  0.5766932717852997,
+                  -0.3246941603296808
+                ],
+                [
+                  2.7000805897403606e-05,
+                  0.4905837087259981,
+                  0.8713940692956325
+                ]
+              ],
+              "rim": {
+                "A": [
+                  [
+                    3.3796599454305416,
+                    1.5786938350614022,
+                    -2.483549313942613
+                  ],
+                  [
+                    4.1293255859165985,
+                    2.155387106846702,
+                    -2.8082434742722935
+                  ],
+                  [
+                    4.129352586722496,
+                    2.6459708155726998,
+                    -1.9368494049766611
+                  ],
+                  [
+                    3.379686946236439,
+                    2.0692775437874,
+                    -1.6121552446469805
+                  ]
+                ],
+                "reverseB": [
+                  [
+                    6.379686946236439,
+                    3.407844755353019,
+                    -1.6692775437874001
+                  ],
+                  [
+                    7.129352586722496,
+                    3.0831505950233384,
+                    -2.2459708155727
+                  ],
+                  [
+                    7.1293255859165985,
+                    2.211756525727706,
+                    -1.755387106846702
+                  ],
+                  [
+                    6.379659945430541,
+                    2.5364506860573868,
+                    -1.1786938350614022
+                  ]
+                ],
+                "returnedA": [
+                  [
+                    3.379686946236439,
+                    2.0692775437874,
+                    -1.6121552446469805
+                  ],
+                  [
+                    4.129352586722496,
+                    2.6459708155726998,
+                    -1.9368494049766611
+                  ],
+                  [
+                    4.1293255859165985,
+                    2.155387106846702,
+                    -2.8082434742722935
+                  ],
+                  [
+                    3.379659945430541,
+                    1.5786938350614022,
+                    -2.483549313942613
+                  ]
+                ],
+                "residual": 4.440892098500626e-16
+              }
+            }
+          ],
+          "centerline": [
+            [
+              3.7061920629107665,
+              2.160020836421613,
+              -2.2370475927587457
+            ],
+            [
+              3.7303492387958075,
+              2.1361771295727325,
+              -2.223622930560882
+            ],
+            [
+              3.7545062660765187,
+              2.112332325317051,
+              -2.210199359459637
+            ]
+          ],
+          "leading": [
+            3.7061920629107665,
+            2.4053260162791363,
+            -1.801358060253008
+          ],
+          "trailing": [
+            3.7545197664794676,
+            2.35762417968005,
+            -1.7745023248118208
+          ],
+          "faceCount": 10,
+          "half": 0.5
+        },
+        "neutralProjectedOriginGap": 0.0
+      }
+    },
+    "sourceLetterCount": 25,
+    "preparedRoad": {
+      "developed": 1.825054052722123,
+      "fromFrame": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      },
+      "identity": "ribbon-source-25",
+      "interval": [
+        0,
+        0.22813175659026538
+      ],
+      "receivingFrame": {
+        "basis": [
+          [
+            0.6332377902572627,
+            0.0,
+            -0.773957299203321
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.773957299203321,
+            0.0,
+            0.6332377902572627
+          ]
+        ],
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      },
+      "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+    },
+    "authoredAddressRelation": [
+      "Trailing 26",
+      "Leading 27"
+    ],
+    "equalProjectionControl": {
+      "A": [
+        [
+          3,
+          1.63,
+          -1.2
+        ],
+        [
+          3,
+          1.63,
+          -1.0
+        ]
+      ],
+      "reverseB": [
+        [
+          6,
+          4.02,
+          -1.23
+        ],
+        [
+          6,
+          3.8199999999999994,
+          -1.23
+        ]
+      ],
+      "returnedA": [
+        [
+          3,
+          1.63,
+          -1.0
+        ],
+        [
+          3,
+          1.63,
+          -1.2000000000000002
+        ]
+      ],
+      "residual": 2.220446049250313e-16
+    },
+    "detachedSection": {
+      "cuts": {
+        "center": {
+          "forward": {
+            "result": "interior",
+            "t": 0.5,
+            "margin": 0.5,
+            "point": [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ]
+          },
+          "reverse": {
+            "result": "interior",
+            "t": 0.5,
+            "margin": 0.5,
+            "point": [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ]
+          },
+          "segment": {
+            "A": [
+              [
+                3.4428229451524213,
+                2.3344205931973634,
+                -2.452759942220266
+              ],
+              [
+                3.718237738384864,
+                2.1520443398195703,
+                -2.227181588044584
+              ]
+            ],
+            "reverseB": [
+              [
+                6.718237738384865,
+                2.7928184119554156,
+                -1.7520443398195704
+              ],
+              [
+                6.442822945152422,
+                2.5672400577797334,
+                -1.9344205931973635
+              ]
+            ],
+            "returnedA": [
+              [
+                3.7182377383848646,
+                2.1520443398195703,
+                -2.227181588044584
+              ],
+              [
+                3.4428229451524217,
+                2.3344205931973634,
+                -2.452759942220266
+              ]
+            ],
+            "residual": 4.440892098500626e-16
+          }
+        },
+        "overEdge": {
+          "forward": {
+            "result": "refused",
+            "t": 0.5,
+            "margin": -0.020000000000000018,
+            "point": [
+              3.9576349809871956,
+              2.4683349998252133,
+              -2.618396591115268
+            ]
+          },
+          "reverse": {
+            "result": "refused",
+            "t": 0.5,
+            "margin": -0.020000000000000018,
+            "point": [
+              3.9576349809871956,
+              2.4683349998252133,
+              -2.618396591115268
+            ]
+          },
+          "segment": {
+            "A": [
+              [
+                3.819927584370974,
+                2.55952312651411,
+                -2.731185768203109
+              ],
+              [
+                4.095342377603417,
+                2.377146873136317,
+                -2.505607414027427
+              ]
+            ],
+            "reverseB": [
+              [
+                7.095342377603417,
+                2.5143925859725726,
+                -1.9771468731363169
+              ],
+              [
+                6.819927584370975,
+                2.2888142317968905,
+                -2.15952312651411
+              ]
+            ],
+            "returnedA": [
+              [
+                4.095342377603417,
+                2.377146873136317,
+                -2.505607414027427
+              ],
+              [
+                3.8199275843709746,
+                2.55952312651411,
+                -2.731185768203109
+              ]
+            ],
+            "residual": 4.440892098500626e-16
+          }
+        },
+        "tangent": {
+          "forward": {
+            "result": "tangent",
+            "t": null,
+            "margin": null
+          },
+          "reverse": {
+            "result": "tangent",
+            "t": null,
+            "margin": null
+          },
+          "segment": {
+            "A": [
+              [
+                3.435490095915353,
+                2.156654569078949,
+                -2.232883908985178
+              ],
+              [
+                3.7255705876219323,
+                2.329810363937985,
+                -2.447057621279672
+              ]
+            ],
+            "reverseB": [
+              [
+                6.725570587621933,
+                2.5729423787203274,
+                -1.9298103639379849
+              ],
+              [
+                6.435490095915354,
+                2.7871160910148216,
+                -1.756654569078949
+              ]
+            ],
+            "returnedA": [
+              [
+                3.7255705876219327,
+                2.329810363937985,
+                -2.447057621279672
+              ],
+              [
+                3.4354900959153536,
+                2.156654569078949,
+                -2.232883908985178
+              ]
+            ],
+            "residual": 4.440892098500626e-16
+          }
+        },
+        "short": {
+          "forward": {
+            "result": "refused",
+            "t": 2.0,
+            "margin": 0.5,
+            "point": [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ]
+          },
+          "reverse": {
+            "result": "refused",
+            "t": -1.0,
+            "margin": 0.5,
+            "point": [
+              3.5805303417686427,
+              2.243232466508467,
+              -2.339970765132425
+            ]
+          },
+          "segment": {
+            "A": [
+              [
+                3.4428229451524213,
+                2.3344205931973634,
+                -2.452759942220266
+              ],
+              [
+                3.511676643460532,
+                2.288826529852915,
+                -2.396365353676346
+              ]
+            ],
+            "reverseB": [
+              [
+                6.511676643460532,
+                2.6236346463236537,
+                -1.8888265298529152
+              ],
+              [
+                6.442822945152422,
+                2.5672400577797334,
+                -1.9344205931973635
+              ]
+            ],
+            "returnedA": [
+              [
+                3.5116766434605324,
+                2.288826529852915,
+                -2.396365353676346
+              ],
+              [
+                3.4428229451524217,
+                2.3344205931973634,
+                -2.452759942220266
+              ]
+            ],
+            "residual": 4.440892098500626e-16
+          }
+        },
+        "degenerate": {
+          "forward": {
+            "result": "degenerate",
+            "t": null,
+            "margin": null
+          },
+          "reverse": {
+            "result": "degenerate",
+            "t": null,
+            "margin": null
+          },
+          "segment": {
+            "A": [
+              [
+                3.4428229451524213,
+                2.3344205931973634,
+                -2.452759942220266
+              ],
+              [
+                3.718237738384864,
+                2.1520443398195703,
+                -2.227181588044584
+              ]
+            ],
+            "reverseB": [
+              [
+                6.718237738384865,
+                2.7928184119554156,
+                -1.7520443398195704
+              ],
+              [
+                6.442822945152422,
+                2.5672400577797334,
+                -1.9344205931973635
+              ]
+            ],
+            "returnedA": [
+              [
+                3.7182377383848646,
+                2.1520443398195703,
+                -2.227181588044584
+              ],
+              [
+                3.4428229451524217,
+                2.3344205931973634,
+                -2.452759942220266
+              ]
+            ],
+            "residual": 4.440892098500626e-16
+          }
+        }
+      },
+      "sameOriginRotatedRim": [
+        [
+          3.9431309564018666,
+          2.070856933253962,
+          -2.9220424701678387
+        ],
+        [
+          3.9431309564018666,
+          2.848497486910561,
+          -2.293333340833248
+        ],
+        [
+          3.217929727135419,
+          2.4156079997629716,
+          -1.7578990600970115
+        ],
+        [
+          3.217929727135419,
+          1.637967446106373,
+          -2.3866081894316022
+        ]
+      ],
+      "orderedCornerDisplacement": 1.0000000000000007
+    },
+    "actualGripRegistration": null
+  },
+  "barMeasure": {
+    "path": "90f15b0724258ca03f2231043f08275a04d83d91832a56e51ebc0689f863cb8b",
+    "term": null,
+    "lock": "from",
+    "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+    "direction": [
+      1,
+      0,
+      0
+    ],
+    "frame": "FurnishingSurface.geometry/1 · seam",
+    "station": 0,
+    "grip": [
+      3,
+      1.0999999999999999,
+      -1
+    ],
+    "held": [
+      3,
+      2.4,
+      -3
+    ],
+    "measure": {
+      "available": 0.13896390092121758,
+      "chord": 1.6860901518009055,
+      "developed": 1.825054052722123,
+      "eligible": false,
+      "entered": 0,
+      "inverse_entered": 0,
+      "ratio": 1
+    },
+    "road": null,
+    "preceding": 0
+  },
+  "threeHoldSources": [
+    {
+      "held": "Center Bar",
+      "independent": [
+        "XT",
+        "YT"
+      ],
+      "physical_lock": null,
+      "restored": {
+        "Center Bar": 0,
+        "XT": 0,
+        "YT": 0
+      },
+      "states": [
+        {
+          "Center Bar": 0,
+          "XT": -1,
+          "YT": -1
+        },
+        {
+          "Center Bar": 0,
+          "XT": -1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": -1,
+          "YT": 1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": -1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": 1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 1,
+          "YT": -1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": 1,
+          "YT": 1
+        }
+      ]
+    },
+    {
+      "held": "XT",
+      "independent": [
+        "Center Bar",
+        "YT"
+      ],
+      "physical_lock": null,
+      "restored": {
+        "Center Bar": 0,
+        "XT": 0,
+        "YT": 0
+      },
+      "states": [
+        {
+          "Center Bar": -1,
+          "XT": 0,
+          "YT": -1
+        },
+        {
+          "Center Bar": -1,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": -1,
+          "XT": 0,
+          "YT": 1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": -1
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": 1
+        },
+        {
+          "Center Bar": 1,
+          "XT": 0,
+          "YT": -1
+        },
+        {
+          "Center Bar": 1,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": 1,
+          "XT": 0,
+          "YT": 1
+        }
+      ]
+    },
+    {
+      "held": "YT",
+      "independent": [
+        "Center Bar",
+        "XT"
+      ],
+      "physical_lock": null,
+      "restored": {
+        "Center Bar": 0,
+        "XT": 0,
+        "YT": 0
+      },
+      "states": [
+        {
+          "Center Bar": -1,
+          "XT": -1,
+          "YT": 0
+        },
+        {
+          "Center Bar": -1,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": -1,
+          "XT": 1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": -1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": 0,
+          "XT": 1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 1,
+          "XT": -1,
+          "YT": 0
+        },
+        {
+          "Center Bar": 1,
+          "XT": 0,
+          "YT": 0
+        },
+        {
+          "Center Bar": 1,
+          "XT": 1,
+          "YT": 0
+        }
+      ]
+    }
+  ],
+  "cloth": {
+    "A": [
+      [
+        2.100837320517178,
+        1.275,
+        -0.9268529383309536
+      ],
+      [
+        2.7087455991641503,
+        1.275,
+        -1.6698519455661418
+      ],
+      [
+        2.7087455991641503,
+        1.4949999999999997,
+        -1.6698519455661418
+      ],
+      [
+        2.100837320517178,
+        1.4949999999999997,
+        -0.9268529383309536
+      ]
+    ],
+    "B": [
+      [
+        5.1008373205171775,
+        4.093147061669046,
+        -0.8749999999999999
+      ],
+      [
+        5.70874559916415,
+        3.3501480544338578,
+        -0.8749999999999999
+      ],
+      [
+        5.70874559916415,
+        3.3501480544338578,
+        -1.0949999999999998
+      ],
+      [
+        5.1008373205171775,
+        4.093147061669046,
+        -1.0949999999999998
+      ]
+    ],
+    "inverse_A": [
+      [
+        2.1008373205171775,
+        1.4949999999999997,
+        -0.9268529383309536
+      ],
+      [
+        2.70874559916415,
+        1.4949999999999997,
+        -1.6698519455661418
+      ],
+      [
+        2.70874559916415,
+        1.275,
+        -1.6698519455661418
+      ],
+      [
+        2.1008373205171775,
+        1.275,
+        -0.9268529383309536
+      ]
+    ]
+  },
+  "J06": {
+    "prepared_angle": 45,
+    "reference_angle": 35.264389682754654,
+    "signed_delta": -9.73561031724535,
+    "return_delta": 9.73561031724535,
+    "detached_Cloth": {
+      "lower held": {
+        "hinge": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ],
+          "B_return": [
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "source": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "trial": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.0268316831237674,
+              -3.527202435319668
+            ],
+            [
+              2.52,
+              2.0268316831237674,
+              -3.527202435319668
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.4927975646803318,
+              -1.6268316831237675
+            ],
+            [
+              5.52,
+              1.4927975646803318,
+              -1.6268316831237675
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.4927975646803318,
+              -1.6268316831237675
+            ],
+            [
+              6.48,
+              1.4927975646803318,
+              -1.6268316831237675
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "inverse": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "max_displacement": 0.03733710521106679
+      },
+      "upper held": {
+        "hinge": {
+          "A": [
+            [
+              2.52,
+              2.03,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ]
+        },
+        "source": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "trial": {
+          "A": [
+            [
+              2.52,
+              1.8131683168762325,
+              -3.4527975646803326
+            ],
+            [
+              3.48,
+              1.8131683168762325,
+              -3.4527975646803326
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.567202435319667,
+              -1.4131683168762326
+            ],
+            [
+              6.48,
+              1.567202435319667,
+              -1.4131683168762326
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.567202435319667,
+              -1.4131683168762326
+            ],
+            [
+              5.52,
+              1.567202435319667,
+              -1.4131683168762326
+            ]
+          ]
+        },
+        "inverse": {
+          "A": [
+            [
+              2.52,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              1.81,
+              -3.49
+            ],
+            [
+              3.48,
+              2.03,
+              -3.49
+            ],
+            [
+              2.52,
+              2.03,
+              -3.49
+            ]
+          ],
+          "B": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ]
+          ],
+          "B_return": [
+            [
+              5.52,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.63
+            ],
+            [
+              6.48,
+              1.5299999999999994,
+              -1.4100000000000001
+            ],
+            [
+              5.52,
+              1.5299999999999994,
+              -1.4100000000000001
+            ]
+          ]
+        },
+        "max_displacement": 0.03733710521106679
+      }
+    },
+    "B_prepared_face": {
+      "A": [
+        [
+          5.560557190000001,
+          0.603911795,
+          1.679123229
+        ],
+        [
+          8.093508351,
+          0.603911795,
+          -1.4167059679999996
+        ],
+        [
+          5.436165442,
+          2.656088205,
+          -3.5908956209999996
+        ],
+        [
+          2.9032142810000003,
+          2.656088205,
+          -0.495066424
+        ]
+      ],
+      "B": [
+        [
+          8.56055719,
+          6.699123229,
+          -0.203911795
+        ],
+        [
+          11.093508351,
+          3.603294032,
+          -0.203911795
+        ],
+        [
+          8.436165442,
+          1.429104379,
+          -2.256088205
+        ],
+        [
+          5.903214281,
+          4.524933576,
+          -2.256088205
+        ]
+      ],
+      "B_return": [
+        [
+          5.903214281,
+          4.524933576,
+          -2.256088205
+        ],
+        [
+          8.436165442,
+          1.429104379,
+          -2.256088205
+        ],
+        [
+          11.093508351,
+          3.603294032,
+          -0.203911795
+        ],
+        [
+          8.56055719,
+          6.699123229,
+          -0.203911795
+        ]
+      ]
+    },
+    "B_nearest_UV": [
+      0.956708058,
+      0.256356229
+    ],
+    "B_nearest_rounded_comparison": [
+      10.302625568938026,
+      3.179951429464532,
+      -0.730000000710358
+    ],
+    "B_prepared_depth": 1.9460505128322954,
+    "normalized_t": -0.006743685895963081,
+    "reverse_t": 1.006743685895963,
+    "perpendicular_miss": 0.017423593367457583,
+    "shortfall_depth": 0.05394948716770464,
+    "actual_B_collar_pivot": null,
+    "actual_same_phase_receiver": null
+  },
+  "registry": {
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "center": [
+      15,
+      3,
+      0
+    ],
+    "normalized_center": 0.5,
+    "placeholders": [
+      {
+        "letter": "I11",
+        "office": "HEAD UP",
+        "proposed_eye": "I26"
+      },
+      {
+        "letter": "I16",
+        "office": "TAIL UP FOR DOWN",
+        "proposed_eye": "I27"
+      }
+    ],
+    "authored_adjacency": [
+      "Trailing 26",
+      "Leading 27"
+    ],
+    "civic_comparison": {
+      "source": "InscriptionResolution.curved_cage/1 · independent civic I11 and I16",
+      "separation": 1.09446445864214,
+      "toes": [
+        {
+          "address": 0.4,
+          "letter": 11,
+          "point": [
+            1.1,
+            0.02430759518046717,
+            1.8778370842670886
+          ],
+          "axes": [
+            [
+              0,
+              0.18438021954266287,
+              0.9828549916653012
+            ],
+            [
+              0,
+              0.9828549916653013,
+              -0.1843802195426629
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "toe": "leading",
+          "offset_to_u13": [
+            13.9,
+            2.975692404819533,
+            -1.8778370842670886
+          ]
+        },
+        {
+          "address": 0.44,
+          "letter": 11,
+          "point": [
+            1.1,
+            0.09649180674254652,
+            2.14723222932107
+          ],
+          "axes": [
+            [
+              0,
+              0.33174954175335264,
+              0.943367500789825
+            ],
+            [
+              0,
+              0.943367500789825,
+              -0.3317495417533527
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "toe": "trailing",
+          "offset_to_u13": [
+            13.9,
+            2.9035081932574536,
+            -2.14723222932107
+          ]
+        },
+        {
+          "address": 0.6,
+          "letter": 16,
+          "point": [
+            1.1,
+            0.7999999999999998,
+            2.985640646055102
+          ],
+          "axes": [
+            [
+              0,
+              0.8714279253502614,
+              0.49052356815930803
+            ],
+            [
+              0,
+              0.49052356815930803,
+              -0.8714279253502611
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "toe": "leading",
+          "offset_to_u13": [
+            13.9,
+            2.2,
+            -2.985640646055102
+          ]
+        },
+        {
+          "address": 0.64,
+          "letter": 16,
+          "point": [
+            1.1,
+            1.0527677706789298,
+            3.1035081932574538
+          ],
+          "axes": [
+            [
+              0,
+              0.9359059267573223,
+              0.35225004792124237
+            ],
+            [
+              0,
+              0.3522500479212424,
+              -0.9359059267573224
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "toe": "trailing",
+          "offset_to_u13": [
+            13.9,
+            1.9472322293210702,
+            -3.1035081932574538
+          ]
+        }
+      ],
+      "interior_displacement": [
+        0,
+        0.7035081932574533,
+        0.838408416734032
+      ]
+    },
+    "mounted_stitch": null,
+    "outgoing_boundary": 0.52
+  },
+  "materialLedger": [
+    {
+      "relation": "preceding filed source",
+      "currentFixture": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "mounted": false
+    },
+    {
+      "relation": "retained preceding loop through invariant Stitch",
+      "currentFixture": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "stitch": 0.5,
+      "materialSection": null
+    },
+    {
+      "relation": "succeeding appointment through Cloth receiver",
+      "currentFixture": {
+        "file": null,
+        "term": null,
+        "turn": 0,
+        "acquired": null
+      },
+      "electedTail": null,
+      "successorReceipt": null,
+      "mounted": false
+    }
+  ],
+  "phase": {
+    "carried": 0,
+    "filed": 0.2,
+    "filed_turn": 3,
+    "prepared": 0.2,
+    "prepared_turn": 2
+  },
+  "fourToes": {
+    "I11 leading": [
+      1.1,
+      0.02430759518046717,
+      1.8778370842670886
+    ],
+    "I11 trailing": [
+      1.1,
+      0.09649180674254652,
+      2.14723222932107
+    ],
+    "I16 leading": [
+      1.1,
+      0.7999999999999998,
+      2.985640646055102
+    ],
+    "I16 trailing": [
+      1.1,
+      1.0527677706789298,
+      3.1035081932574538
+    ]
+  },
+  "crossingCount": 6,
+  "planGroups": [
+    {
+      "XZ": [
+        3.5,
+        -1.58631960817041
+      ],
+      "addresses": [
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          114
+        ]
+      ]
+    },
+    {
+      "XZ": [
+        4.35,
+        -2.3469199744460196
+      ],
+      "addresses": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          102
+        ],
+        [
+          25,
+          6
+        ],
+        [
+          25,
+          102
+        ]
+      ]
+    }
+  ]
+}
