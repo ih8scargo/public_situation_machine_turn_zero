@@ -1591,3 +1591,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [Receiving Return](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-toe-curvature/entry.json). Independent reverse of the same Letter, two Toe addresses, signed curvature, seated projection and COB Return.
 
 - [Independent Engineering Return](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.md#independent-engineering-return) · [Signed inverse](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.json) · [Seated comparison](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.html) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-toe-curvature/return.json). Four specimen pairs reversed. Separate COB Return, finite Harbor miss and conditioned Eye inversion checked. All retained 17/31 ordinary addresses verified.
+
+## Bill Green XXVI · CR-166 Two Toe Stitchings and COB Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr166-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr166-receiving/entry.json). Two Toe Stitchings, same-source curvature and COB Return ALONGSIDE WITH received.
