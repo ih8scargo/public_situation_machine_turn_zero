@@ -833,3 +833,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-165 · EARLINE FROM HERE, Head A · [FOUR points and YELLOW Receiving Return](earline-head-cr165-receiving.md) · [Independent Engineering Return](earline-head-cr165.md) · [Signed evidence and reconciled YELLOW](earline-head-cr165.json) · entering 484ae686 and integrated checkpoint e5da2749 independently replayed.
 
 - Continuing CR-165 · EARLINE FROM HERE, FROM HERE, Tail B · [Airiness Gauge and NINTH Perch Receiving Return](earline-tail-cr165-airiness/receiving.md) · B first FROM DOWN UNDER, same material, separate 17.
+
+- Continuing CR-165 · EARLINE FROM HERE, FROM HERE, Tail B · [Airiness Gauge and NINTH Perch Engineering Return](earline-tail-cr165-airiness/README.md) · [Signed A04, both authorizations and connected replay](earline-tail-cr165-airiness/evidence.json) · exact e0205e0e and 5b6f563b, B first in both owner-local lanes, retained phase text still YELLOW on that checkpoint.
