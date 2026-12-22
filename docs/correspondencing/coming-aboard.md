@@ -1,6 +1,8 @@
 # Medium Correspondencing Mobs — compact Coming-Aboard
 
-**December 22 · XXXVI · [Medium MOBS Standing-Down · Human RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca71bf3ab481d7b0cd904224730d4f562ae9eebf/docs/correspondencing/medium-mobs-standing-down-cr173-human-resounding-2026-12-22.md)** · CR-173 / CR-168 Round ONE. Four receipts observed for RE-STANDING, Tail B receipt to recheck in #37. All holds continue. Outgoing custody ends after verified handoff and both pointers. Human appointment only. Incoming verify own Receiving Return before substantive labor.
+**December 22 · XXXVI · [Medium Correspondencing Mobs · Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/578de30f989a0eb56bdf086c95248f62dd7d92f8/docs/correspondencing/receiving-2026-12-22-medium-mobs-xxxvi-cr173-human-resounding.md)** · CR-173 / CR-168 Round ONE. All FIVE Human RE-SOUNDING receipts verified, including EARLINE Tail B in #37 (7970020798). Completion unverified. AT REST YELLOW. All holds continue.
+
+**December 22 · XXXVI · [Medium MOBS Standing-Down · Human RE-SOUNDING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca71bf3ab481d7b0cd904224730d4f562ae9eebf/docs/correspondencing/medium-mobs-standing-down-cr173-human-resounding-2026-12-22.md)** · CR-173 / CR-168 Round ONE. At exit four receipts were observed. Tail B subsequently confirmed above. All holds continue. Outgoing custody ends after verified handoff and both pointers. Human appointment only. Incoming verify own Receiving Return before substantive labor.
 
 ## ZEROETH — Standing Human correction · Copyable PRINT · December 22, 2026
 
