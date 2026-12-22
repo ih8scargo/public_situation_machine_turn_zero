@@ -22,7 +22,7 @@ def squares():
     pair = D["pairedSquares"]
     def plot(p):
         x,y,z = p
-        return 161+29*(x-6)+12*(y-2.02), 322-14*(y-2.02)+27*(z-.4)
+        return 161+29*(x-6)+12*(y-2.02), 346-14*(y-2.02)+27*(z-.4)
     ground = D["B"]["ground"]
     for row,color,fill in zip(pair,[BLUE,GOLD],["#d9e9df","#f4eee0"]):
         s.path([plot(p) for p in row["cornersB"]],color,2,fill,True)
@@ -31,8 +31,8 @@ def squares():
     s.dot(plot(ground),INK,5)
     px,py=plot(ground)
     s.text(px+10,py+18,"Groundward",13,MUTED,600)
-    s.text(240,149,"HERE candidate",14,BLUE,700)
-    s.text(240,171,"THERE candidate",14,GOLD,700)
+    s.text(240,390,"HERE candidate",14,BLUE,700)
+    s.text(240,411,"THERE candidate",14,GOLD,700)
     s.text(34,443,"Dashed · reliable native HERE datum",13,MUTED)
     s.lines(20,496,["Historical ordered pair: 4 × 4 each.",
                     "Centers B: (7.5, 2.93, −2.7)",
@@ -55,7 +55,7 @@ def bellows():
         s.rect(x,y,172,190,"#f0f3eb",GRID,5)
         s.text(x+12,y+24,f'{row["angle"]}°  {"HIT" if row["hit"] else "MISS"}',17,color,700)
         ray=row["windowCutB"]
-        p=projection((0,2),ray,(x+68,y+75),245)
+        p=projection((0,2),ray,(x+68,y+61),245)
         s.path([p(c) for c in row["windowB"]],color,1.7,"#e1ebe4",True)
         s.dot(p(ray),color,4)
         s.text(x+12,y+137,"Section t / 1−t",13,MUTED,620)
@@ -76,7 +76,7 @@ def bellows():
 def table():
     s=Sheet("F/G · TAIL B","ONE Table · FOUR Gauge","B section · reversible prepared comparison",917)
     first,raised,returned=D["table"]["native"]
-    p=projection((0,2),first["pivotB"],(213,244),64)
+    p=projection((0,2),first["pivotB"],(213,238),60)
     s.rect(20,117,350,256,"#f0f3eb",GRID,5)
     s.text(32,143,"+X right · +Z down",13,MUTED,620)
     s.path([p(point) for point in raised["rimB"]],BLUE,2.2,"#d7ebe1",True)

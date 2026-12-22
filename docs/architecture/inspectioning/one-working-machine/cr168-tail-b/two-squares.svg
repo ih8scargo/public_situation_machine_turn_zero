@@ -7,15 +7,15 @@
 <text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Two Squared Regardings</text>
 <text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">B first · paired Landinging source and HERE</text>
 <rect x="20" y="117" width="350" height="350" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
-<path d="M 157.420 279.560 L 273.420 279.560 L 273.420 171.560 L 157.420 171.560 Z" stroke="#146763" stroke-width="2" fill="#d9e9df" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
-<circle cx="215.420" cy="225.560" r="5" fill="#146763" stroke="#146763"/>
-<path d="M 203.420 266.560 L 251.420 210.560 L 251.420 102.560 L 203.420 158.560 Z" stroke="#79530d" stroke-width="2" fill="#f4eee0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
-<circle cx="227.420" cy="184.560" r="5" fill="#79530d" stroke="#79530d"/>
-<path d="M 127.000 229.200 L 243.000 229.200 L 195.000 285.200 L 79.000 285.200 Z" stroke="#146763" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
-<circle cx="161.000" cy="322.000" r="5" fill="#182e30" stroke="#182e30"/>
-<text x="171.000" y="340.000" font-size="13" font-weight="600" text-anchor="start" fill="#415b5c">Groundward</text>
-<text x="240.000" y="149.000" font-size="14" font-weight="700" text-anchor="start" fill="#146763">HERE candidate</text>
-<text x="240.000" y="171.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">THERE candidate</text>
+<path d="M 157.420 303.560 L 273.420 303.560 L 273.420 195.560 L 157.420 195.560 Z" stroke="#146763" stroke-width="2" fill="#d9e9df" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="215.420" cy="249.560" r="5" fill="#146763" stroke="#146763"/>
+<path d="M 203.420 290.560 L 251.420 234.560 L 251.420 126.560 L 203.420 182.560 Z" stroke="#79530d" stroke-width="2" fill="#f4eee0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="227.420" cy="208.560" r="5" fill="#79530d" stroke="#79530d"/>
+<path d="M 127.000 253.200 L 243.000 253.200 L 195.000 309.200 L 79.000 309.200 Z" stroke="#146763" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="161.000" cy="346.000" r="5" fill="#182e30" stroke="#182e30"/>
+<text x="171.000" y="364.000" font-size="13" font-weight="600" text-anchor="start" fill="#415b5c">Groundward</text>
+<text x="240.000" y="390.000" font-size="14" font-weight="700" text-anchor="start" fill="#146763">HERE candidate</text>
+<text x="240.000" y="411.000" font-size="14" font-weight="700" text-anchor="start" fill="#79530d">THERE candidate</text>
 <text x="34.000" y="443.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Dashed · reliable native HERE datum</text>
 <text x="20.000" y="496.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Historical ordered pair: 4 × 4 each.</text>
 <text x="20.000" y="516.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">Centers B: (7.5, 2.93, −2.7)</text>
