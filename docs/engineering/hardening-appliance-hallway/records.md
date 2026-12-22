@@ -1595,3 +1595,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · CR-166 Two Toe Stitchings and COB Return
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr166-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr166-receiving/entry.json). Two Toe Stitchings, same-source curvature and COB Return ALONGSIDE WITH received.
+
+## Bill Green XXV · Continuing CR-166 Hailing Marble TOWARD HERE
+
+- [Receiving Return](bill-xxii-janusite-atlas/hailing-marble-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-hailing-marble/entry.json). Reverse the Hailing Marble approach, its owner-local registration and the distinct phases at the Encounteringmenting Wharf.
