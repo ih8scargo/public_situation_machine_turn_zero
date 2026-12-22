@@ -58,3 +58,16 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | **J168-31 · Carried Table and Bar support** · [H02](H02-conjoint-bearing.svg) | The signed two-turn comparator returns and wrong order disagrees. The native Table and Bar stand on separate axes. | File the common supported first axis and carried second axis, finite rim/bore and stock clearance through the appointed order. |
 
 [View B signed Return](view-b.md) · [XXV reciprocal closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73d32204b75931e791d523e8f0148a649cdcf342/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/view-b/README.md)
+
+## HEAD and TAIL · Crossing · UP BY ONE
+
+| Joint and plate | Filed disposition | Smallest next operand |
+| --- | --- | --- |
+| **J168-32 · Two Centers, finite common Crossing** · [A12](A12-two-circle-centers.svg) | Across ends and down begins at W. The FOUR cuts K along 3.039737 and remains .723912 above Ground. The separate plane-line K chord is .50 beyond G’s rim. | Recover the actual designated HEAD and TAIL supports and finite shared receiver through their two ordered frames. |
+| **J168-33 · Two TupleShip apertures** · [A13](A13-monitor-near-owners.svg) | W and C retain separate positions. /02 retains its common finite patch, with both owner-glass misses. | Exact owner-local signed mounting transform and inverse on each independently authorized Holding and source revision. |
+| **J168-34 · Carried WORLD ZERO and acquired ONE** · [B05](B05-groundward-one.svg) | −90° about +X through G maps the comparison to Seat ONE. Positive sign drops below Ground. First XT physical fold is empty. | Survey the actual supported axis, carried body frame and matching same-source Seat/Pocketing and surface-opening receipts. |
+| **J168-35 · HEAD Holding and TAIL advance** · [G05](G05-head-tail-election.svg) | Native ON-ON and Cross LOCK have their own signed guards. Historical 180° Detent has a separate local release. | A source-addressed coupled support and a single actual elected movement with a rejected competing election, no duplicate CLICK, and qualified same-Pocketing confirmation and return. |
+| **J168-36 · Two contacts through phase** · [G06](G06-sections-in-phase.svg) | Three carried trials preserve the 1.30 Bar gap and exact inverse. Actual `bound_intervals` stay empty. | Identify the same Ribbon mark, authorized receiver and directed finite passages across the two linked phases, with disjoint longitudinal intervals and reciprocal readback. |
+| **J168-37 · Ground/Ceiling and later Landinging** · [F08](F08-ground-ceiling-one.svg) | The two prepared Footings collide at their common entry. The mathematical limit has no acquired Floor or Ceiling receipt. | Record supported contact on the authored material, actual Ceiling arrival, qualified securing, completion and admitted subsequent Ground. |
+
+[HEAD/TAIL signed Return](head-tail.md) · [XXV reciprocal companion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e88e3d4e095d203f72b4eec68c48dbb416a705d9/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/head-tail/README.md)

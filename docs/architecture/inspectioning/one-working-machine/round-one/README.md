@@ -109,6 +109,28 @@ The continuing PRINT appoints YT TOWARD XT for the mounted CENTER inquiry. The d
 [view-b-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73d32204b75931e791d523e8f0148a649cdcf342/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/view-b/README.md
 [view-b-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/675835ba312e69b086ac7be94e08c551f9d9ee0f/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table.md
 
+## HEAD and TAIL, TWO CENTERs and UP BY ONE
+
+The continuing PRINT appoints HEAD Holding UP OVER and TAIL advancing DOWN UNDER with one elected movement at a time. The native courses share W. The two filed circular disks retain separate finite sections. [Human PRINT][head-tail-print]
+
+| Plate | Regard |
+| --- | --- |
+| [A12 · TWO Circle CENTERs](A12-two-circle-centers.svg) | Original rims, A/B course incidences, positive FOUR→K chord and Ground exclusion. |
+| [A13 · Monitor, Near and TupleShips](A13-monitor-near-owners.svg) | W and C, exact Glass depth, separate owner-local faces and original misses. |
+| [B05 · Groundward ONE and seam hinge](B05-groundward-one.svg) | Native ZERO, fixed Axle, Seat ONE, separate quarter-turns and their inverses. |
+| [G05 · One elected movement](G05-head-tail-election.svg) | HEAD, TAIL, historical Detent and distinct native guards, release and Return. |
+| [G06 · C1 and C2 through phase](G06-sections-in-phase.svg) | Straight Ribbon, both carried orientations, finite Bar refusal and unbound intervals. |
+| [F08 · Ground, Ceiling and UP BY ONE](F08-ground-ceiling-one.svg) | Native Footing comparison, finite refusal and lawful acquired succession. |
+| [H03 · Conjoint signed Crossing](H03-conjoint-crossing.svg) | TWO Circles, TWO Squares, Axle, Seat, common point W and missing receiving section. |
+
+[Signed Return and source ledger](head-tail.md) · [Exact operands](head-tail-evidence.json) · [Joint register](joints.md#head-and-tail--crossing--up-by-one) · [XXV-15–21 reciprocal Platings][head-tail-xxv] · [Tail B’s four reciprocal sheets][head-tail-tail]
+
+[head-tail-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/efc0c6efc6356fe022c51a1d57a4e7d1711030b6/docs/correspondencing/conjoint-cr168-round-one-head-tail-two-centers-common-crossing-upstanding-one-2026-12-22.md
+
+[head-tail-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e88e3d4e095d203f72b4eec68c48dbb416a705d9/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/head-tail/README.md
+
+[head-tail-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/07c3806c0b32517e0477b751164719afbfbca853/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/two-centers-supplement.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)

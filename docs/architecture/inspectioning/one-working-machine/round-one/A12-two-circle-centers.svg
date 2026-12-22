@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1586" width="500" role="img" aria-labelledby="title">
+<title id="title">A12-two-circle-centers TWO Circle CENTERs</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">A12-two-circle-centers   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">TWO Circle CENTERs</text>
+<text class="status" x="24.00" y="122.00">ONE common endpoint · fitted Crossing</text>
+<text class="status" x="24.00" y="143.00">open</text>
+<text class="label" x="24.00" y="178.00">A  /  plan and directed courses</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="274.00"/>
+<polyline points="331.81,317.08 330.24,301.12 325.58,285.77 318.02,271.63 307.85,259.23 307.85,259.23 295.45,249.06 281.31,241.50 265.96,236.84 250.00,235.27 250.00,235.27 234.04,236.84 218.69,241.50 204.55,249.06 192.15,259.23 192.15,259.23 181.98,271.63 174.42,285.77 169.76,301.12 168.19,317.08 168.19,317.08 169.76,333.04 174.42,348.39 181.98,362.53 192.15,374.93 192.15,374.93 204.55,385.10 218.69,392.66 234.04,397.32 250.00,398.89 250.00,398.89 265.96,397.32 281.31,392.66 295.45,385.10 307.85,374.93 307.85,374.93 318.02,362.53 325.58,348.39 330.24,333.04 331.81,317.08" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="359.08,208.00 358.56,208.00 356.98,208.00 354.38,208.00 350.78,208.00 346.20,208.00 340.70,208.00 334.32,208.00 327.13,208.00 319.20,208.00 310.60,208.00 301.42,208.00 291.74,208.00 281.66,208.00 271.28,208.00 260.69,208.00 250.00,208.00 239.31,208.00 228.72,208.00 218.34,208.00 208.26,208.00 198.58,208.00 189.40,208.00 180.80,208.00 172.87,208.00 165.68,208.00 159.30,208.00 153.80,208.00 149.22,208.00 145.62,208.00 143.02,208.00 141.44,208.00 140.92,208.00 141.44,208.00 143.02,208.00 145.62,208.00 149.22,208.00 153.80,208.00 159.30,208.00 165.68,208.00 172.87,208.00 180.80,208.00 189.40,208.00 198.58,208.00 208.26,208.00 218.34,208.00 228.72,208.00 239.31,208.00 250.00,208.00 260.69,208.00 271.28,208.00 281.66,208.00 291.74,208.00 301.42,208.00 310.60,208.00 319.20,208.00 327.13,208.00 334.32,208.00 340.70,208.00 346.20,208.00 350.78,208.00 354.38,208.00 356.98,208.00 358.56,208.00 359.08,208.00 359.08,208.00" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="250.00,317.08 250.00,208.00" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="250.00,208.00 250.00,326.62" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="250.00,326.62 250.00,427.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="158.90,208.00 341.10,208.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,447.00 97.54,447.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="109.54" y="452.00">1 EX-TENT</text>
+<polyline points="24.00,488.00 40.00,488.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="493.00">Groundward radius 1.50</text>
+<polyline points="252.00,488.00 268.00,488.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="493.00">Bar Circle radius TWO</text>
+<polyline points="24.00,511.00 40.00,511.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="516.00">ACROSS  Eye→W</text>
+<polyline points="252.00,511.00 268.00,511.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="516.00">DOWN  W→sacral</text>
+<polyline points="24.00,534.00 40.00,534.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="539.00">Ground extension MISS</text>
+<polyline points="252.00,534.00 268.00,534.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="539.00">Plane-intersection line</text>
+<text class="label" x="24.00" y="582.00">B  /  reciprocal signed section</text>
+<rect class="frame" x="24.00" y="595.00" width="452.00" height="274.00"/>
+<polyline points="236.31,781.73 252.33,781.73 267.74,781.73 281.94,781.73 294.38,781.73 294.38,781.73 304.60,781.73 312.19,781.73 316.86,781.73 318.44,781.73 318.44,781.73 316.86,781.73 312.19,781.73 304.60,781.73 294.38,781.73 294.38,781.73 281.94,781.73 267.74,781.73 252.33,781.73 236.31,781.73 236.31,781.73 220.29,781.73 204.88,781.73 190.69,781.73 178.24,781.73 178.24,781.73 168.03,781.73 160.44,781.73 155.77,781.73 154.19,781.73 154.19,781.73 155.77,781.73 160.44,781.73 168.03,781.73 178.24,781.73 178.24,781.73 190.69,781.73 204.88,781.73 220.29,781.73 236.31,781.73" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="345.81,721.50 345.81,710.77 345.81,700.14 345.81,689.71 345.81,679.60 345.81,669.88 345.81,660.67 345.81,652.03 345.81,644.07 345.81,636.86 345.81,630.45 345.81,624.93 345.81,620.34 345.81,616.72 345.81,614.10 345.81,612.53 345.81,612.00 345.81,612.53 345.81,614.10 345.81,616.72 345.81,620.34 345.81,624.93 345.81,630.45 345.81,636.86 345.81,644.07 345.81,652.03 345.81,660.67 345.81,669.88 345.81,679.60 345.81,689.71 345.81,700.14 345.81,710.77 345.81,721.50 345.81,732.23 345.81,742.86 345.81,753.29 345.81,763.40 345.81,773.12 345.81,782.33 345.81,790.97 345.81,798.93 345.81,806.14 345.81,812.55 345.81,818.07 345.81,822.66 345.81,826.28 345.81,828.90 345.81,830.47 345.81,831.00 345.81,830.47 345.81,828.90 345.81,826.28 345.81,822.66 345.81,818.07 345.81,812.55 345.81,806.14 345.81,798.93 345.81,790.97 345.81,782.33 345.81,773.12 345.81,763.40 345.81,753.29 345.81,742.86 345.81,732.23 345.81,721.50 345.81,721.50" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="345.81,650.33 226.73,721.50" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="236.31,692.48 345.81,650.33" fill="none" stroke="#235880" stroke-width="2.3"/>
+<circle cx="345.81" cy="650.33" r="4" fill="#67645c"/>
+<polyline points="43.00,851.00 97.75,851.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="109.75" y="856.00">1 EX-TENT</text>
+<polyline points="24.00,892.00 40.00,892.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="897.00">Ground Circle carried</text>
+<polyline points="252.00,892.00 268.00,892.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="897.00">Bar Circle carried</text>
+<polyline points="24.00,915.00 40.00,915.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="920.00">ACROSS and DOWN</text>
+<polyline points="252.00,915.00 268.00,915.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="920.00">W shared endpoint</text>
+<text class="label" x="24.00" y="963.00">A  /  the actual filed FOUR section</text>
+<rect class="frame" x="24.00" y="976.00" width="452.00" height="225.00"/>
+<polyline points="242.77,1163.00 344.85,1104.06 257.23,993.00 155.15,1051.94 242.77,1163.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="183.46,1065.22 261.03,1020.43" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="273.29,1094.98 222.25,1042.82" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="222.25,1042.82 277.75,1113.18" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,1183.00 115.18,1183.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="127.18" y="1188.00">2 EX-TENTS</text>
+<polyline points="24.00,1224.00 40.00,1224.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1229.00">Projectioning Crossing FOUR</text>
+<polyline points="252.00,1224.00 268.00,1224.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="1229.00">K chord at W</text>
+<polyline points="24.00,1247.00 40.00,1247.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="1252.00">ACROSS endpoint</text>
+<polyline points="252.00,1247.00 268.00,1247.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="1252.00">DOWN inside FOUR</text>
+<text class="label" x="24.00" y="1295.00">W and the native FOUR</text>
+<text class="copy" x="24.00" y="1321.00">ACROSS ends at W. DOWN lies inside the FOUR for</text>
+<text class="copy" x="24.00" y="1344.00">2.533895. FOUR cuts K for 3.039737 and is</text>
+<text class="copy" x="24.00" y="1367.00">.723912 above Ground.</text>
+<text class="status" x="24.00" y="1400.00">No common disk chord</text>
+<text class="copy" x="24.00" y="1426.00">The planes meet at y=0, z=−1. The Bar disk</text>
+<text class="copy" x="24.00" y="1449.00">supplies a 3.340659 chord. This line lies .50</text>
+<text class="copy" x="24.00" y="1472.00">beyond the Ground disk. The assigned HEAD/TAIL</text>
+<text class="copy" x="24.00" y="1495.00">identities still need mounting.</text>
+<path d="M24 1524.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1547.00">AtRestRecursive.circle_trials · groundward-foundations ·</text>
+<text class="small" x="24.00" y="1565.00">HeadTailRegistration</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1409" width="500" role="img" aria-labelledby="title">
+<title id="title">G06-sections-in-phase C1 and C2 in the same phase</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">G06-sections-in-phase   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">C1 and C2 in the same</text>
+<text class="h" x="24.00" y="113.00">phase</text>
+<text class="status" x="24.00" y="156.00">Straight ahead · no bound receiving</text>
+<text class="status" x="24.00" y="177.00">interval</text>
+<text class="label" x="24.00" y="212.00">A  /  carried comparison +0°</text>
+<rect class="frame" x="24.00" y="225.00" width="452.00" height="195.00"/>
+<polyline points="228.79,244.12 271.21,244.12" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="271.21,246.24 271.21,246.24 271.21,242.00 271.21,242.00 271.21,246.24" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="271.21,382.00 271.21,382.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="271.21,244.12 271.21,382.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,402.00 149.06,402.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="161.06" y="407.00">1 EX-TENT</text>
+<polyline points="24.00,443.00 40.00,443.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="448.00">Ribbon line</text>
+<polyline points="252.00,443.00 268.00,443.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="448.00">Prepared C1 section</text>
+<polyline points="24.00,466.00 40.00,466.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="471.00">Filed finite Bar</text>
+<polyline points="252.00,466.00 268.00,466.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="471.00">C2 gap remains 1.30</text>
+<text class="label" x="24.00" y="514.00">A  /  carried comparison +45°</text>
+<rect class="frame" x="24.00" y="527.00" width="452.00" height="195.00"/>
+<polyline points="269.76,544.00 302.71,576.94" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="301.06,578.59 301.06,578.59 304.35,575.29 304.35,575.29 301.06,578.59" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="195.65,684.00 195.65,684.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="302.71,576.94 195.65,684.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,704.00 159.46,704.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="171.46" y="709.00">1 EX-TENT</text>
+<polyline points="24.00,745.00 40.00,745.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="750.00">Ribbon line</text>
+<polyline points="252.00,745.00 268.00,745.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="750.00">Prepared C1 section</text>
+<polyline points="24.00,768.00 40.00,768.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="773.00">Filed finite Bar</text>
+<polyline points="252.00,768.00 268.00,768.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="773.00">C2 gap remains 1.30</text>
+<text class="label" x="24.00" y="816.00">A  /  carried comparison -45°</text>
+<rect class="frame" x="24.00" y="829.00" width="452.00" height="195.00"/>
+<polyline points="159.85,890.55 202.27,848.12" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="204.39,850.24 204.39,850.24 200.15,846.00 200.15,846.00 204.39,850.24" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="340.15,986.00 340.15,986.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="202.27,848.12 340.15,986.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,1006.00 192.99,1006.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="204.99" y="1011.00">1 EX-TENT</text>
+<polyline points="24.00,1047.00 40.00,1047.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="1052.00">Ribbon line</text>
+<polyline points="252.00,1047.00 268.00,1047.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="1052.00">Prepared C1 section</text>
+<polyline points="24.00,1070.00 40.00,1070.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="47.00" y="1075.00">Filed finite Bar</text>
+<polyline points="252.00,1070.00 268.00,1070.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="1075.00">C2 gap remains 1.30</text>
+<text class="label" x="24.00" y="1118.00">Before, carried and returned</text>
+<text class="copy" x="24.00" y="1144.00">Transporting the line and plate together keeps</text>
+<text class="copy" x="24.00" y="1167.00">C1 at t=1 and the finite Bar gap at 1.30. The</text>
+<text class="copy" x="24.00" y="1190.00">inverse restores both original ends.</text>
+<text class="status" x="24.00" y="1223.00">Actual phases await the same material</text>
+<text class="copy" x="24.00" y="1249.00">File both signed receivers and ordered bounds on</text>
+<text class="copy" x="24.00" y="1272.00">one authorized Holding with the same Line, edge,</text>
+<text class="copy" x="24.00" y="1295.00">owner, File, TERM and revision. J06 intervals</text>
+<text class="copy" x="24.00" y="1318.00">stay empty.</text>
+<path d="M24 1347.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1370.00">Corrected incoming Ribbon · preceding C1/C2 · rigid</text>
+<text class="small" x="24.00" y="1388.00">Bar-axis comparison</text>
+</svg>
