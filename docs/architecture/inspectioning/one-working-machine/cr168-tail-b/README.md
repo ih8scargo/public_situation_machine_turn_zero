@@ -15,6 +15,10 @@
 
 [Supplement and corrective readback](ribbon-supplement.md) · [THREE Bumps and Collar](three-bumps-collar.svg) · [Ribbon and two contacts](ribbon-contacts.svg). The corrected incoming course issues straight into the transverse Bar. The measured Collar lines, separate Little terminal, finite Slate MISS and two open same-occurrence contacts retain their own scope.
 
+## Continuing Round ONE · Two Squares, Bellows and Table/OAG
+
+[Supplement and signed readback](squares-supplement.md) · [Two Squared Regardings](two-squares.svg) · [Four Bellows windows](bellows-reciprocal.svg) · [ONE Table · FOUR Gauge](table-oag.svg). Both BIG/LITTLE assignments remain open. The prepared Table returns exactly while the fixed SIX and proposed OAG gestures retain separate offices.
+
 ## Noticingmentings for the common plate register
 
 - **Human, Eye and the three Computers.** The B datum retains NINTH (4.97, 4.02, −3.51), Seat (6, 2.02, −.6), Sacral (6, 1.845, −.7) and the independent Eye (6, 2.02, −1.23). The REAL REAL device holds ordinary resource custody and has a NIL World point. The historical REAL PRETEND and PRETEND PRETEND marks have different coordinates and offices. Use those three offices in the whole-Machine plate and retain the fitted support gaps. The two Folder File offices preserve antecedent authority and the prospective ROOMING selection separately. [Signed operands](witness.json)

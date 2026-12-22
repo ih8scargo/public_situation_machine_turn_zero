@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 845" width="390" height="845" role="img" aria-labelledby="title description">
+<title id="title">Four Bellows windows</title>
+<desc id="description">B · identical ray through all opening planes</desc>
+<style>svg:root{width:100%;max-width:550px;height:auto;display:block;margin:auto}text{font-family:system-ui,sans-serif}</style>
+<rect width="390" height="845" fill="#faf9f3"/>
+<text x="20.000" y="32.000" font-size="13" font-weight="700" text-anchor="start" fill="#146763">CR-168  /  ROUND ONE  /  A/E · TAIL B</text>
+<text x="20.000" y="67.000" font-size="26" font-weight="720" text-anchor="start" fill="#182e30">Four Bellows windows</text>
+<text x="20.000" y="93.000" font-size="14" font-weight="450" text-anchor="start" fill="#415b5c">B · identical ray through all opening planes</text>
+<rect x="20" y="118" width="172" height="190" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="142.000" font-size="17" font-weight="700" text-anchor="start" fill="#146763">0°  HIT</text>
+<path d="M 65.950 206.807 L 110.050 206.807 L 110.050 172.507 L 65.950 172.507 Z" stroke="#146763" stroke-width="1.7" fill="#e1ebe4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="88.000" cy="193.000" r="4" fill="#146763" stroke="#146763"/>
+<text x="32.000" y="255.000" font-size="13" font-weight="620" text-anchor="start" fill="#415b5c">Section t / 1−t</text>
+<text x="32.000" y="275.000" font-size="13" font-weight="450" text-anchor="start" fill="#182e30">0.982500 / 0.017500</text>
+<text x="32.000" y="295.000" font-size="13" font-weight="450" text-anchor="start" fill="#146763">Window margin +0.05635</text>
+<rect x="198" y="118" width="172" height="190" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="210.000" y="142.000" font-size="17" font-weight="700" text-anchor="start" fill="#146763">12°  HIT</text>
+<path d="M 248.405 223.418 L 292.505 223.418 L 292.505 189.118 L 248.405 189.118 Z" stroke="#146763" stroke-width="1.7" fill="#e1ebe4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="266.000" cy="193.000" r="4" fill="#146763" stroke="#146763"/>
+<text x="210.000" y="255.000" font-size="13" font-weight="620" text-anchor="start" fill="#415b5c">Section t / 1−t</text>
+<text x="210.000" y="275.000" font-size="13" font-weight="450" text-anchor="start" fill="#182e30">1.078150 / -0.078150</text>
+<text x="210.000" y="295.000" font-size="13" font-weight="450" text-anchor="start" fill="#146763">Window margin +0.01585</text>
+<rect x="20" y="319" width="172" height="190" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="32.000" y="343.000" font-size="17" font-weight="700" text-anchor="start" fill="#923b2d">24°  MISS</text>
+<path d="M 82.224 437.809 L 126.324 437.809 L 126.324 403.509 L 82.224 403.509 Z" stroke="#923b2d" stroke-width="1.7" fill="#e1ebe4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="88.000" cy="394.000" r="4" fill="#923b2d" stroke="#923b2d"/>
+<text x="32.000" y="456.000" font-size="13" font-weight="620" text-anchor="start" fill="#415b5c">Section t / 1−t</text>
+<text x="32.000" y="476.000" font-size="13" font-weight="450" text-anchor="start" fill="#182e30">1.182853 / -0.182853</text>
+<text x="32.000" y="496.000" font-size="13" font-weight="450" text-anchor="start" fill="#923b2d">Window margin -0.03881</text>
+<rect x="198" y="319" width="172" height="190" rx="5" fill="#f0f3eb" stroke="#b3c4bd"/>
+<text x="210.000" y="343.000" font-size="17" font-weight="700" text-anchor="start" fill="#923b2d">36°  MISS</text>
+<path d="M 277.552 448.330 L 321.652 448.330 L 321.652 414.030 L 277.552 414.030 Z" stroke="#923b2d" stroke-width="1.7" fill="#e1ebe4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<circle cx="266.000" cy="394.000" r="4" fill="#923b2d" stroke="#923b2d"/>
+<text x="210.000" y="456.000" font-size="13" font-weight="620" text-anchor="start" fill="#415b5c">Section t / 1−t</text>
+<text x="210.000" y="476.000" font-size="13" font-weight="450" text-anchor="start" fill="#182e30">1.309444 / -0.309444</text>
+<text x="210.000" y="496.000" font-size="13" font-weight="450" text-anchor="start" fill="#923b2d">Window margin -0.08176</text>
+<text x="20.000" y="545.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">B opening plane y = 4.01 EX-TENTS.</text>
+<text x="20.000" y="565.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">All .62 section faces intersect the line.</text>
+<text x="20.000" y="585.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">The window cut stays put on reversal.</text>
+<rect x="20" y="623" width="350" height="103" rx="5" fill="#edf3ed" stroke="none"/>
+<rect x="20" y="623" width="4" height="103" rx="0" fill="#923b2d" stroke="none"/>
+<text x="32.000" y="646.000" font-size="14" font-weight="700" text-anchor="start" fill="#923b2d">BIG / LITTLE · both assignments open</text>
+<text x="32.000" y="670.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">BIG 24° / LITTLE 36°</text>
+<text x="32.000" y="690.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">BIG 36° / LITTLE 24°</text>
+<text x="32.000" y="710.000" font-size="14" font-weight="450" text-anchor="start" fill="#182e30">0° and 12° keep their ROOMING inquiry.</text>
+<text x="20.000" y="756.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">Bellows fan and bodily TWO closure unmounted.</text>
+<text x="20.000" y="776.000" font-size="13" font-weight="450" text-anchor="start" fill="#415b5c">SEVENTH Passageway stands separately.</text>
+<path d="M 20.000 802.000 L 370.000 802.000" stroke="#b3c4bd" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/>
+<text x="20.000" y="819.000" font-size="12" font-weight="650" text-anchor="start" fill="#415b5c">EARLINE FROM HERE, FROM HERE</text>
+<text x="370.000" y="819.000" font-size="12" font-weight="650" text-anchor="end" fill="#415b5c">B FIRST · 277d9cba</text>
+</svg>
