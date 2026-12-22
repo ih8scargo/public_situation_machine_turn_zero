@@ -2,7 +2,11 @@
 
 **EARLINE FROM HERE, FROM HERE · B first FROM DOWN UNDER at seated NINTH.** This first batch supplies independent comparisons for the maintained Atlas register. [Machine Atlas entrance](../README.md) · [Exact Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3b1632150812b2836c1787f3c04f3233cae6fc03/docs/correspondencing/conjoint-cr168-machine-atlas-round-one-platings-2026-12-21.md) · [Receiving Return](receiving.md)
 
-## Current Re-Platings · TWO Leaves at SIX ALONG THROUGH FIVE
+## Current Re-Platings · SCOOP, Hand, Recursioning and Sail Cloth
+
+[Open Tail B's loaded-at-rest Return](../cr173-tail-b/loaded-rest/README.md) · [Seated grip and Detent](../cr173-tail-b/loaded-rest/seated.svg) · [SCOOP and Wrist](../cr173-tail-b/loaded-rest/scoop.svg) · [Character and TERM](../cr173-tail-b/loaded-rest/reservation.svg) · [Sail Cloth and U13](../cr173-tail-b/loaded-rest/cloth.svg) · [A–I Build Plan](../cr173-tail-b/loaded-rest/crosswalk.md).
+
+## Continuing Re-Platings · TWO Leaves at SIX ALONG THROUGH FIVE
 
 [Open Tail B's signed Return](../cr173-tail-b/six-through-five/README.md) · [Layering ZERO plan](../cr173-tail-b/six-through-five/plan.svg) · [Six section cuts](../cr173-tail-b/six-through-five/sections.svg) · [Independent elections](../cr173-tail-b/six-through-five/elections.svg) · [TWO ZEROES through U13](../cr173-tail-b/six-through-five/stitch.svg) · [A–I crosswalk](../cr173-tail-b/six-through-five/crosswalk.md).
 

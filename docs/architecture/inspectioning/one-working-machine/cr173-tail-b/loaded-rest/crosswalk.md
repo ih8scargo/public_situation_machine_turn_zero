@@ -1,0 +1,18 @@
+# LOADING THE MACHINE · Tail B A–I joint crosswalk
+
+The four new individual plates continue the established Round ONE entrance and existing source numbering. Each previous Tail B plate and the common joint register remains accessible through its own crosswalk. [Tail B entrance](../../cr168-tail-b/README.md) · [SIX/FIVE preceding crosswalk](../six-through-five/crosswalk.md) · [XXVI A24/B13/D09/F18/H09][forward] · [Round ONE joint register][joints]
+
+| Family | Kept source and new reciprocal read | First unregistered relation |
+| --- | --- | --- |
+| A · Common locality | A17/A21/A22/A24. [Seated grip](seated.svg) situates eight Groundward pivots, both Lily Pads and U13. Prior six depth cuts and 49 winding companions carry. | The same seated grip, supported leaf and registered finite Passageing Way through the mounted frame. |
+| B · Body and signed EYES | B01/B09/B13. [SCOOP and the Wrist](scoop.svg) retains Seat, both Hip anchors, fixed Eye and perpendicular Monitor, exact pointer offset and distinct Wrist inquiry. | Signed anatomical basis and finite reach with both EYES appointed through one occurrence. |
+| C · Aperture and SEAM | C01/C02/C09 and D07. [SCOOP and the Wrist](scoop.svg) keeps Camera, OAG finite Netting, near Eye MISS, four source windows and the Table section outside stock. | Actual Through-Purchase from Touch, later DOWN sweep and Aperture to the same mounted finite opening. |
+| D · Needle, Doll and Character | D04/D06/D07/D09. [Character and TERM](reservation.svg) keeps the native and projected forms, paired rim addresses and opposing control at a shared center. [Sail Cloth](cloth.svg) keeps the preceding Stitch and succeeding opening. | Finite same-material opening, physical Needle/Doll stand and signed Slate-to-Cup globular transition. |
+| E · COB and Doll | E01/E02/E03/E12. Preserve standing TIP, four finite misses, two Civic Ground crossings, and distinct Airplane and Landinging inquiry. | Actual supported path, local tip clearance and elected CATCH pin. |
+| F · Bar, Table and Detent | F05/F07/F15/F16/F18. [Prepared Detent](seated.svg), [finite TABLE](scoop.svg) and [Cloth receiver](cloth.svg) keep separate Bar holds, carried-axis Table, the actual bore and both Marks. | One installed grip and hinge, signed finite TABLE-to-Cage section, loaded Detent and 27 TO 24/Tone. |
+| G · Explicit RE-STEP | G01/G05. Understage actual Pause and Return, with an independently guarded movement and new TURN only after own qualification. | Supported same-occurrence action and separate material confirmation. |
+| H · Owner-local succession | H01/H03/H05/H09. [Character and TERM](reservation.svg) carries older and present B receipts, same Tail coordinates and separately changed TERMS. Own Hailing and distinct A property survive chart conversion. | Authorized offered predecessor and successor under shared physical Framing and its own elected Tail. |
+| I · Ordinary Human Furnishing | I01/I02. The [ordinary ledger](evidence.json) carries connected B portrait/landscape and A desktop, with retained square, actual Pause and exact Return. | Connected full phone SWIRL/independent Door and the proposed screen Scoop remain distinct. Earlier authored BACK ARROW remains textual. |
+
+[forward]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/088ed5ffd68dfdf939b82cb061ad76ecea2cbce8/docs/architecture/inspectioning/one-working-machine/round-one/cr173-layering-zero.md
+[joints]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/181098b4f762f32d4c17982653cae22c556311ae/docs/architecture/inspectioning/one-working-machine/round-one/joints.md
