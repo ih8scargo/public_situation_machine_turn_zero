@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 916" width="500" role="img" aria-labelledby="title">
+<title id="title">F01-motion Motor facings and return</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F01-motion   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Motor facings and return</text>
+<text class="status" x="24.00" y="122.00">TWENTY RECORDED FACES · NO MOTOR TURN</text>
+<text class="small" x="24.00" y="157.00">0    here/0  |  across/0</text>
+<text class="small" x="24.00" y="178.00">1    here/1  |  across/1</text>
+<text class="small" x="24.00" y="199.00">2    here/2  |  across/2</text>
+<text class="small" x="24.00" y="220.00">3    here/3  |  across/3</text>
+<text class="small" x="24.00" y="241.00">4    here/4  |  across/4</text>
+<text class="small" x="24.00" y="262.00">5    here/5  |  across/5</text>
+<text class="small" x="24.00" y="283.00">6    here/6  |  across/6</text>
+<text class="small" x="24.00" y="304.00">7    here/7  |  across/7</text>
+<text class="small" x="24.00" y="325.00">8    here/8  |  across/8</text>
+<text class="small" x="24.00" y="346.00">9    here/9  |  across/9</text>
+<text class="label" x="24.00" y="385.00">Prepared helix side · Z →    Y ↑</text>
+<rect class="frame" x="24.00" y="398.00" width="452.00" height="179.00"/>
+<polyline points="250.00,539.00 199.99,533.11 179.28,527.21 199.99,521.32 250.00,515.43 300.01,509.53 320.72,503.64 300.01,497.75 250.00,491.85 199.99,485.96 179.28,480.06 199.99,474.17 250.00,468.28 300.01,462.38 320.72,456.49 300.01,450.60 250.00,444.70" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="250.00,444.70 250.00,415.00" fill="none" stroke="#674480" stroke-width="2.3"/>
+<polyline points="43.00,559.00 90.15,559.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="102.15" y="564.00">1 EX-TENT</text>
+<polyline points="24.00,600.00 40.00,600.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="605.00">17 prepared stations</text>
+<polyline points="252.00,600.00 268.00,600.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="605.00">Fixed Seat / Eye</text>
+<text class="label" x="24.00" y="648.00">J168-06 · Separate native rails</text>
+<text class="copy" x="24.00" y="674.00">The Motor face, Footings, Bar/OAG and prepared</text>
+<text class="copy" x="24.00" y="697.00">helix keep separate addresses. The ordered</text>
+<text class="copy" x="24.00" y="720.00">Ladder or Rail does not license continuation.</text>
+<text class="label" x="24.00" y="753.00">Two Gauge receivers</text>
+<text class="copy" x="24.00" y="779.00">UP and DOWN keep their signed A04 addresses. The</text>
+<text class="copy" x="24.00" y="802.00">acquired Gauge-to-Road joint stays open. See</text>
+<text class="copy" x="24.00" y="825.00">J168-06.</text>
+<path d="M24 854.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="877.00">CardMotor.face/2 · degrees and placements from</text>
+<text class="small" x="24.00" y="895.00">HelicalNext.reference/0</text>
+</svg>
