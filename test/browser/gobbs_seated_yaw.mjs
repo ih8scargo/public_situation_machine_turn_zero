@@ -277,7 +277,7 @@ async function archived(profile, marks, first) {
   assert.ok(await next.isDisabled())
   await course.getByText(/First unsupported physical joint/).waitFor()
   await course.getByText(/transverse frame for this address are unregistered/).waitFor()
-  await tuple.locator('[data-tuple-action="four-points"]').press("Enter")
+  await tuple.getByRole("button", {name: "Inspect FOUR points and supporting relations"}).press("Enter")
   const four = tuple.locator("[data-tuple-four-points]")
   const fourStatus = four.locator("[data-four-status]")
   const fourReading = four.locator("[data-four-reading]")
