@@ -1609,3 +1609,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-167 Stage, Near Aperture and reciprocal Lily Pads TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/stage-lily-cr167-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr167-stage-lily/entry.json). Reverse the signed Stage, selected Pocketing, finite Near Aperture, guarded LOCK and reciprocal Lily Pad occurrence.
+
+## Bill Green XXVI · CR-167 Situationing Stage and Reciprocal Lily Pads
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr167-xxvi.md) · [Receiving Invariants](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr167-receiving/return.json). Forward signed Stage and Gallery, Near Aperture, whole Bearinging, and ordered Lily Pads received.
