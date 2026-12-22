@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="841" viewBox="0 0 390 841" role="img" aria-labelledby="title description">
+<title id="title">Fixed WEDGING and fold</title>
+<desc id="description">Three separate same-source profiles: withheld, HERE only, and restored Monitor only.</desc>
+<style>text{font-family:system-ui,sans-serif}</style>
+<rect x="0.00" y="0.00" width="390.00" height="841.00" rx="0" fill="#f3f6f7" stroke="none"/>
+<text x="22.00" y="30.00" font-size="13" fill="#075d58" font-weight="650">CR-170   /   ROUND ONE PLATINGS</text>
+<text x="22.00" y="64.00" font-size="25" fill="#162934" font-weight="700">Fixed WEDGING and fold</text>
+<text x="22.00" y="91.00" font-size="14" fill="#425869" font-weight="450">EARLINE FROM HERE · Head A · Round ONE</text>
+<rect x="18.00" y="110.00" width="354.00" height="169.00" rx="5" fill="#ffffff" stroke="#bbcbce"/>
+<text x="29.00" y="137.00" font-size="13" fill="#075d58" font-weight="650">Withheld · neither side</text>
+<rect x="159.50" y="148.50" width="7.00" height="7.00" rx="3.5" fill="#162934" stroke="none"/>
+<text x="177.00" y="155.00" font-size="11" fill="#425869" font-weight="650">W seam</text>
+<line x1="163.00" y1="152.00" x2="55.00" y2="152.00" stroke="#075d58" stroke-width="1.5"/>
+<line x1="163.00" y1="152.00" x2="163.00" y2="260.00" stroke="#8a4b00" stroke-width="1.5"/>
+<text x="177.00" y="186.00" font-size="13" fill="#162934" font-weight="650">No election</text>
+<text x="177.00" y="213.00" font-size="12" fill="#425869" font-weight="650">Both references held</text>
+<rect x="18.00" y="300.00" width="354.00" height="169.00" rx="5" fill="#ffffff" stroke="#bbcbce"/>
+<text x="29.00" y="327.00" font-size="13" fill="#075d58" font-weight="650">HERE only · first side</text>
+<rect x="159.50" y="338.50" width="7.00" height="7.00" rx="3.5" fill="#162934" stroke="none"/>
+<text x="177.00" y="345.00" font-size="11" fill="#425869" font-weight="650">W seam</text>
+<line x1="163.00" y1="342.00" x2="163.00" y2="450.00" stroke="#71858b" stroke-width="1.5"/>
+<line x1="163.00" y1="342.00" x2="55.00" y2="342.00" stroke="#075d58" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="163.00" y1="342.00" x2="58.76" y2="370.23" stroke="#a02932" stroke-width="1.5"/>
+<rect x="94.70" y="356.05" width="7.00" height="7.00" rx="3.5" fill="#a02932" stroke="none"/>
+<text x="177.00" y="374.00" font-size="13" fill="#a02932" font-weight="650">15.154° first contact</text>
+<text x="177.00" y="400.00" font-size="12" fill="#a02932" font-weight="650">Seat-back</text>
+<text x="177.00" y="426.00" font-size="12" fill="#425869" font-weight="650">Inverse restores corners</text>
+<rect x="18.00" y="490.00" width="354.00" height="169.00" rx="5" fill="#ffffff" stroke="#bbcbce"/>
+<text x="29.00" y="517.00" font-size="13" fill="#075d58" font-weight="650">Monitor only · after Return</text>
+<rect x="159.50" y="528.50" width="7.00" height="7.00" rx="3.5" fill="#162934" stroke="none"/>
+<text x="177.00" y="535.00" font-size="11" fill="#425869" font-weight="650">W seam</text>
+<line x1="163.00" y1="532.00" x2="55.00" y2="532.00" stroke="#71858b" stroke-width="1.5"/>
+<line x1="163.00" y1="532.00" x2="163.00" y2="640.00" stroke="#075d58" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="163.00" y1="532.00" x2="100.96" y2="620.40" stroke="#a02932" stroke-width="1.5"/>
+<rect x="116.30" y="590.06" width="7.00" height="7.00" rx="3.5" fill="#a02932" stroke="none"/>
+<text x="177.00" y="564.00" font-size="13" fill="#a02932" font-weight="650">35.059° first contact</text>
+<text x="177.00" y="590.00" font-size="12" fill="#a02932" font-weight="650">cabinet left bar</text>
+<text x="177.00" y="616.00" font-size="12" fill="#425869" font-weight="650">Inverse restores corners</text>
+<text x="22.00" y="705.00" font-size="13" fill="#075d58" font-weight="650">Signed geometry at W closes after 90°</text>
+<text x="22.00" y="730.00" font-size="14" fill="#162934" font-weight="450">Occupied stock interrupts both motions</text>
+<text x="22.00" y="749.00" font-size="14" fill="#162934" font-weight="450">before closure. The civic U fold axis</text>
+<text x="22.00" y="768.00" font-size="14" fill="#162934" font-weight="450">remains unbound.</text>
+<text x="22.00" y="809.00" font-size="12" fill="#075d58" font-weight="650">AT REST YELLOW · BEARINGING ARCHWAY S</text>
+</svg>
