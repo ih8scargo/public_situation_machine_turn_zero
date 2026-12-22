@@ -972,3 +972,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Independent native RE-SOUNDING successor Return](earline-head-cr173-successor/README.md) · matched baseline and successor, direct Touch and two ordinary corrections, separate portrait SWIRL adverse.
 
 - Continuing CR-173 / CR-168 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [TWO PURCHASES worked case and independent native successor replay](../../architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/README.md) · [A–I and next witness](../../architecture/inspectioning/one-working-machine/cr173-tail-b/two-purchases/crosswalk.md).
+
+- CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Standing-Down and successor handoff](earline-head-standing-down-cr173.md) · exact independent native checkpoint, current TWO PURCHASES evidence and qualified entry, inherited holds and ONE Rod last evidenced at S.
