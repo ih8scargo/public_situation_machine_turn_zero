@@ -815,3 +815,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-164 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr164-receiving.md) · exact entering 2460c05d / fc6b0668.
 
 - CR-164 · EARLINE FROM HERE, Head A · [Integrated entering and successor Sounding with two-leaf fit limits](earline-head-cr164.md) · [Signed sections, other THIRTY and ordinary retention evidence](earline-head-cr164.json) · entering 2460c05d / fc6b0668 and connected successor 43037f32.
+
+- Continuing CR-164 · EARLINE FROM HERE, Head A · [Groundward Gallery Offsetting Receiving Return](earline-head-cr164-offsetting-receiving.md) · entering checkpoint 43037f32.
