@@ -27,10 +27,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
 
     groundward = %{folder: nil, file: nil, acquired_file: nil}
 
-    Map.new(["A", "B"], fn chart ->
-      {chart,
-       AtRestConjoint.read(cards, sources, chart, groundward, HelicalNext.reference(), context).tupleship.stage_plate}
-    end)
+    tuples =
+      Map.new(["A", "B"], fn chart ->
+        {chart,
+         AtRestConjoint.read(cards, sources, chart, groundward, HelicalNext.reference(), context).tupleship}
+      end)
+
+    %{
+      "A" => tuples["A"].stage_plate,
+      "B" => tuples["B"].stage_plate,
+      akimbo_a: tuples["A"].akimbo,
+      akimbo_b: tuples["B"].akimbo
+    }
   end
 
   test "carries unequal ROOMING bearings and only the existing native Stage prospects", %{
@@ -204,5 +212,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlateTest do
     refute toward.bar.path == reverse.bar.path
     assert_in_delta toward.bar.measure["entered"], reverse.bar.measure["entered"], 1.0e-10
     assert_in_delta toward.bar.measure["entered"], toward.bar.measure["inverse_entered"], 1.0e-10
+  end
+
+  test "keeps U13, Hip and COB readings fixed through two independent single-edge trials", %{
+    akimbo_a: a,
+    akimbo_b: b
+  } do
+    assert a.seam.w == [3.0, 2.4, -1.0]
+    assert a.seam.working_waistband != a.seam.w_seam
+    assert a.seam.hip_offices.side_binding == nil
+    assert a.seam.registry.normalized_center == 0.50
+    assert a.seam.registry.outgoing_boundary == 0.52
+    assert a.seam.registry.mounted_stitch == nil
+    assert a.seam.registry.civic_comparison.separation > 0
+    assert length(a.seam.registry.civic_comparison.toes) == 4
+    assert length(a.seam.squares) == 4
+    assert length(a.seam.diagonals) == 2
+    assert Enum.map(a.seam.netting.sections, & &1.angle) == [0, 12, 24, 36]
+    assert a.seam.netting.fitted_clearance == nil
+    assert a.seam.netting.inverse_tip == Enum.reverse(a.seam.netting.directed_tip)
+    assert Enum.at(a.seam.marks.cob.tip, 1) > 0
+
+    for side <- [:left, :right] do
+      trial = a.elections[side]
+      assert hd(trial.sweep).stations == [0.0, 0] or hd(trial.sweep).stations == [0, 0.0]
+      assert hd(trial.sweep).corners == trial.restored
+      assert List.last(trial.sweep).corners == trial.corners
+      assert Enum.at(trial.sweep, 1).finite_cut == nil
+      assert trial.inverse_residual < 1.0e-10
+
+      for {point, inverse} <- Enum.zip(trial.corners, b.elections[side].corners),
+          {left, right} <- Enum.zip(CardRelationings.point(point, "B"), inverse),
+          do: assert_in_delta(left, right, 1.0e-10)
+    end
+
+    assert a.elections.left.stations == [1, 0]
+    assert a.elections.right.stations == [0, 1]
+    assert Enum.take(a.elections.left.corners, 3) != Enum.take(a.elections.right.corners, 3)
   end
 end

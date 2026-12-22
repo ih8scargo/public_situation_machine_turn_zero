@@ -177,6 +177,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTupleship do
     |> then(&Map.put(&1, :airiness_doll, AtRestAirinessDoll.read(reading, &1.four_points)))
     |> then(&Map.put(&1, :toe_curvature, AtRestToeCurvature.read(&1, reading)))
     |> then(&Map.put(&1, :stage_plate, AtRestStagePlate.read(&1, reading, cards)))
+    |> then(fn tuple ->
+      put_in(
+        tuple,
+        [:akimbo, :seam],
+        AtRestAkimbo.seam(reading, tuple.akimbo, tuple.stage_plate.pretending.marks)
+      )
+    end)
     |> put_in([:stage_plate, :turn_references], turn_references(cards, chart))
   end
 

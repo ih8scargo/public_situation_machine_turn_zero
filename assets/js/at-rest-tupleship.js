@@ -361,12 +361,15 @@ export class AtRestTupleship {
   }
 
   presentAkimbo() {
-    const {body, holding, tamping, correspondence, elections, advancement} = this.reading.akimbo
+    const {body, holding, tamping, seam, correspondence, elections, advancement} = this.reading.akimbo
     const elected = elections[this.akimboElection]
     const course = this.akimboReverse ? correspondence.reciprocal : correspondence.forward
     const signed = points => points.map(point => this.native(point))
+    const direction = this.akimboReverse ? "PULL · reciprocal Regard" : "PUSH · outward Regard"
 
     this.layer.add(stroke(signed(body.points), 0xd4b4ff, {closed: true}))
+    this.layer.add(stroke(signed(seam.seat_line), 0xd4b4ff))
+    this.layer.add(stroke(signed(seam.w_seam), 0x8ddfcc))
     this.layer.add(stroke(signed(holding.bar), 0x8ddfcc))
     this.layer.add(stroke(signed([course.from, course.toward]), 0xf7c776))
     if (elected) {
@@ -374,9 +377,16 @@ export class AtRestTupleship {
       this.layer.add(stroke(signed(elected.corners), 0xf7c776, {closed: true}))
     }
     this.output.textContent = elected
-      ? `${this.akimboElection === "left" ? "LEFT" : "RIGHT"} prepared Pointing · ${elected.stations.join(" / ")} · ${this.akimboReverse ? "reciprocal Regard" : "outward Regard"} · no finite Cross`
-      : "AKIMBO L → S → R · ONE Holding comparison · no further EX-TENT elected."
-    this.planeDetail.textContent = JSON.stringify({body, holding, tamping, course, elected, advancement}, null, 2)
+      ? `${this.akimboElection === "left" ? "LEFT" : "RIGHT"} prepared Pointing · ${elected.stations.join(" / ")} · ${direction} · no finite Cross`
+      : `AKIMBO L → S → R · ${direction} · both flaps withheld · U13 remains the appointed CENTER.`
+    const {sweep, ...single} = elected ?? {}
+    const signedSweep = this.akimboReverse ? sweep?.slice().reverse() : sweep
+    const orderedTamping = this.akimboReverse
+      ? {...tamping, before: tamping.after, after: tamping.before, axis: tamping.axis.map(value => -value)}
+      : tamping
+    this.planeDetail.textContent = JSON.stringify({
+      body, seam, holding, tamping: orderedTamping, course, elected: elected ? single : null, sweep: signedSweep, advancement
+    }, null, 2)
   }
 
   presentTransverse() {
