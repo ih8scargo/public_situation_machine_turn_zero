@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr165",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "65171cbf08beeb2634d337fd01a827f61e53eb03",
+  "baseline": "1e811619a8de1fa33be1102fe7d76f6556adbafe",
   "scope": "CR-165 independent Head A Sounding. FOUR-point alternatives, ordinary change of Regarding, phase-specific YELLOW and ten Motor Cards.",
   "authority": {
     "commit": "a889f7d28e1d9c3a2ee07cd9e907f696f1ce319d",
@@ -10,11 +10,11 @@
     "sha256": "6f659be44e03129619a87b13b37b7183153d18e025dddb00be9e0e0de5678c25"
   },
   "executable": {
-    "commit": "65171cbf08beeb2634d337fd01a827f61e53eb03",
-    "profile": "Documentary baseline. Exact entering executable 484ae68623f7d7994bdce5d42d2f8c789053c653 at seal 49f52f94eb436fd78af469b7065ecb4fcd606fae and separately identified independently tested successors."
+    "commit": "1e811619a8de1fa33be1102fe7d76f6556adbafe",
+    "profile": "Documentary baseline. Exact entering executable 484ae68623f7d7994bdce5d42d2f8c789053c653 at seal 49f52f94eb436fd78af469b7065ecb4fcd606fae and separately identified independently tested successors. Exact connected successor checkpoint e5da2749547240d92fa21aab4b99bd1598b50faf."
   },
   "register": {
-    "commit": "65171cbf08beeb2634d337fd01a827f61e53eb03",
+    "commit": "1e811619a8de1fa33be1102fe7d76f6556adbafe",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
