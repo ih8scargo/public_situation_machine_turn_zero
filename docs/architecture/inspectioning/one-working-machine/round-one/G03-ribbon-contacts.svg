@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1213" width="500" role="img" aria-labelledby="title">
+<title id="title">G03-ribbon-contacts Straight Ribbon · TWO Contacts</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">G03-ribbon-contacts   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Straight Ribbon · TWO</text>
+<text class="h" x="24.00" y="113.00">Contacts</text>
+<text class="status" x="24.00" y="156.00">C1 exit · C2 entry · both need binding</text>
+<text class="label" x="24.00" y="191.00">A  /  lead-in and finite Bar refusal</text>
+<rect class="frame" x="24.00" y="204.00" width="452.00" height="274.00"/>
+<polyline points="288.51,251.02 250.00,228.78" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="278.88,258.80 298.14,247.68 298.14,243.23 278.88,254.35 278.88,258.80" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="243.74,238.51 263.00,227.39 263.00,222.95 243.74,234.06 243.74,238.51" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="240.37,236.56 259.63,225.45 259.63,221.00 240.37,232.12 240.37,236.56" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="250.00" cy="228.78" r="4" fill="#235880"/>
+<polyline points="134.47,440.00 365.53,306.60" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="250.00,228.78 250.00,373.30" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,460.00 179.15,460.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="191.15" y="465.00">1 EX-TENT</text>
+<polyline points="24.00,501.00 40.00,501.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="506.00">Straight issued comparison</text>
+<polyline points="252.00,501.00 268.00,501.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="506.00">Three sampled profiles</text>
+<polyline points="24.00,524.00 40.00,524.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="529.00">C1 supporting-plane cut</text>
+<polyline points="252.00,524.00 268.00,524.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="529.00">Filed transverse Bar</text>
+<polyline points="24.00,547.00 40.00,547.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="552.00">C2 comparison gap</text>
+<text class="label" x="24.00" y="595.00">A  /  forward and reverse address</text>
+<rect class="frame" x="24.00" y="608.00" width="452.00" height="220.00"/>
+<polyline points="247.81,630.00 247.81,630.00 247.81,625.00 247.81,625.00 247.81,630.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="252.19,630.00 252.19,630.00 252.19,625.00 252.19,625.00 252.19,630.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="252.19,790.00 252.19,790.00" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="247.81,786.99 252.19,790.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<polyline points="43.00,810.00 168.00,810.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="180.00" y="815.00">1 EX-TENT</text>
+<polyline points="24.00,851.00 40.00,851.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="856.00">Slate and SEAM trials</text>
+<polyline points="252.00,851.00 268.00,851.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="856.00">Filed Bar</text>
+<polyline points="24.00,874.00 40.00,874.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="47.00" y="879.00">Aim-at-Bar Slate MISS</text>
+<text class="label" x="24.00" y="922.00">C1 at trial address .40</text>
+<text class="copy" x="24.00" y="948.00">The held +Z line reaches the prepared C1 plane.</text>
+<text class="copy" x="24.00" y="971.00">The Bar is 1.30 below its center and 1.28 clear</text>
+<text class="copy" x="24.00" y="994.00">of the trial profile&#x27;s near edge in Y.</text>
+<text class="status" x="24.00" y="1027.00">C2→C1 needs the same occurrence</text>
+<text class="copy" x="24.00" y="1053.00">Record finite directed faces and signed address</text>
+<text class="copy" x="24.00" y="1076.00">ranges on one Holding and revision. J06 still</text>
+<text class="copy" x="24.00" y="1099.00">has empty bound intervals. The .00 Bump origin</text>
+<text class="copy" x="24.00" y="1122.00">coincidence gives no material boundary.</text>
+<path d="M24 1151.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="1174.00">Corrected straight Ribbon · CR-168 Head A contact</text>
+<text class="small" x="24.00" y="1192.00">schedule · native receiving course and J06</text>
+</svg>

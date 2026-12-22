@@ -85,6 +85,30 @@ The continuing Human PRINT carries the forward and independent reciprocal Platin
 [squares-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7a5b4c49c148412f0c8985a130deaa5f3c9fdb2/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/two-squares.md
 [squares-tail]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8a13ad33c8955f63044c9e3d96df9b72f7e96ad/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/squares-supplement.md
 
+## View B, reciprocal Bearing and TWO Contacts
+
+The continuing PRINT appoints YT TOWARD XT for the mounted CENTER inquiry. The dated source and independent signed geometry stay together in the [View B Return](view-b.md). [Exact Human PRINT][view-b-print]
+
+| Plate | Regard |
+| --- | --- |
+| [A09 · Bearing ancestry](A09-bearing-ancestry.svg) | Four Collar directions, reverse SIX, Head, Needle, the trial Cushion and the separate terminal line. |
+| [B03 · Groundward plan](B03-groundward-axle.svg) | Fixed Groundward, Seat and CENTER Axle with the signed W offset and shifted-line control. |
+| [B04 · Mounted CENTER inquiry](B04-mounted-center.svg) | Axle intersection on the extended Collar line and the separate Circle CENTER construction. |
+| [A10 · VIEW A and VIEW B](A10-reciprocal-projection.svg) | Same Circle and NINTH plane in A/B, inclined NEXT conic and pointwise inverse. |
+| [A11 · Square OVER Circle](A11-square-over-circle.svg) | Original monitor FOUR and Circle, two exact comparison slides and the retained Eye miss. |
+| [G03 · Straight Ribbon and TWO Contacts](G03-ribbon-contacts.svg) | Prepared C1 plane cut, finite Bar refusal, J06 and unbound ordered addresses. |
+| [G04 · RE-CLASPING and Detent](G04-reclasping-detent.svg) | Historical 90° and 180° rail stages and deliberate release, with independent native qualifications. |
+| [H02 · Conjoint reciprocal Bearing](H02-conjoint-bearing.svg) | Groundward, Calibrationing, Bellows, Table and OAG in a common signed frame. |
+
+[Exact operands](view-b-evidence.json) · [Open joints](joints.md#view-b--reciprocal-bearing--two-contacts)
+
+[XXV-11–14 · independent reciprocal Platings][view-b-xxv] carry the finite Doll refusals, another conic comparison, contact controls and the Detent. [Head A · Fixed SIX and Table][view-b-head] carries the existing independent ordered-pivot and ordinary-use evidence.
+
+[view-b-print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/91607e8476c12367365746d4b97d9bad39caa6d9/docs/correspondencing/cr168-round-one-view-b-reciprocal-bearing-two-contacts-detent-2026-12-22.md
+
+[view-b-xxv]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73d32204b75931e791d523e8f0148a649cdcf342/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/view-b/README.md
+[view-b-head]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/675835ba312e69b086ac7be94e08c551f9d9ee0f/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/fixed-six-table.md
+
 ## Register and reproduction
 
 - [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The Two Squares supplement adds eight forward Platings, seven held joint dispositions and eight independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)

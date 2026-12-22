@@ -44,3 +44,17 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | **J168-24 · PULL/PUSH, held end, and COB Return** · [F07](F07-oag-pull-push.svg) | Native ±5 Bar scans have reversible display poses. Equal-arm fixed-pivot trials exhibit opposite signs. Head A independently exercised the distinct native TAMPING return. | An elected current mark, measured held pivot, registered input and receiver arms, signed observed motion and qualified same-occurrence contact and Return. |
 
 [Conjoint Plating](A08-conjoint-squares-oag.svg) · [Signed Return](squares-bellows-oag.md)
+
+## View B · reciprocal Bearing · TWO Contacts
+
+| Joint and plate | Filed disposition | Smallest next operand |
+| --- | --- | --- |
+| **J168-25 · Bearing ancestry and terminal camera** · [A09](A09-bearing-ancestry.svg) | The Collar determines the prepared inverse SIX. Separate Tail lines and finite Cushion and Bar misses remain. | File the mounted terminal Wall camera center and signed view axis with the same held material and ordered Head, Toe, Needle and Collar receipts. |
+| **J168-26 · Axle to Ground and mounted CENTER** · [B03](B03-groundward-axle.svg) · [B04](B04-mounted-center.svg) | Filed coordinates determine G on the extended reverse line. Native Axle and Circle CENTER remain separated by two EX-TENTS in Z at equal elevation. | File a signed finite CENTER receiver and its transform from the supported Cylinder, Chair and axle in the elected Holding. |
+| **J168-27 · Reciprocal Circle and View B** · [A10](A10-reciprocal-projection.svg) | Proper A/B inverse preserves the same Circle. The coplanar Ø4 remains outside the finite NINTH face in the sampled witness. NEXT gives a bounded central conic. | Recover the installed View B camera pose, actual Light, corresponding Ray, TENTH corner and finite target on the same occurrence. |
+| **J168-28 · Square OVER Circle** · [A11](A11-square-over-circle.svg) | +.70Y centers the trial. The NINTH Eye Ray still misses by .694444. The separate seam-drop comparison and 1/65 Groundward miss carry. | Register the lawful paired physical Passaging Way Squares and allowable signed displacement in each owner's held frame. |
+| **J168-29 · C1 exit and C2 entry** · [G03](G03-ribbon-contacts.svg) | Trial C1 at s=.40 reaches a prepared face. Bar is 1.30 clear in Y. Actual directed contacts and native bound intervals remain empty. | Same tracked Ribbon mark on one Holding, File/revision, TERM and owner. File both finite sections, oriented passage and separated address bounds with a reciprocal readback. |
+| **J168-30 · RE-CLASPING and Detent** · [G04](G04-reclasping-detent.svg) | Round FOUR holds at 180° and releases deliberately. Current bearing, crossing, Cross LOCK, both contacts and CLICK retain separate guards. | Register the current support and hold/release law on one completed passage with same-COB and same-Pocketing evidence. |
+| **J168-31 · Carried Table and Bar support** · [H02](H02-conjoint-bearing.svg) | The signed two-turn comparator returns and wrong order disagrees. The native Table and Bar stand on separate axes. | File the common supported first axis and carried second axis, finite rim/bore and stock clearance through the appointed order. |
+
+[View B signed Return](view-b.md) · [XXV reciprocal closure](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/73d32204b75931e791d523e8f0148a649cdcf342/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/view-b/README.md)
