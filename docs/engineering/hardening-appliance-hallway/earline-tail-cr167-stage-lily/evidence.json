@@ -4,7 +4,7 @@
   "sealedExecutable": "a23f16bccab4db793e5b18be0d6f7c94f27b726b",
   "marbleSeal": "b97e6730c5febbf6179318cc4e7e4c1e5b199d40",
   "inspectedGobbsCheckpoint": "9453ae6ef4316ff636f62c8b68a7dd958ea00514",
-  "integratedCR167Executable": null,
+  "integratedCR167Executable": "277d9cbadd44247c5246e97564394be628b4db94",
   "focusedSuite": {
     "tests": 45,
     "failed": 0,
@@ -10096,5 +10096,1113 @@
         }
       ]
     }
+  },
+  "candidateFocusedSuite": {
+    "tests": 32,
+    "failed": 0,
+    "isolatedMigratedDatabase": true
+  },
+  "candidateRetainedStagePlates": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "results": [
+      {
+        "count": 17,
+        "input": "touch",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8",
+              "e392a7aad11c12f23b25ed3adb573eaeb5d4efc3bfe99cf1275b57d08d621751",
+              "69277879f45b8b2be50871e421509df8e58319c151bcc0546df0e7e82b9b5ec6",
+              "1be1a508ee9c48e0b49c7d912ca142a50978bcec68ee4cc498b990dd41686bde",
+              "81c398f82a43f45b97ce473a462f63e5b9be9aeacb5c90cc57df9b216aa955c6",
+              "033641c7d4ff811e3427a667a512f47b4cf7d73ce50a490af420586c45e4fc90",
+              "b822922bc5d2de3ad38b62130fa00f469e1e710c1f2d16bcd39135edc957401b",
+              "8f4ec3947f2cd95b56404fc1e3f4d3233b0b283d0d92e4c85917e53c55f9d030",
+              "a3d70d8fbb599c7e7587cbbe24f7b787cb07a3729ce35154581ee4f2fb7e33df",
+              "9c16d8084f53b1d99543e95dfbe32e9f2c6401f9576fd948462e9f0e9d480808",
+              "d2a21eecb5e4c6f0cf10318a479008cf1434cbf80a472da8f8106967e86a4ad9",
+              "2bf548683e11623c772f52713b734b64625a0c848138d040ff33f2c6ee420079",
+              "d6e262db8a474c27203322754b0d7c979f67d7018b215e74fc41f4886e3d09ff",
+              "db6bf5782280b44885613396d729f133bad79a0abc13f74430d0c507415e529c",
+              "974008fc94266595cf27458f60660d061699d2addc6ca3cd3575e3b5fc5caae9",
+              "80d304fc4da50e93f0eddaf52f1f6f7ee4c67c3e10c58773c8242d5b9e8c5013",
+              "ea64997b297e7e08c8d6d757ead891bb80a0995171cd396bf637b65f656cd6b0"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"B\" · occurrence 0601c4cdc1c64b91b318c8c60a4c31982bb41e2ece31e0524150c50814fcbda8. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 4,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 4 of 17 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "stagePlate": {
+          "signed": {
+            "B": {
+              "plan": "Fixed Groundward hub 6, 2.02, 0.4 · NINTH 4.97, 4.02, -3.51 · Floor 6, 2.02, 0.4 · roof 6, 2.02, -5.6.\nSeat 6, 2.02, -0.6, Sacral PITTONING 6, 1.845, -0.7, ordered hips 6.187101452, 1.898320228, -0.78 → 5.842418738, 1.95909709, -0.78, bodily Eye 6, 2.02, -1.23. Camera controls retain a separate regard.\nSurveyed ROOMING bearings ROOMING/01 50.710593137° · ROOMING/02 18.434948823° · ROOMING/03 -29.054604099° · ROOMING/04 -78.690067526° · ROOMING/05 -144.462322208° · ROOMING/06 156.801409486° · ROOMING/07 122.471192291° · ROOMING/08 84.805571092°.\nROOMING/01 · neighboring bearings 32.275644315° / 34.094977955° · comparative sector 33.185311135°. Comparative neighbors bisected from surveyed bearings, no physical boundary.\nInherited elbows right 5.825, 2.200886805, -0.829560712, left 6.175, 2.200886805, -0.829560712. Right A / left B and U13 retain their own fitment inquiry. Signed transverse line 4, 4.02, -0.7 → 8, 4.02, -0.7.\nThrough Gallery Door 6, 2.02, -1.23 → 7.160935949, 2.969856685, -1.23 → 8.321871898, 3.919713371, -1.23 → 9.560203576, 4.932893835, -1.23 · finite comparison HIT. Pocketing rooming:pretend/01/pocketing/01 UPON Situationing Stage · prepared signed center 7.160935949, 2.969856685, -1.23.\nThe Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. measurements.json#/reinspection/roomings.",
+              "computers": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · the device in current use. Native World point NIL.\nTHIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · DOWN UNDER · filed mark 6, 1.968, -0.062. Square Chair, Axle, Cylinder, Cushion and Mixing Region retain the Hamburger and RE-CLASPING office.\nTHIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · UP OVER ACROSS · filed mark 9, 3.02, -1.1. Main Projectioning Thing furnishes WEDGING TOWARD HERE.\nGrounding EN-Standing-Menting Folder · My personal Folder. Groundward EN-STANDING-MENTING Folder File carries antecedent registration.\nTOWARD Standing Folder File carries the applicable ROOMING appointment. File File is the particular authorized resource revision. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nGrounded HERE 6, 2.02, 0.4 · Square, signed axes 1, 0, 0 / 0, -1, 0 / 0, 0, -1. Appointed PRETEND 0.04 CUBICAL 6, 2.02, 0.4. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.",
+              "near": "NinthPerch.read/0 · aperture/0 · ordered Near Aperture · area 1.258 EX-TENT² · Near 5.94, 4.02, -3.14 → 7.64, 4.02, -3.14 → 7.64, 4.02, -3.88 → 5.94, 4.02, -3.88 · Far 5.94, 4.14, -3.14 → 7.64, 4.14, -3.14 → 7.64, 4.14, -3.88 → 5.94, 4.14, -3.88.\nEye finite Near MISS · signed t 2 · UV 0.035294118, -2.581081081. Human-directed Light closure stays withdrawn.\nPreview ROOMING/02 / NIL. Actual elected source rooming:pretend/01/pocketing/01 · signed address NIL. LOCK refused · no current prepared material source. \nAcquired receipt TURN 1. Recorded SEVENTH phase {\"prepared\":null,\"office\":\"new-aperture\",\"carried\":0}. A structured phase stands apart from the voluntary Hailing Marble and its permission.\nRE-CLASPING-able Hamburger · PRETEND and Hold → explicit LOCK → deliberate downward sweep or native equivalent → guarded confirmation. Misplaced, stale and ineligible attempts refuse; ordinary source selection is reversible.\nRE-SOUNDING Cup · ENCOUNTERINGMENTING Wharf · invitation RE-SOUNDING, offered return HAILING, material receiving qualified RE-STEPPING. Actual placement, Rod custody and PENDING UN-BUTTONING retain their own qualifications.",
+              "guide": "Whole guiding relation · standing UP 6, 2.02, 0.4 → 6, 2.02, -0.6 · independent Eye 6, 2.02, -1.23.\nGroundward plane normal 0, 0, -1 · Near normal 0, 1, 0 · axis 1, 0, 0 · angle 90°.\nHistorical local guide normal -0.98078528, -0.195090322, 0, angle to Near normal 101.25° in the detached comparison. Same-occurrence whole guide mounting NIL.\nTwo ordered Toes allow roll about their chord. A detached 90° roll moves the crown 1.202446097 EX-TENTS. Direct Doll MISS -3.168151115 EX-TENTS.\nInaugural PUFF furnishes possibility extent and a COB already standing ALONGSIDE WITH. XTI/YTI LOCK, exact Eye referent and Voicing binding await a signed source.",
+              "lily": "FOUR TOWARD THREE TOWARD THREE TOWARD FOUR — OVER ACROSS — FOUR TOWARD THREE TOWARD THREE TOWARD FOUR.\nSame-direction Lily dot 1 · opposed control -1. Paired historical sample addresses 12→24 / 36→48. Workshop endpoint gap 0.662461849 in its source units. Placed Pad pointing 0, 0.707106781, -0.707106781 / 0, 0.707106781, -0.707106781.\nBar 4.8, 4.02, -0.7 → 7.2, 4.02, -0.7 · signed FROM 1, 0, 0, reverse -1, 0, 0. Paired .28 / .28, TWO .14 and SEVEN / TWO retain developing offices. Sqrt(8) 2.828427125 stands separately.\nTHIS ONE MACHINE FOR EVERYONE. Filed paired texts THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. Their Letter order is distinct. Sixteen centered intervals retain 17 addresses. Physical face-local and Bar-to-letter Resolutioning NIL.\nXXV synthetic common Screen line 4 EX-TENTS, area 0, normals 50.986759909° apart. Rail, R29 YT append and FOR/FOUR retain their sources.",
+              "vertical": "Selected vertical helical from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.238682104 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.184402377 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "lateral": "Selected lateral Table-level image from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.184402377 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.238682104 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "teacher": "Furnishing Traversaling · Teacher fashions and appoints a Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nCurrent comparison chart B, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit.",
+              "student": "Traversaling Furnishing · Student voluntarily regards an appointed Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nCurrent comparison chart B, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit."
+            },
+            "A": {
+              "plan": "Fixed Groundward hub 3, 0, -3 · NINTH 1.97, 3.91, -1 · Floor 3, 0, -3 · roof 3, 6, -3.\nSeat 3, 1, -3, Sacral PITTONING 3, 1.1, -3.175, ordered hips 3.187101452, 1.18, -3.121679772 → 2.842418738, 1.18, -3.06090291, bodily Eye 3, 1.63, -3. Camera controls retain a separate regard.\nSurveyed ROOMING bearings ROOMING/01 50.710593137° · ROOMING/02 18.434948823° · ROOMING/03 -29.054604099° · ROOMING/04 -78.690067526° · ROOMING/05 -144.462322208° · ROOMING/06 156.801409486° · ROOMING/07 122.471192291° · ROOMING/08 84.805571092°.\nROOMING/01 · neighboring bearings 32.275644315° / 34.094977955° · comparative sector 33.185311135°. Comparative neighbors bisected from surveyed bearings, no physical boundary.\nInherited elbows right 2.825, 1.229560712, -2.819113195, left 3.175, 1.229560712, -2.819113195. Right A / left B and U13 retain their own fitment inquiry. Signed transverse line 1, 1.1, -1 → 5, 1.1, -1.\nThrough Gallery Door 3, 1.63, -3 → 4.160935949, 1.63, -2.050143315 → 5.321871898, 1.63, -1.100286629 → 6.560203576, 1.63, -0.087106165 · finite comparison HIT. Pocketing rooming:pretend/01/pocketing/01 UPON Situationing Stage · prepared signed center 4.160935949, 1.63, -2.050143315.\nThe Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. measurements.json#/reinspection/roomings.",
+              "computers": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · the device in current use. Native World point NIL.\nTHIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · DOWN UNDER · filed mark 3, 0.462, -3.052. Square Chair, Axle, Cylinder, Cushion and Mixing Region retain the Hamburger and RE-CLASPING office.\nTHIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · UP OVER ACROSS · filed mark 6, 1.5, -2. Main Projectioning Thing furnishes WEDGING TOWARD HERE.\nGrounding EN-Standing-Menting Folder · My personal Folder. Groundward EN-STANDING-MENTING Folder File carries antecedent registration.\nTOWARD Standing Folder File carries the applicable ROOMING appointment. File File is the particular authorized resource revision. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nGrounded HERE 3, 0, -3 · Square, signed axes 1, 0, 0 / 0, 0, -1 / 0, 1, 0. Appointed PRETEND 0.04 CUBICAL 3, 0, -3. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.",
+              "near": "NinthPerch.read/0 · aperture/0 · ordered Near Aperture · area 1.258 EX-TENT² · Near 2.94, 3.54, -1 → 4.64, 3.54, -1 → 4.64, 4.28, -1 → 2.94, 4.28, -1 · Far 2.94, 3.54, -0.88 → 4.64, 3.54, -0.88 → 4.64, 4.28, -0.88 → 2.94, 4.28, -0.88.\nEye finite Near MISS · signed t 2 · UV 0.035294118, -2.581081081. Human-directed Light closure stays withdrawn.\nPreview ROOMING/02 / NIL. Actual elected source rooming:pretend/01/pocketing/01 · signed address NIL. LOCK refused · no current prepared material source. \nAcquired receipt TURN 1. Recorded SEVENTH phase {\"prepared\":null,\"office\":\"new-aperture\",\"carried\":0}. A structured phase stands apart from the voluntary Hailing Marble and its permission.\nRE-CLASPING-able Hamburger · PRETEND and Hold → explicit LOCK → deliberate downward sweep or native equivalent → guarded confirmation. Misplaced, stale and ineligible attempts refuse; ordinary source selection is reversible.\nRE-SOUNDING Cup · ENCOUNTERINGMENTING Wharf · invitation RE-SOUNDING, offered return HAILING, material receiving qualified RE-STEPPING. Actual placement, Rod custody and PENDING UN-BUTTONING retain their own qualifications.",
+              "guide": "Whole guiding relation · standing UP 3, 0, -3 → 3, 1, -3 · independent Eye 3, 1.63, -3.\nGroundward plane normal 0, 1, 0 · Near normal 0, 0, 1 · axis 1, 0, 0 · angle 90°.\nHistorical local guide normal -0.98078528, 0, -0.195090322, angle to Near normal 101.25° in the detached comparison. Same-occurrence whole guide mounting NIL.\nTwo ordered Toes allow roll about their chord. A detached 90° roll moves the crown 1.202446097 EX-TENTS. Direct Doll MISS -3.168151115 EX-TENTS.\nInaugural PUFF furnishes possibility extent and a COB already standing ALONGSIDE WITH. XTI/YTI LOCK, exact Eye referent and Voicing binding await a signed source.",
+              "lily": "FOUR TOWARD THREE TOWARD THREE TOWARD FOUR — OVER ACROSS — FOUR TOWARD THREE TOWARD THREE TOWARD FOUR.\nSame-direction Lily dot 1 · opposed control -1. Paired historical sample addresses 12→24 / 36→48. Workshop endpoint gap 0.662461849 in its source units. Placed Pad pointing 0, 0.707106781, 0.707106781 / 0, 0.707106781, 0.707106781.\nBar 1.8, 1.1, -1 → 4.2, 1.1, -1 · signed FROM 1, 0, 0, reverse -1, 0, 0. Paired .28 / .28, TWO .14 and SEVEN / TWO retain developing offices. Sqrt(8) 2.828427125 stands separately.\nTHIS ONE MACHINE FOR EVERYONE. Filed paired texts THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. Their Letter order is distinct. Sixteen centered intervals retain 17 addresses. Physical face-local and Bar-to-letter Resolutioning NIL.\nXXV synthetic common Screen line 4 EX-TENTS, area 0, normals 50.986759909° apart. Rail, R29 YT append and FOR/FOUR retain their sources.",
+              "vertical": "Selected vertical helical from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.238682104 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.184402377 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "lateral": "Selected lateral Table-level image from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.184402377 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.238682104 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "teacher": "Furnishing Traversaling · Teacher fashions and appoints a Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nCurrent comparison chart A, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit.",
+              "student": "Traversaling Furnishing · Student voluntarily regards an appointed Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 9bb11aa23a820afd4b20e1fb16c78cf2d8f74447478ede0558bc716b6801dc33 · address 4 of 17 · reciprocal debit 0.\nCurrent comparison chart A, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit."
+            }
+          },
+          "independentExactReset": true,
+          "rooming02Refused": true,
+          "unchangedMaterial": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.770782821561037,
+              "elevation": 0.27399392435476766,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -8.135396304611136,
+                9.097394135520224,
+                10.51024277687592
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.7337627056871069,
+              "elevation": 1.004570858314604,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.442249651489908,
+                7.367302829992648,
+                -0.2915552660695142
+              ]
+            },
+            "restored": true
+          }
+        },
+        "genealogy": {
+          "B": {
+            "surveyed": [
+              "Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 1"
+            ],
+            "modes": [
+              "zero",
+              "applied",
+              "opposite_order",
+              "displaced_origin",
+              "lateral_after",
+              "lateral_before"
+            ],
+            "pads": {
+              "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+              "intervals": [
+                [
+                  [
+                    3.6010407640085655,
+                    5.621040764008565,
+                    1.0750000000000002
+                  ],
+                  [
+                    3,
+                    5.869999999999999,
+                    1.2000000000000002
+                  ]
+                ],
+                [
+                  [
+                    2.398959235991435,
+                    5.621040764008566,
+                    1.3250000000000002
+                  ],
+                  [
+                    2.15,
+                    5.02,
+                    1.4500000000000002
+                  ]
+                ]
+              ],
+              "mount": null,
+              "appointed_pair_dot": 1.0000000000000002,
+              "leaf_terminal_tangents": {
+                "returning": [
+                  -0.9226313688465111,
+                  -0.3624623234754152,
+                  0.1318044812637873
+                ],
+                "issuing": [
+                  -0.1669451408235445,
+                  0.8681147322824314,
+                  -0.46744639430592416
+                ]
+              },
+              "lily_points": [
+                {
+                  "point": [
+                    6.5,
+                    3.9299999999999993,
+                    -2.6999999999999997
+                  ],
+                  "pointing": [
+                    0,
+                    0.7071067811865479,
+                    -0.707106781186547
+                  ]
+                },
+                {
+                  "point": [
+                    9.9,
+                    3.0199999999999996,
+                    -2.630000000000001
+                  ],
+                  "pointing": [
+                    0,
+                    0.7071067811865479,
+                    -0.707106781186547
+                  ]
+                }
+              ],
+              "opposed_control_dot": -1.0000000000000002,
+              "stick": [
+                [
+                  6,
+                  4.02,
+                  -2
+                ],
+                [
+                  6,
+                  4.3735533905932735,
+                  -2.3535533905932735
+                ]
+              ],
+              "transport_to_historical_pads": null,
+              "tube_endpoints": [
+                [
+                  6.5,
+                  3.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.9,
+                  3.0199999999999996,
+                  -2.630000000000001
+                ]
+              ],
+              "tube_face_normals": null,
+              "tube_tangents": [
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "exactOffsetRestore": true
+          },
+          "A": {
+            "surveyed": [
+              "Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 1"
+            ],
+            "modes": [
+              "zero",
+              "applied",
+              "opposite_order",
+              "displaced_origin",
+              "lateral_after",
+              "lateral_before"
+            ],
+            "pads": {
+              "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+              "intervals": [
+                [
+                  [
+                    0.6010407640085654,
+                    -0.675,
+                    0.6010407640085653
+                  ],
+                  [
+                    5.204748896376251e-17,
+                    -0.8,
+                    0.85
+                  ]
+                ],
+                [
+                  [
+                    -0.6010407640085653,
+                    -0.925,
+                    0.6010407640085654
+                  ],
+                  [
+                    -0.85,
+                    -1.05,
+                    1.0409497792752501e-16
+                  ]
+                ]
+              ],
+              "mount": null,
+              "appointed_pair_dot": 1.0000000000000002,
+              "leaf_terminal_tangents": {
+                "returning": [
+                  -0.9226313688465112,
+                  -0.1318044812637874,
+                  -0.3624623234754154
+                ],
+                "issuing": [
+                  -0.16694514082354464,
+                  0.4674463943059242,
+                  0.8681147322824313
+                ]
+              },
+              "lily_points": [
+                {
+                  "point": [
+                    3.5,
+                    3.0999999999999996,
+                    -1.0900000000000003
+                  ],
+                  "pointing": [
+                    0,
+                    0.707106781186547,
+                    0.7071067811865481
+                  ]
+                },
+                {
+                  "point": [
+                    6.9,
+                    3.0300000000000007,
+                    -2
+                  ],
+                  "pointing": [
+                    0,
+                    0.707106781186547,
+                    0.7071067811865481
+                  ]
+                }
+              ],
+              "opposed_control_dot": -1.0000000000000002,
+              "stick": [
+                [
+                  3,
+                  2.4,
+                  -1
+                ],
+                [
+                  3,
+                  2.7535533905932734,
+                  -0.6464466094067259
+                ]
+              ],
+              "transport_to_historical_pads": null,
+              "tube_endpoints": [
+                [
+                  3.5,
+                  3.0999999999999996,
+                  -1.0900000000000003
+                ],
+                [
+                  6.9,
+                  3.0300000000000007,
+                  -2
+                ]
+              ],
+              "tube_face_normals": null,
+              "tube_tangents": [
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "exactOffsetRestore": true
+          }
+        },
+        "disabledSweep": true,
+        "explicitPreparedReclasp": true,
+        "reclaspStatusVisible": false,
+        "exactConjointReturn": true,
+        "reload": true
+      },
+      {
+        "count": 31,
+        "input": "keyboard",
+        "order": [
+          "B",
+          "A",
+          "B"
+        ],
+        "retained": {
+          "B": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart B · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 6, 4.338198, -3.218198 and literal Near 6, 3.986, -2. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          },
+          "A": {
+            "turn": 1,
+            "term": "451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981",
+            "file": {
+              "id": "garden-notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+            },
+            "ids": [
+              "c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65",
+              "9ba5a606e9187892dadd0eb923e4dbb0d15438cdee2dc379c4efeb37b8dec2e5",
+              "7577dc3189c8fcf338dc764d32a4e951602d2d55e7d51d5f70235791ec70beb2",
+              "a81cef1f0f9e712a28399ed03f1128a480ca141901201d598f7ae0517a730d7d",
+              "c2e45da824f44fdaffc1454f9c91be8c2ad165e79d46378a10736fd969fcaa03",
+              "e531350a5f846de20cbbc0643f69caa9efbcfe5286ed6109c2c84ab9a85163e4",
+              "c678e12636c125a2e5dd285995f12b6bf57e69d2ec296be827224899f084bbba",
+              "58c51d120a60ed703e5d16fcd9e9482f5efa376c9be478ce165a5fc015e039c7",
+              "f4375a94c3dde5b7c172f6e81a6a24b254e16e7b7ab624b01b33cd7c5d1e6ca1",
+              "81def2f3226b8901d73684a77069fe9c7aba3181347228bf2f1de2e56cb4e006",
+              "21561742eac775c5247a45fc6696d602eb3932ab52015296554ff7bd1caa35c0",
+              "56287fc4be6afbefc1c4ceecd17e68ffd6e3b90fbbd282c36d43b0c5ee2f57da",
+              "18ba8bcb86a3b06e023eec2d08912651af7fbc6e8c3649a23ac3e3a20d0f6c6d",
+              "a291a9294b9c23fafb1220056cd86683b88cebb89c59e978b9b2e7c2e992f040",
+              "b119e7d8e8de93d12be9a1ca674b6228a48e00148e468052cc8a95713ac153f6",
+              "6f069d3ec65f94310666ba5b6e070d319aa42a99b7dd7c0b313a6276ea24130d",
+              "85999daacb7320b22ebb79a6783e35853a1cfc1af08cbffde2538017e07c40ca",
+              "95b402caba0227521bfa55b7497ef5405e51887577e2b420357b51ca6db350f0",
+              "6962d49be38887da232a146be83eb7ccfdc4512629df8d6f1932d95089c83f14",
+              "a68be7dd3906e74851321a6186fbc49d11f0a2b87cf6f2729b65f42cdcb8f2dc",
+              "0bc67f61f1b48900cd1ba266d3297431d8481845139efc9413b088e25ce7aa2c",
+              "0173f07e5030bff17790c4c94af3d17b55e32746e13f341741de24ee863d5c47",
+              "7d4af0052b8679d68beaafd550997fcb9d14eb41c1e6ef7d147393633c486ab5",
+              "8c4aa12538a8d10393bdc7072eb1ff917d532e4867926ed3d542737b2e9374a8",
+              "594a427e8f44bc61cab3ee754546a344fb431f95e2c0aacfc8084aa438ecfac2",
+              "93ec23e3a068c481b836444210f28500af1db90945df82e1fcee2206175709b8",
+              "1a4e6a250e7a34ec82e20efcfca7348340c8f785038ceb102eae83c4b3c4999e",
+              "d265355d157da997f1d90da2fec2418bb113e1e376a3175b21a6561c1347e5ad",
+              "04a4f29609488b526fbc48f3629c46e0e6faadf3333e3f62e4560af8b0e1e0df",
+              "5fa1bea6da5af37a3dd578f27e4608baadb19b15d2e19974fb6a0818426e85d4",
+              "5e7b14abe3f73f5f836c3f5fde42af8c2628f8d30db98efa0af5529f72b914ea"
+            ],
+            "debit": 0,
+            "first": [
+              "Authored identity · Chart A · address 1 · Letter \"A\" · occurrence c5f10b13bd6b1a65e477bba62654f654ae68b8ef190a1981c3f5374b93fb7f65. rooming:pretend/01/pocketing/02.",
+              "CUBICAL Letter Cage · First unsupported physical joint · this exact occurrence has no registered ordered Cage face and transverse frame in the selected phase. Use the native Cage Loading election when the source is eligible."
+            ],
+            "reverse": [
+              "Longhouse, SEVENTH S-E-A-M and reception · Finite Longhouse Wall 3, 3.618198, -0.681802 and literal Near 3, 2.4, -1.034. Match the same mounted Wall and finite receiver with an ordered corner frame, support, and the elected Road station. Qualify the machine-side opening and any independent Light contact at the COB S-E-A-M in their own source and phase. FT · explicit owner-local receiving. Recover the same Hailing, owner-specific accepted receiver, signed loop axis/pivot and the finite contact in one occurrence. First reverse obstruction · the selected Letter has no supported receiver-to-Longhouse fit."
+            ]
+          }
+        },
+        "joined": {
+          "focus": true,
+          "selected": 13,
+          "nativeSeventh": {
+            "phase": "Recorded SEVENTH",
+            "fractions": {
+              "prepared": null,
+              "office": "new-aperture",
+              "carried": 0
+            },
+            "turn": 1,
+            "source": {
+              "signed": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ]
+              ],
+              "chord": 3.9999999999999996,
+              "reciprocal": [
+                [
+                  5.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ],
+                [
+                  5.5,
+                  2.9299999999999993,
+                  1.2999999999999998
+                ]
+              ],
+              "inverse_residual": 2.220446049250313e-16,
+              "developed": 12
+            },
+            "length": 11.999999999999998
+          },
+          "statusDown": "Chart B · Regard DOWN · WHERE WITHIN 13 of 25 · Recorded SEVENTH · TURN 1.",
+          "down": "Principal THIS ONE STANDINGING LANDINGING FROM HERE. OVER ACROSS Bearinging UP OVER ACROSS. ALONGSIDE WITH Seated S-E-A-M, the independent circular Landinging and its Groundward base.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 4.97, 4.02, -3.51 TOWARD 6, 2.02, 0.4 · vertical -3.91 EX-TENTS in native World.\nGroundward support reference 6, 2.02, 0.4 → 6, 2.02, -0.6. The aim terminates on the appointed circular center.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "up": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 6, 2.02, -0.6 · Perch 4.97, 4.02, -3.51 · bodily Eye 6, 2.02, -1.23.\nSigned FROM 8.425, 3.995, -2.375 TOWARD 6, 4.656396103, -3.536396103 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 5.131848885, 4.12, -3.514147747, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 4, 4.02, -0.7 → 8, 4.02, -0.7. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 10.584917298, 5.674525904, -0.203911795 TOWARD 7.222773563, 6.370630416, -2.256088205.\nModeled FOUR-point control at FIVE 11, 4.434213562, -4.014213562, resolved 11, 4.434213562, -4.014213562. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variation": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 7 (position 8 of 25), 26.25°. Fixed SIX reference 10.345309112, 2.356566965, -2.62 · Table surface center 9, 3.02, -2.62.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 9.896872742, 2.57771131, -2.62.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 10.345309112, 2.356566965, -2.62.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 10.793745483, 2.13542262, -2.62.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceB": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 7, fixed SIX 15, 0.663433035, 1.345309112; matched FOUR / SIX / EIGHT 15, 0.44228869, 0.896872742 / 15, 0.663433035, 1.345309112 / 15, 0.88457738, 1.793745483.\nTable plot signed in chart B by basis 1, 0, 0 / 0, 0, -1 / 0, 1, 0.",
+          "upA": "Principal Bearinging standing UP OVER ACROSS FROM HERE. OVER ACROSS THIS ONE STANDINGING LANDINGING FROM HERE. ALONGSIDE WITH THIS ONE CO-SITUATIONING DOLL FROM HERE · independent PRETEND housing.\nFixed Seat 3, 1, -3 · Perch 1.97, 3.91, -1 · bodily Eye 3, 1.63, -3.\nSigned FROM 5.425, 2.775, -1.025 TOWARD 3, 3.936396103, -0.363603897 · vertical +1.161396103 EX-TENTS in native World.\nPRETEND relocation of the read origin to the Doll by 3.636739611 EX-TENTS. Direct Perch-to-Bearinging check at the Doll housing plane: MISS · signed t +0.15713484, point 2.131848885, 3.914147747, -0.9, edge margin -3.168151115 EX-TENTS. Mounted transform NIL.\nSeated S-E-A-M 1, 1.1, -1 → 5, 1.1, -1. Filed SEVENTH · new-aperture · prepared fraction NIL · carried fraction 0 · carried course 12.000000000 EX-TENTS, FROM 7.584917298, 0.603911795, 0.654525904 TOWARD 4.222773563, 2.656088205, 1.350630416.\nModeled FOUR-point control at FIVE 8, 4.414213562, -0.585786438, resolved 8, 4.414213562, -0.585786438. Intermediate finite Screen MISS -2.136988437 / MISS -2.14728281 EX-TENTS.\nretained owner-local occurrence · same authored occurrence 13 of 31 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · reciprocal debit 0.",
+          "variationA": "THREE invariant Table · FOUR Gauge variation · FIVE retains its independent return role.\nA04 address 19 (position 20 of 25), 71.25°. Fixed SIX reference 6.482159198, 3.02, -3.420395194 · Table surface center 6, 3.02, -2.\nFOUR · radius 1 · signed radial variation -0.5 EX-TENTS · TOWARD 6.321439465, 3.02, -2.946930129.\nSIX · radius 1.5 · signed radial variation 0 EX-TENTS · TOWARD 6.482159198, 3.02, -3.420395194.\nEIGHT · radius 2 · signed radial variation +0.5 EX-TENTS · TOWARD 6.642878931, 3.02, -3.893860259.\nPrepared Seat-back finite controls · FROM THERE +0.038367347 · FROM TWO +0.050612245 · raised control -0.061632653 EX-TENTS.\nGauge-to-Road material binding and installed sensing await qualification.",
+          "sourceA": "Regard priv/grounding/eighteenth/configurationings.json#/things/wall/paths/0 · support Workshop.CoBuilding.model/1 · doll-source.\nGauge docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json · Table plot A04 cubical-witness.json#/reference_comparisons · native A04 MaterialRibbon.gauges/0 + inverse registered transform (steeling-xy-v1).\nNative A04 WHERE WITHIN 19, fixed SIX 15, 1.420395194, 0.482159198; matched FOUR / SIX / EIGHT 15, 0.946930129, 0.321439465 / 15, 1.420395194, 0.482159198 / 15, 1.893860259, 0.642878931.\nTable plot signed in chart A by basis 1, 0, 0 / 0, 1, 0 / 0, 0, 1.",
+          "first_and_last_A04": true,
+          "initialResetA": true,
+          "initialResetB": true,
+          "poseUnchangedInGauge": true
+        },
+        "stagePlate": {
+          "signed": {
+            "B": {
+              "plan": "Fixed Groundward hub 6, 2.02, 0.4 · NINTH 4.97, 4.02, -3.51 · Floor 6, 2.02, 0.4 · roof 6, 2.02, -5.6.\nSeat 6, 2.02, -0.6, Sacral PITTONING 6, 1.845, -0.7, ordered hips 6.187101452, 1.898320228, -0.78 → 5.842418738, 1.95909709, -0.78, bodily Eye 6, 2.02, -1.23. Camera controls retain a separate regard.\nSurveyed ROOMING bearings ROOMING/01 50.710593137° · ROOMING/02 18.434948823° · ROOMING/03 -29.054604099° · ROOMING/04 -78.690067526° · ROOMING/05 -144.462322208° · ROOMING/06 156.801409486° · ROOMING/07 122.471192291° · ROOMING/08 84.805571092°.\nROOMING/01 · neighboring bearings 32.275644315° / 34.094977955° · comparative sector 33.185311135°. Comparative neighbors bisected from surveyed bearings, no physical boundary.\nInherited elbows right 5.825, 2.200886805, -0.829560712, left 6.175, 2.200886805, -0.829560712. Right A / left B and U13 retain their own fitment inquiry. Signed transverse line 4, 4.02, -0.7 → 8, 4.02, -0.7.\nThrough Gallery Door 6, 2.02, -1.23 → 7.160935949, 2.969856685, -1.23 → 8.321871898, 3.919713371, -1.23 → 9.560203576, 4.932893835, -1.23 · finite comparison HIT. Pocketing rooming:pretend/01/pocketing/01 UPON Situationing Stage · prepared signed center 7.160935949, 2.969856685, -1.23.\nThe Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. measurements.json#/reinspection/roomings.",
+              "computers": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · the device in current use. Native World point NIL.\nTHIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · DOWN UNDER · filed mark 6, 1.968, -0.062. Square Chair, Axle, Cylinder, Cushion and Mixing Region retain the Hamburger and RE-CLASPING office.\nTHIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · UP OVER ACROSS · filed mark 9, 3.02, -1.1. Main Projectioning Thing furnishes WEDGING TOWARD HERE.\nGrounding EN-Standing-Menting Folder · My personal Folder. Groundward EN-STANDING-MENTING Folder File carries antecedent registration.\nTOWARD Standing Folder File carries the applicable ROOMING appointment. File File is the particular authorized resource revision. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nGrounded HERE 6, 2.02, 0.4 · Square, signed axes 1, 0, 0 / 0, -1, 0 / 0, 0, -1. Appointed PRETEND 0.04 CUBICAL 6, 2.02, 0.4. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.",
+              "near": "NinthPerch.read/0 · aperture/0 · ordered Near Aperture · area 1.258 EX-TENT² · Near 5.94, 4.02, -3.14 → 7.64, 4.02, -3.14 → 7.64, 4.02, -3.88 → 5.94, 4.02, -3.88 · Far 5.94, 4.14, -3.14 → 7.64, 4.14, -3.14 → 7.64, 4.14, -3.88 → 5.94, 4.14, -3.88.\nEye finite Near MISS · signed t 2 · UV 0.035294118, -2.581081081. Human-directed Light closure stays withdrawn.\nPreview ROOMING/02 / NIL. Actual elected source rooming:pretend/01/pocketing/01 · signed address NIL. LOCK refused · no current prepared material source. \nAcquired receipt TURN 1. Recorded SEVENTH phase {\"prepared\":null,\"office\":\"new-aperture\",\"carried\":0}. A structured phase stands apart from the voluntary Hailing Marble and its permission.\nRE-CLASPING-able Hamburger · PRETEND and Hold → explicit LOCK → deliberate downward sweep or native equivalent → guarded confirmation. Misplaced, stale and ineligible attempts refuse; ordinary source selection is reversible.\nRE-SOUNDING Cup · ENCOUNTERINGMENTING Wharf · invitation RE-SOUNDING, offered return HAILING, material receiving qualified RE-STEPPING. Actual placement, Rod custody and PENDING UN-BUTTONING retain their own qualifications.",
+              "guide": "Whole guiding relation · standing UP 6, 2.02, 0.4 → 6, 2.02, -0.6 · independent Eye 6, 2.02, -1.23.\nGroundward plane normal 0, 0, -1 · Near normal 0, 1, 0 · axis 1, 0, 0 · angle 90°.\nHistorical local guide normal -0.98078528, -0.195090322, 0, angle to Near normal 101.25° in the detached comparison. Same-occurrence whole guide mounting NIL.\nTwo ordered Toes allow roll about their chord. A detached 90° roll moves the crown 1.202446097 EX-TENTS. Direct Doll MISS -3.168151115 EX-TENTS.\nInaugural PUFF furnishes possibility extent and a COB already standing ALONGSIDE WITH. XTI/YTI LOCK, exact Eye referent and Voicing binding await a signed source.",
+              "lily": "FOUR TOWARD THREE TOWARD THREE TOWARD FOUR — OVER ACROSS — FOUR TOWARD THREE TOWARD THREE TOWARD FOUR.\nSame-direction Lily dot 1 · opposed control -1. Paired historical sample addresses 12→24 / 36→48. Workshop endpoint gap 0.662461849 in its source units. Placed Pad pointing 0, 0.707106781, -0.707106781 / 0, 0.707106781, -0.707106781.\nBar 4.8, 4.02, -0.7 → 7.2, 4.02, -0.7 · signed FROM 1, 0, 0, reverse -1, 0, 0. Paired .28 / .28, TWO .14 and SEVEN / TWO retain developing offices. Sqrt(8) 2.828427125 stands separately.\nTHIS ONE MACHINE FOR EVERYONE. Filed paired texts THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. Their Letter order is distinct. Sixteen centered intervals retain 17 addresses. Physical face-local and Bar-to-letter Resolutioning NIL.\nXXV synthetic common Screen line 4 EX-TENTS, area 0, normals 50.986759909° apart. Rail, R29 YT append and FOR/FOUR retain their sources.",
+              "vertical": "Selected vertical helical from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.238682104 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.184402377 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "lateral": "Selected lateral Table-level image from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.184402377 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.238682104 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "teacher": "Furnishing Traversaling · Teacher fashions and appoints a Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nCurrent comparison chart B, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit.",
+              "student": "Traversaling Furnishing · Student voluntarily regards an appointed Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nCurrent comparison chart B, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit."
+            },
+            "A": {
+              "plan": "Fixed Groundward hub 3, 0, -3 · NINTH 1.97, 3.91, -1 · Floor 3, 0, -3 · roof 3, 6, -3.\nSeat 3, 1, -3, Sacral PITTONING 3, 1.1, -3.175, ordered hips 3.187101452, 1.18, -3.121679772 → 2.842418738, 1.18, -3.06090291, bodily Eye 3, 1.63, -3. Camera controls retain a separate regard.\nSurveyed ROOMING bearings ROOMING/01 50.710593137° · ROOMING/02 18.434948823° · ROOMING/03 -29.054604099° · ROOMING/04 -78.690067526° · ROOMING/05 -144.462322208° · ROOMING/06 156.801409486° · ROOMING/07 122.471192291° · ROOMING/08 84.805571092°.\nROOMING/01 · neighboring bearings 32.275644315° / 34.094977955° · comparative sector 33.185311135°. Comparative neighbors bisected from surveyed bearings, no physical boundary.\nInherited elbows right 2.825, 1.229560712, -2.819113195, left 3.175, 1.229560712, -2.819113195. Right A / left B and U13 retain their own fitment inquiry. Signed transverse line 1, 1.1, -1 → 5, 1.1, -1.\nThrough Gallery Door 3, 1.63, -3 → 4.160935949, 1.63, -2.050143315 → 5.321871898, 1.63, -1.100286629 → 6.560203576, 1.63, -0.087106165 · finite comparison HIT. Pocketing rooming:pretend/01/pocketing/01 UPON Situationing Stage · prepared signed center 4.160935949, 1.63, -2.050143315.\nThe Roundabout Gallery supplies Door and Floor references. The particular Pocketing carries the Stage prospect. Mounted Stage transfer NIL. measurements.json#/reinspection/roomings.",
+              "computers": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · the device in current use. Native World point NIL.\nTHIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · DOWN UNDER · filed mark 3, 0.462, -3.052. Square Chair, Axle, Cylinder, Cushion and Mixing Region retain the Hamburger and RE-CLASPING office.\nTHIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · UP OVER ACROSS · filed mark 6, 1.5, -2. Main Projectioning Thing furnishes WEDGING TOWARD HERE.\nGrounding EN-Standing-Menting Folder · My personal Folder. Groundward EN-STANDING-MENTING Folder File carries antecedent registration.\nTOWARD Standing Folder File carries the applicable ROOMING appointment. File File is the particular authorized resource revision. Authenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nGrounded HERE 3, 0, -3 · Square, signed axes 1, 0, 0 / 0, 0, -1 / 0, 1, 0. Appointed PRETEND 0.04 CUBICAL 3, 0, -3. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.",
+              "near": "NinthPerch.read/0 · aperture/0 · ordered Near Aperture · area 1.258 EX-TENT² · Near 2.94, 3.54, -1 → 4.64, 3.54, -1 → 4.64, 4.28, -1 → 2.94, 4.28, -1 · Far 2.94, 3.54, -0.88 → 4.64, 3.54, -0.88 → 4.64, 4.28, -0.88 → 2.94, 4.28, -0.88.\nEye finite Near MISS · signed t 2 · UV 0.035294118, -2.581081081. Human-directed Light closure stays withdrawn.\nPreview ROOMING/02 / NIL. Actual elected source rooming:pretend/01/pocketing/01 · signed address NIL. LOCK refused · no current prepared material source. \nAcquired receipt TURN 1. Recorded SEVENTH phase {\"prepared\":null,\"office\":\"new-aperture\",\"carried\":0}. A structured phase stands apart from the voluntary Hailing Marble and its permission.\nRE-CLASPING-able Hamburger · PRETEND and Hold → explicit LOCK → deliberate downward sweep or native equivalent → guarded confirmation. Misplaced, stale and ineligible attempts refuse; ordinary source selection is reversible.\nRE-SOUNDING Cup · ENCOUNTERINGMENTING Wharf · invitation RE-SOUNDING, offered return HAILING, material receiving qualified RE-STEPPING. Actual placement, Rod custody and PENDING UN-BUTTONING retain their own qualifications.",
+              "guide": "Whole guiding relation · standing UP 3, 0, -3 → 3, 1, -3 · independent Eye 3, 1.63, -3.\nGroundward plane normal 0, 1, 0 · Near normal 0, 0, 1 · axis 1, 0, 0 · angle 90°.\nHistorical local guide normal -0.98078528, 0, -0.195090322, angle to Near normal 101.25° in the detached comparison. Same-occurrence whole guide mounting NIL.\nTwo ordered Toes allow roll about their chord. A detached 90° roll moves the crown 1.202446097 EX-TENTS. Direct Doll MISS -3.168151115 EX-TENTS.\nInaugural PUFF furnishes possibility extent and a COB already standing ALONGSIDE WITH. XTI/YTI LOCK, exact Eye referent and Voicing binding await a signed source.",
+              "lily": "FOUR TOWARD THREE TOWARD THREE TOWARD FOUR — OVER ACROSS — FOUR TOWARD THREE TOWARD THREE TOWARD FOUR.\nSame-direction Lily dot 1 · opposed control -1. Paired historical sample addresses 12→24 / 36→48. Workshop endpoint gap 0.662461849 in its source units. Placed Pad pointing 0, 0.707106781, 0.707106781 / 0, 0.707106781, 0.707106781.\nBar 1.8, 1.1, -1 → 4.2, 1.1, -1 · signed FROM 1, 0, 0, reverse -1, 0, 0. Paired .28 / .28, TWO .14 and SEVEN / TWO retain developing offices. Sqrt(8) 2.828427125 stands separately.\nTHIS ONE MACHINE FOR EVERYONE. Filed paired texts THIS ONE MACHINE FOR EVERY ONE and THIS ONE MACHINE FOUR EVERY ONE. Their Letter order is distinct. Sixteen centered intervals retain 17 addresses. Physical face-local and Bar-to-letter Resolutioning NIL.\nXXV synthetic common Screen line 4 EX-TENTS, area 0, normals 50.986759909° apart. Rail, R29 YT append and FOR/FOUR retain their sources.",
+              "vertical": "Selected vertical helical from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.238682104 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.184402377 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "lateral": "Selected lateral Table-level image from one indexed Ring · AtRestGroundwardGallery.read/3 · common ordered Ring samples.\nDeveloped 9.184402377 EX-TENTS · 0 tested finite face crossings in sampled segments. No segment-to-plane cut.\nOther course 9.238682104 EX-TENTS in the same signed chart. Actual occupied over-head/side return and mounted RE-CLASPING NIL.",
+              "teacher": "Furnishing Traversaling · Teacher fashions and appoints a Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nCurrent comparison chart A, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit.",
+              "student": "Traversaling Furnishing · Student voluntarily regards an appointed Lesson from own HERE.\nAuthenticated same source · File garden-notes · revision sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2 · TERM 451f3a2961a1e8c19b644d56642b845645774d9ffcc948e31023395bcd81f981 · address 13 of 31 · reciprocal debit 0.\nCurrent comparison chart A, Door ROOMING/02, prospective Pocketing NIL. Either authenticated Tuple Ship may hold either office. A signed chart has no authority over another owner.\nThe existing Observationing Harbor and private Hailing can furnish an authorized source. RE-SEATING, Billboard Regarding, Taking, Receiving and return have separate authorities. The preview records no offer, acquisition or debit."
+            }
+          },
+          "independentExactReset": true,
+          "rooming02Refused": true,
+          "unchangedMaterial": true
+        },
+        "independentViews": {
+          "A": {
+            "entry": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.35877067027057225,
+              "elevation": 0.48,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -1.3672669071733017,
+                12.699398604151499,
+                13.146045085795473
+              ]
+            },
+            "edited": {
+              "center": [
+                4.5,
+                4,
+                -2.5
+              ],
+              "yaw": -0.9870892009885308,
+              "elevation": 0.16584073464102067,
+              "range": 18.83887161856221,
+              "zoom": 1,
+              "eye": [
+                -11.003956659175717,
+                7.10995086034705,
+                7.740049678458416
+              ]
+            },
+            "restored": true
+          },
+          "B": {
+            "entry": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.3217505543966422,
+              "elevation": 0.7985647826693716,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                4.5,
+                6.5,
+                1.5
+              ]
+            },
+            "edited": {
+              "center": [
+                3,
+                1.63,
+                -3
+              ],
+              "yaw": 0.9500690851146008,
+              "elevation": 1.112724048028351,
+              "range": 6.79830125840272,
+              "zoom": 1,
+              "eye": [
+                5.445527953703246,
+                7.7274415412438096,
+                -1.251429246850349
+              ]
+            },
+            "restored": true
+          }
+        },
+        "genealogy": {
+          "B": {
+            "surveyed": [
+              "Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 1"
+            ],
+            "modes": [
+              "zero",
+              "applied",
+              "opposite_order",
+              "displaced_origin",
+              "lateral_after",
+              "lateral_before"
+            ],
+            "pads": {
+              "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+              "intervals": [
+                [
+                  [
+                    3.6010407640085655,
+                    5.621040764008565,
+                    1.0750000000000002
+                  ],
+                  [
+                    3,
+                    5.869999999999999,
+                    1.2000000000000002
+                  ]
+                ],
+                [
+                  [
+                    2.398959235991435,
+                    5.621040764008566,
+                    1.3250000000000002
+                  ],
+                  [
+                    2.15,
+                    5.02,
+                    1.4500000000000002
+                  ]
+                ]
+              ],
+              "mount": null,
+              "appointed_pair_dot": 1.0000000000000002,
+              "leaf_terminal_tangents": {
+                "returning": [
+                  -0.9226313688465111,
+                  -0.3624623234754152,
+                  0.1318044812637873
+                ],
+                "issuing": [
+                  -0.1669451408235445,
+                  0.8681147322824314,
+                  -0.46744639430592416
+                ]
+              },
+              "lily_points": [
+                {
+                  "point": [
+                    6.5,
+                    3.9299999999999993,
+                    -2.6999999999999997
+                  ],
+                  "pointing": [
+                    0,
+                    0.7071067811865479,
+                    -0.707106781186547
+                  ]
+                },
+                {
+                  "point": [
+                    9.9,
+                    3.0199999999999996,
+                    -2.630000000000001
+                  ],
+                  "pointing": [
+                    0,
+                    0.7071067811865479,
+                    -0.707106781186547
+                  ]
+                }
+              ],
+              "opposed_control_dot": -1.0000000000000002,
+              "stick": [
+                [
+                  6,
+                  4.02,
+                  -2
+                ],
+                [
+                  6,
+                  4.3735533905932735,
+                  -2.3535533905932735
+                ]
+              ],
+              "transport_to_historical_pads": null,
+              "tube_endpoints": [
+                [
+                  6.5,
+                  3.9299999999999993,
+                  -2.6999999999999997
+                ],
+                [
+                  9.9,
+                  3.0199999999999996,
+                  -2.630000000000001
+                ]
+              ],
+              "tube_face_normals": null,
+              "tube_tangents": [
+                [
+                  0,
+                  -1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "exactOffsetRestore": true
+          },
+          "A": {
+            "surveyed": [
+              "Tuple Ship B toward A · Tuple Ship B from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship B toward A · Tuple Ship A regarding from the receiving HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship A from own HERE · ROOMING/01 · TURN 1",
+              "Tuple Ship A toward B · Tuple Ship B regarding from the receiving HERE · ROOMING/01 · TURN 1"
+            ],
+            "modes": [
+              "zero",
+              "applied",
+              "opposite_order",
+              "displaced_origin",
+              "lateral_after",
+              "lateral_before"
+            ],
+            "pads": {
+              "source": "AtRestEmbodying.read/1 · pointer and Lily intervals; CivicInstrument.source/0 · card paths/0",
+              "intervals": [
+                [
+                  [
+                    0.6010407640085654,
+                    -0.675,
+                    0.6010407640085653
+                  ],
+                  [
+                    5.204748896376251e-17,
+                    -0.8,
+                    0.85
+                  ]
+                ],
+                [
+                  [
+                    -0.6010407640085653,
+                    -0.925,
+                    0.6010407640085654
+                  ],
+                  [
+                    -0.85,
+                    -1.05,
+                    1.0409497792752501e-16
+                  ]
+                ]
+              ],
+              "mount": null,
+              "appointed_pair_dot": 1.0000000000000002,
+              "leaf_terminal_tangents": {
+                "returning": [
+                  -0.9226313688465112,
+                  -0.1318044812637874,
+                  -0.3624623234754154
+                ],
+                "issuing": [
+                  -0.16694514082354464,
+                  0.4674463943059242,
+                  0.8681147322824313
+                ]
+              },
+              "lily_points": [
+                {
+                  "point": [
+                    3.5,
+                    3.0999999999999996,
+                    -1.0900000000000003
+                  ],
+                  "pointing": [
+                    0,
+                    0.707106781186547,
+                    0.7071067811865481
+                  ]
+                },
+                {
+                  "point": [
+                    6.9,
+                    3.0300000000000007,
+                    -2
+                  ],
+                  "pointing": [
+                    0,
+                    0.707106781186547,
+                    0.7071067811865481
+                  ]
+                }
+              ],
+              "opposed_control_dot": -1.0000000000000002,
+              "stick": [
+                [
+                  3,
+                  2.4,
+                  -1
+                ],
+                [
+                  3,
+                  2.7535533905932734,
+                  -0.6464466094067259
+                ]
+              ],
+              "transport_to_historical_pads": null,
+              "tube_endpoints": [
+                [
+                  3.5,
+                  3.0999999999999996,
+                  -1.0900000000000003
+                ],
+                [
+                  6.9,
+                  3.0300000000000007,
+                  -2
+                ]
+              ],
+              "tube_face_normals": null,
+              "tube_tangents": [
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "exactOffsetRestore": true
+          }
+        },
+        "disabledSweep": true,
+        "explicitPreparedReclasp": true,
+        "reclaspStatusVisible": false,
+        "exactConjointReturn": true,
+        "reload": true
+      }
+    ]
+  },
+  "candidateReciprocalLesson": {
+    "build": "277d9cbadd44247c5246e97564394be628b4db94",
+    "records": [
+      {
+        "direction": "A owner to B owner",
+        "source": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "term": "5da9e9b2e7986575e941cf991ad0972cbd0b0b128a8025a8dc1c040cc50755cc",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "optInReadOnly": true,
+        "addressedDerivativeWithheld": true,
+        "foreignGrantNotInferred": true,
+        "withdrawnRefused": true,
+        "materialTurns": [
+          0,
+          0
+        ],
+        "exactReturn": true
+      },
+      {
+        "direction": "B owner to A owner",
+        "source": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "term": "17961103dce42c5df51c687d6493da95c86823d86b350bfba95bdbe328a0b6a8",
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "optInReadOnly": true,
+        "addressedDerivativeWithheld": true,
+        "foreignGrantNotInferred": true,
+        "withdrawnRefused": true,
+        "materialTurns": [
+          0,
+          0
+        ],
+        "exactReturn": true
+      }
+    ],
+    "eachApproachedBothStageOfficesBFirst": true
   }
 }
