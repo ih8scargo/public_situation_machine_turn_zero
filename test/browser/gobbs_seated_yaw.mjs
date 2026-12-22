@@ -614,19 +614,81 @@ async function preparedCage(profile) {
   return {a, b, firstEqualGlyphUnbound: true}
 }
 
+async function prospectiveLesson(fixture) {
+  const a = await approach(fixture.teacher, false)
+  const b = await approach(fixture.pupil, true)
+  const firstA = await a.state()
+  const firstB = await b.state()
+  const offer = async (teacher, recipient, chart, words) => {
+    await teacher.enter()
+    if (chart === "B") await teacher.change("B")
+    const tuple = teacher.panel.locator("[data-conjoint-tupleship]")
+    await teacher.open(tuple)
+    await teacher.press(tuple.getByRole("button", {name: "Inspect the Situationing Stage and Near Aperture"}))
+    const plate = tuple.locator("[data-tuple-stage-plate]")
+    await plate.getByRole("combobox", {name: "Regarding plate"}).selectOption("lesson")
+    const source = await plate.locator("[data-stage-reading]").textContent()
+    assert.match(source, /Teacher fashions.*File .* TERM/s)
+    await teacher.press(teacher.action("return"))
+    await teacher.open(teacher.page.locator("#at-rest-understage"))
+    const panel = teacher.page.locator("[data-en-conditioning]")
+    await teacher.open(panel)
+    await panel.locator("[data-en-conditioning-pupil]").fill(recipient)
+    await panel.locator("[data-en-conditioning-gallery]").fill(words)
+    await teacher.press(panel.locator('[data-docent="furnishing-conditioning-preview"]'))
+    await panel.locator("[data-en-conditioning-status]").getByText(/Prepared locally/).waitFor()
+    await teacher.press(panel.locator("[data-en-conditioning-offer]"))
+    await panel.locator("[data-en-conditioning-status]").getByText(/Invitation ready/).waitFor()
+    const invitation = await panel.locator("[data-en-conditioning-invitation]").inputValue()
+    await teacher.press(panel.locator('[data-docent="furnishing-conditioning-return"]'))
+    return {invitation, source}
+  }
+  const read = async (student, invitation, words) => {
+    await student.open(student.page.locator("#at-rest-understage"))
+    const panel = student.page.locator("[data-en-conditioning]")
+    await student.open(panel)
+    await panel.locator("[data-en-conditioning-invitation]").fill(invitation)
+    await student.press(panel.locator('[data-docent="furnishing-conditioning-gallery"]'))
+    const reading = panel.locator("[data-en-conditioning-gallery-reading]")
+    await reading.getByText(words, {exact: true}).waitFor()
+    const result = await reading.textContent()
+    assert.match(result, /FROM OVER ACROSS THERE TOWARD HERE · TURN 0/)
+    await student.press(panel.locator('[data-docent="furnishing-conditioning-return"]'))
+    assert.equal(await reading.textContent(), "")
+    return result
+  }
+  const aToB = await offer(a, fixture.pupil, "A", "Synthetic Lesson A toward B")
+  const bRead = await read(b, aToB.invitation, "Synthetic Lesson A toward B")
+  const bToA = await offer(b, fixture.teacher, "B", "Synthetic Lesson B toward A")
+  const aRead = await read(a, bToA.invitation, "Synthetic Lesson B toward A")
+  assert.notEqual(aToB.source, bToA.source)
+  assert.deepEqual(await a.state(), firstA)
+  assert.deepEqual(await b.state(), firstB)
+  await a.context.close()
+  await b.context.close()
+  return {a: {source: aToB.source, read: bRead}, b: {source: bToA.source, read: aRead}, bothRetained: true}
+}
+
 try {
-  const b = await witness(fixture.pupil, true, "B")
-  const a = await witness(fixture.teacher, false, "A")
-  assert.deepEqual(a.filedB, b.filedB)
-  const seventeen = await archived(retained.pupil, 17, "B")
-  const thirtyOne = await archived(retained.teacher, 31, "A")
-  const cageFixture = process.env.PSM_CR163_CAGE_FIXTURE
-  const cage = cageFixture ? await preparedCage(JSON.parse(await readFile(cageFixture, "utf8")).successor) : null
-  assert.deepEqual(errors, [])
-  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne], cage
-  }))
-  console.log("CR-163 ordinary independent A/B Regarding ·", build)
+  if (process.env.PSM_CR167_LESSON_FIXTURE) {
+    const lessons = JSON.parse(await readFile(process.env.PSM_CR167_LESSON_FIXTURE, "utf8"))
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, lessons: await prospectiveLesson(lessons)}))
+    assert.deepEqual(errors, [])
+    console.log("CR-167 reciprocal prospective Lesson ·", build)
+  } else {
+    const b = await witness(fixture.pupil, true, "B")
+    const a = await witness(fixture.teacher, false, "A")
+    assert.deepEqual(a.filedB, b.filedB)
+    const seventeen = await archived(retained.pupil, 17, "B")
+    const thirtyOne = await archived(retained.teacher, 31, "A")
+    const cageFixture = process.env.PSM_CR163_CAGE_FIXTURE
+    const cage = cageFixture ? await preparedCage(JSON.parse(await readFile(cageFixture, "utf8")).successor) : null
+    assert.deepEqual(errors, [])
+    await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
+      build, route: entrance.replace(/^https?:\/\/[^/]+/, ""), witnesses: [b, a], retained: [seventeen, thirtyOne], cage
+    }))
+    console.log("Ordinary independent A/B Regarding ·", build)
+  }
 } finally {
   await browser.close()
 }

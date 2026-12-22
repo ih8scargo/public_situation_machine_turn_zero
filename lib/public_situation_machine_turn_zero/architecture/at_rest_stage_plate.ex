@@ -5,7 +5,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     AtRestEmbodying,
     AtRestRestep,
     CardRelationings,
-    ClaspedSections,
     Computatorium,
     ProjectioningManifold
   }
@@ -18,7 +17,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
   def read(tuple, reading, cards) do
     chart = tuple.chart
     sign = &CardRelationings.point(&1, chart)
-    vector = &ClaspedSections.vector(&1, chart)
     gallery = tuple.reciprocal_gallery.views[chart]
     floor = tuple.center.frames.machine
     aperture = tuple.ninth_crossing.aperture
@@ -51,6 +49,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       build: tuple.state.build,
       turn: tuple.state.turn,
       frame: floor,
+      cubical: Map.take(tuple.cubical.cubical, [:source, :edge, :center]),
       seat: body["seat"],
       sacral: body["sacral"],
       hips: [body["Lhip"], body["Rhip"]],
@@ -99,7 +98,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
         whole_guide_to_material: nil
       },
       courses: courses(tuple, near),
-      reciprocal: lily(tuple, cards, vector),
+      reciprocal: lily(tuple, cards),
       admitted: %{
         position: tuple.ninth_crossing.where,
         received: Map.take(tuple.state, [:acquired, :material]),
@@ -166,7 +165,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
     end)
   end
 
-  defp lily(tuple, cards, vector) do
+  defp lily(tuple, cards) do
     inherited = AtRestEmbodying.read(cards).lily
     pads = tuple.groundward_gallery.lily
     {first, second} = List.to_tuple(pads.intervals)
@@ -194,7 +193,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStagePlate do
       bar: [bar_from, bar_to],
       bar_direction: unit(bar),
       bar_reverse: unit(scale(bar, -1)),
-      returned_axes: vector.([1, 0, 0]),
       phrase: "THIS ONE MACHINE FOR EVERYONE",
       filed_for: "THIS ONE MACHINE FOR EVERY ONE",
       filed_four: "THIS ONE MACHINE FOUR EVERY ONE",

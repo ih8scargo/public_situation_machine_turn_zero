@@ -101,7 +101,7 @@ export class AtRestStagePlate {
       `THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · UP OVER ACROSS · filed mark ${point(data.computers.pretend_pretend?.point?.signed)}. Main Projectioning Thing furnishes WEDGING TOWARD HERE.`,
       `Grounding EN-Standing-Menting Folder · ${documents.folder?.label ?? "owner-local reference unavailable"}. Groundward EN-STANDING-MENTING Folder File carries antecedent registration.`,
       `TOWARD Standing Folder File carries the applicable ROOMING appointment. File File is the particular authorized resource revision. ${selected}`,
-      `Grounded HERE ${point(data.frame.origin)} · Square, signed axes ${data.frame.axes.map(point).join(" / ")}. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.`
+      `Grounded HERE ${point(data.frame.origin)} · Square, signed axes ${data.frame.axes.map(point).join(" / ")}. Appointed PRETEND ${number(data.cubical.edge)} CUBICAL ${point(data.cubical.center)}. The Folder and actual device receive no placement in that Square. Mounted PINNING NIL.`
     ]
     const near = [
       `${data.opening.source} · area ${number(data.opening.area)} EX-TENT² · Near ${path(data.opening.near)} · Far ${path(data.opening.far)}.`,
@@ -127,7 +127,7 @@ export class AtRestStagePlate {
     const l = data.reciprocal
     const lily = [
       "FOUR TOWARD THREE TOWARD THREE TOWARD FOUR — OVER ACROSS — FOUR TOWARD THREE TOWARD THREE TOWARD FOUR.",
-      `Same-direction Lily dot ${number(l.directions_dot)} · opposed control ${number(l.opposed_dot)}. Paired historical sample addresses ${l.historical.map(row => row.addresses.join("→")).join(" / ")}. Signed endpoint gap ${number(l.gap)} EX-TENTS.`,
+      `Same-direction Lily dot ${number(l.directions_dot)} · opposed control ${number(l.opposed_dot)}. Paired historical sample addresses ${l.historical.map(row => row.addresses.join("→")).join(" / ")}. Workshop endpoint gap ${number(l.gap)} in its source units. Placed Pad pointing ${l.pads.map(pad => point(pad.pointing)).join(" / ")}.`,
       `Bar ${path(l.bar)} · signed FROM ${point(l.bar_direction)}, reverse ${point(l.bar_reverse)}. Paired .28 / .28, TWO .14 and SEVEN / TWO retain developing offices. Sqrt(8) ${number(l.distinct_diagonal)} stands separately.`,
       `${l.phrase}. Filed paired texts ${l.filed_for} and ${l.filed_four}. Their Letter order is distinct. Sixteen centered intervals retain 17 addresses. Physical face-local and Bar-to-letter Resolutioning NIL.`,
       `XXV synthetic common Screen line ${l.separate_screen_line.extent} EX-TENTS, area ${l.separate_screen_line.area}, normals ${number(l.separate_screen_line.normals_degrees)}° apart. Rail, R29 YT append and FOR/FOUR retain their sources.`
@@ -171,10 +171,17 @@ export class AtRestStagePlate {
       for (const face of [data.opening.near, data.opening.far]) line(face, 0x83d8ba, {closed: true})
       if (data.opening.eye?.finite) dot(data.opening.eye.finite.point, 0xf39a89)
     }
-    if (state.plate === "guide") line(data.guide.historical_loop, 0xa798d3)
+    if (state.plate === "guide") {
+      line(data.frame.boundary, 0xa798d3, {closed: true})
+      line([data.guide.standing_up.from, data.guide.standing_up.toward], 0xefbd79)
+    }
     if (state.plate === "courses") line(course.path, 0xefbd79, {dashed: true})
     if (state.plate === "lily") {
-      for (const interval of data.reciprocal.endpoints) line(interval, 0xefbd79)
+      for (const pad of data.reciprocal.pads) {
+        dot(pad.point, 0xefbd79)
+        const toward = pad.point.map((value, i) => value + .35 * pad.pointing[i])
+        line([pad.point, toward], 0xefbd79)
+      }
       line(data.reciprocal.bar, 0x83d8ba)
     }
     if (state.plate === "lesson") line(state.role === "teacher" ? door.from_here : door.toward_here, 0x95bcde)
