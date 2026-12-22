@@ -948,3 +948,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [TWO LEAVES AT SIX ALONG THROUGH FIVE Receiving Return](earline-head-cr173-six/receiving.md).
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [TWO LEAVES AT SIX ALONG THROUGH FIVE signed Return](earline-head-cr173-six/README.md) · six interior crossings at two plan points, whole-course reciprocal inverse, separate leaf limits, and ordinary PRETEND Return.
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Loading the Machine · SCOOP, Hand and Sail Cloth Receiving Return](earline-head-cr173-scoop/receiving.md).
