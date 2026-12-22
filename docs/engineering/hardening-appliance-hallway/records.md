@@ -842,6 +842,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Two Toe Stitchings and COB Return Engineering Return](earline-tail-cr166-toe-stitchings/README.md) · [signed evidence](earline-tail-cr166-toe-stitchings/evidence.json) · sealed Airiness re-anchor and exact CR-166 replay, both owners B first, fixed candidate coordinates through COB Return and distinct /02 fit held.
 - CR-166 · EARLINE FROM HERE, Head A · [Toe Stitchings and COB Return Receiving](earline-head-cr166-receiving.md) · [Independent Engineering Return](earline-head-cr166.md) · [Connected and signed evidence](earline-head-cr166.json) · entering 5d4c8f0f and sealed 7c589b5f independently replayed.
 
-- Continuing CR-166 · EARLINE FROM HERE, Head A · [Hailing Marble and Wharf Receiving](earline-head-cr166-wharf-receiving.md).
+- Continuing CR-166 · EARLINE FROM HERE, Head A · [Hailing Marble and Wharf Receiving](earline-head-cr166-wharf-receiving.md) · [Independent Wharf Return](earline-head-cr166-wharf.md) · [Signed evidence](earline-head-cr166-wharf.json).
 
 - Continuing CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Hailing Marble and Wharf Receiving Return](earline-tail-cr166-wharf/receiving.md) · B first, authorized Hailing and exact Return.
