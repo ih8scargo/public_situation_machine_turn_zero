@@ -926,3 +926,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 · EARLINE FROM HERE, Head A · [W S-E-A-M, held U13, PUSH/PULL and curved Netting](earline-head-cr173-w-seam/README.md) · [W sweep](earline-head-cr173-w-seam/w-seam.svg), [finite Tip and Netting](earline-head-cr173-w-seam/netting.svg) and [signed evidence](earline-head-cr173-w-seam/evidence.json).
 
 - Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Preceding Loop and Projectioning Crossing RE-PLATINGS Receiving Return](earline-head-cr173-replatings/receiving.md).
+
+- Continuing CR-173 / CR-168 · EARLINE FROM HERE, Head A · [Round ONE RE-PLATINGS signed Return](earline-head-cr173-replatings/README.md) · preceding loop THROUGH invariant Stitch, projected Crossing and finite section, current ordinary NINTH.

@@ -37,3 +37,7 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 [HALF FOR HERE, HALF FOR OVER ACROSS and COB Tip](half-cob.md) adds five source Platings on the Groundward and prepared HALFs, finite Tip comparisons, Sacral PITTONING, ROOMING and the same elected COB.
 
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**
+
+## CR-173 / CR-168 · Round ONE RE-PLATINGS
+
+[Head A Return](../earline-head-cr173-replatings/README.md) · [Preceding loop](../earline-head-cr173-replatings/preceding-loop.svg) · [Projectioning plan](../earline-head-cr173-replatings/plan.svg) · [Finite section and Table](../earline-head-cr173-replatings/section.svg) · [Ordinary NINTH](../earline-head-cr173-replatings/ninth.svg).
