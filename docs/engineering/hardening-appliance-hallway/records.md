@@ -904,3 +904,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - CR-172 Round ONE · EARLINE FROM HERE, Head A · [First Touch, Two HALVES and PRETENDING Bar Receiving Return](earline-head-cr172/receiving.md).
 
 - CR-172 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [First Touch, two HALFs and PRETENDING Bar Receiving Return](../../architecture/inspectioning/one-working-machine/cr172-tail-b/receiving.md).
+
+- CR-172 Round ONE · EARLINE FROM HERE, FROM HERE, Tail B · [First Touch OFFSET, two HALFs and PRETENDING Bar](../../architecture/inspectioning/one-working-machine/cr172-tail-b/README.md) · four signed SVG Platings, ordinary delivery controls and consequential registration held.
