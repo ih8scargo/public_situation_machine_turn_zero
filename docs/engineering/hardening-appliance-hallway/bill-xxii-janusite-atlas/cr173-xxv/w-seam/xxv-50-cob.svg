@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="724" viewBox="0 0 360 724" role="img" aria-labelledby="title">
+<title id="title">B’s PULL and the COB</title>
+<rect width="360" height="724" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-173W  /  XXV-50  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">B’s PULL and the COB</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Separate Bar and Tunnel comparisons</text>
+<rect x="12" y="101" width="336" height="160" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">Same Bar source · opposite held ends</text>
+<polyline points="146.55,140.31 174.70,139.50 199.50,147.30 219.07,163.12 231.82,185.78 236.83,213.49" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polyline points="146.55,140.31 172.00,152.37 190.56,170.58 200.81,193.55 201.89,219.54 193.77,246.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="236.83,213.49 219.79,191.08 198.13,176.67 173.52,171.46 147.88,175.77 123.17,189.27" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="17.00" y="293.00" font-size="16" font-weight="700" fill="#14605e">Inverse belongs to the elected path</text>
+<text x="17.00" y="315.00" font-size="14" font-weight="400" fill="#173849">Changing held end and sign differs by 0.570893.</text>
+<text x="17.00" y="335.00" font-size="14" font-weight="400" fill="#173849">Restore the same held end and reverse its angle.</text>
+<text x="17.00" y="355.00" font-size="14" font-weight="400" fill="#173849">B’s Hailing and Tail keep their own source.</text>
+<rect x="12" y="390" width="336" height="165" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="411.00" font-size="14" font-weight="700" fill="#14605e">Civic tunnel line · the Ground control</text>
+<polyline points="192.21,454.42 179.62,454.42 170.56,454.42 186.42,497.71 194.47,497.71 197.49,497.71 197.49,497.71 197.49,540.50 154.20,540.50 154.20,540.50 145.47,519.97 144.13,516.84 142.80,513.71 143.63,509.29 143.63,502.50 143.63,495.45 153.70,491.42 153.70,491.42 153.65,491.44 153.53,491.49 153.34,491.57 153.09,491.69 152.79,491.83 152.46,491.99 151.37,492.55 151.37,492.55 181.89,495.45 181.89,428.50 202.48,428.50 202.48,428.50 202.48,441.38 219.64,441.38 169.30,428.50 169.30,456.19 169.30,456.19" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="137.84,532.45 222.16,532.45" fill="none" stroke="#52616d" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="197.49" cy="532.45" r="3.2" fill="#a33e21"/>
+<circle cx="150.78" cy="532.45" r="3.2" fill="#a33e21"/>
+<text x="17.00" y="587.00" font-size="16" font-weight="700" fill="#14605e">A Regarding path is kept in scope</text>
+<text x="17.00" y="609.00" font-size="14" font-weight="400" fill="#173849">The civic line crosses Ground twice.</text>
+<text x="17.00" y="629.00" font-size="14" font-weight="400" fill="#173849">It refuses substitution as the COB route.</text>
+<text x="17.00" y="649.00" font-size="14" font-weight="400" fill="#173849">Elbow comparisons keep finite refusals.</text>
+<text x="17.00" y="669.00" font-size="14" font-weight="400" fill="#173849">No fitted TIP clearance or automatic catch.</text>
+<text x="17.00" y="689.00" font-size="14" font-weight="400" fill="#173849">The COB never touches Ground.</text>
+</g>
+</svg>

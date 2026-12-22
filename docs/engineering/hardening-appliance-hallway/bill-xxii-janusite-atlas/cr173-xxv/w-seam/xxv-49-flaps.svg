@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="634" viewBox="0 0 360 634" role="img" aria-labelledby="title">
+<title id="title">One flap at a time</title>
+<rect width="360" height="634" fill="#fbfaf3"/>
+<g font-family="system-ui, sans-serif">
+<text x="17.00" y="28.00" font-size="14" font-weight="700" fill="#14605e">CR-173W  /  XXV-49  ·  ROUND ONE</text>
+<text x="17.00" y="60.00" font-size="24" font-weight="700" fill="#173849">One flap at a time</text>
+<text x="17.00" y="84.00" font-size="14" font-weight="400" fill="#173849">Invariant COMMON STITCH</text>
+<rect x="12" y="101" width="336" height="176" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="122.00" font-size="14" font-weight="700" fill="#14605e">HERE alone · first stock boundary</text>
+<polyline points="239.36,139.50 239.36,139.50 120.64,171.65 120.64,171.65 239.36,139.50" fill="none" stroke="#a33e21" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="239.36,139.50 239.36,139.50 239.36,262.50 239.36,262.50 239.36,139.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="239.36" cy="139.50" r="3.2" fill="#173849"/>
+<text x="245.36" y="151.50" font-size="12" font-weight="700" fill="#173849">W</text>
+<rect x="12" y="289" width="336" height="176" rx="9" fill="#e9f0ef"/>
+<text x="22.00" y="310.00" font-size="14" font-weight="700" fill="#14605e">MONITOR alone · first stock boundary</text>
+<polyline points="255.13,327.50 255.13,327.50 168.82,450.50 168.82,450.50 255.13,327.50" fill="none" stroke="#534393" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="255.13,327.50 255.13,327.50 104.87,327.50 104.87,327.50 255.13,327.50" fill="none" stroke="#14605e" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="255.13" cy="327.50" r="3.2" fill="#173849"/>
+<text x="261.13" y="339.50" font-size="12" font-weight="700" fill="#173849">W</text>
+<text x="17.00" y="497.00" font-size="16" font-weight="700" fill="#14605e">Same W axis, two different sweeps</text>
+<text x="17.00" y="519.00" font-size="14" font-weight="400" fill="#173849">HERE first hits Seat-back at 15.154068°.</text>
+<text x="17.00" y="539.00" font-size="14" font-weight="400" fill="#173849">Monitor first hits bar 01 at 35.059427°.</text>
+<text x="17.00" y="559.00" font-size="14" font-weight="400" fill="#173849">Restore the first leaf before electing the other.</text>
+<text x="17.00" y="579.00" font-size="14" font-weight="400" fill="#173849">U proxy stands 4.102339 from W axis.</text>
+<text x="17.00" y="599.00" font-size="14" font-weight="400" fill="#173849">Actual Stitch, mounting and Toe paths open.</text>
+</g>
+</svg>
