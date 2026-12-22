@@ -156,6 +156,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRelationRegister do
       ),
       row(
         "Elected Regarding",
+        "FIVE with finite Screen challenge",
+        :miss,
+        "The two molded rays resolve at prepared FIVE",
+        "The finite Screen has its own footprint and remains ALONGSIDE WITH",
+        "A common target and a finite interception are different tests. Both signed incoming rays miss the finite Screen in this prepared trial.",
+        cases.five.target.source,
+        from: hd(cases.five.rays).origin,
+        toward: cases.five.resolve.point,
+        margin: Enum.min(Enum.map(cases.five.screen, & &1.margin))
+      ),
+      row(
+        "Elected Regarding",
         "Second reference withheld",
         :unknown,
         "Test the effect of withholding the right modeled reference",

@@ -6,9 +6,9 @@ const result = value => ({hit: "HIT", miss: "MISS", unknown: "UNKNOWN", not_due:
   behind: "MISS · behind origin", parallel: "MISS · parallel", skew: "MISS · skew", resolved: "Resolved"})[value] ?? value
 
 const principalRoles = {
-  thing: ["Thing OVER ACROSS", "The finite Screen and the two modeled Eye references stand ALONGSIDE WITH."],
-  screen: ["Finite Screen", "The Thing OVER ACROSS is the counterpart. Ordered Screen edges supply the finite support."],
-  head: ["FOR Head", "The bodily Eye and signed receiver frame stand ALONGSIDE WITH. A Head endpoint has its own source."]
+  thing: ["Thing OVER ACROSS", "Seated Regarding FROM HERE", "The finite Screen and the two modeled Eye references stand ALONGSIDE WITH."],
+  screen: ["Finite Screen", "Thing OVER ACROSS", "Ordered Screen edges supply the finite support."],
+  head: ["FOR Head", "Tail or prepared receiving reference", "The bodily Eye and signed receiver frame stand ALONGSIDE WITH. A Head endpoint has its own source."]
 }
 
 export class AtRestFourPoints {
@@ -53,10 +53,10 @@ export class AtRestFourPoints {
     const {upper, lower, conditions} = data
     const selected = upper.cases[f.case.value]
     const points = data.candidates[f.candidate.value]
-    const [principal, alongside] = principalRoles[f.principal.value]
+    const [principal, counterpart, alongside] = principalRoles[f.principal.value]
     const native = point => this.tuple.native(point)
     const layer = this.tuple.layer
-    const thing = upper.thing.point
+    const thing = selected.target.point
     const screen = upper.screen.center
     const filedHead = data.candidates.head_eye[1]?.point
 
@@ -84,7 +84,7 @@ export class AtRestFourPoints {
     f.status.textContent = `View ${data.chart} · principal ${principal} · ${selected.label} · ${result(selected.resolve.result)} · TURN ${data.turn}.`
     f.reading.textContent = [
       `${data.authority} · ${data.build} · signed axes ${data.frame.axes.map(format).join(" / ")}. All measures EX-TENT unless stated.`,
-      `Principal ${principal}. ${alongside}`,
+      `Principal ${principal}. Counterpart ${counterpart}. ${alongside}`,
       ...points.map(point => `${point.name} · ${point.kind.replaceAll("_", " ")} · ${format(point.point)} · ${point.source}.`),
       `Actual modeled single Eye ${format(nativeEye.origin)} direction ${format(nativeEye.direction)}. Shaft tip ${format(upper.eye_tip)}. Transverse drawing attachments ${upper.drawing_points.length} remain drawing marks. Card pairedEyes are chart-local optical references.`,
       `Native Eye–Sacral resolver ${format(upper.native.cross)} · parameters ${format(upper.native.rayParameters)} · residual ${number(upper.native.residual)}. Sacral Ray ${format(nativeSacral.origin)} direction ${format(nativeSacral.direction)}. Independent Projectioning Light ${format(nativeLight.origin)} direction ${format(nativeLight.direction)}.`,
@@ -93,7 +93,7 @@ export class AtRestFourPoints {
         const hit = selected.screen[i]
         return `Ray ${i + 1} from ${format(ray.origin)} direction ${format(ray.direction)}. Finite Screen ${result(hit.result)} · point ${format(hit.cut?.point)} · signed t ${number(hit.cut?.parameter)} · UV ${format(hit.cut?.uv)} · margin ${number(hit.margin)}.`
       }),
-      `Resolved point ${format(selected.resolve.point)}, signed parameters ${format(selected.resolve.parameters)}, residual ${number(selected.resolve.residual)}. Screen center ${format(screen)} · ${upper.screen.source}. Thing ${format(thing)} · ${upper.thing.source}. Distance from the Thing ${number(selected.separation_from_thing)}.`,
+      `Resolved point ${format(selected.resolve.point)}, signed parameters ${format(selected.resolve.parameters)}, residual ${number(selected.resolve.residual)}. Screen center ${format(screen)} · ${upper.screen.source}. Thing ${format(thing)} · ${selected.target.source}. Distance from the selected target ${number(selected.target_residual)}.`,
       `Seat ${format(lower.seat)}, sacral pivot ${format(lower.pivot)} axis ${format(lower.signed_pivot_axis)}. Native XT ${format(hips.native.XT)} and YT ${format(hips.native.YT)}. Centered PRETEND XT ${format(hips.centered.XT)} and YT ${format(hips.centered.YT)} retain YT-higher readiness. Upper span ${number(lower.eye_pair_span)} and lower span ${number(lower.centered_span)} have separate offices. HALF FOR HERE and HALF FOR PRETENDING appoint no measured ratio.`,
       `Actual native state · TURN ${data.turn}, ${actual?.token ? "Projectioning Cross locked" : "no active Projectioning Cross lock"}. ${conditions.particular_Wall ? "Current Wall election evidenced" : "Wall election not evidenced"}. Other owner's election NIL in this reading. ${account}`,
       "The modeled Eye comparison sets no requirement on eyesight, position or manner of Regarding."
@@ -163,7 +163,7 @@ export class AtRestFourPoints {
       ...cob.inscription,
       `Established short title ${cob.short}. ${study === "keyboard"
         ? `Curved margin ${number(entry.curved)} · chord margin ${number(entry.chord)} · signed gain ${number(entry.gain)}. ${entry.source}.`
-        : `FROM ${format(entry.from)} TOWARD ${format(entry.toward)} · OUT axis ${format(entry.axis)} · OUT ${number(entry.out)} · UP ${number(entry.up)} · transverse ${number(entry.transverse)} · chord ${number(entry.chord)} · developed ${number(entry.developed)} EX-TENT.`}`,
+        : `FROM ${format(entry.from)} TOWARD ${format(entry.toward)} · OUT axis ${format(entry.axis)} · OUT ${number(entry.out)} · UP ${number(entry.up)} · transverse ${number(entry.transverse)} · chord ${number(entry.chord)} · developed ${number(entry.developed)} EX-TENT. ${entry.sampled_out ? "Sampled OUT bounds " + format(entry.sampled_out) + " EX-TENT." : ""}`}`,
       "Actual signed mounted TENTH extremity and common support remain unregistered. Paired approach requires each owner’s evidence."
     ].join("\n")
   }

@@ -41,13 +41,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFourPointsTest do
     assert u.thing.resolve.residual < 1.0e-9
     refute u.thing.resolve.point == u.screen.resolve.point
     assert Enum.all?(u.thing.screen, &(&1.result == :hit))
+    assert u.five.resolve.result == :resolved
+    assert Enum.all?(u.five.screen, &(&1.result == :miss and &1.margin < 0))
     assert u.parallel.resolve.result == :parallel
     assert Enum.all?(u.parallel.screen, &(&1.result == :hit))
     assert u.skew.resolve.result == :skew
     assert u.behind.resolve.result == :behind
     assert u.withheld.resolve.result == :unknown
     assert Enum.all?(u.outside.screen, &(&1.result == :miss and &1.margin < 0))
-    assert_in_delta u.displaced.separation_from_thing, 0.25, 1.0e-9
+    assert_in_delta u.displaced.target_residual, 0.25, 1.0e-9
 
     for {{_, forward}, {_, reciprocal}} <- Enum.zip(Enum.sort(u), Enum.sort(b.upper.cases)) do
       assert forward.resolve.result == reciprocal.resolve.result

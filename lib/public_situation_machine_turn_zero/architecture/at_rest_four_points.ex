@@ -36,11 +36,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFourPoints do
     right = add(eye, vector.([0.03, 0, 0]))
     screen_pair = lines(left, right, screen.center)
     thing_pair = lines(left, right, target.point)
+    five = tuple.groundward_gallery.projection.fifth
     moved_thing = add(target.point, vector.([0.25, 0, 0]))
 
     cases = [
       {:screen, "Screen interception", screen_pair},
-      {:thing, "Thing OVER ACROSS through Screen", thing_pair},
+      {:thing, "Working Table THROUGHBY Screen", thing_pair},
+      {:five, "FIVE OVER ACROSS with finite Screen challenge", lines(left, right, five)},
       {:displaced, "Supporting target displaced +.25 across", lines(left, right, moved_thing)},
       {:withheld, "Second reference withheld", [hd(thing_pair)]},
       {:parallel, "Parallel directions",
@@ -57,13 +59,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFourPoints do
       Map.new(cases, fn {key, label, rays} ->
         result = resolve(rays)
 
+        intended =
+          case key do
+            :screen -> %{point: screen.center, source: screen.source}
+            :five -> %{point: five, source: tuple.groundward_gallery.projection.source}
+            _ -> target
+          end
+
         {key,
          %{
            label: label,
+           target: intended,
            rays: rays,
            resolve: result,
            screen: Enum.map(rays, &incidence(screen, &1)),
-           separation_from_thing: if(result.point, do: norm(sub(result.point, target.point)))
+           target_residual: if(result.point, do: norm(sub(result.point, intended.point)))
          }}
       end)
 
