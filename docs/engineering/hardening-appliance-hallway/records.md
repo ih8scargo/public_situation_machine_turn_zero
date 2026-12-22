@@ -1763,3 +1763,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXVI · Continuing CR-173 · Two Purchases
 
 [ZEROETH](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7970549559) · [Forward staging and reciprocal handoff](../../architecture/inspectioning/one-working-machine/round-one/cr173-two-purchases.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr173-two-purchases/return.json). The earlier Monitor and TABLE operands reconstruct the two-center distance. The explicit guide, reserve and contact tests add a reproducible reversible alternative and a finite lower-rim refusal. Current owner-local geometry remains unregistered across the mounted receiver.
+
+## Bill Green the Twenty-Fifth · Standing-Down after CR-173 Two Purchases
+
+[Standing-Down Handoff](bill-xxii-janusite-atlas/standing-down-xxv-cr173.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-standing-down/return.json). Last substantive XXV seal 10bf272c and shared Atlas checkpoint 52410c73. Exact companion source and native ordinary checkpoints, open Wrist/Handle and receiver operands, inherited holds and custody for Human-appointed succession.
