@@ -1,0 +1,561 @@
+{
+  "native": {
+    "executable": "f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261",
+    "tolerance": 1e-09,
+    "limit": 5,
+    "human_Bar_path_A": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.2132938822100416,
+        2.4085390044387966,
+        -2.7038831542627566
+      ],
+      [
+        3.454866056623527,
+        2.326445794446238,
+        -2.442896037551524
+      ],
+      [
+        3.7061958922045974,
+        2.1600183007108265,
+        -2.237044456377472
+      ],
+      [
+        3.9477805441948335,
+        1.9215560648179282,
+        -2.1028007551440044
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    ],
+    "human_Bar_path_B": [
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      [
+        6.213293882210042,
+        2.316116845737243,
+        -2.0085390044387967
+      ],
+      [
+        6.454866056623527,
+        2.5771039624484757,
+        -1.9264457944462379
+      ],
+      [
+        6.706195892204597,
+        2.7829555436225277,
+        -1.7600183007108265
+      ],
+      [
+        6.947780544194833,
+        2.917199244855995,
+        -1.5215560648179283
+      ],
+      [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    ],
+    "fixed_ref_A": [
+      7.060660171779821,
+      3.02,
+      -3.060660171779821
+    ],
+    "fixed_ref_B": [
+      10.060660171779821,
+      1.9593398282201786,
+      -2.62
+    ],
+    "bar_cases": [
+      {
+        "station": 0,
+        "degrees": 0,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.0,
+          "r": 1.0,
+          "eligible": false,
+          "magnitude_inverse": 0.0
+        },
+        "case": "filed neutral reading"
+      },
+      {
+        "station": -1,
+        "degrees": -9,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.02779278018424356,
+          "r": 0.9837837347781673,
+          "eligible": true,
+          "magnitude_inverse": 0.027792780184243342
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      },
+      {
+        "station": 1,
+        "degrees": 9,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.02779278018424356,
+          "r": 0.9837837347781673,
+          "eligible": true,
+          "magnitude_inverse": 0.027792780184243342
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      },
+      {
+        "station": -3,
+        "degrees": -27,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.08337834055273068,
+          "r": 0.9528794432265781,
+          "eligible": true,
+          "magnitude_inverse": 0.08337834055273077
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      },
+      {
+        "station": 3,
+        "degrees": 27,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.08337834055273068,
+          "r": 0.9528794432265781,
+          "eligible": true,
+          "magnitude_inverse": 0.08337834055273077
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      },
+      {
+        "station": -5,
+        "degrees": -45,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.1389639009212178,
+          "r": 0.9238576519342269,
+          "eligible": true,
+          "magnitude_inverse": 0.13896390092121783
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      },
+      {
+        "station": 5,
+        "degrees": 45,
+        "source_lock": "from",
+        "numbers": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.1389639009212178,
+          "r": 0.9238576519342269,
+          "eligible": true,
+          "magnitude_inverse": 0.13896390092121783
+        },
+        "case": "isolated magnitude replay on frozen ordered operands"
+      }
+    ],
+    "acquired_Gauge_c": null,
+    "acquired_Gauge_d": null,
+    "acquired_Gauge_q": null,
+    "acquired_Gauge_r": null,
+    "actual_common_mark_receipt": null,
+    "comparators": {
+      "zero": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0,
+        "r": 1.0,
+        "eligible": false,
+        "magnitude_inverse": 0.0
+      },
+      "tolerance": {
+        "exact": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.1389639009212178,
+          "r": 0.9238576519342269,
+          "eligible": true,
+          "magnitude_inverse": 0.13896390092121783
+        },
+        "near": {
+          "c": 1.6860901518009055,
+          "d": 1.8250540527221233,
+          "q": 0.1389639009212178,
+          "r": 0.9238576519342269,
+          "eligible": true,
+          "magnitude_inverse": 0.13896390092121783
+        },
+        "outside": null,
+        "below_zero": null
+      },
+      "equal_ratio_unequal_amounts": [
+        {
+          "c": 2,
+          "d": 2.5,
+          "q": 0.5,
+          "r": 0.8,
+          "eligible": true,
+          "magnitude_inverse": 0.5
+        },
+        {
+          "c": 4,
+          "d": 5,
+          "q": 1,
+          "r": 0.8,
+          "eligible": true,
+          "magnitude_inverse": 1.0
+        }
+      ]
+    }
+  },
+  "standing_COB": {
+    "id": "cob",
+    "registration": "eighteenth:configuration/here/9",
+    "source": {
+      "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "entry": "cob",
+      "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+    },
+    "point_A": [
+      3,
+      6.13,
+      1.5
+    ],
+    "point_B": [
+      6,
+      6.52,
+      -5.7299999999999995
+    ],
+    "facing_A": [
+      0,
+      0,
+      1
+    ],
+    "facing_B": [
+      0,
+      1,
+      0
+    ],
+    "visible_in_source": true,
+    "actual_OAG_mount": null,
+    "geometric_delta_from_A04_reference_A": [
+      -4.060660171779821,
+      3.11,
+      4.560660171779821
+    ],
+    "geometric_delta_from_A04_reference_B": [
+      -4.060660171779821,
+      4.560660171779821,
+      -3.11
+    ],
+    "frame_scope": "world comparison, no common elected OAG measurement"
+  },
+  "phases": [
+    {
+      "phase": "AT REST",
+      "Human": "neutral Bar source; q=0 on the archived ordered Road",
+      "COB": "registered civic COB bearing and anchor retained; acquired Gauge requires its own source"
+    },
+    {
+      "phase": "PRETENDING FOR PRETENDING",
+      "Human": "signed prospective Bar station with the held endpoint and revision",
+      "COB": "standing COB retains identity; separately address the candidate point and shown projection"
+    },
+    {
+      "phase": "PRETENDING FOR REAL",
+      "Human": "elected prospect with owner, source, Pocketing and receiving phase",
+      "COB": "same standing identity; an eligible acquired Gauge requires its own matching Road and entered q"
+    },
+    {
+      "phase": "withheld or exact Return",
+      "Human": "discard prospective display change or restore its entering value",
+      "COB": "the existing source, own Mark, material and last receipt persist"
+    },
+    {
+      "phase": "nominated 27 TO 24",
+      "Human": "prepared and filed election may be tracked separately",
+      "COB": "archived .20 prepared and .20 filed example retains zero carried"
+    },
+    {
+      "phase": "qualified carried",
+      "Human": "bind the actual elected interval and its phase",
+      "COB": "read current c,d,q on the same Road, then separately test the signed Mark and prior receipt; no mounted occurrence recovered"
+    },
+    {
+      "phase": "successor RE-REFERENCING",
+      "Human": "same exact prior prospect or a newly addressed one",
+      "COB": "take the current owner-local receipt and preserve other owner's original"
+    }
+  ],
+  "archived": {
+    "prepared": 0.2,
+    "filed": 0.2,
+    "carried": 0,
+    "actual_27_to_24": null,
+    "actual_qualified_COB": null
+  },
+  "common_reference_controls": [
+    {
+      "name": "initial-zero control",
+      "Human": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0,
+        "r": 1.0,
+        "eligible": false,
+        "magnitude_inverse": 0.0
+      },
+      "COB": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0,
+        "r": 1.0,
+        "eligible": false,
+        "magnitude_inverse": 0.0
+      },
+      "ratio_delta": 0.0,
+      "ratio_delta_swapped": 0.0,
+      "Human_A": [
+        4.07977911644401,
+        1.7410071157685598,
+        -2.070192119294704
+      ],
+      "Human_B": [
+        7.07977911644401,
+        2.9498078807052956,
+        -1.34100711576856
+      ],
+      "COB_A": [
+        4.07977911644401,
+        1.7410071157685598,
+        -2.070192119294704
+      ],
+      "COB_B": [
+        7.07977911644401,
+        2.9498078807052956,
+        -1.34100711576856
+      ],
+      "delta_A": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_B": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "swap_delta_B": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "chord_separation": 0.0
+    },
+    {
+      "name": "distinct marks, prospective control",
+      "Human": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0.08337834055273068,
+        "r": 0.9528794432265781,
+        "eligible": true,
+        "magnitude_inverse": 0.08337834055273077
+      },
+      "COB": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0.04,
+        "r": 0.9768262393721057,
+        "eligible": true,
+        "magnitude_inverse": 0.040000000000000105
+      },
+      "ratio_delta": 0.023946796145527527,
+      "ratio_delta_swapped": -0.023946796145527527,
+      "Human_A": [
+        4.128473215860593,
+        1.6744028463074239,
+        -2.058162836486345
+      ],
+      "Human_B": [
+        7.128473215860593,
+        2.9618371635136547,
+        -1.274402846307424
+      ],
+      "COB_A": [
+        4.103139667442642,
+        1.7090543237030889,
+        -2.0644211803536723
+      ],
+      "COB_B": [
+        7.103139667442642,
+        2.9555788196463273,
+        -1.309054323703089
+      ],
+      "delta_A": [
+        -0.02533354841795088,
+        0.03465147739566499,
+        -0.006258343867327376
+      ],
+      "delta_B": [
+        -0.02533354841795088,
+        -0.006258343867327376,
+        -0.03465147739566499
+      ],
+      "swap_delta_B": [
+        0.02533354841795088,
+        0.006258343867327376,
+        0.03465147739566499
+      ],
+      "chord_separation": 0.043378340552730425
+    },
+    {
+      "name": "distinct marks, changed readback control",
+      "Human": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0.02779278018424356,
+        "r": 0.9837837347781673,
+        "eligible": true,
+        "magnitude_inverse": 0.027792780184243342
+      },
+      "COB": {
+        "c": 1.6860901518009055,
+        "d": 1.8250540527221233,
+        "q": 0.09,
+        "r": 0.9493268965492868,
+        "eligible": true,
+        "magnitude_inverse": 0.09000000000000005
+      },
+      "ratio_delta": -0.03445683822888046,
+      "ratio_delta_swapped": 0.03445683822888046,
+      "Human_A": [
+        4.0960104829162045,
+        1.718805692614848,
+        -2.0661823583585845
+      ],
+      "Human_B": [
+        7.0960104829162045,
+        2.953817641641415,
+        -1.318805692614848
+      ],
+      "COB_A": [
+        4.132340356190931,
+        1.66911333362125,
+        -2.0572075066773827
+      ],
+      "COB_B": [
+        7.132340356190931,
+        2.962792493322617,
+        -1.2691133336212501
+      ],
+      "delta_A": [
+        0.03632987327472659,
+        -0.04969235899359803,
+        0.008974851681201823
+      ],
+      "delta_B": [
+        0.03632987327472659,
+        0.008974851681201823,
+        0.04969235899359803
+      ],
+      "swap_delta_B": [
+        -0.03632987327472659,
+        -0.008974851681201823,
+        -0.04969235899359803
+      ],
+      "chord_separation": 0.06220721981575682
+    }
+  ],
+  "refused_controls": {
+    "swapped_source": "different source field for native acquired Gauge returns nil",
+    "mismatched_owner_or_phase": "require owning exact turn authority; ratio equality cannot check identity",
+    "withheld": "preserve existing Mark and source; no receipt or Sounding election",
+    "ambiguous": "retain both source IDs and no spatial correspondence"
+  },
+  "sources": {
+    "docs/correspondencing/cr173-immediate-recovery-two-oag-marks-2026-12-22.md": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3fcb8b283564586db49637732711116d5675f41d/docs/correspondencing/cr173-immediate-recovery-two-oag-marks-2026-12-22.md",
+      "sha256": "2ceeb734fef77b3f39e1ef6a8e7e7bd02afad5a5b784e511116da73f27c4fb07"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex",
+      "sha256": "3be7c13d2fc3fd84f2a9a801ce6df94123637b4704c25a382d140aa7e1643b2c"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+      "sha256": "3b898b6ce6197c7ff76281a58d44cb03ad6319935fb9a39bc668968eb63d3a21"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex",
+      "sha256": "37601a5b14fe6ff5a71fb0c9f2be9627cd1cd8fbcdc77b657bc13c522e827498"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+      "sha256": "edd85a3d226d81ea3ca7805815232cb2cdd0b3b0c6ac45e44b33cd286d1a3fd9"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex",
+      "sha256": "c20e2c15ac536f56ff3c7e07624358046c5a49d1b58eaacd4bddda5d30285227"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex",
+      "sha256": "500e74d78ef2e46f6b4d5ca8db93aeeab6d1de0da61d7ef235133373814d4358"
+    },
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+      "sha256": "93b45166e7f1e2f8221ed2f4d4106e60c78caf818c6015a34367907132271fe1"
+    },
+    "lib/public_situation_machine_turn_zero_web/components/sounding_view.ex": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/lib/public_situation_machine_turn_zero_web/components/sounding_view.ex",
+      "sha256": "83b9f62339711e07d93f462757a7cac77d23d3e238090b03982b49260e99172a"
+    },
+    "priv/grounding/twentieth/twentieth-c-relationings.json": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/priv/grounding/twentieth/twentieth-c-relationings.json",
+      "sha256": "915312e1f1bcee59f4f1d711389828155c7e5d0b18a49c6203e69ab7bcbaa752"
+    },
+    "priv/grounding/eighteenth/civic-registration.json": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7d7c5c5f5f10435bc5cc5517b46c80d0cd1f261/priv/grounding/eighteenth/civic-registration.json",
+      "sha256": "1662520f072baebda94e2bcf214da6150dc8501f8847724fc75de493ddaaa810"
+    },
+    "docs/architecture/inspectioning/one-working-machine/cr171-tail-b/evidence.json": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/382d981f923f7497448910d6b6b2bc39f69568c1/docs/architecture/inspectioning/one-working-machine/cr171-tail-b/evidence.json",
+      "sha256": "cd500beb12226de9c9b065d59d998d11f55900834a7b43fb62bf7c55dc17c926"
+    },
+    "docs/architecture/inspectioning/one-working-machine/cr172-tail-b/evidence.json": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ea936d2e4a1cf64d4d0d261506b7db72f412687c/docs/architecture/inspectioning/one-working-machine/cr172-tail-b/evidence.json",
+      "sha256": "8ec167d6cf95bc0a242a630665bbcfd9f1687ee4264553a11e11df99181341f5"
+    },
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr172-first-touch-bar.md": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/22b037d0ed37951186ab997cb217f4a813624b50/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cr172-first-touch-bar.md",
+      "sha256": "07b5f368b59f0ced118db32a1048445c69de33eff1847ea4f1afd5e43c1f8b61"
+    },
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr172-xxv/evidence.json": {
+      "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6ab90d56ccaa349f50c8587080ceb157131c8663/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr172-xxv/evidence.json",
+      "sha256": "a113fc4f29f9bd2b059efc20ce7e5bcb0c00b0149e346ee56fca18bd1da62e52"
+    }
+  }
+}
