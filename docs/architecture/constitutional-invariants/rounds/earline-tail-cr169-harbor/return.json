@@ -3,9 +3,10 @@
     "commit": "c08015d23153030bf147ef7f27a3a630780a89ea",
     "path": "docs/architecture/constitutional-invariants/rounds/earline-tail-cr169-harbor/entry.json"
   },
-  "candidate": "8c246f939cd1f035c3a93e86b4c5f27216da48dc",
+  "candidate": "24c14b97bc6868a63475e5b1604e78b777008d45",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-tail-cr169-harbor/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/earline-tail-cr169-harbor/return.json",
     "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md",
     "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/evidence.json",
     "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/generate.py",
@@ -20,7 +21,7 @@
     "profile": "Documentation and static source-generated SVG only. Exact CR-167 executable 277d9cbadd44247c5246e97564394be628b4db94 and seal 03e356429609ce12a2f623da522b338eae709c64 are independently recovered. Existing authorized synthetic ordinary evidence and any scoped read-only capture remain separately identified."
   },
   "register": {
-    "commit": "8c246f939cd1f035c3a93e86b4c5f27216da48dc",
+    "commit": "24c14b97bc6868a63475e5b1604e78b777008d45",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -360,7 +361,7 @@
       "result": "passed",
       "account": "Three reproducible linked SVGs and finite native Door/WEDGING joins in both charts. Calculated Ring and independent FIVE residuals plus separate Pan and Harbor stock sections.",
       "evidence": {
-        "commit": "8c246f939cd1f035c3a93e86b4c5f27216da48dc",
+        "commit": "24c14b97bc6868a63475e5b1604e78b777008d45",
         "path": "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md"
       }
     },
@@ -368,7 +369,7 @@
       "result": "passed",
       "account": "Fresh native 17 and 31 B-first WEDGING changes and both Harbor Regards, exact Return and reload at unchanged TURN 1. Twelve static Chromium layout checks.",
       "evidence": {
-        "commit": "8c246f939cd1f035c3a93e86b4c5f27216da48dc",
+        "commit": "24c14b97bc6868a63475e5b1604e78b777008d45",
         "path": "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md"
       }
     },
@@ -376,7 +377,7 @@
       "result": "passed",
       "account": "All wrong adjacent WEDGING targets refuse. Distinct surveyed Ring bases, alternative Bellows post, FIVE, camera pupil, U3 and inlet conserved.",
       "evidence": {
-        "commit": "8c246f939cd1f035c3a93e86b4c5f27216da48dc",
+        "commit": "24c14b97bc6868a63475e5b1604e78b777008d45",
         "path": "docs/architecture/inspectioning/one-working-machine/cr169-tail-b/README.md"
       }
     },
