@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 933" role="img" aria-labelledby="title">
+<title id="title">CR-164 Groundward Gallery signed comparison</title>
+<style>text{font:14px sans-serif;fill:#24363a}.title{font:bold 32px sans-serif}.head{font:bold 19px sans-serif}.sub{font:14px sans-serif;fill:#435b5b}.bearing{font:bold 14px sans-serif;fill:#15675f}.warn{fill:#9d432d}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#15675f"/></marker></defs>
+<rect width="1200" height="933" fill="#f1eee6"/>
+<text x="32" y="51" class="title">Groundward Gallery and Wedding Ring</text>
+<text x="34" y="79" class="sub">Bill Green XXVI · Traversaling Seat Bearinging Archway · PRETEND · Chart A / EX-TENT</text>
+<rect x="24" y="105" width="564" height="386" rx="14" fill="#fffdf7" stroke="#d7d7c8"/>
+<text x="46" y="137" class="head">Ground plan</text>
+<text x="46" y="161" class="sub">Ground y = 0 · +X right, −Z up · four signed quarters</text>
+<polyline points="105.00,410.00 337.00,410.00 337.00,194.00 105.00,194.00 105.00,410.00" fill="#eef1e9" stroke="#a0a594" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="308.00,302.00 306.33,317.80 301.38,333.00 293.34,347.00 282.52,359.28 269.33,369.35 254.29,376.83 237.97,381.44 221.00,383.00 204.03,381.44 187.71,376.83 172.67,369.35 159.48,359.28 148.66,347.00 140.62,333.00 135.67,317.80 134.00,302.00 135.67,286.20 140.62,271.00 148.66,257.00 159.48,244.72 172.67,234.65 187.71,227.17 204.03,222.56 221.00,221.00 237.97,222.56 254.29,227.17 269.33,234.65 282.52,244.72 293.34,257.00 301.38,271.00 306.33,286.20 308.00,302.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="308.00,275.00 482.00,275.00 482.00,437.00 308.00,437.00 308.00,275.00" fill="#efe2cf" stroke="#8b6446" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="221.00,302.00 308.00,302.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="5 3"/>
+<circle cx="308.00" cy="302.00" r="4" fill="#15675f"/>
+<text x="316.0" y="295.0" class="bearing">W1</text>
+<polyline points="221.00,302.00 221.00,221.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="5 3"/>
+<circle cx="221.00" cy="221.00" r="4" fill="#15675f"/>
+<text x="229.0" y="214.0" class="bearing">W2</text>
+<polyline points="221.00,302.00 134.00,302.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="5 3"/>
+<circle cx="134.00" cy="302.00" r="4" fill="#15675f"/>
+<text x="142.0" y="295.0" class="bearing">W3</text>
+<polyline points="221.00,302.00 221.00,383.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="5 3"/>
+<circle cx="221.00" cy="383.00" r="4" fill="#15675f"/>
+<text x="229.0" y="376.0" class="bearing">W4</text>
+<polyline points="308.00,302.00 308.00,410.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="221.00" cy="302.00" r="4" fill="#15675f"/>
+<text x="229" y="295" class="bearing">CENTER</text>
+<circle cx="405.44" cy="363.56" r="4" fill="#9d432d"/>
+<text x="413.44" y="356.56" class="warn">Table</text>
+<text x="46" y="461" class="sub">Radius 1.50 · +90° about +Y takes +X toward −Z.</text>
+<rect x="612" y="105" width="564" height="386" rx="14" fill="#fffdf7" stroke="#d7d7c8"/>
+<text x="634" y="137" class="head">Cutaway from below</text>
+<text x="634" y="161" class="sub">Oblique view · typebars reach out from CENTER below Ground</text>
+<polyline points="788.00,384.00 1060.00,384.00 948.00,256.00 676.00,256.00 788.00,384.00" fill="none" stroke="#a0a594" stroke-width="2.4" stroke-dasharray="7 4"/>
+<polyline points="868.00,372.00 970.00,372.00" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="970.00,372.00 970.00,226.40" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<circle cx="970.00" cy="372.00" r="4" fill="#9d432d"/>
+<text x="978.0" y="365.0" class="warn">W1 bend</text>
+<polyline points="868.00,372.00 826.00,324.00" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="826.00,324.00 826.00,178.40" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<circle cx="826.00" cy="324.00" r="4" fill="#9d432d"/>
+<text x="834.0" y="317.0" class="warn">W2 bend</text>
+<polyline points="868.00,372.00 766.00,372.00" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="766.00,372.00 766.00,226.40" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<circle cx="766.00" cy="372.00" r="4" fill="#9d432d"/>
+<text x="774.0" y="365.0" class="warn">W3 bend</text>
+<polyline points="868.00,372.00 910.00,420.00" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="910.00,420.00 910.00,274.40" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<circle cx="910.00" cy="420.00" r="4" fill="#9d432d"/>
+<text x="918.0" y="413.0" class="warn">W4 bend</text>
+<circle cx="868.00" cy="372.00" r="4" fill="#9d432d"/>
+<text x="876" y="388" class="warn">under CENTER</text>
+<text x="634" y="461" class="sub">Bend y = −1.00 follows the first coil level as a trial depth.</text>
+<rect x="24" y="510" width="564" height="386" rx="14" fill="#fffdf7" stroke="#d7d7c8"/>
+<text x="46" y="542" class="head">Full-height longitudinal section</text>
+<text x="46" y="566" class="sub">Projection along +Z · Ground, Seat, Monitor and Table identified</text>
+<polyline points="112.00,747.00 286.00,747.00 286.00,669.00 112.00,669.00 112.00,747.00" fill="#e0eee5" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="83.00,825.00 460.00,825.00" fill="none" stroke="#919b88" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="199.00,825.00 199.00,669.00" fill="none" stroke="#354d50" stroke-width="2.4" stroke-dasharray="5 3"/>
+<polyline points="286.00,851.00 286.00,669.00" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="199.00,851.00 286.00,851.00" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="286.00,747.52 460.00,747.52 460.00,746.48 286.00,746.48 286.00,747.52" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<circle cx="199.00" cy="799.00" r="4" fill="#15675f"/>
+<text x="207" y="792" class="bearing">Seat</text>
+<circle cx="199.00" cy="814.60" r="4" fill="#15675f"/>
+<text x="207.0" y="807.6" class="bearing">Monitor</text>
+<circle cx="373.00" cy="746.48" r="4" fill="#9d432d"/>
+<text x="381" y="739.48" class="warn">Table top</text>
+<circle cx="199.00" cy="617.00" r="4" fill="#15675f"/>
+<text x="207" y="610" class="bearing">EIGHT</text>
+<circle cx="122.44" cy="669.00" r="4" fill="#15675f"/>
+<text x="130.44" y="662" class="bearing">SIX roof</text>
+<text x="46" y="878" class="sub">W1 meets the Table’s near edge at the structural level y = 3.</text>
+<rect x="612" y="510" width="564" height="386" rx="14" fill="#fffdf7" stroke="#d7d7c8"/>
+<text x="634" y="542" class="head">Both Lily Pads and both tunnel ends</text>
+<text x="634" y="566" class="sub">Fixed Chart A · same marked pointing · travel reads both ways</text>
+<polyline points="960.27,673.27 983.52,673.27 983.52,678.27 960.27,678.27 960.27,673.27" fill="#e0eee5" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="971.90,675.77 971.90,651.02" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="971.90" cy="675.77" r="4" fill="#15675f"/>
+<text x="979.8967910527966" y="697.7708152801713" class="bearing">Pad 1</text>
+<polyline points="848.48,695.77 871.73,695.77 871.73,700.77 848.48,700.77 848.48,695.77" fill="#e0eee5" stroke="#15675f" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="860.10,698.27 860.10,673.52" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="860.10" cy="698.27" r="4" fill="#15675f"/>
+<text x="868.1032089472035" y="720.2708152801713" class="bearing">Pad 2</text>
+<polyline points="716.00,779.00 716.00,773.00 670.50,768.68 670.50,815.80 670.50,819.64 670.50,821.08 793.35,821.08 793.35,860.18 793.35,839.54 747.85,839.54 786.54,816.62 792.44,813.12 798.34,809.62 686.88,805.98 686.88,799.77 686.88,793.33 643.20,794.45 670.50,794.45 675.68,794.45 680.63,794.43 685.36,794.42 689.88,794.40 694.21,794.39 698.37,794.38 711.28,794.37 793.35,794.37 793.35,811.57 793.35,750.39 793.35,760.21 670.50,760.21 670.50,771.98 670.50,780.16 998.10,744.39 998.10,769.69 1025.40,769.69" fill="none" stroke="#b16442" stroke-width="2.4" stroke-dasharray=""/>
+<polyline points="716.00,779.00 716.00,775.11" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="716.00" cy="779.00" r="4" fill="#15675f"/>
+<text x="724.0" y="799.0" class="bearing">End 1</text>
+<polyline points="1025.40,769.69 1025.40,765.80" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="1025.40" cy="769.69" r="4" fill="#15675f"/>
+<text x="1033.4" y="789.69" class="bearing">End 2</text>
+<polyline points="701.00,670.00 701.00,645.25" fill="none" stroke="#15675f" stroke-width="2.4" stroke-dasharray="" marker-end="url(#arrow)"/>
+<circle cx="701.00" cy="670.00" r="4" fill="#15675f"/>
+<text x="709" y="692.0" class="bearing">Little stick</text>
+<text x="634" y="878" class="sub">Lily Pad anchors shown detached. Workshop-to-Harbor mount is NIL.</text>
+<text x="31" y="919" class="sub">Signed comparison only. Native roof and Table boundary are surveyed. The full-height Ring envelope is PRETEND.</text>
+</svg>

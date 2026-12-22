@@ -1546,3 +1546,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 - [Receiving Return](bill-xxii-janusite-atlas/groundward-gallery-cr164-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-groundward-gallery/entry.json). Independent Bellows/FIVE Post and plane, reverse offset and signed guard controls.
 
 - [Engineering Return](bill-xxii-janusite-atlas/groundward-gallery-cr164-xxv.md#independent-engineering-return) · [Reversible readout](bill-xxii-janusite-atlas/groundward-gallery-cr164-xxv.html) · [Exact evidence](bill-xxii-janusite-atlas/groundward-gallery-cr164-xxv.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr164-groundward-gallery/return.json). The paired Bellows planes agree on UP, miss their finite slices, and leave (+.900,0,+1.965) at the filed Post. A/B inverse, Seat-back and retained 31/17 replay verified.
+
+## Bill Green XXVI · Continuing CR-164 Groundward Gallery
+
+[Receiving and Engineering Return](bill-xxii-janusite-atlas/ground-offset-cr164-xxvi.md) · [Offset readout](bill-xxii-janusite-atlas/cr164-ground/readout.html) · [Groundward section plate](bill-xxii-janusite-atlas/cr164-ground/gallery.svg) · [Signed evidence](bill-xxii-janusite-atlas/cr164-ground/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr164-ground-offset/return.json). Signed W1 to W5, paired Lily pointing, elevated YT readiness and finite Bellows/FIVE residuals at TURN 0.
