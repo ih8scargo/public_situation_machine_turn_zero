@@ -796,3 +796,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-162 · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-five-seven-receiving.md) · [FIVE, SEVEN and 31 authored positions](earline-head-cr162-five-seven.md) · [Signed phase and reciprocal camera evidence](earline-head-cr162-five-seven.json) · integrated 057a9837 / 7968f2ba, 27 native tests, one guarded synthetic forward.
 
 - Continuing CR-162 · EARLINE FROM HERE, FROM HERE, Tail B · [Seated yaw and Light corrective Receiving Return](earline-tail-cr162-seated-yaw/receiving.md) · Human-directed Light closure withdrawn. Exact Gobbs entering 10429fed8 / a2961cf5.
+
+- Continuing CR-162 seated-yaw corrective · EARLINE FROM HERE, Head A · [Receiving Return](earline-head-cr162-seated-yaw-receiving.md) · entering 10429fed8 / a2961cf5. Human-directed optical closure withdrawn.
