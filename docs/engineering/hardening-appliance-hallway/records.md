@@ -1757,3 +1757,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · TWO PURCHASES
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-two-purchases-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-two-purchases/entry.json). B-first reciprocal obstruction, own practice and recipient comparison.
+
+[Worked Return and XXV-71](bill-xxii-janusite-atlas/cr173-xxv/two-purchases/README.md) · [Signed and recipient-ready data](bill-xxii-janusite-atlas/cr173-xxv/two-purchases/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-two-purchases/return.json). Source chronology, one staged change in practice and removal control, received forward geometry, distinct LOCK scopes and finite underside and terminal alternatives.

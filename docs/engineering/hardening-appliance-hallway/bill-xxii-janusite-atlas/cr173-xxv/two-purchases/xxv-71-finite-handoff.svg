@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="582" viewBox="0 0 360 582" role="img" aria-labelledby="title">
+<title id="title">Where the next leg can stand</title><rect width="360" height="582" fill="#fbfaf3"/>
+<g font-family="system-ui,sans-serif">
+<text x="16.00" y="26.00" font-size="13" fill="#12676a" font-weight="700">CR-173  /  XXV-71  ·  ROUND ONE</text>
+<text x="16.00" y="58.00" font-size="23" fill="#193347" font-weight="700">Where the next leg can stand</text>
+<text x="16.00" y="82.00" font-size="14" fill="#193347" font-weight="400">B first · finite comparison FOR XXVI</text>
+<rect x="12" y="100" width="336" height="184" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="122.00" font-size="14" fill="#12676a" font-weight="700">Plan · original ray and staged P → bore</text>
+<polyline points="252.26,223.83 251.33,214.43 248.59,205.40 244.14,197.07 238.15,189.77 230.85,183.78 222.52,179.33 213.48,176.58 204.09,175.66 194.69,176.58 185.65,179.33 177.32,183.78 170.02,189.77 164.03,197.07 159.58,205.40 156.84,214.43 155.91,223.83 156.84,233.23 159.58,242.26 164.03,250.59 170.02,257.89 177.32,263.88 185.65,268.33 194.69,271.07 204.09,272.00 213.48,271.07 222.52,268.33 230.85,263.88 238.15,257.89 244.14,250.59 248.59,242.26 251.33,233.23 252.26,223.83 252.26,223.83" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="214.36,223.83 214.16,221.82 213.58,219.90 212.63,218.12 211.35,216.56 209.79,215.28 208.02,214.34 206.09,213.75 204.09,213.55 202.08,213.75 200.15,214.34 198.38,215.28 196.82,216.56 195.54,218.12 194.59,219.90 194.01,221.82 193.81,223.83 194.01,225.83 194.59,227.76 195.54,229.54 196.82,231.10 198.38,232.37 200.15,233.32 202.08,233.91 204.09,234.11 206.09,233.91 208.02,233.32 209.79,232.37 211.35,231.10 212.63,229.54 213.58,227.76 214.16,225.83 214.36,223.83 214.36,223.83" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="107.74,192.04 204.09,223.83" fill="none" stroke="#564097" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="107.74,255.94 107.74,140.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="204.09" cy="223.83" r="3" fill="#a43e27"/>
+<text x="210.09" y="217.83" font-size="12" fill="#193347" font-weight="700">bore</text>
+<circle cx="107.74" cy="192.04" r="3" fill="#a43e27"/>
+<text x="113.74" y="186.04" font-size="12" fill="#193347" font-weight="700">P</text>
+<circle cx="107.74" cy="140.00" r="3" fill="#a43e27"/>
+<text x="113.74" y="134.00" font-size="12" fill="#193347" font-weight="700">miss</text>
+<rect x="12" y="294" width="336" height="132" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="316.00" font-size="14" fill="#12676a" font-weight="700">Bore section · top and underside</text>
+<polyline points="44.00,374.00 44.00,357.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="316.00,374.00 316.00,357.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="266.09,374.00 180.00,357.00" fill="none" stroke="#564097" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="180.00,391.00 180.00,357.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="266.09" cy="374.00" r="3" fill="#a43e27"/>
+<text x="219.09" y="368.00" font-size="12" fill="#193347" font-weight="700">under</text>
+<circle cx="223.04" cy="365.50" r="3" fill="#a43e27"/>
+<circle cx="180.00" cy="357.00" r="3" fill="#a43e27"/>
+<text x="186.00" y="351.00" font-size="12" fill="#193347" font-weight="700">top</text>
+<text x="16.00" y="454.00" font-size="16" fill="#12676a" font-weight="700">What the added section lets XXVI test</text>
+<text x="16.00" y="476.00" font-size="14" fill="#193347" font-weight="400">Straight Eye extension misses by 2.476699.</text>
+<text x="16.00" y="495.00" font-size="14" fill="#193347" font-weight="400">Oblique .12 envelope margin -0.002557.</text>
+<text x="16.00" y="514.00" font-size="14" fill="#193347" font-weight="400">Normal .12 envelope has +.20 margin.</text>
+<text x="16.00" y="533.00" font-size="14" fill="#193347" font-weight="400">Return restores the same section points.</text>
+<text x="16.00" y="552.00" font-size="14" fill="#193347" font-weight="400">A supported bridge and Wrist are still open.</text>
+</g>
+</svg>

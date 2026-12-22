@@ -408,3 +408,7 @@ The earlier XXV-60 phrase “three plan addresses” records three Civic course 
 | [XXV-70 · Return is field by field](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/xxv-70-returns.svg) | Camera Return, proposal reset, withdrawal and BACK retain separate readbacks. Native missing signed LOCK refuses. |
 
 [Reciprocal Build Plan Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/README.md) · [Before/after evidence](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/resounding/evidence.json) · [Existing joint register](joints.md#cr-173--cr-168--human-re-sounding-build-plan--xxv) · [Source crosswalk](crosswalk.csv)
+
+## CR-173 / CR-168 · Two Purchases and reciprocal handoff · XXV
+
+[XXV-71 · Finite handoff](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/xxv-71-finite-handoff.svg) carries the named Monitor Pointer and bore, the historical Eye-ray miss, independent oblique and normal tests and the packet removal control FOR XXVI. [Worked Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/README.md) · [Replay data](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/two-purchases/evidence.json) · [Existing joints](joints.md#cr-173--cr-168--two-purchases-and-reciprocal-handoff--xxv) · [Source crosswalk](crosswalk.csv)
