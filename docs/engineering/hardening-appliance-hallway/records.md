@@ -838,7 +838,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-165 · EARLINE FROM HERE, Head A · [Airiness Gauge Receiving Return](earline-head-cr165-airiness-receiving.md) · [Independent Airiness Return](earline-head-cr165-airiness.md) · [signed evidence](earline-head-cr165-airiness.json) · exact integrated 5b6f563b and sealed corrective executable 5d4c8f0f independently replayed, both retained charts, recorded phase readable on the corrective.
 
 - CR-166 · EARLINE FROM HERE, FROM HERE, Tail B · [Two Toe Stitchings and COB Return Receiving](earline-tail-cr166-toe-stitchings/receiving.md) · exact Airiness correction entering, B first and independent retained 17/31.
-- CR-166 · EARLINE FROM HERE, Head A · [Toe Stitchings and COB Return Receiving](earline-head-cr166-receiving.md).
+- CR-166 · EARLINE FROM HERE, Head A · [Toe Stitchings and COB Return Receiving](earline-head-cr166-receiving.md) · [Independent Engineering Return](earline-head-cr166.md) · [Connected and signed evidence](earline-head-cr166.json) · entering 5d4c8f0f and sealed 7c589b5f independently replayed.
 
 - Continuing CR-166 · EARLINE FROM HERE, Head A · [Hailing Marble and Wharf Receiving](earline-head-cr166-wharf-receiving.md).
 
