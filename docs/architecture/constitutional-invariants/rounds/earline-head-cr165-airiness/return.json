@@ -1,9 +1,9 @@
 {
   "entry": {
     "path": "docs/architecture/constitutional-invariants/rounds/earline-head-cr165-airiness/entry.json",
-    "commit": "e3c2e89057adda01659c3fa02f93dc6214a956d6"
+    "commit": "d4cbb928df24eb787c44c46f2b9a5e78ab1fe0b4"
   },
-  "candidate": "e0f4c1bd9d39d3d095bf61c77a2915e6a85e9f91",
+  "candidate": "04fd7aa5702654960628d8fc99ca546e7dfefcce",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-head-cr165-airiness/entry.json",
     "docs/engineering/hardening-appliance-hallway/earline-head-cr165-airiness.json",
@@ -11,11 +11,11 @@
     "docs/engineering/hardening-appliance-hallway/records.md"
   ],
   "executable": {
-    "commit": "e0ffac080c5ee4b170559d9fd0383cb555ebd94d",
-    "profile": "Documentary baseline. Enter exact e5da2749 checkpoint, e0205e0e executable at 7cdacc96 seal, and separately identify actual Airiness successor."
+    "commit": "4c4d8d70a7381bab1eb3d5c58611dfcbc1d79164",
+    "profile": "Documentary baseline. Enter exact e5da2749 checkpoint, e0205e0e executable at 7cdacc96 seal, and separately identify actual Airiness successor. Connected Airiness checkpoint 5b6f563b76f6fe879b2ec63ec647f6a06134d303 independently replayed."
   },
   "register": {
-    "commit": "e0f4c1bd9d39d3d095bf61c77a2915e6a85e9f91",
+    "commit": "04fd7aa5702654960628d8fc99ca546e7dfefcce",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -173,7 +173,7 @@
     },
     "CI-031": {
       "standing": "preserved",
-      "account": "Connected status and exact Return held in A/B. Standalone speech unexecuted."
+      "account": "Connected chart and address status and exact Return held in A/B. Recorded phase serialization remains unreadable in two status locations. Standalone speech unexecuted."
     },
     "CI-078": {
       "standing": "held",
@@ -221,15 +221,15 @@
       "result": "passed",
       "account": "Ten exact native Gauge tests passed; separately recomputed 25 positions and signed HALF comparisons. Recovered real native separate Seat, Doll and rail references.",
       "evidence": {
-        "commit": "e0f4c1bd9d39d3d095bf61c77a2915e6a85e9f91",
+        "commit": "04fd7aa5702654960628d8fc99ca546e7dfefcce",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165-airiness.json"
       }
     },
     "ordinary": {
       "result": "failed",
-      "account": "Entering checkpoint and sealed e0205e0e independently passed inherited Gauge, retained 31/17, focus and exact Return. The specifically integrated Airiness NINTH directed route was absent from the executable tested. Standalone speech unexecuted.",
+      "account": "Exact integrated A/B Gauge, DOWN/UP, signed selection, focus and Return passed. Recorded phase is [object Object] in status and detailed SEVENTH on both charts. Standalone speech unexecuted.",
       "evidence": {
-        "commit": "e0f4c1bd9d39d3d095bf61c77a2915e6a85e9f91",
+        "commit": "04fd7aa5702654960628d8fc99ca546e7dfefcce",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165-airiness.json"
       }
     },
@@ -237,7 +237,7 @@
       "result": "passed",
       "account": "Both chart transports, the prepared finite Seat-back controls, distinct authored 31/17 retention and scope, and M11 antecedents recovered.",
       "evidence": {
-        "commit": "e0f4c1bd9d39d3d095bf61c77a2915e6a85e9f91",
+        "commit": "04fd7aa5702654960628d8fc99ca546e7dfefcce",
         "path": "docs/engineering/hardening-appliance-hallway/earline-head-cr165-airiness.json"
       }
     },
@@ -276,7 +276,8 @@
     "Continuing CR-164. Installed under-Ground Post geometry, actual seat readiness and mounted hips, paired ends, loaded FIVE, causal offsetting and material acquisition require their own signed evidence.",
     "Continuing CR-164 BE-HOLDING. The physically fitted same-occurrence COB extremity, FROM datum and measured reach, installed two-person approach, Ring support and material passage need their own signed evidence.",
     "CR-165. Anatomical Eye pair and independent FOR Head role remain unelected; qualified finite incidence leaves same-occurrence mount, support, independent owner elections and consequential release separately held.",
-    "CR-165 Airiness. No registered air-pressure or Airiness threshold, physical response law, occupied fit or automatic Lanterning. Storybooking wording reserved toward Medium under M11. Standalone speech stays separately qualified."
+    "CR-165 Airiness. No registered air-pressure or Airiness threshold, physical response law, occupied fit or automatic Lanterning. Storybooking wording reserved toward Medium under M11. Standalone speech stays separately qualified.",
+    "Connected NINTH chart, address and direction are readable at 5b6f563b. The recorded structured SEVENTH phase renders as [object Object] in live status and the detailed line in A and B."
   ],
   "id": "earline-head-cr165-airiness"
 }
