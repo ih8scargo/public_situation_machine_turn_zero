@@ -1589,3 +1589,7 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · CR-166 Toe Stitchings and curvature TOWARD HERE
 
 - [Receiving Return](bill-xxii-janusite-atlas/toe-curvature-cr166-xxv.md#receiving-return) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr166-toe-curvature/entry.json). Independent reverse of the same Letter, two Toe addresses, signed curvature, seated projection and COB Return.
+
+## Bill Green XXVI · CR-166 Two Toe Stitchings and COB Return
+
+[Receiving Return](bill-xxii-janusite-atlas/receiving-cr166-xxvi.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxvi-cr166-receiving/entry.json). Two Toe Stitchings, same-source curvature and COB Return ALONGSIDE WITH received.
