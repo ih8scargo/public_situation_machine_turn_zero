@@ -920,3 +920,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - Continuing CR-173 · EARLINE FROM HERE, Head A · [W S-E-A-M, Hip Points and Netting Receiving Return](earline-head-cr173-w-seam/receiving.md).
 
 - Continuing CR-173 · EARLINE FROM HERE, FROM HERE, Tail B · [W S-E-A-M, Hip Points and CATCHING THE COB Receiving Return](../../architecture/inspectioning/one-working-machine/cr173-tail-b/w-seam/receiving.md).
+
+- Continuing CR-173 · EARLINE FROM HERE, FROM HERE, Tail B · [W S-E-A-M, Hip Points and CATCHING THE COB](../../architecture/inspectioning/one-working-machine/cr173-tail-b/w-seam/README.md) · attributed native successor replay, signed single-flap stops, reciprocal owner history and layered Mark comparison.
