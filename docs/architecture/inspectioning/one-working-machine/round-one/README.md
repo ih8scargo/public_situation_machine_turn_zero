@@ -42,9 +42,28 @@ The ordinary native Square on executable 277d9cba, sealed at 03e35642, measured 
 
 The [separate sealed CR-167 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03e356429609ce12a2f623da522b338eae709c64/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/stage-cr167-xxxvi.md) supplies the current native Stage warrant. Its isolated eligible touch and pointer cases each issued one computational receipt at TURN 1. Those historical receipts are independent of this Round ONE read-only evidence and the held mobile Release control. No new material step was exercised in this Plating batch.
 
+## Calibrationing and straight-ahead Ribbon
+
+The corrective print appoints a straight incoming Ribbon through the Slate and S-E-A-M toward the Bar. The fixed-frame comparison, the fitted Bar entry and any subsequent twist have separate evidence. [Corrective Human print](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ecc6c8c3a5f17d244c808ec070cd138c5c544b7a/docs/correspondencing/conjoint-cr168-round-one-calibrationing-three-bumps-ribbon-passageway-2026-12-21.md)
+
+| Plate | Regard |
+| --- | --- |
+| [B02 · Calibrationing FROM HERE](B02-calibrationing.svg) | Fixed Seat, sacral, both hips, Eye, Groundward and World ZERO. |
+| [F02 · THREE Bumps](F02-three-bumps.svg) | Ordered 0→1→4→5 boundaries and the distinct nominal 0→.50→2.00→2.50 scale. |
+| [F03 · Collar Circuit](F03-collar-circuit.svg) | A and B native SIX lines, reciprocal order and separate /01 terminal. |
+| [D02 · Voicing and the Slate](D02-slate.svg) | Mouth and Chest, trial Slit, native Slate and unregistered body mount. |
+| [D03 · Straight Ribbon sections](D03-ribbon-sections.svg) | Constant sampled incoming frame; after-Bar mounting and rotation remain open. |
+| [G02 · Toward the transverse Bar](G02-two-contacts.svg) | Straight Slate-normal and Needle-to-Bar controls, both with signed finite refusal. |
+| [E02 · Doll, Toes and guide](E02-guide.svg) | Two workshop Toes, separate off-chord guide and retained native Doll MISS. |
+| [F04 · OAG FOR PRETENDING](F04-oag.svg) | UP BY and OUT BY, operational Pointingable Thing, fixed Eye and independent UP receivers. |
+
+[Signed Engineering Return and exact source table](calibrationing.md) · [Numerical companion](calibration-evidence.json)
+
+The supplement also indexes [XXV’s three reciprocal sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3d6519b412e927f539a2bece6ca706e4a8cd8815/docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr168-xxv/calibrationing/README.md) and [Head A’s two Calibrationing sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/604532a4b293cd513c042d42a0227bf26c939749/docs/engineering/hardening-appliance-hallway/earline-head-cr168-platings/calibrationing.md). Their independent source and ordinary-use findings retain the associated plate IDs.
+
 ## Register and reproduction
 
-- [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The summary records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
+- [Plate crosswalk](crosswalk.csv) carries exact links to the Atlas I–III, the CR-119 working edition, the CR-121 seven current plates and the CR-153 sixteen plates. The baseline records 152 retained, 6 replaced, 1 retired from this entrance and 5 views with missing operands. The Calibrationing supplement adds eight pinned source dispositions and five independent companion links. The full CR-119 65-joint register is independently preserved. [CR-119 joint dispositions](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/54d9cbbe0df27897b76172fb728bc93ed4f879c1/docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json)
 - [Actionable joint register](joints.md) names the next decisive observation for each current YELLOW. Each Office’s separately commissioned corrections can be added under the existing plate and joint IDs.
 - [Numerical operands and source addresses](measurements.json) record the transforms, stock, part identifiers and actual DOM rectangles. The atlas rotates a source frame for comparison without changing its owner or File identity.
 - [Native source reader](native.exs) · [Plate generator](plate.py) · [Chromium verification](verify.mjs). Run the reader from the exact native seal with `MIX_ENV=test mix run --no-start --no-compile /path/to/native.exs`. The compiled runtime must be prepared at that commit. Redirect the JSON output. Give the generator that output and the `ordinary` array from the numerical operands as its two arguments. Historical inputs use immutable Git objects listed in the generator. `--out` selects a replay directory. Read-only browser tests open each linked plate in both orientations.

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 827" width="500" role="img" aria-labelledby="title">
+<title id="title">G02-two-contacts Toward the transverse Bar</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">G02-two-contacts   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Toward the transverse Bar</text>
+<text class="status" x="24.00" y="122.00">STRAIGHT PROPOSALS · NO BOUND INTERVAL</text>
+<text class="label" x="24.00" y="157.00">A · Z →  Y ↑</text>
+<rect class="frame" x="24.00" y="170.00" width="452.00" height="226.00"/>
+<polyline points="233.32,249.56 263.76,249.56 266.68,249.56" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="233.32,335.06 266.68,358.00" fill="none" stroke="#ac4629" stroke-width="2.3" stroke-dasharray="5 4"/>
+<circle cx="266.68" cy="358.00" r="4" fill="#674480"/>
+<circle cx="266.68" cy="249.56" r="4" fill="#674480"/>
+<polyline points="263.76,312.12 263.76,312.12 263.76,187.00 263.76,187.00 263.76,312.12" fill="none" stroke="#67645c" stroke-width="1.6"/>
+<polyline points="43.00,378.00 126.41,378.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="138.41" y="383.00">1 EX-TENT</text>
+<polyline points="24.00,419.00 40.00,419.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="424.00">Incoming normal trial</text>
+<polyline points="252.00,419.00 268.00,419.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="424.00">Historical Needle → Bar</text>
+<polyline points="24.00,442.00 40.00,442.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="447.00">Filed Bar and S-E-A-M</text>
+<polyline points="252.00,442.00 268.00,442.00" fill="none" stroke="#67645c" stroke-width="3"/>
+<text class="small" x="275.00" y="447.00">Native Slate bounds</text>
+<text class="label" x="24.00" y="490.00">Two straight controls</text>
+<text class="copy" x="24.00" y="516.00">Slate normal reaches the S-E-A-M at z=−1,</text>
+<text class="copy" x="24.00" y="539.00">missing the filed Bar line by 1.30. Aiming</text>
+<text class="copy" x="24.00" y="562.00">directly to Bar from the historical Needle</text>
+<text class="copy" x="24.00" y="585.00">misses finite Slate by 0.525938.</text>
+<text class="status" x="24.00" y="618.00">J168-15 · Two contacts still due</text>
+<text class="copy" x="24.00" y="644.00">The older curved comparator’s Slate center HIT</text>
+<text class="copy" x="24.00" y="667.00">and two in-face corner crossings belong to a</text>
+<text class="copy" x="24.00" y="690.00">different trial. Verify two ordered directed</text>
+<text class="copy" x="24.00" y="713.00">contacts on one elected Line, material</text>
+<text class="copy" x="24.00" y="736.00">occurrence and signed Return.</text>
+<path d="M24 765.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="788.00">03e35642 receiving-course refusal · corrective PRINT</text>
+<text class="small" x="24.00" y="806.00">ecc6c8c3</text>
+</svg>

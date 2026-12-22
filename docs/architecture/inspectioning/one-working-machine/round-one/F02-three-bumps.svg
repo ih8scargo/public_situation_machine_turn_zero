@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 869" width="500" role="img" aria-labelledby="title">
+<title id="title">F02-three-bumps THREE Bumps</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F02-three-bumps   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">THREE Bumps</text>
+<text class="status" x="24.00" y="122.00">FILED NOMINAL STATIONS · NOT LOADED</text>
+<text class="status" x="24.00" y="143.00">LENGTHS</text>
+<text class="label" x="24.00" y="178.00">A · Z →  Y ↑ · five filed half-sections</text>
+<rect class="frame" x="24.00" y="191.00" width="452.00" height="234.00"/>
+<polyline points="373.26,208.00 370.15,219.20 366.49,230.23 362.29,241.07 357.57,251.69 352.33,262.07 348.39,269.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="348.39,269.00 346.59,272.18 340.36,281.99 333.65,291.48 326.49,300.64 318.89,309.43 310.86,317.84 307.73,320.81" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="307.73,320.81 302.43,325.85 293.62,333.43 284.45,340.57 274.94,347.25 265.11,353.46 254.99,359.17 254.40,359.47" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="254.40,359.47 244.60,364.39 233.96,369.08 223.11,373.25 212.07,376.89 200.87,379.97 192.45,381.85" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="192.45,381.85 189.52,382.51 178.07,384.48 166.53,385.89 154.93,386.73 143.31,387.00 131.69,386.70 126.74,386.33" fill="none" stroke="#674480" stroke-width="2.3"/>
+<circle cx="373.26" cy="208.00" r="4" fill="#ac4629"/>
+<circle cx="348.39" cy="269.00" r="4" fill="#ac4629"/>
+<circle cx="192.45" cy="381.85" r="4" fill="#ac4629"/>
+<circle cx="126.74" cy="386.33" r="4" fill="#ac4629"/>
+<polyline points="43.00,407.00 175.18,407.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="187.18" y="412.00">1 EX-TENT</text>
+<polyline points="24.00,448.00 40.00,448.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="453.00">Big 0→1</text>
+<polyline points="252.00,448.00 268.00,448.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="453.00">Medium 1→4</text>
+<polyline points="24.00,471.00 40.00,471.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="476.00">Little 4→5</text>
+<polyline points="252.00,471.00 268.00,471.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="476.00">Filed boundary points</text>
+<text class="label" x="24.00" y="519.00">0 → 1   Big   ·   0 → .50</text>
+<text class="copy" x="24.00" y="545.00">XT TOWARD XT FROM HERE. The ROOMING reference is</text>
+<text class="copy" x="24.00" y="568.00">XT TO XT; the nearer Table UP and intermediate</text>
+<text class="copy" x="24.00" y="591.00">Bar contact keep their own addresses.</text>
+<text class="label" x="24.00" y="624.00">1 → 4   Medium   ·   .50 → 2.00</text>
+<text class="copy" x="24.00" y="650.00">XT TOWARD YT with reciprocal YT TOWARD XT. Three</text>
+<text class="copy" x="24.00" y="673.00">half-sections keep the same surveyed order.</text>
+<text class="label" x="24.00" y="706.00">4 → 5   Little   ·   2.00 → 2.50</text>
+<text class="copy" x="24.00" y="732.00">FROM YT TOWARD YT TOWARD HERE. Earlier OUT</text>
+<text class="copy" x="24.00" y="755.00">qualification and the ordinary successor Tail</text>
+<text class="copy" x="24.00" y="778.00">retain their own offices.</text>
+<path d="M24 807.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="830.00">GroundwardUpstanding.calibration/0 · CardThreshold</text>
+<text class="small" x="24.00" y="848.00">halfSections</text>
+</svg>

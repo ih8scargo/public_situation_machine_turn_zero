@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 871" width="500" role="img" aria-labelledby="title">
+<title id="title">E02-guide Doll: Toes and signed guide</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">E02-guide   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Doll: Toes and signed</text>
+<text class="h" x="24.00" y="113.00">guide</text>
+<text class="status" x="24.00" y="156.00">WORKSHOP GEOMETRY · SAME-OCCURRENCE MOUNT</text>
+<text class="status" x="24.00" y="177.00">HELD</text>
+<text class="label" x="24.00" y="212.00">Workshop R · Z →  Y ↑</text>
+<rect class="frame" x="24.00" y="225.00" width="452.00" height="238.00"/>
+<polyline points="194.39,403.82 305.61,425.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="290.46,254.45 290.61,251.70 290.05,249.01 288.83,246.56 287.03,244.51 284.77,243.00 282.20,242.15 279.51,242.00 276.87,242.57 274.46,243.81 272.45,245.65 270.97,247.95 270.14,250.57 269.99,253.32 270.55,256.01 271.77,258.47 273.57,260.51 275.83,262.02 278.40,262.87 281.09,263.02 283.73,262.45 286.14,261.21 288.15,259.37 289.62,257.07 290.46,254.45" fill="none" stroke="#235880" stroke-width="2.3"/>
+<circle cx="280.30" cy="252.51" r="4" fill="#674480"/>
+<polyline points="43.00,445.00 174.77,445.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="186.77" y="450.00">1 EX-TENT</text>
+<polyline points="24.00,486.00 40.00,486.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="491.00">Leading / Trailing Toe</text>
+<polyline points="252.00,486.00 268.00,486.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="275.00" y="491.00">Separate loop</text>
+<polyline points="24.00,509.00 40.00,509.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="514.00">Native rail comparison</text>
+<text class="label" x="24.00" y="557.00">An off-chord point is needed</text>
+<text class="copy" x="24.00" y="583.00">Whole guide 90° and historical local normal</text>
+<text class="copy" x="24.00" y="606.00">101.25° have distinct operands. Two Toes admit</text>
+<text class="copy" x="24.00" y="629.00">rotation about their chord; the loop is a</text>
+<text class="copy" x="24.00" y="652.00">separate guide.</text>
+<text class="status" x="24.00" y="685.00">J168-16 · Retain the misses</text>
+<text class="copy" x="24.00" y="711.00">Native direct Doll margin −3.168151 EX-TENTS.</text>
+<text class="copy" x="24.00" y="734.00">Same authored A, signed Toe pair, guide point</text>
+<text class="copy" x="24.00" y="757.00">and actual receiver must agree. COB Return is an</text>
+<text class="copy" x="24.00" y="780.00">independent office.</text>
+<path d="M24 809.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="832.00">CR-166 exact native R and CR-167 whole-guide comparison</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 970" width="500" role="img" aria-labelledby="title">
+<title id="title">D03-ribbon-sections Straight Ribbon sections</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">D03-ribbon-sections   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Straight Ribbon sections</text>
+<text class="status" x="24.00" y="122.00">INCOMING TRIAL · CONSTANT T, U AND V</text>
+<text class="label" x="24.00" y="157.00">Before Slate   ·   z=-1.4</text>
+<rect class="frame" x="24.00" y="170.00" width="452.00" height="90.00"/>
+<polyline points="162.50,222.00 337.50,222.00 337.50,187.00 162.50,187.00 162.50,222.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="250.00" cy="204.50" r="4" fill="#674480"/>
+<polyline points="43.00,242.00 130.50,242.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="142.50" y="247.00">0.1 EX-TENTS</text>
+<polyline points="24.00,283.00 40.00,283.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="288.00">Ordered section edges</text>
+<polyline points="252.00,283.00 268.00,283.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="288.00">Center · axis T +Z</text>
+<text class="label" x="24.00" y="331.00">At Slate   ·   z=-1.035</text>
+<rect class="frame" x="24.00" y="344.00" width="452.00" height="90.00"/>
+<polyline points="162.50,396.00 337.50,396.00 337.50,361.00 162.50,361.00 162.50,396.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="250.00" cy="378.50" r="4" fill="#674480"/>
+<polyline points="43.00,416.00 130.50,416.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="142.50" y="421.00">0.1 EX-TENTS</text>
+<polyline points="24.00,457.00 40.00,457.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="462.00">Ordered section edges</text>
+<polyline points="252.00,457.00 268.00,457.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="462.00">Center · axis T +Z</text>
+<text class="label" x="24.00" y="505.00">SEAM / Monitor support   ·   z=-1.0</text>
+<rect class="frame" x="24.00" y="518.00" width="452.00" height="90.00"/>
+<polyline points="162.50,570.00 337.50,570.00 337.50,535.00 162.50,535.00 162.50,570.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<circle cx="250.00" cy="552.50" r="4" fill="#674480"/>
+<polyline points="43.00,590.00 130.50,590.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="142.50" y="595.00">0.1 EX-TENTS</text>
+<polyline points="24.00,631.00 40.00,631.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="47.00" y="636.00">Ordered section edges</text>
+<polyline points="252.00,631.00 268.00,631.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="275.00" y="636.00">Center · axis T +Z</text>
+<text class="label" x="24.00" y="679.00">Transverse frame</text>
+<text class="copy" x="24.00" y="705.00">T = +Z, width U = +X, V = +Y. Plane normal T.</text>
+<text class="copy" x="24.00" y="728.00">Trial cross-section .20 × .04. The fixed-profile</text>
+<text class="copy" x="24.00" y="751.00">transport gives 0° incoming rotation.</text>
+<text class="status" x="24.00" y="784.00">J168-14 · Ends remain open</text>
+<text class="copy" x="24.00" y="810.00">Needle mount, loaded passage into Bar and</text>
+<text class="copy" x="24.00" y="833.00">after-Bar section are NIL. Earlier curved leaves</text>
+<text class="copy" x="24.00" y="856.00">and the N ±180° return trials are independent</text>
+<text class="copy" x="24.00" y="879.00">comparisons.</text>
+<path d="M24 908.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="931.00">Straight-ahead corrective PRINT ecc6c8c3 · detached</text>
+<text class="small" x="24.00" y="949.00">forward comparison</text>
+</svg>

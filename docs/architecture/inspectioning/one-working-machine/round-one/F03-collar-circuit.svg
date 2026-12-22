@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1013" width="500" role="img" aria-labelledby="title">
+<title id="title">F03-collar-circuit Collar: FOUR directed lines</title>
+<style>text{font-family:system-ui,sans-serif;fill:#18342b}.h{font-size:31px;font-weight:750}.k{font-size:13px;font-weight:700;letter-spacing:1px}.status{font-size:17px;font-weight:720;fill:#8a381e}.label{font-size:20px;font-weight:720}.copy{font-size:17px}.small{font-size:14px;font-weight:570}.frame{fill:#fbfaf2;stroke:#a6a99c}.viewport{fill:#ebf0e5;stroke:#176357}.control{fill:#e8edf4;stroke:#235880}.disclosed{fill:#fff5ec;stroke:#ac4629;stroke-dasharray:4 3}</style>
+<rect width="100%" height="100%" fill="#f6f1e5"/>
+<text class="k" x="24.00" y="35.00">F03-collar-circuit   |   THE MACHINE ATLAS   ·   ROUND ONE</text>
+<text class="h" x="24.00" y="79.00">Collar: FOUR directed</text>
+<text class="h" x="24.00" y="113.00">lines</text>
+<text class="status" x="24.00" y="156.00">SIX EX-TENTS EACH · SEPARATE TERMINAL</text>
+<text class="label" x="24.00" y="191.00">A · signed elevation projection</text>
+<rect class="frame" x="24.00" y="204.00" width="452.00" height="170.00"/>
+<polyline points="217.73,322.92 282.27,322.92" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="217.73,322.92 217.73,221.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="237.45,336.00 237.45,234.08" fill="none" stroke="#674480" stroke-width="2.3"/>
+<circle cx="217.73" cy="322.92" r="4" fill="#ac4629"/>
+<circle cx="237.45" cy="336.00" r="4" fill="#ac4629"/>
+<polyline points="43.00,356.00 76.97,356.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="88.97" y="361.00">2 EX-TENTS</text>
+<polyline points="24.00,397.00 40.00,397.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="402.00">XT TO XT</text>
+<polyline points="252.00,397.00 268.00,397.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="402.00">Through and reversed</text>
+<polyline points="24.00,420.00 40.00,420.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="425.00">YT TOWARD YT from T</text>
+<polyline points="252.00,420.00 268.00,420.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="425.00">Opening PIN P / terminal T</text>
+<text class="label" x="24.00" y="468.00">B · signed elevation projection</text>
+<rect class="frame" x="24.00" y="481.00" width="452.00" height="170.00"/>
+<polyline points="217.73,599.92 282.27,599.92" fill="none" stroke="#235880" stroke-width="2.3"/>
+<polyline points="217.73,599.92 217.73,498.00" fill="none" stroke="#176357" stroke-width="2.3"/>
+<polyline points="237.45,613.00 237.45,511.08" fill="none" stroke="#674480" stroke-width="2.3"/>
+<circle cx="217.73" cy="599.92" r="4" fill="#ac4629"/>
+<circle cx="237.45" cy="613.00" r="4" fill="#ac4629"/>
+<polyline points="43.00,633.00 76.97,633.00" fill="none" stroke="#1f3830" stroke-width="2"/>
+<text class="small" x="88.97" y="638.00">2 EX-TENTS</text>
+<polyline points="24.00,674.00 40.00,674.00" fill="none" stroke="#235880" stroke-width="3"/>
+<text class="small" x="47.00" y="679.00">XT TO XT</text>
+<polyline points="252.00,674.00 268.00,674.00" fill="none" stroke="#176357" stroke-width="3"/>
+<text class="small" x="275.00" y="679.00">Through and reversed</text>
+<polyline points="24.00,697.00 40.00,697.00" fill="none" stroke="#674480" stroke-width="3"/>
+<text class="small" x="47.00" y="702.00">YT TOWARD YT from T</text>
+<polyline points="252.00,697.00 268.00,697.00" fill="none" stroke="#ac4629" stroke-width="3" stroke-dasharray="5 4"/>
+<text class="small" x="275.00" y="702.00">Opening PIN P / terminal T</text>
+<text class="label" x="24.00" y="745.00">Ordered same-reference return</text>
+<text class="copy" x="24.00" y="771.00">P→P+6X. P→P+6Y. P+6Y→P. Native continuation</text>
+<text class="copy" x="24.00" y="794.00">begins at separately filed /01 terminal T→T+6Y.</text>
+<text class="status" x="24.00" y="827.00">J168-12 · Competing measured roles</text>
+<text class="copy" x="24.00" y="853.00">Groundward ONE, presentation Bar FOUR and Collar</text>
+<text class="copy" x="24.00" y="876.00">SIX retain distinct identities. CHAINING,</text>
+<text class="copy" x="24.00" y="899.00">STRINGING and ONE Handle still require a</text>
+<text class="copy" x="24.00" y="922.00">source-bound loaded join.</text>
+<path d="M24 951.00H476" stroke="#89948b"/>
+<text class="small" x="24.00" y="974.00">03e35642 · CollarRegistration.prospective/3 · A/B signed</text>
+<text class="small" x="24.00" y="992.00">data</text>
+</svg>
