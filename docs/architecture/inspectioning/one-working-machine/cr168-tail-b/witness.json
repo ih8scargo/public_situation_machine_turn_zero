@@ -2135,7 +2135,7 @@
           "tooWide": [],
           "crossing": [],
           "actualWidth": 360,
-          "actualHeight": 720,
+          "actualHeight": 734.765625,
           "screenFont": 11.076923076923077
         },
         {
@@ -2179,7 +2179,7 @@
           "tooWide": [],
           "crossing": [],
           "actualWidth": 390,
-          "actualHeight": 780,
+          "actualHeight": 796,
           "screenFont": 12
         },
         {
@@ -2223,7 +2223,7 @@
           "tooWide": [],
           "crossing": [],
           "actualWidth": 550,
-          "actualHeight": 1100,
+          "actualHeight": 1122.5625,
           "screenFont": 16.923076923076923
         },
         {
@@ -2267,7 +2267,7 @@
           "tooWide": [],
           "crossing": [],
           "actualWidth": 550,
-          "actualHeight": 1100,
+          "actualHeight": 1122.5625,
           "screenFont": 16.923076923076923
         },
         {
@@ -2294,7 +2294,7 @@
         }
       ],
       "sha256": {
-        "near-far-ninth.svg": "9e733b301069bd92ceffe979de3d2459ec9a16755a9fa249096547d398dbf67a",
+        "near-far-ninth.svg": "1551fbbf64a5e6a9511e47490676171dea8ede42417bd0ce4699231af2ec3d64",
         "owner-local-lesson.svg": "797f252f87dfbdfd7c70d1da828517392991204426d84c0e6bede05fb0ff918a",
         "restep-return.svg": "de7c42117f60a2284f06f4ed6a894aca66a509d4e73d729f2162403560205820",
         "rooming-and-stage.svg": "1aff3fbe4c28640b10d3528b26dfcc9c26fb2944c226b332808031347a47117c"

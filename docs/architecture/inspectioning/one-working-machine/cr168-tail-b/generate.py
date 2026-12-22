@@ -17,8 +17,6 @@ LIGHT = "#edf3ed"
 
 class Sheet:
     def __init__(self, code, title, subtitle, height):
-        self.code = code
-        self.title = title
         self.height = height
         self.parts = [
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 {height}" '
@@ -128,7 +126,7 @@ def gallery():
 
 
 def aperture():
-    sheet = Sheet("A/G · TAIL B", "Near and Far · NINTH", "B face and side · common signed source", 780)
+    sheet = Sheet("A/G · TAIL B", "Near and Far · NINTH", "B face and side · common signed source", 796)
     data = DATA["B"]
     opening, eye_control = data["opening"], DATA["eyeControl"]
     sheet.rect(20,116,350,255,"#f0f3eb",GRID,5)
@@ -139,7 +137,8 @@ def aperture():
     light = face(opening["independent_light"]["finite"]["point"])
     sheet.dot(hit,RUST,5)
     sheet.dot(light,BLUE,4)
-    sheet.text(light[0]+9,light[1]+4,"Independent Light",13,BLUE,650)
+    sheet.path([light,(147,light[1]),(158,235)],BLUE,1)
+    sheet.text(166,239,"Independent Light",13,BLUE,650)
     sheet.text(hit[0]+10,hit[1]+5,"Eye plane point · MISS",14,RUST,700)
     sheet.text(106,166,"1.70 EX-TENTS",13,MUTED)
     sheet.text(255,207,".74",13,MUTED)
