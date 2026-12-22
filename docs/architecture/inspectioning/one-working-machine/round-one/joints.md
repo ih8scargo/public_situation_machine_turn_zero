@@ -145,3 +145,13 @@ Open a plate alongside its source and proposed decisive observation. Native geom
 | Separate 65-point connector and native coil collision, historical detents and text CLICK | Physical foot purchase and paired audible closure | Common mounted course, lawful guard, two signed simultaneous contacts and an observable Tone. |
 
 [Forward Return](cr172.md)
+
+## CR-173 · Appointed center, FIVE and two Tails
+
+| Source-addressed witness | Exact remaining joint |
+| --- | --- |
+| [A20 · W appointed](A20-appointed-monitor.svg) | Native eight-look election centered at W, active foreground ownership and same-occurrence calibrated offset. |
+| [C09/C10 · Eight Purchasing courses](cr173.md#eight-particular-courses-through-five) | Finite FIVE support, particular Door/Tabling bearing and actual File File pose. The straight finite misses stand. |
+| [F13 · LARGE, MEDIUM and LITTLE](F13-furnishing-a.svg) | Two actual supported Selectioning contacts, same-occurrence Bar mark, separate elected RE-STEP and audible Tone. |
+| [G10 · Two Tails, fixed Seat-back](G10-alongside-tail.svg) | Same Hailing occurrence, supported Framing route and independent owner-local successor receipt at each material TURN. |
+| [F14 · TWO Marks through the OAG](cr173-marks.md) | Signed common-reference, same-occurrence acquired Gauge and actual 27→24 carry. The standing COB remains independently appointed. |

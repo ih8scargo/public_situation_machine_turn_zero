@@ -261,3 +261,16 @@ The supplemental Recovery appoints a particular Monitor offset through the first
 - [Round ONE Invariants](../../../constitutional-invariants/rounds/bill-xxvi-cr168-plates/return.json) · [Prior CR-167 forward Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/situationing-stage-cr167-xxvi.md).
 
 Round ONE remains open for Human Regarding and RE-PLATINGS. **AT REST YELLOW. COMMON ONWARD.**
+
+## CR-173 · GREEN Standing and Purchasing FIVE
+
+| Plating | Forward A |
+| --- | --- |
+| [A20 · Monitor center](A20-appointed-monitor.svg) | Appointed W, seated Eye and the eight finite comparison marks. |
+| [C09 · Purchasing FIVE in plan](C09-purchasing-five-plan.svg) | Eight surveyed bearings through the common FIVE and directed Groundward pins. |
+| [C10 · Eight Purchasing sections](C10-purchasing-sections.svg) | Separate Groundward and upper legs, with finite Door refusals. |
+| [F13 · Furnishing A](F13-furnishing-a.svg) | Table UP, archived Hailing curve and three ordered bump bands. |
+| [G10 · Two Tails ALONGSIDE WITH](G10-alongside-tail.svg) | Exact Seat-back refusal and detached independent owner comparison. |
+| [F14 · Two OAG Marks](F14-two-oag-marks.svg) | Standing COB, prospective Bar and independently bound acquired Gauge. |
+
+[Engineering Return](cr173.md) · [TWO MARKS Recovery](cr173-marks.md) · [GREEN standing ledger](cr173-green.md) · [Signed operands](cr173.json) · [Precise remaining joints](joints.md#cr-173--appointed-center-five-and-two-tails)
