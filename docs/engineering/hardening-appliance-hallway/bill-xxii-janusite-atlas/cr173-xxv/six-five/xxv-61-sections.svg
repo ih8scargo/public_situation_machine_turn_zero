@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1324" viewBox="0 0 360 1324" role="img" aria-labelledby="title">
+<title id="title">Six finite source sections</title>
+<rect width="360" height="1324" fill="#fbfaf3"/>
+<g font-family="system-ui,sans-serif">
+<text x="16.00" y="26.00" font-size="13" fill="#12676a" font-weight="700">CR-173  /  XXV-61  ·  ROUND ONE</text>
+<text x="16.00" y="58.00" font-size="23" fill="#193347" font-weight="700">Six finite source sections</text>
+<text x="16.00" y="82.00" font-size="14" fill="#193347" font-weight="400">Same plan address · separate source depths</text>
+<rect x="12" y="100" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="122.00" font-size="14" fill="#12676a" font-weight="700">C0 / L18  ·  B depth +3.295893701</text>
+<polyline points="175.98,140.00 184.02,140.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="183.96,140.00 183.96,193.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="183.96" cy="140.00" r="3" fill="#a43e27"/>
+<text x="189.96" y="134.00" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="183.96" cy="193.00" r="3" fill="#a43e27"/>
+<text x="189.96" y="187.00" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="233.00" font-size="16" fill="#12676a" font-weight="700">R -0.704106299  ·  δ -1.000283835</text>
+<text x="16.00" y="255.00" font-size="14" fill="#193347" font-weight="400">t 0.992639216   ·   s 0.805795271</text>
+<text x="16.00" y="274.00" font-size="14" fill="#193347" font-weight="400">Reverse C33 / L125 restores both cuts.</text>
+<rect x="12" y="304" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="326.00" font-size="14" fill="#12676a" font-weight="700">C0 / L114  ·  B depth +4.295893701</text>
+<polyline points="176.92,344.00 183.08,344.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="183.04,344.00 183.04,397.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="183.04" cy="344.00" r="3" fill="#a43e27"/>
+<text x="189.04" y="338.00" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="183.04" cy="397.00" r="3" fill="#a43e27"/>
+<text x="189.04" y="391.00" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="437.00" font-size="16" fill="#12676a" font-weight="700">R +0.295893701  ·  δ -0.000283835</text>
+<text x="16.00" y="459.00" font-size="14" fill="#193347" font-weight="400">t 0.992639216   ·   s 0.805795271</text>
+<text x="16.00" y="478.00" font-size="14" fill="#193347" font-weight="400">Reverse C33 / L29 restores both cuts.</text>
+<rect x="12" y="508" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="530.00" font-size="14" fill="#12676a" font-weight="700">C7 / L6  ·  B depth -0.248289534</text>
+<polyline points="44.00,594.13 316.00,594.13" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="275.98,594.13 275.98,554.87" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="275.98" cy="594.13" r="3" fill="#a43e27"/>
+<text x="228.98" y="588.13" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="275.98" cy="554.87" r="3" fill="#a43e27"/>
+<text x="228.98" y="548.87" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="641.00" font-size="16" fill="#12676a" font-weight="700">R -3.751710466  ·  δ -4.047888001</text>
+<text x="16.00" y="663.00" font-size="14" fill="#193347" font-weight="400">t 0.852860450   ·   s 0.884204737</text>
+<text x="16.00" y="682.00" font-size="14" fill="#193347" font-weight="400">Reverse C26 / L137 restores both cuts.</text>
+<rect x="12" y="712" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="734.00" font-size="14" fill="#12676a" font-weight="700">C7 / L102  ·  B depth +0.751710466</text>
+<polyline points="119.36,752.00 240.64,752.00" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="222.79,752.00 222.79,805.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="222.79" cy="752.00" r="3" fill="#a43e27"/>
+<text x="228.79" y="746.00" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="222.79" cy="805.00" r="3" fill="#a43e27"/>
+<text x="228.79" y="799.00" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="845.00" font-size="16" fill="#12676a" font-weight="700">R -3.248289534  ·  δ -3.544467069</text>
+<text x="16.00" y="867.00" font-size="14" fill="#193347" font-weight="400">t 0.852860450   ·   s 0.884204737</text>
+<text x="16.00" y="886.00" font-size="14" fill="#193347" font-weight="400">Reverse C26 / L41 restores both cuts.</text>
+<rect x="12" y="916" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="938.00" font-size="14" fill="#12676a" font-weight="700">C25 / L6  ·  B depth +1.622280910</text>
+<polyline points="160.61,956.00 199.39,959.69" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="172.30,957.11 172.30,1009.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="172.30" cy="957.11" r="3" fill="#a43e27"/>
+<text x="178.30" y="951.11" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="172.30" cy="1009.00" r="3" fill="#a43e27"/>
+<text x="178.30" y="1003.00" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="1049.00" font-size="16" fill="#12676a" font-weight="700">R -2.377719090  ·  δ -2.673896625</text>
+<text x="16.00" y="1071.00" font-size="14" fill="#193347" font-weight="400">t 0.301528071   ·   s 0.884204737</text>
+<text x="16.00" y="1090.00" font-size="14" fill="#193347" font-weight="400">Reverse C8 / L137 restores both cuts.</text>
+<rect x="12" y="1120" width="336" height="105" rx="9" fill="#e8f0ef"/>
+<text x="22.00" y="1142.00" font-size="14" fill="#12676a" font-weight="700">C25 / L102  ·  B depth +2.622280910</text>
+<polyline points="167.91,1160.00 192.09,1162.30" fill="none" stroke="#12676a" stroke-width="1.75" stroke-linejoin="round"/>
+<polyline points="175.20,1160.69 175.20,1213.00" fill="none" stroke="#536477" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="175.20" cy="1160.69" r="3" fill="#a43e27"/>
+<text x="181.20" y="1154.69" font-size="12" fill="#193347" font-weight="700">Civic</text>
+<circle cx="175.20" cy="1213.00" r="3" fill="#a43e27"/>
+<text x="181.20" y="1207.00" font-size="12" fill="#193347" font-weight="700">Layer</text>
+<text x="16.00" y="1253.00" font-size="16" fill="#12676a" font-weight="700">R -1.377719090  ·  δ -1.673896625</text>
+<text x="16.00" y="1275.00" font-size="14" fill="#193347" font-weight="400">t 0.301528071   ·   s 0.884204737</text>
+<text x="16.00" y="1294.00" font-size="14" fill="#193347" font-weight="400">Reverse C8 / L41 restores both cuts.</text>
+</g>
+</svg>

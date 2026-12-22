@@ -1727,3 +1727,5 @@ Finite Seat and Table intervals, XT pipe and Gallery ribbon, paired Pointing and
 ## Bill Green XXV · Round ONE · TWO Leaves at SIX along through FIVE
 
 [Receiving Return](bill-xxii-janusite-atlas/receiving-cr173-six-five-xxv.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-six-five/entry.json). Independent six-crossing and winding comparison at the Bill Archway.
+
+[Three XXV Platings and Reciprocal Return](bill-xxii-janusite-atlas/cr173-xxv/six-five/README.md) · [Signed data](bill-xxii-janusite-atlas/cr173-xxv/six-five/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxv-cr173-six-five/return.json). Six depth-separated cuts, three winding pairs, full sampled inverse and separate analytic-helix and 24–27 measure comparisons. The supported leaf, fixed SIX to Purchasing FIVE registration and actual finite COB path remain open.

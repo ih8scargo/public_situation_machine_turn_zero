@@ -340,3 +340,13 @@ B-first comparisons of the prepared Handle, carried Table axis, TWO ZEROES and s
 [Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/README.md) · [Signed packet](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/handle-cage/evidence.json) · [Joint register](joints.md#cr-173--cr-168--one-handle-table-and-letter-caging--xxv) · [Source crosswalk](crosswalk.csv)
 
 [XXVI companion U13 Passageing Way](cr173-one-handle.md#the-human-appointed-passageing-way) carries the Human's Monitor–Groundward–Valve/Collar–sacral–180° Cloth route, A → B → A and first-PUFFING OFFSET. Both Standings retain the measured coupling and finite passage as open.
+
+## CR-173 / CR-168 · TWO Leaves at SIX along through FIVE · XXV
+
+| Plating | Reciprocal B |
+| --- | --- |
+| [XXV-60 · Six crossings, three addresses](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-60-windings.svg) | Six source cuts retain signed depth over three plan addresses. Each winding companion repeats after 96 samples. |
+| [XXV-61 · Six finite source sections](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-61-sections.svg) | Reversed full courses restore six pairs of source section cuts. Analytic interpolation changes the marked gap with a remainder still present. |
+| [XXV-62 · Either leaf, then Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/xxv-62-leaves.svg) | Independent W sweeps, Bar held endpoints, retained loop and neutral preserve separate supports and refusals. |
+
+[Reciprocal Return](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/README.md) · [Signed six-crossing data](../../../../engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/cr173-xxv/six-five/evidence.json) · [Joint register](joints.md#cr-173--cr-168--two-leaves-at-six-along-through-five--xxv) · [Source crosswalk](crosswalk.csv)
