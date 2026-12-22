@@ -28,4 +28,6 @@ The signed A section annotates CR-167’s combined plate. The two screen plans e
 
 [Two Squares, Bellows and OAG](two-squares.md) compares the present signed controls and separate fixed-reference inquiry.
 
+[Fixed SIX and the ONE Table](fixed-six-table.md) adds the ordered UP OVER and UP AROUND ABOUT comparison and the distinct edge and CENTER readings.
+
 **AT REST YELLOW · COMMON ONWARD — FOR HUMAN REGARDING FROM HERE.**

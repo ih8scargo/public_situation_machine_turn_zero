@@ -24,4 +24,6 @@ I recomputed the finite sections from the original register and the common S→W
 
 [Tail B’s independently filed reciprocal plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8a13ad33c8955f63044c9e3d96df9b72f7e96ad/docs/architecture/inspectioning/one-working-machine/cr168-tail-b/squares-supplement.md) carry the distinct B-first evidence.
 
+[Fixed SIX and the ordered Table pivots](fixed-six-table.md) recover the filed A04 arc, ordered poses and inverse controls.
+
 **AT REST YELLOW · ROUND ONE · COMMON ONWARD.**
