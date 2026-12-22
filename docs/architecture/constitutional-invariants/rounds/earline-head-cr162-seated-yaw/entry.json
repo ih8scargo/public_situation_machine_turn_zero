@@ -1,7 +1,7 @@
 {
   "id": "earline-head-cr162-seated-yaw",
   "agent": "EARLINE FROM HERE · Head A",
-  "baseline": "47e63f846f809cefec4da219f6afdb22cf2c0aed",
+  "baseline": "7aaef87c92ede732fa7a8759e866d11970ac5e85",
   "scope": "Continue CR-162 at Head A with independent seated yaw, reciprocal Regarding retention, operational Return, and the Human Light corrective.",
   "authority": {
     "commit": "42f5daf1247e07817493cdf22ec27a0115f56eed",
